@@ -1,6 +1,8 @@
 # Certification Study Library
 
-An independent, AI-assisted, source-driven library of certification study guides. The collection covers cloud platforms, security, infrastructure, data, programming and enterprise applications. Each guide connects public exam objectives with original explanations, practical exercises, and further learning resources.
+An independent, AI-assisted library of certification study guides grounded in official objectives and registered public sources. The collection covers cloud platforms, security, infrastructure, data, programming and enterprise applications. Each guide provides original explanations, practical exercises, source citations, readiness checks, and links to public learning resources.
+
+The project was created by [Chris Terpening](https://www.linkedin.com/in/christopherterpening/), an Azure-focused infrastructure architect and engineer who works as a consultant. He began by developing study guides for certifications he had already earned, then repeated that process and expanded it with AI assistance. The goal is to keep the library useful, update it roughly monthly when possible, and add more material as time permits and AI capabilities improve.
 
 The [November 23, 2026 refresh](docs/research/2026-11-23-library-refresh.md) covers 240 certification records across 26 providers, with sources and review status for each.
 
@@ -8,7 +10,7 @@ The [November 23, 2026 refresh](docs/research/2026-11-23-library-refresh.md) cov
 
 **Latest maintenance:** The [September 27, 2026 repository review](docs/research/2026-09-27-repository-maintenance.md) covers all 223 guides, October exam changes, Security+ V8, and source-access limits. The [recurring maintenance process](docs/AUTOMATION.md#complete-recurring-maintenance-review) produces a weekly review task and per-guide evidence.
 
-> **AI disclosure:** Every study guide in this repository is generated or substantially developed with AI from registered public sources. The sources-and-objectives gate is also AI-assisted; it is not an independent human validation. A guide has received complete human review only when it is explicitly labeled **Community reviewed**.
+> **AI disclosure:** Every study guide is generated or substantially developed with AI from registered public sources. The sources-and-objectives gate is also AI-assisted. Chris reviews guides for the certification he is studying at a given time rather than reviewing every certification in the library. A guide has complete human review only when it is explicitly labeled **Community reviewed**.
 
 > **Independent project:** This repository is not affiliated with, sponsored by, or endorsed by AWS, GitHub, Microsoft, HashiCorp, Databricks, IBM, or any listed certification or training provider.
 
