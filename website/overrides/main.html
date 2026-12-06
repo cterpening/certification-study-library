@@ -34,3 +34,10 @@
   }
   </script>
 {% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  <!-- Cloudflare Web Analytics -->
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a05322fb7e7b43b2b858e32a6d28f3cf"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+{% endblock %}
