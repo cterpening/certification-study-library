@@ -1,10 +1,12 @@
 # Certification Study Library
 
-An independent, AI-assisted, source-driven library of certification study guides. The collection began with GitHub and Microsoft credentials, includes the current HashiCorp Terraform and Vault catalog and all seven current Databricks certifications, and is now expanding into AWS. Each guide connects public exam objectives with original explanations, practical exercises, and further learning resources.
+An independent, AI-assisted library of certification study guides grounded in official objectives and registered public sources. The collection spans GitHub, Microsoft, HashiCorp, Databricks, AWS, and additional vendor catalogs as they expand. Each guide provides original explanations, practical exercises, source citations, readiness checks, and links to public learning resources.
+
+The project was created by [Chris Terpening](https://www.linkedin.com/in/christopherterpening/), an Azure-focused infrastructure architect and engineer who works as a consultant. He began by developing study guides for certifications he had already earned, then repeated that process and expanded it with AI assistance. The goal is to keep the library useful, update it roughly monthly when possible, and add more material as time permits and AI capabilities improve.
 
 **Latest maintenance:** The [September 27, 2026 repository review](docs/research/2026-09-27-repository-maintenance.md) covers all 223 guides, October exam changes, Security+ V8, and source-access limits. The [recurring maintenance process](docs/AUTOMATION.md#complete-recurring-maintenance-review) produces a weekly review task and per-guide evidence.
 
-> **AI disclosure:** Every study guide in this repository is generated or substantially developed with AI from registered public sources. The sources-and-objectives gate is also AI-assisted; it is not an independent human validation. A guide has received complete human review only when it is explicitly labeled **Community reviewed**.
+> **AI disclosure:** Every study guide is generated or substantially developed with AI from registered public sources. The sources-and-objectives gate is also AI-assisted. Chris reviews guides for the certification he is studying at a given time rather than reviewing every certification in the library. A guide has complete human review only when it is explicitly labeled **Community reviewed**.
 
 > **Independent project:** This repository is not affiliated with, sponsored by, or endorsed by AWS, GitHub, Microsoft, HashiCorp, Databricks, IBM, or any listed certification or training provider.
 

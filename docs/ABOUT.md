@@ -1,8 +1,10 @@
 # About the Certification Study Library
 
-The Certification Study Library is an independent, vendor-neutral learning project maintained by [Chris Terpening (`cterpening`)](https://github.com/cterpening). It turns public certification objectives and product documentation into original, cited study guides with explanations, decision guidance, labs, readiness checks, and curated learning options.
+The Certification Study Library is an independent, vendor-neutral learning project maintained by [Chris Terpening](https://www.linkedin.com/in/christopherterpening/) ([`cterpening`](https://github.com/cterpening) on GitHub). It turns official certification objectives and approved public documentation into original, cited study guides with explanations, decision guidance, labs, readiness checks, and curated learning resources.
 
-Every study guide is generated or substantially developed with AI. The project's automated and AI-assisted checks can confirm objective mapping, citation coverage, volatility labels, registered links, and policy compliance, but they cannot replace practitioner judgment. Unless a page is explicitly labeled **Community reviewed**, complete human review remains pending.
+Chris is an Azure-focused infrastructure architect and engineer who works as a consultant. He began by creating study guides for certifications he had already earned, then repeated that process and expanded it with AI assistance. The goal is to keep the library useful, update it roughly monthly when possible, and add more material as time permits and AI capabilities improve.
+
+Every study guide is generated or substantially developed with AI. The project's automated and AI-assisted checks can confirm objective mapping, citation coverage, volatility labels, registered links, and policy compliance, but they cannot replace practitioner judgment. Chris reviews the certification he is studying at a given time rather than reviewing every guide in the library. A guide has complete human review only when it is explicitly labeled **Community reviewed**.
 
 The project began with GitHub and Microsoft certifications and now also covers HashiCorp credentials. Its goal is not to collect the most pages or prescribe one learning style. It is to make each published objective easier to understand, apply, verify, and revisit as products and blueprints change.
 
