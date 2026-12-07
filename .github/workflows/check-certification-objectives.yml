@@ -95,7 +95,7 @@ jobs:
           git diff -- data/objective-snapshots > objective-snapshot.patch
 
       - name: Open objective review task
-        if: steps.objectives.outputs.changed == 'true'
+        if: ${{ !cancelled() && steps.objectives.outputs.changed == 'true' && hashFiles('objective-report.json') != '' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

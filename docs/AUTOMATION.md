@@ -260,7 +260,10 @@ registered for each exam's provider in `data/vendors.json`, compares normalized
 objective and exam-status snapshots with the accepted versions under
 `data/objective-snapshots`, and saves a JSON report and candidate diff as run
 artifacts. When differences are detected, it opens a review issue with one
-checklist item per affected exam. It does not commit, open a pull request, or
+checklist item per affected exam, even if a separate source could not be checked.
+Persistent unexpected failures still flag the run and are not counted as unchanged.
+Eligible transient request failures get one bounded retry, not a rerun of the cohort.
+It does not commit, open a pull request, or
 update a guide. Review and accept each affected exam separately. New exams keep
 their cohort assignment stable without reshuffling existing exams.
 
@@ -308,12 +311,15 @@ A generated prose rewrite could look convincing while misunderstanding the exam 
 
 The separate weekly source-health workflow checks every approved entry in `data/sources.json`. It records a reviewable baseline in `data/source-health.json` and reports:
 
-- missing pages and request errors;
+- missing pages (HTTP 404/410) and sources it could not check;
 - redirects and canonical-URL changes;
 - changed public page titles;
 - changed duration signals found in public HTML or structured metadata;
 - catalog entries whose `last_checked` date is older than the configured threshold; and
 - providers that block automated requests.
+
+A truncated response or eligible transient outage gets one bounded retry on the affected URL.
+If it still cannot be checked, the run retains other sources’ observations.
 
 The monitor does not scrape authenticated content, automatically replace a URL, change a runtime, or update `last_checked`. A blocked automated request is informational because a legitimate provider may reject non-browser clients. Missing pages and metadata changes open or update a maintenance issue for human review; the complete JSON and Markdown reports remain workflow artifacts for 30 days.
 
