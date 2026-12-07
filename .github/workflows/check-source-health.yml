@@ -30,7 +30,7 @@ jobs:
             --github-output "$GITHUB_OUTPUT"
 
       - name: Add report to workflow summary
-        if: always()
+        if: always() && hashFiles('source-health-report.md') != ''
         run: cat source-health-report.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload diagnostic report

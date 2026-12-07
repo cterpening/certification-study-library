@@ -19,10 +19,10 @@ from pathlib import Path
 import re
 import sys
 from typing import Iterable
-from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, quote, urljoin, urlparse
 from urllib.request import Request
 
+from monitor_retry import REQUEST_ERRORS, retry_transient
 from objective_adapter_registry import checked_implementations
 from url_policy import open_public_https, same_site_hosts, validate_public_https_url
 
@@ -139,6 +139,10 @@ class VisibleTextParser(HTMLParser):
 
 
 def fetch(url: str, timeout: int = 45) -> str:
+    return retry_transient(lambda: _fetch_once(url, timeout))
+
+
+def _fetch_once(url: str, timeout: int) -> str:
     hostname = validate_public_https_url(url, label="Objective URL")
     request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
     with open_public_https(
@@ -2213,12 +2217,14 @@ def fetch_oracle_mylearn_payload(url: str, timeout: int = 45) -> str:
         login_url,
         headers={"User-Agent": USER_AGENT, "Accept": "text/html"},
     )
-    with open_public_https(
-        login_request,
-        timeout=timeout,
-        allowed_redirect_hosts=allowed_hosts,
-    ) as response:
-        redirect_url = response.geturl()
+
+    def guest_redirect() -> str:
+        with open_public_https(
+            login_request, timeout=timeout, allowed_redirect_hosts=allowed_hosts
+        ) as response:
+            return response.geturl()
+
+    redirect_url = retry_transient(guest_redirect)
     token = parse_qs(urlparse(redirect_url).query).get("access_t", [""])[0]
     if not token:
         raise ValueError("Oracle MyLearn guest login did not return an access token")
@@ -2235,12 +2241,14 @@ def fetch_oracle_mylearn_payload(url: str, timeout: int = 45) -> str:
             "Authorization": f"Bearer {token}",
         },
     )
-    with open_public_https(
-        api_request,
-        timeout=timeout,
-        allowed_redirect_hosts=allowed_hosts,
-    ) as response:
-        return response.read().decode("utf-8")
+
+    def page_data() -> bytes:
+        with open_public_https(
+            api_request, timeout=timeout, allowed_redirect_hosts=allowed_hosts
+        ) as response:
+            return response.read()
+
+    return retry_transient(page_data).decode("utf-8")
 
 
 OBJECTIVE_ADAPTERS = checked_implementations({
@@ -2496,7 +2504,7 @@ def monitor(
                 result["status_written"] = True
             if write and result["changed"]:
                 result["written"] = True
-        except (HTTPError, URLError, TimeoutError, ValueError) as exc:
+        except (*REQUEST_ERRORS, ValueError) as exc:
             error = f"{type(exc).__name__}: {exc}"
             limitation = limitations.get(code)
             expected_manual_review = bool(
