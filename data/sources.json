@@ -82407,6 +82407,104 @@
         "AB-620"
       ],
       "notes": "Public source opened for the November 23 guide refresh."
+    },
+    {
+      "id": "microsoft-navigator-ab-730-practice-assessment",
+      "title": "AB-730 Practice Assessment on Microsoft AI Skills Navigator",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-2f2cc43d5ed0f16864f60719ec39ebfd17a4918401cbedbecfdf6065d6330c5e",
+      "publisher": "Microsoft",
+      "authority_class": 6,
+      "source_type": "independent-assessment",
+      "access_model": "free-account",
+      "last_checked": "2026-12-17",
+      "supported_exams": [
+        "AB-730"
+      ],
+      "notes": "Listed for this exact exam in Microsoft Learn’s official practice assessment directory. Sign-in is required; signed-in launch and assessment content were not checked."
+    },
+    {
+      "id": "microsoft-navigator-ab-731-practice-assessment",
+      "title": "AB-731 Practice Assessment on Microsoft AI Skills Navigator",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-cdf39a1841cdef420d1ded46dc192d3f09a1b3ec5811521c29f7c6140cf5c791",
+      "publisher": "Microsoft",
+      "authority_class": 6,
+      "source_type": "independent-assessment",
+      "access_model": "free-account",
+      "last_checked": "2026-12-17",
+      "supported_exams": [
+        "AB-731"
+      ],
+      "notes": "Listed for this exact exam in Microsoft Learn’s official practice assessment directory. Sign-in is required; signed-in launch and assessment content were not checked."
+    },
+    {
+      "id": "microsoft-navigator-az-900-practice-assessment",
+      "title": "AZ-900 Practice Assessment on Microsoft AI Skills Navigator",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-b63ed7aafdc4b4b208aa02e956faaef1e70c50f656b8244a45c9f33e2a6104c0",
+      "publisher": "Microsoft",
+      "authority_class": 6,
+      "source_type": "independent-assessment",
+      "access_model": "free-account",
+      "last_checked": "2026-12-17",
+      "supported_exams": [
+        "AZ-900"
+      ],
+      "notes": "Listed for this exact exam in Microsoft Learn’s official practice assessment directory. Sign-in is required; signed-in launch and assessment content were not checked."
+    },
+    {
+      "id": "microsoft-navigator-gh-300-practice-assessment",
+      "title": "GH-300 Practice Assessment on Microsoft AI Skills Navigator",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-4c64d19db13165eac18cad5752c633df55b338447ba755c04781b777c36a796d",
+      "publisher": "Microsoft",
+      "authority_class": 6,
+      "source_type": "independent-assessment",
+      "access_model": "free-account",
+      "last_checked": "2026-12-17",
+      "supported_exams": [
+        "GH-300"
+      ],
+      "notes": "Listed for this exact exam in Microsoft Learn’s official practice assessment directory. Sign-in is required; signed-in launch and assessment content were not checked."
+    },
+    {
+      "id": "microsoft-navigator-ms-700-practice-assessment",
+      "title": "MS-700 Practice Assessment on Microsoft AI Skills Navigator",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-a408cea9e0d34546e7f6ea4f6b1b4d1bdb04eb3ac42d4ca06f148fe4d51e1868",
+      "publisher": "Microsoft",
+      "authority_class": 6,
+      "source_type": "independent-assessment",
+      "access_model": "free-account",
+      "last_checked": "2026-12-17",
+      "supported_exams": [
+        "MS-700"
+      ],
+      "notes": "Listed for this exact exam in Microsoft Learn’s official practice assessment directory. Sign-in is required; signed-in launch and assessment content were not checked."
+    },
+    {
+      "id": "microsoft-navigator-pl-300-practice-assessment",
+      "title": "PL-300 Practice Assessment on Microsoft AI Skills Navigator",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-7ae676ea8b80d2b4eb3dded90f9ae3f956b1027e09eade134c38bba6dbf78235",
+      "publisher": "Microsoft",
+      "authority_class": 6,
+      "source_type": "independent-assessment",
+      "access_model": "free-account",
+      "last_checked": "2026-12-17",
+      "supported_exams": [
+        "PL-300"
+      ],
+      "notes": "Listed for this exact exam in Microsoft Learn’s official practice assessment directory. Sign-in is required; signed-in launch and assessment content were not checked."
+    },
+    {
+      "id": "microsoft-navigator-sc-300-practice-assessment",
+      "title": "SC-300 Practice Assessment on Microsoft AI Skills Navigator",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-9170bd1835d0135db1ac9c66c30647089047f26f041be093e111963322607699",
+      "publisher": "Microsoft",
+      "authority_class": 6,
+      "source_type": "independent-assessment",
+      "access_model": "free-account",
+      "last_checked": "2026-12-17",
+      "supported_exams": [
+        "SC-300"
+      ],
+      "notes": "Listed for this exact exam in Microsoft Learn’s official practice assessment directory. Sign-in is required; signed-in launch and assessment content were not checked."
     }
 ]
 }

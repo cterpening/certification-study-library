@@ -524,7 +524,7 @@ Read [Business strategy](https://learn.microsoft.com/en-us/training/modules/crea
 | [Drive business value with AI solutions](https://learn.microsoft.com/en-us/training/paths/drive-value-generative-ai-solutions/) | Free | 2 modules; allow 2–4 hours with exercises (editorial estimate) |
 | [Transform your business with AI](https://learn.microsoft.com/en-us/training/paths/transform-your-business-with-microsoft-ai/) | Free | 4 modules; allow 4–7 hours with exercises (editorial estimate) |
 | [AB-731T00-A instructor-led course](https://learn.microsoft.com/en-us/training/courses/ab-731t00) | Paid/provider-dependent | 1 day; 13 listed course languages |
-| [Microsoft AB-731 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/ai-transformation-leader/practice/assessment?assessment-type=practice&assessmentId=13027212&practice-assessment-type=certification) | Free | 45–75 minutes per attempt plus remediation |
+| [AB-731 Practice Assessment on Microsoft AI Skills Navigator](https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-cdf39a1841cdef420d1ded46dc192d3f09a1b3ec5811521c29f7c6140cf5c791) | Free; sign-in required | 45–75 minutes per attempt plus remediation |
 | [Official AB-731 prep session](https://www.youtube.com/live/mj_lyhuWbig) | Free | Public video shell; runtime not verified in this review |
 | [Pluralsight AB-731 path](https://www.pluralsight.com/paths/ab-731-ai-transformation-leader) | Subscription/trial | 3 courses: 1h08 + 58m + 57m = 3h03; headline rounds to 3 hours |
 | [Udemy AB-731 by Phillip Burton](https://www.udemy.com/course/ab-731-exam-prep-microsoft-ai-transformation-leader/) | Paid; price varies | 3h51; 10 sections/48 lectures; indexed update June 2026 |
