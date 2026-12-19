@@ -94348,6 +94348,81 @@
       "duration_signals": [],
       "signal_fingerprint": "24250d44bf8becb57d8833de0fa2255f5eb4c44f4cb9c0324d18fdebf34d8d9f",
       "error": ""
+    },
+    {
+      "id": "ab100-mslearn-ab400-route",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-400/",
+      "checked_at": "2026-12-19T19:01:47+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-developer-associate/",
+      "content_type": "text/html",
+      "page_title": "Microsoft Certified: Power Platform Developer Associate - Certifications",
+      "canonical_url": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-developer-associate/",
+      "duration_signals": [
+        "100 minutes",
+        "24 hours"
+      ],
+      "signal_fingerprint": "e09c141ea58b2c771b141840f7bed32f3c2182b77f3bc511fa3722971f138eb7",
+      "error": ""
+    },
+    {
+      "id": "ab100-mslearn-january-change-log",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100#change-log",
+      "checked_at": "2026-12-19T19:01:47+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100#change-log",
+      "content_type": "text/html",
+      "page_title": "Study guide for Exam AB-100: Agentic AI Business Solutions Architect",
+      "canonical_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100",
+      "duration_signals": [
+        "30 minutes"
+      ],
+      "signal_fingerprint": "c971f6bf40b60a548f1860e5c3af187ee72f41fc24bb4f2176222cb76565caf5",
+      "error": ""
+    },
+    {
+      "id": "ab100-mslearn-sales-agent",
+      "url": "https://learn.microsoft.com/en-us/microsoft-sales-copilot/sales-chat-overview",
+      "checked_at": "2026-12-19T19:01:47+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/microsoft-sales-copilot/sales-chat-overview",
+      "content_type": "text/html",
+      "page_title": "Overview of Sales agent in Microsoft 365 Copilot",
+      "canonical_url": "https://learn.microsoft.com/en-us/microsoft-sales-copilot/sales-chat-overview",
+      "duration_signals": [],
+      "signal_fingerprint": "02fccef1be74fb9229a47acd9eab3a14c450876e3f05228912daedf206cc0023",
+      "error": ""
+    },
+    {
+      "id": "ab100-mslearn-service-agent",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/service-agent-overview",
+      "checked_at": "2026-12-19T19:01:47+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/service-agent-overview",
+      "content_type": "text/html",
+      "page_title": "Overview of Service Agent",
+      "canonical_url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/service-agent-overview",
+      "duration_signals": [],
+      "signal_fingerprint": "f1aa0260c56cebf18c32c11aaef8304fe1946a653b26f1926bbcb1adafaf7fdd",
+      "error": ""
+    },
+    {
+      "id": "microsoft-navigator-ab-100-practice-assessment",
+      "url": "https://aiskillsnavigator.microsoft.com/credentials/cert-c8cd10e21263eb422163f34e3672bc61b015f187af7467ca6355b4c3f02cd88a",
+      "checked_at": "2026-12-19T19:01:47+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://aiskillsnavigator.microsoft.com/credentials/cert-c8cd10e21263eb422163f34e3672bc61b015f187af7467ca6355b4c3f02cd88a",
+      "content_type": "text/html",
+      "page_title": "AI Skills Navigator",
+      "canonical_url": "https://aiskillsnavigator.microsoft.com/credentials/cert-c8cd10e21263eb422163f34e3672bc61b015f187af7467ca6355b4c3f02cd88a",
+      "duration_signals": [],
+      "signal_fingerprint": "af24a541129ea3c76f8c795992bafee79643519595ede69dbee629a7124923d2",
+      "error": ""
     }
   ]
 }

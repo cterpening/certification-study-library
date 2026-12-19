@@ -6,14 +6,14 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-11-23
-upcoming_change_status: none-announced
-upcoming_change_checked: 2026-11-20
+last_verified: 2026-12-19
+upcoming_change_status: scheduled
+upcoming_change_checked: 2026-12-19
 ---
 
 # AB-100 Agentic AI Business Solutions Architect Study Guide
 
-**Review status.** The November 23 check covered the published exam information and the resources updated below. The previous full source review is historical. Full validation of this revision is pending.
+**Review status.** December 19: Compared the November and January exam objectives and updated the affected sections and official study entry points. Earlier product and lab evidence is dated; this review did not re-run tenant exercises or establish human validation.
 
 [November 20 source check and study resources](../docs/research/2026-11-20-microsoft-refresh-group-01.md#ab-100)
 
@@ -22,12 +22,12 @@ upcoming_change_checked: 2026-11-20
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 detailed refresh maps all 74 objectives in the retained teaching baseline and checks current public product evidence. See the [October refresh record](../docs/research/2026-10-28-ab100-gh300-ai103-refresh.md#ab-100) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#ab-100-coverage-record). The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100) is authoritative. Product/tenant execution and human review remain separate; limitations and source conflicts are stated below.
 
 **Current baseline:** Skills measured as of November 16, 2026. The 74 detailed objectives were previously mapped against this edition and rechecked after it took effect.<br>
-**Outline checked November 20, 2026.** The live English outline matches the November edition captured in October. Confirm the language of your appointment. [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-01.md#ab-100).<br>
+**Taking the English exam on or after January 11, 2027?** Use the [January outline and change log](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100#change-log). Microsoft posted the revised guide in December, but the [exam page](https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-100/) confirms the January effective date. For an earlier English appointment, keep using the November baseline summarized here and in the [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-01.md#ab-100). Check your appointment language; localized updates may follow later.<br>
 **Official source:** [AB-100 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100)
 
 > **Credential name checked October 28, 2026:** Microsoft now lists **Agentic AI Business Solutions Architect Expert**. The exam code remains AB-100. Passing the exam and earning the credential are separate: the existing associate-certification prerequisite still needs to be satisfied. Check the [current credential page](https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/) for accepted prerequisites; a name change does not establish a new exam.
 
-> **Credential prerequisites, checked November 20, 2026.** The credential page lists 13 qualifying associate awards, including Power Platform Developer Associate, now earned through AB-400. The exam page includes MB-280 and PL-200 in its prerequisite list; the credential page omits them. Both also contain an unrelated information-protection exam summary. Use the dedicated study guide for scope and confirm an ambiguous prerequisite with Microsoft Credentials support before relying on it. The course and learning path have separate entry requirements; completing them does not satisfy the associate-credential requirement.
+> **Credential prerequisites, checked December 19, 2026.** The credential page still lists 13 qualifying associate awards. It lists Power Platform Developer Associate with the older PL-400 label; Microsoft’s [AB-400 exam page](https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-400/) identifies AB-400 as the current exam route to that award. The AB-100 exam page lists MB-280 and PL-200, but the credential page still omits them. The exam page also includes an unrelated information-protection summary. Use the dedicated study guide for scope and confirm an ambiguous prerequisite with Microsoft Credentials support before relying on it. The course and learning path have separate entry requirements; completing them does not satisfy the associate-credential requirement.
 
 **Historical bounded maintenance pilot — October 4, 2026:** At that time the prerequisite discrepancy remained open and Microsoft announced October 14. That date observation is superseded by the October 28 notice above. The pilot used the July outline. This follow-up adds grounding and governance practice, evaluated supplementary resources, and a fresh offline lab run. Use it to learn the concepts, practice architecture decisions, and prepare for the certification. Tenant testing and independent human review were not performed; these are evidence limits and useful future checks, not automatic barriers to using supported material for study. See the [pilot evidence and source decisions](../docs/research/2026-10-04-ab-100-maintenance-pilot.md).
 
@@ -85,7 +85,14 @@ The current [Microsoft Copilot harness agent overview](https://learn.microsoft.c
 | Design AI-powered business solutions | 30–35% | Select agent patterns, platforms, extensibility, applications, and integrations |
 | Deploy AI-powered business solutions | 20–25% | Design monitoring, testing, ALM, security, governance, risk, and compliance |
 
-The November edition retains 74 tasks. The revised wording names Microsoft Foundry Tools and updates Service terminology. Practice the planning and design decisions alongside deployment, security and testing. [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-01.md#ab-100).
+Both outlines contain 74 tasks and keep the same domain weights. Comparing the full November and January objective sections found wording changes in five tasks across four groups, with no tasks added or removed. The deployment objectives are unchanged. [Microsoft change log](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100#change-log) · [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-01.md#ab-100).
+
+| January wording to recognize | Where to study it |
+|---|---|
+| In two planning tasks, Microsoft uses the broader Microsoft Copilot label for multi-agent platform selection and the decision to extend rather than build. | [Strategy](#3-design-the-enterprise-ai-strategy) and [build/buy/extend](#4-evaluate-cost-value-and-buildbuyextend-choices). Name the actual host and authoring surface in a design. |
+| In agent design, the objective uses workflows rather than agent flows. | [Agent design](#5-design-agents-and-choose-the-microsoft-platform). Explain the workflow and its controls; agent flows are a Copilot Studio implementation option. |
+| In extensibility, the agent-design objective uses Microsoft Copilot instead of Microsoft 365 Copilot. | [Extensibility](#6-design-extensibility-and-open-protocol-boundaries). Do not infer a product rename or assume the same features in every Copilot surface. |
+| In prebuilt orchestration, the objectives refer to Sales agent and Service agent in Microsoft Copilot. | [Prebuilt agents](#orchestrate-prebuilt-agents-and-app-experiences). Verify the host experience and CRM permissions rather than matching on a legacy product name. |
 
 The candidate is expected to understand Microsoft 365 Copilot, Copilot Studio, Microsoft Foundry and Microsoft Foundry Tools, Power Platform, and core Dynamics 365 products. The role also connects business process design, responsible AI, open agent protocols, data governance, security, financial analysis, and adoption.
 
@@ -630,7 +637,7 @@ For **Dynamics 365 Contact Center**, choose the channel—voice, chat, SMS, soci
 |---|---|---|
 | Finance and supply chain | Select product-native finance, planning, procurement, inventory, or operations capability; bind it to the correct company/legal entity, business event, data, and transaction authority | Does segregation of duties still hold? Are source data and company context current? Are writes approved, idempotent, audited, and recoverable? |
 | Customer experience and service | Configure supported sales/service Copilot features and agents around account, opportunity, case, knowledge, routing, correspondence, and next actions | Which Dataverse roles and knowledge permissions apply? Can a representative verify evidence, edit drafts, and take over? |
-| Microsoft 365 Copilot for Sales or Service | Connect the Microsoft 365 experience to the selected CRM and enable only required capabilities, users, and supported extensions | Which identity reaches CRM data? Where are Outlook/Teams and CRM records stored, governed, audited, and synchronized? |
+| [Sales agent](https://learn.microsoft.com/en-us/microsoft-sales-copilot/sales-chat-overview) or [Service Agent](https://learn.microsoft.com/en-us/dynamics365/customer-service/use/service-agent-overview) | Connect the documented Microsoft 365 experience to the supported CRM scenario and enable only the required capabilities and audiences. Compare with in-app Dynamics 365 capabilities before choosing. | Which identity reaches CRM data? Which case or sales actions are supported and permitted in the chosen host? |
 | Microsoft 365 agents | Choose a prebuilt agent when its host, knowledge, actions, and admin controls fit; otherwise extend or build | Who approves deployment and tools? Does user access differ from downstream data/action permission? |
 | Power Platform AI hub | Use supported prompts, models, document/intelligence capabilities, and monitoring within governed environments | Which environment, connection, DLP, capacity, solution, evaluation, and maker policy owns the asset? |
 
@@ -962,7 +969,7 @@ For a regulated case-triage process, design a governed prompt-library entry and 
 
 ### Exercise 8: Dynamics 365 cross-workload orchestration
 
-Design a scenario that begins in a Contact Center channel, creates or updates a service case, checks Finance or Supply Chain data, and surfaces approved follow-up through Microsoft 365 Copilot for Service. Specify business terms, channel/workstream/queue, identity and connector boundaries, virtual-entity or knowledge choice, representative handoff, legal-entity security, duplicate prevention, end-to-end test cases, telemetry correlation, configuration promotion, and manual continuity. Use diagrams or a tabletop sandbox; do not connect production records or enable unreviewed write actions.
+Design a scenario that begins in a Contact Center channel, creates or updates a service case, checks Finance or Supply Chain data, and surfaces approved follow-up through Service Agent in a supported Microsoft 365 or Dynamics 365 experience. Specify business terms, channel/workstream/queue, identity and connector boundaries, virtual-entity or knowledge choice, representative handoff, legal-entity security, duplicate prevention, end-to-end test cases, telemetry correlation, configuration promotion, and manual continuity. Use diagrams or a tabletop sandbox; do not connect production records or enable unreviewed write actions.
 
 ### Exercise 9: Complexity-ladder decision
 
@@ -1126,7 +1133,7 @@ Before declaring readiness, explain three additional implementation traps: maker
 - [ ] I can choose sequential, concurrent, handoff, group-chat, dynamic, and evaluator-optimizer orchestration by dependency and ownership.
 - [ ] I can design MCP, A2A, connectors, computer use, reasoning, voice, and channel boundaries safely.
 - [ ] I can design and govern code-first generative pages and agent-feed supervision as separate application, agent, identity, and ALM boundaries.
-- [ ] I can orchestrate customer experience, service, sales, Contact Center, finance, supply chain, Microsoft 365 Copilot for Sales/Service, and Power Platform AI features without relying on stale product names.
+- [ ] I can orchestrate customer experience, service, sales, Contact Center, finance, supply chain, Sales agent and Service Agent in their supported hosts, and Power Platform AI features without relying on stale product names.
 - [ ] I can add Finance and Supply Chain operational data and in-app help knowledge with explicit freshness, permission, legal-entity, testing, and lifecycle controls.
 - [ ] I can design telemetry, KPIs, feedback triage, evaluation, and complete test strategy.
 - [ ] I can evaluate components, turns, trajectories, outcomes, systems, and live behavior with a version-bound release gate.
@@ -1230,7 +1237,7 @@ An evaluated bootcamp governance workshop requires its own setup and contains ti
 | Resource | Access | Estimated time | Best use and caveat |
 |---|---|---:|---|
 | [Microsoft Learn — AB-100 course](https://learn.microsoft.com/en-us/training/courses/ab-100t00) and [Architect AI solutions for business productivity](https://learn.microsoft.com/en-us/training/paths/architect-agentic-ai-business-solutions/) | Free self-study; instructor-led options vary | 3 days (official course); 11-module learning path | Official architecture foundation across planning, design, and deployment; Microsoft notes the course is preparatory rather than an exam-prep course |
-| [Microsoft — AB-100 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-100/practice/assessment?assessment-type=practice&assessmentId=1815645847&practice-assessment-type=certification) | Free Microsoft account | About 1–2 hours for an attempt and review (editorial estimate) | Official pages now advertise AI Skills Navigator with sign-in; assessment contents/launch were not inspected. Use after learning and keep the blueprint and product docs authoritative |
+| [Microsoft — AB-100 Practice Assessment](https://aiskillsnavigator.microsoft.com/credentials/cert-c8cd10e21263eb422163f34e3672bc61b015f187af7467ca6355b4c3f02cd88a) | Free Microsoft account | About 1–2 hours for an attempt and review (editorial estimate) | Sign in to AI Skills Navigator, then launch the Practice Assessment. The official destination was checked; signed-in questions and launch were not inspected. Use after studying, not as the blueprint. |
 | [Microsoft Partner Skilling Hub — LevelUp AB-100](https://www.skilling-hub.com/en-US/listing/o::levelup::2426785) | Partner login required | 10 hours | No additional cost for eligible Microsoft partners; self-paced coverage spans architecture, value, grounding, agent selection, extensibility, operations, ALM, governance, security, and exam preparation |
 | [Microsoft Copilot Studio guidance](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/) | Free | Select 4–8 hours by gap | Architecture, governance, testing, ALM, operations, and value guidance from the product team |
 | [O'Reilly — AB-100 Crash Course with Tim Warner](https://www.oreilly.com/live-events/agentic-ai-business-solutions-architect-crash-course-exam-ab-100/0642572326043/) | Subscription or event access | 4 hours (published course length) | Certification-focused treatment of the full blueprint; verify the occurrence and current baseline |
@@ -1238,8 +1245,8 @@ An evaluated bootcamp governance workshop requires its own setup and contains ti
 | [O'Reilly — Microsoft Copilot Studio Step by Step by Lisa Crosbie](https://www.oreilly.com/library/view/microsoft-copilot-studio/9780135491584/ch09.xhtml) | Subscription | About 8–12 hours reading/practice | Detailed Copilot Studio implementation reference, published December 2025; broader AB-100 architecture topics need other sources |
 | [O'Reilly — Building Enterprise AI Agents](https://www.oreilly.com/videos/building-enterprise-ai/9781808080630/) | Subscription | 3 hours 24 minutes plus lab time | Supporting enterprise agent patterns; not an AB-100 objective checklist |
 | [Whizlabs — AB-100 training, labs, and practice tests](https://www.whizlabs.com/microsoft-ab-100-agentic-ai-architect-certification/) | Paid course or subscription | About 25–30 hours for all 27 labs and 4 quizzes | Hands-on supplement with 22 hours 15 minutes of published lab time plus an estimated 3–6 hours for 165 questions and answer review; the current listing reports no video items |
-| [MeasureUp — AB-100 practice test](https://www.measureup.com/microsoft-ab-100-agentic-ai-business-solutions-architect-practice-test.html) | Paid test or subscription; free demo available | About 4–8 hours for simulation and review | Tier 6 assessment with 102 questions; its detailed objective map matches AB-100, but some introductory prose describes a different Azure AI role, so resolve conflicts with the November 16 blueprint |
-| [Udemy — AB-100 preparation by Phillip Burton](https://www.udemy.com/course/ab-100-agentic-ai-business-solutions-architect-exam-preparation/) | Purchase or subscription | 10 hours 50 minutes | Course shown as updated June 2026; compare its claimed baseline with the November 16 blueprint |
+| [MeasureUp — AB-100 practice test](https://www.measureup.com/microsoft-ab-100-agentic-ai-business-solutions-architect-practice-test.html) | Paid test or subscription; free demo available | About 4–8 hours for simulation and review | Tier 6 assessment with 102 questions; its detailed objective map matches AB-100, but some introductory prose describes a different Azure AI role, so resolve conflicts with the blueprint effective on your appointment date |
+| [Udemy — AB-100 preparation by Phillip Burton](https://www.udemy.com/course/ab-100-agentic-ai-business-solutions-architect-exam-preparation/) | Purchase or subscription | 10 hours 50 minutes | Course shown as updated June 2026; compare its claimed baseline with the blueprint effective on your appointment date |
 | [Udemy — AB-100 preparation by Kuljot Singh Bakshi](https://www.udemy.com/course/ab-100-agentic-ai-business-solutions-architect-exam-prep/) | Purchase or subscription | 14 hours 9 minutes | Alternative course shown as updated June 2026; inspect previews and objective coverage before choosing |
 | [Tim Warner — AB-100 review on YouTube](https://www.youtube.com/watch?v=MCIon6epv74) | Free | About 1 hour | Public orientation and study context from the O'Reilly course instructor; not a full replacement for official training |
 

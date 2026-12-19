@@ -82505,6 +82505,76 @@
         "SC-300"
       ],
       "notes": "Listed for this exact exam in Microsoft Learn’s official practice assessment directory. Sign-in is required; signed-in launch and assessment content were not checked."
-    }
+    },
+      {
+        "id": "microsoft-navigator-ab-100-practice-assessment",
+        "title": "AB-100 Practice Assessment on Microsoft AI Skills Navigator",
+        "url": "https://aiskillsnavigator.microsoft.com/credentials/cert-c8cd10e21263eb422163f34e3672bc61b015f187af7467ca6355b4c3f02cd88a",
+        "publisher": "Microsoft",
+        "authority_class": 6,
+        "source_type": "independent-assessment",
+        "access_model": "free-account",
+        "last_checked": "2026-12-19",
+        "supported_exams": [
+          "AB-100"
+        ],
+        "notes": "Microsoft Learn links to this exam-specific destination. Public landing page checked; sign-in is required and the assessment was not launched."
+      },
+      {
+        "id": "ab100-mslearn-january-change-log",
+        "title": "AB-100 January 2027 change log",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100#change-log",
+        "publisher": "Microsoft",
+        "authority_class": 1,
+        "source_type": "official-reference",
+        "access_model": "public",
+        "last_checked": "2026-12-19",
+        "supported_exams": [
+          "AB-100"
+        ],
+        "notes": "Microsoft’s January objective change table, cross-checked against the retained November baseline."
+      },
+      {
+        "id": "ab100-mslearn-ab400-route",
+        "title": "AB-400 exam and Power Platform Developer Associate route",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-400/",
+        "publisher": "Microsoft",
+        "authority_class": 1,
+        "source_type": "official-certification-page",
+        "access_model": "public",
+        "last_checked": "2026-12-19",
+        "supported_exams": [
+          "AB-100"
+        ],
+        "notes": "First-party certification route for the prerequisite award; not AB-100 exam scope."
+      },
+      {
+        "id": "ab100-mslearn-sales-agent",
+        "title": "Overview of Sales agent in Microsoft 365 Copilot",
+        "url": "https://learn.microsoft.com/en-us/microsoft-sales-copilot/sales-chat-overview",
+        "publisher": "Microsoft",
+        "authority_class": 2,
+        "source_type": "official-documentation",
+        "access_model": "public",
+        "last_checked": "2026-12-19",
+        "supported_exams": [
+          "AB-100"
+        ],
+        "notes": "First-party product documentation for the Sales agent host and supported business scenarios."
+      },
+      {
+        "id": "ab100-mslearn-service-agent",
+        "title": "Overview of Service Agent",
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/service-agent-overview",
+        "publisher": "Microsoft",
+        "authority_class": 2,
+        "source_type": "official-documentation",
+        "access_model": "public",
+        "last_checked": "2026-12-19",
+        "supported_exams": [
+          "AB-100"
+        ],
+        "notes": "First-party product documentation for Service Agent in the service workspace and Microsoft 365 Copilot."
+      }
 ]
 }
