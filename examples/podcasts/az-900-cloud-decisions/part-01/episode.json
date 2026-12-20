@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "package_path": "examples/study-packs/az-900-cloud-decisions",
-  "package_manifest_sha256": "da16bf4b881e89a16880266861f4d7f7e4a37a6c11143de3602b3acfd4c6bfb7",
+  "package_manifest_sha256": "33c30d23c434a1c60e468977807d4ac2c41bf1d74150d4ec697f9f90cd673c1a",
   "script_sha256": "59d65cfeb7e9ef7cbba5193ebb0ccdc70a1e25b3562e4f7886d04e66510d93e0",
   "transcript_sha256": "c5456c5d3d19bc778c914388603e586e0921d593784af99b59f6ded8db2a5655",
   "word_count": 715,

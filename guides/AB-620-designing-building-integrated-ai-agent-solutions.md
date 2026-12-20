@@ -97,7 +97,7 @@ Use the [current harness overview](https://learn.microsoft.com/en-us/microsoft-c
 
 > **Related item:** “Classic” here names the Copilot Studio authoring experience. It is separate from Microsoft Foundry’s classic-versus-current resource/API generations. A connected Foundry agent must also be checked for its own platform generation.
 
-Copilot Studio’s [Microsoft Copilot harness](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview) has feature-specific availability. Microsoft is rolling out memory for general availability and some regions can still show preview. The [preview upgrade](https://learn.microsoft.com/en-us/microsoft-copilot-studio/upgrade-to-microsoft-copilot-from-standard-harness) creates a copy of a standard-harness agent and reports what transferred or needs attention. An agent on the Microsoft Copilot harness cannot transfer back to the standard harness. A structured flow can control the sequence of operations while model responses and external-service outcomes can vary.
+Copilot Studio’s [Microsoft Copilot harness](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview) has feature-specific availability. Microsoft is rolling out [memory](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview) for general availability and some regions can still show preview. The [preview upgrade](https://learn.microsoft.com/en-us/microsoft-copilot-studio/upgrade-to-microsoft-copilot-from-standard-harness) uses credits and creates a copy with instructions, tools and suggested prompts. Use the migration report to identify custom topics that need redesign. Inventory knowledge sources, Power Fx expressions and child agents that the upgrade leaves behind. Test escalation on the copy in a sandbox. Keep this preview out of production. An agent on the Microsoft Copilot harness cannot transfer back to the standard harness. A structured flow can control the sequence of operations while model responses and external-service outcomes can vary.
 
 ### Build an architecture contract before a canvas
 
@@ -881,7 +881,7 @@ Read [Identify implementation options by harness](https://learn.microsoft.com/en
 
 | Resource | Access | Estimated time |
 |---|---|---:|
-| Three official Microsoft Learn paths | Public | 11 modules; allow 8–12 hours plus exercises (editorial budget) |
+| Five paths in the current Microsoft Learn syllabus | Public | 19 module entries, 13 hours 52 minutes in the December 20 Learn catalog, plus exercises |
 | AB-620T00-A instructor-led course | Provider/schedule dependent | Published: 3 instructor-led days; confirm provider delivery dates separately |
 | Ten labs in this guide | Platform usage may cost money | About 18–34 hours (editorial estimate) |
 | Udemy AB-620 course by Kuljot Singh Bakshi | Paid | 9 hours 27 minutes plus labs/review |
@@ -895,7 +895,7 @@ Read [Identify implementation options by harness](https://learn.microsoft.com/en
 - [Integrate agents with enterprise systems](https://learn.microsoft.com/en-us/training/paths/integrate-agents-enterprise-systems-copilot-studio/) — four modules; older recorded runtime 3 hours 18 minutes, not reverified in the current outline.
 - [AB-620T00-A](https://learn.microsoft.com/en-us/training/courses/ab-620t00) — three instructor-led days in the current public listing; actual class availability depends on the provider.
 
-The three live paths contain 3 + 4 + 4 = 11 modules. Their earlier recorded total was 8 hours 29 minutes; the October 28 public outlines do not expose a verified total runtime. The [multi-agent design module](https://learn.microsoft.com/en-us/training/modules/design-multi-agent-solutions-copilot-studio/3-design-agent-organization) used the earlier GitHub Copilot wording in the October 28 check. It now uses standard and Microsoft Copilot harness terminology. The other three modules in that path and all modules in the topics and integration paths retain classic-experience warnings. **VERIFY CURRENT:** match each lesson and implementation to the current harness and product documentation. The course listing does not establish a provider's actual delivery schedule.
+The three standalone paths above are a separate 11-module selection. The current five-path course also covers automation and evaluation. The estimates for the three selected paths come from different dates. The [multi-agent design module](https://learn.microsoft.com/en-us/training/modules/design-multi-agent-solutions-copilot-studio/3-design-agent-organization) used the earlier GitHub Copilot wording in the October 28 check. It now uses standard and Microsoft Copilot harness terminology. The other three modules in that path and all modules in the topics and integration paths retain classic-experience warnings. **VERIFY CURRENT:** match each lesson and implementation to the current harness and product documentation. The course listing does not establish a provider's actual delivery schedule.
 
 ### Additional instruction and assessment
 

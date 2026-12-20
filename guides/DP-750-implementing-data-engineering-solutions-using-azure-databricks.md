@@ -6,7 +6,7 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: source-validated
-last_verified: 2026-10-28
+last_verified: 2026-12-20
 upcoming_change_status: scheduled
 upcoming_change_checked: 2026-12-20
 ---
@@ -250,13 +250,13 @@ The [policy evaluation rules](https://learn.microsoft.com/en-us/azure/databricks
 
 **September additions, not blanket GA claims:** [Metastore policies](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/metastore-policies) are Beta; SQL management requires Runtime 19+ and metastore administration. [DENY policies](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/deny-policies) are separately Beta and currently deny only `MANAGE ACCESS CONTROL`. They can prevent an owner from changing access, but do not remove that owner’s other data privileges; metastore admins are exempt. This is not a general `DENY SELECT` facility.
 
-**Confirmed — VERIFY CURRENT (October 28, 2026).** The [October 15 ABAC requirements](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/requirements) now explicitly document **direct-view policies in Beta**, resolving the earlier exclusion conflict. A workspace administrator must enable ABAC on Views and use Runtime 19+. Metric views are unsupported. The current requirements warn that `CREATE OR REPLACE VIEW` drops governed tags and directly attached policies; use supported `ALTER VIEW` changes or reapply and verify protection. The announced future metadata-preservation change is not the current contract.
+**VERIFY CURRENT — December 20, 2026.** [ABAC on views](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/requirements) is generally available for supported views with Databricks Runtime 19 or later. Some workspaces, including those with a compliance security profile, still require an administrator to enable ABAC on Views. Metric views remain excluded. Separately inspect the preview for preserving grants, tags and comments on replacement. Without it, CREATE OR REPLACE VIEW clears governed tags and policies attached directly to the view. Inventory and recheck both before reopening access.
 
-**Proposed practice extension — not executed:** Tabletop a protected view replacement: inventory tags and direct/inherited policies, predict access, then identify post-change negative tests. Record Beta switch and runtime. Keep base-table/session-user behavior separate.
+**Proposed practice extension — not executed:** Tabletop a protected view replacement: inventory tags and direct/inherited policies, predict access, then identify post-change negative tests. Record the runtime, workspace enablement and replacement-preservation setting separately. Keep base-table/session-user behavior separate.
 
-**Answer checkpoint:** Is ABAC on ordinary views universally available? No; current support is Beta with explicit workspace/runtime requirements; metric views remain excluded.
+**Answer checkpoint:** Does general availability cover a metric view on Runtime 19? No. Check the object type first, then compute and workspace prerequisites.
 
-The current limit is 20 layered policies across a base-table/view hierarchy. This does not remove the separate same-table or same-column conflict rules described above.
+A single query can apply at most five layered policies across the base table and its views. The query fails if six would apply. Count policies across the entire query path before adding another view. This does not remove the separate same-table or same-column conflict rules described above.
 
 #### Worked example: identity changes a persisted result
 
@@ -465,11 +465,11 @@ Choose a notebook/job when bespoke side effects/control flow dominate. Choose a 
 
 Customer C has `(08:00, 1, bronze)`, `(08:00, 2, silver)`, then a late-arriving `(07:59, 9, starter)`. Ordering lexicographically by `(event_time, change_id)` gives current state **silver**, not starter or bronze. A Type 1 target retains one state; a Type 2 design needs separate effective intervals. Deduplicating a micro-batch alone does not prevent an older later batch from overwriting a newer target: compare source and target sequence, and retain delete/tombstone state for replay.
 
-> **Related item:** **Automatic versus legacy CDF.** [Automatic CDF](https://learn.microsoft.com/en-us/azure/databricks/delta/delta-change-data-feed) computes changes at read time on eligible Unity Catalog tables with Runtime 19+: Delta needs row tracking; managed Iceberg needs v3. Azure Databricks readers are required. It uses the familiar `table_changes`/`readChangeFeed` APIs, but has limitations for row filters/masks and non-additive schema changes. Legacy Delta CDF still needs explicit enablement; do not run both modes together. Neither feed is a permanent audit archive. Verify regional rollout and retained versions before migration; September GA and the planned end-of-October regional rollout are separately stated in the [upcoming changes](https://learn.microsoft.com/en-us/azure/databricks/release-notes/whats-coming).
+> **Related item:** **Automatic versus legacy CDF.** [Automatic CDF](https://learn.microsoft.com/en-us/azure/databricks/delta/delta-change-data-feed) computes changes at read time on eligible Unity Catalog tables with Runtime 19+: Delta needs row tracking; managed Iceberg needs v3. Azure Databricks readers are required. It uses the familiar `table_changes`/`readChangeFeed` APIs, but has limitations for row filters/masks and non-additive schema changes. Legacy Delta CDF still needs explicit enablement; do not run both modes together. Neither feed is a permanent audit archive. Verify regional support and retained versions in the target workspace. The current documentation supports both managed and external Delta tables with row tracking. The Iceberg option requires a managed v3 table.
 
 ### Worked example — a schema boundary can invalidate a replay range
 
-**Confirmed — VERIFY CURRENT (October 28, 2026).** A synthetic source renames a column at version 45. A CDF read spanning 40–50 crosses a non-additive schema change and can fail; the current [CDF guidance](https://learn.microsoft.com/en-us/azure/databricks/delta/delta-change-data-feed) says to split ranges before and after that change. Preserve each range's schema and reconcile downstream mapping. Automatic CDF also excludes tables with row filters or column masks. Do not remove governance controls merely to make ingestion work.
+**Confirmed — VERIFY CURRENT (December 20, 2026).** A synthetic source renames a column at version 45. A CDF read spanning 40–50 crosses a non-additive schema change and can fail; the current [CDF guidance](https://learn.microsoft.com/en-us/azure/databricks/delta/delta-change-data-feed) says to split ranges before and after that change. Preserve each range's schema and reconcile downstream mapping. Automatic CDF queries fail when row filters or column masks apply to the caller. The documented exception is a principal already exempt from every such policy through ABAC EXCEPT. Check the effective production identity and retain the intended governance controls.
 
 **Proposed practice extension — not executed:** Record runtime, Unity Catalog table type, row tracking, policy and available history. Test the supported alternative in an isolated lab and retain an explicit pre/post-schema boundary.
 
@@ -633,7 +633,7 @@ databricks bundle deploy -t prod
 
 Use target-specific workspace/root paths, catalogs, identities, compute policies and schedules without copying source definitions. Give CI a service principal/OAuth identity with only deploy/run permissions. Validate/deploy through the [bundle CLI](https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/bundle-commands); use REST APIs for supported resource lifecycle/invocation when another automation system owns deployment.
 
-Review the [direct deployment engine](https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/direct) before updating a bundle. Current CLI behavior includes direct defaults for new bundles and version-dependent migration of existing Terraform state. Migrate in a test target, inspect `bundle plan` and retain required settings explicitly: removing a configured field under the direct engine restores the resource default, whereas the old Terraform engine could leave the deployed value. A clean syntax validation is not approval of a deployment diff. Treat the announced September Terraform-engine disablement as a version/rollout check, not proof every installed CLI has changed.
+Review the [direct deployment engine](https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/direct) before updating a bundle. New bundles default to direct deployment from CLI 1.3.0. From CLI 1.14, deployment automatically migrates bundles that still use the Terraform engine. Migrate in a test target, inspect `bundle plan` and retain required settings explicitly: removing a configured field under the direct engine restores the resource default, whereas the old Terraform engine could leave the deployed value. A clean syntax validation is not approval of a deployment diff. Record the runner’s actual CLI version before interpreting a deployment plan.
 
 Deployment success does not prove run success. Record resource version/commit, effective configuration, run-as identity, dry run/test run, data reconciliation and rollback. Avoid an interactive user owning production jobs.
 

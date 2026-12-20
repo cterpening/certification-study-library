@@ -7,8 +7,8 @@ generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: source-validated
 last_verified: 2026-10-28
-upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_status: scheduled
+upcoming_change_checked: 2026-12-20
 ---
 
 # DP-900 Microsoft Azure Data Fundamentals Study Guide
@@ -18,7 +18,7 @@ upcoming_change_checked: 2026-10-28
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles this complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-04.md#dp-900) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#dp-900-coverage-record). Source limits and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900) is authoritative.
 
 **Current baseline:** Skills measured as of July 21, 2026<br>
-**Upcoming blueprint change:** None announced on the official study guide as checked October 28, 2026. Current detailed objective text is unchanged.<br>
+**Upcoming English edition.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900) displays January 15, 2027. The audience profile drops Azure Data Engineer Associate as an example. All 30 detailed tasks match July 21. Continue using the current objective map and confirm your appointment language.<br>
 **Official source:** [DP-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900)
 
 ## How to use this guide
@@ -842,10 +842,10 @@ Read the [warehouse architecture](https://learn.microsoft.com/en-us/training/mod
 
 | Resource | Access | Estimated time | Best use and caveat |
 |---|---|---:|---|
-| [Microsoft Learn — DP-900 course](https://learn.microsoft.com/en-us/training/courses/dp-900t00) | Free self-study; instructor-led options vary | 1 instructor day; 13 languages | Course now named Introduction to Microsoft Azure Data; use the current study guide for the objective baseline |
-| [Microsoft — DP-900 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/practice/assessment?assessment-type=practice&assessmentId=24&practice-assessment-type=certification) | Free Microsoft account | About 1–2 hours for an attempt and review | Credential page links the official practice route; direct assessment returned no substantive text. No questions or launch session were reviewed |
+| [Microsoft Learn — DP-900 course](https://learn.microsoft.com/en-us/training/courses/dp-900t00) | Free self-study; instructor-led options vary | 1 instructor-led day. 4 paths, 9 module entries, 5h 51m in the December 20 Learn catalog before exercises. | Course now named Introduction to Microsoft Azure Data; use the current study guide for the objective baseline |
+| [Microsoft — DP-900 legacy Learn assessment](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/practice/assessment?assessment-type=practice&assessmentId=24&practice-assessment-type=certification) | Legacy questions are no longer updated. Use signed-in AI Skills Navigator via the credential page. | About 1–2 hours for an attempt and review | Use the current assessment for gap finding. No signed-in attempt was made. |
 | [Microsoft Partner Skilling Hub — LevelUp DP-900](https://www.skilling-hub.com/en-US/listing/o::levelup::2058340) | Partner login required | Earlier estimate: 10 hours, not reverified | Login shell only in this review; confirm partner eligibility and current duration |
-| [Microsoft Learn DP-900 learning paths](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/) | Free | About 8–12 hours | Official modules plus knowledge checks; add hands-on SQL and Power BI practice |
+| [Microsoft Learn DP-900 learning paths](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/) | Free | Allow 8–12 hours including exercises (editorial estimate) | Official modules plus knowledge checks; add hands-on SQL and Power BI practice |
 | [Pluralsight — Microsoft Azure Data Fundamentals (DP-900) and practice exam](https://www.pluralsight.com/paths/microsoft-azure-data-fundamentals-dp-900) | Subscription; practice access depends on plan/library | 3h40 video + three 30-minute labs = 5h10; extra assessment/review time | Rounded five-hour header already includes labs; component dates through April 2026. Public catalog lists practice; July blueprint alignment needs current Learn |
 | [O'Reilly — Azure Data Fundamentals (DP-900)](https://www.oreilly.com/videos/azure-data-fundamentals/0642572019011/) | Subscription | 3 hours 19 minutes | Reza Salehi video course published November 2025; use current Learn for July 2026 deltas |
 | [Udemy — DP-900 Azure Data Fundamentals](https://www.udemy.com/course/dp-900-azure-data-fundamentals-certification/) | Purchase or subscription | 7h45; 15 sections, 131 lectures | Public browser page now says August 2026; direct fetch blocked. Curriculum metadata does not establish complete current coverage |

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-10-28
+last_verified: 2026-12-20
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_checked: 2026-12-20
 ---
 
 # SC-300 Microsoft Identity and Access Administrator Study Guide
@@ -43,7 +43,7 @@ Read Sections 1–4, work the three integrated scenarios, complete or tabletop a
 
 > **About related items:** A `Related item:` callout adds prerequisite, operational, architectural, or adjacent context that makes the current topic easier to understand. It is useful supporting knowledge, not a claim that the item appears verbatim in the published exam objectives.
 
-The [September 28 deep review](../docs/research/2026-09-28-sc-300-deep-review.md) maps all **98 objectives in 16 groups**. That September record used the April baseline; this refresh accepts the current October 28 published wording while retaining its weight conflict. Operational changes below include the September 30 Connect deadline, October 1 legacy risk-policy retirement, November 3 `memberOf` deadline and January 6 Cloud Apps file-policy retirement. These are product lifecycle dates, not invented exam revisions.
+The [September 28 deep review](../docs/research/2026-09-28-sc-300-deep-review.md) maps all **98 objectives in 16 groups**. That September record used the April baseline; this refresh accepts the current October 28 published wording while retaining its weight conflict. Operational changes below include the September 30 Connect deadline, October 1 legacy risk-policy retirement, November 3 `memberOf` deadline and workload-specific retirement dates for Cloud Apps DLP file policies. These are product lifecycle dates, not invented exam revisions.
 
 ## Exam profile and complete objective map
 
@@ -217,7 +217,7 @@ Understand the methods and their roles:
 
 [Certificate-based authentication](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-certificate-based-authentication) can authenticate directly to Entra without AD FS, but requires your own PKI, trusted issuers, certificate-to-user binding and revocation design. Issuer/policy-OID rules determine single-factor versus multifactor status; a certificate alone does not prove the configured authentication strength was met. The current overview supports one HTTP CRL distribution point per trusted CA, not OCSP/LDAP URLs. Windows web sign-in and Office/browser support are distinct scenarios; test the exact client and recovery path.
 
-The [SMS/voice transition](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement) separates default/preferred passkeys, registration and actual enforcement. Microsoft-provided delivery is scheduled to end February 1, 2027 for most users, including internal guests; Global Administrators and external users move to July 1. Provider alternatives have their own private-preview prerequisites. [System-preferred MFA](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-system-preferred-multifactor-authentication) preference is not a guarantee that every sign-in uses a phishing-resistant method.
+The [SMS/voice transition](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement) separates default/preferred passkeys, registration and actual enforcement. Microsoft-provided delivery is scheduled to end February 1, 2027 for most users, including internal guests; Global Administrators and external users move to July 1. Customer-managed telephony is generally available with providers including Soprano and Telesign. Verify tenant and provider eligibility separately. After the applicable deadline, users whose only available MFA method is SMS or voice face a blocking passkey registration prompt at sign-in. Distinguish that requirement from earlier enrollment reminders. [System-preferred MFA](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-system-preferred-multifactor-authentication) preference is not a guarantee that every sign-in uses a phishing-resistant method.
 
 Tenant-wide MFA can be achieved through Conditional Access or, for simpler tenants, security defaults; per-user MFA is a legacy control. Keep emergency access protected with phishing-resistant credentials while excluding it from policies that could make it unusable. Registration campaigns can nudge users toward Authenticator or passkeys, and Microsoft-managed defaults can change. **VERIFY CURRENT:** the current [registration-campaign guidance](https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-registration-campaign) describes passkey-targeting rollouts that older courses will not show.
 
@@ -231,7 +231,7 @@ Password protection blocks weak/global/custom terms in cloud password changes an
 
 > **Related item:** Authentication strength is a Conditional Access abstraction describing acceptable method combinations. It lets policy express “phishing-resistant” instead of hard-coding one method, but enrollment and recovery still need their own design.
 
-> **Related item:** **VERIFY CURRENT (October 28, 2026).** The [telephony-provider FAQ](https://learn.microsoft.com/en-us/entra/identity/authentication/phone-providers-faq) schedules configuration from October 30, so today this is planning guidance. It does **not** preserve SMS as primary sign-in and currently excludes External ID/Azure AD B2C. Distinguish primary authentication, MFA delivery and SSPR requirements before choosing a migration route.
+> **Related item:** **VERIFY CURRENT (December 20, 2026).** The [telephony-provider FAQ](https://learn.microsoft.com/en-us/entra/identity/authentication/phone-providers-faq) confirms general availability for Microsoft Entra workforce tenants in global Azure. It does **not** preserve SMS as primary sign-in and currently excludes External ID/Azure AD B2C. Distinguish primary authentication, MFA delivery and SSPR requirements before choosing a migration route.
 
 **Proposed practice extension — not executed:** Lab 4 paper extension: classify populations by primary-sign-in/MFA/recovery dependency and tenant type, then choose phishing-resistant enrollment/recovery or a supported future provider plan. Do not provision provider/cloud resources.
 
@@ -368,9 +368,9 @@ Application-enforced restrictions pass device/session context to supported apps 
 
 OAuth app policies detect and govern applications based on permissions, publisher, usage, and other risk signals. Investigate owners, consent grant, permissions, activity, users, and business purpose before revoking, then monitor reauthorization. Cloud Discovery policies can alert on high-volume, new, risky, or unsanctioned apps; connected security products may enforce tags.
 
-**VERIFY CURRENT:** MDCA policy types and portals are changing. Microsoft currently states that file policies retire January 6, 2027 in favor of Purview DLP or auto-labeling. Use the [current cloud-app policy reference](https://learn.microsoft.com/en-us/defender-cloud-apps/control-cloud-apps-with-policies) and do not build new study notes around a retiring workflow.
+**VERIFY CURRENT.** The [file-policy migration guidance](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview) dates retirement of Defender for Cloud Apps DLP file policies by workload. DLP file policies for SharePoint and OneDrive retire January 6, 2027. Those for non-Microsoft workloads retire April 30, 2027. Inventory policies by workload before choosing a target control.
 
-The [file-policy migration tool](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview) currently supports SharePoint/OneDrive DLP policies in commercial Production environments. Auto-labeling and non-Microsoft-app migrations are not covered by the tool. Inspect full/partial/unsupported verdicts and payloads. New Purview policies start in **Test with notifications**, keep the originals, and require deployment plus enforcement validation; a Created in Purview result is not protection equivalence. A policy targeting both locations can become two policies. Check conditions, governance-action gaps and per-policy results before disabling the originals.
+The [file-policy migration tool](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview) currently supports SharePoint and OneDrive DLP and auto-labeling policies in commercial Production environments. Plan non-Microsoft workload migrations separately. Government and sovereign clouds are outside this tool’s scope. Inspect full/partial/unsupported verdicts and payloads. New Purview policies start in **Test with notifications**, keep the originals, and require deployment plus enforcement validation; a Created in Purview result is not protection equivalence. A policy targeting both locations can become two policies. Check conditions, governance-action gaps and per-policy results before disabling the originals.
 
 The [Cloud Apps release feed](https://learn.microsoft.com/en-us/defender-cloud-apps/release-notes) also distinguishes August default unified RBAC for **new customers** from existing deployments. Suppressing informational unsanctioned-app alerts does not turn off the corresponding block. Confirm effective roles and enforcement independently of alert volume.
 

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-10-28
+last_verified: 2026-12-20
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_checked: 2026-12-20
 ---
 
 # SC-100 Microsoft Cybersecurity Architect Study Guide
@@ -254,7 +254,7 @@ Treat keys and certificates as lifecycle objects: creation/import, algorithm/siz
 
 For [Key Vault API version 2026-02-01 and later](https://learn.microsoft.com/en-us/azure/key-vault/general/access-control-default), new vaults default to Azure RBAC unless configured otherwise. Updating an existing vault with that API does **not** automatically migrate its access model, and access policies remain supported. Audit create and update paths separately.
 
-The [control-plane API migration notice](https://learn.microsoft.com/en-us/azure/key-vault/general/migrate-api-version) retires versions before 2026-02-01 on **February 27, 2027**. This concerns vault-management calls, templates and management SDKs; it does not retire stable data-plane secret/key/certificate APIs or delete vaults. Updating management clients and migrating access control are distinct work items. Inspect the actual requested API version, including automation that differs from the portal.
+**VERIFY CURRENT — December 20, 2026.** The [migration notice](https://learn.microsoft.com/en-us/azure/key-vault/general/migrate-api-version) postpones retirement of stable Key Vault control-plane API versions until further notice. The previous February 27, 2027 deadline no longer applies to stable versions. The [preview retirement table](https://learn.microsoft.com/en-us/azure/key-vault/general/control-plane-api-retirement) assigns selected preview versions to February 28, April 27 or June 27, 2027. Inventory each management SDK and template by the exact version sent. For example, 2021-04-01-preview falls in February and 2024-04-01-preview in June. A vault’s access model and data-plane operations are separate checks.
 
 ### Apply the enterprise access model to privilege
 
@@ -315,7 +315,7 @@ Secure Score is a prioritization and measurement input. It can change as assets,
 
 ### Account for current posture and entitlement changes
 
-**VERIFY CURRENT — October 28 documentation gap:** Earlier reviewed Microsoft guidance announced October 27 opt-in for new Azure subscriptions. The current [release notes](https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes) no longer include that notice, and the former opt-in page redirects to the [CSPM overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-cloud-security-posture-management). This does not establish cancellation. Verify each subscription’s enabled plan and assessed coverage; keep the default-change claim **Unconfirmed — validation needed** pending current first-party clarification. Individual recommendations replace legacy grouped findings; the release notes still schedule the grouped vulnerability-assessment coverage recommendation’s retirement for December 14, 2026.
+**VERIFY CURRENT — December 20 documentation gap:** Earlier reviewed Microsoft guidance announced October 27 opt-in for new Azure subscriptions. The current [release notes](https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes) no longer include that notice, and the former opt-in page redirects to the [CSPM overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-cloud-security-posture-management). This does not establish cancellation. Verify each subscription’s enabled plan and assessed coverage; keep the default-change claim **Unconfirmed — validation needed** pending current first-party clarification. Microsoft confirms a broader change. Individual recommendations replace retired grouped findings, the API no longer exposes that deprecated data, and the portal and Azure Resource Graph can lag. Review remaining disable rules for migration to exemptions. The current notes omit the specific December 14 target for the grouped vulnerability coverage recommendation. Compare the API and portal with individual findings and verify reporting and exemptions before relying on either view.
 
 **Proposed practice extension — not executed:** Lab 6: add observed plan state and capability coverage; distinguish old announcement evidence from current UI/API observation. No paid plan is enabled by this research.
 
@@ -335,7 +335,7 @@ Current [CIEM guidance](https://learn.microsoft.com/en-us/azure/defender-for-clo
 
 ### Specify server, client, mobile, IoT, and OT controls
 
-**Practice check.** In an IoT architecture inventory, distinguish the legacy agent under IoT Hub from the later Defender for IoT micro agent. Microsoft's support page lists June 1, 2027 as the planned retirement of the micro agent. Review device dependencies and support dates for the specific component. [Microsoft Defender for IoT Feature Support and Retirement - Microsoft Defender for IoT | Microsoft Learn](https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/edge-security-module-deprecation)
+**Practice check.** In an IoT architecture inventory, distinguish the legacy agent under IoT Hub from the later Defender for IoT micro agent. Microsoft's support page lists August 15, 2027 as the planned retirement of the micro agent. Review device dependencies and support dates for the specific component. [Microsoft Defender for IoT Feature Support and Retirement - Microsoft Defender for IoT | Microsoft Learn](https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/edge-security-module-deprecation)
 
 For servers and clients, set platform-specific baselines for supported OS, secure boot/hardware trust, encryption, local firewall, endpoint detection/protection, application control, vulnerability/configuration management, patching, logging, identity, remote administration, and recovery. Manage drift and explicitly retire unsupported systems.
 
@@ -345,7 +345,7 @@ Mobile design distinguishes device enrollment/management, application protection
 
 IoT/embedded and OT/ICS environments require asset discovery, safety/availability-aware risk assessment, segmentation, protocol and vendor constraints, passive monitoring where active methods are unsafe, secure remote/vendor access, change windows, incident coordination, and compensating controls. Defender for IoT contributes visibility/detection; operational safety and engineering ownership remain essential.
 
-The [Defender for IoT retirement notice](https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/edge-security-module-deprecation) plans **micro-agent retirement on June 1, 2027**. This is the device-builder micro agent, not a blanket retirement of OT network sensors or every Defender for IoT capability. Inventory the actual deployed component, supported version and replacement evidence before writing an OT migration plan.
+The [Defender for IoT retirement notice](https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/edge-security-module-deprecation) plans **micro-agent retirement on August 15, 2027**. This is the device-builder micro agent, not a blanket retirement of OT network sensors or every Defender for IoT capability. Inventory the actual deployed component, supported version and replacement evidence before writing an OT migration plan.
 
 ### Design baselines by service model and workload
 
@@ -653,7 +653,7 @@ These are original study questions, not recalled exam content.
 36. **What completes an architecture decision?** Requirement, scope, choice, alternatives/tradeoffs, ownership, operating evidence, failure/recovery, and lifecycle—not a diagram alone.
 
 37. **Does “All users” Conditional Access protect agent user accounts?** No. Current guidance requires explicit agent-user targeting; identity and blueprint targeting also do not include agent users.
-38. **Does updating the Key Vault management API migrate an existing vault to RBAC?** No. New-vault defaults and existing-vault access-model changes are separate; the February 2027 retirement concerns older management APIs.
+38. **Does updating the Key Vault management API migrate an existing vault to RBAC?** No. Check API support and the access model separately. Selected preview versions have retirement dates, while stable retirement is postponed.
 39. **Does a retained backup remain immutable for its entire retention?** Not necessarily. Time-based immutability can expire earlier; identify the vault type, configured duration, lock state and recovery requirement.
 40. **Can a Sentinel incident-update trigger prove every intermediate state change?** No. Batched delivery can contain only the latest update; use an appropriate evidence source and account for latency.
 41. **Does an old opt-in announcement establish the current new-subscription default?** No. The current English sources omit the earlier notice; retain its dated evidence and verify plan enablement and assessed coverage rather than infer either implementation or cancellation.
@@ -767,7 +767,7 @@ Choose the [four-day Microsoft course](https://learn.microsoft.com/en-us/trainin
 | Official blueprint, exam page, credential/prerequisite review | Free | 45–75 minutes |
 | Four official Microsoft Learn paths | Free | 19 modules across four paths; earlier 20h58 duration is historical; allow 26–35 hours with notes and exercises |
 | SC-100T00-A instructor-led course | Provider/schedule dependent | 4 days |
-| Microsoft Learn free Practice Assessment | Free; launch from exam page | 45–75 minutes per attempt plus 1–3 hours reviewing sources |
+| [Practice Assessment on AI Skills Navigator](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/) | Sign in from the credential page. Legacy Learn assessments no longer receive updates. | 45–75 minutes estimated per attempt plus 1–3 hours reviewing sources |
 | MicrosoftLearning public lab repository | Free; many labs expect a prepared tenant | 8–16 hours selected labs; full use varies by lab access |
 | Microsoft Exam Readiness Zone SC-100 series | Free | 1–2 hours suggested review allocation; episode-one chapter list checked, total video runtime not verified |
 | John Savill SC-100 Study Cram | Free | Earlier 1h38/2022 metadata is historical; current retrieval returned a shell, not a verified video |

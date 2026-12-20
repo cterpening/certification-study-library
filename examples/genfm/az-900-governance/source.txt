@@ -8,7 +8,7 @@ Blueprint last checked in the catalog: 2026-10-28.
 This export performs no live source refresh or new factual review.
 
 Canonical library guide: guides/AZ-900-microsoft-azure-fundamentals.md
-Guide text SHA-256: c8aa3d118b3f601aab75e72b4cf6be014601f98a43d84fa7a822666423fee28a
+Guide text SHA-256: 2df95e7e732eee78ae38a65f1c30a7dc8dde686792282a26258daea82066ce41
 Accepted objective snapshot: data/objective-snapshots/az-900-official-objectives.txt
 Scope: Three selected governance distinctions: permissions and Policy, management locks and data protection, and tags and cost allocation. This companion does not cover the entire AZ-900 exam. Technical evidence for these distinctions was checked on November 10, 2026; human review and live Azure execution remain pending.
 

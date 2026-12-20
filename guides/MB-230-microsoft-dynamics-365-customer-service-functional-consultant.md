@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-10-28
 
 **Current baseline:** Skills measured as of March 11, 2026.<br>
 **Upcoming blueprint change:** None announced on the official study guide as checked October 28, 2026. Current detailed objective text is unchanged.<br>
-**Metadata discrepancy:** The credential page still shows October 3, 2025 and future-tense March 11, 2026 text. The study guide presents the March 11 objective set with no later announcement. The September review restored two paraphrased bullets and the complete source wording in the repository snapshot. The October 28 refresh retains all 50 detailed objective bytes unchanged.<br>
+**Edition check, December 20, 2026.** The credential page shows a November 3 update. The study guide still uses the March 11, 2026 outline and all 50 detailed tasks match the accepted snapshot.<br>
 **Lifecycle:** The [Dynamics 365 Customer Service Functional Consultant Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-customer-service-v3/) is active. The exam is 100 minutes, available in seven languages, lists no retirement date, and links a free Practice Assessment. Renewal is every 12 months; the direct practice endpoint returned no substantive text in this review.<br>
 **Official source:** [MB-230 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-230)
 
@@ -131,7 +131,7 @@ Measure correct resolution, representative correction/acceptance, escalation, la
 
 [Follow-up and closure rules](https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-case-closure) have their own conditions, automation level and wait settings. An unanswered representative email counts as the first follow-up. Do not assume the configured count means that many *additional* agent emails. Test replies, rule ordering and eligibility changes before closure.
 
-Current setup pages label **simulation and shadow mode as preview**, and both consume credits. Simulation uses a disabled line of business and at most 100 selected cases per run; shadow mode observes predicted actions without sending email or changing case records. It is not free and does not demonstrate successful execution of downstream writes. For study, use synthetic examples and the evaluation exercise below. Verify preview terms and the actual tenant before platform use.
+Current setup pages label **simulation and shadow mode as preview**, and both consume credits. Simulation uses a disabled line of business and at most 100 selected cases per run; shadow mode observes predicted actions without sending email or changing case records. It is not free and does not demonstrate successful execution of downstream writes. For study, use synthetic examples and the evaluation exercise below. Verify preview terms and the actual tenant before platform use. For a synthetic case, compare a draft awaiting a representative’s review and send action with a shadow prediction. Record the decision, actual sender, case history and credit use separately. A predicted send provides no evidence of delivery.
 
 The setup page requires review/send in the confirmation mode, while a runtime table uses less precise wording about sending. Treat the configured approval requirement as the intended control and verify the observed tenant behavior; do not copy that table as proof that every action is automatically approved.
 
@@ -525,11 +525,11 @@ The local arithmetic/calendar checks were executed during this review. The tenan
 - [ ] I can extend Dataverse/forms/views/apps/search/templates/notifications without treating UI changes as security.
 - [ ] I can distribute, personalize, correlate and govern Customer Voice feedback.
 - [ ] I completed scenarios and labs in a nonproduction environment and recorded failures/recovery evidence.
-- [ ] I rechecked the official study guide, lifecycle, Practice Assessment and stale credential-page banner before scheduling.
+- [ ] I checked the exam language, effective outline, lifecycle and signed-in practice route before scheduling.
 
 ## Source notes
 
-The March 11, 2026 official study guide is the objective authority. The credential surface retains older October 3, 2025/future-tense update text, so this guide does not use those banners as the baseline. Microsoft Learn and product documentation support product behavior; commercial resources are optional perspectives and were not treated as objective authority. All practice questions in this guide are original and conceptual; no exam dumps or recalled items were used.
+The March 11, 2026 study guide defines exam scope. Microsoft Learn and product documentation support product behavior; commercial resources are optional perspectives and were not treated as objective authority. All practice questions in this guide are original and conceptual; no exam dumps or recalled items were used.
 
 ## Key terms and phrases
 
@@ -612,13 +612,13 @@ Use [Define SLA items](https://learn.microsoft.com/en-us/training/modules/servic
 | [Help service reps be more productive](https://learn.microsoft.com/en-us/training/paths/agents-help-customer-service/) | Free | 7 modules; plan 10–16 hours with workspace practice; mixed newer and legacy contexts |
 | [Extend Customer Service](https://learn.microsoft.com/en-us/training/paths/extend-customer-service/) | Free | 3 modules; now Extend and analyze Customer Service; plan 4–7 hours with solution work |
 | [Create surveys with Customer Voice](https://learn.microsoft.com/en-us/training/paths/create-surveys/) | Free | 6 modules; select relevant material or plan 8–12 hours with automation |
-| [MB-230T01-A course](https://learn.microsoft.com/en-us/training/courses/mb-230t01) | Paid/provider-dependent | 4 instructor days; English |
-| [Free MB-230 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-230/practice/assessment?assessment-type=practice&assessmentId=72) | Free | 45–90 minutes plus review |
+| [MB-230T01-A course](https://learn.microsoft.com/en-us/training/courses/mb-230t01) | Paid/provider-dependent | 4 instructor days. 6 paths, 21 module entries, 17h 45m in the December 20 Learn catalog before tenant practice. |
+| [Free MB-230 legacy Learn assessment](https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-230/practice/assessment?assessment-type=practice&assessmentId=72) | Legacy questions are no longer updated. Use signed-in AI Skills Navigator via the credential page. | 45–90 minutes plus review |
 | [Dynamics 365 Customer Service documentation](https://learn.microsoft.com/en-us/dynamics365/customer-service/) | Free | 10–25 hours selected implementation/troubleshooting |
 | [Pluralsight: Customer Service Build and Expand](https://www.pluralsight.com/courses/microsoft-dynamics-365-customer-service-build-expand) | Subscription/trial | 47 minutes; Vovwe Enyoyi, May 6, 2026; extension supplement, not a complete exam path |
 | [Udemy: Dynamics 365 Customer Service Expert](https://www.udemy.com/course/dynamics-365-customer-service/) | Paid | Public indexed view: 3h38, 15 sections/23 lectures, June 2026; differs from the earlier August/4h16 listing. Direct access blocked; confirm current metadata and objective gaps |
 | [Microsoft Partner Skilling Hub](https://www.skilling-hub.com/en-US) | Partner login required | Use the four-day official-course pattern for planning; verify the signed-in event’s published start/end time |
 
-The seven current paths contain **29 module placements and 25 distinct modules**: the SLA and entitlement modules appear in both cases and SLA paths, case management appears in productivity too, and Customer Voice feedback appears in both extension and survey paths. Public pages no longer expose the earlier duration totals; do not use the old 29h02 sum as current or add overlapping modules twice. Practice-time ranges here are planning estimates, not provider runtimes. Allow roughly **60–100 hours** for a new practitioner to complete a primary route, build the labs and remediate the Practice Assessment. The earlier search did not verify an exact O’Reilly, MeasureUp or Whizlabs MB-230 product; that market-wide search was not repeated in this review. Listings centered on hundreds or thousands of “exam questions” were excluded. Reject recalled live content, “valid questions” and pass guarantees.
+The seven selected paths above differ from the six in MB-230T01. The course covers cases including SLAs, knowledge, routing, AI for service representatives, customer engagement channels and extensions. Use the separate SLA and survey paths as supplements. Avoid counting repeated lessons twice. Practice-time ranges here are planning estimates, not provider runtimes. Allow roughly **60–100 hours** for a new practitioner to complete a primary route, build the labs and remediate the Practice Assessment. The earlier search did not verify an exact O’Reilly, MeasureUp or Whizlabs MB-230 product; that market-wide search was not repeated in this review. Listings centered on hundreds or thousands of “exam questions” were excluded. Reject recalled live content, “valid questions” and pass guarantees.
 
 Current catalog inspection covers public path/course metadata and selected outlines, not complete lessons. Direct Udemy access was blocked; the browser copy was indexed about two months earlier and conflicts with the prior observation. The partner page returned a login shell, and the assessment endpoint returned no substantive content. Confirm access, current duration and coverage before paying or reserving study time.

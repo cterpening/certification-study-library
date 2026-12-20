@@ -1,0 +1,1421 @@
+{
+  "checked": "2026-12-20",
+  "scope": "Scoped AI source review. Active snapshots preserved. See report for decisions and limitations.",
+  "guides": {
+    "AB-250": {
+      "guide": "guides/AB-250-transforming-contact-center-experiences-ai-dynamics-365.md",
+      "guide_sha256_lf": "e5662d5478e021c7afc28fe70e2a933c924944fab62463a444f29f0b146d27e5",
+      "snapshot": "data/objective-snapshots/ab-250-official-objectives.txt",
+      "objective_sha256": "4f802babc85e04688c86e8d5c8b610a3a54283033943c80621f68a38e80df14a",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250",
+      "published_match": "data/objective-snapshots/ab-250-official-objectives.txt",
+      "published_sha256": "4f802babc85e04688c86e8d5c8b610a3a54283033943c80621f68a38e80df14a"
+    },
+    "AB-410": {
+      "guide": "guides/AB-410-building-intelligent-applications.md",
+      "guide_sha256_lf": "5af712374b5582c22978cf76d5a54bc02761716f8fd89c6d3decb59c9d468abc",
+      "snapshot": "data/objective-snapshots/ab-410-official-objectives.txt",
+      "objective_sha256": "10a00c39305014e09cf5cc332caa0256283d48b7aaef67f11d047b5a16d69303",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410",
+      "published_match": "data/objective-snapshots/ab-410-official-objectives.txt",
+      "published_sha256": "10a00c39305014e09cf5cc332caa0256283d48b7aaef67f11d047b5a16d69303"
+    },
+    "AB-730": {
+      "guide": "guides/AB-730-ai-business-professional.md",
+      "guide_sha256_lf": "67707e14f8fb9cc96fb37222de34ba5a14836e6ae70485e48c8861afd24865d3",
+      "snapshot": "data/objective-snapshots/ab-730-official-objectives.txt",
+      "objective_sha256": "2511f7222a02bef9fe9fd9ca6014393ce425720ecdc1a717cd7d27c907f13db4",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730",
+      "published_match": "data/objective-snapshots/ab-730-2027-01-11-future-official-objectives.txt",
+      "published_sha256": "ec543512befb383bec88bed091228ca067c9ce897c8594bf36714c271573fab1"
+    },
+    "DP-750": {
+      "guide": "guides/DP-750-implementing-data-engineering-solutions-using-azure-databricks.md",
+      "guide_sha256_lf": "c95db5e3f9ff53dad05b5c9856d252ae266fdfa9e1c82e5d3a7b1d43a79dfb97",
+      "snapshot": "data/objective-snapshots/dp-750-official-objectives.txt",
+      "objective_sha256": "d44f3f814718f33dd69dd72f48381609f4cde30d0b5c9fe1656380223fb2571e",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750",
+      "published_match": "data/objective-snapshots/dp-750-2027-01-14-future-official-objectives.txt",
+      "published_sha256": "f6abd770ae854e0b8b903c0c9bbf7383d149c2ffa5918060d18ce3cef31975d2"
+    },
+    "MD-102": {
+      "guide": "guides/MD-102-managing-securing-microsoft-365-endpoints-intune.md",
+      "guide_sha256_lf": "9719648b13b4530b4eeb7321bcb730a9b61a37661c7a07b84aed9004d5e32531",
+      "snapshot": "data/objective-snapshots/md-102-official-objectives.txt",
+      "objective_sha256": "26e8777b5fae7deaf934748583696fb4b08c54c06a361b6c31c96d3e5f05f8e3",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102",
+      "published_match": "data/objective-snapshots/md-102-official-objectives.txt",
+      "published_sha256": "26e8777b5fae7deaf934748583696fb4b08c54c06a361b6c31c96d3e5f05f8e3"
+    },
+    "SC-100": {
+      "guide": "guides/SC-100-microsoft-cybersecurity-architect.md",
+      "guide_sha256_lf": "13d3d1fd61d846cdbd4ee8f95526f00ee26c2d292896678a8d8fc21ec2ebfe8f",
+      "snapshot": "data/objective-snapshots/sc-100-official-objectives.txt",
+      "objective_sha256": "ff060882f7f464b9154a8d4b96c581f995ef217fbeb1b9138336690bc4a75ef9",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100",
+      "published_match": "data/objective-snapshots/sc-100-official-objectives.txt",
+      "published_sha256": "ff060882f7f464b9154a8d4b96c581f995ef217fbeb1b9138336690bc4a75ef9"
+    },
+    "SC-300": {
+      "guide": "guides/SC-300-microsoft-identity-access-administrator.md",
+      "guide_sha256_lf": "cd5898911f08375fbe21803e057dadd4202db31e4cb1424003a1fbe2209a34df",
+      "snapshot": "data/objective-snapshots/sc-300-official-objectives.txt",
+      "objective_sha256": "acdea1bdef69bcf46191872ee09a1b309e9e50b1cc8f1a7b739d416af6bb2263",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300",
+      "published_match": "data/objective-snapshots/sc-300-official-objectives.txt",
+      "published_sha256": "acdea1bdef69bcf46191872ee09a1b309e9e50b1cc8f1a7b739d416af6bb2263"
+    },
+    "SC-401": {
+      "guide": "guides/SC-401-administering-information-security-microsoft-365.md",
+      "guide_sha256_lf": "caf00bbb2aba92adef0d08a7b39ec8e10852869ea0dfa45409c35ea0fd2a6f83",
+      "snapshot": "data/objective-snapshots/sc-401-official-objectives.txt",
+      "objective_sha256": "3a429460a42a21f18a3156812052e4704a06f828f1beb4e9eaea1d75c74938c6",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401",
+      "published_match": "data/objective-snapshots/sc-401-official-objectives.txt",
+      "published_sha256": "3a429460a42a21f18a3156812052e4704a06f828f1beb4e9eaea1d75c74938c6"
+    },
+    "SC-500": {
+      "guide": "guides/SC-500-microsoft-cloud-ai-security-engineer.md",
+      "guide_sha256_lf": "0891ca561be75a8b2dea9c7ad74c8b0357f798802ddbcdbe7db106e23130392c",
+      "snapshot": "data/objective-snapshots/sc-500-official-objectives.txt",
+      "objective_sha256": "9f832db799678f547b3272c902e5529c77077e2cd4272326cf8ad94ef50cf7c6",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500",
+      "published_match": "data/objective-snapshots/sc-500-official-objectives.txt",
+      "published_sha256": "9f832db799678f547b3272c902e5529c77077e2cd4272326cf8ad94ef50cf7c6"
+    },
+    "SC-900": {
+      "guide": "guides/SC-900-microsoft-security-compliance-identity-fundamentals.md",
+      "guide_sha256_lf": "ff802c375ae727b3b6391203835d8323ee6c3f88b45269873f813aad60599120",
+      "snapshot": "data/objective-snapshots/sc-900-official-objectives.txt",
+      "objective_sha256": "63bf7e483cb07e30a23c192e3f41319ea3987492ab5a1066177dfb4a8eb16a81",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "published_match": "data/objective-snapshots/sc-900-official-objectives.txt",
+      "published_sha256": "63bf7e483cb07e30a23c192e3f41319ea3987492ab5a1066177dfb4a8eb16a81"
+    },
+    "AB-100": {
+      "guide": "guides/AB-100-agentic-ai-business-solutions-architect.md",
+      "guide_sha256_lf": "274d851fa38a6448643f7c31d0fb8b933aac03067035dcb9a9e693b8451a375b",
+      "snapshot": "data/objective-snapshots/ab-100-official-objectives.txt",
+      "objective_sha256": "cbe7ecb510ab59d0da6f89dbc8f22e7ded45b008d0750c13ee07388ca3717526",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100",
+      "published_match": "data/objective-snapshots/ab-100-2027-01-11-future-official-objectives.txt",
+      "published_sha256": "5ed08a56d7652b14b458ee57716c424aeed2b6e5bdb3861be1ec9b23e844288c"
+    },
+    "NCP-AIO": {
+      "guide": "guides/NCP-AIO-nvidia-ai-operations-professional.md",
+      "guide_sha256_lf": "43bbc189c0deefc71b37054ec6d6d811d4bd12ec03eedfb490f031653a597a80",
+      "snapshot": "data/objective-snapshots/ncp-aio-official-objectives.txt",
+      "objective_sha256": "b7bbd393488e7c7e65a9c640ceb0e85b7da8b65b7dfc01ad0c8f3eae7d3e3a5b",
+      "url": "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/"
+    }
+  },
+  "exam_research": {
+    "checked": "2026-12-20",
+    "scope": "Public Microsoft Learn. All 11 have scheduling links, no visible beta label or named retirement in credential register, and advertise AI Skills Navigator Practice Assessment. Only expert pair show associate credential requirements. No launch, booking, authenticated checks, or confirmation of actual localized delivery. No separate English effective date for SC-500. Where a January edition is published, prior editions are local guide references only.",
+    "sources": {
+      "AB-100": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:35 GMT",
+        "sources": [
+          "ab-100-credential-current"
+        ],
+        "source-candidates": []
+      },
+      "AB-100-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:35 GMT",
+        "sources": [
+          "ab-100-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "SC-900": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:35 GMT",
+        "sources": [
+          "sc900-certification-page"
+        ],
+        "source-candidates": []
+      },
+      "SC-900-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:35 GMT",
+        "sources": [
+          "sc-900-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "DP-750": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/implementing-data-engineering-solutions-using-azure-databricks/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/implementing-data-engineering-solutions-using-azure-databricks/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:36 GMT",
+        "sources": [
+          "dp-750-certification-page"
+        ],
+        "source-candidates": []
+      },
+      "DP-750-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:36 GMT",
+        "sources": [
+          "dp-750-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "SC-100": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:36 GMT",
+        "sources": [
+          "sc-100-credential"
+        ],
+        "source-candidates": []
+      },
+      "SC-100-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:36 GMT",
+        "sources": [
+          "sc-100-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "SC-300": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:36 GMT",
+        "sources": [
+          "sc-300-credential"
+        ],
+        "source-candidates": []
+      },
+      "SC-300-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:36 GMT",
+        "sources": [
+          "sc-300-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "SC-500": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:37 GMT",
+        "sources": [
+          "sc-500-credential"
+        ],
+        "source-candidates": []
+      },
+      "SC-500-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:37 GMT",
+        "sources": [
+          "sc-500-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "SC-401": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:37 GMT",
+        "sources": [
+          "sc-401-credential"
+        ],
+        "source-candidates": []
+      },
+      "SC-401-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:37 GMT",
+        "sources": [
+          "sc-401-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MD-102": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/modern-desktop/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/modern-desktop/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:37 GMT",
+        "sources": [
+          "md-102-credential"
+        ],
+        "source-candidates": []
+      },
+      "MD-102-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:37 GMT",
+        "sources": [
+          "md-102-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AB-410": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/intelligent-applications-builder-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/intelligent-applications-builder-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:38 GMT",
+        "sources": [
+          "ab-410-credential"
+        ],
+        "source-candidates": []
+      },
+      "AB-410-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:38 GMT",
+        "sources": [
+          "ab-410-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AB-730": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:38 GMT",
+        "sources": [
+          "ab-730-credential"
+        ],
+        "source-candidates": []
+      },
+      "AB-730-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:38 GMT",
+        "sources": [
+          "ab-730-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AB-250": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-contact-center-ai-engineer-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-contact-center-ai-engineer-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:39 GMT",
+        "sources": [
+          "ab-250-credential"
+        ],
+        "source-candidates": []
+      },
+      "AB-250-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:39 GMT",
+        "sources": [
+          "ab-250-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AB-100-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-100/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-100/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:39 GMT",
+        "sources": [
+          "ab100-exam-page"
+        ],
+        "source-candidates": []
+      },
+      "AB-400-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-400/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-developer-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:39 GMT",
+        "sources": [
+          "pl-400-credential",
+          "ab100-mslearn-ab400-route"
+        ],
+        "source-candidates": []
+      },
+      "SC-100-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-100/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-100/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:39 GMT",
+        "sources": [
+          "sc-100-exam-page"
+        ],
+        "source-candidates": []
+      },
+      "retire": {
+        "url": "https://learn.microsoft.com/en-us/credentials/support/credential-retirement",
+        "final": "https://learn.microsoft.com/en-us/credentials/support/credential-retirement",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:40 GMT",
+        "sources": [
+          "ab-410-credential-retirement"
+        ],
+        "source-candidates": []
+      },
+      "partner": {
+        "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-july",
+        "final": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-july",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:19:40 GMT",
+        "sources": [
+          "ab-250-partner-transition"
+        ],
+        "source-candidates": []
+      }
+    },
+    "exams": {
+      "AB-100": {
+        "sources": [
+          "AB-100",
+          "AB-100-study",
+          "retire",
+          "AB-100-exam",
+          "AB-400-exam"
+        ],
+        "exam": "Study guide for Exam AB-100: Agentic AI Business Solutions Architect",
+        "credential": "Microsoft Certified: Agentic AI Business Solutions Architect Expert",
+        "published_outline": "Skills measured as of January 11, 2027",
+        "retained_edition_from_local_guide": "2026-11-16",
+        "minutes": null,
+        "languages": 13,
+        "recommendation": "Retain Jan 11 staging and prerequisite warning. Credential lists 13 associates, exam page adds MB-280 and PL-200 whose credentials retired July 31 and Aug 31 respectively. Both pages contain unrelated information protection summary and PL-400 label. AB-400 redirects to Power Platform Developer Associate with exam.AB-400 schedule link. Warn MB-330 credential retires Feb 1 2027. Transcript retention until expiry does not confirm later acceptance. Ask Microsoft Credentials support for individual treatment.",
+        "confidence": "High for visible statements. Conflicting acceptance or weights unresolved where noted."
+      },
+      "AB-250": {
+        "sources": [
+          "AB-250",
+          "AB-250-study",
+          "retire",
+          "partner"
+        ],
+        "exam": "Study guide for Exam AB-250: Transforming Contact Center Experiences with AI in Dynamics 365",
+        "credential": "Microsoft Certified: Dynamics 365 Contact Center AI Engineer Associate",
+        "published_outline": "Skills measured as of December 18, 2026",
+        "retained_edition_from_local_guide": null,
+        "minutes": "120",
+        "languages": 7,
+        "recommendation": "Use Dec 18 skills now despite lingering future tense. Partner skilling adds AB-250 after MB-240 without direct equivalence.",
+        "confidence": "High for visible statements. Conflicting acceptance or weights unresolved where noted."
+      },
+      "AB-410": {
+        "sources": [
+          "AB-410",
+          "AB-410-study",
+          "retire",
+          "partner"
+        ],
+        "exam": "Study guide for Exam AB-410: Building Intelligent Applications",
+        "credential": "Microsoft Certified: Intelligent Applications Builder Associate",
+        "published_outline": "Skills measured as of December 18, 2026",
+        "retained_edition_from_local_guide": null,
+        "minutes": "120",
+        "languages": 13,
+        "recommendation": "Use Dec 18 skills despite lingering future tense. Partner skilling explicitly replaces PL-200 with AB-410. Distinguish credential, program and course. Prerequisites are practical Copilot, agents, AI Hub, process mapping, Dataverse, Power Fx, governance and lifecycle familiarity.",
+        "confidence": "High for visible statements. Conflicting acceptance or weights unresolved where noted."
+      },
+      "AB-730": {
+        "sources": [
+          "AB-730",
+          "AB-730-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AB-730: AI Business Professional",
+        "credential": "Microsoft Certified: AI Business Professional",
+        "published_outline": "Skills measured as of January 11, 2027",
+        "retained_edition_from_local_guide": "2026-10-20",
+        "minutes": "45",
+        "languages": 13,
+        "recommendation": "Retain Jan 11 staging. Keep Oct 20 for earlier appointments.",
+        "confidence": "High for visible statements. Conflicting acceptance or weights unresolved where noted."
+      },
+      "DP-750": {
+        "sources": [
+          "DP-750",
+          "DP-750-study",
+          "retire"
+        ],
+        "exam": "Study Guide for Exam DP-750: Implementing Data Engineering Solutions Using Azure Databricks",
+        "credential": "Microsoft Certified: Azure Databricks Data Engineer Associate",
+        "published_outline": "Skills measured as of January 14, 2027",
+        "retained_edition_from_local_guide": "2026-10-19",
+        "minutes": "120",
+        "languages": 10,
+        "recommendation": "Retain Jan 14 staging. Keep Oct 19 for earlier appointments.",
+        "confidence": "High for visible statements. Conflicting acceptance or weights unresolved where noted."
+      },
+      "MD-102": {
+        "sources": [
+          "MD-102",
+          "MD-102-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam MD-102: Managing and Securing Microsoft 365 Endpoints by using Intune",
+        "credential": "Microsoft 365 Certified: Endpoint Administrator Associate",
+        "published_outline": "Skills measured as of October 27, 2026",
+        "retained_edition_from_local_guide": null,
+        "minutes": "100",
+        "languages": 7,
+        "recommendation": "Retain endpoint exam vs administrator credential distinction. Direct learners to Navigator from credential page. Microsoft says legacy Learn assessments no longer updated.",
+        "confidence": "High for visible statements. Conflicting acceptance or weights unresolved where noted."
+      },
+      "SC-100": {
+        "sources": [
+          "SC-100",
+          "SC-100-study",
+          "retire",
+          "SC-100-exam"
+        ],
+        "exam": "Study guide for Exam SC-100: Microsoft Cybersecurity Architect",
+        "credential": "Microsoft Certified: Cybersecurity Architect Expert",
+        "published_outline": "Skills measured as of October 21, 2026",
+        "retained_edition_from_local_guide": null,
+        "minutes": null,
+        "languages": 10,
+        "recommendation": "Credential requires one of Identity and Access Administrator, Security Operations Analyst or Cloud and AI Security Engineer associate plus SC-100. Preserve qualification wording. Direct learners to Navigator from credential page. Microsoft says legacy Learn assessments no longer updated.",
+        "confidence": "High for visible statements. Conflicting acceptance or weights unresolved where noted."
+      },
+      "SC-300": {
+        "sources": [
+          "SC-300",
+          "SC-300-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam SC-300: Microsoft Identity and Access Administrator",
+        "credential": "Microsoft Certified: Identity and Access Administrator Associate",
+        "published_outline": "Skills measured as of October 28, 2026",
+        "retained_edition_from_local_guide": null,
+        "minutes": "100",
+        "languages": 10,
+        "recommendation": "Keep explicit unresolved authentication weight split: summary 25–30%, heading 20–25%. Direct learners to Navigator from credential page. Microsoft says legacy Learn assessments no longer updated.",
+        "confidence": "High for visible statements. Conflicting acceptance or weights unresolved where noted."
+      },
+      "SC-401": {
+        "sources": [
+          "SC-401",
+          "SC-401-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam SC-401: Administering Information Security in Microsoft 365",
+        "credential": "Microsoft Certified: Information Security Administrator Associate",
+        "published_outline": "Skills measured as of October 28, 2026",
+        "retained_edition_from_local_guide": null,
+        "minutes": "100",
+        "languages": 7,
+        "recommendation": "Preserve Oct 28 skills date separately from Nov 16 article update. Direct learners to Navigator from credential page. Microsoft says legacy Learn assessments no longer updated.",
+        "confidence": "High for visible statements. Conflicting acceptance or weights unresolved where noted."
+      },
+      "SC-500": {
+        "sources": [
+          "SC-500",
+          "SC-500-study",
+          "retire",
+          "partner"
+        ],
+        "exam": "Study guide for Exam SC-500: Implementing End-to-End Security Controls for Cloud and AI Workloads",
+        "credential": "Microsoft Certified: Cloud and AI Security Engineer Associate",
+        "published_outline": "Skills measured",
+        "retained_edition_from_local_guide": null,
+        "minutes": "120",
+        "languages": 10,
+        "recommendation": "Use exact exam title separately from credential. No skills effective date. Retain AZ-500 transition Aug 31. Replace three obsolete assessment claims including intermediate paragraph and time table with signed-in Navigator route.",
+        "confidence": "High for visible statements. Conflicting acceptance or weights unresolved where noted."
+      },
+      "SC-900": {
+        "sources": [
+          "SC-900",
+          "SC-900-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam SC-900: Microsoft Security, Compliance, and Identity Fundamentals",
+        "credential": "Microsoft Certified: Security, Compliance, and Identity Fundamentals",
+        "published_outline": "Skills measured as of October 21, 2026",
+        "retained_edition_from_local_guide": null,
+        "minutes": "45",
+        "languages": 13,
+        "recommendation": "Retain 45 minutes. Certiport for students or educators also offered. Direct learners to Navigator from credential page. Microsoft says legacy Learn assessments no longer updated.",
+        "confidence": "High for visible statements. Conflicting acceptance or weights unresolved where noted."
+      }
+    }
+  },
+  "course_research": {
+    "AB-250": {
+      "url": "https://learn.microsoft.com/en-us/training/courses/ab-250t00",
+      "final_url": "https://learn.microsoft.com/en-us/training/courses/ab-250t00",
+      "source_ids": [
+        "ab-250-course"
+      ],
+      "status": 200,
+      "title": "Course AB-250T00-A: Transform contact center experiences with AI in Dynamics 365 - Training | Microsoft Learn",
+      "duration": "3 days",
+      "checked": "2026-12-20",
+      "access": "Public overview and syllabus entry point. Instructor pricing and schedules depend on provider.",
+      "confidence": "High for published course duration and overview only.",
+      "limits": "Public course listing reviewed. No verification of dynamic path totals, self-study runtime, provider delivery, lab access, lessons or assessment content.",
+      "scope": "Contact center deployment, channels and AI",
+      "recommendation": "Diagram where customer data enters an embedded versus standalone deployment and identify the permissions a representative needs.",
+      "gaps": "No third-party connector compatibility guarantee.",
+      "comparison": "Instructor duration matches Places to learn. Retain existing listing."
+    },
+    "AB-410": {
+      "url": "https://learn.microsoft.com/en-us/training/courses/ab-410t00",
+      "final_url": "https://learn.microsoft.com/en-us/training/courses/ab-410t00",
+      "source_ids": [
+        "ab-410-course"
+      ],
+      "status": 200,
+      "title": "Course AB-410T00-A: Build intelligent applications - Training | Microsoft Learn",
+      "duration": "3 days",
+      "checked": "2026-12-20",
+      "access": "Public overview and syllabus entry point. Instructor pricing and schedules depend on provider.",
+      "confidence": "High for published course duration and overview only.",
+      "limits": "Public course listing reviewed. No verification of dynamic path totals, self-study runtime, provider delivery, lab access, lessons or assessment content.",
+      "scope": "Power Platform apps, automation and agents",
+      "recommendation": "Map an intake request to a portal, app, flow and agent. Explain which steps require deterministic validation.",
+      "gaps": "Course length excludes independent build time.",
+      "comparison": "Instructor duration matches Places to learn. Retain existing listing."
+    },
+    "AB-730": {
+      "url": "https://learn.microsoft.com/en-us/training/courses/ab-730t00",
+      "final_url": "https://learn.microsoft.com/en-us/training/courses/ab-730t00",
+      "source_ids": [
+        "ab-730-course"
+      ],
+      "status": 200,
+      "title": "Course AB-730T00-A: Transform business workflows with generative AI - Training | Microsoft Learn",
+      "duration": "1 day",
+      "checked": "2026-12-20",
+      "access": "Public overview and syllabus entry point. Instructor pricing and schedules depend on provider.",
+      "confidence": "High for published course duration and overview only.",
+      "limits": "Public course listing reviewed. No verification of dynamic path totals, self-study runtime, provider delivery, lab access, lessons or assessment content.",
+      "scope": "Prompting, collaboration and delegated work",
+      "recommendation": "Turn meeting notes into an action plan and identify where a person must approve a proposed external action.",
+      "gaps": "Cowork usage rights require separate checks.",
+      "comparison": "Instructor duration matches Places to learn. Retain existing listing."
+    },
+    "DP-750": {
+      "url": "https://learn.microsoft.com/en-us/training/courses/dp-750t00",
+      "final_url": "https://learn.microsoft.com/en-us/training/courses/dp-750t00",
+      "source_ids": [
+        "dp-750-official-course"
+      ],
+      "status": 200,
+      "title": "Course DP-750T00-A: Implement data engineering solutions using Azure Databricks - Training | Microsoft Learn",
+      "duration": "4 days",
+      "checked": "2026-12-20",
+      "access": "Public overview and syllabus entry point. Instructor pricing and schedules depend on provider.",
+      "confidence": "High for published course duration and overview only.",
+      "limits": "Public course listing reviewed. No verification of dynamic path totals, self-study runtime, provider delivery, lab access, lessons or assessment content.",
+      "scope": "Governance, ingestion and production deployment",
+      "recommendation": "Trace one file from ingestion through Unity Catalog permissions to deployment. Specify a recovery step for duplicate input.",
+      "gaps": "Workspace provisioning and compute costs unspecified.",
+      "comparison": "Instructor duration matches Places to learn. Retain existing listing."
+    },
+    "MD-102": {
+      "url": "https://learn.microsoft.com/en-us/training/courses/md-102t00",
+      "final_url": "https://learn.microsoft.com/en-us/training/courses/md-102t00",
+      "source_ids": [
+        "md-102-course"
+      ],
+      "status": 200,
+      "title": "Course MD-102T00-A: Manage and secure Microsoft 365 endpoints by using Intune - Training | Microsoft Learn",
+      "duration": "5 days",
+      "checked": "2026-12-20",
+      "access": "Public overview and syllabus entry point. Instructor pricing and schedules depend on provider.",
+      "confidence": "High for published course duration and overview only.",
+      "limits": "Public course listing reviewed. No verification of dynamic path totals, self-study runtime, provider delivery, lab access, lessons or assessment content.",
+      "scope": "Intune deployment, protection, automation and cloud desktops",
+      "recommendation": "Compare an enrollment failure with an application assignment failure and list the evidence needed for each.",
+      "gaps": "No guarantee of a prepared tenant or premium licenses.",
+      "comparison": "Instructor duration matches Places to learn. Retain existing listing."
+    },
+    "SC-100": {
+      "url": "https://learn.microsoft.com/en-us/training/courses/sc-100t00",
+      "final_url": "https://learn.microsoft.com/en-us/training/courses/sc-100t00",
+      "source_ids": [
+        "sc-100-course"
+      ],
+      "status": 200,
+      "title": "Course SC-100T00-A: Microsoft Cybersecurity Architect - Training | Microsoft Learn",
+      "duration": "4 days",
+      "checked": "2026-12-20",
+      "access": "Public overview and syllabus entry point. Instructor pricing and schedules depend on provider.",
+      "confidence": "High for published course duration and overview only.",
+      "limits": "Public course listing reviewed. No verification of dynamic path totals, self-study runtime, provider delivery, lab access, lessons or assessment content.",
+      "scope": "Zero Trust, governance and security operations architecture",
+      "recommendation": "Write a design decision linking one business risk to preventive and detective controls and a residual risk.",
+      "gaps": "AZ-500 appears as an attendance suggestion only. Check credential prerequisites elsewhere.",
+      "comparison": "Instructor duration matches Places to learn. Retain existing listing."
+    },
+    "SC-300": {
+      "url": "https://learn.microsoft.com/en-us/training/courses/sc-300t00",
+      "final_url": "https://learn.microsoft.com/en-us/training/courses/sc-300t00",
+      "source_ids": [
+        "sc-300-instructor-course"
+      ],
+      "status": 200,
+      "title": "Course SC-300T00-A: Microsoft Identity and Access Administrator - Training | Microsoft Learn",
+      "duration": "4 days",
+      "checked": "2026-12-20",
+      "access": "Public overview and syllabus entry point. Instructor pricing and schedules depend on provider.",
+      "confidence": "High for published course duration and overview only.",
+      "limits": "Public course listing reviewed. No verification of dynamic path totals, self-study runtime, provider delivery, lab access, lessons or assessment content.",
+      "scope": "Entra authentication, authorization and governance",
+      "recommendation": "Follow one enterprise app user through authentication, authorization and eventual access removal. Name the audit evidence for each.",
+      "gaps": "Overview does not settle feature targeting or licensing.",
+      "comparison": "Instructor duration matches Places to learn. Retain existing listing."
+    },
+    "SC-401": {
+      "url": "https://learn.microsoft.com/en-us/training/courses/sc-401t00",
+      "final_url": "https://learn.microsoft.com/en-us/training/courses/sc-401t00",
+      "source_ids": [
+        "sc-401-course"
+      ],
+      "status": 200,
+      "title": "Course SC-401T00-A: Protect sensitive information with Microsoft Purview in the AI era - Training | Microsoft Learn",
+      "duration": "4 days",
+      "checked": "2026-12-20",
+      "access": "Public overview and syllabus entry point. Instructor pricing and schedules depend on provider.",
+      "confidence": "High for published course duration and overview only.",
+      "limits": "Public course listing reviewed. No verification of dynamic path totals, self-study runtime, provider delivery, lab access, lessons or assessment content.",
+      "scope": "Purview protection, DLP, retention and insider risk",
+      "recommendation": "Trace a sensitive document through labeling, a blocked share and investigation. Explain how retention changes disposal.",
+      "gaps": "No verification of AI service coverage or licensing.",
+      "comparison": "Instructor duration matches Places to learn. Retain existing listing."
+    },
+    "SC-500": {
+      "url": "https://learn.microsoft.com/en-us/training/courses/sc-500t00",
+      "final_url": "https://learn.microsoft.com/en-us/training/courses/sc-500t00",
+      "source_ids": [
+        "sc-500-instructor-course"
+      ],
+      "status": 200,
+      "title": "Course SC-500T00-A: Implement end‑to‑end security controls for cloud and AI workloads - Training | Microsoft Learn",
+      "duration": "4 days",
+      "checked": "2026-12-20",
+      "access": "Public overview and syllabus entry point. Instructor pricing and schedules depend on provider.",
+      "confidence": "High for published course duration and overview only.",
+      "limits": "Public course listing reviewed. No verification of dynamic path totals, self-study runtime, provider delivery, lab access, lessons or assessment content.",
+      "scope": "Cloud and AI controls, posture and detection",
+      "recommendation": "For one agent accessing cloud storage, pair a preventive access control with evidence that would reveal misuse.",
+      "gaps": "Listing describes labs without verifying environments or delivery dates.",
+      "comparison": "Instructor duration matches Places to learn. Retain existing listing."
+    },
+    "SC-900": {
+      "url": "https://learn.microsoft.com/en-us/training/courses/sc-900t00",
+      "final_url": "https://learn.microsoft.com/en-us/training/courses/sc-900t00",
+      "source_ids": [
+        "microsoft-sc-900-course"
+      ],
+      "status": 200,
+      "title": "Course SC-900T00-A: Introduction to Microsoft Security, Compliance, and Identity - Training | Microsoft Learn",
+      "duration": "1 day",
+      "checked": "2026-12-20",
+      "access": "Public overview and syllabus entry point. Instructor pricing and schedules depend on provider.",
+      "confidence": "High for published course duration and overview only.",
+      "limits": "Public course listing reviewed. No verification of dynamic path totals, self-study runtime, provider delivery, lab access, lessons or assessment content.",
+      "scope": "Cloud security, compliance and identity fundamentals",
+      "recommendation": "For a shared document, distinguish who can open it, how suspicious activity is detected and how long it is retained.",
+      "gaps": "Assumes basic Azure, Microsoft 365 and cloud concepts.",
+      "comparison": "Instructor duration matches Places to learn. Retain existing listing."
+    },
+    "AB-100": {
+      "url": "https://learn.microsoft.com/en-us/training/courses/ab-100t00",
+      "final_url": "https://learn.microsoft.com/en-us/training/courses/ab-100t00",
+      "source_ids": [
+        "microsoft-ab-100-course"
+      ],
+      "status": 200,
+      "title": "Course AB-100T00-A: Architecting agentic AI business solutions - Training | Microsoft Learn",
+      "duration": "3 days",
+      "checked": "2026-12-20",
+      "access": "Public overview and syllabus entry point. Instructor pricing and schedules depend on provider.",
+      "confidence": "High for published course duration and overview only.",
+      "limits": "Public course listing reviewed. No verification of dynamic path totals, self-study runtime, provider delivery, lab access, lessons or assessment content.",
+      "scope": "Enterprise agent architecture and governance",
+      "recommendation": "Compare two architectures for an agent-assisted workflow and justify the data boundary and human escalation rule.",
+      "gaps": "Microsoft explicitly frames this as architectural preparation outside test-taking instruction.",
+      "comparison": "Instructor duration matches Places to learn. Retain existing listing."
+    }
+  },
+  "technical_research": {
+    "checked": "2026-12-20",
+    "scope": "Selected dated changes, first-party reading only. No lab or full-guide verification. Blueprint evidence ancillary.",
+    "evidence": [
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401",
+        "events": [
+          "sc401-date-conflict"
+        ],
+        "exams": [
+          "SC-401"
+        ],
+        "sources": [
+          "sc-401-blueprint"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100",
+        "events": [
+          "sc-100-october-blueprint"
+        ],
+        "exams": [
+          "SC-100"
+        ],
+        "sources": [
+          "sc-100-blueprint"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+        "events": [
+          "sc-900-october-blueprint"
+        ],
+        "exams": [
+          "SC-900"
+        ],
+        "sources": [
+          "sc-900-blueprint"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102",
+        "events": [
+          "md-102-october-blueprint"
+        ],
+        "exams": [
+          "MD-102"
+        ],
+        "sources": [
+          "md-102-blueprint"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
+        "events": [
+          "sc100-foundational-cspm-opt-in",
+          "sc100-va-recommendation-retirement",
+          "sc900-new-subscription-cspm",
+          "sc500-october-controls",
+          "sc500-december-recommendations",
+          "sc500-sql-api"
+        ],
+        "exams": [
+          "SC-100",
+          "SC-500",
+          "SC-900"
+        ],
+        "sources": [
+          "sc100-cloud-release"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/migrate-api-version",
+        "events": [
+          "sc100-keyvault-control-plane-retirement"
+        ],
+        "exams": [
+          "SC-100"
+        ],
+        "sources": [
+          "sc100-keyvault-api"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/azure/key-vault/general/migrate-api-version"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/move-to-defender",
+        "events": [
+          "sc100-sentinel-portal-transition"
+        ],
+        "exams": [
+          "SC-100"
+        ],
+        "sources": [
+          "sc100-sentinel-migration"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/azure/sentinel/move-to-defender"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/edge-security-module-deprecation",
+        "events": [
+          "sc100-iot-micro-agent-retirement"
+        ],
+        "exams": [
+          "SC-100"
+        ],
+        "sources": [
+          "sc100-iot-retirement"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/edge-security-module-deprecation"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
+        "events": [
+          "sc200-lake-access-and-onboarding"
+        ],
+        "exams": [
+          "SC-100"
+        ],
+        "sources": [
+          "sc-200-sentinel-whats-new"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-system-preferred-multifactor-authentication",
+        "events": [
+          "sc900-passkey-rollout"
+        ],
+        "exams": [
+          "SC-900"
+        ],
+        "sources": [
+          "sc900-system-preferred"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-system-preferred-authentication"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement",
+        "events": [
+          "sc900-sms-voice-first-retirement",
+          "sc900-sms-voice-second-retirement",
+          "ms102-passkey-cohort-recheck"
+        ],
+        "exams": [
+          "SC-300",
+          "SC-900"
+        ],
+        "sources": [
+          "sc900-passkey-transition"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/microsoft-sentinel-defender-portal",
+        "events": [
+          "sc900-sentinel-portal-transition",
+          "sc500-sentinel-portal"
+        ],
+        "exams": [
+          "SC-500",
+          "SC-900"
+        ],
+        "sources": [
+          "sc-500-sentinel-defender-portal"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/azure/sentinel/microsoft-sentinel-defender-portal"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+        "events": [
+          "md102-september-release-rollout"
+        ],
+        "exams": [
+          "MD-102"
+        ],
+        "sources": [
+          "md102-intune-whats-new"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/intune/whats-new/"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/migrate-approved-client-app",
+        "events": [
+          "md102-legacy-app-grant"
+        ],
+        "exams": [
+          "MD-102",
+          "SC-300"
+        ],
+        "sources": [
+          "md102-app-grant"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/migrate-approved-client-app"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/intune/copilot/agents/vulnerability-remediation-agent",
+        "events": [
+          "md102-agent-identity-transition"
+        ],
+        "exams": [
+          "MD-102"
+        ],
+        "sources": [
+          "md102-vulnerability-agent"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/intune/copilot/agents/vulnerability-remediation-agent"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/windows/configuration/windows-backup/",
+        "events": [
+          "md102-backup-default-scope"
+        ],
+        "exams": [
+          "MD-102"
+        ],
+        "sources": [
+          "md102-backup"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/windows/configuration/windows-backup/"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/manage/windows-autopatch-hotpatch-updates",
+        "events": [
+          "md102-arm32-app-support"
+        ],
+        "exams": [
+          "MD-102"
+        ],
+        "sources": [
+          "md102-hotpatch"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/manage/windows-autopatch-hotpatch-updates"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300",
+        "events": [
+          "sc300-official-weight-conflict"
+        ],
+        "exams": [
+          "SC-300"
+        ],
+        "sources": [
+          "sc-300-blueprint"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies",
+        "events": [
+          "sc300-legacy-risk-retirement"
+        ],
+        "exams": [
+          "SC-300"
+        ],
+        "sources": [
+          "sc300-risk-migration"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-enforcement-resource-exclusions",
+        "events": [
+          "sc300-baseline-scope-enforcement"
+        ],
+        "exams": [
+          "MD-102",
+          "SC-300"
+        ],
+        "sources": [
+          "sc300-baseline-scopes"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-enforcement-resource-exclusions"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/id-governance/custom-data-resource-access-reviews",
+        "events": [
+          "sc300-disconnected-review-support"
+        ],
+        "exams": [
+          "SC-300"
+        ],
+        "sources": [
+          "sc300-disconnected-reviews"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/entra/id-governance/custom-data-resource-access-reviews"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview",
+        "events": [
+          "sc300-file-policy-retirement"
+        ],
+        "exams": [
+          "SC-300",
+          "SC-401"
+        ],
+        "sources": [
+          "sc300-file-migration"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/reference-current-known-limitations",
+        "events": [
+          "sc300-gsa-acquisition-boundaries"
+        ],
+        "exams": [
+          "SC-100",
+          "SC-300"
+        ],
+        "sources": [
+          "sc-300-gsa-limitations"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/entra/global-secure-access/reference-current-known-limitations"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/disk-encryption-overview",
+        "events": [
+          "sc500-ade-migration"
+        ],
+        "exams": [
+          "SC-500"
+        ],
+        "sources": [
+          "az-801-doc-15-disk-encryption-overview"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/azure/virtual-machines/disk-encryption-overview"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/security-updates-pks",
+        "events": [
+          "connect-sync-app-auth-2027-04-07"
+        ],
+        "exams": [
+          "SC-300"
+        ],
+        "sources": [
+          "ms102-sync-hardening"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/security-updates-pks"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/whats-new",
+        "events": [
+          "whats-new"
+        ],
+        "exams": [
+          "SC-401"
+        ],
+        "sources": [
+          "ms102-purview-whats-new"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/purview/whats-new"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/endpoint-dlp-ftp-sftp-short",
+        "events": [
+          "endpoint-dlp-ftp-sftp-short"
+        ],
+        "exams": [
+          "SC-401"
+        ],
+        "sources": [
+          "g02-20261028-ftp-dlp"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/purview/endpoint-dlp-ftp-sftp-short"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/priority-cleanup-permanent-deletion",
+        "events": [
+          "priority-cleanup-permanent-deletion"
+        ],
+        "exams": [
+          "SC-401"
+        ],
+        "sources": [
+          "sc401-priority-cleanup"
+        ],
+        "candidates": [],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/purview/priority-cleanup-permanent-deletion"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/control-plane-api-retirement",
+        "sources": [
+          "sc100-key-vault-preview-retirements"
+        ],
+        "candidates": [],
+        "exams": [
+          "SC-100"
+        ],
+        "status": 200,
+        "opened": "https://learn.microsoft.com/en-us/azure/key-vault/general/control-plane-api-retirement"
+      }
+    ],
+    "findings": {
+      "MD-102": {
+        "confidence": "High for explicit documentation, unconfirmed for deployment",
+        "unresolved": "Backup article still contains generic opt-in language. No tenant rollout or agent identity migration verified."
+      },
+      "SC-100": {
+        "confidence": "High for explicit documentation, unconfirmed for deployment",
+        "unresolved": "Earlier VA and CSPM announcements missing from release notes. Do not infer cancellation or completion."
+      },
+      "SC-300": {
+        "confidence": "High for explicit documentation, unconfirmed for deployment",
+        "unresolved": "Check tenant provider availability, migration verdicts, cross-cloud support."
+      },
+      "SC-401": {
+        "confidence": "High for explicit documentation, unconfirmed for deployment",
+        "unresolved": "Migration coverage and approval workflows require tenant checks."
+      },
+      "SC-500": {
+        "confidence": "High for explicit documentation, unconfirmed for deployment",
+        "unresolved": "No specific Dec 14 machine recommendation confirmation or CSPM default evidence in release notes."
+      },
+      "SC-900": {
+        "confidence": "High for explicit documentation, unconfirmed for deployment",
+        "unresolved": "Verify tenant provider support. CSPM default remains unresolved."
+      }
+    }
+  },
+  "additional_pages": {
+    "https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/deprecations-contact-center": {
+      "code": "AB-250",
+      "source": "ab250-deprecations",
+      "final": "https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/deprecations-contact-center"
+    },
+    "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/configure-simulation-agent": {
+      "code": "AB-250",
+      "source": "ab250-simulation",
+      "final": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/configure-simulation-agent"
+    },
+    "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/configure-teams-phone-in-voice-channel": {
+      "code": "AB-250",
+      "source": "ab250-teams-voice",
+      "final": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/configure-teams-phone-in-voice-channel"
+    },
+    "https://learn.microsoft.com/en-us/dynamics365/contact-center/use/workforce-management-forecast-scenarios": {
+      "code": "AB-250",
+      "source": "ab250-forecast",
+      "final": "https://learn.microsoft.com/en-us/dynamics365/contact-center/use/workforce-management-forecast-scenarios"
+    },
+    "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250": {
+      "code": "AB-250",
+      "source": "ab-250-blueprint",
+      "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250"
+    },
+    "https://learn.microsoft.com/en-us/ai-builder/endofaibcredits": {
+      "code": "AB-410",
+      "source": "ab410-credits",
+      "final": "https://learn.microsoft.com/en-us/ai-builder/endofaibcredits"
+    },
+    "https://learn.microsoft.com/en-us/ai-builder/use-your-own-prompt-data": {
+      "code": "AB-410",
+      "source": "ab410-prompt-knowledge",
+      "final": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/use-your-own-prompt-data"
+    },
+    "https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/generative-pages": {
+      "code": "AB-410",
+      "source": "ab410-generative",
+      "final": "https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/generative-pages"
+    },
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview": {
+      "code": "AB-100",
+      "source": "ab-620-classic-versus-new-experience",
+      "final": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview"
+    },
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/upgrade-to-microsoft-copilot-from-standard-harness": {
+      "code": "AB-100",
+      "source": "copilot-studio-nov26-c776b0c9",
+      "final": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/upgrade-to-microsoft-copilot-from-standard-harness"
+    },
+    "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410": {
+      "code": "AB-410",
+      "source": "ab-410-blueprint",
+      "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410"
+    },
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/overview": {
+      "code": "AB-730",
+      "source": "ab730-connectors",
+      "final": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/overview"
+    },
+    "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/09/25/work-iq-business-and-workplace-intelligence-in-the-flow-of-work/": {
+      "code": "AB-730",
+      "source": "ab730-workiq-blog",
+      "final": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/09/25/work-iq-business-and-workplace-intelligence-in-the-flow-of-work/"
+    },
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/": {
+      "code": "AB-730",
+      "source": "ab-730-work-iq",
+      "final": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/"
+    },
+    "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview": {
+      "code": "AB-730",
+      "source": "microsoft-federated-connectors",
+      "final": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+    },
+    "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730": {
+      "code": "AB-730",
+      "source": "ab-730-blueprint",
+      "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730"
+    },
+    "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750": {
+      "code": "DP-750",
+      "source": "dp-750-blueprint",
+      "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750"
+    },
+    "https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/direct": {
+      "code": "DP-750",
+      "source": "dp750-direct-engine",
+      "final": "https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/direct"
+    },
+    "https://learn.microsoft.com/en-us/azure/databricks/release-notes/whats-coming": {
+      "code": "DP-750",
+      "source": "dp750-coming",
+      "final": "https://learn.microsoft.com/en-us/azure/databricks/release-notes/whats-coming"
+    },
+    "https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/requirements": {
+      "code": "DP-750",
+      "source": "dp-750-current-abac-requirements",
+      "final": "https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/requirements"
+    },
+    "https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/policy-evaluation": {
+      "code": "DP-750",
+      "source": "dp750-abac-evaluation",
+      "final": "https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/policy-evaluation"
+    },
+    "https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/metastore-policies": {
+      "code": "DP-750",
+      "source": "dp750-abac-metastore",
+      "final": "https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/metastore-policies"
+    },
+    "https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/deny-policies": {
+      "code": "DP-750",
+      "source": "dp750-abac-deny",
+      "final": "https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/deny-policies"
+    },
+    "https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/row_number": {
+      "code": "DP-750",
+      "source": "dp750-row-number",
+      "final": "https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/row_number"
+    },
+    "https://www.databricks.com/blog/abac-row-filtering-and-column-masking-policies-governed-tags-and-data-classification-are-now": {
+      "code": "DP-750",
+      "source": "dp750-abac-blog",
+      "final": "https://www.databricks.com/blog/abac-row-filtering-and-column-masking-policies-governed-tags-and-data-classification-are-now"
+    },
+    "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/": {
+      "code": "AB-100",
+      "source": "ab-100-credential-current",
+      "final": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/"
+    },
+    "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100": {
+      "code": "AB-100",
+      "source": "ab-100-blueprint",
+      "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100"
+    },
+    "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/": {
+      "code": "NCP-AIO",
+      "source": "nvidia-ncp-aio-certification",
+      "final": "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/"
+    },
+    "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/migrate-from-azure-communication-services": {
+      "code": "AB-250",
+      "source": "ab250-acs-migration",
+      "final": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/migrate-from-azure-communication-services"
+    },
+    "https://learn.microsoft.com/en-us/azure/communication-services/acs-retirement-and-breaking-changes-guide": {
+      "code": "AB-250",
+      "source": "ab250-acs-retirement",
+      "final": "https://learn.microsoft.com/en-us/azure/communication-services/acs-retirement-and-breaking-changes-guide"
+    },
+    "https://learn.microsoft.com/en-us/azure/databricks/delta/delta-change-data-feed": {
+      "code": "DP-750",
+      "source": "dp750-auto-cdf",
+      "final": "https://learn.microsoft.com/en-us/azure/databricks/tables/features/change-data-feed"
+    },
+    "https://learn.microsoft.com/en-us/entra/identity/authentication/phone-providers-faq": {
+      "final": "https://learn.microsoft.com/en-us/entra/identity/authentication/telephony-providers-faq",
+      "source": "g02-20261028-phone-faq",
+      "code": "SC-300"
+    }
+  },
+  "monitor": {
+    "GH-900": "unchanged",
+    "AZ-104": "unchanged",
+    "200-301": "unchanged",
+    "200-901": "unchanged",
+    "NCP-AIO": "unchanged",
+    "PCAP-31-03": "unchanged",
+    "TERRAFORM-ASSOCIATE-004": "unchanged",
+    "VAULT-ASSOCIATE-003": "unchanged",
+    "MLA-C01": "manual-review",
+    "NCA-AIIO": "unchanged",
+    "PCEP-30-02": "unchanged",
+    "PCPP-32-101": "unchanged",
+    "SPLUNK-ENTERPRISE-ARCHITECT": "manual-review",
+    "SPLK-5003": "manual-review",
+    "C1000-184": "unchanged"
+  }
+}

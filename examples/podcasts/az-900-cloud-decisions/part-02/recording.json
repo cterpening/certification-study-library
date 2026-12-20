@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "episode.mp3",
   "mp3_sha256": "c0e0945c09d4ea3de4a322db6c65ac31c06cece061e532ba050dcdecd3ef59d8",
-  "package_manifest_sha256": "da16bf4b881e89a16880266861f4d7f7e4a37a6c11143de3602b3acfd4c6bfb7",
+  "package_manifest_sha256": "33c30d23c434a1c60e468977807d4ac2c41bf1d74150d4ec697f9f90cd673c1a",
   "script_sha256": "4348d0ec1642f0817608f1bc5b749b508af87ed996336c22fafaac2037a88631",
   "transcript_sha256": "9d41d277697698421a353c828e89df4d3da46a26f992abf8f041ec450a5fc011",
   "duration_seconds": 319.6174,

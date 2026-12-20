@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-10-28
+last_verified: 2026-12-20
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_checked: 2026-12-20
 ---
 
 # SC-900 Microsoft Security, Compliance, and Identity Fundamentals Study Guide
@@ -133,7 +133,7 @@ Authentication factors include something you know, have, and are. MFA requires e
 
 **Preference, enrollment and enforcement are different.** [System-preferred authentication](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-system-preferred-multifactor-authentication) can prompt for the strongest registered method while still allowing another method. It does not replace an authentication-strength policy. A registration campaign enables/prompts setup; it does not prove that the user registered or successfully used a passkey.
 
-> **Related current change:** [Microsoft’s September 23 transition guidance](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement) says passkey enablement/nudges began September 1 for SMS/voice-enabled users. Microsoft-provided SMS/voice delivery retires **February 1, 2027** for most users, including internal guests, and **July 1, 2027** for Global Administrators and external users. This is a provider-delivery transition, not the disappearance of every possible SMS/voice service. Customer-managed telephony has separate provider/preview requirements. Use the current population-specific Learn guidance rather than the July blog's earlier blanket February wording, and verify cloud/tenant rollout before planning changes.
+> **Related item:** **VERIFY CURRENT.** [Microsoft’s SMS and voice transition guidance](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement) says passkey enablement/nudges began September 1 for SMS/voice-enabled users. Microsoft-provided SMS/voice delivery retires **February 1, 2027** for most users, including internal guests, and **July 1, 2027** for Global Administrators and external users. This is a provider-delivery transition, not the disappearance of every possible SMS/voice service. Customer-managed telephony is generally available with providers including Soprano and Telesign. Verify tenant and provider eligibility separately. After the applicable deadline, users whose only available MFA method is SMS or voice face a blocking passkey registration prompt at sign-in. Distinguish that requirement from earlier enrollment reminders.
 
 Single sign-on reduces repeated prompts by reusing an authenticated session/token relationship. It does not mean one password is copied among applications.
 
@@ -588,7 +588,7 @@ Begin with the [one-day Microsoft introductory course](https://learn.microsoft.c
 | Resource | Access | Estimated time | Best use and caveat |
 |---|---|---:|---|
 | [Microsoft Learn — SC-900 course](https://learn.microsoft.com/en-us/training/courses/sc-900t00) | Free self-study; instructor-led options vary | 1 day (official course) | Current objective-aligned foundation across identity, security, and compliance |
-| [Microsoft — SC-900 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/practice/assessment?assessment-type=practice&assessmentId=11&practice-assessment-type=certification) | Free Microsoft account | About 1–2 hours for an attempt and review | Launch from the credential page; direct assessment retrieval returned no content, so signed-in questions and completion were not verified |
+| [Practice Assessment on AI Skills Navigator](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/) | Microsoft account | About 1–2 hours for an attempt and review | Launch from the credential page. Legacy Learn assessments no longer receive updates. No signed-in questions were accessed. |
 | [Microsoft Partner Skilling Hub — LevelUp SC-900](https://www.skilling-hub.com/en-US/listing/o::levelup::2058350) | Partner login required | Earlier five-hour metadata; current access returned a shell | Partner eligibility, current runtime and syllabus were not independently reverified |
 | [Microsoft Learn SC-900 learning paths](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/) | Free | Suggested 10–14 hour study allocation; current module total not timed | Official scope anchor; use current syllabus and add portal exploration where permitted |
 | [John Savill — SC-900 Study Cram v2](https://www.youtube.com/watch?v=-FJqb60wPSY) and [certification materials](https://github.com/johnthebrit/CertificationMaterials) | Free | Earlier 3–4 hour estimate; current video returned a shell | Public companion repository was accessible, but the video was not watched/timed; cross-check current identity/security changes. Link rather than republish the unlicensed artifact. |

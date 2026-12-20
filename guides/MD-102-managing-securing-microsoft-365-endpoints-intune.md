@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-10-28
+last_verified: 2026-12-20
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_checked: 2026-12-20
 ---
 
 # MD-102 Managing and Securing Microsoft 365 Endpoints by Using Intune Study Guide
@@ -342,6 +342,8 @@ Monitor deployment errors, safeguard/compatibility holds, restart deadlines, ver
 For an illustrative 100-device group, 80 have the required baseline, 90 have VBS running, and 75 satisfy both. Only those **75** pass these two prerequisites, not `min(80, 90) = 80`; supported OS, architecture, licensing and policy must also hold. A September hotpatch policy cannot guarantee no restart for the other devices. [Hotpatch guidance](https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/manage/windows-autopatch-hotpatch-updates) explains standard cumulative-update fallback and baseline restarts; additional baseline months can occur.
 
 For Arm64, inspect the CHPE requirement and 32-bit application compatibility before disabling CHPE. A supported device that needs incompatible legacy software may require exclusion from hotpatch. A feature-version upgrade during a hotpatch month can return the device to standard updates until the following baseline. Record actual eligibility and restart evidence; do not promise a restart-free year.
+
+**VERIFY CURRENT.** The [Windows hotpatch guidance](https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/manage/windows-autopatch-hotpatch-updates) lists December 2026 as the end of security updates for 32-bit Microsoft 365 Apps on Windows Arm devices. Check Office bitness, add-in compatibility and migration readiness independently of Windows patch eligibility. An Arm64 OS inventory alone cannot identify the affected applications.
 
 ---
 
@@ -728,7 +730,7 @@ They are [prepare infrastructure](https://learn.microsoft.com/en-us/training/pat
 | [Official MD-102 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102) and [credential page](https://learn.microsoft.com/en-us/credentials/certifications/modern-desktop/) | Public | 1–2 hours initially; 15 minutes on each recheck |
 | Eight self-paced paths from [MD-102T00](https://learn.microsoft.com/en-us/training/courses/md-102t00) | Public | Historical 29 hours 46 minutes; allow an estimated 45–70 hours with exercises, device testing and notes |
 | MD-102T00 instructor-led course | Paid/partner delivery | 5 days listed |
-| [Microsoft MD-102 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/modern-desktop/practice/assessment?assessment-type=practice&assessmentId=76&practice-assessment-type=certification) | Public | 45–75 minutes per attempt plus source review |
+| [Practice Assessment on AI Skills Navigator](https://learn.microsoft.com/en-us/credentials/certifications/modern-desktop/) | Sign-in required. Microsoft has stopped updating the legacy Learn assessments. | 45–75 minutes estimated per attempt plus source review |
 | [Pluralsight MD-102 path](https://www.pluralsight.com/paths/microsoft-windows-endpoint-administrator-md-102) with Glenn Weadock | Paid | 13h19 across five listed courses (path rounds to 13 hours), plus a practice exam; introduction September 2024, other courses March–May 2026. Public metadata only; July/October coverage unverified |
 | [O'Reilly/Packt MD-102 video](https://www.oreilly.com/videos/md-102-endpoint-administrator/9781836208396/) | Paid | Historical 23h14, May 2024; retrieval blocked. Current availability/content unverified; supplement later objectives |
 | [Udemy MD-102 full course](https://www.udemy.com/course/microsoft-certified-endpoint-administrator-md-102/) | Paid | Historical 15h50, February 2026; retrieval blocked. Current runtime/scope unverified |

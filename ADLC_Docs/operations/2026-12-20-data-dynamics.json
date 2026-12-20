@@ -1,0 +1,1886 @@
+{
+  "checked": "2026-12-20",
+  "guides": {
+    "AZ-900": {
+      "guide": "guides/AZ-900-microsoft-azure-fundamentals.md",
+      "guide_sha256_lf": "2df95e7e732eee78ae38a65f1c30a7dc8dde686792282a26258daea82066ce41",
+      "snapshot": "data/objective-snapshots/az-900-official-objectives.txt",
+      "objective_sha256": "8b4c89d325b3ce339eb881aa2dc4b251888e6d7a07d6351d81bcc2123b1c4449",
+      "published": "data/objective-snapshots/az-900-official-objectives.txt",
+      "published_sha256": "8b4c89d325b3ce339eb881aa2dc4b251888e6d7a07d6351d81bcc2123b1c4449",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900"
+    },
+    "DP-900": {
+      "guide": "guides/DP-900-microsoft-azure-data-fundamentals.md",
+      "guide_sha256_lf": "ca5657fe951aa8fab5417b9850f77ba15cddc45fb85bd439fd412275e640eb4f",
+      "snapshot": "data/objective-snapshots/dp-900-official-objectives.txt",
+      "objective_sha256": "7cef780d1a9e8e88b587fba89acb994985c4aedbd491710e814686ce5dc6559f",
+      "published": "data/objective-snapshots/dp-900-2027-01-15-future-official-objectives.txt",
+      "published_sha256": "745607425329b8f3ab11703af3bd82312c907a124fac4c70dbb459bb56f0e809",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
+      "published_status": {
+        "skills_versions": [
+          "Skills measured as of January 15, 2027"
+        ],
+        "upcoming_announcements": []
+      }
+    },
+    "AZ-802": {
+      "guide": "guides/AZ-802-administering-windows-server.md",
+      "guide_sha256_lf": "9ff95bf6fca8bdf4b848546f09cd14f6b0ec80c2f51ab34dba872b45131b0ca2",
+      "snapshot": "data/objective-snapshots/az-802-official-objectives.txt",
+      "objective_sha256": "ec584efe0ea08ae5ad6bbcef992c1b4a4e6b18826193ece06a76114757c8f65d",
+      "published": "data/objective-snapshots/az-802-official-objectives.txt",
+      "published_sha256": "ec584efe0ea08ae5ad6bbcef992c1b4a4e6b18826193ece06a76114757c8f65d",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-802"
+    },
+    "DP-300": {
+      "guide": "guides/DP-300-administering-microsoft-azure-sql-solutions.md",
+      "guide_sha256_lf": "5ab38d7157610cd8329e1e7588175cb7a43d1661d884826f48981006755e8a22",
+      "snapshot": "data/objective-snapshots/dp-300-official-objectives.txt",
+      "objective_sha256": "f9f0c06f1a6e639035fd75d0db063dd6edcb30f50079e5a5157255ed4408ae57",
+      "published": "data/objective-snapshots/dp-300-official-objectives.txt",
+      "published_sha256": "f9f0c06f1a6e639035fd75d0db063dd6edcb30f50079e5a5157255ed4408ae57",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300"
+    },
+    "DP-420": {
+      "guide": "guides/DP-420-designing-and-implementing-cloud-native-applications-using-microsoft-azure-cosmos-db.md",
+      "guide_sha256_lf": "5bbb3d8f644c291ee2a05a9a159ade566aa400d03770eddb8f4bfd8bf68b5fbd",
+      "snapshot": "data/objective-snapshots/dp-420-official-objectives.txt",
+      "objective_sha256": "f796c1974699f0196b5e60e449409ceb3ccf9cf17b99e92206a1913d220ae351",
+      "published": "data/objective-snapshots/dp-420-official-objectives.txt",
+      "published_sha256": "f796c1974699f0196b5e60e449409ceb3ccf9cf17b99e92206a1913d220ae351",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-420"
+    },
+    "DP-800": {
+      "guide": "guides/DP-800-developing-ai-enabled-database-solutions.md",
+      "guide_sha256_lf": "edb594cbd50fbd0be03e0dbdc8211cddf798731da679277492ce3a2dcd1e8119",
+      "snapshot": "data/objective-snapshots/dp-800-official-objectives.txt",
+      "objective_sha256": "6e54b91dfcc48967be9eec6efffdc43262d965d8a66a01d467c5ccb9c283d862",
+      "published": "data/objective-snapshots/dp-800-2027-01-14-future-official-objectives.txt",
+      "published_sha256": "a0c392e6042429c5e038790619c247904f47110b54ae19c079ccd36a808b9435",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800",
+      "published_status": {
+        "skills_versions": [
+          "Skills measured as of January 14, 2027"
+        ],
+        "upcoming_announcements": []
+      }
+    },
+    "MB-230": {
+      "guide": "guides/MB-230-microsoft-dynamics-365-customer-service-functional-consultant.md",
+      "guide_sha256_lf": "448d767763ba6df19e067dff8de27b04e2e5b24e5065cbfbaf45246143b84e6d",
+      "snapshot": "data/objective-snapshots/mb-230-official-objectives.txt",
+      "objective_sha256": "e5925c65c9de7fad2e0d1d921564490a83ce02092b95ad95382775abd6352b38",
+      "published": "data/objective-snapshots/mb-230-official-objectives.txt",
+      "published_sha256": "e5925c65c9de7fad2e0d1d921564490a83ce02092b95ad95382775abd6352b38",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-230"
+    },
+    "MB-310": {
+      "guide": "guides/MB-310-microsoft-dynamics-365-finance-functional-consultant.md",
+      "guide_sha256_lf": "d144c46c95c265fc235cf8c0ab03d005e1744de7fbe9087721058a0fbc5a1445",
+      "snapshot": "data/objective-snapshots/mb-310-official-objectives.txt",
+      "objective_sha256": "01e02720e9ca0b807e757062b912a1bdd9773eda89ae14f8dd5b1fca367b9ee2",
+      "published": "data/objective-snapshots/mb-310-official-objectives.txt",
+      "published_sha256": "01e02720e9ca0b807e757062b912a1bdd9773eda89ae14f8dd5b1fca367b9ee2",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-310",
+      "previous_sha256": "d5bbe85cad214566f2ba0cc7b266af0ff612664ba199a5c8ed948e28474d2284",
+      "archived_objectives": "data/objective-snapshots/archive/2026-12-20-before-august-18-mb-310-official-objectives.txt",
+      "previous_status_sha256": "02da341efe561979456abb2ee0ee3a4666805efb8892bd4d7da6d5461131021a",
+      "archived_status": "data/objective-snapshots/archive/2026-12-20-before-august-18-mb-310-official-status.json",
+      "published_status": {
+        "skills_versions": [
+          "Skills measured as of August 18, 2026"
+        ],
+        "upcoming_announcements": []
+      }
+    },
+    "MB-500": {
+      "guide": "guides/MB-500-microsoft-dynamics-365-finance-operations-apps-developer.md",
+      "guide_sha256_lf": "0288e61a86dc9179e33c0da33a096f753037f9ae48e9887d09531d8ce4d6eee2",
+      "snapshot": "data/objective-snapshots/mb-500-official-objectives.txt",
+      "objective_sha256": "4b603761b892050487dd924e8b2c716cdc44d93dee4984def2d321ff6e8dcc88",
+      "published": "data/objective-snapshots/mb-500-official-objectives.txt",
+      "published_sha256": "4b603761b892050487dd924e8b2c716cdc44d93dee4984def2d321ff6e8dcc88",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500"
+    },
+    "MB-800": {
+      "guide": "guides/MB-800-microsoft-dynamics-365-business-central-functional-consultant.md",
+      "guide_sha256_lf": "ff47af145504a56b5c3f9fe456bba358da1b991251334467eb7bf0a225a62ece",
+      "snapshot": "data/objective-snapshots/mb-800-official-objectives.txt",
+      "objective_sha256": "88be2e6a6e06935631becb6a49f212a5ea72f96c9b0b01f7999b73a58a6bc298",
+      "published": "data/objective-snapshots/mb-800-official-objectives.txt",
+      "published_sha256": "88be2e6a6e06935631becb6a49f212a5ea72f96c9b0b01f7999b73a58a6bc298",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800"
+    }
+  },
+  "exam": {
+    "checked": "2026-12-20",
+    "scope": "Microsoft public credential and study pages plus retirement register. No listed retirements or beta labels for these ten. No mandatory prior certifications identified. Accepted outline names the pre-review snapshot. Published counts include duplicate bullets and future editions. Practice, scheduling, delivery and labs were not executed. Counts exclude summaries. Missing duration means no timed section was verified on these pages.",
+    "sources": {
+      "AZ-900": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:24 GMT",
+        "sources": [],
+        "source-candidates": []
+      },
+      "AZ-900-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:24 GMT",
+        "sources": [
+          "az-900-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "DP-900": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:24 GMT",
+        "sources": [
+          "microsoft-azure-data-fundamentals-credential"
+        ],
+        "source-candidates": []
+      },
+      "DP-900-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:22 GMT",
+        "sources": [
+          "dp-900-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AZ-802": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/windows-server-administrator-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/windows-server-administrator-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:25 GMT",
+        "sources": [
+          "az-800-replacement-credential"
+        ],
+        "source-candidates": []
+      },
+      "AZ-802-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-802",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-802",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:26 GMT",
+        "sources": [
+          "az-800-az-802-replacement-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "DP-300": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:26 GMT",
+        "sources": [
+          "dp-300-credential"
+        ],
+        "source-candidates": []
+      },
+      "DP-300-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:26 GMT",
+        "sources": [
+          "dp-300-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "DP-420": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-cosmos-db-developer-specialty/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/azure-cosmos-db-developer-specialty/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:27 GMT",
+        "sources": [
+          "dp-420-credential"
+        ],
+        "source-candidates": []
+      },
+      "DP-420-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-420",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-420",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:27 GMT",
+        "sources": [
+          "dp-420-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "DP-800": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/developing-ai-enabled-database-solutions/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/developing-ai-enabled-database-solutions/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:27 GMT",
+        "sources": [
+          "dp-800-certification-page"
+        ],
+        "source-candidates": []
+      },
+      "DP-800-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:28 GMT",
+        "sources": [
+          "dp-800-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MB-230": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-customer-service-v3/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-customer-service-v3/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:28 GMT",
+        "sources": [
+          "mb-230-credential"
+        ],
+        "source-candidates": []
+      },
+      "MB-230-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-230",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-230",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:28 GMT",
+        "sources": [
+          "mb-230-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MB-310": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-financials/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-financials/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:29 GMT",
+        "sources": [
+          "mb-310-credential"
+        ],
+        "source-candidates": []
+      },
+      "MB-310-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-310",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-310",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:29 GMT",
+        "sources": [
+          "mb-310-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MB-500": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-finance-and-operations-apps-developer-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-finance-and-operations-apps-developer-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:29 GMT",
+        "sources": [
+          "mb-500-credential"
+        ],
+        "source-candidates": []
+      },
+      "MB-500-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:29 GMT",
+        "sources": [
+          "mb-500-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MB-800": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-functional-consultant-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-functional-consultant-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:30 GMT",
+        "sources": [
+          "mb-800-credential"
+        ],
+        "source-candidates": []
+      },
+      "MB-800-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:30 GMT",
+        "sources": [
+          "mb-800-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AZ-802-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-802/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-802/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:30 GMT",
+        "sources": [],
+        "source-candidates": []
+      },
+      "DP-800-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-800/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-800/",
+        "status": 404,
+        "date": "Sun, 20 Dec 2026 21:01:31 GMT",
+        "sources": [],
+        "source-candidates": []
+      },
+      "MB-230-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-230/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-customer-service-v3/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:32 GMT",
+        "sources": [
+          "mb-230-credential"
+        ],
+        "source-candidates": []
+      },
+      "MB-310-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-310/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-financials/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:50 GMT",
+        "sources": [
+          "mb-310-credential"
+        ],
+        "source-candidates": []
+      },
+      "MB-500-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-500/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-finance-and-operations-apps-developer-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:53 GMT",
+        "sources": [
+          "mb-500-credential"
+        ],
+        "source-candidates": []
+      },
+      "MB-800-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-800/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-functional-consultant-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:41 GMT",
+        "sources": [
+          "mb-800-credential"
+        ],
+        "source-candidates": []
+      },
+      "retire": {
+        "url": "https://learn.microsoft.com/en-us/credentials/support/credential-retirement",
+        "final": "https://learn.microsoft.com/en-us/credentials/support/credential-retirement",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:01:58 GMT",
+        "sources": [
+          "ab-410-credential-retirement"
+        ],
+        "source-candidates": []
+      }
+    },
+    "exams": {
+      "AZ-802": {
+        "sources": [
+          "AZ-802",
+          "AZ-802-study",
+          "retire",
+          "AZ-802-exam"
+        ],
+        "exam": "Study guide for Exam AZ-802: Administering Windows Server",
+        "credential": "Microsoft Certified: Windows Server Administrator Associate",
+        "published_outline": "Skills measured",
+        "accepted_outline": "Skills at a glance",
+        "published_bullets_by_domain": [
+          13,
+          9,
+          19,
+          11,
+          22,
+          18,
+          23
+        ],
+        "published_count": 115,
+        "minutes": 120,
+        "languages": [
+          "English"
+        ],
+        "schedule_link": true,
+        "navigator": false,
+        "study_guide_navigator": true,
+        "legacy_not_updated": false,
+        "recommendation": "Current study guide advertises Navigator practice. The credential says it is unavailable. Verify signed-in access and avoid promising a launch date. AZ-800 and AZ-801 retired September 30, 2026. AZ-802 is the replacement and has no dated skills heading.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AZ-900": {
+        "sources": [
+          "AZ-900",
+          "AZ-900-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AZ-900: Microsoft Azure Fundamentals",
+        "credential": "Microsoft Certified: Azure Fundamentals",
+        "published_outline": "Skills measured as of July 20, 2026",
+        "accepted_outline": "Skills measured as of July 20, 2026",
+        "published_bullets_by_domain": [
+          15,
+          27,
+          15
+        ],
+        "published_count": 57,
+        "minutes": 45,
+        "languages": [
+          "English",
+          "Japanese",
+          "Chinese (Simplified)",
+          "Korean",
+          "Spanish",
+          "German",
+          "French",
+          "Indonesian (Indonesia)",
+          "Arabic (Saudi Arabia)",
+          "Chinese (Traditional)",
+          "Italian",
+          "Portuguese (Brazil)",
+          "Russian"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "Keep July 20. Prefer signed-in Navigator over legacy Learn practice.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "DP-300": {
+        "sources": [
+          "DP-300",
+          "DP-300-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam DP-300: Administering Microsoft Azure SQL Solutions",
+        "credential": "Microsoft Certified: Azure Database Administrator Associate",
+        "published_outline": "Skills measured as of October 27, 2026",
+        "accepted_outline": "Skills measured as of October 27, 2026",
+        "published_bullets_by_domain": [
+          22,
+          20,
+          23,
+          11,
+          18
+        ],
+        "published_count": 94,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Chinese (Simplified)",
+          "Japanese",
+          "Korean",
+          "French",
+          "German",
+          "Portuguese (Brazil)",
+          "Italian",
+          "Chinese (Traditional)",
+          "Spanish"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "Keep October 27 and mark old Learn practice as no longer updated.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "DP-420": {
+        "sources": [
+          "DP-420",
+          "DP-420-study",
+          "retire"
+        ],
+        "exam": "Study Guide for Exam DP-420: Building AI Applications with Azure Cosmos DB",
+        "credential": "Microsoft Certified: Azure Cosmos DB AI Developer Associate",
+        "published_outline": "Skills measured as of October 6, 2026",
+        "accepted_outline": "Skills measured as of October 6, 2026",
+        "published_bullets_by_domain": [
+          27,
+          15,
+          14
+        ],
+        "published_count": 56,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Japanese",
+          "Chinese (Simplified)",
+          "Korean",
+          "German",
+          "French",
+          "Spanish",
+          "Portuguese (Brazil)",
+          "Chinese (Traditional)",
+          "Italian"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "Keep October 6. Preserve Azure Cosmos DB AI Developer Associate despite the older specialty URL.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "DP-800": {
+        "sources": [
+          "DP-800",
+          "DP-800-study",
+          "retire",
+          "DP-800-exam"
+        ],
+        "exam": "Study Guide for Exam DP-800: Developing AI-Enabled Database Solutions",
+        "credential": "Microsoft Certified: SQL AI Developer Associate",
+        "published_outline": "Skills measured as of January 14, 2027",
+        "accepted_outline": "Skills measured as of October 19, 2026",
+        "published_bullets_by_domain": [
+          24,
+          28,
+          21
+        ],
+        "published_count": 73,
+        "minutes": 120,
+        "languages": [
+          "English",
+          "Japanese",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "Korean",
+          "German",
+          "French",
+          "Italian",
+          "Portuguese (Brazil)",
+          "Spanish"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": false,
+        "recommendation": "Stage January 14, 2027. The change log calls RAG a minor change but normalized task text agrees with October 19. The standalone exam URL returned 404. Use the credential scheduling route.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "DP-900": {
+        "sources": [
+          "DP-900",
+          "DP-900-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam DP-900: Microsoft Azure Data Fundamentals",
+        "credential": "Microsoft Certified: Azure Data Fundamentals",
+        "published_outline": "Skills measured as of January 15, 2027",
+        "accepted_outline": "Skills measured as of July 21, 2026",
+        "published_bullets_by_domain": [
+          11,
+          6,
+          5,
+          8
+        ],
+        "published_count": 30,
+        "minutes": 45,
+        "languages": [
+          "English",
+          "Japanese",
+          "Chinese (Simplified)",
+          "Korean",
+          "French",
+          "German",
+          "Spanish",
+          "Portuguese (Brazil)",
+          "Russian",
+          "Indonesian (Indonesia)",
+          "Arabic (Saudi Arabia)",
+          "Chinese (Traditional)",
+          "Italian"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "Stage January 15, 2027. The revised audience profile removes the Azure Data Engineer Associate example. No objective list change from July 21.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "MB-230": {
+        "sources": [
+          "MB-230",
+          "MB-230-study",
+          "retire",
+          "MB-230-exam"
+        ],
+        "exam": "Study guide for Exam MB-230: Microsoft Dynamics 365 Customer Service Functional Consultant",
+        "credential": "Microsoft Certified: Dynamics 365 Customer Service Functional Consultant Associate",
+        "published_outline": "Skills measured as of March 11, 2026",
+        "accepted_outline": "Skills measured as of March 11, 2026",
+        "published_bullets_by_domain": [
+          24,
+          14,
+          12
+        ],
+        "published_count": 50,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "German",
+          "French",
+          "Spanish",
+          "Portuguese (Brazil)",
+          "Japanese",
+          "Chinese (Simplified)"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "Keep March 11. November 3 is a credential update only. Prefer Navigator practice.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "MB-310": {
+        "sources": [
+          "MB-310",
+          "MB-310-study",
+          "retire",
+          "MB-310-exam"
+        ],
+        "exam": "Study guide for Exam MB-310: Managing Financial Operations with Dynamics 365 Finance",
+        "credential": "Microsoft Certified: Dynamics 365 Finance Functional Consultant Associate",
+        "published_outline": "Skills measured as of August 18, 2026",
+        "accepted_outline": "Skills measured as of August 14, 2026",
+        "published_bullets_by_domain": [
+          39,
+          26,
+          14,
+          7,
+          11
+        ],
+        "published_count": 97,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Japanese"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "Study guide shows August 18, 2026. Credential page shows August 14. The prior August 14 snapshot lists Process intercompany vendor invoices once. The current Accounts Payable group repeats that exact task after invoice processing and after vendor payments. Count 97 listed bullets and 96 distinct tasks. No new skill. Preserve both occurrences in the source capture and map once.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "MB-500": {
+        "sources": [
+          "MB-500",
+          "MB-500-study",
+          "retire",
+          "MB-500-exam"
+        ],
+        "exam": "Study guide for Exam MB-500: Microsoft Dynamics 365: Finance and Operations Apps Developer",
+        "credential": "Microsoft Certified: Dynamics 365: Finance and Operations Apps Developer Associate",
+        "published_outline": "Skills measured as of December 18, 2026",
+        "accepted_outline": "Skills measured as of December 18, 2026",
+        "published_bullets_by_domain": [
+          7,
+          8,
+          9,
+          21,
+          6,
+          17,
+          13
+        ],
+        "published_count": 81,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Japanese"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "December 18 scope and renamed exam are published despite future-tense credential notice. Prefer Navigator practice.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "MB-800": {
+        "sources": [
+          "MB-800",
+          "MB-800-study",
+          "retire",
+          "MB-800-exam"
+        ],
+        "exam": "Study guide for Exam MB-800: Managing Business Solutions with Dynamics 365 Business Central",
+        "credential": "Microsoft Certified: Dynamics 365 Business Central Functional Consultant Associate",
+        "published_outline": "Skills measured as of December 18, 2026",
+        "accepted_outline": "Skills measured as of December 18, 2026",
+        "published_bullets_by_domain": [
+          24,
+          31,
+          12,
+          56
+        ],
+        "published_count": 123,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Japanese",
+          "Chinese (Simplified)",
+          "German",
+          "French",
+          "Spanish",
+          "Portuguese (Brazil)",
+          "Arabic (Saudi Arabia)"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "December 18 scope is published despite future-tense credential notice. Prefer Navigator practice.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      }
+    }
+  },
+  "technical": {
+    "checked": "2026-12-20",
+    "confidence": "High for selected public statements. No live exercises or account access. Tenant rollout, billing, workload eligibility and API behavior remain unverified.",
+    "evidence": [
+      {
+        "exams": [
+          "AZ-802"
+        ],
+        "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq",
+        "final": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq",
+        "status": 200,
+        "source_ids": [
+          "az800-dmsa-faq"
+        ],
+        "candidate_ids": [],
+        "observation": "A Windows Server 2025 domain controller must be discoverable. A schema upgrade alone does not suffice for dMSA."
+      },
+      {
+        "exams": [
+          "AZ-802"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/vm/vminsights-maps-retirement",
+        "final": "https://learn.microsoft.com/en-us/azure/azure-monitor/vm/vminsights-maps-retirement",
+        "status": 200,
+        "source_ids": [
+          "az801-vm-insights-map-retirement"
+        ],
+        "candidate_ids": [],
+        "observation": "VM Insights Map and Dependency Agent retire June 30, 2028. Preserve the distinction from other monitoring capabilities."
+      },
+      {
+        "exams": [
+          "AZ-900"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-smart",
+        "final": "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-smart",
+        "status": 200,
+        "source_ids": [
+          "az900-smart"
+        ],
+        "candidate_ids": [],
+        "observation": "Smart tier is generally available in regions with zone redundancy across Azure public, Government and 21Vianet. Restore zonal redundancy within 60 days after GZRS failover to LRS. Monitoring fees apply only over 128 KiB."
+      },
+      {
+        "exams": [
+          "DP-300"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/azure-sql/database-watcher-overview?view=azuresql",
+        "final": "https://learn.microsoft.com/en-us/azure/azure-sql/database-watcher-overview?view=azuresql",
+        "status": 200,
+        "source_ids": [
+          "dp-300-doc-04"
+        ],
+        "candidate_ids": [],
+        "observation": "Database watcher creation and editing stopped November 9, 2026. Transition existing monitoring to Database Hub in Fabric before April 30, 2027 retirement without GA. Data stores can keep incurring charges."
+      },
+      {
+        "exams": [
+          "DP-300"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/doc-changes-updates-release-notes-whats-new?view=azuresql",
+        "final": "https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/doc-changes-updates-release-notes-whats-new?view=azuresql",
+        "status": 200,
+        "source_ids": [
+          "dp300-mi-release"
+        ],
+        "candidate_ids": [],
+        "observation": "Automatic index compaction appears under September GA for Managed Instance with Always-up-to-date policy only. Limit vector feature GA claims to that policy."
+      },
+      {
+        "exams": [
+          "DP-300"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/azure-sql/automatic-backup-immutability?view=azuresql",
+        "final": "https://learn.microsoft.com/en-us/azure/azure-sql/automatic-backup-immutability?view=azuresql",
+        "status": 200,
+        "source_ids": [
+          "dp300-backup-immutable"
+        ],
+        "candidate_ids": [],
+        "observation": "Default automatic immutability covers up to seven recent PITR days. Aligned retention locking is preview. Hyperscale excluded."
+      },
+      {
+        "exams": [
+          "DP-420"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/vector-search",
+        "final": "https://learn.microsoft.com/en-us/azure/cosmos-db/vector-search",
+        "status": 200,
+        "source_ids": [
+          "dp420-vector-search"
+        ],
+        "candidate_ids": [],
+        "observation": "Compressed quantizedFlat and diskANN require 1,000 vectors. A smaller test can scan."
+      },
+      {
+        "exams": [
+          "DP-420"
+        ],
+        "url": "https://learn.microsoft.com/en-us/cosmos-db/full-text-indexing",
+        "final": "https://learn.microsoft.com/en-us/cosmos-db/full-text-indexing",
+        "status": 200,
+        "source_ids": [
+          "dp420-full-text"
+        ],
+        "candidate_ids": [],
+        "observation": "Multilingual support is early preview. Stopword removal is currently English only."
+      },
+      {
+        "exams": [
+          "DP-800"
+        ],
+        "url": "https://learn.microsoft.com/en-us/sql/sql-server/sql-server-2025-release-notes?view=sql-server-ver17",
+        "final": "https://learn.microsoft.com/en-us/sql/sql-server/sql-server-2025-release-notes?view=sql-server-ver17",
+        "status": 200,
+        "source_ids": [
+          "dp800-sql-release"
+        ],
+        "candidate_ids": [],
+        "observation": "Half precision allows 3,996 dimensions. Verify support per engine."
+      },
+      {
+        "exams": [
+          "DP-800"
+        ],
+        "url": "https://learn.microsoft.com/en-us/sql/t-sql/data-types/vector-data-type?view=sql-server-ver17",
+        "final": "https://learn.microsoft.com/en-us/sql/t-sql/data-types/vector-data-type?view=sql-server-ver17",
+        "status": 200,
+        "source_ids": [
+          "dp-800-vector-data-type"
+        ],
+        "candidate_ids": [],
+        "observation": "Default float32 has a 1,998 dimension ceiling. Explicit float16 permits 3,996."
+      },
+      {
+        "exams": [
+          "DP-800"
+        ],
+        "url": "https://learn.microsoft.com/en-us/sql/relational-databases/track-changes/change-event-streaming/amqp-deprecation",
+        "final": "https://learn.microsoft.com/en-us/sql/relational-databases/track-changes/change-event-streaming/amqp-deprecation?view=sql-server-ver17",
+        "status": 200,
+        "source_ids": [
+          "dp-800-amqp-deprecation-notice"
+        ],
+        "candidate_ids": [],
+        "observation": "New SQL Database and Fabric SQL groups use AzureEventHubs for Kafka. Managed Instance and SQL Server 2025 still recognize explicit AMQP and ApacheKafka names. Existing AMQP groups have an April 2027 cutoff without an exact day."
+      },
+      {
+        "exams": [
+          "DP-900"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/product-updates",
+        "final": "https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/product-updates",
+        "status": 200,
+        "source_ids": [
+          "dp900-cosmos-pg"
+        ],
+        "candidate_ids": [],
+        "observation": "Cosmos DB for PostgreSQL remains on a retirement path and is discouraged for new projects. No service cutoff inferred from engine-version retirement."
+      },
+      {
+        "exams": [
+          "DP-900"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/choose-api",
+        "final": "https://learn.microsoft.com/en-us/azure/cosmos-db/",
+        "status": 200,
+        "source_ids": [
+          "microsoft-cosmos-db-api-selection"
+        ],
+        "candidate_ids": [],
+        "observation": "Separate Azure DocumentDB from the RU-based Cosmos DB for MongoDB service."
+      },
+      {
+        "exams": [
+          "MB-230"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-case-resolution-agent",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-case-resolution-agent",
+        "status": 200,
+        "source_ids": [
+          "mb230-agent-resolution"
+        ],
+        "candidate_ids": [],
+        "observation": "Representative review and send are required in confirmation mode. Simulations require a disabled line of business. Simulation and shadow are preview and consume credits."
+      },
+      {
+        "exams": [
+          "MB-230"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/implement/deprecations-customer-service",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/customer-service/implement/deprecations-customer-service",
+        "status": 200,
+        "source_ids": [
+          "mb230-deprecations"
+        ],
+        "candidate_ids": [],
+        "observation": "October 30, 2026 end of support for legacy forecasting. Evaluate workforce engagement management. Tenant removal not verified."
+      },
+      {
+        "exams": [
+          "MB-310"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/budget-control-overview-configuration",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/budget-control-overview-configuration",
+        "status": 200,
+        "source_ids": [
+          "mb310-budget"
+        ],
+        "candidate_ids": [],
+        "observation": "With the version 10.0.49 feature enabled, closed or on-hold period dates can advance within the fiscal year. For a new year cancel and recreate the PR or perform PO year-end closing."
+      },
+      {
+        "exams": [
+          "MB-310"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching",
+        "status": 200,
+        "source_ids": [
+          "mb310-matching"
+        ],
+        "candidate_ids": [],
+        "observation": "Three-way matching adds receipt quantity checks to the price comparison."
+      },
+      {
+        "exams": [
+          "MB-500"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/sysadmin/retryable-batch",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/sysadmin/retryable-batch",
+        "status": 200,
+        "source_ids": [
+          "mb500-retry"
+        ],
+        "candidate_ids": [],
+        "observation": "Runtime task retries are reset to zero despite broader wording on dynamically generated tasks. Keep the distinction explicit."
+      },
+      {
+        "exams": [
+          "MB-500"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/lifecycle-services/migrate-lifecycle-services-environments-power-platform-admin-center",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/lifecycle-services/migrate-lifecycle-services-environments-power-platform-admin-center",
+        "status": 200,
+        "source_ids": [
+          "mb500-migration"
+        ],
+        "candidate_ids": [],
+        "observation": "Self-service migration supports sandboxes first and production last. One-way control plane change, roughly 15 minutes per AOS. Commerce is unsupported and the prerequisite check misses it."
+      },
+      {
+        "exams": [
+          "MB-500"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/sysadmin/batch-odata-api",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/sysadmin/batch-odata-api",
+        "status": 200,
+        "source_ids": [
+          "mb500-batch-api"
+        ],
+        "candidate_ids": [],
+        "observation": "Terminal-state description conflicts with the example listing started as a possible state. Confirm state and eligibility before requeuing."
+      },
+      {
+        "exams": [
+          "MB-800"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup",
+        "status": 200,
+        "source_ids": [
+          "mb800-payables-setup"
+        ],
+        "candidate_ids": [],
+        "observation": "Trial requires production and a previously inactive agent. Processing continues billably after 50 invoices. Authenticated internal senders bypass review under Manage per sender."
+      },
+      {
+        "exams": [
+          "MB-800"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent",
+        "status": 200,
+        "source_ids": [
+          "mb800-payables"
+        ],
+        "candidate_ids": [],
+        "observation": "Credit notes follow draft and review stages but skip PO matching and produce purchase credit memos."
+      },
+      {
+        "exams": [
+          "MB-800"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-known-senders",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-known-senders",
+        "status": 200,
+        "source_ids": [
+          "mb800-senders"
+        ],
+        "candidate_ids": [],
+        "observation": "A monitored subfolder bypasses sender policy and email review configuration. Recheck any stored policies when changing back."
+      }
+    ]
+  },
+  "learning": {
+    "checked": "2026-12-20",
+    "scope": "Microsoft Learn course listings and associated en-us catalog records. Totals count path entries including possible overlap. Class durations are separate. Source matching ignores terminal slashes.",
+    "access": "Public outlines and catalog metadata. Delivery schedules, account requirements for activities, fees and service entitlements vary.",
+    "confidence": "High for course listings and matching path UIDs. No timed completion, lesson audit, assessment, paid access, lab or instructor availability verification.",
+    "exams": {
+      "AZ-802": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/az-802t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/az-802t00",
+            "status": 200,
+            "title": "Course AZ-802T00-A: Administer Windows Server - Training | Microsoft Learn",
+            "published_duration": "5 days",
+            "languages": [
+              "English",
+              "Chinese (Simplified)",
+              "French",
+              "German",
+              "Japanese",
+              "Portuguese (Brazil)",
+              "Spanish"
+            ],
+            "source_ids": [
+              "az-802-official-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.deploy-manage-active-directory-domain-services",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.deploy-manage-active-directory-domain-services",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/deploy-manage-active-directory-domain-services/",
+            "title": "Deploy and manage Active Directory Domain Services",
+            "minutes": 463,
+            "modules": 8,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-windows-server-instances-workloads-hybrid-environment",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-windows-server-instances-workloads-hybrid-environment",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-windows-server-instances-workloads-hybrid-environment/",
+            "title": "Manage Windows Server instances and workloads in a hybrid environment",
+            "minutes": 493,
+            "modules": 11,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-virtual-machines",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-virtual-machines",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-virtual-machines/",
+            "title": "Manage virtual machines",
+            "minutes": 522,
+            "modules": 10,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.implement-manage-premises-hybrid-networking-infrastructure",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.implement-manage-premises-hybrid-networking-infrastructure",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/implement-manage-premises-hybrid-networking-infrastructure/",
+            "title": "Implement and manage an on-premises and hybrid networking infrastructure",
+            "minutes": 355,
+            "modules": 6,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-storage-file-services",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-storage-file-services",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-storage-file-services/",
+            "title": "Manage storage and file services",
+            "minutes": 342,
+            "modules": 6,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.secure-windows-server-infrastructure",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.secure-windows-server-infrastructure",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/secure-windows-server-infrastructure/",
+            "title": "Secure Windows Server infrastructure",
+            "minutes": 846,
+            "modules": 9,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.monitor-troubleshoot-windows-server-environments",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.monitor-troubleshoot-windows-server-environments",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/monitor-troubleshoot-windows-server-environments/",
+            "title": "Monitor and troubleshoot Windows Server environments",
+            "minutes": 453,
+            "modules": 9,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 3474,
+        "module_entries": 59,
+        "distinct_modules": 57,
+        "recommendation": "Count 59 placements across seven paths. Two entries overlap. Include secure Windows Server and monitoring when planning beyond legacy courses."
+      },
+      "AZ-900": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/az-900t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/az-900t00",
+            "status": 200,
+            "title": "Course AZ-900T00-A: Introduction to Cloud Infrastructure - Training | Microsoft Learn",
+            "published_duration": "1 day",
+            "languages": [
+              "English",
+              "Arabic",
+              "Chinese (Simplified)",
+              "Chinese (Traditional)",
+              "French",
+              "German",
+              "Indonesian",
+              "Italian",
+              "Japanese",
+              "Korean",
+              "Portuguese (Brazil)",
+              "Russian",
+              "Spanish"
+            ],
+            "source_ids": [
+              "microsoft-az-900-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.microsoft-azure-fundamentals-describe-cloud-concepts",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.microsoft-azure-fundamentals-describe-cloud-concepts",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/",
+            "title": "Introduction to Cloud Infrastructure: Describe cloud concepts",
+            "minutes": 56,
+            "modules": 3,
+            "source_ids": [
+              "g03-learning-describe-cloud-concepts-learning-path"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.azure-fundamentals-describe-azure-architecture-services",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.azure-fundamentals-describe-azure-architecture-services",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/",
+            "title": "Introduction to Cloud Infrastructure: Describe Azure architecture and services",
+            "minutes": 168,
+            "modules": 5,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.describe-azure-management-governance",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.describe-azure-management-governance",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/describe-azure-management-governance/",
+            "title": "Introduction to Cloud Infrastructure: Describe Azure management and governance",
+            "minutes": 81,
+            "modules": 4,
+            "source_ids": [
+              "g03-learning-describe-azure-management-and-governance-learning-path"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 305,
+        "module_entries": 12,
+        "distinct_modules": 12,
+        "recommendation": "Use the three paths for concepts, architecture and governance. Schedule an extra resource cleanup exercise."
+      },
+      "DP-300": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/dp-300t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/dp-300t00",
+            "status": 200,
+            "title": "Course DP-300T00-A: Implement scalable database solutions using Azure SQL - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "languages": [
+              "English",
+              "Chinese (Simplified)",
+              "Chinese (Traditional)",
+              "French",
+              "German",
+              "Italian",
+              "Japanese",
+              "Korean",
+              "Portuguese (Brazil)",
+              "Spanish"
+            ],
+            "source_ids": [
+              "dp-300-official-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.plan-implement-data-platform-resources",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.plan-implement-data-platform-resources",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/plan-implement-data-platform-resources/",
+            "title": "Plan and implement data platform resources",
+            "minutes": 322,
+            "modules": 4,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.implement-secure-environment-database-service",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.implement-secure-environment-database-service",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/implement-secure-environment-database-service/",
+            "title": "Implement a secure environment for a database service",
+            "minutes": 238,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.monitor-optimize-operational-resources-sql-server",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.monitor-optimize-operational-resources-sql-server",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/monitor-optimize-operational-resources-sql-server/",
+            "title": "Monitor and optimize operational resources in Azure SQL",
+            "minutes": 169,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.optimize-query-performance-sql-server",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.optimize-query-performance-sql-server",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/optimize-query-performance-sql-server/",
+            "title": "Optimize query performance in Azure SQL",
+            "minutes": 236,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.automate-tasks-sql-server",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.automate-tasks-sql-server",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/automate-tasks-sql-server/",
+            "title": "Automate database tasks for Azure SQL",
+            "minutes": 167,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.plan-implement-ha-dr-environment",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.plan-implement-ha-dr-environment",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/plan-implement-high-availability-disaster-recovery-environment/",
+            "title": "Plan and implement a high availability and disaster recovery environment",
+            "minutes": 191,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1323,
+        "module_entries": 19,
+        "distinct_modules": 19,
+        "recommendation": "Distinguish the six catalog paths from longer hands-on estimates. Compare performance tuning with disaster recovery testing."
+      },
+      "DP-420": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/dp-420t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/dp-420t00",
+            "status": 200,
+            "title": "Course DP-420T00-A: Build AI applications with Azure Cosmos DB - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "languages": [
+              "English",
+              "Chinese (Simplified)",
+              "Japanese"
+            ],
+            "source_ids": [
+              "dp-420-official-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.design-develop-azure-cosmos-db-database-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.design-develop-azure-cosmos-db-database-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/design-develop-azure-cosmos-db-database-solutions/",
+            "title": "Design and develop Azure Cosmos DB database solutions",
+            "minutes": 753,
+            "modules": 8,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.secure-optimize-deploy-azure-cosmos-db-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.secure-optimize-deploy-azure-cosmos-db-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/secure-optimize-deploy-azure-cosmos-db-solutions/",
+            "title": "Secure, optimize, and deploy Azure Cosmos DB solutions",
+            "minutes": 691,
+            "modules": 7,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.implement-ai-analytics-capabilities-azure-cosmos-db",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.implement-ai-analytics-capabilities-azure-cosmos-db",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/implement-ai-analytics-capabilities-azure-cosmos-db/",
+            "title": "Implement AI and analytics capabilities in Azure Cosmos DB",
+            "minutes": 506,
+            "modules": 5,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1950,
+        "module_entries": 20,
+        "distinct_modules": 20,
+        "recommendation": "Map the three paths to design, deployment and analytics. Treat AI examples as course content and verify each exam requirement separately."
+      },
+      "DP-800": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/dp-800t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/dp-800t00",
+            "status": 200,
+            "title": "Course DP-800T00-A: Develop AI-enabled database solutions - Training | Microsoft Learn",
+            "published_duration": "3 days",
+            "languages": [
+              "English",
+              "Chinese (Simplified)",
+              "Chinese (Traditional)",
+              "French",
+              "German",
+              "Italian",
+              "Japanese",
+              "Korean",
+              "Portuguese (Brazil)",
+              "Spanish"
+            ],
+            "source_ids": [
+              "dp-800-dp-800t00-develop-ai-enabled-database-solutions"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.design-develop-database-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.design-develop-database-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/design-develop-database-solutions/",
+            "title": "Design and develop database solutions",
+            "minutes": 431,
+            "modules": 4,
+            "source_ids": [
+              "dp-800-design-and-develop-database-solutions"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.secure-optimize-deploy-database-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.secure-optimize-deploy-database-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/secure-optimize-deploy-database-solutions/",
+            "title": "Secure, optimize, and deploy database solutions",
+            "minutes": 451,
+            "modules": 4,
+            "source_ids": [
+              "dp-800-secure-optimize-and-deploy-database-solutions"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.implement-ai-capabilities-database-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.implement-ai-capabilities-database-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/implement-ai-capabilities-database-solutions/",
+            "title": "Implement AI capabilities in database solutions",
+            "minutes": 220,
+            "modules": 3,
+            "source_ids": [
+              "dp-800-implement-ai-capabilities-in-database-solutions"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1102,
+        "module_entries": 11,
+        "distinct_modules": 11,
+        "recommendation": "The new catalog confirms the three earlier duration estimates. Add independent time for retrieval exercises."
+      },
+      "DP-900": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/dp-900t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/dp-900t00",
+            "status": 200,
+            "title": "Course DP-900T00-A: Introduction to Microsoft Azure Data - Training | Microsoft Learn",
+            "published_duration": "1 day",
+            "languages": [
+              "English",
+              "Arabic",
+              "Chinese (Simplified)",
+              "Chinese (Traditional)",
+              "French",
+              "German",
+              "Indonesian",
+              "Italian",
+              "Japanese",
+              "Korean",
+              "Portuguese (Brazil)",
+              "Russian",
+              "Spanish"
+            ],
+            "source_ids": [
+              "microsoft-dp-900-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.azure-data-fundamentals-explore-core-data-concepts",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.azure-data-fundamentals-explore-core-data-concepts",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/azure-data-fundamentals-explore-core-data-concepts/",
+            "title": "Introduction to Microsoft Azure Data core data concepts",
+            "minutes": 57,
+            "modules": 2,
+            "source_ids": [
+              "microsoft-dp900-core-data-concepts-path"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.azure-data-fundamentals-explore-relational-data",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.azure-data-fundamentals-explore-relational-data",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/azure-data-fundamentals-explore-relational-data/",
+            "title": "Introduction to Microsoft Azure Data relational data in Azure",
+            "minutes": 79,
+            "modules": 2,
+            "source_ids": [
+              "microsoft-dp900-relational-data-path"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.azure-data-fundamentals-explore-non-relational-data",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.azure-data-fundamentals-explore-non-relational-data",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/azure-data-fundamentals-explore-non-relational-data/",
+            "title": "Introduction to Microsoft Azure Data non-relational data in Azure",
+            "minutes": 87,
+            "modules": 2,
+            "source_ids": [
+              "microsoft-dp900-nonrelational-data-path"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.azure-data-fundamentals-explore-data-warehouse-analytics",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.azure-data-fundamentals-explore-data-warehouse-analytics",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/azure-data-fundamentals-explore-data-warehouse-analytics/",
+            "title": "Introduction to Microsoft Azure Data analytics in Azure",
+            "minutes": 128,
+            "modules": 3,
+            "source_ids": [
+              "microsoft-dp900-analytics-path"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 351,
+        "module_entries": 9,
+        "distinct_modules": 9,
+        "recommendation": "Use the four paths to distinguish data concepts, relational stores, nonrelational services and analytics."
+      },
+      "MB-230": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/mb-230t01",
+            "final": "https://learn.microsoft.com/en-us/training/courses/mb-230t01",
+            "status": 200,
+            "title": "Course MB-230T01-A: Implement customer service solutions using Microsoft Dynamics 365 Customer Service - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "languages": [
+              "English"
+            ],
+            "source_ids": [
+              "mb-230-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn-bizapps.customer-service-hub-cases-slas",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-bizapps.customer-service-hub-cases-slas",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/work-with-cases-in-dynamics-365-for-customer-service/",
+            "title": "Manage cases, workloads, and service commitments in Dynamics 365 Customer Service",
+            "minutes": 257,
+            "modules": 5,
+            "source_ids": [
+              "mb-230-path-cases"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-bizapps.work-with-knowledge-management-solutions-dyn365-customer-service",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-bizapps.work-with-knowledge-management-solutions-dyn365-customer-service",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/work-with-knowledge-management-solutions-in-microsoft-dynamics-365-for-customer-service/",
+            "title": "Work with knowledge management in Dynamics 365 Customer Service",
+            "minutes": 163,
+            "modules": 3,
+            "source_ids": [
+              "mb-230-path-knowledge"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.unified-routing-distribute-work",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.unified-routing-distribute-work",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/unified-routing-distribute-work/",
+            "title": "Route and distribute work in Dynamics 365 Customer Service",
+            "minutes": 142,
+            "modules": 3,
+            "source_ids": [
+              "mb-230-path-routing"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.configure-ai-service-representative-experience",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.configure-ai-service-representative-experience",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-ai-service-representative-experience/",
+            "title": "Configure AI and the service representative experience",
+            "minutes": 199,
+            "modules": 4,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.customer-engagement-channels-customer-service",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.customer-engagement-channels-customer-service",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/customer-engagement-channels-customer-service/",
+            "title": "Work with customer engagement channels in Dynamics 365 Customer Service",
+            "minutes": 152,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.extend-customer-service",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.extend-customer-service",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/extend-customer-service/",
+            "title": "Extend and analyze Dynamics 365 Customer Service",
+            "minutes": 152,
+            "modules": 3,
+            "source_ids": [
+              "mb-230-path-extend"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1065,
+        "module_entries": 21,
+        "distinct_modules": 21,
+        "recommendation": "Separate the older seven selected links from six current syllabus paths. Current case management covers SLAs. Include AI for service representatives and customer engagement channels. Survey practice is supplemental."
+      },
+      "MB-310": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/mb-310t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/mb-310t00",
+            "status": 200,
+            "title": "Course MB-310T00-A: Manage Financial Operations with Dynamics 365 Finance - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "languages": [
+              "English"
+            ],
+            "source_ids": [
+              "mb-310-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.set-up-configure-financial-management-work-general-ledger",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.set-up-configure-financial-management-work-general-ledger",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/set-up-configure-financial-management-work-general-ledger/",
+            "title": "Configure financial management",
+            "minutes": 1223,
+            "modules": 16,
+            "source_ids": [
+              "mb-310-path-financial"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.implement-accounts-receivable-credit-collections-revenue-recognition",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.implement-accounts-receivable-credit-collections-revenue-recognition",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/implement-accounts-receivable-credit-collections-revenue-recognition/",
+            "title": "Manage accounts receivable",
+            "minutes": 612,
+            "modules": 8,
+            "source_ids": [
+              "mb-310-path-receivables"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.implement-manage-accounts-payable-expenses",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.implement-manage-accounts-payable-expenses",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/implement-manage-accounts-payable-expenses/",
+            "title": "Manage accounts payable",
+            "minutes": 596,
+            "modules": 6,
+            "source_ids": [
+              "mb-310-path-payables"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-budgeting",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-budgeting",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-budgeting/",
+            "title": "Perform budgeting and forecasting",
+            "minutes": 183,
+            "modules": 3,
+            "source_ids": [
+              "mb-310-path-budgeting"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-fixed-assets",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-fixed-assets",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-fixed-assets/",
+            "title": "Administer fixed assets and inventory",
+            "minutes": 296,
+            "modules": 4,
+            "source_ids": [
+              "mb-310-path-assets"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 2910,
+        "module_entries": 37,
+        "distinct_modules": 37,
+        "recommendation": "Catalog estimates support the original five-path sum. Add time for posting and reconciliation practice."
+      },
+      "MB-500": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/mb-500t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/mb-500t00",
+            "status": 200,
+            "title": "Course MB-500T00-A: Develop Finance and Operations Apps with Dynamics 365 - Training | Microsoft Learn",
+            "published_duration": "5 days",
+            "languages": [
+              "English"
+            ],
+            "source_ids": [
+              "mb-500-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn-dynamics.introduction-develop-dynamics-365-finance-operations",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.introduction-develop-dynamics-365-finance-operations",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/introduction-develop-finance-operations/",
+            "title": "Introduction to developing with finance and operations apps",
+            "minutes": 698,
+            "modules": 9,
+            "source_ids": [
+              "mb-500-path-intro"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.build-dynamics-365-finance-operations",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.build-dynamics-365-finance-operations",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/build-finance-operations/",
+            "title": "Build finance and operations apps",
+            "minutes": 1006,
+            "modules": 11,
+            "source_ids": [
+              "mb-500-path-build"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.extending-dynamics-365-finance-operations",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.extending-dynamics-365-finance-operations",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/extending-finance-operations/",
+            "title": "Extend finance and operations apps",
+            "minutes": 344,
+            "modules": 4,
+            "source_ids": [
+              "mb-500-path-extend"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.connect-to-dynamics-365-finance-operations",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.connect-to-dynamics-365-finance-operations",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/connect-finance-operations/",
+            "title": "Connect to finance and operations apps",
+            "minutes": 415,
+            "modules": 7,
+            "source_ids": [
+              "mb-500-path-connect"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.migrate-data-go-live-with-dynamics-365-finance-ops",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.migrate-data-go-live-with-dynamics-365-finance-ops",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/migrate-data-go-live-finance-operations/",
+            "title": "Migrate data and go live with finance and operations apps",
+            "minutes": 309,
+            "modules": 4,
+            "source_ids": [
+              "mb-500-path-migrate"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.configure-analytics-reporting-finance-operations",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.configure-analytics-reporting-finance-operations",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-analytics-reporting-finance-operations/",
+            "title": "Configure and work with analytics and reporting in finance and operations apps",
+            "minutes": 119,
+            "modules": 2,
+            "source_ids": [
+              "mb-500-path-reporting"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 2891,
+        "module_entries": 37,
+        "distinct_modules": 37,
+        "recommendation": "Refresh counts to 9, 11, 4, 7, 4 and 2 with no repeated module UIDs. Replace the older migration overlap statement."
+      },
+      "MB-800": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/mb-800t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/mb-800t00",
+            "status": 200,
+            "title": "Course MB-800T00-A: Manage business solutions with Microsoft Dynamics 365 Business Central - Training | Microsoft Learn",
+            "published_duration": "5 days",
+            "languages": [
+              "English"
+            ],
+            "source_ids": [
+              "mb-800-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.set-up-business-central",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.set-up-business-central",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/set-up-business-central/",
+            "title": "Set up Business Central",
+            "minutes": 342,
+            "modules": 5,
+            "source_ids": [
+              "mb-800-path-setup"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.configure-financials-business-central",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.configure-financials-business-central",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-financials-business-central/",
+            "title": "Configure financials in Business Central",
+            "minutes": 666,
+            "modules": 15,
+            "source_ids": [
+              "mb-800-path-financials"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.configure-sales-purchasing-business-central",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.configure-sales-purchasing-business-central",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-sales-purchasing-business-central/",
+            "title": "Configure sales and purchasing in Business Central",
+            "minutes": 377,
+            "modules": 7,
+            "source_ids": [
+              "mb-800-path-trade-setup"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.process-sales-purchasing-business-central",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.process-sales-purchasing-business-central",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/process-sales-purchasing-business-central/",
+            "title": "Process sales and purchasing in Business Central",
+            "minutes": 776,
+            "modules": 12,
+            "source_ids": [
+              "mb-800-path-trade-operations"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.process-financial-operations-business-central",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.process-financial-operations-business-central",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/process-financial-operations-business-central/",
+            "title": "Process financial operations in Business Central",
+            "minutes": 466,
+            "modules": 9,
+            "source_ids": [
+              "mb-800-path-financial-operations"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 2627,
+        "module_entries": 48,
+        "distinct_modules": 48,
+        "recommendation": "Record 48 placements and the current combined estimate. Distinguish configuring a process from posting transactions."
+      }
+    }
+  }
+}

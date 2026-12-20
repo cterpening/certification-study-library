@@ -22,7 +22,7 @@ upcoming_change_checked: 2026-10-28
 **Lifecycle status:** Active; no retirement or replacement was announced on the official pages checked.<br>
 **Exam page:** [Azure Database Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/) · 100-minute assessment · ten exam languages · annual renewal for the earned role-based certification.<br>
 **Official course:** [DP-300T00 Implement scalable database solutions using Azure SQL](https://learn.microsoft.com/en-us/training/courses/dp-300t00) · four instructor-led days.<br>
-**Practice routing — VERIFY CURRENT (October 28, 2026):** The [credential page](https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/) routes Practice Assessment to AI Skills Navigator with sign-in. No assessment was launched or its question content inspected. Recheck the vendor launch route before relying on an older direct link below; a practice result does not establish coverage of another exam code.<br>
+**Practice routing — VERIFY CURRENT (December 20, 2026):** The [credential page](https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/) routes Practice Assessment to AI Skills Navigator with sign-in. No assessment was launched or its question content inspected. Recheck the vendor launch route before relying on an older direct link below; a practice result does not establish coverage of another exam code.<br>
 
 ## How to use this guide
 
@@ -438,7 +438,7 @@ A baseline is not a single average. Retain peaks, percentiles, concurrency and w
 |---|---|---|
 | Azure Monitor metrics | Is the Azure resource approaching compute, storage, connection or service limits over time? | Aggregated platform metrics; limited query detail |
 | Diagnostic/resource logs | What control/service/security events were emitted and routed? | Must enable correct categories/destination; cost/retention apply |
-| Database watcher | What near-real-time fleet-level Azure SQL database/MI performance datasets show the issue? | Requires watcher, target connectivity/auth, data store, permissions and current regional support |
+| Database watcher | What near-real-time fleet-level Azure SQL database/MI performance datasets show the issue? | Existing installations only. Check collection, permissions and the retirement plan. |
 | DMVs | What is happening in engine memory now/recently? | Often reset on restart/failover; scope/permissions/platform differences |
 | Query Store | Which query/plan/runtime/wait history regressed? | Capture mode, storage quota, cleanup and aggregation determine evidence |
 | Extended Events | Which precisely filtered engine events/actions prove the behavior? | Poor filtering/target sizing can add overhead or lose events |
@@ -450,9 +450,9 @@ Use [Azure SQL monitoring and tuning](https://learn.microsoft.com/en-us/azure/az
 
 ### Configure database watcher
 
-Database watcher is a managed monitoring capability for Azure SQL Database and SQL Managed Instance that queries SQL system views and sends datasets to Azure Data Explorer or a Real-Time Analytics database in Fabric according to current support.
+**VERIFY CURRENT.** The [database watcher overview](https://learn.microsoft.com/en-us/azure/azure-sql/database-watcher-overview?view=azuresql) says Microsoft disabled creation and editing on November 9, 2026. Existing watchers can collect until April 30, 2027, when they stop permanently. The preview will retire without reaching general availability. Plan the transition to Database Hub in Microsoft Fabric before that date.
 
-Plan:
+For a configuration question, trace an existing watcher from the SQL system views to Azure Data Explorer or Fabric Eventhouse. Review these settings in an inventory or an exported configuration.
 
 1. target scope, tenant/subscription, supported region and target tier;
 2. watcher's managed identity or SQL authentication and least permissions;
@@ -461,13 +461,13 @@ Plan:
 5. datasets, dashboards, query/alert requirements and operator ownership;
 6. target overhead, collection gaps and monitoring of the watcher itself.
 
-After deployment, generate a known workload, verify samples in the expected dataset/table, inspect dashboard/query, create an actionable alert and test its action group. A provisioned watcher without target connectivity is not monitoring.
+Reconcile recent samples with a known workload and inspect the alert history. For the replacement, compare target coverage and timestamps, then recreate and test required alerts before retiring the old rules.
 
-**VERIFY CURRENT (September 27):** The database watcher overview and both Azure SQL release channels explicitly label the service preview; appearing in the blueprint does not make it GA. Supported regions, target types, data stores, datasets, private connectivity and alert templates change. Start with the [database watcher overview](https://learn.microsoft.com/en-us/azure/azure-sql/database-watcher-overview?view=azuresql).
+Stopping collection leaves existing alert rules and data stores in place. Assign owners to review retention, continuing storage costs and alert cleanup. Preserve required monitoring evidence before decommissioning any resource.
 
 #### Worked example — count targets and prove collection
 
-A fleet has 80 primary databases and 30 readable secondaries to monitor. Each replica is a separate target: **110 targets**, exceeding the current 100-per-watcher limit. Use at least two watchers, with an explicit target inventory and permissions. A shared data store does not remove each watcher's limit. Targets can span subscriptions in the same Entra tenant. Include data-store, alert and network charges even though the watcher itself is free.
+A fleet has 80 primary databases and 30 readable secondaries to monitor. Each replica is a separate target: **110 targets**, exceeding the current 100-per-watcher limit. A legacy design needed at least two watchers. A shared store would not increase the limit. If the inventory shows only one watcher, identify the missing targets. Include those gaps in the Database Hub migration plan.
 
 After a known test workload, compare expected target IDs with fresh samples. One healthy dashboard does not establish that all 110 targets are collecting. Preserve collection time, replica identity and missing-target evidence; an empty dataset is not evidence of zero activity.
 
@@ -566,7 +566,7 @@ Never use repair options as a routine response. Preserve damaged databases/logs/
 
 An illustrative index falls from 10,000 to 6,000 used pages: 40% fewer pages. That is not a promised 40% query speedup or a smaller allocated file. Compare logical reads, latency, log/CPU overhead and concurrency under the same workload. Keep needed statistics and integrity work; evaluate any remaining targeted index work separately. Disabling compaction stops future work rather than restoring the former page layout.
 
-> **Related item:** **Confirmed — VERIFY CURRENT (October 28, 2026).** [Automatic index compaction](https://learn.microsoft.com/en-us/sql/relational-databases/indexes/automatic-index-compaction?view=sql-server-ver17) is now generally available for Azure SQL Database according to the [release ledger](https://learn.microsoft.com/en-us/azure/azure-sql/database/doc-changes-updates-release-notes-whats-new?view=azuresql). The feature documentation includes SQL Database, Managed Instance with Always-up-to-date policy, and Fabric SQL database. It remains disabled by default. Page density, statistics, fragmentation and file size remain distinct; GA does not make every index or platform eligible.
+> **Related item:** **Confirmed — VERIFY CURRENT (December 20, 2026).** [Automatic index compaction](https://learn.microsoft.com/en-us/sql/relational-databases/indexes/automatic-index-compaction?view=sql-server-ver17) is now generally available for Azure SQL Database according to the [release ledger](https://learn.microsoft.com/en-us/azure/azure-sql/database/doc-changes-updates-release-notes-whats-new?view=azuresql). The [Managed Instance release notes](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/doc-changes-updates-release-notes-whats-new?view=azuresql) also list general availability for instances on the Always-up-to-date policy. The feature documentation includes SQL Database, Managed Instance with Always-up-to-date policy, and Fabric SQL database. It remains disabled by default. Page density, statistics, fragmentation and file size remain distinct; GA does not make every index or platform eligible.
 
 ### Use automatic tuning and Intelligent Query Processing safely
 
@@ -945,11 +945,11 @@ Choose active geo-replication/failover group in an Azure sandbox or AG/log shipp
 
 ### Lab 9 — Diagnose monitoring evidence and internal probes
 
-In a disposable supported environment, inventory watcher targets and prove a known workload reaches the expected dataset. Compare Query Store results with weighted aggregation. Where available, enable Intelligent Insights export and explain a sample's time/query identity; document lack of an emitted sample rather than inventing one. Inspect MI logs for the documented internal connectivity tests, which intentionally use a nonexistent `AzureSQLConnectivityChecker` login and expect error 18456.
+Use read-only access to an existing watcher or a supplied inventory and historical samples. Compare target names and timestamps with a known workload. If no dataset is available, use the 110-target example and mark collection unverified. Do not create or modify a watcher. Compare Query Store results with weighted aggregation. Where available, enable Intelligent Insights export and explain a sample's time/query identity; document lack of an emitted sample rather than inventing one. Inspect MI logs for the documented internal connectivity tests, which intentionally use a nonexistent `AzureSQLConnectivityChecker` login and expect error 18456.
 
 Match principal, instance, source subnet, cadence and documented event signature before classifying an event. A username alone is not proof of trusted origin. Do not create that login, allow external access, or suppress all 18456 failures. These internal probes do not test the application's external path or authorization. [Current MI test documentation](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/connectivity-testing-overview?view=azuresql) describes two additional addresses per VM group and tests that need free subnet capacity; results are internal, not Service/Resource Health status.
 
-**Evidence:** target coverage, timestamps, aggregation calculation, probe classification and an unrelated failure retained for investigation. **Cleanup:** disable lab exports/watchers/alerts and remove disposable storage/resources after preserving the evidence.
+**Evidence:** target coverage, timestamps, aggregation calculation, probe classification and an unrelated failure retained for investigation. **Cleanup:** disable only your own disposable lab exports and alerts and remove disposable storage/resources after preserving the evidence.
 
 ### Lab 10 — Compare maintenance and recovery policies
 
@@ -1012,7 +1012,7 @@ These are original reasoning checks based on public objectives, not recalled exa
 ### Additional reasoning checks
 
 29. **Is Intelligent Insights the retired Azure Monitor SQL Insights product?** No. Its SQLInsights diagnostic log remains a separately documented preview feature; verify region and destination.
-30. **Can one watcher cover 80 primaries plus 30 readable secondaries?** No under the current 100-target limit: plan at least two watchers and verify all 110 targets.
+30. **Can one watcher cover 80 primaries plus 30 readable secondaries?** No. A single legacy watcher supported 100 targets. Account for all 110 in the replacement plan. New watchers cannot be created.
 31. **What is the combined mean of 100 ten-millisecond executions and one one-second execution?** About 19.80 ms; retain the outlier separately and avoid an unweighted 505-ms mean.
 32. **Does compaction replace statistics and integrity checks?** No; evaluate page-density benefits and maintain independent tasks as required.
 33. **Can an MI SQL Server 2022 policy assume recent automatic backup immutability?** No; the current feature supports Always-up-to-date/SQL Server 2025 MI policies, and also excludes SQL Database Hyperscale.
@@ -1145,8 +1145,8 @@ Estimated times describe content consumption or a reasonable assessment session,
 |---|---|---:|---|
 | [Official DP-300 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300) | Free; current October 27 outline, earlier April bytes archived | 45–75 min to map; 10–15 min weekly | Coverage checklist, weights, changes and official links |
 | [Azure Database Administrator Associate page](https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/) | Free | 20–30 min; recheck before scheduling | Current status, 100-minute exam, practice and renewal links |
-| [DP-300T00 course and self-directed modules](https://learn.microsoft.com/en-us/training/courses/dp-300t00) | Modules free; instructor-led access varies | **4 instructor-led days**; plan 35–55 hr self-paced with labs | Structured official path across all five domains |
-| [Microsoft free DP-300 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-300/practice/assessment?assessment-type=practice&assessmentId=58) | Free; sign-in may be required | 45–90 min per attempt; 4–8 hr with remediation | Baseline, then diagnose weak objectives from explanations |
+| [DP-300T00 course and self-directed modules](https://learn.microsoft.com/en-us/training/courses/dp-300t00) | Modules free; instructor-led access varies | **4 instructor-led days**. 6 paths, 19 module entries, 22h 03m in the December 20 Learn catalog. Allow 35–55 hours with labs. | Structured official path across all five domains |
+| [Microsoft free DP-300 legacy Learn assessment](https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-300/practice/assessment?assessment-type=practice&assessmentId=58) | Legacy questions are no longer updated. Use signed-in AI Skills Navigator via the credential page. | 45–90 min per attempt; 4–8 hr with remediation | Baseline, then diagnose weak objectives from explanations |
 | [Exam Readiness Zone DP-300 search](https://learn.microsoft.com/en-us/shows/exam-readiness-zone/?terms=DP-300) | Free | Estimate 2–4 hr plus notes | Objective review; verify recording date against April 2026 |
 | [Azure SQL documentation](https://learn.microsoft.com/en-us/azure/azure-sql/) and [SQL Server documentation](https://learn.microsoft.com/en-us/sql/sql-server/?view=sql-server-ver17) | Free | Select 15–40 hr by gap | Current behavior, prerequisites, limitations and implementation details |
 
@@ -1177,7 +1177,7 @@ Estimated times describe content consumption or a reasonable assessment session,
 | Reading | Why it helps | Exercise and current boundary |
 |---|---|---|
 | [Stop defragmenting and start living](https://techcommunity.microsoft.com/blog/azuresqlblog/stop-defragmenting-and-start-living-introducing-auto-index-compaction/4500089), Dimitri Furman, Microsoft Azure SQL Blog, March 18, 2026 | Connects page density to workload cost through an illustrated experiment | Budget 30–45 minutes for narrative and measurement design. Identify controls and compare your own repeated workload; the author's measurements are not a guaranteed speedup. Reconcile the headline with the current compaction limitations and statistics requirements. Narrative/results reviewed; appendix linked, not executed. |
-| [Introducing database watcher for Azure SQL](https://techcommunity.microsoft.com/blog/azuresqlblog/introducing-database-watcher-for-azure-sql/4085637), Dimitri Furman, Microsoft Azure SQL Blog, March 20, 2024 | Explains the telemetry path and why managing a monitoring VM can be undesirable | Budget 20–30 minutes. Draw target → watcher → store → dashboard/alert and identify permission, cost and missing-sample evidence. Its roadmap is historical: current docs already describe alerts, and old SQL Insights status is outdated. Read current target limits/preview status before Lab 9. |
+| [Introducing database watcher for Azure SQL](https://techcommunity.microsoft.com/blog/azuresqlblog/introducing-database-watcher-for-azure-sql/4085637), Dimitri Furman, Microsoft Azure SQL Blog, March 20, 2024 | Explains the telemetry path and why managing a monitoring VM can be undesirable | Budget 20–30 minutes. Draw target → watcher → store → dashboard/alert and identify permission, cost and missing-sample evidence. Its roadmap is historical: current docs already describe alerts, and old SQL Insights status is outdated. Check the retirement guidance before Lab 9. Use the diagram for existing installations only. |
 
 **Resource verification:** Public listings and documentation were checked, not paid lessons, practice questions or video transcripts. The three O'Reilly/Udemy item fetches were blocked; their old dates/runtimes are historical. Whizlabs, O'Reilly's general certification catalog, practice-assessment and several channel pages returned only shells or metadata. Displayed study-hour ranges are our planning estimates, not newly measured course durations. Both blogs supplement the blueprint; they do not define exam scope.
 
