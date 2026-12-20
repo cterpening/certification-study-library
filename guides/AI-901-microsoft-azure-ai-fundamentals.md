@@ -468,13 +468,13 @@ def transcribe_short(recognizer):
 
 Record a sanitized cancellation diagnostic separately; do not treat no-match/error as an empty successful transcript. The quickstart's one-shot operation ends on silence or after up to 30 seconds. Choose continuous or another supported transcription path for longer input. This fragment does not configure audio, credentials, cancellation or synthesis.
 
-A deployed multimodal voice model can accept spoken prompts without your application chaining separate STT and TTS services. Confirm its input/output audio formats and model support, test silence/interruptions and protect transcripts. The [voice prompt-agent quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-voice-agent) is **preview**, requires project/region access and uses a different voice SDK surface; its current examples require Projects 2.7.0 or later. A hosted Voice Live integration's GA announcement is not proof that this separate feature is GA.
+A deployed multimodal voice model can accept spoken prompts without your application chaining separate STT and TTS services. Confirm its input/output audio formats and model support, test silence/interruptions and protect transcripts. The [voice prompt-agent quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-voice-agent) describes generally available voice agents. Inline subagents remain in preview. The Python examples require `azure-ai-projects[voice]>=2.11.0`. Check feature dependencies before adopting a template.
 
 #### Worked portal check: one spoken turn through a multimodal model
 
-**VERIFY CURRENT — preview.** With a permitted Foundry project, **Foundry User** access, an available voice model and region/subscription preview eligibility, open **Agents → Build an agent → Voice**, create the agent and open its playground. Set a narrow instruction: “Describe the difference between a transcript and a summary; ask for clarification when audio is unclear.” Review the model, input/output audio, transcription, turn detection and voice settings before opening a live session. Speak the question, listen to the response and inspect the conversation/trace. [Voice prompt-agent quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-voice-agent)
+**VERIFY CURRENT.** With a permitted Foundry project, **Foundry User** access, an available voice model and a supported region and subscription, open **Agents → Build an agent → Voice**, create the agent and open its playground. Set a narrow instruction: “Describe the difference between a transcript and a summary; ask for clarification when audio is unclear.” Review the model, input/output audio, transcription, turn detection and voice settings before opening a live session. Speak the question, listen to the response and inspect the conversation/trace. [Voice prompt-agent quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-voice-agent)
 
-**Answer check:** confirm that audio reached the selected model/session and that a spoken response was produced. Repeat with silence, an interruption and an ambiguous phrase; retain distinct outcomes and verify that interrupted playback does not imply backend cancellation. Interaction mode cannot be changed on the existing agent after creation; create a separate voice agent when needed. This optional preview exercise is not a claim that the blueprint requires this particular preview surface. No microphone, live session or model was exercised here.
+**Answer check:** confirm that audio reached the selected model/session and that a spoken response was produced. Repeat with silence, an interruption and an ambiguous phrase; retain distinct outcomes and verify that interrupted playback does not imply backend cancellation. Interaction mode cannot be changed on the existing agent after creation; create a separate voice agent when needed. This is optional practice with the current portal. No microphone, live session or model was exercised here.
 
 ### Worked example 3: Measure speech errors and meaning
 
@@ -797,8 +797,8 @@ These original practice scenarios are not recalled exam questions. Explain your 
 26. **Does stopping spoken playback undo a completed tool call?**
    No. Reconcile backend state and use approval/idempotency controls appropriate to the action.
 
-27. **Are all voice prompt agents GA because a related Voice Live integration is GA?**
-   No. Feature-specific documentation still marks voice prompt agents preview.
+27. **Does the availability of voice agents establish that every template feature is generally available?**
+   No. Voice agents are generally available, but a template using inline subagents still depends on a preview feature.
 
 28. **Can every image-input model generate images?**
    No. Check separate input/output modalities and the supported generation operation.
@@ -958,11 +958,11 @@ Pair the RAG concepts in the [AI concepts path](https://learn.microsoft.com/en-u
 
 | Resource | Access | Estimated time | Best use and caveat |
 |---|---|---:|---|
-| [Microsoft Learn — AI-901 course](https://learn.microsoft.com/en-us/training/courses/ai-901t00) | Free self-study; instructor-led options vary | 1 day (official course) | Current objective-aligned foundation and implementation sequence |
+| [Microsoft Learn — AI-901 course](https://learn.microsoft.com/en-us/training/courses/ai-901t00) | Free self-study; instructor-led options vary | 1 day instructor-led. 2 paths, 15 module entries, 10h 20m in the December 20 Learn catalog before practice | Current objective-aligned foundation and implementation sequence |
 | [Microsoft — AI-901 Practice Assessment on AI Skills Navigator](https://aiskillsnavigator.microsoft.com/credentials/cert-83587e0a0754cfee561ade3e27d9fa1cdaf15ae03be52d2413b2b858d1b4eda4) | Free Microsoft account | About 1–2 hours for an attempt and review | Repeatable official readiness check; AI Skills Navigator sign-in is required, and the blueprint and product documentation remain authoritative |
 | [Microsoft Learn AI-901 certification material](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/) | Free | About 10–14 hours | Official scope anchor; complete current Foundry exercises rather than relying on AI-900 modules |
-| [Microsoft Learn — AI concepts](https://learn.microsoft.com/en-us/training/paths/ai-concepts/) | Free | Budget 4–6 hours including notes (editorial estimate) | Seven modules; current total runtime not exposed. Concepts path across the workloads in the first domain |
-| [Microsoft Learn — AI applications and agents](https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/) | Free | Budget 6–10 hours including labs (editorial estimate) | Seven modules; current total runtime not exposed. Implementation path across Foundry, apps/agents, text, speech, vision, extraction, and Foundry IQ knowledge retrieval |
+| [Microsoft Learn — AI concepts](https://learn.microsoft.com/en-us/training/paths/ai-concepts/) | Free | Budget 4–6 hours including notes (editorial estimate) | Seven modules, 3h 51m catalog estimate. Concepts path across the workloads in the first domain |
+| [Microsoft Learn — AI applications and agents](https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/) | Free | Budget 6–10 hours including labs (editorial estimate) | Eight modules, 6h 29m catalog estimate. Implementation path across Foundry, apps/agents, text, speech, vision, extraction, Foundry IQ knowledge retrieval and voice agents |
 | [O'Reilly — Azure AI Fundamentals AI-901](https://www.oreilly.com/videos/azure-ai-fundamentals/9781807782979/) | Subscription | 4 hours 4 minutes | Anand Rao Nednur, April 2026; indexed public outline only, direct access blocked. Verify current SDK demos before purchase |
 | [Udemy — AI-901 by Christopher Nett](https://www.udemy.com/course/ai-901-azure-ai-fundamentals/) | Purchase or subscription | About 6 hours 20 minutes | Christopher Nett; indexed outline: June 2026, 12 sections/49 lectures. Direct access blocked; lessons not watched |
 | [Udemy — AI-901 exam prep by Kuljot Singh Bakshi](https://www.udemy.com/course/azure-ai-fundamentals-exam-prep/) | Purchase or subscription | About 6 hours 54 minutes | Kuljot Singh Bakshi; indexed outline: July 2026, 11 sections/47 lectures. Direct access blocked; lessons not watched |

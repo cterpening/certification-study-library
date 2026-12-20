@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: source-validated
-last_verified: 2026-10-28
+last_verified: 2026-12-20
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_checked: 2026-12-20
 ---
 
 # HashiCorp Certified: Terraform Associate (004) Study Guide
@@ -732,6 +732,7 @@ This is a curated starting point, not a complete list, and it is not meant to be
 | Resource | Access | Estimated time | Best use and caveat |
 |---|---|---:|---|
 | [HashiCorp Terraform Associate 004 learning path](https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-study-004) | Free; some HCP exercises require a free account and cloud-provider tutorials may require a sandbox | About 18–30 hours (library estimate from the listed reading and tutorials; HashiCorp does not publish one combined runtime) | Authoritative ordered preparation across all eight domains; choose one provider for basic tutorials because provider-specific knowledge is not required |
+| [Terraform Academy editorial team, practical 004 roadmap](https://www.terraformacademy.app/max/guides/terraform-associate-004-study-roadmap.html) | Public article. Linked practice may require an account or payment. | 5–10 minutes, library estimate | Use the four stages to spot gaps in configuration, state, module interfaces and collaboration. For each weak area, choose a HashiCorp tutorial and predict a plan result before running it. The publisher submitted this AI-assisted article, reviewed November 30, 2026. It covers only part of the official checklist. |
 | [HashiCorp 004 content list](https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-review-004) | Free | About 2–4 hours for one active objective/documentation pass | Best scope checklist and targeted remediation map; the page's displayed six-minute read time does not include following its documentation and tutorial links |
 | [HashiCorp 004 sample questions](https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-questions-004) | Free | About 30–60 minutes including documentation-backed review | Official format orientation for true/false, multiple-choice, and multiple-answer items; too small to be a complete readiness measure |
 | [HashiCorp — Introduction to Terraform](https://www.youtube.com/watch?v=ZFLWA1kQ3ls) | Free | About 22 minutes | First-party visual orientation to IaC, Terraform, providers, registry, and HCP Terraform; not an objective-complete certification course |

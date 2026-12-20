@@ -180,7 +180,7 @@ Configure target customer profile/criteria, included leads, data/research source
 
 Interpret actions through evidence: what the agent researched, how it assessed fit, whether/when it engaged and why it handed off or stopped. A recommendation is not ground truth. Monitor volume, research success, engagement, handoff, conversion, opt-out/complaints, failures, latency, consumption and subgroup outcomes. Calibrate or stop when results violate thresholds.
 
-The [setup procedure](https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-qualification-agent) requires an Entra app, a Dataverse application user with the documented AISalesPerson role, allowed connectors and appropriate seller permissions. Engage adds a shared mailbox and server-side synchronization. Even research-only email drafting needs synchronization. The current procedure allows upgrading research-only to engage, not downgrading it. **Stop prevents new intake; in-flight leads can continue to handoff or supervisor review.** Include pending runs, sender identity and escalation in the shutdown plan; the stop button alone does not prove all outbound work has ceased.
+The [setup procedure](https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-qualification-agent) requires an Entra app, a Dataverse application user with the documented AISalesPerson role, allowed connectors and appropriate seller permissions. Engage adds a shared mailbox and server-side synchronization. Even research-only email drafting needs synchronization. The current procedure allows upgrading research-only to engage, not downgrading it. **Stop prevents new assignments and affects ongoing processing.** Review leads in progress before stopping. A handoff or supervisor review is not guaranteed. Include pending runs, sender identity and escalation in the shutdown plan; the stop button alone does not prove all outbound work has ceased.
 
 [Handoff criteria](https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-qualification-agent-handoff-criteria) distinguish target-customer fit from BANT: budget, authority, need and timeline. The agent evaluates need and timeline before budget and authority. When both purchase interest and BANT are selected, both must pass; with BANT omitted, purchase-interest signals drive that assessment. Custom criteria can use supported fields or public URLs, but nested relationships are unsupported. Update criteria before deleting referenced custom fields.
 
@@ -219,13 +219,13 @@ The [current setup](https://learn.microsoft.com/en-us/dynamics365/sales/configur
 
 [Knowledge-source configuration](https://learn.microsoft.com/en-us/dynamics365/sales/configure-sqa-knowledge-source) separates research, outreach and reply sources. Qualification and Opportunity agents share account-research sources: removing one can affect both. For linked document knowledge, use the supported SharePoint option; a connector labelled SharePoint or OneDrive does not establish that OneDrive is supported here. Opportunity instances can filter sources with `agentProfileId`; check General versus Conditional usage before publishing.
 
-> **Unresolved official-source conflict:** The same knowledge article’s custom-field research section says Opportunity Agent does not support custom fields and immediately instructs readers to add them. Keep that capability unverified for a required design until Microsoft clarifies it and a controlled tenant check confirms it. This does not negate separately documented Qualification Agent custom handoff criteria.
+> **Opportunity research.** The knowledge article now scopes custom research fields to Sales Opportunity Agent. Under **Advanced > Research > Add fields to include**, select fields on Opportunity or related entities. Distinguish the fields used to research a deal from the separate handoff criteria in Qualification Agent.
 
 ### Worked example — explicit competitor data changes the research route
 
 **Confirmed — VERIFY CURRENT (October 28, 2026).** A synthetic opportunity explicitly identifies competitor North. The current [knowledge-source procedure](https://learn.microsoft.com/en-us/dynamics365/sales/configure-sqa-knowledge-source) gives that record-level competitor priority; a broader configured competitor list does not mean every listed competitor is researched. Remove the explicit competitor only in a test copy and compare the history/web-based route. Inspect source records, close descriptions and the selected competitors before treating a win-rate insight as representative of the whole market.
 
-**Proposed practice extension — not executed:** Extend the opportunity-research lab with explicit-competitor versus blank-competitor copies. Record selected competitors, supporting closed records and any missing history. Keep custom-field research optional/tabletop while the same-page contradiction remains unresolved.
+**Proposed practice extension — not executed:** Extend the opportunity-research lab with explicit-competitor versus blank-competitor copies. Record selected competitors, supporting closed records and any missing history. Add one permitted field on a related entity and compare the research output with the field omitted.
 
 **Answer checkpoint:** Why can two otherwise similar opportunities produce different competitor research? Record-level competitor data can select a different route; compare inputs before blaming the model.
 
@@ -327,7 +327,7 @@ Field sellers need mobile updates, Teams calls, quote approval and regional anal
 8. **Extension:** Design a flow, embedded Power Apps interaction and contextual Power BI report; add mobile/calling/SMS prerequisites and an ALM/security test plan.
 
 9. **Assignment and scoring:** Reproduce examples 2–3 offline, then in a permitted test environment inspect rule order, backlog behavior, seller schedules, excluded training records and delayed data arrival. Record actual eligibility rather than changing labels to meet a minimum.
-10. **Evaluation and transition:** Create the blog-derived assessment rubric, compare research-only handoffs with engage-mode gates, reconcile capacity/currency examples, and review a continuity plan against the published September and October retirement milestones. Keep the Opportunity custom-field contradiction as an unresolved acceptance item.
+10. **Evaluation and transition:** Create the blog-derived assessment rubric, compare research-only handoffs with engage-mode gates, reconcile capacity/currency examples, and review a continuity plan against the published September and October retirement milestones. Verify Opportunity research field selection separately from handoff criteria.
 
 **Execution record:** This review checked the six synthetic examples and resource arithmetic offline. It did not configure a tenant, send email/SMS, place calls, train a model, run an agent or execute the ten infrastructure labs.
 
@@ -419,7 +419,7 @@ Field sellers need mobile updates, Teams calls, quote approval and regional anal
 37. Markup divides profit by cost; margin divides it by selling price. For cost 80, the example yields 100 versus approximately 106.67.
 38. No. The documented rule applies to records created or updated after activation and is processed on a polling cycle.
 39. Filtered-out or abandoned-process records do not count; the example leaves only 39 eligible qualified outcomes.
-40. No. New intake stops, but existing orchestrations can continue; examine pending work and the outbound path.
+40. Stop blocks new assignments and affects work in progress. Check each pending lead and the outbound path before assuming cancellation or handoff.
 41. No. The documented research-only workflow hands off after research/drafting regardless of fit.
 42. Initial processing spans the configured scope; instances share capacity/knowledge, and shared source edits can affect another agent.
 43. No. Existing Close instances are removed October 30; Development activation has separate preview, identity, licensing and Frontier requirements.
@@ -439,7 +439,7 @@ Field sellers need mobile updates, Teams calls, quote approval and regional anal
 - [ ] I can select mobile, Teams calling, SMS and Power Platform extension patterns.
 - [ ] I verify appointment details, license/plan, feature availability, capacity, credits and billing immediately before use.
 - [ ] I reconcile agent handoffs, CRM qualification, completed runs and booked revenue as separate outcomes.
-- [ ] I can explain the Close Agent retirement and the unresolved Opportunity custom-field support boundary.
+- [ ] I can explain the Close Agent retirement and how to scope custom fields for Opportunity research.
 - [ ] I use original practice and source review without seeking live exam content.
 
 ## Key terms and phrases
@@ -519,7 +519,7 @@ Field sellers need mobile updates, Teams calls, quote approval and regional anal
 
 ### October 28 learning route and evidence task
 
-The current [AB-210 course](https://learn.microsoft.com/en-us/training/courses/ab-210t00) still lists **three instructor-led days**. Its four paths retain 13 modules: 3 for configuration, 3 for leads, 4 for deals and 3 for extensions. Direct path bodies did not expose a fresh combined runtime, so keep 12 hours 3 minutes as historical metadata. A current training outline can still teach a retiring feature: the [deal-execution path](https://learn.microsoft.com/en-us/training/paths/win-deals-ai-sales/) continues to name Sales Close Agent. Use the blueprint for required learning and this guide’s dated lifecycle evidence for whether a new tenant implementation remains appropriate.
+The current [AB-210 course](https://learn.microsoft.com/en-us/training/courses/ab-210t00) still lists **three instructor-led days**. Its four paths retain 13 modules: 3 for configuration, 3 for leads, 4 for deals and 3 for extensions. The December 20 Learn catalog estimates 11 hours 51 minutes across those paths. A current training outline can still teach a retiring feature: the [deal-execution path](https://learn.microsoft.com/en-us/training/paths/win-deals-ai-sales/) continues to name Sales Close Agent. Use the blueprint for required learning and this guide’s dated lifecycle evidence for whether a new tenant implementation remains appropriate.
 
 **Original worksheet (about 30–45 minutes, editorial estimate):** Select three lesson actions. Record the objective, intended business outcome, record/identity boundary, product-lifecycle evidence, safe substitute/tabletop action and observable completion evidence. Put the retiring-agent action beside a current deployment action so their purposes remain explicit.
 
@@ -540,4 +540,4 @@ This is not a complete list and is not meant to be consumed in full. Choose one 
 | [Udemy AB-210 by Hamdy Khaled](https://www.udemy.com/course/ab-210-dynamics-365-sales-ai-consultant-2026/) | Paid; price varies | Previously listed 4 hours 54 minutes; page access-blocked September 28 |
 | [Partner Skilling Hub](https://www.skilling-hub.com/en-US) | Partner login required | Verify current session start/end time after sign-in |
 
-The four official paths previously listed **12 hours 3 minutes** in total; their currently fetched path pages expose 13 modules (3 + 3 + 4 + 3) without those durations, so treat that time as historical. Allow roughly **30–50 hours** with tenant configuration and labs; this is a planning estimate, not an executed-study measurement. The three-day course currently lists seven languages. Both Udemy pages were access-blocked, so current runtime, content quality and assessment originality were not reverified; retain them as candidates to evaluate before purchase. The September 28 observation that the Practice Assessment was unavailable is historical: the October 28 exam-page listing advertises it through AI Skills Navigator with sign-in. The assessment itself was not opened or tested. No exact current AB-210 path from Pluralsight, O'Reilly, MeasureUp or Whizlabs was independently verified in the September 28 search. The Partner Skilling Hub returned a login shell, not a verified current AB-210 session. Several marketplaces advertise hundreds or thousands of questions or “valid” material; those were deliberately excluded. Reject recalled live questions, pass guarantees and unsupported banks.
+Allow roughly **30–50 hours** with tenant configuration and labs; this is a planning estimate, not an executed-study measurement. The three-day course currently lists seven languages. Both Udemy pages were access-blocked, so current runtime, content quality and assessment originality were not reverified; retain them as candidates to evaluate before purchase. The September 28 observation that the Practice Assessment was unavailable is historical: the October 28 exam-page listing advertises it through AI Skills Navigator with sign-in. The assessment itself was not opened or tested. No exact current AB-210 path from Pluralsight, O'Reilly, MeasureUp or Whizlabs was independently verified in the September 28 search. The Partner Skilling Hub returned a login shell, not a verified current AB-210 session. Several marketplaces advertise hundreds or thousands of questions or “valid” material; those were deliberately excluded. Reject recalled live questions, pass guarantees and unsupported banks.

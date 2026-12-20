@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: source-validated
-last_verified: 2026-10-28
+last_verified: 2026-12-20
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_checked: 2026-12-20
 ---
 
 # AZ-305 Designing Microsoft Azure Infrastructure Solutions Study Guide
@@ -18,7 +18,7 @@ upcoming_change_checked: 2026-10-28
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles this complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-03.md#az-305) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#az-305-coverage-record). Source limits and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305) is authoritative.
 
 **Current baseline:** Skills measured as of April 17, 2026<br>
-**Upcoming blueprint change:** None announced on the official study guide as checked October 28, 2026. Current detailed objective text is unchanged.<br>
+**Upcoming blueprint change:** None announced on the official study guide as checked December 20, 2026. Current detailed objective text is unchanged.<br>
 **Certification prerequisite:** Azure Administrator Associate is required for the Azure Solutions Architect Expert certification; it is not a prerequisite merely to sit AZ-305.<br>
 **Official source:** [AZ-305 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305)
 
@@ -166,7 +166,7 @@ Storing a secret in Key Vault is incomplete if the deployment pipeline copies it
 
 #### Key Vault creation and recovery boundaries
 
-With [API version 2026-02-01 and later](https://learn.microsoft.com/en-us/azure/key-vault/general/access-control-default), new vaults default to Azure RBAC. Updating an existing vault with that API does not switch its access model. Make the intended authorization model explicit and test caller data permissions. Earlier control-plane API versions retire February 27, 2027; an API upgrade and an access-model migration are separate changes.
+With [API version 2026-02-01 and later](https://learn.microsoft.com/en-us/azure/key-vault/general/access-control-default), new vaults default to Azure RBAC. Updating an existing vault with that API does not switch its access model. Make the intended authorization model explicit and test caller data permissions. **VERIFY CURRENT.** The [Key Vault retirement notice](https://learn.microsoft.com/en-us/azure/key-vault/general/control-plane-api-retirement) postpones stable control-plane API retirement until further notice. The earlier February 27, 2027 deadline no longer applies to stable versions. Check each preview version separately against the February 28, April 27 and June 27 retirement groups. Upgrading an API and changing a vault’s authorization model are separate decisions.
 
 [Manual Key Vault backup](https://learn.microsoft.com/en-us/azure/key-vault/general/backup) is per object, not a single whole-vault export. Its encrypted backup must be restored within the same Azure subscription and geography; more than 500 historical versions of one object are unsupported. This is not an arbitrary cross-subscription escape path. Document key versions, certificates, identity, network access and restore prerequisites alongside the data that depends on them.
 
@@ -397,7 +397,7 @@ The [Azure asynchronous messaging guide](https://learn.microsoft.com/en-us/azure
 | [Geo-Disaster Recovery](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-geo-dr) | Replicates namespace metadata, not queued or dead-lettered messages. Alias failover breaks the pairing. RBAC assignments and several network/security settings need separate preparation. |
 | [Geo-Replication](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-geo-replication) | Premium replication includes messages and state. Currently one secondary; applications use the primary. Synchronous acknowledgment adds latency and dependency on active replicas; asynchronous replication allows a data-loss window and throttles publishing at its lag threshold. |
 
-Geo-Replication cannot be combined with Geo-Disaster Recovery. Partitioned-namespace Geo-Replication remains public preview and large messages are unsupported in the current feature documentation. Planned promotion catches up first; forced promotion can lose or redeliver messages. Inventory access, network and downstream effects separately from namespace availability.
+Geo-Replication cannot be combined with Geo-Disaster Recovery. Premium supports Geo-Replication for partitioned namespaces. Large messages remain unsupported. The current lag is the largest duration across queues and topics. A display of `--` means the service cannot determine lag. Treat that value as unknown when deciding whether to promote. Planned promotion catches up first; forced promotion can lose or redeliver messages. Inventory access, network and downstream effects separately from namespace availability.
 
 For current implementations, the [Service Bus settlement guidance](https://learn.microsoft.com/en-us/azure/service-bus-messaging/message-transfers-locks-settlement) identifies September 30, 2026 as the retirement of WindowsAzure.ServiceBus, Microsoft.Azure.ServiceBus and com.microsoft.azure.servicebus. Older SDKs can continue without support; SBMP itself cannot be used after the deadline. Plan supported SDK/AMQP migration and verify retry, settlement and duplicate behavior.
 
@@ -756,7 +756,7 @@ Use a disposable subscription where implementation is useful. For every lab, pro
 32. Can an overloaded partition coexist with spare aggregate capacity? **Answer:** Yes. A hot key can saturate one partition; revisit key distribution and transaction/query requirements.
 33. A queue receives 2,400/s and processes 2,000/s for 15 minutes. Backlog? **Answer:** 360,000 messages. At 3,000/s processing with arrivals continuing, catch-up takes another ten minutes.
 34. Does Service Bus Geo-Disaster Recovery replicate queued messages? **Answer:** No. It protects metadata; message/state replication belongs to the separate Geo-Replication feature.
-35. Is all Service Bus Geo-Replication functionality GA? **Answer:** No. The current document still marks partitioned-namespace support public preview; check feature-specific limits.
+35. Does `--` on the Service Bus Geo-Replication page establish a zero-loss window? **Answer:** No. Current lag is unknown. Check replication health and the promotion mode. The configured lag threshold and historical peak cannot establish current lag.
 36. Why can asynchronous replication affect publisher availability? **Answer:** Reaching the configured replication-lag threshold can throttle publishing when the secondary cannot keep up.
 37. Does a producer outbox eliminate duplicate consumer effects? **Answer:** No. Dispatch and delivery may repeat; atomically couple the consumer marker with its business update where possible.
 38. Why use consumer plus event ID for a shared inbox? **Answer:** Independent consumers each need to process an event once within their own business boundary.
@@ -896,8 +896,8 @@ Use [Well-Architected failure mode analysis](https://learn.microsoft.com/en-us/a
 
 | Resource | Access | Estimated time | Best use |
 |---|---|---:|---|
-| [Microsoft Learn AZ-305 course](https://learn.microsoft.com/en-us/training/courses/az-305t00) | Free self-directed content; instructor delivery varies | Published: 4 instructor-led days; plan 20–30 hours reading or 30–45 with case studies/labs | Best official objective-aligned spine; assumes administration experience |
-| [Microsoft free Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/?practice-assessment-type=certification) | Free account | Plan 45–90 minutes including review | Baseline and gap finding; not a substitute for design practice |
+| [Microsoft Learn AZ-305 course](https://learn.microsoft.com/en-us/training/courses/az-305t00) | Free self-directed content; instructor delivery varies | Published: 4 instructor-led days. 6 paths, 24 module entries, 21h 07m in the December 20 Learn catalog. Plan 20–30 hours reading or 30–45 with case studies/labs | Best official objective-aligned spine; assumes administration experience |
+| [Microsoft free practice via AI Skills Navigator](https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/?practice-assessment-type=certification) | Sign in via the credential page. Legacy Learn practice is no longer updated. | Plan 45–90 minutes including review | Baseline and gap finding; not a substitute for design practice |
 | [John Savill AZ-305 Study Cram](https://www.youtube.com/watch?v=vq9LuCM4YP4) | Free | Historical estimate: about 4 hours, not reverified from the accessible video shell; plan 5–7 hours with pauses and current-objective checks | High-density review after primary study; recording predates the 2026 baseline |
 | [John Savill AZ-305 whiteboard](https://github.com/johnthebrit/CertificationMaterials/blob/main/whiteboards/AZ-305-Whiteboard.png) | Free public GitHub resource | Plan 1–2 hours to annotate and reproduce from memory | Visual recall companion to the study cram; reconcile labels with current docs |
 | [Pluralsight AZ-305 certification path](https://www.pluralsight.com/paths/az-305-designing-microsoft-azure-infrastructure-solutions) | Paid/trial or organization access | Public header: 18 hours; five courses total 13h 48m and three labs 4h 15m (18h 03m combined); plan 24–35 hours with review | 2024–2025 courses with 2026 labs; latest listed lab September 18. Compare older course coverage with current docs |

@@ -1,0 +1,1642 @@
+{
+  "checked": "2026-12-20",
+  "guides": {
+    "PL-900": {
+      "guide": "guides/PL-900-microsoft-power-platform-fundamentals.md",
+      "guide_sha256_lf": "59f073d26b578d28c134e7179f89c188b6e884ea3bca589a3ef0814b4b11bee0",
+      "snapshot": "data/objective-snapshots/pl-900-official-objectives.txt",
+      "objective_sha256": "63358b1a13899b97ff3177bb9cefe6ba02237cecdc0405c6f9a5997192dcf14e",
+      "published": "data/objective-snapshots/pl-900-official-objectives.txt",
+      "published_sha256": "63358b1a13899b97ff3177bb9cefe6ba02237cecdc0405c6f9a5997192dcf14e",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900"
+    },
+    "SC-200": {
+      "guide": "guides/SC-200-microsoft-security-operations-analyst.md",
+      "guide_sha256_lf": "29ae8cc2f04b569b3db22e0bb3f00651c096ee07a9f959f2224695f1706dcb41",
+      "snapshot": "data/objective-snapshots/sc-200-official-objectives.txt",
+      "objective_sha256": "b03a3ed9dfac76ede2eceb81987d4b208c20eee1376f8bba7de1039015fd5bc4",
+      "published": "data/objective-snapshots/sc-200-official-objectives.txt",
+      "published_sha256": "b03a3ed9dfac76ede2eceb81987d4b208c20eee1376f8bba7de1039015fd5bc4",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200"
+    },
+    "MS-700": {
+      "guide": "guides/MS-700-managing-microsoft-teams.md",
+      "guide_sha256_lf": "693e4d952208e1810c8d5453e35ff0f2a4a2d5ae214e62f47cd32191e6a313f7",
+      "snapshot": "data/objective-snapshots/ms-700-official-objectives.txt",
+      "objective_sha256": "4b6fdf9cefc58cdaa8fda057e3f654711ee5f70741c9e819fa6c1f62b2a186fe",
+      "published": "data/objective-snapshots/ms-700-official-objectives.txt",
+      "published_sha256": "4b6fdf9cefc58cdaa8fda057e3f654711ee5f70741c9e819fa6c1f62b2a186fe",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-700"
+    },
+    "MS-721": {
+      "guide": "guides/MS-721-collaboration-communications-systems-engineer.md",
+      "guide_sha256_lf": "474b0c6b5b115024d0ae60fd1a06e3aef1088eb36a8d74f8b98aa0efcb3d44f7",
+      "snapshot": "data/objective-snapshots/ms-721-official-objectives.txt",
+      "objective_sha256": "49ebf5eeab3209453f89ef2701f73e2d1e506fa433c0feaaedff8ede8fafd1c1",
+      "published": "data/objective-snapshots/ms-721-official-objectives.txt",
+      "published_sha256": "49ebf5eeab3209453f89ef2701f73e2d1e506fa433c0feaaedff8ede8fafd1c1",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-721"
+    },
+    "MB-820": {
+      "guide": "guides/MB-820-microsoft-dynamics-365-business-central-developer.md",
+      "guide_sha256_lf": "e53e6000f6f74c4395d99ec1b30573afc6ed009f2347959a12a8ad9cac6ccf5e",
+      "snapshot": "data/objective-snapshots/mb-820-official-objectives.txt",
+      "objective_sha256": "8abdd75504bf3fba9c6979a3cefad2b95e8ee45278ea06b103ac6ed8ec27fb6c",
+      "published": "data/objective-snapshots/mb-820-official-objectives.txt",
+      "published_sha256": "8abdd75504bf3fba9c6979a3cefad2b95e8ee45278ea06b103ac6ed8ec27fb6c",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-820"
+    },
+    "MO-110": {
+      "guide": "guides/MO-110-microsoft-word-microsoft-365-apps.md",
+      "guide_sha256_lf": "a43a759af3293cef10dd82d8d99863137059267ce0ae2c731e2dea7135a3af78",
+      "snapshot": "data/objective-snapshots/mo-110-official-objectives.txt",
+      "objective_sha256": "c5016d0c2a76187324de57865fcad9858aa02d49353a61ffc479e64430ee233a",
+      "published": "data/objective-snapshots/mo-110-official-objectives.txt",
+      "published_sha256": "c5016d0c2a76187324de57865fcad9858aa02d49353a61ffc479e64430ee233a",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-word-associate-m365-apps/"
+    },
+    "MO-210": {
+      "guide": "guides/MO-210-microsoft-excel-microsoft-365-apps.md",
+      "guide_sha256_lf": "9b4e32bd433451d578014dcbf40b44c278e93f3d61812c9ba824d3b3783a28b7",
+      "snapshot": "data/objective-snapshots/mo-210-official-objectives.txt",
+      "objective_sha256": "71db2aebfc9e02978f17b80207c9b0bd180775ad9c8486050965a27a5fadc0d7",
+      "published": "data/objective-snapshots/mo-210-official-objectives.txt",
+      "published_sha256": "71db2aebfc9e02978f17b80207c9b0bd180775ad9c8486050965a27a5fadc0d7",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-associate-m365-apps/"
+    },
+    "MO-310": {
+      "guide": "guides/MO-310-microsoft-powerpoint-microsoft-365-apps.md",
+      "guide_sha256_lf": "607a7dbc9c97b1834293290d81210c08fee6796916194e0e9aa7dc4f640b683a",
+      "snapshot": "data/objective-snapshots/mo-310-official-objectives.txt",
+      "objective_sha256": "9ce732345e113b5587ccd794bdfa12dfbb2e95feda7c178566a8132c2f015570",
+      "published": "data/objective-snapshots/mo-310-official-objectives.txt",
+      "published_sha256": "9ce732345e113b5587ccd794bdfa12dfbb2e95feda7c178566a8132c2f015570",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-powerpoint-associate-m365-apps/"
+    },
+    "MO-111": {
+      "guide": "guides/MO-111-microsoft-word-expert-microsoft-365-apps.md",
+      "guide_sha256_lf": "27a1a91ec9e184b882f6552d311b6a56a02eba8db5a923660e7d096483ce7cce",
+      "snapshot": "data/objective-snapshots/mo-111-official-objectives.txt",
+      "objective_sha256": "0db958488191b514b8598df0288463d19a4cc9b1f7fa81b3855850e6945c8fbc",
+      "published": "data/objective-snapshots/mo-111-official-objectives.txt",
+      "published_sha256": "0db958488191b514b8598df0288463d19a4cc9b1f7fa81b3855850e6945c8fbc",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-word-expert-m365-apps/"
+    },
+    "MO-211": {
+      "guide": "guides/MO-211-microsoft-excel-expert.md",
+      "guide_sha256_lf": "8dc5c4d0a5b4f4275f63915c8b16b532963c3e89a309c0acd9101893980544cc",
+      "snapshot": "data/objective-snapshots/mo-211-official-objectives.txt",
+      "objective_sha256": "174e46cb264079c29287f88c0b16eafdeac46dfb7f746bb6323aeec315944e34",
+      "published": "data/objective-snapshots/mo-211-official-objectives.txt",
+      "published_sha256": "174e46cb264079c29287f88c0b16eafdeac46dfb7f746bb6323aeec315944e34",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-expert-m365-apps/"
+    }
+  },
+  "exam": {
+    "checked": "2026-12-20",
+    "scope": "Microsoft public credential pages, study guides, linked MOS PDFs, expiration policy and retired exams list. No listed retirement, beta or mandatory prior credential found for these exams. Separate credential retirement page and MS-700 exam alias timed out. No launch, authenticated access, desktop lab or booking. MOS monitor covers broad domains. Counts here use PDF tasks.",
+    "sources": {
+      "PL-900": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:45 GMT",
+        "sources": [
+          "pl900-certification-page"
+        ],
+        "source-candidates": []
+      },
+      "PL-900-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:45 GMT",
+        "sources": [
+          "pl-900-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "SC-200": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:45 GMT",
+        "sources": [
+          "sc-200-official-credential"
+        ],
+        "source-candidates": []
+      },
+      "SC-200-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:45 GMT",
+        "sources": [
+          "sc-200-official-study-guide"
+        ],
+        "source-candidates": []
+      },
+      "MS-700": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/m365-teams-administrator-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/m365-teams-administrator-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:46 GMT",
+        "sources": [
+          "ms-700-credential"
+        ],
+        "source-candidates": []
+      },
+      "MS-700-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-700",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-700",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:46 GMT",
+        "sources": [
+          "ms-700-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MS-721": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/m365-collaboration-communications-systems-engineer/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/m365-collaboration-communications-systems-engineer/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:46 GMT",
+        "sources": [
+          "ms-721-credential"
+        ],
+        "source-candidates": []
+      },
+      "MS-721-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-721",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-721",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:46 GMT",
+        "sources": [
+          "ms-721-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MB-820": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-developer-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-developer-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:48 GMT",
+        "sources": [
+          "mb-820-credential"
+        ],
+        "source-candidates": []
+      },
+      "MB-820-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-820",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-820",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:48 GMT",
+        "sources": [
+          "mb-820-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MO-110": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-word-associate-m365-apps/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/mos-word-associate-m365-apps/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:51 GMT",
+        "sources": [
+          "mo-110-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MO-210": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-associate-m365-apps/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-associate-m365-apps/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:51 GMT",
+        "sources": [
+          "mo-210-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MO-310": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-powerpoint-associate-m365-apps/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/mos-powerpoint-associate-m365-apps/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:53 GMT",
+        "sources": [
+          "mo-310-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MO-111": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-word-expert-m365-apps/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/mos-word-expert-m365-apps/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:11:55 GMT",
+        "sources": [
+          "mo-111-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MO-211": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-expert-m365-apps/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-expert-m365-apps/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:12:01 GMT",
+        "sources": [
+          "mo-211-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MS-721-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-721/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/m365-collaboration-communications-systems-engineer/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:12:10 GMT",
+        "sources": [
+          "ms-721-credential"
+        ],
+        "source-candidates": []
+      },
+      "MB-820-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-820/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-developer-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:12:16 GMT",
+        "sources": [
+          "mb-820-credential"
+        ],
+        "source-candidates": []
+      },
+      "PL-900-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-900/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:12:20 GMT",
+        "sources": [
+          "pl900-certification-page"
+        ],
+        "source-candidates": []
+      },
+      "SC-200-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-200/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:12:31 GMT",
+        "sources": [
+          "sc-200-official-credential"
+        ],
+        "source-candidates": []
+      },
+      "MS-700-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-700/",
+        "issue": "HTTPSConnectionPool(host='learn.microsoft.com', port=443): Read timed out. (read timeout=20)",
+        "sources": [],
+        "source-candidates": []
+      },
+      "retire": {
+        "url": "https://learn.microsoft.com/en-us/credentials/support/credential-retirement",
+        "issue": "HTTPSConnectionPool(host='learn.microsoft.com', port=443): Read timed out.",
+        "sources": [
+          "ab-410-credential-retirement"
+        ],
+        "source-candidates": []
+      },
+      "retired": {
+        "url": "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams",
+        "final": "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:12:50 GMT",
+        "sources": [
+          "az-800-official-retirement-list"
+        ],
+        "source-candidates": []
+      },
+      "expiry": {
+        "url": "https://learn.microsoft.com/en-us/credentials/support/credential-expiration-policy",
+        "final": "https://learn.microsoft.com/en-us/credentials/support/credential-expiration-policy",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 21:13:05 GMT",
+        "sources": [
+          "mos-expiration-policy"
+        ],
+        "source-candidates": []
+      },
+      "MO-110-pdf": {
+        "url": "https://arch-center.azureedge.net/Learning/Credentials/MO-110_OD_MOS365_Word.pdf",
+        "title": "MO-110: Microsoft Word (Microsoft 365 Apps)",
+        "pages": 3,
+        "opened": "Web text extraction of the linked PDF after local TLS retrieval failed. Counts use bullet symbols including lines merged across pages.",
+        "sources": [
+          "mo110-skills-pdf"
+        ],
+        "source-candidates": []
+      },
+      "MO-111-pdf": {
+        "url": "https://arch-center.azureedge.net/Learning/Credentials/MO-111_OD_MOS365_WordExpert.pdf",
+        "title": "MO-111: Microsoft Word Expert (Microsoft 365 Apps)",
+        "pages": 3,
+        "opened": "Web text extraction of the linked PDF after local TLS retrieval failed. Counts use bullet symbols including lines merged across pages.",
+        "sources": [
+          "mo111-skills-pdf"
+        ],
+        "source-candidates": []
+      },
+      "MO-210-pdf": {
+        "url": "https://arch-center.azureedge.net/Learning/Credentials/microsoft-certified-security-operations-analyst-skills-measured.pdf",
+        "title": "MO-210: Microsoft Excel (Microsoft 365 Apps)",
+        "pages": 3,
+        "opened": "Web text extraction of the linked PDF after local TLS retrieval failed. Counts use bullet symbols including lines merged across pages.",
+        "sources": [
+          "mo210-skills-pdf"
+        ],
+        "source-candidates": []
+      },
+      "MO-211-pdf": {
+        "url": "https://arch-center.azureedge.net/Learning/Credentials/MO-211_OD_MOS365_ExcelExpert.pdf",
+        "title": "MO-211 Microsoft Excel Expert (Microsoft 365 Apps)",
+        "pages": 3,
+        "opened": "Web text extraction of the linked PDF after local TLS retrieval failed. Counts use bullet symbols including lines merged across pages.",
+        "sources": [
+          "mo211-skills-pdf"
+        ],
+        "source-candidates": []
+      },
+      "MO-310-pdf": {
+        "url": "https://arch-center.azureedge.net/Learning/Credentials/MO-310_OD_MOS365_PowerPoint-(2).pdf",
+        "title": "MO-310: Microsoft PowerPoint (Microsoft 365 Apps)",
+        "pages": 3,
+        "opened": "Web text extraction of the linked PDF after local TLS retrieval failed. Counts use bullet symbols including lines merged across pages.",
+        "sources": [],
+        "source-candidates": []
+      }
+    },
+    "exams": {
+      "MB-820": {
+        "sources": [
+          "MB-820",
+          "MB-820-study",
+          "MB-820-exam",
+          "retired"
+        ],
+        "exam": "Study guide for Exam MB-820: Developing Solutions with Microsoft Dynamics 365 Business Central",
+        "credential": "Microsoft Certified: Dynamics 365 Business Central Developer Associate",
+        "published_outline": "Skills measured as of November 20, 2026",
+        "accepted_outline": "Skills measured as of November 20, 2026",
+        "published_bullets_by_domain": [
+          6,
+          11,
+          27,
+          18,
+          6,
+          10
+        ],
+        "published_count": 78,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Chinese (Simplified)",
+          "German",
+          "Spanish",
+          "French",
+          "Japanese",
+          "Portuguese (Brazil)"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "Use Skills measured as of November 20, 2026. Direct current practice to signed-in AI Skills Navigator. Legacy Learn practice is no longer updated.",
+        "confidence": "High for public wording only. Confirm appointment, language, build and availability at scheduling."
+      },
+      "MO-110": {
+        "sources": [
+          "MO-110",
+          "MO-110-pdf",
+          "expiry",
+          "retired"
+        ],
+        "exam": "MO-110: Microsoft Word (Microsoft 365 Apps)",
+        "credential": "Microsoft Office Specialist: Word Associate (Microsoft 365 Apps)",
+        "published_outline": "Undated linked skills outline",
+        "accepted_outline": "Assessed on this exam",
+        "published_bullets_by_domain": [
+          15,
+          10,
+          14,
+          4,
+          19,
+          8
+        ],
+        "published_count": 70,
+        "minutes": 50,
+        "languages": [
+          "English",
+          "Arabic (Saudi Arabia)",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "German",
+          "Greek (Greece)",
+          "Spanish",
+          "French",
+          "Italian",
+          "Japanese",
+          "Dutch",
+          "Polish",
+          "Portuguese (Brazil)",
+          "Russian",
+          "Vietnamese (Vietnam)",
+          "Korean"
+        ],
+        "schedule_link": true,
+        "navigator": false,
+        "study_guide_navigator": false,
+        "legacy_not_updated": false,
+        "recommendation": "Use the linked three-page task list alongside the credential summary. Five-year expiration and 50-minute assessment. Verify credential-specific dates and delivery through Certiport.",
+        "confidence": "High for public wording only. Confirm appointment, language, build and availability at scheduling."
+      },
+      "MO-111": {
+        "sources": [
+          "MO-111",
+          "MO-111-pdf",
+          "expiry",
+          "retired"
+        ],
+        "exam": "MO-111: Microsoft Word Expert (Microsoft 365 Apps)",
+        "credential": "Microsoft Office Specialist: Word Expert (Microsoft 365 Apps)",
+        "published_outline": "Undated linked skills outline",
+        "accepted_outline": "Assessed on this exam",
+        "published_bullets_by_domain": [
+          12,
+          8,
+          15,
+          12
+        ],
+        "published_count": 47,
+        "minutes": 50,
+        "languages": [
+          "English",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "German",
+          "Greek (Greece)",
+          "Spanish",
+          "French",
+          "Japanese",
+          "Vietnamese (Vietnam)",
+          "Korean"
+        ],
+        "schedule_link": true,
+        "navigator": false,
+        "study_guide_navigator": false,
+        "legacy_not_updated": false,
+        "recommendation": "Use the linked three-page task list alongside the credential summary. Five-year expiration and 50-minute assessment. Verify credential-specific dates and delivery through Certiport.",
+        "confidence": "High for public wording only. Confirm appointment, language, build and availability at scheduling."
+      },
+      "MO-210": {
+        "sources": [
+          "MO-210",
+          "MO-210-pdf",
+          "expiry",
+          "retired"
+        ],
+        "exam": "MO-210: Microsoft Excel (Microsoft 365 Apps)",
+        "credential": "Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)",
+        "published_outline": "Undated linked skills outline",
+        "accepted_outline": "Assessed on this exam",
+        "published_bullets_by_domain": [
+          20,
+          19,
+          8,
+          10,
+          8
+        ],
+        "published_count": 65,
+        "minutes": 50,
+        "languages": [
+          "English",
+          "Arabic (Saudi Arabia)",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "German",
+          "Greek (Greece)",
+          "Spanish",
+          "French",
+          "Italian",
+          "Japanese",
+          "Polish",
+          "Dutch",
+          "Portuguese (Brazil)",
+          "Russian",
+          "Vietnamese (Vietnam)"
+        ],
+        "schedule_link": true,
+        "navigator": false,
+        "study_guide_navigator": false,
+        "legacy_not_updated": false,
+        "recommendation": "Use the linked three-page task list alongside the credential summary. Five-year expiration and 50-minute assessment. Verify credential-specific dates and delivery through Certiport. The Security Operations Analyst filename still opens an Excel MO-210 outline.",
+        "confidence": "High for public wording only. Confirm appointment, language, build and availability at scheduling."
+      },
+      "MO-211": {
+        "sources": [
+          "MO-211",
+          "MO-211-pdf",
+          "expiry",
+          "retired"
+        ],
+        "exam": "MO-211 Microsoft Excel Expert (Microsoft 365 Apps)",
+        "credential": "Microsoft Office Specialist: Excel Expert (Microsoft 365 Apps)",
+        "published_outline": "Undated linked skills outline",
+        "accepted_outline": "Assessed on this exam",
+        "published_bullets_by_domain": [
+          8,
+          11,
+          17,
+          12
+        ],
+        "published_count": 48,
+        "minutes": 50,
+        "languages": [
+          "English",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "French",
+          "German",
+          "Japanese",
+          "Spanish"
+        ],
+        "schedule_link": true,
+        "navigator": false,
+        "study_guide_navigator": false,
+        "legacy_not_updated": false,
+        "recommendation": "Use the linked three-page task list alongside the credential summary. Five-year expiration and 50-minute assessment. Verify credential-specific dates and delivery through Certiport.",
+        "confidence": "High for public wording only. Confirm appointment, language, build and availability at scheduling."
+      },
+      "MO-310": {
+        "sources": [
+          "MO-310",
+          "MO-310-pdf",
+          "expiry",
+          "retired"
+        ],
+        "exam": "MO-310: Microsoft PowerPoint (Microsoft 365 Apps)",
+        "credential": "Microsoft Office Specialist: PowerPoint Associate (Microsoft 365 Apps)",
+        "published_outline": "Undated linked skills outline",
+        "accepted_outline": "Assessed on this exam",
+        "published_bullets_by_domain": [
+          23,
+          11,
+          19,
+          13,
+          7
+        ],
+        "published_count": 73,
+        "minutes": 50,
+        "languages": [
+          "English",
+          "Chinese (Traditional)",
+          "Dutch",
+          "German",
+          "French",
+          "Greek (Greece)",
+          "Italian",
+          "Spanish",
+          "Arabic (Saudi Arabia)",
+          "Chinese (Simplified)",
+          "Japanese",
+          "Dutch",
+          "Polish",
+          "Portuguese (Brazil)",
+          "Russian",
+          "Vietnamese (Vietnam)"
+        ],
+        "schedule_link": true,
+        "navigator": false,
+        "study_guide_navigator": false,
+        "legacy_not_updated": false,
+        "recommendation": "Use the linked three-page task list alongside the credential summary. Five-year expiration and 50-minute assessment. Verify credential-specific dates and delivery through Certiport.",
+        "confidence": "High for public wording only. Confirm appointment, language, build and availability at scheduling."
+      },
+      "MS-700": {
+        "sources": [
+          "MS-700",
+          "MS-700-study",
+          "MS-700-exam",
+          "retired"
+        ],
+        "exam": "Study guide for Exam MS-700: Managing Microsoft Teams",
+        "credential": "Microsoft 365 Certified: Teams Administrator Associate",
+        "published_outline": "Skills measured as of October 27, 2026",
+        "accepted_outline": "Skills measured as of October 27, 2026",
+        "published_bullets_by_domain": [
+          45,
+          23,
+          14,
+          15
+        ],
+        "published_count": 97,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Japanese",
+          "Chinese (Simplified)",
+          "German",
+          "French",
+          "Spanish",
+          "Portuguese (Brazil)"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "Use Skills measured as of October 27, 2026. Direct current practice to signed-in AI Skills Navigator. Legacy Learn practice is no longer updated.",
+        "confidence": "High for public wording only. Confirm appointment, language, build and availability at scheduling."
+      },
+      "MS-721": {
+        "sources": [
+          "MS-721",
+          "MS-721-study",
+          "MS-721-exam",
+          "retired"
+        ],
+        "exam": "Study guide for Exam MS-721: Collaboration Communications Systems Engineer",
+        "credential": "Microsoft 365 Certified: Collaboration Communications Systems Engineer Associate",
+        "published_outline": "Skills measured as of October 29, 2026",
+        "accepted_outline": "Skills measured as of October 29, 2026",
+        "published_bullets_by_domain": [
+          49,
+          27,
+          59,
+          38
+        ],
+        "published_count": 173,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Chinese (Simplified)",
+          "French",
+          "German",
+          "Japanese",
+          "Portuguese (Brazil)",
+          "Spanish"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "Use Skills measured as of October 29, 2026. Direct current practice to signed-in AI Skills Navigator. Legacy Learn practice is no longer updated.",
+        "confidence": "High for public wording only. Confirm appointment, language, build and availability at scheduling."
+      },
+      "PL-900": {
+        "sources": [
+          "PL-900",
+          "PL-900-study",
+          "PL-900-exam",
+          "retired"
+        ],
+        "exam": "Study guide for Exam PL-900: Microsoft Power Platform Fundamentals",
+        "credential": "Microsoft Certified: Power Platform Fundamentals",
+        "published_outline": "Skills measured as of December 18, 2026",
+        "accepted_outline": "Skills measured as of December 18, 2026",
+        "published_bullets_by_domain": [
+          7,
+          10,
+          7,
+          5,
+          6
+        ],
+        "published_count": 35,
+        "minutes": 45,
+        "languages": [
+          "English",
+          "Spanish",
+          "German",
+          "Chinese (Simplified)",
+          "French",
+          "Korean",
+          "Japanese",
+          "Portuguese (Brazil)",
+          "Russian",
+          "Arabic (Saudi Arabia)",
+          "Chinese (Traditional)",
+          "Italian"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "Use Skills measured as of December 18, 2026. Direct current practice to signed-in AI Skills Navigator. Legacy Learn practice is no longer updated.",
+        "confidence": "High for public wording only. Confirm appointment, language, build and availability at scheduling."
+      },
+      "SC-200": {
+        "sources": [
+          "SC-200",
+          "SC-200-study",
+          "SC-200-exam",
+          "retired"
+        ],
+        "exam": "Study guide for Exam SC-200: Microsoft Security Operations Analyst",
+        "credential": "Microsoft Certified: Security Operations Analyst Associate",
+        "published_outline": "Skills measured as of October 21, 2026",
+        "accepted_outline": "Skills measured as of October 21, 2026",
+        "published_bullets_by_domain": [
+          27,
+          17,
+          10
+        ],
+        "published_count": 54,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Japanese",
+          "Chinese (Simplified)",
+          "Korean",
+          "French",
+          "German",
+          "Spanish",
+          "Portuguese (Brazil)",
+          "Chinese (Traditional)",
+          "Italian"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "study_guide_navigator": true,
+        "legacy_not_updated": true,
+        "recommendation": "Use Skills measured as of October 21, 2026. Direct current practice to signed-in AI Skills Navigator. Legacy Learn practice is no longer updated.",
+        "confidence": "High for public wording only. Confirm appointment, language, build and availability at scheduling."
+      }
+    }
+  },
+  "technical": {
+    "checked": "2026-12-20",
+    "confidence": "High for selected public statements. No tenant, desktop, billing or live deployment verification. Support pages for stale formatting, Zoom and Selection Pane inspected via web. Direct attempts at leading-zero, XLOOKUP and SBA readings failed and support no conclusions.",
+    "evidence": [
+      {
+        "exams": [
+          "MB-820"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-platform",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-platform",
+        "status": 200,
+        "source_ids": [
+          "mb820-deprecated"
+        ],
+        "candidate_ids": [],
+        "observation": "Version 29 covers Microsoft-page SOAP and PowerShell tooling. Version 30 covers Microsoft-page OData and PTE deployment changes. Include Automation API upload jobs when moving to Admin Center or Admin Center API."
+      },
+      {
+        "exams": [
+          "MO-110"
+        ],
+        "url": "https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks",
+        "final": "https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks",
+        "status": 200,
+        "source_ids": [
+          "office-document-inspector"
+        ],
+        "candidate_ids": [],
+        "observation": "Run Inspector on a copy because removed information cannot always be restored."
+      },
+      {
+        "exams": [
+          "MO-110"
+        ],
+        "url": "https://support.microsoft.com/en-us/word/repeat-table-header-on-subsequent-pages",
+        "final": "https://support.microsoft.com/en-us/word/repeat-table-header-on-subsequent-pages",
+        "status": 200,
+        "source_ids": [
+          "word-repeated-headers"
+        ],
+        "candidate_ids": [],
+        "observation": "Edit repeated headers on the first page. Later copies are locked. Automatic pagination is necessary."
+      },
+      {
+        "exams": [
+          "MO-111"
+        ],
+        "url": "https://support.microsoft.com/en-us/word/compare-document-differences-using-the-legal-blackline-option",
+        "final": "https://support.microsoft.com/en-us/word/compare-document-differences-using-the-legal-blackline-option",
+        "status": 200,
+        "source_ids": [
+          "office-word-compare-20261028"
+        ],
+        "candidate_ids": [],
+        "observation": "When tracked changes exist, accepting the comparison prompt incorporates original tracked changes and shows revised differences in the new comparison."
+      },
+      {
+        "exams": [
+          "MO-111"
+        ],
+        "url": "https://support.microsoft.com/en-us/word/create-a-form-in-word-that-users-can-complete-or-print",
+        "final": "https://support.microsoft.com/en-us/word/create-a-form-in-word-that-users-can-complete-or-print",
+        "status": 200,
+        "source_ids": [
+          "office-word-form-20261028"
+        ],
+        "candidate_ids": [],
+        "observation": "Creation of fillable forms requires desktop Word. Changes remain visible when reopening online."
+      },
+      {
+        "exams": [
+          "MO-210"
+        ],
+        "url": "https://support.microsoft.com/en-us/excel/using-structured-references-with-excel-tables",
+        "final": "https://support.microsoft.com/en-us/excel/using-structured-references-with-excel-tables",
+        "status": 200,
+        "source_ids": [
+          "office-excel-structured-20261028"
+        ],
+        "candidate_ids": [],
+        "observation": "Copying preserves structured references. Filling can adjust fully qualified column specifiers as a series."
+      },
+      {
+        "exams": [
+          "MO-211"
+        ],
+        "url": "https://support.microsoft.com/en-US/Excel/stale-value-formatting",
+        "final": "https://support.microsoft.com/en-US/Excel/stale-value-formatting",
+        "status": "web reading after direct transport failure",
+        "source_ids": [
+          "excel-stale-values"
+        ],
+        "candidate_ids": [],
+        "observation": "Partial calculation can leave Python formulas or Data Table cells stale. Dependent formulas and external values have indicator limitations."
+      },
+      {
+        "exams": [
+          "MO-310"
+        ],
+        "url": "https://support.microsoft.com/en-us/powerpoint/use-zoom-for-powerpoint-to-bring-your-presentation-to-life",
+        "final": "https://support.microsoft.com/en-us/powerpoint/use-zoom-for-powerpoint-to-bring-your-presentation-to-life",
+        "status": "web reading after direct transport failure",
+        "source_ids": [
+          "powerpoint-zoom"
+        ],
+        "candidate_ids": [],
+        "observation": "PowerPoint for Windows supports dragging a slide thumbnail onto a slide to create a Slide Zoom."
+      },
+      {
+        "exams": [
+          "MO-310"
+        ],
+        "url": "https://support.microsoft.com/en-us/powerpoint/use-the-selection-pane-to-manage-objects-in-documents",
+        "final": "https://support.microsoft.com/en-us/powerpoint/use-the-selection-pane-to-manage-objects-in-documents",
+        "status": "web reading after direct transport failure",
+        "source_ids": [
+          "powerpoint-selection"
+        ],
+        "candidate_ids": [],
+        "observation": "Hiding a selected object leaves it in the file. Verify the intended visibility before distribution."
+      },
+      {
+        "exams": [
+          "MS-700"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/new-teams-vdi-requirements-deploy",
+        "final": "https://learn.microsoft.com/en-us/microsoftteams/teams-client-vdi-requirements-deploy",
+        "status": 200,
+        "source_ids": [
+          "ms700-vdi"
+        ],
+        "candidate_ids": [],
+        "observation": "Windows Citrix and AVD or Windows 365 WebRTC optimization support ended October 1, 2026. Availability ends April 1, 2027 with server-side fallback if optimization fails."
+      },
+      {
+        "exams": [
+          "MS-700"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/platform/webhooks-and-connectors/what-are-webhooks-and-connectors",
+        "final": "https://learn.microsoft.com/en-us/microsoftteams/platform/webhooks-and-connectors/what-are-webhooks-and-connectors",
+        "status": 200,
+        "source_ids": [
+          "ms700-webhooks"
+        ],
+        "candidate_ids": [],
+        "observation": "Private channel workflow webhooks are documented via Power Automate portal or Teams Workflows."
+      },
+      {
+        "exams": [
+          "MS-700",
+          "MS-721"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/teams-live-events/plan-for-teams-live-events",
+        "final": "https://learn.microsoft.com/en-us/microsoftteams/teams-live-events/plan-for-teams-live-events",
+        "status": 200,
+        "source_ids": [
+          "ms700-live-retirement"
+        ],
+        "candidate_ids": [],
+        "observation": "Events scheduled before June 30, 2026 retain support through February 28, 2027."
+      },
+      {
+        "exams": [
+          "MS-700",
+          "MS-721"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-call-queue",
+        "final": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-call-queue",
+        "status": 200,
+        "source_ids": [
+          "ms700-queue"
+        ],
+        "candidate_ids": [],
+        "observation": "Transfer mode is legacy. Message center notice is planned at least three months before removal. Check Location-Based Routing compatibility before enabling conference mode."
+      },
+      {
+        "exams": [
+          "MS-721"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/meetings-with-sip-h323-devices",
+        "final": "https://learn.microsoft.com/en-us/microsoftteams/rooms/meetings-with-sip-h323-devices",
+        "status": 200,
+        "source_ids": [
+          "ms721-cross-platform"
+        ],
+        "candidate_ids": [],
+        "observation": "SIP and H.323 require Teams Rooms Pro and a suitable Cloud Video Interop plan on Windows or Android."
+      },
+      {
+        "exams": [
+          "MS-721"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note",
+        "final": "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note",
+        "status": 200,
+        "source_ids": [
+          "ms721-rooms-release"
+        ],
+        "candidate_ids": [],
+        "observation": "Apply the Android calendar fix on affected models before disabling EWS. Verify OEM-specific release applicability."
+      },
+      {
+        "exams": [
+          "MS-721"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/aboutunifieddevicemanagement-pmp1",
+        "final": "https://learn.microsoft.com/en-us/microsoftteams/rooms/aboutunifieddevicemanagement-pmp1",
+        "status": 200,
+        "source_ids": [
+          "ms721-pmp-transition"
+        ],
+        "candidate_ids": [],
+        "observation": "Replace the September date. Public SIP, Android Rooms and panels were scheduled by November end and phones by December 15. GCC High and DoD general target December 15. GCC and phone workflows in all three government clouds by January 30. Verify rollout by device and cloud."
+      },
+      {
+        "exams": [
+          "PL-900"
+        ],
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/advanced-connector-policies",
+        "final": "https://learn.microsoft.com/en-us/power-platform/admin/advanced-connector-policies",
+        "status": 200,
+        "source_ids": [
+          "ab100-advanced-connector-policies"
+        ],
+        "candidate_ids": [],
+        "observation": "Advanced connector policies cover certified connectors. Retain classic policy for HTTP and custom connectors. Virtual connectors are excluded with no support planned."
+      },
+      {
+        "exams": [
+          "PL-900"
+        ],
+        "url": "https://learn.microsoft.com/en-us/power-apps/vibe/overview",
+        "final": "https://learn.microsoft.com/en-us/power-apps/vibe/overview",
+        "status": 200,
+        "source_ids": [
+          "microsoft-power-apps-vibe-overview-pl900"
+        ],
+        "candidate_ids": [],
+        "observation": "Power Apps Vibe retirement notice supersedes its preview setup instructions. December 1–31, 2026 allows migration or download only. Editing has ended. After December 31 access ends. Migrate to Copilot Studio or Copilot Cowork for further editing."
+      },
+      {
+        "exams": [
+          "SC-200"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/microsoft-sentinel-defender-portal",
+        "final": "https://learn.microsoft.com/en-us/azure/sentinel/microsoft-sentinel-defender-portal",
+        "status": 200,
+        "source_ids": [
+          "sc-500-sentinel-defender-portal"
+        ],
+        "candidate_ids": [],
+        "observation": "Azure portal support for Sentinel ends March 31, 2027. Validate equivalent Defender portal workflows."
+      },
+      {
+        "exams": [
+          "SC-200"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
+        "final": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
+        "status": 200,
+        "source_ids": [
+          "sc-200-sentinel-whats-new"
+        ],
+        "candidate_ids": [],
+        "observation": "September 23, 2026 Sentinel lake onboarding guidance distinguishes existing and new customers. Check actual onboarding date."
+      },
+      {
+        "exams": [
+          "SC-200"
+        ],
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-microsoft-defender",
+        "final": "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-microsoft-defender",
+        "status": 200,
+        "source_ids": [
+          "sc200-unified-hunting"
+        ],
+        "candidate_ids": [],
+        "observation": "Unified hunting known issues still excludes NRT detection for Sentinel data. Conflict remains unresolved."
+      },
+      {
+        "exams": [
+          "SC-200"
+        ],
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/custom-detection-rules",
+        "final": "https://learn.microsoft.com/en-us/defender-xdr/custom-detection-rules",
+        "status": 200,
+        "source_ids": [
+          "sc-200-defender-custom-detections"
+        ],
+        "candidate_ids": [],
+        "observation": "Continuous lists selected Sentinel tables and generally available columns only. Custom frequency is separate and permits five minutes to fourteen days for Sentinel-only data. Verify tenant eligibility before relying on either route."
+      }
+    ]
+  },
+  "learning": {
+    "checked": "2026-12-20",
+    "scope": "Microsoft Learn course listings and associated en-us catalog records. Totals count path entries including possible overlap. Class durations are separate. Source matching ignores terminal slashes. Five MOS resources are individual Microsoft Support tasks inspected via web after direct TLS errors. No MOS course total inferred.",
+    "access": "Public outlines and catalog metadata. Delivery schedules, account requirements for activities, fees and service entitlements vary.",
+    "confidence": "High for course listings and matching path UIDs. No timed completion, lesson audit, assessment, paid access, lab or instructor availability verification.",
+    "exams": {
+      "MB-820": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/mb-820t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/mb-820t00",
+            "status": 200,
+            "title": "Course MB-820T00-A: Develop solutions with Dynamics 365 Business Central - Training | Microsoft Learn",
+            "published_duration": "5 days",
+            "languages": [
+              "English"
+            ],
+            "source_ids": [
+              "mb-820-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn-dynamics.get-started-dynamics-365-business-central",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.get-started-dynamics-365-business-central",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/get-started-dynamics-365-business-central/",
+            "title": "Get started with Microsoft Dynamics 365 Business Central",
+            "minutes": 177,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.use-application-development-business-central",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.use-application-development-business-central",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/use-application-development-business-central/",
+            "title": "Use application development best practices in Microsoft Dynamics 365 Business Central",
+            "minutes": 377,
+            "modules": 7,
+            "source_ids": [
+              "mb-820-path-best-practices"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.deploy-configure-dynamics-365-business-central",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.deploy-configure-dynamics-365-business-central",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/deploy-configure-dynamics-365-business-central/",
+            "title": "Deploy and configure Microsoft Dynamics 365 Business Central",
+            "minutes": 667,
+            "modules": 10,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.foundation-customize-business-central",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.foundation-customize-business-central",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/foundation-customize-business-central/",
+            "title": "Discover the foundation of customizing Microsoft Dynamics 365 Business Central",
+            "minutes": 608,
+            "modules": 8,
+            "source_ids": [
+              "mb-820-path-customization"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.build-reports",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.build-reports",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/build-reports/",
+            "title": "Build reports for Microsoft Dynamics 365 Business Central",
+            "minutes": 482,
+            "modules": 11,
+            "source_ids": [
+              "mb-820-path-reports"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.application-foundation-al-language",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.application-foundation-al-language",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/application-foundation-al-language/",
+            "title": "Learn the application foundation with the AL programming language for Microsoft Dynamics 365 Business Central",
+            "minutes": 573,
+            "modules": 10,
+            "source_ids": [
+              "mb-820-path-al"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.data-management-foundation-business-central",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.data-management-foundation-business-central",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/data-management-foundation-business-central/",
+            "title": "Learn about the data management foundation in Microsoft Dynamics 365 Business Central",
+            "minutes": 205,
+            "modules": 3,
+            "source_ids": [
+              "mb-820-path-data"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.interface-with-business-central",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.interface-with-business-central",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/interface-with-business-central/",
+            "title": "Interface with Microsoft Dynamics 365 Business Central",
+            "minutes": 283,
+            "modules": 6,
+            "source_ids": [
+              "mb-820-path-interface"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.tailor-roles-design-ui",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.tailor-roles-design-ui",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/tailor-roles-design-ui/",
+            "title": "Tailor roles and design the UI for Microsoft Dynamics 365 Business Central",
+            "minutes": 256,
+            "modules": 5,
+            "source_ids": [
+              "mb-820-path-ui"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.essential-development-standards",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.essential-development-standards",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/essential-development-standards/",
+            "title": "Work with essential development standards for Microsoft Dynamics 365 Business Central",
+            "minutes": 223,
+            "modules": 4,
+            "source_ids": [
+              "mb-820-path-standards"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.continuous-integration",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.continuous-integration",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/continuous-integration/",
+            "title": "Continuous integration with Azure DevOps for Microsoft Dynamics 365 Business Central",
+            "minutes": 439,
+            "modules": 7,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.power-apps-power-automate-business-central",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.power-apps-power-automate-business-central",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/power-apps-power-automate-business-central/",
+            "title": "Develop using Power Apps and Power Automate for Dynamics 365 Business Central",
+            "minutes": 396,
+            "modules": 5,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 4686,
+        "module_entries": 79,
+        "distinct_modules": 79,
+        "recommendation": "The eight selected guide paths cover 54 modules and 50h07. The complete syllabus also includes getting started, deployment, continuous integration and Power Platform integration."
+      },
+      "MS-700": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/ms-700t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/ms-700t00",
+            "status": 200,
+            "title": "Course MS-700T00-A: Manage collaboration and communication with Microsoft Teams - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "languages": [
+              "English"
+            ],
+            "source_ids": [
+              "ms-700-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.get-started-managing-microsoft-teams",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.get-started-managing-microsoft-teams",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/get-started-managing-microsoft-teams/",
+            "title": "Get started with managing Microsoft Teams",
+            "minutes": 216,
+            "modules": 4,
+            "source_ids": [
+              "ms-700-path-start"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.prepare-environment-for-microsoft-teams-deployment",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.prepare-environment-for-microsoft-teams-deployment",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/prepare-environment-for-microsoft-teams-deployment/",
+            "title": "Prepare the environment for a Microsoft Teams deployment",
+            "minutes": 200,
+            "modules": 4,
+            "source_ids": [
+              "ms-700-path-environment"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-chat-teams-channels-apps-microsoft-teams",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-chat-teams-channels-apps-microsoft-teams",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-chat-teams-channels-apps-microsoft-teams/",
+            "title": "Manage chat, teams, channels, and apps in Microsoft Teams",
+            "minutes": 182,
+            "modules": 3,
+            "source_ids": [
+              "ms-700-path-collaboration"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-meetings-calling-microsoft-teams",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-meetings-calling-microsoft-teams",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-meetings-calling-microsoft-teams/",
+            "title": "Manage meetings and calling in Microsoft Teams",
+            "minutes": 543,
+            "modules": 9,
+            "source_ids": [
+              "ms-700-path-meetings"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1141,
+        "module_entries": 20,
+        "distinct_modules": 20,
+        "recommendation": "Use the four course paths and add an assignment review after each policy exercise."
+      },
+      "MS-721": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/ms-721t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/ms-721t00",
+            "status": 200,
+            "title": "Course MS-721T00-A: Plan, configure, and manage collaboration communications systems with Microsoft Teams - Training | Microsoft Learn",
+            "published_duration": "5 days",
+            "languages": [
+              "English"
+            ],
+            "source_ids": [
+              "ms-721-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.plan-configure-teams-voice",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.plan-configure-teams-voice",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/plan-configure-teams-voice/",
+            "title": "MS-721 Plan and design Teams collaboration communications systems",
+            "minutes": 398,
+            "modules": 7,
+            "source_ids": [
+              "ms-721-path-plan"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-teams-voice",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-teams-voice",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-teams-voice/",
+            "title": "MS-721 Manage Teams collaboration communications systems",
+            "minutes": 485,
+            "modules": 8,
+            "source_ids": [
+              "ms-721-path-manage"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 883,
+        "module_entries": 15,
+        "distinct_modules": 15,
+        "recommendation": "Catalog totals match the older estimates. Keep room preparation and voice planning as separate exercises."
+      },
+      "PL-900": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/pl-900t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/pl-900t00",
+            "status": 200,
+            "title": "Course PL-900T00-A: Introduction to Microsoft Power Platform - Training | Microsoft Learn",
+            "published_duration": "1 day",
+            "languages": [
+              "English",
+              "Arabic",
+              "Chinese (Simplified)",
+              "Chinese (Traditional)",
+              "French",
+              "German",
+              "Italian",
+              "Japanese",
+              "Korean",
+              "Portuguese (Brazil)",
+              "Russian",
+              "Spanish"
+            ],
+            "source_ids": [
+              "microsoft-pl-900-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.pl-900-power-platform-fundamentals",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.pl-900-power-platform-fundamentals",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/pl-900-power-platform-fundamentals/",
+            "title": "Explore the fundamentals of Microsoft Power Platform",
+            "minutes": 344,
+            "modules": 6,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 344,
+        "module_entries": 6,
+        "distinct_modules": 6,
+        "recommendation": "Use the six modules to plan a small data, app and automation example."
+      },
+      "SC-200": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/sc-200t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/sc-200t00",
+            "status": 200,
+            "title": "Course SC-200T00-A: Defend against cyberthreats with Microsoft's security operations platform - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "languages": [
+              "English",
+              "Chinese (Traditional)",
+              "French",
+              "German",
+              "Italian",
+              "Portuguese (Brazil)",
+              "Spanish",
+              "Chinese (Simplified)",
+              "Japanese",
+              "Korean"
+            ],
+            "source_ids": [
+              "sc-200-official-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.sc-200-mitigate-threats-using-microsoft-365-defender",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.sc-200-mitigate-threats-using-microsoft-365-defender",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-365-defender/",
+            "title": "Mitigate threats using Microsoft Defender XDR",
+            "minutes": 366,
+            "modules": 6,
+            "source_ids": [
+              "sc-200-learn-defender-xdr"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.sc-200-mitigate-threats-using-microsoft-copilot-for-security",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.sc-200-mitigate-threats-using-microsoft-copilot-for-security",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-copilot-for-security/",
+            "title": "Mitigate threats using Microsoft Security Copilot",
+            "minutes": 294,
+            "modules": 5,
+            "source_ids": [
+              "sc-200-learn-security-copilot"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.sc-200-mitigate-threats-using-microsoft-purview",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.sc-200-mitigate-threats-using-microsoft-purview",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-purview/",
+            "title": "Mitigate threats using Microsoft Purview",
+            "minutes": 259,
+            "modules": 4,
+            "source_ids": [
+              "sc-200-learn-purview"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.sc-200-mitigate-threats-using-microsoft-defender-for-endpoint",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.sc-200-mitigate-threats-using-microsoft-defender-for-endpoint",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-defender-for-endpoint/",
+            "title": "Mitigate threats using Microsoft Defender for Endpoint",
+            "minutes": 349,
+            "modules": 9,
+            "source_ids": [
+              "sc-200-learn-endpoint"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.sc-200-mitigate-threats-using-azure-defender",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.sc-200-mitigate-threats-using-azure-defender",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-azure-defender/",
+            "title": "Mitigate threats using Microsoft Defender for Cloud",
+            "minutes": 257,
+            "modules": 6,
+            "source_ids": [
+              "sc-200-learn-defender-cloud"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.sc-200-utilize-kql-for-azure-sentinel",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.sc-200-utilize-kql-for-azure-sentinel",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/",
+            "title": "Create queries for Microsoft Sentinel using Kusto Query Language (KQL)",
+            "minutes": 130,
+            "modules": 4,
+            "source_ids": [
+              "sc-200-learn-kql"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.sc-200-configure-your-azure-sentinel-environment",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.sc-200-configure-your-azure-sentinel-environment",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/sc-200-configure-azure-sentinel-environment/",
+            "title": "Configure your Microsoft Sentinel environment",
+            "minutes": 225,
+            "modules": 6,
+            "source_ids": [
+              "sc-200-learn-configure-sentinel"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.sc-200-connect-logs-to-azure-sentinel",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.sc-200-connect-logs-to-azure-sentinel",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/sc-200-connect-logs-to-azure-sentinel/",
+            "title": "Connect logs to Microsoft Sentinel",
+            "minutes": 184,
+            "modules": 7,
+            "source_ids": [
+              "sc-200-learn-connect-logs"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.sc-200-create-detections-perform-investigations-azure-sentinel",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.sc-200-create-detections-perform-investigations-azure-sentinel",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/sc-200-create-detections-perform-investigations-azure-sentinel/",
+            "title": "Create detections and perform investigations using Microsoft Sentinel",
+            "minutes": 394,
+            "modules": 8,
+            "source_ids": [
+              "sc-200-learn-detections-investigations"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.sc-200-perform-threat-hunting-azure-sentinel",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.sc-200-perform-threat-hunting-azure-sentinel",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/sc-200-perform-threat-hunting-azure-sentinel/",
+            "title": "Perform threat hunting in Microsoft Sentinel",
+            "minutes": 134,
+            "modules": 4,
+            "source_ids": [
+              "sc-200-learn-threat-hunting"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 2592,
+        "module_entries": 59,
+        "distinct_modules": 59,
+        "recommendation": "Budget independent practice after the ten paths. Include KQL and an investigation worksheet."
+      },
+      "MO-110": {
+        "opened_pages": [
+          {
+            "url": "https://support.microsoft.com/en-us/word/update-a-table-of-contents",
+            "publisher": "Microsoft Support",
+            "access": "Public task article",
+            "observation": "Page-number updates skip heading text edits. A manually typed list cannot be refreshed automatically.",
+            "source_ids": [
+              "word-update-toc"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "exercise_minutes_estimate": "15–25",
+        "confidence": "High for article content. Editorial exercise estimate. Client availability and hands-on results untested.",
+        "recommendation": "Compare full and page-only updates after renaming a heading. Include a typed list as a control."
+      },
+      "MO-111": {
+        "opened_pages": [
+          {
+            "url": "https://support.microsoft.com/en-us/word/prepare-your-excel-data-source-for-a-word-mail-merge",
+            "publisher": "Microsoft Support",
+            "access": "Public task article",
+            "observation": "Postal codes need text handling during import for leading zeros to survive mail merge.",
+            "source_ids": [
+              "word-merge-data"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "exercise_minutes_estimate": "20–35",
+        "confidence": "High for article content. Editorial exercise estimate. Client availability and hands-on results untested.",
+        "recommendation": "Compare the original identifier with the imported value and previewed merge field."
+      },
+      "MO-210": {
+        "opened_pages": [
+          {
+            "url": "https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers",
+            "publisher": "Microsoft Support",
+            "access": "Public task article",
+            "observation": "The Power Query import workflow can set individual columns to Text.",
+            "source_ids": [
+              "excel-leading-zeroes"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "exercise_minutes_estimate": "15–30",
+        "confidence": "High for article content. Editorial exercise estimate. Client availability and hands-on results untested.",
+        "recommendation": "Import an identifier as text and check both its value and the exported representation."
+      },
+      "MO-211": {
+        "opened_pages": [
+          {
+            "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivotchart",
+            "publisher": "Microsoft Support",
+            "access": "Public task article",
+            "observation": "The article includes creating a PivotChart from an existing PivotTable and client-specific chart choices.",
+            "source_ids": [
+              "excel-create-pivotchart"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "exercise_minutes_estimate": "20–35",
+        "confidence": "High for article content. Editorial exercise estimate. Client availability and hands-on results untested.",
+        "recommendation": "Use a column chart and check that category filters match the PivotTable. Confirm the installed client."
+      },
+      "MO-310": {
+        "opened_pages": [
+          {
+            "url": "https://support.microsoft.com/en-us/powerpoint/add-edit-or-remove-a-placeholder-on-a-slide-layout",
+            "publisher": "Microsoft Support",
+            "access": "Public task article",
+            "observation": "Edit placeholder prompts on the layout in Slide Master view. Switching themes can discard master changes.",
+            "source_ids": [
+              "powerpoint-layout-placeholders"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "exercise_minutes_estimate": "20–35",
+        "confidence": "High for article content. Editorial exercise estimate. Client availability and hands-on results untested.",
+        "recommendation": "Save the current theme first. Compare a layout placeholder with direct formatting after a theme change."
+      }
+    }
+  },
+  "mos_policy": {
+    "url": "https://learn.microsoft.com/en-us/credentials/support/credential-expiration-policy",
+    "status": 200,
+    "final": "https://learn.microsoft.com/en-us/credentials/support/credential-expiration-policy",
+    "source_ids": [
+      "mos-expiration-policy"
+    ],
+    "observation": "The policy states five years for MOS. Check individual award dates separately."
+  }
+}

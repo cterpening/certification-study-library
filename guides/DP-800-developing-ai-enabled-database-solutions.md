@@ -7,15 +7,15 @@ generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
 last_verified: 2026-10-28
-upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_status: scheduled
+upcoming_change_checked: 2026-12-20
 ---
 
 # DP-800 Developing AI-Enabled Database Solutions Study Guide
 
 [November 20 source check and study resources](../docs/research/2026-11-20-microsoft-refresh-group-02.md#dp-800)
 
-**English outline comparison, November 20, 2026.** The current page displays March 12, while the accepted October 19 outline uses different nearest-neighbor terminology. Both have 73 tasks. KNN describes the neighbors requested. Compare exact exhaustive and approximate indexed retrieval over the same eligible rows using recall and latency. The March edition also names change event streaming for maintaining embeddings. [Compared editions](../docs/research/2026-11-20-microsoft-refresh-group-02.md#dp-800).
+**English edition check, December 20, 2026.** Keep the October 19 outline through January 13. The [study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800) now presents January 14, 2027. Its change log flags a minor RAG revision, but the 73 task bullets match October. Compare exact and approximate retrieval over the same authorized rows using recall and latency. The March edition seen in November is historical. [Compared editions](../docs/research/2026-11-20-microsoft-refresh-group-02.md#dp-800).
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles the complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-02.md#dp-800) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#dp-800-coverage-record). Source conflicts and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800) is authoritative.
 
@@ -1225,11 +1225,11 @@ These are original prompts, not recalled exam questions. Answer each with requir
 
 **Suggested practice.** Use one search question to predict how exact terms, vector similarity and combined ranking could change the returned rows before considering an index. 84 minutes for the module (Microsoft Learn, 9 units). [Design and implement intelligent search with SQL](https://learn.microsoft.com/en-us/training/modules/design-implement-intelligent-search-with-sql/)
 
-This is **not a complete list**, and it is not a recommendation to consume everything. Pick one current primary path, build the labs, and use targeted references or practice for gaps. Times are page-published when available; otherwise they are clearly labeled estimates. Catalogs, access, duration, price and alignment change. DP-800 is new, so several established vendors did not yet have a dedicated full certification path on the pages found; map broader SQL Server 2025 material to the retained October 19 outline and the March edition currently shown by Microsoft. Avoid dumps or products claiming recalled/live exam questions.
+This is **not a complete list**, and it is not a recommendation to consume everything. Pick one current primary path, build the labs, and use targeted references or practice for gaps. Times are page-published when available; otherwise they are clearly labeled estimates. Catalogs, access, duration, price and alignment change. DP-800 is new, so several established vendors did not yet have a dedicated full certification path on the pages found; map broader SQL Server 2025 material to the retained October 19 outline and the January 14 outline published in advance. Avoid dumps or products claiming recalled/live exam questions.
 
 ### October 28 learning route and evidence task
 
-Use the three paths linked from the [current DP-800 course](https://learn.microsoft.com/en-us/training/courses/dp-800t00) as one sequence: database design, secure delivery, then AI retrieval. Their public outlines still contain **11 modules (4/4/3)**, and the [official exercise index](https://microsoftlearning.github.io/mslearn-sql-developer/) lists eleven matching labs. The three instructor-led days are publisher metadata; the earlier 18h22 self-study total remains historical because fresh path runtimes were not exposed. The existing resource set is sufficient. Rudi Bruchez’s [vector course](https://www.pluralsight.com/courses/sql-server-25-optimize-vector-search) remains 1h19, updated March 30, 2026; its description mentions HNSW while its chapter list names DiskANN, so use current SQL documentation to settle the algorithm and platform assumptions.
+Use the three paths linked from the [current DP-800 course](https://learn.microsoft.com/en-us/training/courses/dp-800t00) as one sequence: database design, secure delivery, then AI retrieval. Their public outlines still contain **11 modules (4/4/3)**, and the [official exercise index](https://microsoftlearning.github.io/mslearn-sql-developer/) lists eleven matching labs. The three instructor-led days are separate from the 18h22 catalog estimate for self-study. The existing resource set is sufficient. Rudi Bruchez’s [vector course](https://www.pluralsight.com/courses/sql-server-25-optimize-vector-search) remains 1h19, updated March 30, 2026; its description mentions HNSW while its chapter list names DiskANN, so use current SQL documentation to settle the algorithm and platform assumptions.
 
 **Original worksheet (about 35–50 minutes, editorial estimate):** Choose one object-design exercise, one API/deployment exercise and one retrieval exercise. For each, record platform/build, intended identity, prerequisite, allowed case, denied or stale-data case, expected evidence and cleanup. Add a second-platform column that can explicitly say unsupported or untested.
 
@@ -1240,10 +1240,10 @@ Use the three paths linked from the [current DP-800 course](https://learn.micros
 | Resource | Access | Estimated time | Best use |
 |---|---|---:|---|
 | [Official DP-800 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800) | Public | 30–60 min | Authoritative objectives, weights and lifecycle |
-| [DP-800T00 Microsoft Learn course](https://learn.microsoft.com/en-us/training/courses/dp-800t00) | Public self-study; paid instructor option | 3 instructor-led days; 18h22 previously recorded path total, not independently reverified | Primary structured coverage of all three domains |
-| [Design and develop database solutions](https://learn.microsoft.com/en-us/training/paths/design-develop-database-solutions/) | Public | 7h11 previously recorded / 4 modules; duration not reverified | Schema, objects, T-SQL and AI-assisted development |
-| [Secure, optimize, and deploy database solutions](https://learn.microsoft.com/en-us/training/paths/secure-optimize-deploy-database-solutions/) | Public | 7h31 previously recorded / 4 modules; duration not reverified | Security, performance, projects, APIs, monitoring and change |
-| [Implement AI capabilities in database solutions](https://learn.microsoft.com/en-us/training/paths/implement-ai-capabilities-database-solutions/) | Public | 3h40 previously recorded / 3 modules; duration not reverified | Models, embeddings, vectors, search and RAG |
+| [DP-800T00 Microsoft Learn course](https://learn.microsoft.com/en-us/training/courses/dp-800t00) | Public self-study; paid instructor option | 3 instructor-led days. 3 paths, 11 module entries, 18h 22m in the December 20 Learn catalog before labs. | Primary structured coverage of all three domains |
+| [Design and develop database solutions](https://learn.microsoft.com/en-us/training/paths/design-develop-database-solutions/) | Public | 7h 11m across 4 modules (catalog estimate) | Schema, objects, T-SQL and AI-assisted development |
+| [Secure, optimize, and deploy database solutions](https://learn.microsoft.com/en-us/training/paths/secure-optimize-deploy-database-solutions/) | Public | 7h 31m across 4 modules (catalog estimate) | Security, performance, projects, APIs, monitoring and change |
+| [Implement AI capabilities in database solutions](https://learn.microsoft.com/en-us/training/paths/implement-ai-capabilities-database-solutions/) | Public | 3h 40m across 3 modules (catalog estimate) | Models, embeddings, vectors, search and RAG |
 | [Microsoft Learning DP-800 course labs](https://microsoftlearning.github.io/mslearn-sql-developer/) | Public; Azure/SQL resources may cost | 12–24 hours for all 11 labs (estimate) | Official hands-on companion; retain evidence and clean up resources |
 | [AI Skills Navigator DP-800 Practice Assessment](https://aiskillsnavigator.microsoft.com/credentials/cert-f7c226fff388981b97e2bafd239786aba2d62e74bf8e3d50b04d341899bd55f4) | Free account; sign-in required | 45–90 min per attempt plus review (estimate) | Official readiness diagnostic and gap finding |
 | [Microsoft Reactor DP-800 series](https://developer.microsoft.com/en-us/reactor/series/s-1683/) | Public/on demand | About 7 hours for 7 sessions; 3–5 hours selectively (estimate) | Domain-by-domain instruction and demonstrations |

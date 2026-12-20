@@ -85,7 +85,7 @@ The [platform deprecation register](https://learn.microsoft.com/en-us/dynamics36
 
 | Area | Documented boundary | Learning action |
 |---|---|---|
-| SaaS per-tenant app administration | From 2026 wave 1, use Business Central Admin Center or its API; in-client upload/installation is expected to be removed in 2027 wave 1 | Distinguish viewing installed apps from deploying a package; update CI deployment targets |
+| SaaS per-tenant app administration | Microsoft is phasing out PTE upload and installation through Extension Management and the Automation API. The in-client upload surface is expected to retire in 2027 wave 1. | Use Business Central Admin Center or its API. Inventory pipeline steps that still call the Automation API. Verify the installed version separately from the upload result. |
 | Microsoft UI pages exposed as SOAP | Removal specified for v29 / 2026 wave 2 | Inventory affected endpoints and design supported APIs; this is not a claim that every SOAP endpoint is already removed |
 | Microsoft-published pages exposed as OData | Removal specified for v30 / 2027 wave 1 | Use a purpose-built integration contract; the announced scope is not all OData queries or custom APIs |
 | On-premises data-only permission sets | `UsePermissionSetsFromExtensions=false` ceases to be supported in v29 | Migrate permission definitions to AL objects and test effective access |
@@ -397,7 +397,7 @@ Use synthetic data in an appropriate development/test environment. These tenant 
 
 4. **PTE versus AppSource?** A tenant customization versus a distributed product with technical, commercial, support and lifecycle validation.
 
-5. **Where should current SaaS PTE deployment run?** Business Central Admin Center or its API; distinguish in-client viewing from the changing upload surface.
+5. **Where should current SaaS PTE deployment run?** Business Central Admin Center or the Admin Center API. Check automated deployment jobs as well as the in-client upload path.
 
 6. **Does v29 remove all SOAP?** The cited announced removal concerns Microsoft pages exposed as SOAP; do not widen its scope.
 
@@ -605,14 +605,14 @@ Use MicrosoftLearning’s [installation/upgrade lab](https://microsoftlearning.g
 | Resource | Access | Estimated time |
 |---|---|---:|
 | [Official MB-820 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-820) | Free | 1–2 hours to map six domains and freshness gaps |
-| [Application development best practices](https://learn.microsoft.com/en-us/training/paths/use-application-development-business-central/) | Free | 7 modules; runtime not shown; 12–20 hours with AppSource/upgrade/test work |
-| [Customization foundation](https://learn.microsoft.com/en-us/training/paths/foundation-customize-business-central/) | Free | 8 modules; runtime not shown; 22–35 hours building/deploying objects |
-| [Build reports](https://learn.microsoft.com/en-us/training/paths/build-reports/) | Free | 11 modules; runtime not shown; 15–25 hours with layouts/data/performance |
-| [AL application foundation](https://learn.microsoft.com/en-us/training/paths/application-foundation-al-language/) | Free | 10 modules; runtime not shown; 20–35 hours coding/testing exercises |
-| [Data management foundation](https://learn.microsoft.com/en-us/training/paths/data-management-foundation-business-central/) | Free | 3 modules; runtime not shown; 8–15 hours with XMLport/query/file builds |
-| [Interface with Business Central](https://learn.microsoft.com/en-us/training/paths/interface-with-business-central/) | Free | 6 modules; runtime not shown; 12–25 hours with resilient API integrations |
-| [Tailor roles and design the UI](https://learn.microsoft.com/en-us/training/paths/tailor-roles-design-ui/) | Free | 5 modules; runtime not shown; 8–15 hours with onboarding/accessibility |
-| [Essential development standards](https://learn.microsoft.com/en-us/training/paths/essential-development-standards/) | Free | 4 modules; runtime not shown; 10–20 hours implementing standard patterns |
+| [Application development best practices](https://learn.microsoft.com/en-us/training/paths/use-application-development-business-central/) | Free | 7 modules; 6h 17m catalog estimate; 12–20 hours with AppSource/upgrade/test work |
+| [Customization foundation](https://learn.microsoft.com/en-us/training/paths/foundation-customize-business-central/) | Free | 8 modules; 10h 08m catalog estimate; 22–35 hours building/deploying objects |
+| [Build reports](https://learn.microsoft.com/en-us/training/paths/build-reports/) | Free | 11 modules; 8h 02m catalog estimate; 15–25 hours with layouts/data/performance |
+| [AL application foundation](https://learn.microsoft.com/en-us/training/paths/application-foundation-al-language/) | Free | 10 modules; 9h 33m catalog estimate; 20–35 hours coding/testing exercises |
+| [Data management foundation](https://learn.microsoft.com/en-us/training/paths/data-management-foundation-business-central/) | Free | 3 modules; 3h 25m catalog estimate; 8–15 hours with XMLport/query/file builds |
+| [Interface with Business Central](https://learn.microsoft.com/en-us/training/paths/interface-with-business-central/) | Free | 6 modules; 4h 43m catalog estimate; 12–25 hours with resilient API integrations |
+| [Tailor roles and design the UI](https://learn.microsoft.com/en-us/training/paths/tailor-roles-design-ui/) | Free | 5 modules; 4h 16m catalog estimate; 8–15 hours with onboarding/accessibility |
+| [Essential development standards](https://learn.microsoft.com/en-us/training/paths/essential-development-standards/) | Free | 4 modules; 3h 43m catalog estimate; 10–20 hours implementing standard patterns |
 | [MB-820T00-A: Develop solutions with Dynamics 365 Business Central](https://learn.microsoft.com/en-us/training/courses/mb-820t00) | Paid/provider-dependent | 5 days; English |
 | [MicrosoftLearning MB-820 labs](https://github.com/MicrosoftLearning/MB-820-Business-Central-Developer-Certification) | Free; MIT | 12–25 hours editorial estimate for selected work; Lab 02 has a defective displayed upgrade sample (see focused route); review and rewrite before execution |
 | [Current practice assessment via the credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-developer-associate/) · [Legacy Learn assessment](https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-developer-associate/practice/assessment?assessment-type=practice&assessmentId=66154329&practice-assessment-type=certification) | Sign in to AI Skills Navigator for the current assessment. Microsoft has stopped updating the legacy Learn version. | About 45–90 minutes for an attempt and initial review (editorial estimate) |
@@ -621,4 +621,4 @@ Use MicrosoftLearning’s [installation/upgrade lab](https://microsoftlearning.g
 | [Microsoft Community MB-820 awareness session](https://techcommunity.microsoft.com/event/d3f367f5-77c3-4097-92a4-2bf95e15d11c/mb-820-certification-essentials-your-complete-guide-to-becoming-a-business-centr/4537934) | Microsoft account sign-in | A public session description, recording and runtime could not be verified from this registration link. |
 | [Microsoft Partner Skilling Hub](https://www.skilling-hub.com/en-US) | Partner login required | Use the five-day course pattern for planning; signed-in event start/end times control |
 
-The eight official paths expose **54 module placements** (7/8/11/10/3/6/5/4). Current public pages do not expose runtime, so the old 50h07 total is withdrawn. Linked units were not exhaustively read; the November outline explicitly includes control add-ins. Check barcode and Dataverse lessons against the named tasks. Allow roughly **120–200 hours** for a developer new to Business Central to build, test, integrate, upgrade and operate the extension portfolio. No exact current Pluralsight, MeasureUp or Whizlabs MB-820 product was independently verified. Earlier Udemy discovery did not establish a suitable course; this pass did not comprehensively repeat those commercial searches.
+The eight selected paths total **50h 07m** across 54 modules. The full course lists 12 paths, 79 modules, 78h 06m in the December 20 Learn catalog. It also covers getting started, deployment and configuration, continuous integration, and Power Apps with Power Automate. Budget separately for hands-on work. Linked units were not exhaustively read; the November outline explicitly includes control add-ins. Check barcode and Dataverse lessons against the named tasks. Allow roughly **120–200 hours** for a developer new to Business Central to build, test, integrate, upgrade and operate the extension portfolio. No exact current Pluralsight, MeasureUp or Whizlabs MB-820 product was independently verified. Earlier Udemy discovery did not establish a suitable course; this pass did not comprehensively repeat those commercial searches.

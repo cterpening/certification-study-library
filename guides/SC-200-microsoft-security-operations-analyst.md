@@ -296,6 +296,8 @@ This is an illustrative query for the rule's configured lookback, not a tested t
 
 **VERIFY CURRENT:** A table appearing in the Continuous eligibility list is insufficient: [only generally available columns support Continuous](https://learn.microsoft.com/en-us/defender-xdr/custom-detection-rules). Record every projected/filtered column as well as table and operators. This extra check does not resolve the separate Sentinel-NRT documentation conflict.
 
+**Scheduling exercise.** For a Defender custom detection using only Sentinel-ingested data after onboarding, distinguish **Custom** frequency from **Continuous**. The documented Custom range is five minutes to 14 days. With a 15-minute interval and a 60-minute lookback, successive windows overlap by 45 minutes. Record the event identifier so you can recognize repeated observations. A successful scheduled run cannot verify Continuous eligibility.
+
 **Proposed practice extension — not executed:** Lab 9: add column GA/preview status to Continuous eligibility matrix; do not treat wizard acceptance as proof a scheduled or Continuous rule emitted an alert.
 
 **Answer checkpoint:** Can a supported Continuous table use every preview column? No; current documentation restricts Continuous to GA columns.
@@ -852,7 +854,7 @@ These are original study questions, not recalled exam content.
 
 ## Places to learn
 
-**Suggested practice.** Use two small, synthetic event tables to reason through a time filter and join key; predict how repeating a key could inflate a result count. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Create queries for Microsoft Sentinel using Kusto Query Language (KQL)](https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/)
+**Suggested practice.** Use two small, synthetic event tables to reason through a time filter and join key; predict how repeating a key could inflate a result count. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate for this exercise only). [Create queries for Microsoft Sentinel using Kusto Query Language (KQL)](https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/)
 
 This is a curated starting point, not a complete list. Do **not** try to consume every resource. Pick a primary path that fits how you learn, use documentation and labs for weak areas, and use assessments to decide what to revisit. Verify every course against the October 21, 2026 blueprint—especially data-lake tiers/jobs, Sentinel Graph, agentic investigation, embedded Security Copilot, and Sentinel MCP Server.
 
@@ -869,9 +871,9 @@ The [current four-day Microsoft course](https://learn.microsoft.com/en-us/traini
 | Resource | Access | Estimated time |
 |---|---|---:|
 | Official blueprint, credential/exam page, and change log | Free | 45–75 minutes |
-| Ten official Microsoft Learn paths in the current course syllabus | Free | Earlier 43h12 total is historical; allow 55–75 hours as a study estimate and inspect current modules |
+| Ten official Microsoft Learn paths in the current course syllabus | Free | 10 paths, 59 modules, 43h 12m in the December 20 Learn catalog. Allow 55–75 hours with practice. |
 | SC-200T00-A instructor-led course | Provider/schedule dependent | 4 days |
-| Microsoft Learn free Practice Assessment | Free; launch from credential page | 45–75 minutes per attempt plus 1–3 hours source review |
+| Official practice via the credential page | Sign in to AI Skills Navigator. Legacy Learn practice is no longer updated. | 45–75 minutes per attempt plus 1–3 hours source review |
 | MicrosoftLearning public SC-200 labs | Free; many expect a prepared tenant | 10–20 hours selected labs; full use depends on environment |
 | Microsoft Exam Readiness Zone SC-200 videos | Free | About 1–2 hours; reconcile the recording date with July 2026 |
 | Pluralsight SC-200 path | Paid/trial | 6h09 summed course durations (path rounds to six hours); 2022–2024 recordings |
@@ -887,16 +889,16 @@ The [current four-day Microsoft course](https://learn.microsoft.com/en-us/traini
 - [SC-200 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200) — current accepted October 21 outline and change log; July bytes archived.
 - [Security Operations Analyst Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/) — status, renewal, 100-minute exam, free Practice Assessment, sandbox, and prep-video entry point.
 - [SC-200T00-A course](https://learn.microsoft.com/en-us/training/courses/sc-200t00) — four instructor-led days and the current self-directed syllabus.
-- [Mitigate threats using Defender XDR](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-365-defender/) — earlier 6 hours 6 minutes duration is historical; inspect current modules.
-- [Mitigate threats using Security Copilot](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-copilot-for-security/) — earlier 4 hours 54 minutes duration is historical; inspect current modules.
-- [Mitigate threats using Microsoft Purview](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-purview/) — earlier 4 hours 19 minutes duration is historical; inspect current modules.
-- [Mitigate threats using Defender for Endpoint](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-defender-for-endpoint/) — earlier 5 hours 49 minutes duration is historical; inspect current modules.
-- [Mitigate threats using Defender for Cloud](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-azure-defender/) — earlier 4 hours 17 minutes duration is historical; inspect current modules.
-- [Create Sentinel queries with KQL](https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/) — earlier 2 hours 10 minutes duration is historical; inspect current modules.
-- [Configure your Sentinel environment](https://learn.microsoft.com/en-us/training/paths/sc-200-configure-azure-sentinel-environment/) — earlier 3 hours 45 minutes duration is historical; inspect current modules.
-- [Connect logs to Sentinel](https://learn.microsoft.com/en-us/training/paths/sc-200-connect-logs-to-azure-sentinel/) — earlier 3 hours 4 minutes duration is historical; inspect current modules.
-- [Create detections and investigate with Sentinel](https://learn.microsoft.com/en-us/training/paths/sc-200-create-detections-perform-investigations-azure-sentinel/) — earlier 6 hours 34 minutes duration is historical; inspect current modules.
-- [Perform threat hunting in Sentinel](https://learn.microsoft.com/en-us/training/paths/sc-200-perform-threat-hunting-azure-sentinel/) — earlier 2 hours 14 minutes duration is historical; inspect current modules.
+- [Mitigate threats using Defender XDR](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-365-defender/) — 6h 06m across 6 modules (Learn catalog estimate).
+- [Mitigate threats using Security Copilot](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-copilot-for-security/) — 4h 54m across 5 modules (Learn catalog estimate).
+- [Mitigate threats using Microsoft Purview](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-purview/) — 4h 19m across 4 modules (Learn catalog estimate).
+- [Mitigate threats using Defender for Endpoint](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-defender-for-endpoint/) — 5h 49m across 9 modules (Learn catalog estimate).
+- [Mitigate threats using Defender for Cloud](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-azure-defender/) — 4h 17m across 6 modules (Learn catalog estimate).
+- [Create Sentinel queries with KQL](https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/) — 2h 10m across 4 modules (Learn catalog estimate).
+- [Configure your Sentinel environment](https://learn.microsoft.com/en-us/training/paths/sc-200-configure-azure-sentinel-environment/) — 3h 45m across 6 modules (Learn catalog estimate).
+- [Connect logs to Sentinel](https://learn.microsoft.com/en-us/training/paths/sc-200-connect-logs-to-azure-sentinel/) — 3h 04m across 7 modules (Learn catalog estimate).
+- [Create detections and investigate with Sentinel](https://learn.microsoft.com/en-us/training/paths/sc-200-create-detections-perform-investigations-azure-sentinel/) — 6h 34m across 8 modules (Learn catalog estimate).
+- [Perform threat hunting in Sentinel](https://learn.microsoft.com/en-us/training/paths/sc-200-perform-threat-hunting-azure-sentinel/) — 2h 14m across 4 modules (Learn catalog estimate).
 - [MicrosoftLearning SC-200 lab repository](https://github.com/MicrosoftLearning/SC-200T00A-Microsoft-Security-Operations-Analyst) — public course lab instructions and setup notes.
 - Use the prep-video link on the [credential page](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/) for Microsoft's Exam Readiness Zone material; verify the episode date and its objective weights before relying on it.
 

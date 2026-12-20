@@ -4,6 +4,88 @@
   "lifecycle_review_days": 30,
   "events": [
     {
+      "id": "ms721-government-phones-2027-01-15",
+      "exam_codes": [
+        "MS-700",
+        "MS-721"
+      ],
+      "review_on": "2027-01-15",
+      "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/aboutunifieddevicemanagement-pmp1",
+      "action": "Verify the planned January 30 transition for GCC and government phone workflows. Recheck Teams admin center and Pro Management availability by cloud and device."
+    },
+    {
+      "id": "pl900-vibe-retirement-2027-01-04",
+      "exam_codes": [
+        "PL-900"
+      ],
+      "review_on": "2027-01-04",
+      "url": "https://learn.microsoft.com/en-us/power-apps/vibe/overview",
+      "action": "Recheck availability after December 31. Distinguish the exam concept of prompt-driven app creation from the retired editing surface."
+    },
+    {
+      "id": "pl900-vibe-access-2026-12-23",
+      "exam_codes": [
+        "PL-900"
+      ],
+      "review_on": "2026-12-23",
+      "url": "https://learn.microsoft.com/en-us/power-apps/vibe/overview",
+      "action": "Recheck the migration and download window before Power Apps Vibe access ends after December 31. Confirm supported destinations and edit the practice guidance if the dates change."
+    },
+    {
+      "id": "dp-300-watcher-transition-2027-03-01",
+      "exam_codes": [
+        "DP-300"
+      ],
+      "review_on": "2027-03-01",
+      "url": "https://learn.microsoft.com/en-us/azure/azure-sql/database-watcher-overview?view=azuresql",
+      "action": "Review database watcher retirement on April 30, 2027 and transition guidance for Database Hub in Microsoft Fabric. Verify prerequisites, telemetry coverage and retention before switching."
+    },
+    {
+      "id": "dp-800-edition-2027-01-14",
+      "exam_codes": [
+        "DP-800"
+      ],
+      "review_on": "2027-01-14",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800",
+      "action": "Recompare the dated English outline before changing the active baseline. Check the minor RAG change log against the October wording and verify retrieval terminology."
+    },
+    {
+      "id": "dp-900-edition-2027-01-15",
+      "exam_codes": [
+        "DP-900"
+      ],
+      "review_on": "2027-01-15",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
+      "action": "Recompare the dated English outline before changing the active baseline. Check the audience profile and confirm whether the 30 detailed tasks are unchanged."
+    },
+    {
+      "id": "az140-regional-pool-default",
+      "exam_codes": [
+        "AZ-140"
+      ],
+      "review_on": "2027-02-01",
+      "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
+      "action": "Check rollout of the Regional portal default for new host pools in dual-scope regions and verify the Geographical option."
+    },
+    {
+      "id": "ab900-scheduled-task-transition",
+      "exam_codes": [
+        "AB-900"
+      ],
+      "review_on": "2027-01-11",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/scheduled-prompts",
+      "action": "Recheck January 25 retirement and recreation steps for Power Platform scheduled prompts. Confirm policy scope and limits for new tasks."
+    },
+    {
+      "id": "ab900-preview-schedule-inventory",
+      "exam_codes": [
+        "AB-900"
+      ],
+      "review_on": "2026-12-23",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/scheduled-prompts",
+      "action": "Check the public-preview schedule expiry wording and Power Automate inventory before December 31. Distinguish the January legacy retirement."
+    },
+    {
       "id": "ex267-scope-and-serving-reconciliation-2026-10-05",
       "exam_codes": [
         "EX267"
@@ -250,7 +332,7 @@
       ],
       "review_on": "2027-01-04",
       "url": "https://learn.microsoft.com/en-us/power-query/transition-to-adbc",
-      "action": "Recheck the planned early-Q1 2027 service-side embedded ODBC removal. This is a research checkpoint, not a vendor-confirmed cutover date. Verify affected connectors, actual rollout, explicit implementation settings and cloud versus gateway behavior before changing guide claims."
+      "action": "Recheck phased January 2027 ADBC defaults, Dataflows Gen1 migration and the planned early-Q1 start of service-side ODBC removal. This is a research checkpoint, not a vendor-confirmed cutover date. Verify affected connectors, actual rollout, explicit implementation settings and cloud versus gateway behavior before changing guide claims."
     },
     {
       "id": "fabric-adbc-desktop-gateway",
@@ -261,7 +343,7 @@
       ],
       "review_on": "2027-03-01",
       "url": "https://learn.microsoft.com/en-us/power-query/transition-to-adbc",
-      "action": "Recheck the planned spring-2027 Desktop and gateway embedded ODBC removal. This is a research checkpoint, not a vendor-confirmed cutover date. Verify affected connectors, actual rollout, explicit implementation settings and cloud versus gateway behavior before changing guide claims."
+      "action": "Recheck the planned late-Q2 2027 end of ODBC driver bundling in new Desktop and gateway releases. This is a research checkpoint, not a vendor-confirmed cutover date. Verify affected connectors, actual rollout, explicit implementation settings and cloud versus gateway behavior before changing guide claims."
     },
     {
       "id": "fabric-runtime2-default",
@@ -415,8 +497,8 @@
         "SC-100"
       ],
       "review_on": "2027-02-01",
-      "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/migrate-api-version",
-      "action": "Recheck February 27 retirement of Key Vault control-plane APIs older than 2026-02-01. Keep management API upgrade, existing-vault access-control migration and stable data-plane APIs distinct."
+      "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/control-plane-api-retirement",
+      "action": "Recheck the February 28 preview API retirement list and postponement of stable API retirements. Verify management calls separately from access control and data-plane support."
     },
     {
       "id": "sc100-sentinel-portal-transition",
@@ -434,7 +516,7 @@
       ],
       "review_on": "2027-05-01",
       "url": "https://learn.microsoft.com/en-us/azure/defender-for-iot/device-builders/edge-security-module-deprecation",
-      "action": "Recheck June 1 Defender for IoT device-builder micro-agent retirement and migration guidance. Do not imply retirement of OT network sensors or all Defender for IoT."
+      "action": "Recheck August 15 Defender for IoT device-builder micro-agent retirement and migration guidance. Do not imply retirement of OT network sensors or all Defender for IoT."
     },
     {
       "id": "sc200-sentinel-nrt-eligibility-conflict",
@@ -1102,8 +1184,8 @@
         "AZ-305"
       ],
       "review_on": "2027-02-01",
-      "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/access-control-default",
-      "action": "Recheck February27 earlier-control-plane-API retirement; do not conflate API update with existing-vault RBAC migration."
+      "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/control-plane-api-retirement",
+      "action": "Recheck stable API postponement and the February 28 preview list. Check the existing vault access model independently."
     },
     {
       "id": "az305-classic-cache-ingress",
@@ -1636,6 +1718,46 @@
       "review_on": "2027-03-31",
       "url": "https://training.fortinet.com/local/staticpage/view.php?page=883_security_operations_exam",
       "action": "Verify Security Operations elective delivery, timing and task count against the forecast."
+    },
+    {
+      "id": "sc100-keyvault-preview-2027-04-01",
+      "exam_codes": [
+        "SC-100",
+        "AZ-305"
+      ],
+      "review_on": "2027-04-01",
+      "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/control-plane-api-retirement",
+      "action": "Verify the April 27 Key Vault preview management API versions against the retirement table."
+    },
+    {
+      "id": "sc100-keyvault-preview-2027-06-01",
+      "exam_codes": [
+        "SC-100",
+        "AZ-305"
+      ],
+      "review_on": "2027-06-01",
+      "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/control-plane-api-retirement",
+      "action": "Verify the June 27 Key Vault preview management API versions against the retirement table."
+    },
+    {
+      "id": "cloud-apps-dlp-2027-01-03",
+      "exam_codes": [
+        "SC-300",
+        "SC-401"
+      ],
+      "review_on": "2027-01-03",
+      "url": "https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview",
+      "action": "Confirm January 6 SharePoint and OneDrive DLP file-policy retirement, supported migration tools and target enforcement."
+    },
+    {
+      "id": "cloud-apps-dlp-2027-04-01",
+      "exam_codes": [
+        "SC-300",
+        "SC-401"
+      ],
+      "review_on": "2027-04-01",
+      "url": "https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview",
+      "action": "Confirm April 30 non-Microsoft workload DLP file-policy retirement, supported migration tools and target enforcement."
     }
   ]
 }

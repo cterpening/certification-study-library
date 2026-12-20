@@ -6927,6 +6927,822 @@
         "Keep harness compatibility, preview background operations, identity configuration and Work IQ support under review. No separate skills effective date was stated.",
         "Proposed exercises only. No tenant, deployment, workbook or exam execution. Independent human review remains pending."
       ]
+    },
+    {
+      "exam_code": "AB-250",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "e5662d5478e021c7afc28fe70e2a933c924944fab62463a444f29f0b146d27e5",
+      "objective_count": 120,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-next.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-next.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check ACS number acquisition and port-in eligibility against the service sign-up date.",
+        "Scoped AI review only. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AB-410",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "5af712374b5582c22978cf76d5a54bc02761716f8fd89c6d3decb59c9d468abc",
+      "objective_count": 48,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-next.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-next.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Confirm SAP prompt knowledge support and contract-specific capacity.",
+        "Scoped AI review only. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AB-730",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "67707e14f8fb9cc96fb37222de34ba5a14836e6ae70485e48c8861afd24865d3",
+      "objective_count": 41,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-next.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-next.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Recheck the January 11 edition and connector-specific write support.",
+        "Scoped AI review only. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "DP-750",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "c95db5e3f9ff53dad05b5c9856d252ae266fdfa9e1c82e5d3a7b1d43a79dfb97",
+      "objective_count": 77,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-microsoft-next.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-next.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Recheck January 14 objectives and workspace support for layered policies.",
+        "Scoped AI review only. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MD-102",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "9719648b13b4530b4eeb7321bcb730a9b61a37661c7a07b84aed9004d5e32531",
+      "objective_count": 83,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-next.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-next.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Verify backup defaults on eligible devices and the actual Intune rollout.",
+        "Scoped AI review only. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "SC-100",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "13d3d1fd61d846cdbd4ee8f95526f00ee26c2d292896678a8d8fc21ec2ebfe8f",
+      "objective_count": 81,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-next.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-next.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Confirm qualifying credentials and check revised Key Vault retirement notices.",
+        "Scoped AI review only. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "SC-300",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "cd5898911f08375fbe21803e057dadd4202db31e4cb1424003a1fbe2209a34df",
+      "objective_count": 98,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-next.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-next.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Retain both published authentication weights pending clarification.",
+        "Scoped AI review only. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "SC-401",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "caf00bbb2aba92adef0d08a7b39ec8e10852869ea0dfa45409c35ea0fd2a6f83",
+      "objective_count": 65,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-microsoft-next.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-next.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Keep the credential and study-guide dates distinct. Verify DLP migration by workload.",
+        "Scoped AI review only. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "SC-500",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "0891ca561be75a8b2dea9c7ad74c8b0357f798802ddbcdbe7db106e23130392c",
+      "objective_count": 87,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-next.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-next.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Confirm grouped vulnerability coverage timing in release notes.",
+        "Scoped AI review only. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "SC-900",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "ff802c375ae727b3b6391203835d8323ee6c3f88b45269873f813aad60599120",
+      "objective_count": 58,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-next.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-next.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check telephony availability and migration dates for the tenant.",
+        "Scoped AI review only. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AB-100",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "274d851fa38a6448643f7c31d0fb8b933aac03067035dcb9a9e693b8451a375b",
+      "objective_count": 74,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-next.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-next.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Recheck January 11 objectives. Confirm individual eligibility with Microsoft given the conflicting associate lists.",
+        "Scoped AI review only. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AB-620",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "46035295f8ef8d05a64bec24c3ace1e074d3d17a9e4194396f6b6e080a94eb35",
+      "objective_count": 36,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-fabric-business.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-fabric-business.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check harness rollout, region and preview migration limits in a sandbox.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "DP-600",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "55e146a4c9315fe6bc7b6278cea13f6900e2cb0100c7266b71ab730cd5b86cef",
+      "objective_count": 41,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-microsoft-fabric-business.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-fabric-business.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Validate the effective ADBC driver and deployment readiness.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "DP-700",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "2e3edf399971854ad598d7bb73be5327d40190e123a94c53302fabffe93e9110",
+      "objective_count": 54,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-microsoft-fabric-business.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-fabric-business.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Test cross-workload Delta compatibility and environment overrides.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "PL-300",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "5775cd11f80f70cb6c2e76ba194e59c4cf699b48671f4b992a46bd2662669e7d",
+      "objective_count": 78,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-microsoft-fabric-business.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-fabric-business.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Confirm Dataflows Gen1 migration on the actual refresh path.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AB-731",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "c85a4105187a4195ba9279f2830dca21a8c8a57aedf1dcf47d5d05f33d94e493",
+      "objective_count": 39,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-microsoft-fabric-business.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-fabric-business.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check model-specific commitments and the January 11 English release.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AZ-120",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "9c17627b2f353a504cc11659ef84517f0c2eabf5eab43837b9dee02c357a2fcb",
+      "objective_count": 78,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-fabric-business.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-fabric-business.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Recheck the January 12 edition, HSR protection model and connector image availability.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AB-330",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "5e2af7f8784b053d60829121b1fc2f9b4c99333bb4ff435097fe5dd737f0e8f0",
+      "objective_count": 99,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-fabric-business.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-fabric-business.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Beta scheduling and production availability still need confirmation. Full objective coverage remains unverified.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MB-330",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "5f6704265e6841b399da8f427d99dbd559cf842fddb2a2529b1060cef61f60ed",
+      "objective_count": 101,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-microsoft-fabric-business.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-fabric-business.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check the February 1 retirement, practice destination and conflicting CTP example dates.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AB-210",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "be79cdea52c8f0c3be07a1d5d8f2678162468be881403b7348181d3037096467",
+      "objective_count": 42,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-fabric-business.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-fabric-business.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Close Agent setup and management guidance still disagree about work in progress.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AB-650",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "f4e7ccd55b5a8a20c2bb5d7482e7803bd20fccaacdc7635cbf300473b85bf22b",
+      "objective_count": 58,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-microsoft-fabric-business.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-fabric-business.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check recovery points in the tenant and confirm actual risk policy retirement.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AB-900",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "bff44c7b6d7262741f5e0f90178bb0797f6b04ca5d6f06d61dc2f05252a0bd1c",
+      "objective_count": 53,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-azure-ai.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-azure-ai.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Inventory public-preview prompts separately from the January Power Platform retirement.",
+        "Scoped AI review only. Existing source dispositions retained. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AI-103",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "40dcc75b5d409079912ed119223ad4457f65d24921fd16fdb80371ae96a58606",
+      "objective_count": 64,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-azure-ai.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-azure-ai.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Verify analyzer mode, API version and source coverage for the deployed workload.",
+        "Scoped AI review only. Existing source dispositions retained. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AI-200",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "c90108885ad54209fcb7d45a0e152e0286ae83890981f17ddb74c59186d57392",
+      "objective_count": 27,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-azure-ai.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-azure-ai.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check geo-replication and policy eligibility before scaling the cache.",
+        "Scoped AI review only. Existing source dispositions retained. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AI-300",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "5db1d720a35a03c93cd5ff086a23205d80a510f6b83e1a7ea5908fb39abb5784",
+      "objective_count": 58,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-azure-ai.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-azure-ai.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Distinguish network provisioning, agent access and tested outbound restrictions.",
+        "Scoped AI review only. Existing source dispositions retained. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AI-500",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "f46a1548bd565cfa27107fbf029cb6ac1c309a317c77c44089d1b2f7dbd270a8",
+      "objective_count": 55,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-azure-ai.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-azure-ai.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Confirm hosted passthrough support and check for an official practice assessment.",
+        "Scoped AI review only. Existing source dispositions retained. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AI-901",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "7f4d4304ca13e61fb32aa96a1d78aadd523fa5b55fcd462983ca79899fceb54e",
+      "objective_count": 29,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-azure-ai.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-azure-ai.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check template dependencies, voice availability and SDK requirements.",
+        "Scoped AI review only. Existing source dispositions retained. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AZ-104",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "859eb968df6381652289301612a72dcc0f1828e0a62d05abca677b6bf25a4969",
+      "objective_count": 82,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-azure-ai.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-azure-ai.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check actual certificate revalidation and replacement requirements.",
+        "Scoped AI review only. Existing source dispositions retained. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AZ-140",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "5f686c0815802741e03bf636b6156acf66e29525d5e83e4e88ebd3f6e062ba09",
+      "objective_count": 78,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-azure-ai.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-azure-ai.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Confirm the new host pool default by region during the phased rollout.",
+        "Scoped AI review only. Existing source dispositions retained. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AZ-305",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "c42e300e1ac408ebb383078ceabf0f715e52e94342a99387f0ba7650077a4869",
+      "objective_count": 49,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-azure-ai.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-azure-ai.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Track preview retirement groups and verify current replication lag before promotion.",
+        "Scoped AI review only. Existing source dispositions retained. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AZ-700",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "37f293dc26a239157b0ef18299b37005df0d81a90e42654f3336c5248c80d2ef",
+      "objective_count": 136,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-azure-ai.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-azure-ai.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check Direct Connect regional eligibility, pricing and the actual billing meter.",
+        "Scoped AI review only. Existing source dispositions retained. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AZ-802",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "9ff95bf6fca8bdf4b848546f09cd14f6b0ec80c2f51ab34dba872b45131b0ca2",
+      "objective_count": 115,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-data-dynamics.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-data-dynamics.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check the conflicting practice listings and the vendor support boundary for SSH Direct.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "AZ-900",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "2df95e7e732eee78ae38a65f1c30a7dc8dde686792282a26258daea82066ce41",
+      "objective_count": 57,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-data-dynamics.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-data-dynamics.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Confirm zone redundancy after failover and check monitoring fees against object size.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "DP-300",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "5ab38d7157610cd8329e1e7588175cb7a43d1661d884826f48981006755e8a22",
+      "objective_count": 94,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-data-dynamics.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-data-dynamics.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check Database Hub coverage and alerts before watcher retirement.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "DP-420",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "5bbb3d8f644c291ee2a05a9a159ade566aa400d03770eddb8f4bfd8bf68b5fbd",
+      "objective_count": 56,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-data-dynamics.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-data-dynamics.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Verify vector count, partition design and language support before testing.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "DP-800",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "edb594cbd50fbd0be03e0dbdc8211cddf798731da679277492ce3a2dcd1e8119",
+      "objective_count": 73,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-data-dynamics.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-data-dynamics.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Recompare January 14 RAG wording and verify CES destination names for the target build.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "DP-900",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "ca5657fe951aa8fab5417b9850f77ba15cddc45fb85bd439fd412275e640eb4f",
+      "objective_count": 30,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-data-dynamics.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-data-dynamics.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Confirm the January 15 audience revision and language at booking.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MB-230",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "448d767763ba6df19e067dff8de27b04e2e5b24e5065cbfbaf45246143b84e6d",
+      "objective_count": 50,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-data-dynamics.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-data-dynamics.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Reconcile configured confirmation mode with observed sender and case history.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MB-310",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "d144c46c95c265fc235cf8c0ab03d005e1744de7fbe9087721058a0fbc5a1445",
+      "objective_count": 97,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-data-dynamics.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-data-dynamics.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check accounting period status and reconcile intercompany invoices in both companies.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MB-500",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "0288e61a86dc9179e33c0da33a096f753037f9ae48e9887d09531d8ce4d6eee2",
+      "objective_count": 81,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-data-dynamics.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-data-dynamics.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Verify migration eligibility separately from the prerequisite checker and inspect actual batch job states.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MB-800",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "ff47af145504a56b5c3f9fe456bba358da1b991251334467eb7bf0a225a62ece",
+      "objective_count": 123,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-data-dynamics.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-data-dynamics.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Confirm activation history, billing and review controls before enabling the Payables Agent.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MB-820",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "e53e6000f6f74c4395d99ec1b30573afc6ed009f2347959a12a8ad9cac6ccf5e",
+      "objective_count": 78,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check installed version and SaaS deployment paths, including automation that uses the older API.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MO-110",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "a43a759af3293cef10dd82d8d99863137059267ce0ae2c731e2dea7135a3af78",
+      "objective_count": 70,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Verify repeating headers and automatic contents updates in a desktop copy.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MO-111",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "27a1a91ec9e184b882f6552d311b6a56a02eba8db5a923660e7d096483ce7cce",
+      "objective_count": 47,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check Save as New Style Set on the target Windows build and preserve the exact menu evidence.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MO-210",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "9b4e32bd433451d578014dcbf40b44c278e93f3d61812c9ba824d3b3783a28b7",
+      "objective_count": 65,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Verify text imports and filtered totals in Excel.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MO-211",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "8dc5c4d0a5b4f4275f63915c8b16b532963c3e89a309c0acd9101893980544cc",
+      "objective_count": 48,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Recalculate the workbook and check formula and formatting results in the target client.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MO-310",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "607a7dbc9c97b1834293290d81210c08fee6796916194e0e9aa7dc4f640b683a",
+      "objective_count": 73,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check navigation, layout inheritance and assistive reading order in the delivery build.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MS-700",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "693e4d952208e1810c8d5453e35ff0f2a4a2d5ae214e62f47cd32191e6a313f7",
+      "objective_count": 97,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Verify private-channel posting identity and optimization on the affected Windows endpoints.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MS-721",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "474b0c6b5b115024d0ae60fd1a06e3aef1088eb36a8d74f8b98aa0efcb3d44f7",
+      "objective_count": 173,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Confirm the device management portal by cloud and device, then test queue routing constraints.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "PL-900",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "59f073d26b578d28c134e7179f89c188b6e884ea3bca589a3ef0814b4b11bee0",
+      "objective_count": 35,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Recheck the December 31 Vibe access deadline and verify destination permissions.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "SC-200",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "29ae8cc2f04b569b3db22e0bb3f00651c096ee07a9f959f2224695f1706dcb41",
+      "objective_count": 54,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check Sentinel table and column eligibility in the tenant. Microsoft references still disagree on Continuous detection.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
     }
 ]
 }

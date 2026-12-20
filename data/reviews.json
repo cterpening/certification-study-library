@@ -6422,7 +6422,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/mb-310-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-august-18-mb-310-official-objectives.txt",
       "blueprint_snapshot_sha256": "d5bbe85cad214566f2ba0cc7b266af0ff612664ba199a5c8ed948e28474d2284",
       "objective_coverage": [
         {
@@ -25871,7 +25871,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/mb-310-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-august-18-mb-310-official-objectives.txt",
       "blueprint_snapshot_sha256": "d5bbe85cad214566f2ba0cc7b266af0ff612664ba199a5c8ed948e28474d2284",
       "objective_coverage": [
         {
@@ -43188,6 +43188,1144 @@
         "missing_or_error": 0
       },
       "notes": "Keep harness compatibility, preview background operations, identity configuration and Work IQ support under review. No separate skills effective date was stated. See docs/research/2026-12-20-microsoft-development.md. AI source and objective review only. No human or live product validation."
+    },
+    {
+      "id": "sc-300-2026-12-20-scoped-check",
+      "exam_code": "SC-300",
+      "guide_path": "guides/SC-300-microsoft-identity-access-administrator.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/sc-300-official-objectives.txt",
+      "blueprint_snapshot_sha256": "acdea1bdef69bcf46191872ee09a1b309e9e50b1cc8f1a7b739d416af6bb2263",
+      "objective_coverage": [
+        {
+          "objective_group": "Configure and manage a Microsoft Entra tenant",
+          "guide_sections": [
+            "Model the tenant and administrative boundary first",
+            "Worked example 1: effective permission depends on the object and operation",
+            "Worked branding pilot — appearance and authentication"
+          ]
+        },
+        {
+          "objective_group": "Create, configure, and manage Microsoft Entra identities",
+          "guide_sections": [
+            "Create and govern workforce identities"
+          ]
+        },
+        {
+          "objective_group": "Implement and manage identities for external users and tenants",
+          "guide_sections": [
+            "Implement external and cross-tenant identity deliberately"
+          ]
+        },
+        {
+          "objective_group": "Implement and manage hybrid identity",
+          "guide_sections": [
+            "Select and operate hybrid identity",
+            "Current hybrid maintenance boundaries"
+          ]
+        },
+        {
+          "objective_group": "Plan, implement, and manage Microsoft Entra user authentication",
+          "guide_sections": [
+            "Build an authentication-method strategy"
+          ]
+        },
+        {
+          "objective_group": "Plan, implement, and manage Microsoft Entra Conditional Access",
+          "guide_sections": [
+            "Design, test, and troubleshoot Conditional Access",
+            "Worked example 2: an excluded client can still request a protected resource"
+          ]
+        },
+        {
+          "objective_group": "Manage risk by using Microsoft Entra ID Protection",
+          "guide_sections": [
+            "Manage identity risk and registration"
+          ]
+        },
+        {
+          "objective_group": "Implement Global Secure Access",
+          "guide_sections": [
+            "Implement Global Secure Access as identity-aware networking"
+          ]
+        },
+        {
+          "objective_group": "Plan and implement identities for applications and Azure workloads",
+          "guide_sections": [
+            "Select the correct nonhuman identity"
+          ]
+        },
+        {
+          "objective_group": "Plan, implement, and monitor the integration of enterprise applications",
+          "guide_sections": [
+            "Integrate and govern enterprise applications"
+          ]
+        },
+        {
+          "objective_group": "Plan and implement app registrations",
+          "guide_sections": [
+            "Register applications securely"
+          ]
+        },
+        {
+          "objective_group": "Manage and monitor app access by using Microsoft Defender for Cloud Apps",
+          "guide_sections": [
+            "Discover and control cloud application access"
+          ]
+        },
+        {
+          "objective_group": "Plan and implement entitlement management in Microsoft Entra",
+          "guide_sections": [
+            "Design entitlement management as a lifecycle"
+          ]
+        },
+        {
+          "objective_group": "Plan, implement, and manage access reviews in Microsoft Entra",
+          "guide_sections": [
+            "Implement access reviews that actually remove stale access",
+            "Worked example 3: count removed access, not only review decisions"
+          ]
+        },
+        {
+          "objective_group": "Plan and implement privileged access",
+          "guide_sections": [
+            "Implement privileged access and emergency recovery",
+            "Worked example 4: activation and downstream readiness have different clocks"
+          ]
+        },
+        {
+          "objective_group": "Monitor identity activity by using logs, workbooks, and reports",
+          "guide_sections": [
+            "Monitor identity activity and prove control effectiveness",
+            "Worked KQL — count attempts without inventing coverage"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 71,
+        "reachable": 68,
+        "access_blocked": 3,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December source check of changed guidance and links. Retained the October mapping and disposition for the identical active blueprint. Link totals use catalog health. No full re-audit or live lab. See docs/research/2026-12-20-microsoft-next.md."
+    },
+    {
+      "id": "sc-100-2026-12-20-scoped-check",
+      "exam_code": "SC-100",
+      "guide_path": "guides/SC-100-microsoft-cybersecurity-architect.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/sc-100-official-objectives.txt",
+      "blueprint_snapshot_sha256": "ff060882f7f464b9154a8d4b96c581f995ef217fbeb1b9138336690bc4a75ef9",
+      "objective_coverage": [
+        {
+          "objective_group": "Design a resiliency strategy for ransomware and other attacks based on Microsoft Security Best Practices",
+          "guide_sections": [
+            "Start with mission, assets, threats, and accountability",
+            "Design ransomware resilience as an end-to-end capability",
+            "Prove the recovery boundary",
+            "Apply the enterprise access model to privilege"
+          ]
+        },
+        {
+          "objective_group": "Design solutions that align with the Microsoft Cybersecurity Reference Architectures (MCRA) and Microsoft Cloud Security Benchmark (MCSB)",
+          "guide_sections": [
+            "Use MCRA, MCSB, and Zero Trust for different jobs",
+            "Start with mission, assets, threats, and accountability",
+            "Design secure AI adoption and DevSecOps"
+          ]
+        },
+        {
+          "objective_group": "Design solutions that align with the Microsoft Cloud Adoption Framework for Azure (CAF) and the Azure Well-Architected Framework",
+          "guide_sections": [
+            "Design secure AI adoption and DevSecOps",
+            "Connect CAF, WAF, landing zones, and workload architecture"
+          ]
+        },
+        {
+          "objective_group": "Design solutions for security operations",
+          "guide_sections": [
+            "Integrate XDR, SIEM, SOAR, and audit without duplicating everything",
+            "Scenario 3: Multicloud acquisition and unified security operations",
+            "Design incident and hunting workflows"
+          ]
+        },
+        {
+          "objective_group": "Design solutions for identity and access management",
+          "guide_sections": [
+            "Include agents as first-class identities",
+            "Map each agent request to its policy subject",
+            "Make identity the control plane",
+            "Evaluate network design and Security Service Edge",
+            "Secure secrets, keys, and certificates"
+          ]
+        },
+        {
+          "objective_group": "Design solutions for securing privileged access",
+          "guide_sections": [
+            "Apply the enterprise access model to privilege",
+            "Make identity the control plane",
+            "Scenario 3: Multicloud acquisition and unified security operations",
+            "Account for current posture and entitlement changes"
+          ]
+        },
+        {
+          "objective_group": "Design solutions for regulatory compliance",
+          "guide_sections": [
+            "Translate compliance into enforceable controls and evidence"
+          ]
+        },
+        {
+          "objective_group": "Design solutions for security posture management in hybrid and multicloud environments",
+          "guide_sections": [
+            "Separate posture management from workload protection",
+            "Evaluate Microsoft 365 as an integrated control plane",
+            "Use exposure context to prioritize paths, not isolated findings"
+          ]
+        },
+        {
+          "objective_group": "Specify requirements for securing server and client endpoints",
+          "guide_sections": [
+            "Specify server, client, mobile, IoT, and OT controls"
+          ]
+        },
+        {
+          "objective_group": "Specify requirements for securing SaaS, PaaS, and IaaS services",
+          "guide_sections": [
+            "Design baselines by service model and workload",
+            "Specify server, client, mobile, IoT, and OT controls"
+          ]
+        },
+        {
+          "objective_group": "Evaluate solutions for network security and Security Service Edge (SSE)",
+          "guide_sections": [
+            "Evaluate network design and Security Service Edge"
+          ]
+        },
+        {
+          "objective_group": "Evaluate solutions for securing Microsoft 365",
+          "guide_sections": [
+            "Evaluate Microsoft 365 as an integrated control plane"
+          ]
+        },
+        {
+          "objective_group": "Design solutions for securing applications",
+          "guide_sections": [
+            "Secure the full application portfolio and lifecycle",
+            "Design secure AI adoption and DevSecOps",
+            "Design API and web application protection"
+          ]
+        },
+        {
+          "objective_group": "Design solutions for securing an organization's data",
+          "guide_sections": [
+            "Design data security from classification to recovery",
+            "Secure secrets, keys, and certificates",
+            "Protect the operation and the data version"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 58,
+        "reachable": 55,
+        "access_blocked": 3,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December source check of changed guidance and links. Retained the October mapping and disposition for the identical active blueprint. Link totals use catalog health. No full re-audit or live lab. See docs/research/2026-12-20-microsoft-next.md."
+    },
+    {
+      "id": "dp-750-2026-12-20-scoped-check",
+      "exam_code": "DP-750",
+      "guide_path": "guides/DP-750-implementing-data-engineering-solutions-using-azure-databricks.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/dp-750-official-objectives.txt",
+      "blueprint_snapshot_sha256": "d44f3f814718f33dd69dd72f48381609f4cde30d0b5c9fe1656380223fb2571e",
+      "objective_coverage": [
+        {
+          "objective_group": "Select and configure compute in a workspace",
+          "guide_sections": [
+            "Select compute from workload and governance requirements",
+            "Configure performance and cost settings",
+            "Install libraries safely",
+            "Configure compute permissions"
+          ]
+        },
+        {
+          "objective_group": "Create and organize objects in Unity Catalog",
+          "guide_sections": [
+            "Naming and isolation",
+            "Create catalogs, schemas and volumes",
+            "Tables, views and materialized views",
+            "Foreign catalogs and connections",
+            "Managed versus external tables",
+            "AI/BI Genie instructions"
+          ]
+        },
+        {
+          "objective_group": "Secure Unity Catalog objects",
+          "guide_sections": [
+            "Apply least privilege through the hierarchy",
+            "Choose fine-grained controls",
+            "Key Vault secrets",
+            "Authenticate workloads and resources"
+          ]
+        },
+        {
+          "objective_group": "Govern Unity Catalog objects",
+          "guide_sections": [
+            "Discovery metadata",
+            "Governed tags and ABAC",
+            "Choose fine-grained controls",
+            "Retention",
+            "Lineage",
+            "Audit activity",
+            "Design secure Delta Sharing"
+          ]
+        },
+        {
+          "objective_group": "Design and implement data modeling in Unity Catalog",
+          "guide_sections": [
+            "Design the model before choosing syntax",
+            "Full, incremental and CDC extraction",
+            "Choose an ingestion tool",
+            "Batch versus streaming",
+            "Choose format",
+            "Partitioning, liquid clustering, Z-order and deletion vectors",
+            "Model grain, SCD and temporal history",
+            "Managed versus external tables"
+          ]
+        },
+        {
+          "objective_group": "Ingest data into Unity Catalog",
+          "guide_sections": [
+            "Choose an ingestion tool",
+            "Ingest with SQL and Spark",
+            "SQL patterns",
+            "Lakeflow pipeline ingestion and AUTO CDC",
+            "Worked example — a schema boundary can invalidate a replay range",
+            "Batch versus streaming",
+            "Auto Loader"
+          ]
+        },
+        {
+          "objective_group": "Cleanse, transform, and load data into Unity Catalog",
+          "guide_sections": [
+            "Profile and type data",
+            "Handle duplicates, missing and null",
+            "Transform correctly",
+            "Load with append, insert and MERGE"
+          ]
+        },
+        {
+          "objective_group": "Implement and manage data quality constraints in Unity Catalog",
+          "guide_sections": [
+            "Validation mechanisms",
+            "Profile and type data",
+            "Enforce schema and data quality",
+            "Worked example: quality counts and commit scope"
+          ]
+        },
+        {
+          "objective_group": "Design and implement data pipelines",
+          "guide_sections": [
+            "Design the pipeline graph",
+            "Notebook versus Lakeflow pipeline",
+            "Implement Lakeflow Jobs",
+            "Alerts, retries and restart",
+            "Start with the failure boundary",
+            "Lakeflow pipeline ingestion and AUTO CDC"
+          ]
+        },
+        {
+          "objective_group": "Implement Lakeflow Jobs",
+          "guide_sections": [
+            "Implement Lakeflow Jobs",
+            "Triggers and schedules",
+            "Alerts, retries and restart"
+          ]
+        },
+        {
+          "objective_group": "Implement development lifecycle processes in Azure Databricks",
+          "guide_sections": [
+            "Git workflow",
+            "Testing strategy",
+            "Package and deploy bundles"
+          ]
+        },
+        {
+          "objective_group": "Monitor, troubleshoot, and optimize workloads in Azure Databricks",
+          "guide_sections": [
+            "Monitor cost and Azure signals",
+            "Start with the failure boundary",
+            "Diagnose Spark with DAG and UI",
+            "Cache deliberately",
+            "Optimize Delta tables"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 73,
+        "reachable": 69,
+        "access_blocked": 4,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December source check of changed guidance and links. Retained the October mapping and disposition for the identical active blueprint. Link totals use catalog health. No full re-audit or live lab. See docs/research/2026-12-20-microsoft-next.md."
+    },
+    {
+      "id": "md-102-2026-12-20-scoped-check",
+      "exam_code": "MD-102",
+      "guide_path": "guides/MD-102-managing-securing-microsoft-365-endpoints-intune.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/md-102-official-objectives.txt",
+      "blueprint_snapshot_sha256": "26e8777b5fae7deaf934748583696fb4b08c54c06a361b6c31c96d3e5f05f8e3",
+      "objective_coverage": [
+        {
+          "objective_group": "Add devices to Microsoft Entra ID",
+          "guide_sections": [
+            "Device identity: registered, joined, and hybrid joined"
+          ]
+        },
+        {
+          "objective_group": "Enroll devices to Microsoft Intune",
+          "guide_sections": [
+            "Intune enrollment and platform choices"
+          ]
+        },
+        {
+          "objective_group": "Implement identity and compliance",
+          "guide_sections": [
+            "Roles, scope tags, and multi-admin approval",
+            "Compliance and Conditional Access",
+            "Windows Hello, LAPS, and local groups"
+          ]
+        },
+        {
+          "objective_group": "Deploy and upgrade Windows clients by using cloud-based tools",
+          "guide_sections": [
+            "Windows Autopilot versus device preparation",
+            "Windows 11 upgrades, Backup/Restore, and Cloud PCs",
+            "Worked example — backup enabled does not mean restore ready"
+          ]
+        },
+        {
+          "objective_group": "Plan and implement device configuration profiles",
+          "guide_sections": [
+            "Configuration profiles and targeting",
+            "Worked profile selection — platform, enrollment and result"
+          ]
+        },
+        {
+          "objective_group": "Implement Intune Suite add-on capabilities",
+          "guide_sections": [
+            "Intune Suite capabilities",
+            "Worked advanced-capability workflows",
+            "Reporting, Endpoint Analytics, and remediations"
+          ]
+        },
+        {
+          "objective_group": "Perform remote actions on devices",
+          "guide_sections": [
+            "Remote actions and support evidence",
+            "Distinguish live device queries from fleet inventory",
+            "Worked device query — rows are not fleet coverage"
+          ]
+        },
+        {
+          "objective_group": "Configure endpoint security",
+          "guide_sections": [
+            "Endpoint security policy stack"
+          ]
+        },
+        {
+          "objective_group": "Manage device updates",
+          "guide_sections": [
+            "Update design across platforms",
+            "Worked example — hotpatch eligibility is an intersection"
+          ]
+        },
+        {
+          "objective_group": "Deploy and update apps",
+          "guide_sections": [
+            "Application packaging, assignment, and troubleshooting",
+            "Microsoft 365 Apps lifecycle"
+          ]
+        },
+        {
+          "objective_group": "Plan and implement app protection and app configuration policies",
+          "guide_sections": [
+            "App protection and app configuration"
+          ]
+        },
+        {
+          "objective_group": "Automate management tasks",
+          "guide_sections": [
+            "PowerShell and Microsoft Graph automation",
+            "Security Copilot agents in Intune",
+            "Worked example — detection, execution and verification are separate"
+          ]
+        },
+        {
+          "objective_group": "Monitor and optimize health",
+          "guide_sections": [
+            "Reporting, Endpoint Analytics, and remediations",
+            "Worked example — detection, execution and verification are separate",
+            "Alert rules for compliance drift, enrollment failure, and configuration conflict"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 67,
+        "reachable": 64,
+        "access_blocked": 3,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December source check of changed guidance and links. Retained the October mapping and disposition for the identical active blueprint. Link totals use catalog health. No full re-audit or live lab. See docs/research/2026-12-20-microsoft-next.md."
+    },
+    {
+      "id": "sc-900-2026-12-20-scoped-check",
+      "exam_code": "SC-900",
+      "guide_path": "guides/SC-900-microsoft-security-compliance-identity-fundamentals.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/sc-900-official-objectives.txt",
+      "blueprint_snapshot_sha256": "63bf7e483cb07e30a23c192e3f41319ea3987492ab5a1066177dfb4a8eb16a81",
+      "objective_coverage": [
+        {
+          "objective_group": "Describe security and compliance concepts",
+          "guide_sections": [
+            "Shared responsibility and defense in depth",
+            "Encryption, hashing, and certificates",
+            "Governance, risk, and compliance"
+          ]
+        },
+        {
+          "objective_group": "Define identity concepts",
+          "guide_sections": [
+            "Identity concepts"
+          ]
+        },
+        {
+          "objective_group": "Describe function and identity types of Microsoft Entra ID",
+          "guide_sections": [
+            "Identity concepts",
+            "Identity types and hybrid identity"
+          ]
+        },
+        {
+          "objective_group": "Describe authentication capabilities of Microsoft Entra ID",
+          "guide_sections": [
+            "Authentication"
+          ]
+        },
+        {
+          "objective_group": "Describe access management capabilities of Microsoft Entra ID",
+          "guide_sections": [
+            "Conditional Access and authorization",
+            "Follow an access request"
+          ]
+        },
+        {
+          "objective_group": "Describe identity protection and governance capabilities of Microsoft Entra",
+          "guide_sections": [
+            "Identity governance and protection"
+          ]
+        },
+        {
+          "objective_group": "Describe core infrastructure security services in Azure",
+          "guide_sections": [
+            "Network and platform controls"
+          ]
+        },
+        {
+          "objective_group": "Describe security management capabilities of Azure",
+          "guide_sections": [
+            "Microsoft Defender for Cloud"
+          ]
+        },
+        {
+          "objective_group": "Describe capabilities of Microsoft Sentinel",
+          "guide_sections": [
+            "Microsoft Sentinel"
+          ]
+        },
+        {
+          "objective_group": "Describe threat protection with Microsoft Defender XDR",
+          "guide_sections": [
+            "Microsoft Defender XDR"
+          ]
+        },
+        {
+          "objective_group": "Describe Microsoft Service Trust Portal and privacy principles",
+          "guide_sections": [
+            "Trust, privacy, and compliance management"
+          ]
+        },
+        {
+          "objective_group": "Describe compliance management capabilities of Microsoft Purview",
+          "guide_sections": [
+            "Trust, privacy, and compliance management",
+            "Information protection and data lifecycle"
+          ]
+        },
+        {
+          "objective_group": "Describe information protection, data lifecycle management, and data governance capabilities of Microsoft Purview",
+          "guide_sections": [
+            "Information protection and data lifecycle"
+          ]
+        },
+        {
+          "objective_group": "Describe insider risk, eDiscovery, and audit capabilities in Microsoft Purview",
+          "guide_sections": [
+            "Risk and investigation solutions"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 66,
+        "reachable": 64,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December source check of changed guidance and links. Retained the October mapping and disposition for the identical active blueprint. Link totals use catalog health. No full re-audit or live lab. See docs/research/2026-12-20-microsoft-next.md."
+    },
+    {
+      "id": "az-120-dec20-resource-check",
+      "exam_code": "AZ-120",
+      "guide_path": "guides/AZ-120-planning-administering-azure-sap-workloads.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/az-120-official-objectives.txt",
+      "blueprint_snapshot_sha256": "9ef2824a901a8ba33075de4315d56f6bd0c7e9b5887028f27c16e6645e6eb3ff",
+      "objective_coverage": [
+        {
+          "objective_group": "Identify requirements for target infrastructure",
+          "guide_sections": [
+            "Discover and size the source landscape",
+            "Treat supportability as a design constraint",
+            "Quotas, capacity, licensing, support and cost",
+            "Choose the target and migration pattern"
+          ]
+        },
+        {
+          "objective_group": "Design and implement an Azure environment to support SAP workloads",
+          "guide_sections": [
+            "Design the management hierarchy and controls",
+            "Worked control — enforce a boundary without an estate-wide surprise",
+            "Build a migration factory"
+          ]
+        },
+        {
+          "objective_group": "Design and implement integration with SAP RISE",
+          "guide_sections": [
+            "Integrate RISE with SAP",
+            "Worked handoff — customer service to a RISE interface"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a compute solution for SAP workloads",
+          "guide_sections": [
+            "Choose certified compute",
+            "Worked deployment record — the same SID through three approaches"
+          ]
+        },
+        {
+          "objective_group": "Design and implement networking for SAP on Azure virtual machines",
+          "guide_sections": [
+            "Design networking from flows",
+            "Worked network changes — placement and private storage resolution"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a storage solution for SAP on Azure virtual machines",
+          "guide_sections": [
+            "Choose and lay out storage",
+            "Encrypt and protect data",
+            "Worked storage assembly — preserve volume role and access"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a high availability solution for SAP on Azure virtual machines",
+          "guide_sections": [
+            "Keep HA, DR and backup distinct",
+            "Design in-region high availability",
+            "Worked HA change plan — listener, replicas and storage ownership",
+            "Understand fencing and split brain",
+            "Design regional disaster recovery"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a disaster recovery solution for SAP on Azure virtual machines",
+          "guide_sections": [
+            "Design regional disaster recovery",
+            "Backup and restore",
+            "HSR backup: identify the protection model first",
+            "Worked restore plan — recover a copy before overwriting anything",
+            "Recovery test scorecard"
+          ]
+        },
+        {
+          "objective_group": "Optimize performance and costs",
+          "guide_sections": [
+            "Optimize performance and cost",
+            "Observe by layer and business service"
+          ]
+        },
+        {
+          "objective_group": "Monitor and maintain SAP on Azure",
+          "guide_sections": [
+            "Observe by layer and business service",
+            "Operate with Azure Center for SAP solutions",
+            "Backup and restore",
+            "Worked connector setup — scoped discovery before lifecycle action"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 55,
+        "reachable": 53,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped review of the additional link, its authority, access and use. Active objective hash and earlier coverage unchanged. See docs/research/2026-12-20-microsoft-fabric-business.md. No live execution or full re-audit.",
+      "supersedes_review_id": "az-120-2026-12-20-scoped-check"
+    },
+    {
+      "id": "terraform-associate-004-dec20-resource-check",
+      "exam_code": "TERRAFORM-ASSOCIATE-004",
+      "guide_path": "guides/TERRAFORM-ASSOCIATE-004-hashicorp-terraform-associate.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/terraform-associate-004-official-objectives.txt",
+      "blueprint_snapshot_sha256": "41390d0d2fbb8b1cfbfb7349ada41f4cf13dc65815827b802ad082fd2c1bf53b",
+      "objective_coverage": [
+        {
+          "objective_group": "Infrastructure as Code (IaC) with Terraform",
+          "guide_sections": [
+            "Domain 1",
+            "Labs 1–2"
+          ]
+        },
+        {
+          "objective_group": "Terraform fundamentals",
+          "guide_sections": [
+            "Domain 2",
+            "Labs 1–2"
+          ]
+        },
+        {
+          "objective_group": "Core Terraform workflow",
+          "guide_sections": [
+            "Domain 3",
+            "Labs 1–2"
+          ]
+        },
+        {
+          "objective_group": "Terraform configuration",
+          "guide_sections": [
+            "Domain 4",
+            "Labs 1–5"
+          ]
+        },
+        {
+          "objective_group": "Terraform modules",
+          "guide_sections": [
+            "Domain 5",
+            "Lab 3"
+          ]
+        },
+        {
+          "objective_group": "Terraform state management",
+          "guide_sections": [
+            "Domain 6",
+            "Labs 4–5"
+          ]
+        },
+        {
+          "objective_group": "Maintain infrastructure with Terraform",
+          "guide_sections": [
+            "Domain 7",
+            "Labs 4–5"
+          ]
+        },
+        {
+          "objective_group": "HCP Terraform",
+          "guide_sections": [
+            "Domain 8",
+            "Lab 6"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 38,
+        "reachable": 33,
+        "access_blocked": 5,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped review of the additional link, its authority, access and use. Active objective hash and earlier coverage unchanged. See docs/research/2026-12-20-microsoft-fabric-business.md. No live execution or full re-audit."
+    },
+    {
+      "id": "ab-620-dec20-memory-check",
+      "exam_code": "AB-620",
+      "guide_path": "guides/AB-620-designing-building-integrated-ai-agent-solutions.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/ab-620-official-objectives.txt",
+      "blueprint_snapshot_sha256": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80",
+      "objective_coverage": [
+        {
+          "objective_group": "Plan and configure agent solutions (50–55%)",
+          "guide_sections": [
+            "1. Establish the correct Copilot Studio experience",
+            "2. Plan identity, channels, governance, and reusable components",
+            "3. Implement agent flows, topics, responses, and state",
+            "December objective map and readiness exercise"
+          ]
+        },
+        {
+          "objective_group": "Integrate and extend agents in Copilot Studio (20–25%)",
+          "guide_sections": [
+            "4. Connect knowledge and tool ecosystems",
+            "5. Design multi-agent and Azure integrations",
+            "December objective map and readiness exercise"
+          ]
+        },
+        {
+          "objective_group": "Test and manage agents (25–30%)",
+          "guide_sections": [
+            "6. Evaluate and monitor agent performance",
+            "7. Implement ALM with solutions, environment variables, and pipelines",
+            "December objective map and readiness exercise"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 63,
+        "reachable": 61,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped addition of memory rollout documentation. Prior objective coverage and open checks retained. See docs/research/2026-12-20-microsoft-fabric-business.md.",
+      "supersedes_review_id": "ab-620-2026-12-20-scoped-check"
+    },
+    {
+      "id": "az-305-2026-12-20-scoped-update",
+      "exam_code": "AZ-305",
+      "guide_path": "guides/AZ-305-designing-microsoft-azure-infrastructure-solutions.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/az-305-official-objectives.txt",
+      "blueprint_snapshot_sha256": "7e5e8671b6ba67938e71f71261f92e0d9798f27ec94f79c75e3ea6310f917df2",
+      "objective_coverage": [
+        {
+          "objective_group": "Design solutions for logging and monitoring",
+          "guide_sections": [
+            "Logging and monitoring",
+            "Build a signal-routing design"
+          ]
+        },
+        {
+          "objective_group": "Design authentication and authorization solutions",
+          "guide_sections": [
+            "Authentication and authorization",
+            "Governance and identity governance",
+            "Worked on-premises authorization decision",
+            "Secrets, certificates, and keys"
+          ]
+        },
+        {
+          "objective_group": "Design governance",
+          "guide_sections": [
+            "Governance and identity governance",
+            "Secrets, certificates, and keys"
+          ]
+        },
+        {
+          "objective_group": "Design data storage solutions for relational data",
+          "guide_sections": [
+            "Relational data",
+            "Backup and disaster recovery"
+          ]
+        },
+        {
+          "objective_group": "Design data storage solutions for semi-structured and unstructured data",
+          "guide_sections": [
+            "Semi-structured and unstructured data",
+            "Start with access patterns, not product names"
+          ]
+        },
+        {
+          "objective_group": "Design data integration",
+          "guide_sections": [
+            "Data integration and analysis",
+            "Worked analysis-platform recommendation"
+          ]
+        },
+        {
+          "objective_group": "Design solutions for backup and disaster recovery",
+          "guide_sections": [
+            "Convert business impact into engineering targets",
+            "Example 6 — recovery uses the critical path",
+            "Backup and disaster recovery",
+            "Relational data",
+            "Semi-structured and unstructured data"
+          ]
+        },
+        {
+          "objective_group": "Design for high availability",
+          "guide_sections": [
+            "High availability by workload type",
+            "Relational data",
+            "Semi-structured and unstructured data"
+          ]
+        },
+        {
+          "objective_group": "Design compute solutions",
+          "guide_sections": [
+            "Compute selection"
+          ]
+        },
+        {
+          "objective_group": "Design an application architecture",
+          "guide_sections": [
+            "Messaging and event-driven designs",
+            "Data integration and analysis",
+            "API integration",
+            "Caching and configuration",
+            "Automated deployment"
+          ]
+        },
+        {
+          "objective_group": "Design migrations",
+          "guide_sections": [
+            "Migration design",
+            "Scenario B — migrate a stateful line-of-business application"
+          ]
+        },
+        {
+          "objective_group": "Design network solutions",
+          "guide_sections": [
+            "Network solutions",
+            "Current network migration boundaries",
+            "Performance and network security"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 55,
+        "reachable": 52,
+        "access_blocked": 3,
+        "missing_or_error": 0
+      },
+      "notes": "Checked Key Vault retirement, Service Bus replication, practice access and course metadata. Preserved the October mapping and disposition against the same objective hash. See docs/research/2026-12-20-azure-ai.md. No full re-audit or live labs."
+    },
+    {
+      "id": "mb-310-2026-12-20-edition",
+      "exam_code": "MB-310",
+      "guide_path": "guides/MB-310-microsoft-dynamics-365-finance-functional-consultant.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/mb-310-official-objectives.txt",
+      "blueprint_snapshot_sha256": "01e02720e9ca0b807e757062b912a1bdd9773eda89ae14f8dd5b1fca367b9ee2",
+      "objective_coverage": [
+        {
+          "objective_group": "Design and configure the chart of accounts and financial dimensions",
+          "guide_sections": [
+            "Design the accounting foundation",
+            "Turn a shortcut into a controlled account combination"
+          ]
+        },
+        {
+          "objective_group": "Configure ledgers and currencies",
+          "guide_sections": [
+            "Configure ledgers, fiscal time and currency"
+          ]
+        },
+        {
+          "objective_group": "Implement and manage journals",
+          "guide_sections": [
+            "Implement controlled journals",
+            "Retrieve a recurring entry, then validate the actual journal",
+            "Configure ledgers, fiscal time and currency"
+          ]
+        },
+        {
+          "objective_group": "Implement and manage cash and bank",
+          "guide_sections": [
+            "Manage cash, banks and payments",
+            "Schedule forecast data and configure cross-company settlement"
+          ]
+        },
+        {
+          "objective_group": "Perform periodic processes",
+          "guide_sections": [
+            "Perform close, consolidation and tax work",
+            "Configure the consolidation company before running it"
+          ]
+        },
+        {
+          "objective_group": "Configure, collect, and report taxes",
+          "guide_sections": [
+            "Perform close, consolidation and tax work",
+            "Configure the consolidation company before running it"
+          ]
+        },
+        {
+          "objective_group": "Implement and manage accounts receivable",
+          "guide_sections": [
+            "Run order-to-cash with explainable posting",
+            "Generate recurring invoices and process collection evidence"
+          ]
+        },
+        {
+          "objective_group": "Manage credit and collections",
+          "guide_sections": [
+            "Control credit and collections",
+            "Generate recurring invoices and process collection evidence"
+          ]
+        },
+        {
+          "objective_group": "Configure and manage subscription billing",
+          "guide_sections": [
+            "Configure subscription billing and deferrals"
+          ]
+        },
+        {
+          "objective_group": "Implement and manage accounts payable",
+          "guide_sections": [
+            "Control procure-to-pay",
+            "Build recurring payables and an expense-control worksheet"
+          ]
+        },
+        {
+          "objective_group": "Configure expense management",
+          "guide_sections": [
+            "Govern employee expenses",
+            "Build recurring payables and an expense-control worksheet"
+          ]
+        },
+        {
+          "objective_group": "Implement basic budgeting",
+          "guide_sections": [
+            "Separate three budgeting capabilities",
+            "A budget entry becomes usable through its lifecycle"
+          ]
+        },
+        {
+          "objective_group": "Configure and manage budget controls",
+          "guide_sections": [
+            "Separate three budgeting capabilities"
+          ]
+        },
+        {
+          "objective_group": "Configure and manage budget planning",
+          "guide_sections": [
+            "Separate three budgeting capabilities"
+          ]
+        },
+        {
+          "objective_group": "Implement and manage fixed assets",
+          "guide_sections": [
+            "Configure books and depreciation"
+          ]
+        },
+        {
+          "objective_group": "Process fixed asset transactions",
+          "guide_sections": [
+            "Process the asset lifecycle",
+            "Keep asset budgets and actual asset value separate"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 60,
+        "reachable": 59,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      },
+      "notes": "August 18 supersedes August 14. Only the date and a duplicate accounts payable bullet differ. Both occurrences map to Control procure-to-pay. Retain the 96 distinct tasks and prior mapping. Scoped review, no live testing. See docs/research/2026-12-20-data-dynamics.md."
     }
 ]
 }

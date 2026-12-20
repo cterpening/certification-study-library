@@ -538,7 +538,7 @@ The [AVD business continuity guidance](https://learn.microsoft.com/en-us/azure/c
 Users in North America and Europe require Windows 11 multi-session, Microsoft 365 Apps, Teams and a consistent profile.
 
 1. Segment personas and measure concurrent demand, displays/media, application and profile behavior.
-2. Use regional host pools and images close to users; decide how workspaces and groups expose the right resources.
+2. Use regional host pools and images close to users; decide how workspaces and groups expose the right resources. **VERIFY CURRENT.** The [AVD release notes](https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new) describe a phased portal change through January 2027. In the 23 regions with both deployment scopes, Regional becomes the default when creating a new pool. Geographical remains selectable. Existing pools keep their scope. Record the chosen scope separately from session host placement.
 3. Select identity/join and Entra SSO; align Conditional Access for both AVD and Windows Cloud Login.
 4. Size session hosts from load tests and select breadth/depth plus scaling schedules from business patterns.
 5. Place FSLogix storage per region; design profile ownership/mobility rather than allowing simultaneous cross-region writes.
@@ -907,8 +907,8 @@ Choose the Entra ID branch in the [official lab index](https://microsoftlearning
 | Resource | Access | Estimated time |
 |---|---|---:|
 | [Official AZ-140 blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140) | Free; authoritative scope and change log | 45–75 min initially; 10–15 min before exam |
-| [Microsoft Learn AZ-140 course](https://learn.microsoft.com/en-us/training/courses/az-140t00) | Free self-paced paths; instructor-led delivery may be paid; official duration 4 days | Current exact self-paced runtime not reproduced from the loading syllabus; plan 24–38 hr with labs |
-| [Microsoft free AZ-140 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/azure-virtual-desktop-specialty/?practice-assessment-type=certification) | Free with Microsoft Learn account | 45–90 min per attempt; plan 2–4 hr with remediation |
+| [Microsoft Learn AZ-140 course](https://learn.microsoft.com/en-us/training/courses/az-140t00) | Free self-paced paths; instructor-led delivery may be paid; official duration 4 days | 5 paths, 14 module entries, 11h 57m in the December 20 Learn catalog; plan 24–38 hr with labs |
+| [Microsoft free AZ-140 practice via AI Skills Navigator](https://learn.microsoft.com/en-us/credentials/certifications/azure-virtual-desktop-specialty/?practice-assessment-type=certification) | Sign in via the credential page. Legacy Learn practice is no longer updated. | 45–90 min per attempt; plan 2–4 hr with remediation |
 | [Microsoft Exam Readiness Zone AZ-140 series](https://learn.microsoft.com/en-us/shows/exam-readiness-zone/preparing-for-az-140-plan-and-implement-an-azure-virtual-desktop-infrastructure) | Free four-part 2024 objective review; supplemental to July 2026 changes | First episode chapters reach 18:16; former 50-minute series total not reverified; plan 1.5–2.5 hr with blueprint reconciliation |
 | [O'Reilly: Mastering Azure Virtual Desktop, Second Edition](https://www.oreilly.com/library/view/mastering-azure-virtual/9781835884140/) | Subscription/book; July 2024, 718 pages; strong implementation depth but pre-dates July 2026 topics | 14 hr 54 min indexed platform estimate (direct access blocked); plan 24–36 hr plus current-doc review |
 | [O'Reilly: Securing Cloud PCs and Azure Virtual Desktop](https://www.oreilly.com/library/view/securing-cloud-pcs/9781835460252/) | Subscription/book; June 2024, 396 pages; focused security supplement | 8 hr 22 min indexed platform estimate (direct access blocked); plan 12–18 hr plus current-doc review |

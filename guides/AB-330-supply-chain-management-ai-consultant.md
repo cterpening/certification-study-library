@@ -68,7 +68,7 @@ Use these changes to the bearing order to test a different part of the outline e
 
 ## Practice and readiness
 
-> **Related item:** The supplier communications capability in the Procurement Agent can help purchasers review proposed changes to purchase orders. For a delayed delivery, compare the proposed date and quantity with the vendor's message and the customer's demand before accepting the change. **VERIFY CURRENT.** Microsoft describes the agent as a production-ready preview. Check availability and setup in your environment. [Microsoft's Procurement Agent overview](https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-overview)
+> **Related item:** The supplier communications capability in the Procurement Agent can help purchasers review proposed changes to purchase orders. Supplier communications and impact analysis are enabled independently. A change submitted through vendor collaboration can reach impact analysis without email classification. For a delayed delivery, compare the proposed date and quantity with the vendor's message and the customer's demand before accepting the change. **VERIFY CURRENT.** Microsoft describes the agent as a production-ready preview. Check availability and setup in your environment. [Microsoft's Procurement Agent overview](https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-overview)
 
 On paper, draw the 120-bearing order as a timeline. Add an inspection hold on 10 of the 80 received, an outstanding delivery of 40 and a customer request for 90. Assume one bearing per unit, no other stock and all other components available. Mark each number as ordered, received, eligible or still expected. Name the screen or document you would inspect before committing to a shipment.
 
@@ -140,3 +140,5 @@ This is a starting sequence, not a complete list. Times below are editorial esti
 | [AB-330 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-330) | Public outline | 20–30 minutes to mark each process and list the documents you already know. |
 | [Configure and manage procurement and vendors](https://learn.microsoft.com/en-us/training/paths/configure-manage-procurement-vendors-dyn365-supply-chain-mgmt/) | Public Microsoft Learn path | Microsoft lists 13 hr 41 min for all seven modules. Allow about 30–45 minutes for selected purchasing lessons and the split-delivery exercise. |
 | [Master planning in Dynamics 365](https://learn.microsoft.com/en-us/training/paths/master-planning-supply-chain-management/) | Public Microsoft Learn path | Microsoft lists 7 hr 20 min for the full path. Allow about 20–40 minutes to trace one demand, a planned order and a firming decision. |
+
+The two selected paths total 21 hours 1 minute across ten module entries in the December 20 Learn catalog. Budget separately for hands-on practice.

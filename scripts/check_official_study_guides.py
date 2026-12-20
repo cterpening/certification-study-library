@@ -1251,6 +1251,8 @@ def extract_nvidia_status(page_html: str) -> dict[str, list[str]]:
         "Subject:",
         "Number of questions:",
         "Hands-on lab:",
+        "Multiple-choice section:",
+        "Hands-on lab section:",
         "Scoring:",
         "Prerequisites:",
         "Language:",

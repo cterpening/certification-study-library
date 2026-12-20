@@ -1,0 +1,1868 @@
+{
+  "checked": "2026-12-20",
+  "guides": {
+    "AI-103": {
+      "guide": "guides/AI-103-developing-ai-apps-and-agents-on-azure.md",
+      "guide_sha256_lf": "40dcc75b5d409079912ed119223ad4457f65d24921fd16fdb80371ae96a58606",
+      "snapshot": "data/objective-snapshots/ai-103-official-objectives.txt",
+      "objective_sha256": "3fbf0ebd6b3d5e591d7354de47f8d87baaea121330a209e9104045447ac70f63",
+      "published": "data/objective-snapshots/ai-103-official-objectives.txt",
+      "published_sha256": "3fbf0ebd6b3d5e591d7354de47f8d87baaea121330a209e9104045447ac70f63",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103"
+    },
+    "AB-900": {
+      "guide": "guides/AB-900-microsoft-365-copilot-agent-administration-fundamentals.md",
+      "guide_sha256_lf": "bff44c7b6d7262741f5e0f90178bb0797f6b04ca5d6f06d61dc2f05252a0bd1c",
+      "snapshot": "data/objective-snapshots/ab-900-official-objectives.txt",
+      "objective_sha256": "018108511a1adc2906066d50ff9d8a3459e702b1b61f4e973653d6d75ed591ba",
+      "published": "data/objective-snapshots/ab-900-official-objectives.txt",
+      "published_sha256": "018108511a1adc2906066d50ff9d8a3459e702b1b61f4e973653d6d75ed591ba",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900"
+    },
+    "AI-901": {
+      "guide": "guides/AI-901-microsoft-azure-ai-fundamentals.md",
+      "guide_sha256_lf": "7f4d4304ca13e61fb32aa96a1d78aadd523fa5b55fcd462983ca79899fceb54e",
+      "snapshot": "data/objective-snapshots/ai-901-official-objectives.txt",
+      "objective_sha256": "8b1c05a7a2258d69e43d47d75c0adeae2a5a7660e12e4d46627014d1ff9bedd1",
+      "published": "data/objective-snapshots/ai-901-official-objectives.txt",
+      "published_sha256": "8b1c05a7a2258d69e43d47d75c0adeae2a5a7660e12e4d46627014d1ff9bedd1",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901"
+    },
+    "AZ-104": {
+      "guide": "guides/AZ-104-microsoft-azure-administrator.md",
+      "guide_sha256_lf": "859eb968df6381652289301612a72dcc0f1828e0a62d05abca677b6bf25a4969",
+      "snapshot": "data/objective-snapshots/az-104-official-objectives.txt",
+      "objective_sha256": "7d2330fbafdd4981b54e6aa8f9ba371f0bbad1edf521fa8d2fa591e2bf8d2ae1",
+      "published": "data/objective-snapshots/az-104-official-objectives.txt",
+      "published_sha256": "7d2330fbafdd4981b54e6aa8f9ba371f0bbad1edf521fa8d2fa591e2bf8d2ae1",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104"
+    },
+    "AZ-305": {
+      "guide": "guides/AZ-305-designing-microsoft-azure-infrastructure-solutions.md",
+      "guide_sha256_lf": "c42e300e1ac408ebb383078ceabf0f715e52e94342a99387f0ba7650077a4869",
+      "snapshot": "data/objective-snapshots/az-305-official-objectives.txt",
+      "objective_sha256": "7e5e8671b6ba67938e71f71261f92e0d9798f27ec94f79c75e3ea6310f917df2",
+      "published": "data/objective-snapshots/az-305-official-objectives.txt",
+      "published_sha256": "7e5e8671b6ba67938e71f71261f92e0d9798f27ec94f79c75e3ea6310f917df2",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305"
+    },
+    "AZ-700": {
+      "guide": "guides/AZ-700-designing-implementing-azure-networking-solutions.md",
+      "guide_sha256_lf": "37f293dc26a239157b0ef18299b37005df0d81a90e42654f3336c5248c80d2ef",
+      "snapshot": "data/objective-snapshots/az-700-official-objectives.txt",
+      "objective_sha256": "949dcb2d1b4bbde19b6f41b69fdf59cf33b52391d4b8010e2a46d6a0c94a98dd",
+      "published": "data/objective-snapshots/az-700-official-objectives.txt",
+      "published_sha256": "949dcb2d1b4bbde19b6f41b69fdf59cf33b52391d4b8010e2a46d6a0c94a98dd",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-700"
+    },
+    "AZ-140": {
+      "guide": "guides/AZ-140-configuring-operating-azure-virtual-desktop.md",
+      "guide_sha256_lf": "5f686c0815802741e03bf636b6156acf66e29525d5e83e4e88ebd3f6e062ba09",
+      "snapshot": "data/objective-snapshots/az-140-official-objectives.txt",
+      "objective_sha256": "d40f010042124a6e28c81a7f783b6127e3b7ebf7bb99d9b3ddfccdd40dcede84",
+      "published": "data/objective-snapshots/az-140-official-objectives.txt",
+      "published_sha256": "d40f010042124a6e28c81a7f783b6127e3b7ebf7bb99d9b3ddfccdd40dcede84",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140"
+    },
+    "AI-200": {
+      "guide": "guides/AI-200-developing-ai-cloud-solutions-on-azure.md",
+      "guide_sha256_lf": "c90108885ad54209fcb7d45a0e152e0286ae83890981f17ddb74c59186d57392",
+      "snapshot": "data/objective-snapshots/ai-200-official-objectives.txt",
+      "objective_sha256": "3dc5dfbae796cc5345c92061d04d0e671d5ebc7252ac057038ca61b8b8a6e464",
+      "published": "data/objective-snapshots/ai-200-official-objectives.txt",
+      "published_sha256": "3dc5dfbae796cc5345c92061d04d0e671d5ebc7252ac057038ca61b8b8a6e464",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200"
+    },
+    "AI-300": {
+      "guide": "guides/AI-300-operationalizing-machine-learning-generative-ai-solutions.md",
+      "guide_sha256_lf": "5db1d720a35a03c93cd5ff086a23205d80a510f6b83e1a7ea5908fb39abb5784",
+      "snapshot": "data/objective-snapshots/ai-300-official-objectives.txt",
+      "objective_sha256": "79d7fabcf253e7ac5f5f7629397075867d22c48045c2483c9d03e1b217215f41",
+      "published": "data/objective-snapshots/ai-300-official-objectives.txt",
+      "published_sha256": "79d7fabcf253e7ac5f5f7629397075867d22c48045c2483c9d03e1b217215f41",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300"
+    },
+    "AI-500": {
+      "guide": "guides/AI-500-designing-implementing-multi-agent-ai-solutions.md",
+      "guide_sha256_lf": "f46a1548bd565cfa27107fbf029cb6ac1c309a317c77c44089d1b2f7dbd270a8",
+      "snapshot": "data/objective-snapshots/ai-500-official-objectives.txt",
+      "objective_sha256": "498ed5ca3e5f1ac958dedea4b84cb33a34a8ff0f5aa239540fd7283bc41360e8",
+      "published": "data/objective-snapshots/ai-500-official-objectives.txt",
+      "published_sha256": "498ed5ca3e5f1ac958dedea4b84cb33a34a8ff0f5aa239540fd7283bc41360e8",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-500"
+    }
+  },
+  "exam": {
+    "checked": "2026-12-20",
+    "scope": "Microsoft public credential and study pages plus retirement register. No listed retirements or beta labels for these ten. Practice, scheduling, delivery and labs were not executed. Counts exclude summaries. Missing duration means no timed section was verified on these pages.",
+    "sources": {
+      "AI-103": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:19 GMT",
+        "sources": [
+          "ai103-credential"
+        ],
+        "source-candidates": []
+      },
+      "AI-103-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:19 GMT",
+        "sources": [
+          "ai-103-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AB-900": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/copilot-and-agent-administration-fundamentals/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/copilot-and-agent-administration-fundamentals/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:19 GMT",
+        "sources": [
+          "ab900-certification-page"
+        ],
+        "source-candidates": []
+      },
+      "AB-900-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:19 GMT",
+        "sources": [
+          "ab-900-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AI-901": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:25 GMT",
+        "sources": [
+          "microsoft-ai901-credential"
+        ],
+        "source-candidates": []
+      },
+      "AI-901-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:26 GMT",
+        "sources": [
+          "ai-901-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AZ-104": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:27 GMT",
+        "sources": [
+          "az104-credential"
+        ],
+        "source-candidates": []
+      },
+      "AZ-104-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:27 GMT",
+        "sources": [
+          "az-104-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AZ-305": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:27 GMT",
+        "sources": [
+          "az305-credential"
+        ],
+        "source-candidates": []
+      },
+      "AZ-305-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:28 GMT",
+        "sources": [
+          "az-305-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AZ-700": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:29 GMT",
+        "sources": [
+          "az700-credential"
+        ],
+        "source-candidates": []
+      },
+      "AZ-700-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-700",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-700",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:29 GMT",
+        "sources": [
+          "az-700-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AZ-140": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-virtual-desktop-specialty/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/azure-virtual-desktop-specialty/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:29 GMT",
+        "sources": [
+          "az-140-credential"
+        ],
+        "source-candidates": []
+      },
+      "AZ-140-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:31 GMT",
+        "sources": [
+          "az-140-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AI-200": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:31 GMT",
+        "sources": [
+          "ai-200-certification-page"
+        ],
+        "source-candidates": []
+      },
+      "AI-200-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:31 GMT",
+        "sources": [
+          "ai-200-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AI-300": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/operationalizing-machine-learning-and-generative-ai-solutions/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/operationalizing-machine-learning-and-generative-ai-solutions/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:32 GMT",
+        "sources": [
+          "ai-300-certification-page"
+        ],
+        "source-candidates": []
+      },
+      "AI-300-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:43 GMT",
+        "sources": [
+          "ai-300-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AI-500": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/multi-agent-ai-solutions-expert/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/multi-agent-ai-solutions-expert/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:43 GMT",
+        "sources": [
+          "ai-500-certification-page"
+        ],
+        "source-candidates": []
+      },
+      "AI-500-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-500",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-500",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:45 GMT",
+        "sources": [
+          "ai-500-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "retire": {
+        "url": "https://learn.microsoft.com/en-us/credentials/support/credential-retirement",
+        "final": "https://learn.microsoft.com/en-us/credentials/support/credential-retirement",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:51:52 GMT",
+        "sources": [
+          "ab-410-credential-retirement"
+        ],
+        "source-candidates": []
+      },
+      "AI-500-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-500/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-500/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:52:23 GMT",
+        "sources": [
+          "ai-500-exam-page"
+        ],
+        "source-candidates": []
+      },
+      "AI-901-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-901/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-901/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:52:23 GMT",
+        "sources": [],
+        "source-candidates": []
+      },
+      "AZ-305-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-305/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-305/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:52:23 GMT",
+        "sources": [],
+        "source-candidates": []
+      }
+    },
+    "exams": {
+      "AB-900": {
+        "sources": [
+          "AB-900",
+          "AB-900-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AB-900: Microsoft 365 Copilot and Agent Administration Fundamentals",
+        "credential": "Microsoft 365 Certified: Copilot and Agent Administration Fundamentals",
+        "published_outline": "Skills measured as of October 14, 2026",
+        "accepted_outline": "Skills measured as of October 14, 2026",
+        "published_bullets_by_domain": [
+          20,
+          19,
+          14
+        ],
+        "published_count": 53,
+        "minutes": 45,
+        "languages": [
+          "English",
+          "Arabic (Saudi Arabia)",
+          "Japanese",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "Korean",
+          "German",
+          "French",
+          "Indonesian (Indonesia)",
+          "Italian",
+          "Portuguese (Brazil)",
+          "Russian",
+          "Spanish"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Use the current credential page to launch signed-in Navigator practice. Treat the old Learn assessment ID as unverified. Keep the October 14 outline.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AI-103": {
+        "sources": [
+          "AI-103",
+          "AI-103-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AI-103: Developing AI Apps and Agents on Azure",
+        "credential": "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
+        "published_outline": "Skills measured as of April 16, 2026",
+        "accepted_outline": "Skills measured as of April 16, 2026",
+        "published_bullets_by_domain": [
+          16,
+          16,
+          16,
+          8,
+          8
+        ],
+        "published_count": 64,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "French",
+          "German",
+          "Japanese",
+          "Korean",
+          "Italian",
+          "Portuguese (Brazil)",
+          "Spanish"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Keep April 16 scope. The credential page lists ten languages and signed-in Navigator practice.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AI-200": {
+        "sources": [
+          "AI-200",
+          "AI-200-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AI-200: Developing AI Cloud Solutions on Azure",
+        "credential": "Microsoft Certified: Azure AI Cloud Developer Associate",
+        "published_outline": "Skills measured",
+        "accepted_outline": "Skills at a glance",
+        "published_bullets_by_domain": [
+          7,
+          12,
+          4,
+          4
+        ],
+        "published_count": 27,
+        "minutes": 120,
+        "languages": [
+          "English",
+          "Arabic (Saudi Arabia)",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "French",
+          "German",
+          "Indonesian (Indonesia)",
+          "Italian",
+          "Japanese",
+          "Korean",
+          "Portuguese (Brazil)",
+          "Russian",
+          "Spanish"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Credential page now also advertises Navigator practice. The October 7 page update is separate from the undated measured skills. Ignore the blank fifth list element in the summary.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AI-300": {
+        "sources": [
+          "AI-300",
+          "AI-300-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AI-300: Operationalizing Machine Learning and Generative AI Solutions",
+        "credential": "Microsoft Certified: Machine Learning Operations Engineer Associate",
+        "published_outline": "Skills measured",
+        "accepted_outline": "Skills at a glance",
+        "published_bullets_by_domain": [
+          13,
+          18,
+          11,
+          8,
+          8
+        ],
+        "published_count": 58,
+        "minutes": 120,
+        "languages": [
+          "English"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Keep the undated outline. October 7 is a credential page update only. English and signed-in Navigator practice are listed.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AI-500": {
+        "sources": [
+          "AI-500",
+          "AI-500-study",
+          "retire",
+          "AI-500-exam"
+        ],
+        "exam": "Study guide for Exam AI-500: Designing and Implementing Multi-Agent AI Solutions",
+        "credential": "Microsoft Certified: Multi-Agent AI Solutions Expert",
+        "published_outline": "Skills measured",
+        "accepted_outline": "Skills at a glance",
+        "published_bullets_by_domain": [
+          15,
+          19,
+          10,
+          11
+        ],
+        "published_count": 55,
+        "minutes": null,
+        "languages": [
+          "English"
+        ],
+        "schedule_link": true,
+        "navigator": false,
+        "recommendation": "Azure AI Apps and Agents Developer Associate is required for the expert certification. The exam lists English, no retirement and no available practice assessment. Generic post-beta availability guidance gives no launch date.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AI-901": {
+        "sources": [
+          "AI-901",
+          "AI-901-study",
+          "retire",
+          "AI-901-exam"
+        ],
+        "exam": "Study guide for Exam AI-901: Microsoft Azure AI Fundamentals",
+        "credential": "Microsoft Certified: Azure AI Fundamentals",
+        "published_outline": "Skills measured as of April 15, 2026",
+        "accepted_outline": "Skills measured as of April 15, 2026",
+        "published_bullets_by_domain": [
+          14,
+          15
+        ],
+        "published_count": 29,
+        "minutes": null,
+        "languages": [
+          "English",
+          "Arabic (Saudi Arabia)",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "French",
+          "German",
+          "Indonesian (Indonesia)",
+          "Italian",
+          "Japanese",
+          "Korean",
+          "Portuguese (Brazil)",
+          "Russian",
+          "Spanish"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Keep April 15 scope. The exam lists signed-in Navigator practice and 13 languages.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AZ-104": {
+        "sources": [
+          "AZ-104",
+          "AZ-104-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AZ-104: Microsoft Azure Administrator",
+        "credential": "Microsoft Certified: Azure Administrator Associate",
+        "published_outline": "Skills measured as of April 17, 2026",
+        "accepted_outline": "Skills measured as of April 17, 2026",
+        "published_bullets_by_domain": [
+          15,
+          17,
+          24,
+          13,
+          13
+        ],
+        "published_count": 82,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Chinese (Simplified)",
+          "Korean",
+          "Japanese",
+          "French",
+          "Spanish",
+          "German",
+          "Portuguese (Brazil)",
+          "Chinese (Traditional)",
+          "Italian"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Keep April 17 scope. Legacy Learn assessment receives no further updates. Route practice via signed-in Navigator.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AZ-140": {
+        "sources": [
+          "AZ-140",
+          "AZ-140-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AZ-140: Configuring and Operating Microsoft Azure Virtual Desktop",
+        "credential": "Microsoft Certified: Azure Virtual Desktop Specialty",
+        "published_outline": "Skills measured as of July 20, 2026",
+        "accepted_outline": "Skills measured as of July 20, 2026",
+        "published_bullets_by_domain": [
+          27,
+          14,
+          26,
+          11
+        ],
+        "published_count": 78,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "German",
+          "Spanish",
+          "French",
+          "Japanese",
+          "Portuguese (Brazil)",
+          "Chinese (Simplified)"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Keep July 20 scope. Legacy Learn assessment receives no further updates. Route practice via signed-in Navigator.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AZ-305": {
+        "sources": [
+          "AZ-305",
+          "AZ-305-study",
+          "retire",
+          "AZ-305-exam"
+        ],
+        "exam": "Study guide for Exam AZ-305: Designing Microsoft Azure Infrastructure Solutions",
+        "credential": "Microsoft Certified: Azure Solutions Architect Expert",
+        "published_outline": "Skills measured as of April 17, 2026",
+        "accepted_outline": "Skills measured as of April 17, 2026",
+        "published_bullets_by_domain": [
+          11,
+          10,
+          7,
+          21
+        ],
+        "published_count": 49,
+        "minutes": null,
+        "languages": [
+          "English",
+          "Japanese",
+          "Chinese (Simplified)",
+          "Korean",
+          "German",
+          "French",
+          "Spanish",
+          "Portuguese (Brazil)",
+          "Chinese (Traditional)",
+          "Italian"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Azure Administrator Associate is required for the expert certification. Keep April 17 scope. Use signed-in Navigator instead of the unmaintained legacy Learn assessment.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AZ-700": {
+        "sources": [
+          "AZ-700",
+          "AZ-700-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AZ-700: Designing and Implementing Microsoft Azure Networking Solutions",
+        "credential": "Microsoft Certified: Azure Network Engineer Associate",
+        "published_outline": "Skills measured as of July 27, 2026",
+        "accepted_outline": "Skills measured as of July 27, 2026",
+        "published_bullets_by_domain": [
+          34,
+          38,
+          30,
+          10,
+          24
+        ],
+        "published_count": 136,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "German",
+          "Spanish",
+          "French",
+          "Italian",
+          "Japanese",
+          "Korean",
+          "Portuguese (Brazil)",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Keep July 27 scope. July 29 is the credential page update date. Legacy Learn assessment receives no further updates. Route practice via signed-in Navigator.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      }
+    }
+  },
+  "technical": {
+    "checked": "2026-12-20",
+    "confidence": "High for cited public statements. Tenant rollout, billing, regional eligibility, API execution and labs remain unverified. Content Understanding release notes read for both exams at the same URL.",
+    "evidence": [
+      {
+        "exams": [
+          "AB-900"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+        "final": "https://learn.microsoft.com/en-us/copilot/improve/release-notes",
+        "status": 200,
+        "source_ids": [
+          "microsoft-365-copilot-release-notes"
+        ],
+        "candidate_ids": [],
+        "observation": "Current Channel updates roll out gradually. Check user and tenant exposure separately."
+      },
+      {
+        "exams": [
+          "AB-900"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/scheduled-prompts",
+        "final": "https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts",
+        "status": 200,
+        "source_ids": [
+          "ab900-scheduled-prompts"
+        ],
+        "candidate_ids": [],
+        "observation": "Work IQ tab only. Recreate legacy scheduled prompts ahead of January 25, 2027. The same article separately says public-preview Power Automate schedules expire before December 31, 2026. Check both surfaces now."
+      },
+      {
+        "exams": [
+          "AB-900"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-share-manage-agents",
+        "final": "https://learn.microsoft.com/en-us/plugins/agent-builder-share-manage-agents",
+        "status": 200,
+        "source_ids": [
+          "ab900-agent-builder-share-manage"
+        ],
+        "candidate_ids": [],
+        "observation": "Sharing the agent alone does not grant all source file access."
+      },
+      {
+        "exams": [
+          "AI-103"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/agentic-mode",
+        "final": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/agentic-mode",
+        "status": 200,
+        "source_ids": [
+          "ai103-content-understanding-agentic-mode"
+        ],
+        "candidate_ids": [],
+        "observation": "June preview agentic mode accepts one input file with multiple logical documents. Check reference-dependent workflows separately."
+      },
+      {
+        "exams": [
+          "AI-103",
+          "AI-901"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/whats-new",
+        "final": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/whats-new",
+        "status": 200,
+        "source_ids": [
+          "ai103-content-understanding-whats-new"
+        ],
+        "candidate_ids": [],
+        "observation": "December unified Document Intelligence and Content Understanding experience. Distinguish the GA November 2025 API from June 2026 preview operations. PDF and TIFF asynchronous limit increased to 2,000 pages."
+      },
+      {
+        "exams": [
+          "AI-103"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-agent-applications",
+        "final": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-agent-applications",
+        "status": 200,
+        "source_ids": [
+          "ab100-foundry-publishing-migration"
+        ],
+        "candidate_ids": [],
+        "observation": "Agent object now includes the former application and deployment capabilities. Review older publishing diagrams against this model."
+      },
+      {
+        "exams": [
+          "AI-200",
+          "AZ-305"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale",
+        "final": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale",
+        "status": 200,
+        "source_ids": [
+          "ai200-function-scale"
+        ],
+        "candidate_ids": [],
+        "observation": "Linux Consumption runtime v3 stop date September 30, 2026. Treat as distinct from hosting plan retirement."
+      },
+      {
+        "exams": [
+          "AI-200"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/redis/quickstart-create-managed-redis",
+        "final": "https://learn.microsoft.com/en-us/azure/redis/quickstart-create-managed-redis",
+        "status": 200,
+        "source_ids": [
+          "ai200-redis-create"
+        ],
+        "candidate_ids": [],
+        "observation": "Quickstart agrees that non-clustered policy can change outside active geo-replication. Existing OSS or Enterprise policies are immutable."
+      },
+      {
+        "exams": [
+          "AI-200"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/redis/architecture",
+        "final": "https://learn.microsoft.com/en-us/azure/redis/architecture",
+        "status": 200,
+        "source_ids": [
+          "ai200-redis-cluster"
+        ],
+        "candidate_ids": [],
+        "observation": "NoCluster is limited to 25 GB or less. Change policy before scale-up. Check active geo-replication restrictions and RediSearch compatibility."
+      },
+      {
+        "exams": [
+          "AI-200"
+        ],
+        "url": "https://learn.microsoft.com/en-us/rest/api/redis/redisenterprisecache/databases/update?view=rest-redis-redisenterprisecache-2025-07-01",
+        "final": "https://learn.microsoft.com/en-us/rest/api/redis/redisenterprisecache/databases/update?view=rest-redis-redisenterprisecache-2025-07-01",
+        "status": 200,
+        "source_ids": [
+          "ai200-redis-update"
+        ],
+        "candidate_ids": [],
+        "observation": "Update REST contract permits a clustering change only from NoCluster."
+      },
+      {
+        "exams": [
+          "AI-200",
+          "AZ-305"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/service-bus-messaging/message-transfers-locks-settlement",
+        "final": "https://learn.microsoft.com/en-us/azure/service-bus-messaging/message-transfers-locks-settlement",
+        "status": 200,
+        "source_ids": [
+          "ai200-bus-lock"
+        ],
+        "candidate_ids": [],
+        "observation": "Message transfer settlement describes acknowledgment. This article does not establish SBMP retirement timing."
+      },
+      {
+        "exams": [
+          "AI-300"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/cloud-evaluation",
+        "final": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/cloud-evaluation",
+        "status": 200,
+        "source_ids": [
+          "ai300-cloud-eval"
+        ],
+        "candidate_ids": [],
+        "observation": "Cloud evaluation setup shows Foundry User and azure-ai-projects >=2.2.0. Check permissions for specific workflows separately."
+      },
+      {
+        "exams": [
+          "AI-300"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/managed-virtual-network",
+        "final": "https://learn.microsoft.com/en-us/azure/foundry/how-to/managed-virtual-network",
+        "status": 200,
+        "source_ids": [
+          "ai300-network"
+        ],
+        "candidate_ids": [],
+        "observation": "Managed VNet supports prompt and hosted agents via the new Responses API and Foundry portal. Azure portal UI does not create the network. Distinguish network management from agent use."
+      },
+      {
+        "exams": [
+          "AI-300"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/spillover-traffic-management",
+        "final": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/spillover-traffic-management",
+        "status": 200,
+        "source_ids": [
+          "ai300-spillover"
+        ],
+        "candidate_ids": [],
+        "observation": "Spillover routes excess provisioned requests to a corresponding standard deployment. Verify available capacity and target configuration."
+      },
+      {
+        "exams": [
+          "AI-500"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/enable-agent-to-agent-endpoint",
+        "final": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/enable-agent-to-agent-endpoint",
+        "status": 200,
+        "source_ids": [
+          "ai-500-agent-a2a-endpoint"
+        ],
+        "candidate_ids": [],
+        "observation": "Incoming v1.0 supports JSON-RPC only. Unversioned requests default to preview 0.3. Native hosted passthrough is preview and v1.0 only."
+      },
+      {
+        "exams": [
+          "AI-500"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-hosted-agent-preview",
+        "final": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-hosted-agent-preview",
+        "status": 200,
+        "source_ids": [
+          "ai-500-hosted-agent-migration"
+        ],
+        "candidate_ids": [],
+        "observation": "Initial hosted preview support ended August 20, 2026 without automatic migration."
+      },
+      {
+        "exams": [
+          "AI-500"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/intervention-points",
+        "final": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/intervention-points",
+        "status": 200,
+        "source_ids": [
+          "ai-500-guardrail-intervention-points"
+        ],
+        "candidate_ids": [],
+        "observation": "Tool call intervention remains preview. Separate proposed actions from execution results."
+      },
+      {
+        "exams": [
+          "AI-901"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-voice-agent",
+        "final": "https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-voice-agent",
+        "status": 200,
+        "source_ids": [
+          "ai901-voice-agent"
+        ],
+        "candidate_ids": [],
+        "observation": "Voice agents are GA. Inline subagents remain preview. Current Python example uses azure-ai-projects[voice]>=2.11.0. Voice selection is immutable at creation."
+      },
+      {
+        "exams": [
+          "AI-901"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/service-limits",
+        "final": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/service-limits",
+        "status": 200,
+        "source_ids": [
+          "ai901-content-understanding-service-limits"
+        ],
+        "candidate_ids": [],
+        "observation": "Check synchronous five-page output against asynchronous 2,000-page PDF or TIFF support."
+      },
+      {
+        "exams": [
+          "AZ-104",
+          "AZ-700"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/default-outbound-access",
+        "final": "https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/default-outbound-access",
+        "status": 200,
+        "source_ids": [
+          "az104-outbound"
+        ],
+        "candidate_ids": [],
+        "observation": "Private defaults apply to new virtual networks using the API released after March 31, 2026. Inspect deployed subnets."
+      },
+      {
+        "exams": [
+          "AZ-104"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/app-service/industry-wide-certificate-changes",
+        "final": "https://learn.microsoft.com/en-us/azure/app-service/industry-wide-certificate-changes",
+        "status": 200,
+        "source_ids": [
+          "az104-cert-changes"
+        ],
+        "candidate_ids": [],
+        "observation": "Paid certificate validity is 198 days. Domain validation reuse is at most 198 days. Earlier revalidation may be required during renewal or rekey."
+      },
+      {
+        "exams": [
+          "AZ-104"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/app-service/manage-backup",
+        "final": "https://learn.microsoft.com/en-us/azure/app-service/manage-backup",
+        "status": 200,
+        "source_ids": [
+          "az104-app-backup"
+        ],
+        "candidate_ids": [],
+        "observation": "Linked database support for custom backups ends March 31, 2028. Test native database recovery separately."
+      },
+      {
+        "exams": [
+          "AZ-140"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
+        "final": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
+        "status": 200,
+        "source_ids": [
+          "az140-news"
+        ],
+        "candidate_ids": [],
+        "observation": "Regional default for new host pools rolling out in 23 dual-scope regions by end of January 2027. Geographical stays selectable and existing pools are unchanged. Context-based redirection now GA."
+      },
+      {
+        "exams": [
+          "AZ-140"
+        ],
+        "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/the-next-chapter-of-microsoft-teams-in-virtualized-environments/4498259",
+        "final": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/the-next-chapter-of-microsoft-teams-in-virtualized-environments/4498259",
+        "status": 200,
+        "source_ids": [
+          "az140-teams-blog"
+        ],
+        "candidate_ids": [],
+        "observation": "Windows endpoint WebRTC support ended October 1, 2026. Availability ends April 1, 2027. Verify client-specific scope."
+      },
+      {
+        "exams": [
+          "AZ-305"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/api-management/v2-service-tiers-overview",
+        "final": "https://learn.microsoft.com/en-us/azure/api-management/v2-service-tiers-overview",
+        "status": 200,
+        "source_ids": [
+          "az305-apim-v2"
+        ],
+        "candidate_ids": [],
+        "observation": "Check feature availability for each API Management v2 tier before carrying over classic designs."
+      },
+      {
+        "exams": [
+          "AZ-305"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-geo-replication",
+        "final": "https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-geo-replication",
+        "status": 200,
+        "source_ids": [
+          "az305-bus-geo"
+        ],
+        "candidate_ids": [],
+        "observation": "Premium partitioned namespaces explicitly supported without the previous preview qualifier. One secondary region. Unavailable aggregate lag does not mean zero lag."
+      },
+      {
+        "exams": [
+          "AZ-700"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/vpn-gateway/gateway-sku-consolidation",
+        "final": "https://learn.microsoft.com/en-us/azure/vpn-gateway/gateway-sku-consolidation",
+        "status": 200,
+        "source_ids": [
+          "az700-vpn-skus"
+        ],
+        "candidate_ids": [],
+        "observation": "September milestone remains described as scheduled. Verify actual gateway SKU and operation support before migration."
+      },
+      {
+        "exams": [
+          "AZ-700"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/private-link/configure-private-link-service-direct-connect",
+        "final": "https://learn.microsoft.com/en-us/azure/private-link/configure-private-link-service-direct-connect",
+        "status": 200,
+        "source_ids": [
+          "az700-pls-direct"
+        ],
+        "candidate_ids": [],
+        "observation": "Direct Connect remains regional public preview with hourly pricing from October 15, 2026. Verify ExpressRoute gateway placement."
+      },
+      {
+        "exams": [
+          "AZ-700"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/nat-gateway/nat-gateway-resource",
+        "final": "https://learn.microsoft.com/en-us/azure/nat-gateway/nat-gateway-resource",
+        "status": 200,
+        "source_ids": [
+          "az700-nat-resource"
+        ],
+        "candidate_ids": [],
+        "observation": "StandardV2 supports IPv4 and IPv6 echo requests and replies. Other ICMP types are unsupported."
+      }
+    ]
+  },
+  "learning": {
+    "checked": "2026-12-20",
+    "scope": "Microsoft Learn course listings and associated en-us catalog records. Totals count path entries including possible overlap. Class durations are separate. Source matching ignores terminal slashes.",
+    "access": "Public outlines and catalog metadata. Delivery schedules, account requirements for activities, fees and service entitlements vary.",
+    "confidence": "High for course listings and matching path UIDs. No timed completion, lesson audit, assessment, paid access, lab or instructor availability verification.",
+    "exams": {
+      "AB-900": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/ab-900t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/ab-900t00",
+            "status": 200,
+            "title": "Course AB-900T00-A: Introduction to Microsoft 365 and AI administration - Training | Microsoft Learn",
+            "published_duration": "1 day",
+            "languages": [
+              "English",
+              "Arabic",
+              "Chinese (Simplified)",
+              "Chinese (Traditional)",
+              "French",
+              "German",
+              "Indonesian",
+              "Italian",
+              "Japanese",
+              "Korean",
+              "Portuguese (Brazil)",
+              "Russian",
+              "Spanish"
+            ],
+            "source_ids": [
+              "microsoft-ab-900-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.explore-microsoft-365-administration",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.explore-microsoft-365-administration",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/explore-microsoft-365-administration/",
+            "title": "Explore Microsoft 365 administration",
+            "minutes": 206,
+            "modules": 3,
+            "source_ids": [
+              "ab900-administration-path"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.explore-microsoft-365-copilot-agent-administration",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.explore-microsoft-365-copilot-agent-administration",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/explore-microsoft-365-copilot-agent-administration/",
+            "title": "Explore Microsoft 365 Copilot and agent administration",
+            "minutes": 199,
+            "modules": 3,
+            "source_ids": [
+              "ab900-copilot-administration-path"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 405,
+        "module_entries": 6,
+        "recommendation": "Separate Microsoft 365 administration from Copilot and agent administration. Use one access request to compare both."
+      },
+      "AI-103": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/ai-103t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/ai-103t00",
+            "status": 200,
+            "title": "Course AI-103T00-A: Develop AI apps and agents on Azure - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "languages": [
+              "English",
+              "Arabic",
+              "Chinese (Simplified)",
+              "Chinese (Traditional)",
+              "French",
+              "German",
+              "Indonesian",
+              "Italian",
+              "Japanese",
+              "Korean",
+              "Portuguese (Brazil)",
+              "Spanish"
+            ],
+            "source_ids": [
+              "microsoft-ai-103-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.develop-generative-ai-apps",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.develop-generative-ai-apps",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/develop-generative-ai-apps/",
+            "title": "Develop generative AI apps in Azure",
+            "minutes": 412,
+            "modules": 6,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.develop-ai-agents-azure",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.develop-ai-agents-azure",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/develop-ai-agents-azure/",
+            "title": "Develop AI agents on Azure",
+            "minutes": 642,
+            "modules": 10,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.develop-language-solutions-azure-ai",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.develop-language-solutions-azure-ai",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/develop-language-solutions-azure-ai/",
+            "title": "Develop natural language solutions in Azure",
+            "minutes": 346,
+            "modules": 7,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.extract-insights-visual-data-azure",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.extract-insights-visual-data-azure",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/insight-visual-data/",
+            "title": "Extract insights from visual data on Azure",
+            "minutes": 426,
+            "modules": 8,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1826,
+        "module_entries": 31,
+        "recommendation": "Compare app, agent and language workloads with a visual extraction workflow."
+      },
+      "AI-200": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/ai-200t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/ai-200t00",
+            "status": 200,
+            "title": "Course AI-200T00-A: Develop AI cloud solutions on Azure - Training | Microsoft Learn",
+            "published_duration": "5 days",
+            "languages": [
+              "English",
+              "Arabic",
+              "Chinese (Simplified)",
+              "Chinese (Traditional)",
+              "French",
+              "German",
+              "Indonesian",
+              "Italian",
+              "Japanese",
+              "Korean",
+              "Portuguese (Brazil)",
+              "Spanish"
+            ],
+            "source_ids": [
+              "ai-200-ai-200t00-develop-ai-cloud-solutions-on-azure"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.implement-container-app-hosting-azure",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.implement-container-app-hosting-azure",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/implement-container-app-hosting-azure/",
+            "title": "Implement container application hosting on Azure",
+            "minutes": 225,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.deploy-manage-apps-azure-container-apps",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.deploy-manage-apps-azure-container-apps",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/deploy-manage-apps-azure-container-apps/",
+            "title": "Deploy and manage apps on Azure Container Apps",
+            "minutes": 311,
+            "modules": 4,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.deploy-monitor-apps-azure-kubernetes-service",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.deploy-monitor-apps-azure-kubernetes-service",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/deploy-monitor-apps-azure-kubernetes-service/",
+            "title": "Deploy and monitor applications on Azure Kubernetes Service",
+            "minutes": 212,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.develop-ai-solutions-azure-cosmos-db",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.develop-ai-solutions-azure-cosmos-db",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/develop-ai-solutions-azure-cosmos-db/",
+            "title": "Develop AI solutions with Azure Cosmos DB for NoSQL",
+            "minutes": 252,
+            "modules": 3,
+            "source_ids": [
+              "ai200-cosmos-learning-path"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.develop-ai-solutions-azure-database-postgresql",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.develop-ai-solutions-azure-database-postgresql",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/develop-ai-solutions-azure-database-postgresql/",
+            "title": "Develop AI solutions with Azure Database for PostgreSQL",
+            "minutes": 294,
+            "modules": 3,
+            "source_ids": [
+              "ai200-postgres-learning-path"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.enhance-ai-solutions-azure-managed-redis",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.enhance-ai-solutions-azure-managed-redis",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/enhance-ai-solutions-azure-managed-redis/",
+            "title": "Enhance AI solutions with Azure Managed Redis",
+            "minutes": 222,
+            "modules": 3,
+            "source_ids": [
+              "ai200-redis-learning-path"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.integrate-backend-services-ai-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.integrate-backend-services-ai-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/integrate-backend-services-ai-solutions/",
+            "title": "Integrate backend services for AI solutions",
+            "minutes": 444,
+            "modules": 5,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-app-secrets-configuration",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-app-secrets-configuration",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-app-secrets-configuration/",
+            "title": "Manage application secrets and configuration for AI solutions",
+            "minutes": 153,
+            "modules": 2,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.observe-troubleshoot-apps",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.observe-troubleshoot-apps",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/observe-troubleshoot-apps/",
+            "title": "Observe and troubleshoot apps on Azure",
+            "minutes": 161,
+            "modules": 2,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 2274,
+        "module_entries": 28,
+        "recommendation": "Treat the nine-path catalog as a planning baseline. Budget extra time for container and data service exercises."
+      },
+      "AI-300": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/ai-300t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/ai-300t00",
+            "status": 200,
+            "title": "Course AI-300T00-A: Operationalize machine learning and generative AI solutions - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "languages": [
+              "English",
+              "Arabic",
+              "Chinese (Simplified)",
+              "Chinese (Traditional)",
+              "French",
+              "German",
+              "Indonesian",
+              "Italian",
+              "Japanese",
+              "Korean",
+              "Portuguese (Brazil)",
+              "Spanish"
+            ],
+            "source_ids": [
+              "ai-300-ai-300t00-operationalize-machine-learning-and-generative-ai-solutions"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.build-first-machine-operations-workflow",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.build-first-machine-operations-workflow",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/build-first-machine-operations-workflow/",
+            "title": "Operationalize machine learning models (MLOps)",
+            "minutes": 349,
+            "modules": 7,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.operationalize-gen-ai-apps",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.operationalize-gen-ai-apps",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/operationalize-gen-ai-apps/",
+            "title": "Operationalize generative AI applications (GenAIOps)",
+            "minutes": 457,
+            "modules": 7,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 806,
+        "module_entries": 14,
+        "recommendation": "Compare model deployment with generative AI operations. Keep the editorial study allowance separate."
+      },
+      "AI-500": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/ai-500t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/ai-500t00",
+            "status": 200,
+            "title": "Course AI-500T00-A: Design and implement multi-agent AI solutions - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "languages": [
+              "English"
+            ],
+            "source_ids": [
+              "ai-500-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.architect-production-grade-multi-agent-ai-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.architect-production-grade-multi-agent-ai-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/aaai-1-architect-production-grade-multi-agent-ai-solutions/",
+            "title": "Architect production-grade multi-agent AI solutions in Azure",
+            "minutes": 201,
+            "modules": 4,
+            "source_ids": [
+              "ai-500-learn-architect-path"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.build-production-grade-multi-agent-capabilities-microsoft-foundry",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.build-production-grade-multi-agent-capabilities-microsoft-foundry",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/aaai-2-build-production-grade-multi-agent-capabilities-microsoft-foundry/",
+            "title": "Build production-grade multi-agent capabilities with Microsoft Foundry",
+            "minutes": 228,
+            "modules": 4,
+            "source_ids": [
+              "ai-500-learn-build-path"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.deploy-govern-agentic-ai-solutions-azure",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.deploy-govern-agentic-ai-solutions-azure",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/aaai-3-deploy-govern-agentic-ai-solutions-azure/",
+            "title": "Deploy and govern enterprise agentic AI solutions on Azure",
+            "minutes": 194,
+            "modules": 4,
+            "source_ids": [
+              "ai-500-learn-govern-path"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.monitor-evaluate-operate-multi-agent-ai-solutions-azure",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.monitor-evaluate-operate-multi-agent-ai-solutions-azure",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/aaai-4-monitor-evaluate-operate-multi-agent-ai-solutions-azure/",
+            "title": "Monitor, evaluate, and operate multi-agent AI solutions in Azure",
+            "minutes": 203,
+            "modules": 5,
+            "source_ids": [
+              "ai-500-learn-operate-path"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 826,
+        "module_entries": 17,
+        "recommendation": "Include the five-module operations path at 203 minutes alongside architecture, build and governance."
+      },
+      "AI-901": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/ai-901t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/ai-901t00",
+            "status": 200,
+            "title": "Course AI-901T00-A: Introduction to AI in Azure - Training | Microsoft Learn",
+            "published_duration": "1 day",
+            "languages": [
+              "English",
+              "Arabic",
+              "Chinese (Simplified)",
+              "Chinese (Traditional)",
+              "French",
+              "German",
+              "Indonesian",
+              "Italian",
+              "Japanese",
+              "Korean",
+              "Portuguese (Brazil)",
+              "Russian",
+              "Spanish"
+            ],
+            "source_ids": [
+              "microsoft-ai-901-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.ai-technical-concepts",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.ai-technical-concepts",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/ai-concepts/",
+            "title": "AI concepts for developers and technology professionals",
+            "minutes": 231,
+            "modules": 7,
+            "source_ids": [
+              "microsoft-ai-concepts-learning-path-ai901"
+            ],
+            "candidate_ids": [],
+            "module_uids": [
+              "learn.wwl.get-started-ai-fundamentals",
+              "learn.wwl.fundamentals-generative-ai",
+              "learn.wwl.introduction-language",
+              "learn.wwl.introduction-ai-speech",
+              "learn.wwl.introduction-computer-vision",
+              "learn.wwl.introduction-information-extraction",
+              "learn.wwl.rag-fundamentals"
+            ]
+          },
+          {
+            "uid": "learn.wwl.get-started-ai-apps-agents",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.get-started-ai-apps-agents",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/",
+            "title": "Get started with AI applications and agents on Azure",
+            "minutes": 389,
+            "modules": 8,
+            "source_ids": [
+              "microsoft-ai-apps-agents-learning-path-ai901"
+            ],
+            "candidate_ids": [],
+            "module_uids": [
+              "learn.wwl.get-started-with-ai-in-azure",
+              "learn.wwl.get-started-with-generative-ai-and-agents",
+              "learn.wwl.get-started-with-text-analysis-in-azure",
+              "learn.wwl.get-started-with-speech-in-azure",
+              "learn.wwl.get-started-with-computer-vision-in-azure",
+              "learn.wwl.get-started-information-extraction",
+              "learn.wwl.get-started-foundry-iq",
+              "learn.wwl.get-started-foundry-voice-agents"
+            ]
+          }
+        ],
+        "minutes": 620,
+        "module_entries": 15,
+        "recommendation": "The applications path lists eight modules including Foundry IQ and Foundry voice agents. The concepts path lists seven."
+      },
+      "AZ-104": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/az-104t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/az-104t00",
+            "status": 200,
+            "title": "Course AZ-104T00-A: Microsoft Azure Administrator - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "languages": [
+              "English",
+              "Chinese (Simplified)",
+              "Chinese (Traditional)",
+              "French",
+              "German",
+              "Italian",
+              "Japanese",
+              "Korean",
+              "Portuguese (Brazil)",
+              "Spanish"
+            ],
+            "source_ids": [
+              "az-104-microsoft-learn-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.az104-admin-prerequisites",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.az104-admin-prerequisites",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/az-104-administrator-prerequisites/",
+            "title": "AZ-104: Prerequisites for Azure administrators",
+            "minutes": 63,
+            "modules": 2,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.az-104-manage-identities-governance",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.az-104-manage-identities-governance",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-identities-governance/",
+            "title": "AZ-104: Manage identities and governance in Azure",
+            "minutes": 264,
+            "modules": 6,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.az-104-manage-virtual-networks",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.az-104-manage-virtual-networks",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-virtual-networks/",
+            "title": "AZ-104: Configure and manage virtual networks for Azure administrators",
+            "minutes": 270,
+            "modules": 8,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.az-104-manage-storage",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.az-104-manage-storage",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-storage/",
+            "title": "AZ-104: Implement and manage storage in Azure",
+            "minutes": 187,
+            "modules": 4,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.az-104-manage-compute-resources",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.az-104-manage-compute-resources",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/az-104-manage-compute-resources/",
+            "title": "AZ-104: Deploy and manage Azure compute resources",
+            "minutes": 213,
+            "modules": 5,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.az-104-monitor-backup-resources",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.az-104-monitor-backup-resources",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/az-104-monitor-backup-resources/",
+            "title": "AZ-104: Monitor and back up Azure resources",
+            "minutes": 88,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1085,
+        "module_entries": 28,
+        "recommendation": "Include prerequisites in the six-path total. Trace a resource from identity assignment through backup."
+      },
+      "AZ-140": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/az-140t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/az-140t00",
+            "status": 200,
+            "title": "Course AZ-140T00-A: Configure and Operate Microsoft Azure Virtual Desktop - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "languages": [
+              "English",
+              "Chinese (Simplified)",
+              "Japanese",
+              "Korean"
+            ],
+            "source_ids": [
+              "az-140-microsoft-learn-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.plan-azure-virtual-desktop-implementation",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.plan-azure-virtual-desktop-implementation",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/plan-azure-virtual-desktop-implementation/",
+            "title": "Plan an Azure Virtual Desktop implementation",
+            "minutes": 176,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.implement-azure-virtual-infrastructure",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.implement-azure-virtual-infrastructure",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/implement-azure-virtual-infrastructure/",
+            "title": "Implement an Azure Virtual Desktop infrastructure",
+            "minutes": 223,
+            "modules": 4,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-access-security",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-access-security",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-access-security/",
+            "title": "Manage access and security for Azure Virtual Desktop",
+            "minutes": 81,
+            "modules": 2,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-user-environments-apps",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-user-environments-apps",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-user-environments-apps/",
+            "title": "Manage user environments and apps for Azure Virtual Desktop",
+            "minutes": 166,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.monitor-maintain-azure-virtual-desktop-infrastructure",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/monitor-maintain-azure-virtual-desktop-infrastructure/",
+            "title": "Monitor and maintain an Azure Virtual Desktop infrastructure",
+            "minutes": 71,
+            "modules": 2,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 717,
+        "module_entries": 14,
+        "recommendation": "Compare workspace and app access with monitoring as a separate validation step."
+      },
+      "AZ-305": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/az-305t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/az-305t00",
+            "status": 200,
+            "title": "Course AZ-305T00-A: Design Microsoft Azure Infrastructure Solutions - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "languages": [
+              "English",
+              "Chinese (Simplified)",
+              "French",
+              "German",
+              "Japanese",
+              "Korean",
+              "Portuguese (Brazil)",
+              "Spanish"
+            ],
+            "source_ids": [
+              "az-305-microsoft-learn-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.microsoft-azure-architect-design-prerequisites",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.microsoft-azure-architect-design-prerequisites",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-architect-design-prerequisites/",
+            "title": "AZ-305 Microsoft Azure Architect Design Prerequisites",
+            "minutes": 265,
+            "modules": 6,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.design-identity-governance-monitor-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.design-identity-governance-monitor-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/design-identity-governance-monitor-solutions/",
+            "title": "AZ-305: Design identity, governance, and monitor solutions",
+            "minutes": 145,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.design-business-continuity-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.design-business-continuity-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/design-business-continuity-solutions/",
+            "title": "AZ-305: Design business continuity solutions",
+            "minutes": 106,
+            "modules": 2,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.design-data-storage-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.design-data-storage-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/design-data-storage-solutions/",
+            "title": "AZ-305: Design data storage solutions",
+            "minutes": 164,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.design-infranstructure-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.design-infranstructure-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/design-infranstructure-solutions/",
+            "title": "AZ-305: Design infrastructure solutions",
+            "minutes": 219,
+            "modules": 4,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.azure-well-architected-framework",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.azure-well-architected-framework",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/azure-well-architected-framework/",
+            "title": "Build great solutions with the Microsoft Azure Well-Architected Framework",
+            "minutes": 368,
+            "modules": 6,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1267,
+        "module_entries": 24,
+        "recommendation": "Separate prerequisite and Well-Architected material from the four focused design paths."
+      },
+      "AZ-700": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/az-700t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/az-700t00",
+            "status": 200,
+            "title": "Course AZ-700T00-A: Design and Implement Microsoft Azure Network Solutions - Training | Microsoft Learn",
+            "published_duration": "3 days",
+            "languages": [
+              "English",
+              "French",
+              "German",
+              "Portuguese (Brazil)",
+              "Spanish",
+              "Chinese (Simplified)",
+              "Japanese",
+              "Korean"
+            ],
+            "source_ids": [
+              "az-700-microsoft-learn-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.designing-implementing-microsoft-azure-networking-solutions-az-700",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.designing-implementing-microsoft-azure-networking-solutions-az-700",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/design-implement-microsoft-azure-networking-solutions-az-700/",
+            "title": "AZ-700 Design and Implement Microsoft Azure Network Solutions",
+            "minutes": 389,
+            "modules": 8,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 389,
+        "module_entries": 8,
+        "recommendation": "One eight-module networking path. Add lab time for connectivity troubleshooting."
+      }
+    }
+  },
+  "additional_sources": {
+    "AZ-305-169": {
+      "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/access-control-default",
+      "final": "https://learn.microsoft.com/en-us/azure/key-vault/general/access-control-default",
+      "status": 200,
+      "id": "sc100-keyvault-default",
+      "observation": "RBAC defaults for new vaults are a separate issue from API retirement."
+    },
+    "AB-900-313": {
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/pay-as-you-go/setup",
+      "final": "https://learn.microsoft.com/en-us/copilot/implement/setup-pay-as-you-go",
+      "status": 200,
+      "id": "microsoft-copilot-payg-setup-ab900",
+      "observation": "Budget notifications do not enforce a spending cap. Access cutoff for active agents can take up to two hours."
+    },
+    "AB-900-394": {
+      "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-byo-mcp-server",
+      "final": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-byo-mcp-server",
+      "status": 200,
+      "id": "microsoft-byo-mcp",
+      "observation": "BYO MCP registration remains preview and excludes Foundry and Microsoft 365 declarative agents."
+    },
+    "AZ-305-retirement": {
+      "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/control-plane-api-retirement",
+      "id": "sc100-key-vault-preview-retirements",
+      "observation": "Stable API retirement postponed. Separate preview groups retire February 28, April 27 and June 27, 2027."
+    }
+  }
+}

@@ -1,0 +1,2465 @@
+{
+  "checked": "2026-12-20",
+  "guides": {
+    "AZ-120": {
+      "guide": "guides/AZ-120-planning-administering-azure-sap-workloads.md",
+      "guide_sha256_lf": "9c17627b2f353a504cc11659ef84517f0c2eabf5eab43837b9dee02c357a2fcb",
+      "snapshot": "data/objective-snapshots/az-120-official-objectives.txt",
+      "objective_sha256": "9ef2824a901a8ba33075de4315d56f6bd0c7e9b5887028f27c16e6645e6eb3ff",
+      "published": "data/objective-snapshots/az-120-2027-01-12-future-official-objectives.txt",
+      "published_sha256": "06387143564c28aad9f1ee095d51f5d79d2f07097c063bd2628584a815d95713",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120"
+    },
+    "DP-600": {
+      "guide": "guides/DP-600-implementing-analytics-solutions-microsoft-fabric.md",
+      "guide_sha256_lf": "55e146a4c9315fe6bc7b6278cea13f6900e2cb0100c7266b71ab730cd5b86cef",
+      "snapshot": "data/objective-snapshots/dp-600-official-objectives.txt",
+      "objective_sha256": "43cf6ad72e66be7ce72a39c58f1e2fcd40b66f4768ca14a399b2e99846449fff",
+      "published": "data/objective-snapshots/dp-600-official-objectives.txt",
+      "published_sha256": "43cf6ad72e66be7ce72a39c58f1e2fcd40b66f4768ca14a399b2e99846449fff",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600"
+    },
+    "AB-620": {
+      "guide": "guides/AB-620-designing-building-integrated-ai-agent-solutions.md",
+      "guide_sha256_lf": "46035295f8ef8d05a64bec24c3ace1e074d3d17a9e4194396f6b6e080a94eb35",
+      "snapshot": "data/objective-snapshots/ab-620-official-objectives.txt",
+      "objective_sha256": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80",
+      "published": "data/objective-snapshots/ab-620-official-objectives.txt",
+      "published_sha256": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620"
+    },
+    "AB-650": {
+      "guide": "guides/AB-650-ai-services-administrator-associate.md",
+      "guide_sha256_lf": "f4e7ccd55b5a8a20c2bb5d7482e7803bd20fccaacdc7635cbf300473b85bf22b",
+      "snapshot": "data/objective-snapshots/ab-650-official-objectives.txt",
+      "objective_sha256": "e70d10682f078cb6887f7dde679f56661e63dfeabb221779f6b0ff4ab08bdf1a",
+      "published": "data/objective-snapshots/ab-650-official-objectives.txt",
+      "published_sha256": "e70d10682f078cb6887f7dde679f56661e63dfeabb221779f6b0ff4ab08bdf1a",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-650"
+    },
+    "DP-700": {
+      "guide": "guides/DP-700-implementing-data-engineering-solutions-microsoft-fabric.md",
+      "guide_sha256_lf": "2e3edf399971854ad598d7bb73be5327d40190e123a94c53302fabffe93e9110",
+      "snapshot": "data/objective-snapshots/dp-700-official-objectives.txt",
+      "objective_sha256": "536a8f75830b0951502232b8b1a811524d000a7edf7a745613f46462f7dd3fc5",
+      "published": "data/objective-snapshots/dp-700-official-objectives.txt",
+      "published_sha256": "536a8f75830b0951502232b8b1a811524d000a7edf7a745613f46462f7dd3fc5",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700"
+    },
+    "PL-300": {
+      "guide": "guides/PL-300-microsoft-power-bi-data-analyst.md",
+      "guide_sha256_lf": "5775cd11f80f70cb6c2e76ba194e59c4cf699b48671f4b992a46bd2662669e7d",
+      "snapshot": "data/objective-snapshots/pl-300-official-objectives.txt",
+      "objective_sha256": "c1c6a25ab5e6285ba4cce3603f6e2624f482ff1d6f237d68e6fa79da93d9e8d9",
+      "published": "data/objective-snapshots/pl-300-official-objectives.txt",
+      "published_sha256": "c1c6a25ab5e6285ba4cce3603f6e2624f482ff1d6f237d68e6fa79da93d9e8d9",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300"
+    },
+    "AB-731": {
+      "guide": "guides/AB-731-ai-transformation-leader.md",
+      "guide_sha256_lf": "c85a4105187a4195ba9279f2830dca21a8c8a57aedf1dcf47d5d05f33d94e493",
+      "snapshot": "data/objective-snapshots/ab-731-official-objectives.txt",
+      "objective_sha256": "dbb6d89a150d8e1ca630380839f190f05e89b2688a862c3987f14a1df48ea7e7",
+      "published": "data/objective-snapshots/ab-731-2027-01-11-future-official-objectives.txt",
+      "published_sha256": "68e059230e8aa4603ccfc7fb04fca1648b16f131bd31892f6c1b486c8e86bf1d",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-731"
+    },
+    "AB-210": {
+      "guide": "guides/AB-210-accelerating-sales-pipelines-ai-dynamics-365.md",
+      "guide_sha256_lf": "be79cdea52c8f0c3be07a1d5d8f2678162468be881403b7348181d3037096467",
+      "snapshot": "data/objective-snapshots/ab-210-official-objectives.txt",
+      "objective_sha256": "b3f4c78c37d387e2393eb702d35400259294a5da4ff2265630d37e17ef78fa07",
+      "published": "data/objective-snapshots/ab-210-official-objectives.txt",
+      "published_sha256": "b3f4c78c37d387e2393eb702d35400259294a5da4ff2265630d37e17ef78fa07",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210"
+    },
+    "MB-330": {
+      "guide": "guides/MB-330-microsoft-dynamics-365-supply-chain-management-functional-consultant.md",
+      "guide_sha256_lf": "5f6704265e6841b399da8f427d99dbd559cf842fddb2a2529b1060cef61f60ed",
+      "snapshot": "data/objective-snapshots/mb-330-official-objectives.txt",
+      "objective_sha256": "5878ae23ebaad7d65dc7e9d36f2e305fdfee592a5975c15eb9673ad3ae1f9e65",
+      "published": "data/objective-snapshots/mb-330-official-objectives.txt",
+      "published_sha256": "5878ae23ebaad7d65dc7e9d36f2e305fdfee592a5975c15eb9673ad3ae1f9e65",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-330"
+    },
+    "AB-330": {
+      "guide": "guides/AB-330-supply-chain-management-ai-consultant.md",
+      "guide_sha256_lf": "5e2af7f8784b053d60829121b1fc2f9b4c99333bb4ff435097fe5dd737f0e8f0",
+      "snapshot": "data/objective-snapshots/ab-330-official-objectives.txt",
+      "objective_sha256": "bfb0109c1fc2f5207655af720a502336d45c1062cf3954a5abb336b91748a4be",
+      "published": "data/objective-snapshots/ab-330-official-objectives.txt",
+      "published_sha256": "bfb0109c1fc2f5207655af720a502336d45c1062cf3954a5abb336b91748a4be",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-330"
+    },
+    "TERRAFORM-ASSOCIATE-004": {
+      "guide": "guides/TERRAFORM-ASSOCIATE-004-hashicorp-terraform-associate.md",
+      "guide_sha256_lf": "9ca7b3bd5681feb6c592e92f28931457c9f6d122afb8142eeb0cc903426ca8db",
+      "snapshot": "data/objective-snapshots/terraform-associate-004-official-objectives.txt",
+      "objective_sha256": "41390d0d2fbb8b1cfbfb7349ada41f4cf13dc65815827b802ad082fd2c1bf53b",
+      "published": "data/objective-snapshots/terraform-associate-004-official-objectives.txt",
+      "published_sha256": "41390d0d2fbb8b1cfbfb7349ada41f4cf13dc65815827b802ad082fd2c1bf53b",
+      "url": "https://developer.hashicorp.com/terraform/tutorials/certification-004/associate-review-004"
+    }
+  },
+  "exam": {
+    "checked": "2026-12-20",
+    "scope": "Microsoft public credential and study pages plus retirement register. Only AB-330 has a beta label. MB-330 has an explicit retirement. No mandatory prior certification identified. Practice, booking, authenticated delivery and labs were not attempted. Published bullet counts use detailed lists, excluding skills summaries. The January outlines remain separate from current English baselines.",
+    "sources": {
+      "AZ-120": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-for-sap-workloads-specialty/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/azure-for-sap-workloads-specialty/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:12 GMT",
+        "sources": [
+          "az-120-credential"
+        ],
+        "source-candidates": []
+      },
+      "AZ-120-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:11 GMT",
+        "sources": [
+          "az-120-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "DP-600": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:11 GMT",
+        "sources": [
+          "dp-600-credential"
+        ],
+        "source-candidates": []
+      },
+      "DP-600-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:11 GMT",
+        "sources": [
+          "dp-600-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AB-620": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-agent-builder-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/ai-agent-builder-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:12 GMT",
+        "sources": [
+          "ab-620-certification-page"
+        ],
+        "source-candidates": []
+      },
+      "AB-620-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:13 GMT",
+        "sources": [
+          "ab-620-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AB-650": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-services-administrator-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/ai-services-administrator-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:12 GMT",
+        "sources": [
+          "ab-650-credential"
+        ],
+        "source-candidates": []
+      },
+      "AB-650-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-650",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-650",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:13 GMT",
+        "sources": [
+          "ab-650-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "DP-700": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:13 GMT",
+        "sources": [
+          "dp-700-credential"
+        ],
+        "source-candidates": []
+      },
+      "DP-700-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:13 GMT",
+        "sources": [
+          "dp-700-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "PL-300": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:13 GMT",
+        "sources": [
+          "pl-300-credential"
+        ],
+        "source-candidates": []
+      },
+      "PL-300-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:13 GMT",
+        "sources": [
+          "pl-300-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AB-731": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-transformation-leader/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/ai-transformation-leader/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:14 GMT",
+        "sources": [
+          "ab-731-credential"
+        ],
+        "source-candidates": []
+      },
+      "AB-731-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-731",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-731",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:14 GMT",
+        "sources": [
+          "ab-731-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AB-210": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-sales-ai-consultant-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-sales-ai-consultant-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:14 GMT",
+        "sources": [
+          "ab-210-credential"
+        ],
+        "source-candidates": []
+      },
+      "AB-210-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:14 GMT",
+        "sources": [
+          "ab-210-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MB-330": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-supply-chain-management/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-supply-chain-management/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:15 GMT",
+        "sources": [
+          "mb-330-credential"
+        ],
+        "source-candidates": []
+      },
+      "MB-330-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-330",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-330",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:15 GMT",
+        "sources": [
+          "mb-330-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "AB-330": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/supply-chain-management-ai-consultant-associate/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/supply-chain-management-ai-consultant-associate/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:15 GMT",
+        "sources": [
+          "ab-330-credential"
+        ],
+        "source-candidates": []
+      },
+      "AB-330-study": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-330",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-330",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:15 GMT",
+        "sources": [
+          "ab-330-blueprint"
+        ],
+        "source-candidates": []
+      },
+      "MB-330-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-330/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-supply-chain-management/",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:16 GMT",
+        "sources": [
+          "mb-330-credential"
+        ],
+        "source-candidates": []
+      },
+      "AB-330-exam": {
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-330/",
+        "final": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-330/",
+        "status": 404,
+        "date": "Sun, 20 Dec 2026 20:38:16 GMT",
+        "sources": [],
+        "source-candidates": []
+      },
+      "retire": {
+        "url": "https://learn.microsoft.com/en-us/credentials/support/credential-retirement",
+        "final": "https://learn.microsoft.com/en-us/credentials/support/credential-retirement",
+        "status": 200,
+        "date": "Sun, 20 Dec 2026 20:38:16 GMT",
+        "sources": [
+          "ab-410-credential-retirement"
+        ],
+        "source-candidates": []
+      },
+      "MB-330-shortlink": {
+        "url": "https://aka.ms/MB330-PA",
+        "status": 301,
+        "final": "https://aiskillsnavigator.microsoft.com/credentials/cert-ff39c62e753283a84815a861bdbf86c17a3a75afc92a6609fda5edafb2c2ba3f?search=Microsoft+Dynamics+365+Supply+Chain+Management+Functional+Consultant+Associate",
+        "sources": [],
+        "source-candidates": []
+      }
+    },
+    "exams": {
+      "AB-620": {
+        "sources": [
+          "AB-620",
+          "AB-620-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AB-620: Designing and Building Integrated AI Solutions in Copilot Studio",
+        "credential": "Microsoft Certified: AI Agent Builder Associate",
+        "published_outline": "Skills measured as of December 18, 2026",
+        "accepted_outline": "Skills measured as of December 18, 2026",
+        "published_bullets_by_domain": [
+          20,
+          8,
+          8
+        ],
+        "published_count": 36,
+        "minutes": 120,
+        "languages": [
+          "English",
+          "Arabic (Saudi Arabia)",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "French",
+          "German",
+          "Indonesian (Indonesia)",
+          "Italian",
+          "Japanese",
+          "Korean",
+          "Portuguese (Brazil)",
+          "Russian",
+          "Spanish"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "December 18 outline is published. Credential page retains prospective wording on Copilot harness timing. Do not infer completed service rollout.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "DP-600": {
+        "sources": [
+          "DP-600",
+          "DP-600-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam DP-600: Implementing Analytics Solutions Using Microsoft Fabric",
+        "credential": "Microsoft Certified: Fabric Analytics Engineer Associate",
+        "published_outline": "Skills measured as of October 19, 2026",
+        "accepted_outline": "Skills measured as of October 19, 2026",
+        "published_bullets_by_domain": [
+          11,
+          18,
+          12
+        ],
+        "published_count": 41,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Japanese",
+          "Chinese (Simplified)",
+          "German",
+          "French",
+          "Spanish",
+          "Portuguese (Brazil)"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Credential page labels the Learn assessment legacy and no longer updated. Route current practice through AI Skills Navigator with sign-in.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "DP-700": {
+        "sources": [
+          "DP-700",
+          "DP-700-study",
+          "retire"
+        ],
+        "exam": "Study Guide for Exam DP-700: Implementing Data Engineering Solutions Using Microsoft Fabric",
+        "credential": "Microsoft Certified: Fabric Data Engineer Associate",
+        "published_outline": "Skills measured as of October 19, 2026",
+        "accepted_outline": "Skills measured as of October 19, 2026",
+        "published_bullets_by_domain": [
+          18,
+          19,
+          17
+        ],
+        "published_count": 54,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Japanese",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "German",
+          "French",
+          "Italian",
+          "Korean",
+          "Spanish",
+          "Portuguese (Brazil)"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Retain signed-in Navigator and the legacy warning for Learn. The October 19 outline is still published.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "PL-300": {
+        "sources": [
+          "PL-300",
+          "PL-300-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam PL-300: Microsoft Power BI Data Analyst",
+        "credential": "Microsoft Certified: Power BI Data Analyst Associate",
+        "published_outline": "Skills measured as of April 20, 2026",
+        "accepted_outline": "Skills measured as of April 20, 2026",
+        "published_bullets_by_domain": [
+          17,
+          16,
+          30,
+          15
+        ],
+        "published_count": 78,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Japanese",
+          "Chinese (Simplified)",
+          "Korean",
+          "German",
+          "French",
+          "Spanish",
+          "Portuguese (Brazil)",
+          "Chinese (Traditional)",
+          "Italian"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Retain April 20 scope and signed-in Navigator assessment. Model the data is a domain despite its lower HTML heading level.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AB-731": {
+        "sources": [
+          "AB-731",
+          "AB-731-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AB-731: AI Transformation Leader",
+        "credential": "Microsoft Certified: AI Transformation Leader",
+        "published_outline": "Skills measured as of January 11, 2027",
+        "accepted_outline": "Skills measured as of July 22, 2026",
+        "published_bullets_by_domain": [
+          15,
+          14,
+          10
+        ],
+        "published_count": 39,
+        "minutes": 45,
+        "languages": [
+          "English",
+          "Arabic (Saudi Arabia)",
+          "Chinese (Simplified)",
+          "Chinese (Traditional)",
+          "French",
+          "German",
+          "Indonesian (Indonesia)",
+          "Italian",
+          "Korean",
+          "Japanese",
+          "Portuguese (Brazil)",
+          "Russian",
+          "Spanish"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Keep July 22 for now. Stage January 11 for English and verify appointment language. Legacy Learn practice no longer updated.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AZ-120": {
+        "sources": [
+          "AZ-120",
+          "AZ-120-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AZ-120: Planning and Administering Azure for SAP Workloads",
+        "credential": "Microsoft Certified: Azure for SAP Workloads Specialty",
+        "published_outline": "Skills measured as of January 12, 2027",
+        "accepted_outline": "Skills measured as of April 17, 2026",
+        "published_bullets_by_domain": [
+          20,
+          25,
+          17,
+          16
+        ],
+        "published_count": 78,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Japanese",
+          "Chinese (Simplified)",
+          "French",
+          "German",
+          "Spanish",
+          "Portuguese (Brazil)"
+        ],
+        "schedule_link": true,
+        "navigator": false,
+        "recommendation": "Keep April 17 for now. Stage January 12 for English. Microsoft strongly recommends Azure Administrator Associate. Sandbox visible, no Practice Assessment displayed.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AB-330": {
+        "sources": [
+          "AB-330",
+          "AB-330-study",
+          "retire",
+          "AB-330-exam"
+        ],
+        "exam": "Study guide for Exam AB-330: Implementing AI-Powered Supply Chain Operations with Dynamics 365 Supply Chain Management",
+        "credential": "Microsoft Certified: Supply Chain Management AI Consultant Associate (beta)",
+        "published_outline": "Skills measured",
+        "accepted_outline": "Skills at a glance",
+        "published_bullets_by_domain": [
+          16,
+          10,
+          27,
+          11,
+          27,
+          8
+        ],
+        "published_count": 99,
+        "minutes": 100,
+        "languages": [
+          "English"
+        ],
+        "schedule_link": true,
+        "navigator": false,
+        "recommendation": "Credential still labeled beta. No Practice Assessment available. Verify GA later. The standalone exam URL returned 404 but the credential offers scheduling. Separate from MB-330.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "MB-330": {
+        "sources": [
+          "MB-330",
+          "MB-330-study",
+          "retire",
+          "MB-330-exam",
+          "MB-330-shortlink"
+        ],
+        "exam": "Study guide for Exam MB-330: Microsoft Dynamics 365 Supply Chain Management Functional Consultant",
+        "credential": "Microsoft Certified: Dynamics 365 Supply Chain Management Functional Consultant Associate",
+        "published_outline": "Skills measured as of October 21, 2026",
+        "accepted_outline": "Skills measured as of October 21, 2026",
+        "published_bullets_by_domain": [
+          18,
+          23,
+          23,
+          27,
+          10
+        ],
+        "published_count": 101,
+        "minutes": 100,
+        "languages": [
+          "English",
+          "Japanese"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "Credential and exam retire February 1, 2027. Exam cutoff 11:59 PM Central Standard Time. Navigator link label says Finance but the HTTPS MB330-PA shortlink redirects with a Supply Chain Management search parameter. Verify identity before starting. Legacy Learn practice no longer updated.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AB-210": {
+        "sources": [
+          "AB-210",
+          "AB-210-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AB-210: Accelerating Sales Pipelines with AI in Dynamics 365",
+        "credential": "Microsoft Certified: Dynamics 365 Sales AI Consultant Associate",
+        "published_outline": "Skills measured as of December 18, 2026",
+        "accepted_outline": "Skills measured as of December 18, 2026",
+        "published_bullets_by_domain": [
+          9,
+          14,
+          6,
+          7,
+          6
+        ],
+        "published_count": 42,
+        "minutes": 120,
+        "languages": [
+          "English",
+          "Chinese (Simplified)",
+          "French",
+          "German",
+          "Japanese",
+          "Portuguese (Brazil)",
+          "Spanish"
+        ],
+        "schedule_link": true,
+        "navigator": true,
+        "recommendation": "December 18 scope published despite prospective credential notice. Intermediate Power Platform configuration training highly recommended. Functional sales process, model-driven app and cloud flow knowledge expected.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      },
+      "AB-650": {
+        "sources": [
+          "AB-650",
+          "AB-650-study",
+          "retire"
+        ],
+        "exam": "Study guide for Exam AB-650: Administering Microsoft 365 and AI Services",
+        "credential": "Microsoft 365 Certified: Microsoft 365 and AI Services Administrator Associate",
+        "published_outline": "Skills measured",
+        "accepted_outline": "Skills at a glance",
+        "published_bullets_by_domain": [
+          13,
+          21,
+          24
+        ],
+        "published_count": 58,
+        "minutes": 100,
+        "languages": [
+          "English"
+        ],
+        "schedule_link": true,
+        "navigator": false,
+        "recommendation": "No dated skills heading. English only and no Practice Assessment available. The generic assessment availability text alone does not indicate beta status.",
+        "confidence": "High for public wording only. Confirm dates, language and availability at scheduling."
+      }
+    }
+  },
+  "technical": {
+    "checked": "2026-12-20",
+    "confidence": "High for selected public documentation. Deployment state, rollout completion, other volatile claims and actual behavior remain unverified. No lab execution.",
+    "evidence": [
+      {
+        "exams": [
+          "AB-620"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/add-agent-foundry-agent",
+        "final": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/add-agent-foundry-agent",
+        "status": 200,
+        "source_ids": [
+          "ab-620-foundry-agent-connection"
+        ],
+        "candidate_ids": [],
+        "observation": "The preview Foundry connection needs Activity enabled through REST or Python. The portal can still omit it. Distinguish this path from other harnesses."
+      },
+      {
+        "exams": [
+          "AB-620"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview",
+        "final": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview",
+        "status": 200,
+        "source_ids": [
+          "ab-620-classic-versus-new-experience"
+        ],
+        "candidate_ids": [],
+        "observation": "Standard harness remains documented for structured rule-based work. No universal rollout completion established."
+      },
+      {
+        "exams": [
+          "AB-620"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/upgrade-to-microsoft-copilot-from-standard-harness",
+        "final": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/upgrade-to-microsoft-copilot-from-standard-harness",
+        "status": 200,
+        "source_ids": [
+          "copilot-studio-nov26-c776b0c9"
+        ],
+        "candidate_ids": [],
+        "observation": "Preview upgrade consumes credits, copies instructions, tools and suggested prompts, and provides a migration report. Check custom topic redesign."
+      },
+      {
+        "exams": [
+          "DP-600",
+          "DP-700",
+          "PL-300"
+        ],
+        "url": "https://learn.microsoft.com/en-us/power-query/transition-to-adbc",
+        "final": "https://learn.microsoft.com/en-us/power-query/transition-to-adbc",
+        "status": 200,
+        "source_ids": [
+          "dp600-adbc"
+        ],
+        "candidate_ids": [],
+        "observation": "Replace October default with planned phased January 2027 enablement. Planned service ODBC removal begins early Q1 2027. Desktop and gateway bundling ends late Q2 2027 per plan. Gateway deferral is temporary. Gen1 queries begin automatic migration in January."
+      },
+      {
+        "exams": [
+          "DP-600",
+          "DP-700"
+        ],
+        "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/runtime-2-0",
+        "final": "https://learn.microsoft.com/en-us/fabric/data-engineering/runtime-2-0",
+        "status": 200,
+        "source_ids": [
+          "dp700-runtime2"
+        ],
+        "candidate_ids": [],
+        "observation": "Runtime 2.0 is GA and the default for new workspaces and environment items. Attached environment runtime overrides workspace default."
+      },
+      {
+        "exams": [
+          "DP-600",
+          "PL-300"
+        ],
+        "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new",
+        "final": "https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new",
+        "status": 200,
+        "source_ids": [
+          "pl300-desktop-updates"
+        ],
+        "candidate_ids": [],
+        "observation": "OneDrive and SharePoint integration listed as GA. This does not establish legacy picker removal in any specific client."
+      },
+      {
+        "exams": [
+          "PL-300"
+        ],
+        "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-visual-calculations-overview",
+        "final": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-visual-calculations-overview",
+        "status": 200,
+        "source_ids": [
+          "pl-300-power-bi-visual-calculations"
+        ],
+        "candidate_ids": [],
+        "observation": "Visual calculation values are excluded from data exports and changes do not trigger alerts. Dashboard pinning and Publish to web remain unsupported."
+      },
+      {
+        "exams": [
+          "AB-731"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/enterprise-data-protection",
+        "final": "https://learn.microsoft.com/en-us/microsoft-365/copilot/enterprise-data-protection",
+        "status": 200,
+        "source_ids": [
+          "ab731-edp"
+        ],
+        "candidate_ids": [],
+        "observation": "EDP now includes supported Anthropic Claude models in the EU Data Boundary. Applicable in-country commitments still exclude Claude. Web searches remain outside the boundary."
+      },
+      {
+        "exams": [
+          "AB-731"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/faq-researcher",
+        "final": "https://learn.microsoft.com/en-us/copilot/manage/faq-researcher",
+        "status": 200,
+        "source_ids": [
+          "microsoft-365-copilot-researcher-faq-ab900"
+        ],
+        "candidate_ids": [],
+        "observation": "Researcher web toggle provides no site-specific allowlist. Web search is optional."
+      },
+      {
+        "exams": [
+          "AB-731"
+        ],
+        "url": "https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/microsoft-365-copilot-impact",
+        "final": "https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/microsoft-365-copilot-impact",
+        "status": 200,
+        "source_ids": [
+          "ab731-impact"
+        ],
+        "candidate_ids": [],
+        "observation": "Impact template documentation highlights Copilot metric lag of two to three days except for Copilot for Sales. Record data freshness before comparing periods."
+      },
+      {
+        "exams": [
+          "AZ-120"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/backup/sap-hana-faq-backup-azure-vm",
+        "final": "https://learn.microsoft.com/en-us/azure/backup/sap-hana-faq-backup-azure-vm",
+        "status": 200,
+        "source_ids": [
+          "az120-backup-faq"
+        ],
+        "candidate_ids": [],
+        "observation": "FAQ advises stopping secondary protection. Applicability to native replicated logical containers remains unclear."
+      },
+      {
+        "exams": [
+          "AZ-120"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/backup/sap-hana-database-with-hana-system-replication-backup",
+        "final": "https://learn.microsoft.com/en-us/azure/backup/sap-hana-database-with-hana-system-replication-backup",
+        "status": 200,
+        "source_ids": [
+          "az-120-hana-hsr-backup"
+        ],
+        "candidate_ids": [],
+        "observation": "Native HSR procedure requires physical and logical registration for both nodes before planned failover. Ensure matching user store keys on each node because the store does not replicate."
+      },
+      {
+        "exams": [
+          "AZ-120"
+        ],
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/sap/deployment-overview",
+        "final": "https://learn.microsoft.com/en-us/azure/sentinel/sap/deployment-overview",
+        "status": 200,
+        "source_ids": [
+          "az120-sentinel-retirement"
+        ],
+        "candidate_ids": [],
+        "observation": "Containerized connector retired September 14. The October 14 image removal remains phrased as scheduled. No pull or customer rollout verified."
+      },
+      {
+        "exams": [
+          "AZ-120"
+        ],
+        "url": "https://github.com/Azure/sap-automation/releases",
+        "final": "https://github.com/Azure/sap-automation/releases",
+        "status": 200,
+        "source_ids": [
+          "az120-sdaf-releases"
+        ],
+        "candidate_ids": [],
+        "observation": "SDAF 3.24.1.0 requires SDAF.Administrator application role for protected web app pages with application authentication enabled. Pin the reviewed version."
+      },
+      {
+        "exams": [
+          "AB-330",
+          "MB-330"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/master-planning/planning-optimization/calculate-delivery-dates-using-ctp",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/master-planning/planning-optimization/calculate-delivery-dates-using-ctp",
+        "status": 200,
+        "source_ids": [
+          "ab-330-calculate-delivery-dates-using-ctp"
+        ],
+        "candidate_ids": [],
+        "observation": "Planning Optimization standard CTP requires Near real-time CTP. Batch CTP is the renamed CTP for Planning Optimization option."
+      },
+      {
+        "exams": [
+          "AB-330"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-overview",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-overview",
+        "status": 200,
+        "source_ids": [
+          "ab-330-procurement-agent-overview"
+        ],
+        "candidate_ids": [],
+        "observation": "Procurement Agent remains production-ready preview. Impact analysis and supplier communications can be enabled independently. Vendor collaboration changes can trigger analysis without email processing."
+      },
+      {
+        "exams": [
+          "MB-330"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/master-planning/planning-optimization/optimize-confirmed-dates-for-ctp-line-changes",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/master-planning/planning-optimization/optimize-confirmed-dates-for-ctp-line-changes",
+        "status": 200,
+        "source_ids": [
+          "mb330-ctp-change"
+        ],
+        "candidate_ids": [],
+        "observation": "Ship November 11 and receipt November 10 in the first 2025 example still conflict. Use the stated optimization rule and independent feasible dates instead."
+      },
+      {
+        "exams": [
+          "AB-210"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-close-agent",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-close-agent",
+        "status": 200,
+        "source_ids": [
+          "ab210-close"
+        ],
+        "candidate_ids": [],
+        "observation": "Removal October 30 remains a dated notice. Sales Development agent is the suggested successor. No tenant removal verified."
+      },
+      {
+        "exams": [
+          "AB-210"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/configure-sqa-knowledge-source",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/sales/configure-sqa-knowledge-source",
+        "status": 200,
+        "source_ids": [
+          "ab210-knowledge"
+        ],
+        "candidate_ids": [],
+        "observation": "The custom-field contradiction is resolved. Sales Opportunity Agent can include Opportunity and related-entity custom fields via Advanced > Research > Add fields to include."
+      },
+      {
+        "exams": [
+          "AB-210"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/manage-sales-close-agent",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/sales/manage-sales-close-agent",
+        "status": 200,
+        "source_ids": [
+          "ab210-close-manage"
+        ],
+        "candidate_ids": [],
+        "observation": "The management article says records in progress stop processing. The setup article conflicts."
+      },
+      {
+        "exams": [
+          "AB-210"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-close-agent",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-close-agent",
+        "status": 200,
+        "source_ids": [
+          "ab210-close-config"
+        ],
+        "candidate_ids": [],
+        "observation": "Deactivation is described as allowing existing orchestration to continue. Retain conflict and verify pending runs."
+      },
+      {
+        "exams": [
+          "AB-210"
+        ],
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-qualification-agent",
+        "final": "https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-qualification-agent",
+        "status": 200,
+        "source_ids": [
+          "ab210-sqa-config"
+        ],
+        "candidate_ids": [],
+        "observation": "One qualification mode per organization. Stopping prevents new assignments and affects ongoing processing. Review leads first. Do not promise automatic completion."
+      },
+      {
+        "exams": [
+          "AB-650"
+        ],
+        "url": "https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies",
+        "final": "https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies",
+        "status": 200,
+        "source_ids": [
+          "sc300-risk-migration"
+        ],
+        "candidate_ids": [],
+        "observation": "October 1 retirement remains phrased as scheduled even after the date. Verify actual policy migration."
+      },
+      {
+        "exams": [
+          "AB-650"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-restore-data?view=o365-worldwide",
+        "final": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-restore-data?view=o365-worldwide",
+        "status": 200,
+        "source_ids": [
+          "ms102-backup-restore"
+        ],
+        "candidate_ids": [],
+        "observation": "Full SharePoint and OneDrive recovery every ten minutes through 14 days then weekly. Exchange every ten minutes within retention. Explicit granular limit is 14 days despite weekly table entry."
+      },
+      {
+        "exams": [
+          "AB-650"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-whats-new?view=o365-worldwide",
+        "final": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-whats-new?view=o365-worldwide",
+        "status": 200,
+        "source_ids": [
+          "ms102-backup-new"
+        ],
+        "candidate_ids": [],
+        "observation": "Granular recovery only within 14 days. Extended recovery through ten years applies to full SharePoint and OneDrive. Full Workload Backup remains preview."
+      },
+      {
+        "exams": [
+          "AB-650"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide",
+        "final": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide",
+        "status": 200,
+        "source_ids": [
+          "ms102-backup-policy"
+        ],
+        "candidate_ids": [],
+        "observation": "Three or six months or one through ten whole years for SharePoint and OneDrive, one or two years or three or six months for Exchange. Reductions trigger 30 days of grace."
+      },
+      {
+        "exams": [
+          "AB-650"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview?view=o365-worldwide",
+        "final": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview?view=o365-worldwide",
+        "status": 200,
+        "source_ids": [
+          "ms-102-backup-overview"
+        ],
+        "candidate_ids": [],
+        "observation": "Overview confirms weekly full SharePoint and OneDrive points beyond two weeks through configured retention up to ten years."
+      },
+      {
+        "exams": [
+          "AB-650"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/policy-template",
+        "final": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/policy-template",
+        "status": 200,
+        "source_ids": [
+          "ab650-agent-policy-templates"
+        ],
+        "candidate_ids": [],
+        "observation": "Templates group multiple controls. No tenant reassignment or retroactive enforcement tested."
+      },
+      {
+        "exams": [
+          "AB-650"
+        ],
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-settings?view=o365-worldwide",
+        "final": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-settings?view=o365-worldwide",
+        "status": 200,
+        "source_ids": [
+          "ab650-agent-settings"
+        ],
+        "candidate_ids": [],
+        "observation": "Agent settings separate sharing, plugin permissions and user access. Template assignment timing needs separate verification."
+      }
+    ]
+  },
+  "learning": {
+    "checked": "2026-12-20",
+    "scope": "Public Microsoft Learn course listings and associated en-us catalog records. AB-330 uses the two guide-selected paths only. Course duration is separate from summed catalog estimates, which count path entries including overlap. Source matching ignores terminal slashes.",
+    "access": "Public outlines and metadata. Class schedules, fees, sign-in requirements for activities and product licenses vary.",
+    "confidence": "High for visible listings and matching catalog UIDs. No timed completion, lesson audit, assessment, lab or instructor availability verification.",
+    "exams": {
+      "AB-620": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/ab-620t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/ab-620t00",
+            "status": 200,
+            "title": "Course AB-620T00-A: Design and build integrated AI agent solutions in Copilot Studio - Training | Microsoft Learn",
+            "published_duration": "3 days",
+            "source_ids": [
+              "ab-620-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.design-configure-agents-github-copilot-copilot-studio",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.design-configure-agents-github-copilot-copilot-studio",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/design-configure-agents-github-copilot-copilot-studio/",
+            "title": "Design and configure agents in Microsoft Copilot Studio (Microsoft Copilot)",
+            "minutes": 169,
+            "modules": 4,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.automate-workflows-agents-github-copilot-copilot-studio",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.automate-workflows-agents-github-copilot-copilot-studio",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/automate-workflows-agents-github-copilot-copilot-studio/",
+            "title": "Automate business processes with workflows and agents in Microsoft Copilot Studio (Microsoft Copilot)",
+            "minutes": 165,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.integrate-agents-enterprise-systems-github-copilot-copilot-studio",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.integrate-agents-enterprise-systems-github-copilot-copilot-studio",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/integrate-agents-enterprise-systems-github-copilot-copilot-studio/",
+            "title": "Integrate agents with enterprise systems in Microsoft Copilot Studio (Microsoft Copilot)",
+            "minutes": 204,
+            "modules": 5,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.design-build-connected-agent-solutions-github-copilot-copilot-studio",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.design-build-connected-agent-solutions-github-copilot-copilot-studio",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/design-build-connected-agent-solutions-github-copilot-copilot-studio/",
+            "title": "Design and build connected agent solutions in Microsoft Copilot Studio (Microsoft Copilot)",
+            "minutes": 53,
+            "modules": 2,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.evaluate-publish-manage-agents-github-copilot-copilot-studio",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.evaluate-publish-manage-agents-github-copilot-copilot-studio",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/evaluate-publish-manage-agents-github-copilot-copilot-studio/",
+            "title": "Evaluate, publish, and manage agents in Microsoft Copilot Studio (Microsoft Copilot)",
+            "minutes": 241,
+            "modules": 5,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 832,
+        "module_entries": 19,
+        "recommendation": "Separate the three earlier topic paths from the five current syllabus paths. Trace one connected agent from design through evaluation."
+      },
+      "DP-600": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/dp-600t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/dp-600t00",
+            "status": 200,
+            "title": "Course DP-600T00-A: Implement analytics solutions using Microsoft Fabric - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "source_ids": [
+              "dp-600-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.explore-analytics-data-stores",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.explore-analytics-data-stores",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/explore-analytics-data-stores/",
+            "title": "Explore analytics data stores in Microsoft Fabric",
+            "minutes": 274,
+            "modules": 5,
+            "source_ids": [
+              "dp-600-path-stores"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.design-transform-analytics-data",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.design-transform-analytics-data",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/design-transform-analytics-data/",
+            "title": "Design and transform analytics data in Microsoft Fabric",
+            "minutes": 322,
+            "modules": 5,
+            "source_ids": [
+              "dp-600-path-transform"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.design-manage-semantic-models-fabric",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.design-manage-semantic-models-fabric",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/design-manage-semantic-models-fabric/",
+            "title": "Design and manage semantic models in Microsoft Fabric",
+            "minutes": 381,
+            "modules": 5,
+            "source_ids": [
+              "dp-600-path-models"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.prepare-ai-ready-analytics-data",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.prepare-ai-ready-analytics-data",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/prepare-ai-ready-analytics-data/",
+            "title": "Prepare AI-ready analytics data in Microsoft Fabric",
+            "minutes": 233,
+            "modules": 3,
+            "source_ids": [
+              "dp-600-path-ai"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.secure-govern-analytics-data",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.secure-govern-analytics-data",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/secure-govern-analytics-data/",
+            "title": "Secure and govern analytics data in Microsoft Fabric",
+            "minutes": 188,
+            "modules": 3,
+            "source_ids": [
+              "dp-600-path-security"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1398,
+        "module_entries": 21,
+        "recommendation": "Use the revised syllabus, including preparation for AI consumers. Retain September hours as history."
+      },
+      "DP-700": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/dp-700t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/dp-700t00",
+            "status": 200,
+            "title": "Course DP-700T00-A: Implement data engineering solutions using Microsoft Fabric - Training | Microsoft Learn",
+            "published_duration": "4 days",
+            "source_ids": [
+              "dp-700-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.ingest-data-with-microsoft-fabric",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.ingest-data-with-microsoft-fabric",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/ingest-data-with-microsoft-fabric/",
+            "title": "Ingest data with Microsoft Fabric",
+            "minutes": 266,
+            "modules": 4,
+            "source_ids": [
+              "dp-700-path-ingest"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.implement-lakehouse-microsoft-fabric",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.implement-lakehouse-microsoft-fabric",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/implement-lakehouse-microsoft-fabric/",
+            "title": "Implement a Lakehouse with Microsoft Fabric",
+            "minutes": 425,
+            "modules": 7,
+            "source_ids": [
+              "dp-700-path-lakehouse"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.explore-real-time-analytics-microsoft-fabric",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.explore-real-time-analytics-microsoft-fabric",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/explore-real-time-analytics-microsoft-fabric/",
+            "title": "Implement Real-Time Intelligence with Microsoft Fabric",
+            "minutes": 331,
+            "modules": 5,
+            "source_ids": [
+              "dp-700-path-rti"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-wwl.work-with-data-warehouses-using-microsoft-fabric",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-wwl.work-with-data-warehouses-using-microsoft-fabric",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/work-with-data-warehouses-using-microsoft-fabric/",
+            "title": "Implement a data warehouse with Microsoft Fabric",
+            "minutes": 398,
+            "modules": 7,
+            "source_ids": [
+              "dp-700-path-warehouse"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-microsoft-fabric-environment",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-microsoft-fabric-environment",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-microsoft-fabric-environment/",
+            "title": "Manage a Microsoft Fabric environment",
+            "minutes": 177,
+            "modules": 3,
+            "source_ids": [
+              "dp-700-path-manage"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1597,
+        "module_entries": 26,
+        "recommendation": "Separate September hours from current catalog estimates. Compare ingestion and real-time orchestration."
+      },
+      "PL-300": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/pl-300t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/pl-300t00",
+            "status": 200,
+            "title": "Course PL-300T00-A: Design and manage analytics solutions using Power BI - Training | Microsoft Learn",
+            "published_duration": "3 days",
+            "source_ids": [
+              "pl-300-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn-bizapps.get-started-data-analytics",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-bizapps.get-started-data-analytics",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/",
+            "title": "Get started with Microsoft data analytics",
+            "minutes": 88,
+            "modules": 4,
+            "source_ids": [
+              "pl-300-path-intro"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-bizapps.data-preparation-in-power-bi",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-bizapps.data-preparation-in-power-bi",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/",
+            "title": "Prepare data for analysis with Power BI",
+            "minutes": 273,
+            "modules": 3,
+            "source_ids": [
+              "pl-300-path-prepare"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.model-data-power-bi",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.model-data-power-bi",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/model-data-power-bi/",
+            "title": "Model data with Power BI",
+            "minutes": 350,
+            "modules": 6,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-bizapps.power-bi-effective",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-bizapps.power-bi-effective",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/power-bi-effective/",
+            "title": "Design effective reports in Power BI",
+            "minutes": 308,
+            "modules": 4,
+            "source_ids": [
+              "pl-300-path-reports"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-bizapps.manage-secure-power-bi",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-bizapps.manage-secure-power-bi",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/",
+            "title": "Manage and secure Power BI",
+            "minutes": 174,
+            "modules": 5,
+            "source_ids": [
+              "pl-300-path-manage"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1193,
+        "module_entries": 22,
+        "recommendation": "Keep the earlier estimate dated. Include model management and security after visualization."
+      },
+      "AB-731": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/ab-731t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/ab-731t00",
+            "status": 200,
+            "title": "Course AB-731T00-A: Drive AI transformation in your organization - Training | Microsoft Learn",
+            "published_duration": "1 day",
+            "source_ids": [
+              "ab-731-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.explore-business-value-generative-ai-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.explore-business-value-generative-ai-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/explore-business-value-generative-ai-solutions/",
+            "title": "Explore the business value of generative AI solutions",
+            "minutes": 62,
+            "modules": 2,
+            "source_ids": [
+              "ab-731-path-business-value"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.drive-value-generative-ai-solutions",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.drive-value-generative-ai-solutions",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/drive-value-generative-ai-solutions/",
+            "title": "Drive business value with AI solutions",
+            "minutes": 68,
+            "modules": 2,
+            "source_ids": [
+              "ab-731-path-drive-value"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.transform-your-business-with-microsoft-ai",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.transform-your-business-with-microsoft-ai",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/transform-your-business-with-microsoft-ai/",
+            "title": "Transform your business with AI",
+            "minutes": 154,
+            "modules": 4,
+            "source_ids": [
+              "ab-731-path-transform"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 284,
+        "module_entries": 8,
+        "recommendation": "One day and 13 course languages confirmed. Use one investment decision to compare value and risk."
+      },
+      "AZ-120": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/az-120t00/",
+            "final": "https://learn.microsoft.com/en-us/training/courses/az-120t00",
+            "status": 200,
+            "title": "Course AZ-120T00-A: Planning and Deploying SAP on Azure - Training | Microsoft Learn",
+            "published_duration": "3 days",
+            "source_ids": [
+              "az-120-microsoft-learn-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.explore-azure-for-sap-workloads",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.explore-azure-for-sap-workloads",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/explore-azure-for-sap-workloads/",
+            "title": "Explore Azure for SAP workloads",
+            "minutes": 102,
+            "modules": 5,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.explore-foundations-of-iaas",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.explore-foundations-of-iaas",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/explore-foundations-of-iaas/",
+            "title": "Explore the foundations of IaaS for SAP on Azure",
+            "minutes": 543,
+            "modules": 5,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.explore-foundations-of-identity-governance",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.explore-foundations-of-identity-governance",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/explore-foundations-of-identity-governance/",
+            "title": "Explore the foundations of identity and governance for SAP on Azure",
+            "minutes": 180,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.deploy-sap-azure",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.deploy-sap-azure",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/deploy-sap-azure/",
+            "title": "Deploy SAP on Azure",
+            "minutes": 411,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.ensure-business-continuity-implement-disaster-recovery",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.ensure-business-continuity-implement-disaster-recovery",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/ensure-business-continuity-implement-disaster-recovery/",
+            "title": "Ensure business continuity and implement disaster recovery for SAP solutions on Azure​",
+            "minutes": 237,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.migrate-sap-workloads-to-azure",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.migrate-sap-workloads-to-azure",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/migrate-sap-workloads-to-azure/",
+            "title": "Migrate SAP workloads to Azure",
+            "minutes": 186,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.monitor-troubleshoot-azure-for-sap-workloads",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.monitor-troubleshoot-azure-for-sap-workloads",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/monitor-troubleshoot-azure-for-sap-workloads/",
+            "title": "Monitor and troubleshoot Azure for SAP workloads",
+            "minutes": 91,
+            "modules": 3,
+            "source_ids": [],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1750,
+        "module_entries": 25,
+        "recommendation": "Current syllabus includes seven paths. Separate catalog runtime from the three-day class."
+      },
+      "AB-330": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/paths/configure-manage-procurement-vendors-dyn365-supply-chain-mgmt/",
+            "final": "https://learn.microsoft.com/en-us/training/paths/configure-manage-procurement-vendors-dyn365-supply-chain-mgmt/",
+            "status": 200,
+            "title": "Configure and manage procurement and vendors in Dynamics 365 Supply Chain Management - Training | Microsoft Learn",
+            "published_duration": null,
+            "source_ids": [
+              "mb-330-path-procurement"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/training/paths/master-planning-supply-chain-management/",
+            "final": "https://learn.microsoft.com/en-us/training/paths/master-planning-supply-chain-management/",
+            "status": 200,
+            "title": "Master planning in Dynamics 365 Supply Chain Management - Training | Microsoft Learn",
+            "published_duration": null,
+            "source_ids": [
+              "mb-330-path-planning"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn-dynamics.configure-manage-procurement-vendors-d365-finance-ops",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.configure-manage-procurement-vendors-d365-finance-ops",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-manage-procurement-vendors-dyn365-supply-chain-mgmt/",
+            "title": "Configure and manage procurement and vendors in Dynamics 365 Supply Chain Management",
+            "minutes": 821,
+            "modules": 7,
+            "source_ids": [
+              "mb-330-path-procurement"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.master-planning-supply-chain-management",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.master-planning-supply-chain-management",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/master-planning-supply-chain-management/",
+            "title": "Master planning in Dynamics 365 Supply Chain Management",
+            "minutes": 440,
+            "modules": 3,
+            "source_ids": [
+              "mb-330-path-planning"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1261,
+        "module_entries": 10,
+        "recommendation": "Both selected path durations match. Use procurement and planning as scoped practice only."
+      },
+      "MB-330": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/mb-330t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/mb-330t00",
+            "status": 200,
+            "title": "Course MB-330T00-A: Conceptualize Supply Chain Management in Microsoft Dynamics 365 - Training | Microsoft Learn",
+            "published_duration": "5 days",
+            "source_ids": [
+              "mb-330-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn-dynamics.configure-manage-products-inventory-d365-finance-ops",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.configure-manage-products-inventory-d365-finance-ops",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-manage-products-inventory-dyn365-supply-chain-mgmt/",
+            "title": "Configure and manage products and inventory in Dynamics 365 Supply Chain Management",
+            "minutes": 466,
+            "modules": 7,
+            "source_ids": [
+              "mb-330-path-products"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.configure-and-use-discrete-manufacturing-in-d365-finance-ops",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.configure-and-use-discrete-manufacturing-in-d365-finance-ops",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-use-discrete-manufacturing-dyn365-supply-chain-mgmt/",
+            "title": "Configure and use discrete manufacturing in Dynamics 365 Supply Chain Management",
+            "minutes": 586,
+            "modules": 7,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.configure-work-warehouse-management-d365-finance-ops",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.configure-work-warehouse-management-d365-finance-ops",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-work-warehouse-management-dyn365-supply-chain-mgmt/",
+            "title": "Configure and work with warehouse management in Dynamics 365 Supply Chain Management",
+            "minutes": 359,
+            "modules": 5,
+            "source_ids": [
+              "mb-330-path-warehouse"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.use-warehouse-in-manufacturing-dyn365-fo",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.use-warehouse-in-manufacturing-dyn365-fo",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/use-warehouse-manufacturing-dyn365-supply-chain-mgmt/",
+            "title": "Use warehouse management in manufacturing in Dynamics 365 Supply Chain Management",
+            "minutes": 503,
+            "modules": 6,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.manage-product-version-engineering-change-management",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.manage-product-version-engineering-change-management",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-product-version-engineering-change-management/",
+            "title": "Manage product version information in Dynamics 365 Supply Chain Management",
+            "minutes": 110,
+            "modules": 1,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.configure-manage-procurement-vendors-d365-finance-ops",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.configure-manage-procurement-vendors-d365-finance-ops",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-manage-procurement-vendors-dyn365-supply-chain-mgmt/",
+            "title": "Configure and manage procurement and vendors in Dynamics 365 Supply Chain Management",
+            "minutes": 821,
+            "modules": 7,
+            "source_ids": [
+              "mb-330-path-procurement"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.configure-asset-management-dyn365-supply-chain-mgmt",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.configure-asset-management-dyn365-supply-chain-mgmt",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-asset-management-dyn365-supply-chain-mgmt/",
+            "title": "Configure Asset Management for Dynamics 365 Supply Chain Management",
+            "minutes": 213,
+            "modules": 3,
+            "source_ids": [
+              "mb-330-path-asset-config"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.work-asset-management-dyn365-supply-chain-mgmt",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.work-asset-management-dyn365-supply-chain-mgmt",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/work-asset-management-dyn365-supply-chain-mgmt/",
+            "title": "Work with Asset Management for Dynamics 365 Supply Chain Management",
+            "minutes": 432,
+            "modules": 7,
+            "source_ids": [
+              "mb-330-path-asset-work"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.setup-work-landed-cost-dyn365-supply-chain-mgmt",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.setup-work-landed-cost-dyn365-supply-chain-mgmt",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/setup-work-landed-cost-dyn365-supply-chain-mgmt/",
+            "title": "Set up and work with landed cost in Dynamics 365 Supply Chain Management",
+            "minutes": 173,
+            "modules": 2,
+            "source_ids": [
+              "mb-330-path-landed"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.work-accounts-receivable-d365-finance-ops",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.work-accounts-receivable-d365-finance-ops",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/work-accounts-receivable-dyn365-finance/",
+            "title": "Work with accounts receivable in Dynamics 365 Finance",
+            "minutes": 409,
+            "modules": 4,
+            "source_ids": [],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.configure-work-transportation-mgmt-dyn365-supply-chain-mgmt",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.configure-work-transportation-mgmt-dyn365-supply-chain-mgmt",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-work-transportation-mgmt-dyn365-supply-chain-mgmt/",
+            "title": "Configure and work with transportation management in Dynamics 365 Supply Chain Management",
+            "minutes": 103,
+            "modules": 1,
+            "source_ids": [
+              "mb-330-path-transport"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn-dynamics.master-planning-supply-chain-management",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn-dynamics.master-planning-supply-chain-management",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/master-planning-supply-chain-management/",
+            "title": "Master planning in Dynamics 365 Supply Chain Management",
+            "minutes": 440,
+            "modules": 3,
+            "source_ids": [
+              "mb-330-path-planning"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 4615,
+        "module_entries": 53,
+        "recommendation": "Twelve course paths extend beyond the eight selected guide paths. Compare planned orders with procurement."
+      },
+      "AB-210": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/ab-210t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/ab-210t00",
+            "status": 200,
+            "title": "Course AB-210T00-A: Accelerate sales pipelines with AI in Dynamics 365 - Training | Microsoft Learn",
+            "published_duration": "3 days",
+            "source_ids": [
+              "ab-210-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.configure-sales-ai-selling",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.configure-sales-ai-selling",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-sales-ai-selling/",
+            "title": "Configure Dynamics 365 Sales for AI-powered selling",
+            "minutes": 177,
+            "modules": 3,
+            "source_ids": [
+              "ab-210-path-configure"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.generate-qualify-leads-ai-sales",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.generate-qualify-leads-ai-sales",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/generate-qualify-leads-ai-sales/",
+            "title": "Generate and qualify leads using AI in Dynamics 365 Sales",
+            "minutes": 139,
+            "modules": 3,
+            "source_ids": [
+              "ab-210-path-leads"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.win-deals-ai-sales",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.win-deals-ai-sales",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/win-deals-ai-sales/",
+            "title": "Win deals with AI-powered sales execution in Dynamics 365 Sales",
+            "minutes": 203,
+            "modules": 4,
+            "source_ids": [
+              "ab-210-path-deals"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.extend-d365-sales-ai-platforms",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.extend-d365-sales-ai-platforms",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/extend-d365-sales-ai-platforms/",
+            "title": "Extend Dynamics 365 Sales with AI and Power Platform tools",
+            "minutes": 192,
+            "modules": 3,
+            "source_ids": [
+              "ab-210-path-extend"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 711,
+        "module_entries": 13,
+        "recommendation": "Four paths still have 3, 3, 4 and 3 modules. Trace one lead through approval."
+      },
+      "AB-650": {
+        "opened_pages": [
+          {
+            "url": "https://learn.microsoft.com/en-us/training/courses/ab-650t00",
+            "final": "https://learn.microsoft.com/en-us/training/courses/ab-650t00",
+            "status": 200,
+            "title": "Course AB-650T00-A: Administer Microsoft 365 and AI services - Training | Microsoft Learn",
+            "published_duration": "3 days",
+            "source_ids": [
+              "ab-650-official-course"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "paths": [
+          {
+            "uid": "learn.wwl.configure-manage-m365-tenants-workloads",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.configure-manage-m365-tenants-workloads",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/configure-manage-microsoft-365-tenants-workloads/",
+            "title": "Configure and manage Microsoft 365 tenants and workloads",
+            "minutes": 407,
+            "modules": 5,
+            "source_ids": [
+              "ab-650-path-configure"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.govern-secure-microsoft-365-tenants-workloads",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.govern-secure-microsoft-365-tenants-workloads",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/govern-secure-microsoft-365-tenants-workloads/",
+            "title": "Govern and secure Microsoft 365 tenants and workloads",
+            "minutes": 434,
+            "modules": 5,
+            "source_ids": [
+              "ab-650-path-govern"
+            ],
+            "candidate_ids": []
+          },
+          {
+            "uid": "learn.wwl.manage-secure-microsoft-365-ai-services",
+            "opened": "https://learn.microsoft.com/api/catalog/?type=learningPaths&locale=en-us&uid=learn.wwl.manage-secure-microsoft-365-ai-services",
+            "catalog_path": "https://learn.microsoft.com/en-us/training/paths/manage-secure-microsoft-365-ai-services/",
+            "title": "Manage and secure Microsoft 365 AI services",
+            "minutes": 526,
+            "modules": 7,
+            "source_ids": [
+              "ab-650-path-ai-services"
+            ],
+            "candidate_ids": []
+          }
+        ],
+        "minutes": 1367,
+        "module_entries": 17,
+        "recommendation": "The three paths still have 17 modules. Distinguish the September time from the current catalog."
+      }
+    }
+  },
+  "registered": [
+    {
+      "id": "terraform-004-academy-roadmap",
+      "title": "Terraform Associate 004: A practical study roadmap",
+      "url": "https://www.terraformacademy.app/max/guides/terraform-associate-004-study-roadmap.html",
+      "publisher": "Terraform Academy editorial team (CoGen, LLC)",
+      "authority_class": 5,
+      "source_type": "third-party-training",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "TERRAFORM-ASSOCIATE-004"
+      ],
+      "notes": "Publisher submission #32, disclosed AI assistance. Public article reviewed November 30, 2026 by publisher. Allow 5–10 minutes. Configuration, state, module interfaces and collaboration with HashiCorp references. Original conceptual prompts, no dump or pass-guarantee signals on the page. Incomplete objective coverage. Linked commercial practice excluded. Link and attribution only, no redistribution."
+    },
+    {
+      "id": "az120-sdaf-releases",
+      "title": "SAP Deployment Automation Framework releases",
+      "url": "https://github.com/Azure/sap-automation/releases",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "release-notes",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AZ-120"
+      ],
+      "notes": "Read the 3.24.1.0 application role change for authenticated deployments. Release text only, no code execution."
+    },
+    {
+      "id": "ab620-memory-rollout",
+      "title": "Memory in Copilot Studio",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview",
+      "publisher": "Microsoft Learn",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-620"
+      ],
+      "notes": "Memory general availability rollout and regional preview caveat. No tenant testing."
+    }
+  ],
+  "health_retry": {
+    "summary": {
+      "total": 68,
+      "ok": 37,
+      "blocked": 0,
+      "broken": 31,
+      "changed": 0,
+      "stale": 14,
+      "baseline_missing": false,
+      "needs_review": true
+    },
+    "held_for_dated_reviews": [
+      "panw-xsoar-engineer-source-4",
+      "panw-xsoar-engineer-source-5",
+      "splk-5003-source-6",
+      "c1000-156-blueprint",
+      "ibm-qradar-75-docs",
+      "splunk-certification-candidate-handbook"
+    ],
+    "results": [
+      {
+        "id": "ab100-blog-credit-consumption",
+        "url": "https://microsoft.github.io/mcscatblog/posts/copilot-credit-consumption-api/",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://microsoft.github.io/mcscatblog/posts/copilot-credit-consumption-api/",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "aws-clf-c02-well-architected",
+        "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
+        "checked_at": "2026-12-20T20:38:32+00:00"
+      },
+      {
+        "id": "aws-mla-c01-blueprint",
+        "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html",
+        "checked_at": "2026-12-20T20:38:32+00:00"
+      },
+      {
+        "id": "aws-mla-c01-domain1",
+        "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain1.html",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain1.html",
+        "checked_at": "2026-12-20T20:38:32+00:00"
+      },
+      {
+        "id": "aws-mla-c01-domain2",
+        "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain2.html",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain2.html",
+        "checked_at": "2026-12-20T20:38:33+00:00"
+      },
+      {
+        "id": "aws-mla-c01-domain3",
+        "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain3.html",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain3.html",
+        "checked_at": "2026-12-20T20:38:33+00:00"
+      },
+      {
+        "id": "aws-mla-c01-domain4",
+        "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain4.html",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain4.html",
+        "checked_at": "2026-12-20T20:38:33+00:00"
+      },
+      {
+        "id": "aws-proton-retirement",
+        "url": "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "aws-soa-c03-whizlabs",
+        "url": "https://www.whizlabs.com/aws-certified-cloudops-engineer-associate/",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://www.whizlabs.com/aws-certified-cloudops-engineer-associate/",
+        "checked_at": "2026-12-20T20:38:32+00:00"
+      },
+      {
+        "id": "az-120-pluralsight-big-picture",
+        "url": "https://www.pluralsight.com/courses/sap-azure-big-picture",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://www.pluralsight.com/courses/sap-azure-big-picture",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "az-120-pluralsight-building-deploying",
+        "url": "https://www.pluralsight.com/courses/building-deploying-azure-sap-workloads",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://www.pluralsight.com/courses/building-deploying-azure-sap-workloads",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "az-120-pluralsight-hadr",
+        "url": "https://www.pluralsight.com/courses/azure-sap-workloads-designing-implementing-ha-disaster-recovery-cert",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://www.pluralsight.com/courses/azure-sap-workloads-designing-implementing-ha-disaster-recovery-cert",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "az-120-pluralsight-infrastructure",
+        "url": "https://www.pluralsight.com/courses/azure-infrastructure-designing-implementing-sap-workloads-cert",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://www.pluralsight.com/courses/azure-infrastructure-designing-implementing-sap-workloads-cert",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "az-ssh-direct-centos-stream9-hv-sock-package",
+        "url": "https://rpmfind.net/linux/RPM/centos-stream/9/baseos/x86_64/kernel-modules-core-5.14.0-704.el9.x86_64.html",
+        "status": "error",
+        "http_status": null,
+        "final_url": "https://rpmfind.net/linux/RPM/centos-stream/9/baseos/x86_64/kernel-modules-core-5.14.0-704.el9.x86_64.html",
+        "checked_at": "2026-12-20T20:38:34+00:00"
+      },
+      {
+        "id": "c1000-156-blueprint",
+        "url": "https://www.ibm.com/training/credentials/getExam/C1000-156",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://www.ibm.com/training/credentials/getExam/C1000-156",
+        "checked_at": "2026-12-20T20:38:34+00:00"
+      },
+      {
+        "id": "cisa-qae-database",
+        "url": "https://www.isaca.org/store/items/xmxca1712m",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://www.isaca.org/store/items/xmxca1712m",
+        "checked_at": "2026-12-20T20:38:33+00:00"
+      },
+      {
+        "id": "cism-isaca-ireland-2026-course",
+        "url": "https://engage.isaca.org/irelandchapter/events/eventdescription?CalendarEventKey=9121ec16-73fa-4de4-aec1-01a0004cc005&CommunityKey=a0c0cfbd-86ca-45d1-ae33-fceba786de60&Home=%2Firelandchapter/events/eventdescription",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://engage.isaca.org/irelandchapter/events/eventdescription?CalendarEventKey=9121ec16-73fa-4de4-aec1-01a0004cc005&CommunityKey=a0c0cfbd-86ca-45d1-ae33-fceba786de60&Home=%2Firelandchapter/events/eventdescription",
+        "checked_at": "2026-12-20T20:38:34+00:00"
+      },
+      {
+        "id": "cks134-curriculum-pdf",
+        "url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKS_Curriculum%20v1.34.pdf",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKS_Curriculum%20v1.34.pdf",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "clang-address-sanitizer",
+        "url": "https://clang.llvm.org/docs/AddressSanitizer.html",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://clang.llvm.org/docs/AddressSanitizer.html",
+        "checked_at": "2026-12-20T20:38:30+00:00"
+      },
+      {
+        "id": "clang-undefined-sanitizer",
+        "url": "https://clang.llvm.org/docs/UndefinedBehaviorSanitizer.html",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://clang.llvm.org/docs/UndefinedBehaviorSanitizer.html",
+        "checked_at": "2026-12-20T20:38:30+00:00"
+      },
+      {
+        "id": "cncf-cks-curriculum",
+        "url": "https://github.com/cncf/curriculum/blob/master/CKS_Curriculum%20v1.34.pdf",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://github.com/cncf/curriculum/blob/main/CKS_Curriculum%20v1.34.pdf",
+        "checked_at": "2026-12-20T20:38:33+00:00"
+      },
+      {
+        "id": "compiler-explorer-execution",
+        "url": "https://github.com/compiler-explorer/compiler-explorer/blob/main/docs/WhatIsCompilerExplorer.md",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://github.com/compiler-explorer/compiler-explorer/blob/main/docs/WhatIsCompilerExplorer.md",
+        "checked_at": "2026-12-20T20:38:30+00:00"
+      },
+      {
+        "id": "databricks-mlp-whizlabs",
+        "url": "https://www.whizlabs.com/databricks-certified-machine-learning-professional/",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://www.whizlabs.com/databricks-certified-machine-learning-professional/",
+        "checked_at": "2026-12-20T20:38:32+00:00"
+      },
+      {
+        "id": "flake8-quickstart",
+        "url": "https://flake8.pycqa.org/en/latest/user/quickstart.html",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://flake8.pycqa.org/en/latest/user/quickstart.html",
+        "checked_at": "2026-12-20T20:38:28+00:00"
+      },
+      {
+        "id": "g04-pluralsight-pl900-introduction",
+        "url": "https://www.pluralsight.com/courses/intro-microsoft-power-platform-fundamentals-900",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://www.pluralsight.com/courses/intro-microsoft-power-platform-fundamentals-900",
+        "checked_at": "2026-12-20T20:38:34+00:00"
+      },
+      {
+        "id": "gmp-rational-functions",
+        "url": "https://gmplib.org/manual/Rational-Number-Functions",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://gmplib.org/manual/Rational-Number-Functions",
+        "checked_at": "2026-12-20T20:38:29+00:00"
+      },
+      {
+        "id": "ibm-qradar-75-docs",
+        "url": "https://www.ibm.com/docs/en/qsip/7.5",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://www.ibm.com/docs/en/qsip/7.5.0",
+        "checked_at": "2026-12-20T20:38:34+00:00"
+      },
+      {
+        "id": "js-institute-css-essentials",
+        "url": "https://jsinstitute.org/css-essentials",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://jsinstitute.org/css-essentials",
+        "checked_at": "2026-12-20T20:38:33+00:00"
+      },
+      {
+        "id": "js-institute-html-essentials",
+        "url": "https://jsinstitute.org/html-essentials",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://jsinstitute.org/html-essentials",
+        "checked_at": "2026-12-20T20:38:33+00:00"
+      },
+      {
+        "id": "js-institute-roadmap",
+        "url": "https://jsinstitute.org/certification-tracks",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://jsinstitute.org/certification-tracks",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "lf-lfcs-curriculum-path",
+        "url": "https://training.linuxfoundation.org/wp-content/uploads/2024/10/LFCS.pdf",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://training.linuxfoundation.org/wp-content/uploads/2024/10/LFCS.pdf",
+        "checked_at": "2026-12-20T20:38:33+00:00"
+      },
+      {
+        "id": "linux-fcntl-manual",
+        "url": "https://man7.org/linux/man-pages/man2/fcntl.2.html",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://man7.org/linux/man-pages/man2/fcntl.2.html",
+        "checked_at": "2026-12-20T20:38:30+00:00"
+      },
+      {
+        "id": "mpfr-manual",
+        "url": "https://www.mpfr.org/mpfr-current/mpfr.html",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://www.mpfr.org/mpfr-current/mpfr.html",
+        "checked_at": "2026-12-20T20:38:29+00:00"
+      },
+      {
+        "id": "openai-academy-agents-and-workflows",
+        "url": "https://academy.openai.com/public/courses/agents-and-workflows-bieml",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://academy.openai.com/public/courses/agents-and-workflows-bieml",
+        "checked_at": "2026-12-20T20:38:32+00:00"
+      },
+      {
+        "id": "openai-academy-ai-foundations",
+        "url": "https://academy.openai.com/public/courses/ai-foundations-juzjs",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://academy.openai.com/public/courses/ai-foundations-juzjs",
+        "checked_at": "2026-12-20T20:38:32+00:00"
+      },
+      {
+        "id": "openai-academy-applied-ai-foundations",
+        "url": "https://academy.openai.com/public/courses/applied-ai-foundations-hgk7r",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://academy.openai.com/public/courses/applied-ai-foundations-hgk7r",
+        "checked_at": "2026-12-20T20:38:32+00:00"
+      },
+      {
+        "id": "openai-academy-courses",
+        "url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+        "checked_at": "2026-12-20T20:38:32+00:00"
+      },
+      {
+        "id": "openai-certified-app",
+        "url": "https://help.openai.com/en/articles/20001151-openai-certified-app",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://help.openai.com/en/articles/20001151-openai-certified-app",
+        "checked_at": "2026-12-20T20:38:32+00:00"
+      },
+      {
+        "id": "panw-scm-get-started",
+        "url": "https://docs.paloaltonetworks.com/strata-cloud-manager/navigation/get-started",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://docs.paloaltonetworks.com/strata-cloud-manager/navigation/get-started",
+        "checked_at": "2026-12-20T20:38:35+00:00"
+      },
+      {
+        "id": "panw-xsoar-engineer-source-4",
+        "url": "https://learn.microsoft.com/powershell/",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://learn.microsoft.com/en-us/powershell/",
+        "checked_at": "2026-12-20T20:38:34+00:00"
+      },
+      {
+        "id": "panw-xsoar-engineer-source-5",
+        "url": "https://owasp.org/API-Security/",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://api-security.owasp.org/",
+        "checked_at": "2026-12-20T20:38:34+00:00"
+      },
+      {
+        "id": "pcad-practice-kit",
+        "url": "https://ums.edube.org/products/1-pi-pcad-3102-pt",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://ums.edube.org/products/1-pi-pcad-3102-pt",
+        "checked_at": "2026-12-20T20:38:28+00:00"
+      },
+      {
+        "id": "pcad-syllabus-pdf",
+        "url": "https://openedg.org/assets/6875061029303658356228.pdf",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://openedg.org/assets/6875061029303658356228.pdf",
+        "checked_at": "2026-12-20T20:38:28+00:00"
+      },
+      {
+        "id": "pced-practice-kit",
+        "url": "https://ums.edube.org/products/pced-practice-test",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://ums.edube.org/products/pced-practice-test",
+        "checked_at": "2026-12-20T20:38:29+00:00"
+      },
+      {
+        "id": "pcei-practice-store",
+        "url": "https://ums.edube.org/products/pcei-exam-prep",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://ums.edube.org/products/pcei-exam-prep",
+        "checked_at": "2026-12-20T20:38:35+00:00"
+      },
+      {
+        "id": "pcpp1-syllabus-pdf",
+        "url": "https://pythoninstitute.org/assets/628def5091da2303121759.pdf",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://pythoninstitute.org/assets/628def5091da2303121759.pdf",
+        "checked_at": "2026-12-20T20:38:29+00:00"
+      },
+      {
+        "id": "pl-400-official-labs",
+        "url": "https://github.com/MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://github.com/MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer",
+        "checked_at": "2026-12-20T20:38:32+00:00"
+      },
+      {
+        "id": "pluralsight-python-catalog",
+        "url": "https://www.pluralsight.com/browse/software-development/python",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://www.pluralsight.com/browse/software-development/python",
+        "checked_at": "2026-12-20T20:38:33+00:00"
+      },
+      {
+        "id": "pluralsight-splunk-9-security-introduction",
+        "url": "https://www.pluralsight.com/courses/splunk-9-splunk-security-introduction",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://www.pluralsight.com/courses/splunk-9-splunk-security-introduction",
+        "checked_at": "2026-12-20T20:38:33+00:00"
+      },
+      {
+        "id": "posix-2024-close",
+        "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/close.html",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/close.html",
+        "checked_at": "2026-12-20T20:38:29+00:00"
+      },
+      {
+        "id": "posix-2024-fcntl",
+        "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/fcntl.html",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/fcntl.html",
+        "checked_at": "2026-12-20T20:38:29+00:00"
+      },
+      {
+        "id": "posix-2024-ioctl",
+        "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/ioctl.html",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/ioctl.html",
+        "checked_at": "2026-12-20T20:38:29+00:00"
+      },
+      {
+        "id": "posix-2024-open",
+        "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/open.html",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/open.html",
+        "checked_at": "2026-12-20T20:38:29+00:00"
+      },
+      {
+        "id": "posix-2024-recv",
+        "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/recv.html",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/recv.html",
+        "checked_at": "2026-12-20T20:38:29+00:00"
+      },
+      {
+        "id": "posix-2024-send",
+        "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/send.html",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/send.html",
+        "checked_at": "2026-12-20T20:38:29+00:00"
+      },
+      {
+        "id": "posix-2024-write",
+        "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/write.html",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/write.html",
+        "checked_at": "2026-12-20T20:38:29+00:00"
+      },
+      {
+        "id": "python-professional-course",
+        "url": "https://pythoninstitute.org/python-professional-1",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://pythoninstitute.org/python-professional-1",
+        "checked_at": "2026-12-20T20:38:29+00:00"
+      },
+      {
+        "id": "sass-guide",
+        "url": "https://sass-lang.com/guide/",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://sass-lang.com/guide/",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "sass-playground",
+        "url": "https://sass-lang.com/playground/",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://sass-lang.com/playground/",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "sass-string-options",
+        "url": "https://sass-lang.com/documentation/js-api/interfaces/stringoptions/",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://sass-lang.com/documentation/js-api/interfaces/stringoptions/",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "sc-500-pluralsight-az500-legacy",
+        "url": "https://www.pluralsight.com/paths/az-500-microsoft-azure-security-technologies",
+        "status": "missing",
+        "http_status": 404,
+        "final_url": "https://www.pluralsight.com/paths/az-500-microsoft-azure-security-technologies",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "sklearn-linear-models",
+        "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/linear_model.html",
+        "checked_at": "2026-12-20T20:38:28+00:00"
+      },
+      {
+        "id": "splk-5003-source-6",
+        "url": "https://www.ntia.gov/page/software-bill-materials",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://www.ntia.gov/page/software-bill-materials",
+        "checked_at": "2026-12-20T20:38:34+00:00"
+      },
+      {
+        "id": "splunk-certification-candidate-handbook",
+        "url": "https://www.splunk.com/en_us/pdfs/training/splunk-certification-candidate-handbook.pdf",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://www.splunk.com/en_us/pdfs/training/splunk-certification-candidate-handbook.pdf",
+        "checked_at": "2026-12-20T20:38:33+00:00"
+      },
+      {
+        "id": "vanbuuren-missing-mechanisms",
+        "url": "https://stefvanbuuren.name/fimd/sec-MCAR.html",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://stefvanbuuren.name/fimd/sec-MCAR.html",
+        "checked_at": "2026-12-20T20:38:28+00:00"
+      },
+      {
+        "id": "wda-syllabus-pdf",
+        "url": "https://jsinstitute.org/assets/68c831807d4bc587920974.pdf",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://jsinstitute.org/assets/68c831807d4bc587920974.pdf",
+        "checked_at": "2026-12-20T20:38:30+00:00"
+      },
+      {
+        "id": "wde-syllabus-pdf",
+        "url": "https://jsinstitute.org/assets/68cc0c18ea3df650416107.pdf",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://jsinstitute.org/assets/68cc0c18ea3df650416107.pdf",
+        "checked_at": "2026-12-20T20:38:31+00:00"
+      },
+      {
+        "id": "wg14-dr480",
+        "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2243.htm",
+        "status": "ok",
+        "http_status": 200,
+        "final_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2243.htm",
+        "checked_at": "2026-12-20T20:38:30+00:00"
+      }
+    ]
+  }
+}

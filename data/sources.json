@@ -26366,7 +26366,8 @@
       "access_model": "public",
       "last_checked": "2026-09-28",
       "supported_exams": [
-        "SC-300"
+        "SC-300",
+        "SC-401"
       ],
       "notes": "September 28 SC-300 deep review: Tool prerequisites, workload/cloud scope, readiness, payload, status/test mode, originals retained and targeted FAQ sections read. Full manual policy-action appendix not reviewed or executed. See docs/research/2026-09-28-sc-300-deep-review.md No live infrastructure execution."
     },
@@ -52062,7 +52063,8 @@
       "last_checked": "2026-09-28",
       "supported_exams": [
         "AB-410",
-        "AZ-400"
+        "AZ-400",
+        "AB-100"
       ],
       "notes": "AB-410 is not scheduled for retirement; records the adjacent PL-200 credential retirement on August 31, 2026. September 28 AB-410 deep review: Retirement list fetched; existing PL-200 retirement statement retained. Not an exhaustive review of the entire credential list. See docs/research/2026-09-28-ab-410-deep-review.md No live infrastructure execution."
     },
@@ -83289,6 +83291,63 @@
         "AZ-401"
       ],
       "notes": "AZ-401 plus GH-300 or AZ-104. AZ-400 credential retires February 1 2027."
+    },
+    {
+      "id": "sc100-key-vault-preview-retirements",
+      "title": "Azure Key Vault control plane preview API retirement",
+      "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/control-plane-api-retirement",
+      "publisher": "Microsoft Learn",
+      "source_type": "product-documentation",
+      "authority_class": 2,
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "SC-100",
+        "AZ-305"
+      ],
+      "notes": "Exact preview API retirement schedule. Stable version retirement postponed. Applies to management calls only."
+    },
+    {
+      "id": "terraform-004-academy-roadmap",
+      "title": "Terraform Associate 004: A practical study roadmap",
+      "url": "https://www.terraformacademy.app/max/guides/terraform-associate-004-study-roadmap.html",
+      "publisher": "Terraform Academy editorial team (CoGen, LLC)",
+      "authority_class": 5,
+      "source_type": "third-party-training",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "TERRAFORM-ASSOCIATE-004"
+      ],
+      "notes": "Publisher submission #32, disclosed AI assistance. Public article reviewed November 30, 2026 by publisher. Allow 5–10 minutes. Configuration, state, module interfaces and collaboration with HashiCorp references. Original conceptual prompts, no dump or pass-guarantee signals on the page. Incomplete objective coverage. Linked commercial practice excluded. Link and attribution only, no redistribution."
+    },
+    {
+      "id": "az120-sdaf-releases",
+      "title": "SAP Deployment Automation Framework releases",
+      "url": "https://github.com/Azure/sap-automation/releases",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "release-notes",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AZ-120"
+      ],
+      "notes": "Read the 3.24.1.0 application role change for authenticated deployments. Release text only, no code execution."
+    },
+    {
+      "id": "ab620-memory-rollout",
+      "title": "Memory in Copilot Studio",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview",
+      "publisher": "Microsoft Learn",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-620"
+      ],
+      "notes": "Memory general availability rollout and regional preview caveat. No tenant testing."
     }
 ]
 }

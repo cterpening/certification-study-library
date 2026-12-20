@@ -209,9 +209,11 @@ Current Foundry [incoming A2A support](https://learn.microsoft.com/en-us/azure/f
 
 Even agent-card discovery requires Entra authentication. Use the caller's principal object ID and a role such as **Foundry Agent Consumer** at the required agent/project scope; API keys and anonymous access are unsupported. Project scope covers more agents than a single-agent assignment. Tasks and contexts persist for **60 days after the latest write**, which resets that period; this is separate from a compute idle timeout.
 
-**Confirmed — VERIFY CURRENT (October 28, 2026).** [Incoming Foundry A2A configuration](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/enable-agent-to-agent-endpoint) requires an agent using the **Responses protocol**; current instructions use REST or SDK because portal configuration is unavailable. The Python configuration example requests `azure-ai-projects>=2.5.0`. Keep this procedure-specific dependency separate from the hosted-agent migration's 2.3.0 minimum and from A2A protocol 1.0.
+**Confirmed — VERIFY CURRENT (December 20, 2026).** [Incoming Foundry A2A translation](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/enable-agent-to-agent-endpoint) requires an agent using the **Responses protocol**; current instructions use REST or SDK because portal configuration is unavailable. The Python configuration example requests `azure-ai-projects>=2.5.0`. Keep this procedure-specific dependency separate from the hosted-agent migration's 2.3.0 minimum and from A2A protocol 1.0.
 
-**Proposed practice extension — not executed:** Add a capability test row for an agent lacking Responses protocol, alongside unversioned and conflicting-version calls. Capture agent type, configured protocols, SDK version, exact endpoint and expected rejection. Do not interpret a package upgrade alone as enabling the endpoint.
+**Hosted exception.** Native A2A passthrough for hosted agents is in preview. It sends v1.0 JSON-RPC directly to the container without Responses translation. An unversioned call defaults to v0.3 and fails on this route. Select v1.0 explicitly and keep this preview test in a sandbox.
+
+**Proposed practice extension — not executed:** Add a capability test row for a translation target lacking Responses support and a separate native hosted target, alongside unversioned and conflicting-version calls. Capture agent type, configured protocols, SDK version, exact endpoint and expected rejection. Do not interpret a package upgrade alone as enabling the endpoint.
 
 **Answer checkpoint:** Does a hosted-agent migration package floor establish the Python floor for every A2A setup example? No; validate each operation and SDK separately.
 
@@ -813,7 +815,7 @@ These are original concept checks, not recalled exam questions.
 35. Authenticated approver, exact action/parameters, evidence, risk/policy, proposal version, time/expiry, decision, and resulting execution ID/outcome.
 36. The prior version may already have written memory/state, changed an index/schema, or invoked an external side effect; compensation or data migration may be required.
 
-37. Foundry defaults requests without a version selector to v0.3. Select v1.0 explicitly or verify card-driven client negotiation; matching header/query values are required when both are present.
+37. Foundry defaults requests without a version selector to v0.3. Select v1.0 explicitly or verify card-driven client negotiation; matching header/query values are required when both are present. A native hosted target rejects the v0.3 default and requires v1.0 passthrough.
 38. The dedicated Entra agent identity created at deployment, with the required resource roles. The project managed identity still has separate infrastructure responsibilities; legacy publication-switch instructions have narrower scope.
 39. Compute can stop while session files persist. Storage retention/deletion, conversation retention and memory lifecycle need separate policies and evidence.
 40. The node restarts from its beginning, so preceding work can repeat. Later failures can also replay effects; use appropriately durable, atomic external idempotency or reconciliation, not checkpoint assumptions.
@@ -943,7 +945,7 @@ Microsoft’s [exam page](https://learn.microsoft.com/en-us/credentials/certific
 
 ## Places to learn
 
-**Suggested practice.** Use one proposed agent change to identify its release evidence, identity boundary and post-release governance owner across the path’s four modules. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Deploy and govern enterprise agentic AI solutions on Azure](https://learn.microsoft.com/en-us/training/paths/aaai-3-deploy-govern-agentic-ai-solutions-azure/)
+**Suggested practice.** Use one proposed agent change to identify its release evidence, identity boundary and post-release governance owner across the path’s four modules. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate). The December 20 Learn catalog estimates 3h 14m for the full path. [Deploy and govern enterprise agentic AI solutions on Azure](https://learn.microsoft.com/en-us/training/paths/aaai-3-deploy-govern-agentic-ai-solutions-azure/)
 
 ### October 28 learning route and evidence task
 
@@ -966,7 +968,7 @@ This is a curated starting point, not a complete list. Do **not** try to consume
 
 | Resource | Access | Estimated time |
 |---|---|---:|
-| Four official Microsoft Learn paths | Public | 17 modules; allow 14–20 hours as a planning estimate |
+| Four official Microsoft Learn paths | Public | 17 modules, 13h 46m in the December 20 Learn catalog. Allow 14–20 hours as a planning estimate |
 | AI-500T00-A instructor-led course | Provider/schedule dependent | 4 published days; current outline listed; class availability unverified |
 | O'Reilly *Agentic AI with Microsoft Foundry* | Paid subscription | Earlier 8h 43m estimate; current listing access-blocked |
 | O'Reilly *Hands-On Microsoft Foundry* | Paid subscription/event | About 4 instructional hours plus breaks per listed occurrence |
@@ -978,13 +980,13 @@ This is a curated starting point, not a complete list. Do **not** try to consume
 
 ### Official foundation and labs
 
-- [Architect production-grade multi-agent AI solutions](https://learn.microsoft.com/en-us/training/paths/aaai-1-architect-production-grade-multi-agent-ai-solutions/) — four modules; the previously recorded 3h 21m total was not exposed in this fetch.
-- [Build production-grade multi-agent capabilities in Microsoft Foundry](https://learn.microsoft.com/en-us/training/paths/aaai-2-build-production-grade-multi-agent-capabilities-microsoft-foundry/) — four modules; the previously recorded 3h 48m total was not exposed in this fetch.
-- [Deploy and govern agentic AI solutions on Azure](https://learn.microsoft.com/en-us/training/paths/aaai-3-deploy-govern-agentic-ai-solutions-azure/) — four modules; the previously recorded 3h 14m total was not exposed in this fetch.
-- [Monitor, evaluate, and operate multi-agent AI solutions](https://learn.microsoft.com/en-us/training/paths/aaai-4-monitor-evaluate-operate-multi-agent-ai-solutions-azure/) — five modules; Microsoft does not currently publish usable combined duration values, so allow about 4–6 hours plus lab time as a library planning estimate.
+- [Architect production-grade multi-agent AI solutions](https://learn.microsoft.com/en-us/training/paths/aaai-1-architect-production-grade-multi-agent-ai-solutions/) — 4 modules, 3h 21m in the Learn catalog.
+- [Build production-grade multi-agent capabilities in Microsoft Foundry](https://learn.microsoft.com/en-us/training/paths/aaai-2-build-production-grade-multi-agent-capabilities-microsoft-foundry/) — 4 modules, 3h 48m in the Learn catalog.
+- [Deploy and govern agentic AI solutions on Azure](https://learn.microsoft.com/en-us/training/paths/aaai-3-deploy-govern-agentic-ai-solutions-azure/) — 4 modules, 3h 14m in the Learn catalog.
+- [Monitor, evaluate, and operate multi-agent AI solutions](https://learn.microsoft.com/en-us/training/paths/aaai-4-monitor-evaluate-operate-multi-agent-ai-solutions-azure/) — 5 modules, 3h 23m in the Learn catalog.
 - [AI-500T00-A Designing and implementing multi-agent AI solutions](https://learn.microsoft.com/en-us/training/courses/ai-500t00) — four published instructor-led days, linked from the current exam page. The earlier September availability notice is historical; class delivery was not verified.
 
-The current paths expose **4 + 4 + 4 + 5 = 17 modules**. The former first-three total of 10h 23m is historical, not a current verified runtime. Allow roughly 14–20 hours for path study and 16–30 hours for the ten labs as editorial planning estimates; adapt to your prerequisites and cloud access.
+The current paths expose **4 + 4 + 4 + 5 = 17 modules**. The December 20 catalog estimates total 13h 46m before practice. Allow 14–20 hours for study and 16–30 for the ten labs as editorial estimates.
 
 ### Broader current-platform instruction
 

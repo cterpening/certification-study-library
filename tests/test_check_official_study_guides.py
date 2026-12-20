@@ -76,6 +76,13 @@ class ObjectiveExtractionTests(unittest.TestCase):
         self.assertIn("The multiple-choice and performance-based sections each count 50%.", details)
         self.assertIn("The lab has three challenges in a live virtual machine.", details)
         self.assertNotIn("Training recommendation", details)
+        revised = body.replace("Number of questions: 30", "Multiple-choice section: 30 questions")
+        revised = revised.replace("Hands-on lab: Yes", "Hands-on lab section: 3 problems")
+        revised = revised.replace("Scoring: Pass/Fail", "Scoring: Pass/Fail each section")
+        details = monitor.extract_nvidia_status(revised)["skills_versions"]
+        self.assertIn("Multiple-choice section: 30 questions", details)
+        self.assertIn("Hands-on lab section: 3 problems", details)
+        self.assertIn("Scoring: Pass/Fail each section", details)
         for broken in (
             body.replace('data-verticalnav-customtitle="Workload Management: 23%"', 'data-verticalnav-customtitle="Workload Management: 24%"'),
             body.replace("Administration Potential Exam Topics:", "Unknown Potential Exam Topics:"),
@@ -434,6 +441,43 @@ class ObjectiveExtractionTests(unittest.TestCase):
 
             self.assertEqual(["EXAMPLE-C01"], changed_error["errors"])
             self.assertEqual([], changed_error["manual_review"])
+
+    def test_valid_change_survives_short_learn_and_incomplete_python_pages(self) -> None:
+        from tempfile import TemporaryDirectory
+        from objective_workflow_report import changes_body
+
+        codes = {"AZ-104", "PCAP-31-03", "AZ-400"}
+        config = ROOT / "config/exams.json"
+        vendors = ROOT / "data/vendors.json"
+        exams = monitor.load_config(config, vendors)
+        pages = {
+            "AZ-104": "<h2>Skills measured as of July 1, 2026</h2><p>Truncated</p>",
+            "PCAP-31-03": "<h1>Course catalog</h1><p>No syllabus available</p>",
+            "AZ-400": "<h2>Skills measured as of July 27, 2026</h2>"
+            + "".join(f"<p>Delivery objective {i}</p>" for i in range(12)),
+        }
+        responses = {e["study_guide_url"]: pages[e["code"]] for e in exams if e["code"] in codes}
+        with TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            for code in codes:
+                monitor.snapshot_path(root, code).write_text("accepted", encoding="utf-8")
+                monitor.status_snapshot_path(root, code).write_text("{}", encoding="utf-8")
+            with patch.object(monitor, "fetch", side_effect=responses.__getitem__):
+                report = monitor.monitor(config, root, True, vendors, exam_codes=codes)
+            self.assertEqual(["AZ-400"], report["changed"])
+            self.assertEqual({"AZ-104", "PCAP-31-03"}, set(report["errors"]))
+            for code in report["errors"]:
+                self.assertEqual("accepted", monitor.snapshot_path(root, code).read_text(encoding="utf-8"))
+                self.assertEqual("{}", monitor.status_snapshot_path(root, code).read_text(encoding="utf-8"))
+            output = root / "outputs"
+            monitor.write_github_outputs(report, output)
+            flags = output.read_text(encoding="utf-8").splitlines()
+            self.assertIn("changed=true", flags)
+            self.assertIn("errors=true", flags)
+            body = changes_body(report, "https://example.test/run")
+            self.assertIn("Coverage is partial", body)
+            self.assertIn("- [ ] **AZ-400**", body)
+            self.assertEqual(1, body.count("- [ ]"))
 
     def test_extracts_skills_section_and_omits_study_resources(self) -> None:
         body = """

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: source-validated
-last_verified: 2026-10-28
+last_verified: 2026-12-20
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_checked: 2026-12-20
 ---
 
 # MB-310 Microsoft Dynamics 365 Finance Functional Consultant Study Guide
@@ -17,13 +17,13 @@ upcoming_change_checked: 2026-10-28
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles this complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-04.md#mb-310) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#mb-310-coverage-record). Source limits and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-310) is authoritative.
 
-**English edition discrepancy (November 23, 2026).** This guide teaches the August 14, 2026 edition. Microsoft’s study guide currently displays the July 25, 2025 edition, including inventory costing and a 40–45% financial management domain. The retained August edition gives financial management 35–40% and includes budget planning. The credential page lists August 14 as its last update. Microsoft has not identified which edition each appointment uses. [Official outline](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-310) · [Edition comparison](../docs/research/2026-11-23-microsoft-editions.md)<br>
-**Historical check:** On October 28, the detailed objectives matched the August edition. The July edition displayed on November 23 differs.<br>
+**English outline effective August 18, 2026.** The credential page shows August 14 as its update date. The study guide lists 97 bullets covering 96 distinct tasks. Processing intercompany vendor invoices appears twice in accounts payable. Practice it once and reconcile both companies. [Official outline](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-310) · [Edition comparison](../docs/research/2026-11-23-microsoft-editions.md)<br>
+**Historical comparison.** The July 2025 edition seen on November 23 included inventory costing. The current outline assigns 35–40% to financial management and includes budget planning.<br>
 **Lifecycle:** The [Dynamics 365 Finance Functional Consultant Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-financials/) is active. The exam is 100 minutes, available in English and Japanese, lists no retirement date, and links to signed-in practice in AI Skills Navigator. Renewal is every 12 months; the direct assessment endpoint exposed no question content during this review.<br>
 **Scope change:** The August baseline removes cost management, substantially revises financial management, receivables, subscription billing, payables and fixed-asset transactions, and adds budget planning. Do not use an older course or practice test as the objective checklist.<br>
 **Official source:** [MB-310 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-310)
 
-**September deep review:** All 96 published objectives are mapped in the [review report](../docs/research/2026-09-28-mb-310-deep-review.md). The earlier repository snapshot condensed them into 89 bullets; the complete extraction restores detail without implying a new exam announcement. The previous snapshot remains archived.
+**September deep review:** The 96 distinct tasks are mapped in the [review report](../docs/research/2026-09-28-mb-310-deep-review.md). The earlier repository snapshot condensed them into 89 bullets; the complete extraction restores detail without implying a new exam announcement. The previous snapshot remains archived.
 
 ## How to use this guide
 
@@ -193,6 +193,8 @@ Vendor groups, shared vendors, posting profiles, payment methods, charges and ba
 
 Invoice validation checks required data and policy. Invoice matching compares invoice price/quantity with purchase order and product receipt according to two-way or three-way rules and tolerance. A discrepancy needs workflow, documented approval or correction; changing tolerance merely to make an invoice pass weakens the control. Vendor invoice journals support invoices not tied to a PO but still require dimensions, tax, approval and duplicate controls.
 
+**Intercompany check.** Company A invoices Company B for 4,800 in their shared currency. B has recorded 4,600 against the same order. Match the seller’s invoice reference to the buyer’s order, receipt and vendor invoice. Trace the 200 difference to quantity, price, charges or a credit memo before releasing payment. Record the payable and receivable separately and explain which evidence would justify settlement.
+
 Payment proposals select due items by criteria; payment journals make the accounting/payment set reviewable before file generation or posting. Centralized payments process eligible obligations across companies. Prepayments must later be applied to the correct invoice. Accounts-payable foreign-currency revaluation adjusts eligible open vendor balances. Secure vendor bank changes and separate vendor maintenance, invoice approval and payment release.
 
 [Invoice matching](https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching) separates net unit price, price totals and receipt quantity. Both two-way and three-way matching compare price; three-way also compares invoiced quantity with the **selected product receipts**, not simply the PO's ordered quantity. Charges and discounts affect net unit price. For price-total tolerance, percentage comparison uses transaction currency and amount comparison uses accounting currency; partial invoicing defers that price-total validation until the last invoice for the line.
@@ -233,7 +235,7 @@ Enable **Allow intercompany expense lines** before entering a line for work perf
 
 The [budget-control setup](https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/budget-control-overview-configuration) has two distinct requirements: activate the configuration and **turn budget control on**. An Active configuration with control off does not enforce a manual budget check either. Plan initial balances and activation at the beginning of a cycle; transactions posted while control is off do not populate its tracking history. Align document selection with the available-funds formula and examine how reservations are relieved downstream.
 
-Version 10.0.49 adds an optional automatic accounting-date advancement feature for budget-controlled PR/PO workflows whose original period closes. It does not automatically cross into a new fiscal year. A [budget-control statistics report](https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/budget-control-statistics-and-budget-analysis-report) and budget analysis report can differ in draft/reservation scope and exchange rates; reconcile those settings before calling a difference an error.
+Version 10.0.49 adds an optional automatic accounting-date advancement feature for budget-controlled PR/PO workflows whose original period closes or goes on hold. If the next open period is in a different fiscal year, cancel and recreate the purchase requisition or complete purchase order year-end closing, as applicable. A [budget-control statistics report](https://learn.microsoft.com/en-us/dynamics365/finance/budgeting/budget-control-statistics-and-budget-analysis-report) and budget analysis report can differ in draft/reservation scope and exchange rates; reconcile those settings before calling a difference an error.
 
 ---
 
@@ -259,7 +261,7 @@ Assets can be acquired through a purchase order, fixed-asset journal, inventory 
 
 Use journals or supported source documents to split, reclassify or transfer assets while preserving history and correct company/dimension/book balances. Disposal by sale can use a free-text invoice; disposal by scrap has no customer proceeds. Both must remove cost and accumulated depreciation and recognize the resulting gain or loss. Run depreciation across companies only with deliberate batch scope, security and monitoring.
 
-> **Related item:** Asset leasing is relevant Finance knowledge and may affect accounting, but it is not an explicit domain in the August 14, 2026 MB-310 objectives. Cost management was removed from this baseline. Learners using the July 2025 edition should include its inventory-costing tasks. For the August edition, prioritize budget planning and the named financial-management tasks.
+> **Related item:** Asset leasing is relevant Finance knowledge and may affect accounting, but it is not an explicit domain in the August 18, 2026 MB-310 objectives. Cost management was removed from this baseline. Learners using the July 2025 edition should include its inventory-costing tasks. For the August edition, prioritize budget planning and the named financial-management tasks.
 
 ---
 
@@ -382,7 +384,7 @@ Original learning prompts; no recalled exam items. Try each before opening its a
 33. **Which acquisition routes connect assets to source documents?** PO, asset journal, inventory and project routes retain different source trails. Verify the correct book, cost, capitalization and voucher.
 34. **How should a transfer differ from a reclassification or split?** Transfer changes supported ownership/dimension context, reclassification changes classification, and split distributes value/history; reconcile before and after.
 35. **Which accounts change on disposal by sale versus scrap?** Both remove cost and accumulated depreciation. Sale also records proceeds and gain/loss; scrap has no sale proceeds.
-36. **Which removed or adjacent topics should not displace August 2026 objectives?** Cost management was removed; asset leasing and wider agent announcements are adjacent. Prioritize the published August 14 objectives.
+36. **Which removed or adjacent topics should not displace August 2026 objectives?** Cost management was removed; asset leasing and wider agent announcements are adjacent. Prioritize the published August 18 objectives.
 37. **Does a tag always accept arbitrary text?** No. Normal list types do, but Fixed list/Fixed custom list validate membership from version 10.0.44.
 38. **Did Microsoft deprecate financial dimensions themselves?** No. The September notice concerns the optional financial-dimension import service.
 39. **Why can a balanced allocation still be wrong?** Wrong source scope, basis date or repeated processing can preserve totals while misallocating cost.
@@ -408,12 +410,12 @@ Original learning prompts; no recalled exam items. Try each before opening its a
 - [ ] I can distinguish basic budgeting, budget control and budget planning and build one complete flow through each.
 - [ ] I can configure asset groups/books/depreciation and reconcile acquisition, transfer, split and disposal.
 - [ ] I completed scenarios and labs in a nonproduction environment and recorded expected vouchers and exceptions.
-- [ ] I used older commercial material only after gap-checking it against the August 14, 2026 blueprint.
+- [ ] I used older commercial material only after gap-checking it against the August 18, 2026 blueprint.
 - [ ] I rechecked the official study guide, lifecycle and Practice Assessment before scheduling.
 
 ## Source notes
 
-The August 14, 2026 official study guide is the objective authority. Microsoft Learn paths and product documentation support behavior but can include adjacent topics. MicrosoftLearning labs are linked for independent hands-on use under their repository terms, not copied here. Commercial resources are optional perspectives and were not treated as objective authority. All questions in this guide are original and conceptual; no exam dumps or recalled items were used.
+The August 18, 2026 official study guide is the objective authority. Microsoft Learn paths and product documentation support behavior but can include adjacent topics. MicrosoftLearning labs are linked for independent hands-on use under their repository terms, not copied here. Commercial resources are optional perspectives and were not treated as objective authority. All questions in this guide are original and conceptual; no exam dumps or recalled items were used.
 
 ## Key terms and phrases
 
@@ -513,4 +515,4 @@ Select MicrosoftLearning’s [voucher breakdown lab](https://microsoftlearning.g
 | [MeasureUp MB-310 practice test](https://www.measureup.com/microsoft-practice-test-mb-310-microsoft-dynamics-365-finance.html) | Paid; free demo | 103 questions listed; February 2023 update, older objectives. Allow 2–4 hours with review (editor estimate); no paid questions inspected |
 | [Microsoft Partner Skilling Hub](https://www.skilling-hub.com/en-US) | Partner login required | Use the four-day official-course pattern for planning; verify the signed-in event’s exact start/end time |
 
-The five paths list **37 distinct modules** (16 + 8 + 6 + 3 + 4). Their current public pages do not expose a total runtime, so the earlier 48h30 sum is withdrawn. Cost management remains in the receivables path; expense modules reference Project Operations. Use the current blueprint to select content. The table's study-hour ranges are editorial estimates, not provider runtimes. Allow roughly **100–160 hours** for a new Finance practitioner to complete a primary route, build the labs and remediate the Practice Assessment. No exact O’Reilly or Whizlabs MB-310 product was established in the earlier catalog review; those providers were not comprehensively searched again here. Partner events require signed-in verification and the direct Practice Assessment fetch returned no substantive body. Reject recalled live content, “valid questions,” pass guarantees and any practice source that cannot explain its authorship and update baseline.
+The course lists 5 paths, 37 module entries, 48h 30m in the December 20 Learn catalog. Cost management remains in the receivables path; expense modules reference Project Operations. Use the current blueprint to select content. The table's study-hour ranges are editorial estimates, not provider runtimes. Allow roughly **100–160 hours** for a new Finance practitioner to complete a primary route, build the labs and remediate the Practice Assessment. No exact O’Reilly or Whizlabs MB-310 product was established in the earlier catalog review; those providers were not comprehensively searched again here. Partner events require signed-in verification and the direct Practice Assessment fetch returned no substantive body. Reject recalled live content, “valid questions,” pass guarantees and any practice source that cannot explain its authorship and update baseline.
