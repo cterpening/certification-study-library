@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/source-health.schema.json",
   "schema_version": 1,
-  "generated_on": "2026-11-23",
+  "generated_on": "2026-12-20",
   "sources": [
     {
       "id": "ab100-blog-sharepoint-metadata",
@@ -931,7 +931,7 @@
     {
       "id": "flake8-quickstart",
       "url": "https://flake8.pycqa.org/en/latest/user/quickstart.html",
-      "checked_at": "2026-09-30T03:45:30+00:00",
+      "checked_at": "2026-12-20T18:53:49+00:00",
       "status": "missing",
       "http_status": 404,
       "final_url": "https://flake8.pycqa.org/en/latest/user/quickstart.html",
@@ -990,8 +990,8 @@
     {
       "id": "pcad-practice-kit",
       "url": "https://ums.edube.org/products/1-pi-pcad-3102-pt",
-      "checked_at": "2026-10-29T04:22:36+00:00",
-      "status": "blocked",
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "status": "missing",
       "http_status": 404,
       "final_url": "https://ums.edube.org/products/1-pi-pcad-3102-pt",
       "content_type": "",
@@ -999,21 +999,23 @@
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
-      "error": "Automation-specific 404: exact product page was opened and its substantive voucher content read through the web browser on 2026-10-29. The automated health client alone returned Not Found; treat this as automated access blocked, not a broken learner URL."
+      "error": "Not Found"
     },
     {
       "id": "pcad-retake-practice-bundle",
-      "url": "https://ums.edube.org/products/1-pi-pcad-3102-erpt",
-      "checked_at": "2026-10-29T04:22:36+00:00",
-      "status": "blocked",
-      "http_status": 404,
-      "final_url": "https://ums.edube.org/products/1-pi-pcad-3102-erpt",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Automation-specific 404: exact product page was opened and its substantive voucher content read through the web browser on 2026-10-29. The automated health client alone returned Not Found; treat this as automated access blocked, not a broken learner URL."
+      "url": "https://ums.edube.org/products/1-pi-pcad-erp",
+      "checked_at": "2026-12-20T19:02:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://ums.edube.org/products/1-pi-pcad-erp",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "OpenEDG - Store",
+      "canonical_url": "https://ums.edube.org/products/1-pi-pcad-erp",
+      "duration_signals": [
+        "60 minutes"
+      ],
+      "signal_fingerprint": "43040144cfe2e648dc1e8eb6611b8e633c41ab2eeb792fd2744c0b5b57e3832e",
+      "error": ""
     },
     {
       "id": "pcad-syllabus-pdf",
@@ -1412,8 +1414,8 @@
     {
       "id": "pced-practice-kit",
       "url": "https://ums.edube.org/products/pced-practice-test",
-      "checked_at": "2026-10-29T04:22:37+00:00",
-      "status": "blocked",
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "status": "missing",
       "http_status": 404,
       "final_url": "https://ums.edube.org/products/pced-practice-test",
       "content_type": "",
@@ -1421,21 +1423,23 @@
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
-      "error": "Automation-specific 404: exact product page was opened and its substantive voucher content read through the web browser on 2026-10-29. The automated health client alone returned Not Found; treat this as automated access blocked, not a broken learner URL."
+      "error": "Not Found"
     },
     {
       "id": "pced-retake-practice-bundle",
-      "url": "https://ums.edube.org/products/0-pi-pced-3002-erpt",
-      "checked_at": "2026-10-29T04:22:37+00:00",
-      "status": "blocked",
-      "http_status": 404,
-      "final_url": "https://ums.edube.org/products/0-pi-pced-3002-erpt",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Automation-specific 404: exact product page was opened and its substantive voucher content read through the web browser on 2026-10-29. The automated health client alone returned Not Found; treat this as automated access blocked, not a broken learner URL."
+      "url": "https://ums.edube.org/products/0-pi-pced-erp",
+      "checked_at": "2026-12-20T19:02:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://ums.edube.org/products/0-pi-pced-erp",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "OpenEDG - Store",
+      "canonical_url": "https://ums.edube.org/products/0-pi-pced-erp",
+      "duration_signals": [
+        "60 minutes"
+      ],
+      "signal_fingerprint": "e3ee26362bbd410e8539839323992a60a20beb978ec5d361e9607cd11ddb459d",
+      "error": ""
     },
     {
       "id": "pced-pd101-pro",
@@ -2580,16 +2584,16 @@
     {
       "id": "posix-2024-ioctl",
       "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/ioctl.html",
-      "checked_at": "2026-09-30T00:18:41+00:00",
-      "status": "error",
-      "http_status": null,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/ioctl.html",
       "content_type": "",
       "page_title": "",
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
-      "error": "<urlopen error timed out>"
+      "error": "Not Found"
     },
     {
       "id": "posix-2024-recv",
@@ -2710,45 +2714,45 @@
     },
     {
       "id": "gmp-integer-functions",
-      "url": "https://gmplib.org/manual/Integer-Functions",
-      "checked_at": "2026-09-30T00:20:29+00:00",
-      "status": "error",
-      "http_status": null,
-      "final_url": "https://gmplib.org/manual/Integer-Functions",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "url": "https://gmplib.org/manual/Integer-Functions.html",
+      "checked_at": "2026-12-20T19:02:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://gmplib.org/manual/Integer-Functions.html",
+      "content_type": "text/html",
+      "page_title": "Integer Functions (GNU MP 6.3.0)",
+      "canonical_url": "https://gmplib.org/manual/Integer-Functions.html",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "<urlopen error timed out>"
+      "signal_fingerprint": "26c877b91f25cfc3e029eaca8ef332611f24d40af359afea60cdd67155491d55",
+      "error": ""
     },
     {
       "id": "gmp-initialization",
-      "url": "https://gmplib.org/manual/Initializing-Integers",
-      "checked_at": "2026-10-29T03:34:48+00:00",
+      "url": "https://gmplib.org/manual/Initializing-Integers.html",
+      "checked_at": "2026-12-20T19:02:43+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://gmplib.org/manual/Initializing-Integers",
+      "final_url": "https://gmplib.org/manual/Initializing-Integers.html",
       "content_type": "text/html",
       "page_title": "Initializing Integers (GNU MP 6.3.0)",
-      "canonical_url": "https://gmplib.org/manual/Initializing-Integers",
+      "canonical_url": "https://gmplib.org/manual/Initializing-Integers.html",
       "duration_signals": [],
-      "signal_fingerprint": "253d8bc1ace73b00f0333a37e688bc56fdd6016bb4b198c32d1dafdc8df8b98c",
+      "signal_fingerprint": "46f8f4fa6a14b80dd4680d6bf8bc859754b14e90a0281aace6c306a43884cbbe",
       "error": ""
     },
     {
       "id": "gmp-rational-functions",
       "url": "https://gmplib.org/manual/Rational-Number-Functions",
-      "checked_at": "2026-10-29T03:34:48+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://gmplib.org/manual/Rational-Number-Functions",
-      "content_type": "text/html",
-      "page_title": "Rational Number Functions (GNU MP 6.3.0)",
-      "canonical_url": "https://gmplib.org/manual/Rational-Number-Functions",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "77ced71a189d5e834c196737e5e9a4a2b1c6d828a698295949d6a2e0f2495617",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "mpfr-manual",
@@ -2837,43 +2841,43 @@
     {
       "id": "gmp-init-set",
       "url": "https://gmplib.org/manual/Simultaneous-Integer-Init-_0026-Assign.html",
-      "checked_at": "2026-09-30T00:25:24+00:00",
-      "status": "error",
-      "http_status": null,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "status": "ok",
+      "http_status": 200,
       "final_url": "https://gmplib.org/manual/Simultaneous-Integer-Init-_0026-Assign.html",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "content_type": "text/html",
+      "page_title": "Simultaneous Integer Init & Assign (GNU MP 6.3.0)",
+      "canonical_url": "https://gmplib.org/manual/Simultaneous-Integer-Init-_0026-Assign.html",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "<urlopen error timed out>"
+      "signal_fingerprint": "f10cefec2403d88aa030b23e65aa9d415991332abacbee5f514afa714868a52d",
+      "error": ""
     },
     {
       "id": "gmp-integer-arithmetic",
-      "url": "https://gmplib.org/manual/Integer-Arithmetic",
-      "checked_at": "2026-09-30T00:25:24+00:00",
-      "status": "error",
-      "http_status": null,
-      "final_url": "https://gmplib.org/manual/Integer-Arithmetic",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "url": "https://gmplib.org/manual/Integer-Arithmetic.html",
+      "checked_at": "2026-12-20T19:02:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://gmplib.org/manual/Integer-Arithmetic.html",
+      "content_type": "text/html",
+      "page_title": "Integer Arithmetic (GNU MP 6.3.0)",
+      "canonical_url": "https://gmplib.org/manual/Integer-Arithmetic.html",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "<urlopen error timed out>"
+      "signal_fingerprint": "2e02e09e8c66c1a385ac8eae44913edb980ea26a4b3180688bce69b050a8f2f4",
+      "error": ""
     },
     {
       "id": "gmp-integer-exponentiation",
-      "url": "https://gmplib.org/manual/Integer-Exponentiation",
-      "checked_at": "2026-10-29T03:34:48+00:00",
+      "url": "https://gmplib.org/manual/Integer-Exponentiation.html",
+      "checked_at": "2026-12-20T19:02:43+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://gmplib.org/manual/Integer-Exponentiation",
+      "final_url": "https://gmplib.org/manual/Integer-Exponentiation.html",
       "content_type": "text/html",
       "page_title": "Integer Exponentiation (GNU MP 6.3.0)",
-      "canonical_url": "https://gmplib.org/manual/Integer-Exponentiation",
+      "canonical_url": "https://gmplib.org/manual/Integer-Exponentiation.html",
       "duration_signals": [],
-      "signal_fingerprint": "83eac83fee94cf3cf1453c4c1cea3651e8a665b5874bca99ae5be195b3e1faed",
+      "signal_fingerprint": "ff6c43eb4656623bf5555ed809204e49a38e0cc06e1ad6c1093a208096e58312",
       "error": ""
     },
     {
@@ -2976,45 +2980,45 @@
     },
     {
       "id": "gmp-rational-initialization",
-      "url": "https://gmplib.org/manual/Initializing-Rationals",
-      "checked_at": "2026-09-30T00:35:26+00:00",
-      "status": "error",
-      "http_status": null,
-      "final_url": "https://gmplib.org/manual/Initializing-Rationals",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "url": "https://gmplib.org/manual/Initializing-Rationals.html",
+      "checked_at": "2026-12-20T19:02:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://gmplib.org/manual/Initializing-Rationals.html",
+      "content_type": "text/html",
+      "page_title": "Initializing Rationals (GNU MP 6.3.0)",
+      "canonical_url": "https://gmplib.org/manual/Initializing-Rationals.html",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "<urlopen error timed out>"
+      "signal_fingerprint": "eaeec89ff9eeaa3265fc591bd27b2b8ad6bdde969f244fa7eb2b13158dcdbef8",
+      "error": ""
     },
     {
       "id": "gmp-rational-arithmetic",
       "url": "https://gmplib.org/manual/Rational-Arithmetic.html",
-      "checked_at": "2026-09-30T00:35:26+00:00",
-      "status": "error",
-      "http_status": null,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "status": "ok",
+      "http_status": 200,
       "final_url": "https://gmplib.org/manual/Rational-Arithmetic.html",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "content_type": "text/html",
+      "page_title": "Rational Arithmetic (GNU MP 6.3.0)",
+      "canonical_url": "https://gmplib.org/manual/Rational-Arithmetic.html",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "<urlopen error timed out>"
+      "signal_fingerprint": "30bd3d19a5d88dee389ae1d6684900b72bedf2a9dc58d482eedada779192c902",
+      "error": ""
     },
     {
       "id": "gmp-rational-comparison",
-      "url": "https://gmplib.org/manual/Comparing-Rationals",
-      "checked_at": "2026-09-30T00:35:44+00:00",
-      "status": "error",
-      "http_status": null,
-      "final_url": "https://gmplib.org/manual/Comparing-Rationals",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "url": "https://gmplib.org/manual/Comparing-Rationals.html",
+      "checked_at": "2026-12-20T19:02:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://gmplib.org/manual/Comparing-Rationals.html",
+      "content_type": "text/html",
+      "page_title": "Comparing Rationals (GNU MP 6.3.0)",
+      "canonical_url": "https://gmplib.org/manual/Comparing-Rationals.html",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "<urlopen error timed out>"
+      "signal_fingerprint": "5e57ab6eabaab5f989b865eb062f756cad9c7d9ae46997b6c08d4d299fd7dc68",
+      "error": ""
     },
     {
       "id": "cpp-institute-pearson-scheduling",
@@ -5583,7 +5587,7 @@
     {
       "id": "nist-ir8286a-r1",
       "url": "https://csrc.nist.gov/pubs/ir/8286/a/r1/final",
-      "checked_at": "2026-10-29T03:34:50+00:00",
+      "checked_at": "2026-12-20T18:53:50+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/ir/8286/a/r1/final",
@@ -5597,7 +5601,7 @@
     {
       "id": "nist-ir8286b-upd1",
       "url": "https://csrc.nist.gov/pubs/ir/8286/b/upd1/final",
-      "checked_at": "2026-10-29T03:34:50+00:00",
+      "checked_at": "2026-12-20T18:53:50+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/ir/8286/b/upd1/final",
@@ -5857,7 +5861,7 @@
     {
       "id": "nist-sp80053a-r5",
       "url": "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final",
-      "checked_at": "2026-10-29T03:21:19+00:00",
+      "checked_at": "2026-12-20T18:53:50+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final",
@@ -5871,7 +5875,7 @@
     {
       "id": "nist-sp80034-r1",
       "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
-      "checked_at": "2026-10-29T03:21:19+00:00",
+      "checked_at": "2026-12-20T18:53:50+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
@@ -8178,31 +8182,33 @@
     },
     {
       "id": "focus-on-force-admin-study",
-      "url": "https://focusonforce.com/salesforce/training/platform-administrator-certification-study-guide/",
-      "checked_at": "2026-09-29T14:15:11+00:00",
-      "status": "error",
-      "http_status": 521,
-      "final_url": "https://focusonforce.com/salesforce/training/platform-administrator-certification-study-guide/",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "url": "https://k2u.ai/salesforce/training/platform-administrator-certification-study-guide/",
+      "checked_at": "2026-12-20T19:02:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://k2u.ai/salesforce/training/platform-administrator-certification-study-guide/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Salesforce Certified Platform Administrator Study Guide - K2U",
+      "canonical_url": "https://k2u.ai/salesforce/training/platform-administrator-certification-study-guide/",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "<none>"
+      "signal_fingerprint": "b7506e390c10fea8255fa8d0b24a2bb6c349e7c15d5a11e5d2c46cbc9bed78dc",
+      "error": ""
     },
     {
       "id": "focus-on-force-admin-practice",
-      "url": "https://focusonforce.com/salesforce/training/platform-administrator-certification-practice-exams/",
-      "checked_at": "2026-09-29T14:15:11+00:00",
-      "status": "error",
-      "http_status": 521,
-      "final_url": "https://focusonforce.com/salesforce/training/platform-administrator-certification-practice-exams/",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "<none>"
+      "url": "https://k2u.ai/salesforce/training/platform-administrator-certification-practice-exams/",
+      "checked_at": "2026-12-20T19:02:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://k2u.ai/salesforce/training/platform-administrator-certification-practice-exams/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Salesforce Platform Administrator Practice Exam | K2U",
+      "canonical_url": "https://k2u.ai/salesforce/training/platform-administrator-certification-practice-exams/",
+      "duration_signals": [
+        "105 minutes"
+      ],
+      "signal_fingerprint": "ddf73b375d9c3f5e3d67c4ebf0ef02b3b9b91de3a8a3ae64f79b9e7839bad789",
+      "error": ""
     },
     {
       "id": "nvidia-bcm11-release-notes",
@@ -8712,7 +8718,7 @@
     {
       "id": "nist-ir8286-risk-register-schema",
       "url": "https://csrc.nist.gov/files/pubs/ir/8286/r1/final/docs/risk_register_schema.json",
-      "checked_at": "2026-10-29T03:34:50+00:00",
+      "checked_at": "2026-12-20T18:53:50+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/files/pubs/ir/8286/r1/final/docs/risk_register_schema.json",
@@ -8726,7 +8732,7 @@
     {
       "id": "nist-ir8286-risk-detail-schema",
       "url": "https://csrc.nist.gov/files/pubs/ir/8286/r1/final/docs/risk_detail_record_schema.json",
-      "checked_at": "2026-10-29T03:21:21+00:00",
+      "checked_at": "2026-12-20T18:53:50+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/files/pubs/ir/8286/r1/final/docs/risk_detail_record_schema.json",
@@ -8886,7 +8892,7 @@
     {
       "id": "nist-cmvp-faq",
       "url": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/faqs",
-      "checked_at": "2026-10-29T03:21:30+00:00",
+      "checked_at": "2026-12-20T18:53:50+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/faqs",
@@ -8900,7 +8906,7 @@
     {
       "id": "nist-fips1403-transition",
       "url": "https://csrc.nist.gov/Projects/FIPS-140-3-Transition-Effort",
-      "checked_at": "2026-10-29T03:21:30+00:00",
+      "checked_at": "2026-12-20T18:53:50+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/Projects/FIPS-140-3-Transition-Effort",
@@ -10374,7 +10380,7 @@
     {
       "id": "nist-sp800-61r2-retired",
       "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
-      "checked_at": "2026-10-29T03:11:52+00:00",
+      "checked_at": "2026-12-20T18:53:50+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
@@ -11043,18 +11049,16 @@
     },
     {
       "id": "google-pmle-pluralsight",
-      "url": "https://www.pluralsight.com/paths/google-cloud-professional-machine-learning-engineer-by-pluralsight",
-      "checked_at": "2026-10-29T03:45:47+00:00",
+      "url": "https://www.pluralsight.com/paths/google-cloud-professional-machine-learning-engineer-by-pluralsig",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://www.pluralsight.com/paths/google-cloud-professional-machine-learning-engineer-by-pluralsight",
+      "final_url": "https://www.pluralsight.com/paths/google-cloud-professional-machine-learning-engineer-by-pluralsig",
       "content_type": "text/html;charset=utf-8",
-      "page_title": "Google Cloud Professional Machine Learning Engineer by Pluralsight",
-      "canonical_url": "https://www.pluralsight.com/paths/google-cloud-professional-machine-learning-engineer-by-pluralsight",
-      "duration_signals": [
-        "7 Hours"
-      ],
-      "signal_fingerprint": "6a832f5419f8f36fec52fc1d41d112be739bd57142f8499afa5d89f2caeb2380",
+      "page_title": "Google Cloud Professional Machine Learning Engineer",
+      "canonical_url": "https://www.pluralsight.com/paths/google-cloud-professional-machine-learning-engineer-by-pluralsig",
+      "duration_signals": [],
+      "signal_fingerprint": "7eb4242321a9e700b48e4395eef31df83cbfd45e254e07bb23e7c8f01415dd8f",
       "error": ""
     },
     {
@@ -12444,16 +12448,16 @@
     {
       "id": "cks134-curriculum-pdf",
       "url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKS_Curriculum%20v1.34.pdf",
-      "checked_at": "2026-09-29T06:23:19+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKS_Curriculum%20v1.34.pdf",
-      "content_type": "application/octet-stream",
+      "content_type": "",
       "page_title": "",
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
-      "error": ""
+      "error": "Not Found"
     },
     {
       "id": "k8s135-audit-source",
@@ -12671,11 +12675,11 @@
     },
     {
       "id": "ckad135-curriculum-pdf",
-      "url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKAD_Curriculum_v1.35.pdf",
-      "checked_at": "2026-09-29T06:10:02+00:00",
+      "url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKAD_Curriculum.pdf",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKAD_Curriculum_v1.35.pdf",
+      "final_url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKAD_Curriculum.pdf",
       "content_type": "application/octet-stream",
       "page_title": "",
       "canonical_url": "",
@@ -12941,11 +12945,11 @@
     },
     {
       "id": "cka135-curriculum-pdf",
-      "url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKA_Curriculum_v1.35.pdf",
-      "checked_at": "2026-09-29T05:52:39+00:00",
+      "url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKA_Curriculum.pdf",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKA_Curriculum_v1.35.pdf",
+      "final_url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKA_Curriculum.pdf",
       "content_type": "application/octet-stream",
       "page_title": "",
       "canonical_url": "",
@@ -14730,16 +14734,16 @@
     },
     {
       "id": "apple-filevault-mac",
-      "url": "https://support.apple.com/en-gb/guide/mac-help/mh11785/27/mac/27",
-      "checked_at": "2026-10-29T03:04:28+00:00",
+      "url": "https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://support.apple.com/en-gb/guide/mac-help/mh11785/27/mac/27",
+      "final_url": "https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac",
       "content_type": "text/html;charset=utf-8",
       "page_title": "Protect data on your Mac with FileVault",
-      "canonical_url": "https://support.apple.com/en-gb/guide/mac-help/mh11785/mac",
+      "canonical_url": "https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac",
       "duration_signals": [],
-      "signal_fingerprint": "54666c218cb0343560acd7e23d8160fa4bf63163698936edeacaa1dc59cc3b53",
+      "signal_fingerprint": "dca962643b44a55ccc2fbb1937d8e938db661d60d69c3ddc3148e100ecdb4fab",
       "error": ""
     },
     {
@@ -17309,16 +17313,16 @@
     {
       "id": "aws-proton-retirement",
       "url": "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html",
-      "checked_at": "2026-10-29T03:03:06+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html",
-      "content_type": "text/html",
-      "page_title": "AWS Proton Service Deprecation and Migration Guide - AWS ProtonAWS Proton Service Deprecation and Migration Guide - AWS Proton",
-      "canonical_url": "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "6e6ba9e3d07fda6e0eacc42956275175c2bb949392b60254f3a1c9796d5dfced",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "aws-incidentmanager-availability",
@@ -18395,7 +18399,7 @@
     {
       "id": "aws-mla-c01-pdf-static",
       "url": "https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf",
-      "checked_at": "2026-10-29T03:11:56+00:00",
+      "checked_at": "2026-12-20T19:04:36+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf",
@@ -22934,18 +22938,16 @@
     },
     {
       "id": "az140-pluralsight-path",
-      "url": "https://www.pluralsight.com/paths/configuring-and-operating-microsoft-azure-virtual-desktop-az-140-2023",
-      "checked_at": "2026-10-28T18:42:08+00:00",
+      "url": "https://www.pluralsight.com/paths/configuring-and-operating-microsoft-azure-virtual-desktop-az-140",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://www.pluralsight.com/paths/configuring-and-operating-microsoft-azure-virtual-desktop-az-140-2023",
+      "final_url": "https://www.pluralsight.com/paths/configuring-and-operating-microsoft-azure-virtual-desktop-az-140",
       "content_type": "text/html;charset=utf-8",
       "page_title": "Configuring and Operating Microsoft Azure Virtual Desktop (AZ-140)",
-      "canonical_url": "https://www.pluralsight.com/paths/configuring-and-operating-microsoft-azure-virtual-desktop-az-140-2023",
-      "duration_signals": [
-        "9 Hours"
-      ],
-      "signal_fingerprint": "cae42b79deed7e73c154fab2c745dfdf7891d4ad0ec7fa4fec894e83612ee565",
+      "canonical_url": "https://www.pluralsight.com/paths/configuring-and-operating-microsoft-azure-virtual-desktop-az-140",
+      "duration_signals": [],
+      "signal_fingerprint": "a91254eaedfcb78a24e88aa2e299d8d471fad012652775a7b0dd9fa0d7bbda3b",
       "error": ""
     },
     {
@@ -27276,18 +27278,16 @@
     },
     {
       "id": "ms102-pluralsight",
-      "url": "https://www.pluralsight.com/paths/microsoft-365-certified-administrator-expert-microsoft-365-administrator-ms-102",
-      "checked_at": "2026-10-28T17:04:19+00:00",
+      "url": "https://www.pluralsight.com/paths/microsoft-365-certified-administrator-expert-microsoft-365-admin",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://www.pluralsight.com/paths/microsoft-365-certified-administrator-expert-microsoft-365-administrator-ms-102",
+      "final_url": "https://www.pluralsight.com/paths/microsoft-365-certified-administrator-expert-microsoft-365-admin",
       "content_type": "text/html;charset=utf-8",
       "page_title": "Microsoft 365 Certified: Administrator Expert (Microsoft 365 Administrator MS-102)",
-      "canonical_url": "https://www.pluralsight.com/paths/microsoft-365-certified-administrator-expert-microsoft-365-administrator-ms-102",
-      "duration_signals": [
-        "8 Hours"
-      ],
-      "signal_fingerprint": "107867b579f1530633d163f81e8e5e463a79aca890d119988a9a733500e28104",
+      "canonical_url": "https://www.pluralsight.com/paths/microsoft-365-certified-administrator-expert-microsoft-365-admin",
+      "duration_signals": [],
+      "signal_fingerprint": "509b3237bf45fea34f7dc671bd8a31635421db0c047d16e65d51b1652430a3b0",
       "error": ""
     },
     {
@@ -31404,18 +31404,16 @@
     {
       "id": "ab100-blog-credit-consumption",
       "url": "https://microsoft.github.io/mcscatblog/posts/copilot-credit-consumption-api/",
-      "checked_at": "2026-10-28T16:19:13+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://microsoft.github.io/mcscatblog/posts/copilot-credit-consumption-api/",
-      "content_type": "text/html; charset=utf-8",
-      "page_title": "Where Are Your Copilot Credits Going? Build a Tenant-Wide View with the Power Platform API",
-      "canonical_url": "https://microsoft.github.io/mcscatblog/posts/copilot-credit-consumption-api/",
-      "duration_signals": [
-        "6 min"
-      ],
-      "signal_fingerprint": "0744a4e13d243ebf1c2e2b394d46435f7846f2c6a56c8cab2a6f346e84b009c2",
-      "error": ""
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "ab100-blog-agent-review",
@@ -36755,7 +36753,7 @@
     {
       "id": "aws-ans-c01-exam-page",
       "url": "https://aws.amazon.com/certification/certified-advanced-networking-specialty/",
-      "checked_at": "2026-10-29T02:32:18+00:00",
+      "checked_at": "2026-12-20T19:04:36+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://aws.amazon.com/certification/certified-advanced-networking-specialty/",
@@ -37316,16 +37314,16 @@
     {
       "id": "aws-clf-c02-well-architected",
       "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
-      "checked_at": "2026-10-29T02:32:15+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
-      "content_type": "text/html",
-      "page_title": "The pillars of the framework - AWS Well-Architected FrameworkThe pillars of the framework - AWS Well-Architected Framework",
-      "canonical_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "c0041c9bdb452daa4c75214be73e54d60f49a1465c13e205fb548ab0517cba12",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "aws-clf-c02-whizlabs",
@@ -38321,7 +38319,7 @@
     {
       "id": "aws-mla-c01-blueprint",
       "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html",
-      "checked_at": "2026-09-28T20:30:16+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "missing",
       "http_status": 404,
       "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html",
@@ -38335,7 +38333,7 @@
     {
       "id": "aws-mla-c01-certification",
       "url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
-      "checked_at": "2026-10-29T03:11:57+00:00",
+      "checked_at": "2026-12-20T19:04:36+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
@@ -38351,7 +38349,7 @@
     {
       "id": "aws-mla-c01-domain1",
       "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain1.html",
-      "checked_at": "2026-09-28T20:30:16+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "missing",
       "http_status": 404,
       "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain1.html",
@@ -38365,7 +38363,7 @@
     {
       "id": "aws-mla-c01-domain2",
       "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain2.html",
-      "checked_at": "2026-09-28T20:30:16+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "missing",
       "http_status": 404,
       "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain2.html",
@@ -38379,7 +38377,7 @@
     {
       "id": "aws-mla-c01-domain3",
       "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain3.html",
-      "checked_at": "2026-09-28T20:30:16+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "missing",
       "http_status": 404,
       "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain3.html",
@@ -38393,7 +38391,7 @@
     {
       "id": "aws-mla-c01-domain4",
       "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain4.html",
-      "checked_at": "2026-09-28T20:30:16+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "missing",
       "http_status": 404,
       "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain4.html",
@@ -38626,7 +38624,7 @@
     {
       "id": "aws-mla-c02-comparison",
       "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/mla-02-comparison.html",
-      "checked_at": "2026-10-29T03:12:08+00:00",
+      "checked_at": "2026-12-20T19:04:36+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/mla-02-comparison.html",
@@ -39849,16 +39847,16 @@
     {
       "id": "aws-soa-c03-whizlabs",
       "url": "https://www.whizlabs.com/aws-certified-cloudops-engineer-associate/",
-      "checked_at": "2026-10-29T03:11:57+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://www.whizlabs.com/aws-certified-cloudops-engineer-associate/",
-      "content_type": "text/html; charset=utf-8",
+      "content_type": "",
       "page_title": "",
-      "canonical_url": "https://www.whizlabs.com/aws-certified-cloudops-engineer-associate/",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "67bbb2bdd33ff33444f40cb49ceee79690c25216154cf692faa2ddf48c5f1d07",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "az-104-app-service-overview",
@@ -40334,58 +40332,58 @@
     {
       "id": "az-120-pluralsight-big-picture",
       "url": "https://www.pluralsight.com/courses/sap-azure-big-picture",
-      "checked_at": "2026-10-28T20:16:54+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://www.pluralsight.com/courses/sap-azure-big-picture",
-      "content_type": "text/html;charset=utf-8",
-      "page_title": "SAP on Azure: The Big Picture",
-      "canonical_url": "https://www.pluralsight.com/courses/sap-azure-big-picture",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "7c8041e34c600a43a50844d3d23c0d23de8ffea616258f0aebb94949cbc02efc",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "az-120-pluralsight-building-deploying",
       "url": "https://www.pluralsight.com/courses/building-deploying-azure-sap-workloads",
-      "checked_at": "2026-10-28T20:16:55+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://www.pluralsight.com/courses/building-deploying-azure-sap-workloads",
-      "content_type": "text/html;charset=utf-8",
-      "page_title": "Building and Deploying Azure for SAP Workloads",
-      "canonical_url": "https://www.pluralsight.com/courses/building-deploying-azure-sap-workloads",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "162331dc3fbd3a950ef09205107d017802650e09fed9df20b6973d11fe908d2c",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "az-120-pluralsight-hadr",
       "url": "https://www.pluralsight.com/courses/azure-sap-workloads-designing-implementing-ha-disaster-recovery-cert",
-      "checked_at": "2026-10-28T20:16:58+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://www.pluralsight.com/courses/azure-sap-workloads-designing-implementing-ha-disaster-recovery-cert",
-      "content_type": "text/html;charset=utf-8",
-      "page_title": "Designing and Implementing High Availability and Disaster Recovery for SAP Workloads on Azure",
-      "canonical_url": "https://www.pluralsight.com/courses/azure-sap-workloads-designing-implementing-ha-disaster-recovery-cert",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "d7f440f385609ce0342e771514848d577507d5df778608dea482734ff93e6210",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "az-120-pluralsight-infrastructure",
       "url": "https://www.pluralsight.com/courses/azure-infrastructure-designing-implementing-sap-workloads-cert",
-      "checked_at": "2026-10-28T20:16:57+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://www.pluralsight.com/courses/azure-infrastructure-designing-implementing-sap-workloads-cert",
-      "content_type": "text/html;charset=utf-8",
-      "page_title": "Designing and Implementing Azure Infrastructure to Support SAP Workloads",
-      "canonical_url": "https://www.pluralsight.com/courses/azure-infrastructure-designing-implementing-sap-workloads-cert",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "ae70a76f1a0f3ed2b2f3e7cf3cce05051251c6d2dae662aa2d78588eb3dd2056",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "az-120-rise-integration",
@@ -41850,18 +41848,16 @@
     },
     {
       "id": "az-700-pluralsight-path",
-      "url": "https://www.pluralsight.com/paths/microsoft-certified-designing-and-implementing-microsoft-azure-networking-solutions-az-700",
-      "checked_at": "2026-10-28T18:42:52+00:00",
+      "url": "https://www.pluralsight.com/paths/microsoft-certified-designing-and-implementing-microsoft-azure-n",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://www.pluralsight.com/paths/microsoft-certified-designing-and-implementing-microsoft-azure-networking-solutions-az-700",
+      "final_url": "https://www.pluralsight.com/paths/microsoft-certified-designing-and-implementing-microsoft-azure-n",
       "content_type": "text/html;charset=utf-8",
       "page_title": "Microsoft Certified: Designing and Implementing Microsoft Azure Networking Solutions (AZ-700)",
-      "canonical_url": "https://www.pluralsight.com/paths/microsoft-certified-designing-and-implementing-microsoft-azure-networking-solutions-az-700",
-      "duration_signals": [
-        "44 Hours"
-      ],
-      "signal_fingerprint": "9142c62807823d710c8163eeb4a552b72cfa1fbc8ae58c1e9bbf0d2d6126da19",
+      "canonical_url": "https://www.pluralsight.com/paths/microsoft-certified-designing-and-implementing-microsoft-azure-n",
+      "duration_signals": [],
+      "signal_fingerprint": "c0fd2c3d3be91c30ff6fb5fb01d9070d50e345e80190bfe525fe63ce0c305b21",
       "error": ""
     },
     {
@@ -44439,16 +44435,16 @@
     {
       "id": "az-ssh-direct-centos-stream9-hv-sock-package",
       "url": "https://rpmfind.net/linux/RPM/centos-stream/9/baseos/x86_64/kernel-modules-core-5.14.0-704.el9.x86_64.html",
-      "checked_at": "2026-09-28T00:11:46+00:00",
-      "status": "missing",
-      "http_status": 404,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "status": "error",
+      "http_status": null,
       "final_url": "https://rpmfind.net/linux/RPM/centos-stream/9/baseos/x86_64/kernel-modules-core-5.14.0-704.el9.x86_64.html",
       "content_type": "",
       "page_title": "",
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
-      "error": "Not Found"
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>"
     },
     {
       "id": "az-ssh-direct-fedora44-openssh-socket",
@@ -45585,7 +45581,7 @@
     {
       "id": "cisa-qae-database",
       "url": "https://www.isaca.org/store/items/xmxca1712m",
-      "checked_at": "2026-09-29T18:11:36+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "missing",
       "http_status": 404,
       "final_url": "https://www.isaca.org/store/items/xmxca1712m",
@@ -46386,45 +46382,45 @@
     },
     {
       "id": "cncf-cka-curriculum",
-      "url": "https://github.com/cncf/curriculum/blob/master/CKA_Curriculum_v1.37.pdf",
-      "checked_at": "2026-10-29T03:21:33+00:00",
+      "url": "https://github.com/cncf/curriculum/blob/main/CKA_Curriculum.pdf",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://github.com/cncf/curriculum/blob/master/CKA_Curriculum_v1.37.pdf",
+      "final_url": "https://github.com/cncf/curriculum/blob/main/CKA_Curriculum.pdf",
       "content_type": "text/html; charset=utf-8",
-      "page_title": "curriculum/CKA_Curriculum_v1.37.pdf at master · cncf/curriculum",
-      "canonical_url": "https://github.com/cncf/curriculum/blob/master/CKA_Curriculum_v1.37.pdf",
+      "page_title": "curriculum/CKA_Curriculum.pdf at main · cncf/curriculum",
+      "canonical_url": "https://github.com/cncf/curriculum/blob/main/CKA_Curriculum.pdf",
       "duration_signals": [],
-      "signal_fingerprint": "862e21b24d6291f415b09a095ae25b7fab97865029d7499a1e6cb0d169163f43",
+      "signal_fingerprint": "d29ade924021be80b9a49c685469aa42c37d42b342896b13719f4173d84772ed",
       "error": ""
     },
     {
       "id": "cncf-ckad-curriculum",
-      "url": "https://github.com/cncf/curriculum/blob/master/CKAD_Curriculum_v1.37.pdf",
-      "checked_at": "2026-10-29T03:21:34+00:00",
+      "url": "https://github.com/cncf/curriculum/blob/main/CKAD_Curriculum.pdf",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://github.com/cncf/curriculum/blob/master/CKAD_Curriculum_v1.37.pdf",
+      "final_url": "https://github.com/cncf/curriculum/blob/main/CKAD_Curriculum.pdf",
       "content_type": "text/html; charset=utf-8",
-      "page_title": "curriculum/CKAD_Curriculum_v1.37.pdf at master · cncf/curriculum",
-      "canonical_url": "https://github.com/cncf/curriculum/blob/master/CKAD_Curriculum_v1.37.pdf",
+      "page_title": "curriculum/CKAD_Curriculum.pdf at main · cncf/curriculum",
+      "canonical_url": "https://github.com/cncf/curriculum/blob/main/CKAD_Curriculum.pdf",
       "duration_signals": [],
-      "signal_fingerprint": "828de723064e86612be394abab1c29982bed269c8a954064e72513040b7ac963",
+      "signal_fingerprint": "b8d235e93d2da3c9dece2abba7cb8c37a660d190b6b16cc96c78bc135427a563",
       "error": ""
     },
     {
       "id": "cncf-cks-curriculum",
       "url": "https://github.com/cncf/curriculum/blob/master/CKS_Curriculum%20v1.34.pdf",
-      "checked_at": "2026-10-29T03:21:34+00:00",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://github.com/cncf/curriculum/blob/master/CKS_Curriculum%20v1.34.pdf",
-      "content_type": "text/html; charset=utf-8",
-      "page_title": "curriculum/CKS_Curriculum v1.34.pdf at master · cncf/curriculum",
-      "canonical_url": "https://github.com/cncf/curriculum/blob/master/CKS_Curriculum%20v1.34.pdf",
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "status": "missing",
+      "http_status": 404,
+      "final_url": "https://github.com/cncf/curriculum/blob/main/CKS_Curriculum%20v1.34.pdf",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "9f00edd67bbdbf38e87f3c564ffa65cc96fbae1622b5d0b5eaa23b8f26e36d83",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "cncf-cks-overview",
@@ -49332,16 +49328,16 @@
     {
       "id": "databricks-mlp-whizlabs",
       "url": "https://www.whizlabs.com/databricks-certified-machine-learning-professional/",
-      "checked_at": "2026-10-29T02:45:20+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://www.whizlabs.com/databricks-certified-machine-learning-professional/",
-      "content_type": "text/html; charset=utf-8",
+      "content_type": "",
       "page_title": "",
-      "canonical_url": "https://www.whizlabs.com/databricks-certified-machine-learning-professional/",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "dee56e9fca8fb8ea5351fb4c612d332f528105d043a72b9474802d7fed1fc8a1",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "databricks-spark-blueprint",
@@ -50682,18 +50678,16 @@
     },
     {
       "id": "dp-420-designing-and-implementing-cloud-native-applications-using-microsoft-a",
-      "url": "https://www.pluralsight.com/paths/designing-and-implementing-cloud-native-applications-using-microsoft-azure-cosmos-db-dp-420",
-      "checked_at": "2026-10-28T17:05:25+00:00",
+      "url": "https://www.pluralsight.com/paths/designing-and-implementing-cloud-native-applications-using-micro",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://www.pluralsight.com/paths/designing-and-implementing-cloud-native-applications-using-microsoft-azure-cosmos-db-dp-420",
+      "final_url": "https://www.pluralsight.com/paths/designing-and-implementing-cloud-native-applications-using-micro",
       "content_type": "text/html;charset=utf-8",
       "page_title": "Designing and Implementing Cloud-Native Applications using Microsoft Azure Cosmos DB (DP-420)",
-      "canonical_url": "https://www.pluralsight.com/paths/designing-and-implementing-cloud-native-applications-using-microsoft-azure-cosmos-db-dp-420",
-      "duration_signals": [
-        "9 Hours"
-      ],
-      "signal_fingerprint": "284aedeec4845b7c326407802aa85d53881a4f61734d2e2359ac03344247fffb",
+      "canonical_url": "https://www.pluralsight.com/paths/designing-and-implementing-cloud-native-applications-using-micro",
+      "duration_signals": [],
+      "signal_fingerprint": "de45231b4f18727360d6e41eaf0b112d302c0fa81daafe191c4fa6a36e13a844",
       "error": ""
     },
     {
@@ -51906,18 +51900,16 @@
     },
     {
       "id": "dp-700-pluralsight",
-      "url": "https://www.pluralsight.com/paths/implementing-data-engineering-solutions-using-microsoft-fabric-dp-700",
-      "checked_at": "2026-10-28T17:06:38+00:00",
+      "url": "https://www.pluralsight.com/paths/implementing-data-engineering-solutions-using-microsoft-fabric-d",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://www.pluralsight.com/paths/implementing-data-engineering-solutions-using-microsoft-fabric-dp-700",
+      "final_url": "https://www.pluralsight.com/paths/implementing-data-engineering-solutions-using-microsoft-fabric-d",
       "content_type": "text/html;charset=utf-8",
       "page_title": "Implementing Data Engineering Solutions Using Microsoft Fabric (DP-700)",
-      "canonical_url": "https://www.pluralsight.com/paths/implementing-data-engineering-solutions-using-microsoft-fabric-dp-700",
-      "duration_signals": [
-        "6 Hours"
-      ],
-      "signal_fingerprint": "40f4ddacc6ee94ca23c91ba3de02a6aeb918819cdf052ad0506d07b0ea0ca93f",
+      "canonical_url": "https://www.pluralsight.com/paths/implementing-data-engineering-solutions-using-microsoft-fabric-d",
+      "duration_signals": [],
+      "signal_fingerprint": "016c01c1bf7ad2252919ac247b51051c507b00ba580e7c7d90c68ab64dbd5fde",
       "error": ""
     },
     {
@@ -59385,16 +59377,16 @@
     {
       "id": "lf-lfcs-curriculum-path",
       "url": "https://training.linuxfoundation.org/wp-content/uploads/2024/10/LFCS.pdf",
-      "checked_at": "2026-10-29T04:04:17+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://training.linuxfoundation.org/wp-content/uploads/2024/10/LFCS.pdf",
-      "content_type": "application/pdf",
+      "content_type": "",
       "page_title": "",
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
-      "error": ""
+      "error": "Not Found"
     },
     {
       "id": "lf-lfcs-kodekloud",
@@ -66682,7 +66674,7 @@
     {
       "id": "nist-ir-8286-rev1",
       "url": "https://csrc.nist.gov/pubs/ir/8286/r1/final",
-      "checked_at": "2026-10-29T03:34:56+00:00",
+      "checked_at": "2026-12-20T18:53:53+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/ir/8286/r1/final",
@@ -66696,7 +66688,7 @@
     {
       "id": "nist-sp-800-53-rev5",
       "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
-      "checked_at": "2026-10-29T03:21:37+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
@@ -66831,7 +66823,7 @@
     {
       "id": "nse-2-cybersecurity-source-2",
       "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
-      "checked_at": "2026-10-29T00:18:14+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
@@ -68358,7 +68350,7 @@
     {
       "id": "nse-i-mssp-security-source-2",
       "url": "https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final",
-      "checked_at": "2026-10-29T02:32:30+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final",
@@ -68430,7 +68422,7 @@
     {
       "id": "nse-i-ot-security-source-3",
       "url": "https://csrc.nist.gov/pubs/sp/800/82/r3/final",
-      "checked_at": "2026-10-29T00:46:42+00:00",
+      "checked_at": "2026-12-20T18:53:53+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/sp/800/82/r3/final",
@@ -69163,16 +69155,16 @@
     },
     {
       "id": "openedg-jse-40-01-practice",
-      "url": "https://ums.edube.org/products/0-jsi-jse-4001-pt",
-      "checked_at": "2026-09-29T20:16:11+00:00",
+      "url": "https://ums.edube.org/products/0-jsi-jse-p",
+      "checked_at": "2026-12-20T19:02:45+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://ums.edube.org/products/0-jsi-jse-4001-pt",
+      "final_url": "https://ums.edube.org/products/0-jsi-jse-p",
       "content_type": "text/html; charset=UTF-8",
       "page_title": "OpenEDG - Store",
-      "canonical_url": "https://ums.edube.org/products/0-jsi-jse-4001-pt",
+      "canonical_url": "https://ums.edube.org/products/0-jsi-jse-p",
       "duration_signals": [],
-      "signal_fingerprint": "8ac6796ffeaf85b82d831822b74d8dfa559e4616254899fcfd17957d804b2131",
+      "signal_fingerprint": "1c3170cf05c1751aa379447b78fd425208c7b82ef4b407c68994a7e97c509cbf",
       "error": ""
     },
     {
@@ -70815,7 +70807,7 @@
     {
       "id": "panw-cloud-security-professional-source-2",
       "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
-      "checked_at": "2026-10-29T00:46:39+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/sp/800/218/final",
@@ -70955,7 +70947,7 @@
     {
       "id": "panw-cybersecurity-practitioner-source-2",
       "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
-      "checked_at": "2026-10-29T04:23:19+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/sp/800/207/final",
@@ -72076,7 +72068,7 @@
     {
       "id": "panw-xsiam-engineer-source-4",
       "url": "https://csrc.nist.gov/pubs/sp/800/92/final",
-      "checked_at": "2026-10-29T01:53:29+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/sp/800/92/final",
@@ -73033,16 +73025,16 @@
     {
       "id": "pl-400-official-labs",
       "url": "https://github.com/MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer",
-      "checked_at": "2026-10-28T17:07:01+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://github.com/MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer",
-      "content_type": "text/html; charset=utf-8",
-      "page_title": "GitHub - MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer",
-      "canonical_url": "https://github.com/MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "41ba8591fe1ae3f88fe8c590f6ef6b61f438a7fb7845aac2ba97f4a543390cc1",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "pl-400-oreilly-crash-course",
@@ -73258,18 +73250,16 @@
     },
     {
       "id": "pluralsight-ab-900",
-      "url": "https://www.pluralsight.com/paths/microsoft-365-copilot-and-agent-administration-fundamentals-ab-900",
-      "checked_at": "2026-10-28T15:46:04+00:00",
+      "url": "https://www.pluralsight.com/paths/microsoft-365-copilot-and-agent-administration-fundamentals-ab-9",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://www.pluralsight.com/paths/microsoft-365-copilot-and-agent-administration-fundamentals-ab-900",
+      "final_url": "https://www.pluralsight.com/paths/microsoft-365-copilot-and-agent-administration-fundamentals-ab-9",
       "content_type": "text/html;charset=utf-8",
       "page_title": "Microsoft 365 Copilot and Agent Administration Fundamentals (AB-900)",
-      "canonical_url": "https://www.pluralsight.com/paths/microsoft-365-copilot-and-agent-administration-fundamentals-ab-900",
-      "duration_signals": [
-        "9 Hours"
-      ],
-      "signal_fingerprint": "48a4b5624989f0cdcc4f90ac09fb4d8e610fcd099bf3f7046b434ae527b12fae",
+      "canonical_url": "https://www.pluralsight.com/paths/microsoft-365-copilot-and-agent-administration-fundamentals-ab-9",
+      "duration_signals": [],
+      "signal_fingerprint": "05ab2371563d1a449917f2243b41c5bf0db501eb75980587e191f08b73b2aa58",
       "error": ""
     },
     {
@@ -73557,18 +73547,16 @@
     },
     {
       "id": "pluralsight-isc2-cissp-2024-path",
-      "url": "https://www.pluralsight.com/paths/cisspr-certified-information-systems-security-professional-certification",
-      "checked_at": "2026-10-29T03:21:36+00:00",
+      "url": "https://www.pluralsight.com/paths/cisspr-certified-information-systems-security-professional-certi",
+      "checked_at": "2026-12-20T19:02:45+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://www.pluralsight.com/paths/cisspr-certified-information-systems-security-professional-certification",
+      "final_url": "https://www.pluralsight.com/paths/cisspr-certified-information-systems-security-professional-certi",
       "content_type": "text/html;charset=utf-8",
       "page_title": "CISSP® (Certified Information Systems Security Professional) Certification",
-      "canonical_url": "https://www.pluralsight.com/paths/cisspr-certified-information-systems-security-professional-certification",
-      "duration_signals": [
-        "37 Hours"
-      ],
-      "signal_fingerprint": "70bd185dca4e3c017ba9677f994cc55f5c238177c7b18ddcf609838bfc306eb9",
+      "canonical_url": "https://www.pluralsight.com/paths/cisspr-certified-information-systems-security-professional-certi",
+      "duration_signals": [],
+      "signal_fingerprint": "2978e22912b88052665f07788cb764212ffe0adbd05ab669ddedfa9ce1b5ff7e",
       "error": ""
     },
     {
@@ -73606,17 +73594,17 @@
     },
     {
       "id": "pluralsight-pl-900",
-      "url": "https://www.pluralsight.com/paths/microsoft-power-platform-fundamentals-pl-900",
-      "checked_at": "2026-10-28T19:10:28+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://www.pluralsight.com/paths/microsoft-power-platform-fundamentals-pl-900",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "url": "https://www.pluralsight.com/paths/pl-900-microsoft-power-platform-fundamentals",
+      "checked_at": "2026-12-20T19:02:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.pluralsight.com/paths/pl-900-microsoft-power-platform-fundamentals",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "PL-900: Microsoft Power Platform Fundamentals",
+      "canonical_url": "https://www.pluralsight.com/paths/pl-900-microsoft-power-platform-fundamentals",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
+      "signal_fingerprint": "953e8fa39d956e68444328d88418b53183c71c7e4f0c4639b47233667852aa4b",
+      "error": ""
     },
     {
       "id": "pluralsight-professional-javascript-path",
@@ -73655,18 +73643,16 @@
     {
       "id": "pluralsight-python-catalog",
       "url": "https://www.pluralsight.com/browse/software-development/python",
-      "checked_at": "2026-10-29T04:23:09+00:00",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://www.pluralsight.com/browse/software-development",
-      "content_type": "text/html;charset=utf-8",
-      "page_title": "Software Development & Programming Courses | Pluralsight",
-      "canonical_url": "https://www.pluralsight.com/browse/software-development",
-      "duration_signals": [
-        "5 minutes"
-      ],
-      "signal_fingerprint": "ed6aba11ec43b300cc2331bccf7c173dbb73739090e85e57dcdd98ca082cc847",
-      "error": ""
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "status": "missing",
+      "http_status": 404,
+      "final_url": "https://www.pluralsight.com/browse/software-development/python",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "pluralsight-python-essentials",
@@ -73784,16 +73770,16 @@
     {
       "id": "pluralsight-splunk-9-security-introduction",
       "url": "https://www.pluralsight.com/courses/splunk-9-splunk-security-introduction",
-      "checked_at": "2026-09-29T17:47:01+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://www.pluralsight.com/courses/splunk-9-splunk-security-introduction",
-      "content_type": "text/html;charset=utf-8",
-      "page_title": "Splunk 9: Introduction to Splunk for Security Detection and Monitoring",
-      "canonical_url": "https://www.pluralsight.com/courses/splunk-9-splunk-security-introduction",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "ab2a8c4adb51a2a1113110f298e0c4eee7a3e1a7781ddbc7e1c62b18e9abb1f9",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "pluralsight-terraform-associate-004-path",
@@ -76889,18 +76875,16 @@
     },
     {
       "id": "sc-300-pluralsight-path",
-      "url": "https://www.pluralsight.com/paths/microsoft-certified-identity-and-access-administrator-associate-sc-300",
-      "checked_at": "2026-10-28T17:49:02+00:00",
+      "url": "https://www.pluralsight.com/paths/microsoft-certified-identity-and-access-administrator-associate-",
+      "checked_at": "2026-12-20T19:02:44+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://www.pluralsight.com/paths/microsoft-certified-identity-and-access-administrator-associate-sc-300",
+      "final_url": "https://www.pluralsight.com/paths/microsoft-certified-identity-and-access-administrator-associate-",
       "content_type": "text/html;charset=utf-8",
       "page_title": "Microsoft Certified: Identity and Access Administrator Associate (SC-300)",
-      "canonical_url": "https://www.pluralsight.com/paths/microsoft-certified-identity-and-access-administrator-associate-sc-300",
-      "duration_signals": [
-        "10 Hours"
-      ],
-      "signal_fingerprint": "72af18771d85d2f93314cac1d488cf5679a58e8739879b15974db44b51456664",
+      "canonical_url": "https://www.pluralsight.com/paths/microsoft-certified-identity-and-access-administrator-associate-",
+      "duration_signals": [],
+      "signal_fingerprint": "cc113ba32b6f00c4b9f9353ca1c3cd94b0f00a0d38d3f2349ff05dba9054b9f8",
       "error": ""
     },
     {
@@ -77738,18 +77722,16 @@
     {
       "id": "sc-500-pluralsight-az500-legacy",
       "url": "https://www.pluralsight.com/paths/az-500-microsoft-azure-security-technologies",
-      "checked_at": "2026-10-28T19:10:53+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://www.pluralsight.com/paths/az-500-microsoft-azure-security-technologies",
-      "content_type": "text/html;charset=utf-8",
-      "page_title": "AZ-500 Microsoft Azure Security Technologies",
-      "canonical_url": "https://www.pluralsight.com/paths/az-500-microsoft-azure-security-technologies",
-      "duration_signals": [
-        "5 Hours"
-      ],
-      "signal_fingerprint": "76aeaff4f8d37a3d3a9e9a76cb1d633ecf831c9e5134f00460909d60df7d0bd8",
-      "error": ""
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "sc-500-policy-effects",
@@ -78509,7 +78491,7 @@
     {
       "id": "snowflake-ges-c02-certification",
       "url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/",
-      "checked_at": "2026-10-29T03:34:53+00:00",
+      "checked_at": "2026-12-20T19:04:36+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/",
@@ -78759,7 +78741,7 @@
     {
       "id": "splk-5003-source-1",
       "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
-      "checked_at": "2026-10-29T03:21:37+00:00",
+      "checked_at": "2026-12-20T18:53:52+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
@@ -86015,16 +85997,16 @@
     {
       "id": "g04-pluralsight-pl900-introduction",
       "url": "https://www.pluralsight.com/courses/intro-microsoft-power-platform-fundamentals-900",
-      "checked_at": "2026-10-28T19:25:27+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://www.pluralsight.com/courses/intro-microsoft-power-platform-fundamentals-900",
-      "content_type": "text/html;charset=utf-8",
-      "page_title": "Introduction to the Microsoft Power Platform Fundamentals (PL-900)",
-      "canonical_url": "https://www.pluralsight.com/courses/intro-microsoft-power-platform-fundamentals-900",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "23150fcfe449dc578f7085a85b5ac502b3413f0cd16c8efab003b46bf5a7a284",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "ab250-supervisor-controls-unit",
@@ -89687,16 +89669,16 @@
     {
       "id": "panw-scm-get-started",
       "url": "https://docs.paloaltonetworks.com/strata-cloud-manager/navigation/get-started",
-      "checked_at": "2026-10-29T00:46:43+00:00",
-      "status": "ok",
-      "http_status": 200,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "status": "missing",
+      "http_status": 404,
       "final_url": "https://docs.paloaltonetworks.com/strata-cloud-manager/navigation/get-started",
-      "content_type": "text/html",
-      "page_title": "Get Started with Strata Cloud ManagerClear",
-      "canonical_url": "https://docs.paloaltonetworks.com/strata-cloud-manager/navigation/get-started",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
       "duration_signals": [],
-      "signal_fingerprint": "f488119f52a1ff72ecc5b5a2aa7cbc673529e13ae20fd2177fb39b142a568184",
-      "error": ""
+      "signal_fingerprint": "",
+      "error": "Not Found"
     },
     {
       "id": "c1000-185-watsonx-dev-tutorial",
@@ -91213,17 +91195,17 @@
     },
     {
       "id": "fortinet-exam-prices-nov2026",
-      "url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000671071-what-will-be-the-exam-prices-and-recertification-assessments-after-july-15-2026",
-      "checked_at": "2026-10-29T02:32:32+00:00",
-      "status": "blocked",
-      "http_status": 302,
-      "final_url": "https://helpdesk.training.fortinet.com/freshid/authorize_callback?hd=https://helpdesk.training.fortinet.com&error=login_required&error_description=user_login_is_required",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000672897",
+      "checked_at": "2026-12-20T19:02:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000672897",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "NSE Certification Program Notice - Changes to Exam Fees",
+      "canonical_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000672897-nse-certification-program-notice-changes-to-exam-fees",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Fortinet public help article is indexed and readable through the web source, but automated HTTP is redirected to login_required; recorded as access-limited."
+      "signal_fingerprint": "83483ff9ac4951bdbe58dd14875106ef9df8a324e46730394ce3e73e2000a6dc",
+      "error": ""
     },
     {
       "id": "fortinet-nse8-renewal-points-2026",
@@ -92249,7 +92231,7 @@
     {
       "id": "pcei-practice-store",
       "url": "https://ums.edube.org/products/pcei-exam-prep",
-      "checked_at": "2026-10-29T05:24:32+00:00",
+      "checked_at": "2026-12-20T18:53:53+00:00",
       "status": "missing",
       "http_status": 404,
       "final_url": "https://ums.edube.org/products/pcei-exam-prep",
@@ -93027,34 +93009,34 @@
     },
     {
       "id": "microsoftlearning-ado-mcp-lab",
-      "url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/02-manage-ado-using-mcp-server.html",
-      "checked_at": "2026-10-29T15:13:02+00:00",
+      "url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/manage-ado-using-mcp-server.html",
+      "checked_at": "2026-12-20T19:02:45+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/02-manage-ado-using-mcp-server.html",
+      "final_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/manage-ado-using-mcp-server.html",
       "content_type": "text/html; charset=utf-8",
       "page_title": "Managing Azure DevOps Projects through Azure DevOps MCP Server | DevOps and Platform Engineering",
-      "canonical_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/02-manage-ado-using-mcp-server.html",
+      "canonical_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/manage-ado-using-mcp-server.html",
       "duration_signals": [
         "approximately 30 minutes"
       ],
-      "signal_fingerprint": "f09e3f85941242f0db07486bc298d8ecb402cef98da2710c42547348cf739e28",
+      "signal_fingerprint": "766e151bd7e3136e3d485e7197806d6082a84289d315797684762b66a04f006f",
       "error": ""
     },
     {
       "id": "microsoftlearning-agentic-boards-lab",
-      "url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/01-ai-assisted-azure-boards.html",
-      "checked_at": "2026-10-29T15:13:02+00:00",
+      "url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/ai-assisted-azure-boards.html",
+      "checked_at": "2026-12-20T19:02:45+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/01-ai-assisted-azure-boards.html",
+      "final_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/ai-assisted-azure-boards.html",
       "content_type": "text/html; charset=utf-8",
       "page_title": "AI-assisted work item management in Azure Boards | DevOps and Platform Engineering",
-      "canonical_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/01-ai-assisted-azure-boards.html",
+      "canonical_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/ai-assisted-azure-boards.html",
       "duration_signals": [
         "approximately 45 minutes"
       ],
-      "signal_fingerprint": "e188ac515e6c635dcaf42d54600636a743f880910a139e836a9329beb5dd0bb7",
+      "signal_fingerprint": "f4c58a75a377d04c6d6e6dd14ee5f92dcef3a23b166fc6e1f5d3f2dd68902aa6",
       "error": ""
     },
     {
@@ -93087,36 +93069,37 @@
     },
     {
       "id": "microsoftlearning-multiagent-iac-lab",
-      "url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/06-transition-traditional-ops-using-agent-automation.html",
-      "checked_at": "2026-10-29T15:13:02+00:00",
+      "url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/transition-traditional-ops-using-agent-automation.html",
+      "checked_at": "2026-12-20T19:02:45+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/06-transition-traditional-ops-using-agent-automation.html",
+      "final_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/transition-traditional-ops-using-agent-automation.html",
       "content_type": "text/html; charset=utf-8",
       "page_title": "Compose a Multi-Agent solution for Azure Infrastructure | DevOps and Platform Engineering",
-      "canonical_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/06-transition-traditional-ops-using-agent-automation.html",
+      "canonical_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/transition-traditional-ops-using-agent-automation.html",
       "duration_signals": [
         "5 minutes",
         "approximately 45 minutes"
       ],
-      "signal_fingerprint": "22bb40a4669468ef2cf0ce25a44a6a19659612e294fa565b8a2f067c4a9fc69b",
+      "signal_fingerprint": "d4b81d6b4cd1d84acbc5a96e3d2ae847083d24145ea77e3ab97fbcb1954e88fc",
       "error": ""
     },
     {
       "id": "microsoftlearning-sre-agent-lab",
-      "url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/03-optimize-azure-reliability-using-sre-agent.html",
-      "checked_at": "2026-10-29T15:13:02+00:00",
+      "url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/optimize-azure-reliability-using-sre-agent.html",
+      "checked_at": "2026-12-20T19:02:45+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/03-optimize-azure-reliability-using-sre-agent.html",
+      "final_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/optimize-azure-reliability-using-sre-agent.html",
       "content_type": "text/html; charset=utf-8",
       "page_title": "Optimizing Azure Reliability using Azure SRE Agent | DevOps and Platform Engineering",
-      "canonical_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/03-optimize-azure-reliability-using-sre-agent.html",
+      "canonical_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/optimize-azure-reliability-using-sre-agent.html",
       "duration_signals": [
         "10 minutes",
-        "approximately 45 minutes"
+        "15 minutes",
+        "5 minutes"
       ],
-      "signal_fingerprint": "06577dbbbf2df4de4ee6328a5019fb2cc547973c53adcdbdcef973e5308daf73",
+      "signal_fingerprint": "1972907da62a938ff34bd636838043864e0c43ee7efeb1739f70048c0f527b3e",
       "error": ""
     },
     {
@@ -93972,11 +93955,11 @@
     },
     {
       "id": "cncf-cks-curriculum-2026-11",
-      "url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKS_Curriculum%20v1.37.pdf",
-      "checked_at": "2026-11-24T02:27:45+00:00",
+      "url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKS_Curriculum.pdf",
+      "checked_at": "2026-12-20T19:02:45+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKS_Curriculum%20v1.37.pdf",
+      "final_url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKS_Curriculum.pdf",
       "content_type": "application/octet-stream",
       "page_title": "",
       "canonical_url": "",
@@ -94422,6 +94405,104 @@
       "canonical_url": "https://aiskillsnavigator.microsoft.com/credentials/cert-c8cd10e21263eb422163f34e3672bc61b015f187af7467ca6355b4c3f02cd88a",
       "duration_signals": [],
       "signal_fingerprint": "af24a541129ea3c76f8c795992bafee79643519595ede69dbee629a7124923d2",
+      "error": ""
+    },
+    {
+      "id": "1z0-830-blueprint-2026-12",
+      "url": "https://mylearn.oracle.com/ou/learning-path/become-a-java-se-21-developer/138845",
+      "checked_at": "2026-12-20T19:02:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://mylearn.oracle.com/ou/learning-path/become-a-java-se-21-developer/138845",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Oracle MyLearn",
+      "canonical_url": "https://mylearn.oracle.com/ou/learning-path/become-a-java-se-21-developer/138845",
+      "duration_signals": [],
+      "signal_fingerprint": "8957f9c363f50a6b5f258d431ecaf150c1cd120f1c11534c837f8d89f58255d8",
+      "error": ""
+    },
+    {
+      "id": "aws-proton-retirement-2026-12",
+      "url": "https://docs.aws.amazon.com/general/latest/gr/full_shutdown_services.html",
+      "checked_at": "2026-12-20T19:02:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://docs.aws.amazon.com/general/latest/gr/full_shutdown_services.html",
+      "content_type": "text/html",
+      "page_title": "Services in Full Shutdown - AWS General ReferenceServices in Full Shutdown - AWS General Reference",
+      "canonical_url": "https://docs.aws.amazon.com/general/latest/gr/full_shutdown_services.html",
+      "duration_signals": [],
+      "signal_fingerprint": "2d9540b6d2da719819d9d4c900d85fed4f7b7482b2ecacd9223669b7f2cef48f",
+      "error": ""
+    },
+    {
+      "id": "gmp-rational-functions-2026-12",
+      "url": "https://gmplib.org/manual/Rational-Number-Functions.html",
+      "checked_at": "2026-12-20T19:02:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://gmplib.org/manual/Rational-Number-Functions.html",
+      "content_type": "text/html",
+      "page_title": "Rational Number Functions (GNU MP 6.3.0)",
+      "canonical_url": "https://gmplib.org/manual/Rational-Number-Functions.html",
+      "duration_signals": [],
+      "signal_fingerprint": "404c4e91f78c9c06effebae2d8e2927a88cc857c0cd81040291706e9cd1661f1",
+      "error": ""
+    },
+    {
+      "id": "pcad-practice-kit-2026-12",
+      "url": "https://ums.edube.org/products/1-pi-pcad-p",
+      "checked_at": "2026-12-20T19:02:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://ums.edube.org/products/1-pi-pcad-p",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "OpenEDG - Store",
+      "canonical_url": "https://ums.edube.org/products/1-pi-pcad-p",
+      "duration_signals": [],
+      "signal_fingerprint": "393bf3f2970d4835004f2f63f2061a5b4975b6ea5bbc2fceb6df68b442ad1460",
+      "error": ""
+    },
+    {
+      "id": "pced-practice-kit-2026-12",
+      "url": "https://ums.edube.org/products/0-pi-pced-p",
+      "checked_at": "2026-12-20T19:02:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://ums.edube.org/products/0-pi-pced-p",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "OpenEDG - Store",
+      "canonical_url": "https://ums.edube.org/products/0-pi-pced-p",
+      "duration_signals": [],
+      "signal_fingerprint": "af35871c387dc92256833c3d2f7ce7bbfc2d48d4c1a5b3d704c68ed94af772f6",
+      "error": ""
+    },
+    {
+      "id": "pcei-practice-store-2026-12",
+      "url": "https://ums.edube.org/products/0-pi-pcei-p",
+      "checked_at": "2026-12-20T19:02:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://ums.edube.org/products/0-pi-pcei-p",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "OpenEDG - Store",
+      "canonical_url": "https://ums.edube.org/products/0-pi-pcei-p",
+      "duration_signals": [],
+      "signal_fingerprint": "c013f9aeb2957b48e872710a59e8839ba39fbe798b55a81c88d1fc8e5183e6fc",
+      "error": ""
+    },
+    {
+      "id": "snowflake-ges-c03-transition",
+      "url": "https://publish-p93462-e887935.adobeaemcloud.com/content/dam/GenAIGES-C03FAQS.pdf",
+      "checked_at": "2026-12-20T19:05:49+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://publish-p93462-e887935.adobeaemcloud.com/content/dam/GenAIGES-C03FAQS.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
       "error": ""
     }
   ]

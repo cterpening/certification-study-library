@@ -1,7 +1,7 @@
 ---
 exam_code: 1Z0-830
 vendor_id: oracle
-official_blueprint: https://learn.oracle.com/ols/learning-path/become-a-java-se-21-developer/117252/138845
+official_blueprint: https://mylearn.oracle.com/ou/learning-path/become-a-java-se-21-developer/138845
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
@@ -13,7 +13,7 @@ upcoming_change_checked: 2026-10-28
 
 # 1Z0-830 Oracle Java SE 21 Developer Professional Study Guide
 
-> **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** This guide maps Oracle University's current public Java SE 21 learning-path scope checked October 28, 2026. It is unofficial and may contain errors. The [official Java SE 21 Developer learning path](https://learn.oracle.com/ols/learning-path/become-a-java-se-21-developer/117252/138845) is authoritative.
+> **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** This guide maps Oracle University's current public Java SE 21 learning-path scope checked October 28, 2026. It is unofficial and may contain errors. The [official Java SE 21 Developer learning path](https://mylearn.oracle.com/ou/learning-path/become-a-java-se-21-developer/138845) is authoritative.
 
 **Assessment contract exposed by the current path:** Java SE 21 Developer Professional, exam 1Z0-830, 120 minutes.<br>
 **Published high-level scope:** object-oriented and functional programming; inheritance, encapsulation, polymorphism, and generics; values; program flow and exceptions; streams, arrays, collections, concurrency, parallelism, I/O, and localization; modules, packaging, and deployment.<br>
@@ -137,6 +137,6 @@ This is a selective learning path, not a complete list of Java resources.
 
 | Resource | Access | Estimated time |
 |---|---|---:|
-| [Official Java SE 21 Developer learning path](https://learn.oracle.com/ols/learning-path/become-a-java-se-21-developer/117252/138845) | Oracle account/subscription may be required for course content | **40+ hours** as published by Oracle University |
+| [Official Java SE 21 Developer learning path](https://mylearn.oracle.com/ou/learning-path/become-a-java-se-21-developer/138845) | Oracle account/subscription may be required for course content | **40+ hours** as published by Oracle University |
 | [Java SE 21 API documentation](https://docs.oracle.com/en/java/javase/21/docs/api/index.html) | Public | **15–25 hours** of targeted API reading while coding |
 | Eight labs in this guide | Local JDK 21 | **24–36 hours** plus two timed reviews |

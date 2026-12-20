@@ -1,4 +1,4 @@
-Skills measured as of June 30, 2026
+Skills measured as of December 18, 2026
 Audience profile
 As a candidate for this exam, you implement Dynamics 365 Business
 Central. Candidates configure the core application, create companies,
@@ -168,10 +168,10 @@ Process payment registrations
 Apply ledger entries and undo applied entries
 Reverse posted journals
 Perform bank account reconciliation
-Process recurring transactions by using the recurring journals
+Process recurring transactions by using recurring journals
 Use general ledger allocations
 Adjust currency exchange rates
-Correct posted dimensions using the Dimension Correction Tool
+Correct posted dimensions using the Dimension Correction feature
 Revalue general ledger account balances
 Process fixed asset transactions
 Process fixed asset acquisitions

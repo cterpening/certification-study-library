@@ -17,7 +17,7 @@ upcoming_change_checked: 2026-10-28
 
 > **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** Objective coverage, citations, volatility labels, links, and exam-integrity compliance were reviewed on October 28, 2026 across all 27 detailed objectives; this is not a guarantee that the guide is error-free or current after that date. See the [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#terraform-authoring-operations-professional-coverage-record). The [official HashiCorp Advanced exam content list](https://developer.hashicorp.com/terraform/tutorials/pro-cert/adv-review) is authoritative.
 
-**Current baseline:** Terraform Authoring and Operations Advanced, Terraform 1.6 and AWS-provider exam version; verified September 28, 2026<br>
+**Current baseline:** Terraform Authoring and Operations Advanced, Terraform 1.6, with AWS and Azure provider versions. The examples below focus on AWS<br>
 **Upcoming blueprint change:** None announced. Both AWS and Azure provider exam versions are now available for the same Terraform Advanced credential.<br>
 **Official source:** [Terraform Authoring and Operations Advanced content list](https://developer.hashicorp.com/terraform/tutorials/pro-cert/adv-review)
 
@@ -56,11 +56,11 @@ HashiCorp publishes six domains and detailed subobjectives without percentage we
 | 5. Configure and use Terraform providers | Not published | Plugin architecture, aliases, sourcing, upgrades, authentication, and troubleshooting |
 | 6. Collaborate on infrastructure as code using HCP Terraform | Not published | Runs, workspaces, access, dynamic credentials, policy, and governance; multiple-choice only |
 
-The [September 28 review](../docs/research/2026-09-28-terraform-authoring-operations-professional-deep-review.md) maps all 27 subobjectives; accepted snapshots remain unchanged. The [certification page](https://developer.hashicorp.com/certifications/terraform-advanced) specifies **Terraform 1.6**, even though Associate (004) tests 1.12. Use the correct documentation version for the selected exam environment. Ephemeral values (1.10+), write-only arguments (1.11+) and test-provider mocking (1.7+) are newer practical context, not usable 1.6 syntax.
+The [September 28 review](../docs/research/2026-09-28-terraform-authoring-operations-professional-deep-review.md) maps all 27 subobjectives; the objective list remains unchanged. The [certification page](https://developer.hashicorp.com/certifications/terraform-advanced) specifies **Terraform 1.6**, even though Associate (004) tests 1.12. Use the correct documentation version for the selected exam environment. Ephemeral values (1.10+), write-only arguments (1.11+) and test-provider mocking (1.7+) are newer practical context, not usable 1.6 syntax.
 
 ## Exam operating model
 
-The current exam uses AWS resources. HashiCorp's content list names the provider resources and documentation available for that version. The practice-lab catalog already includes an Azure import exercise; that is preparation material, not proof that the Azure exam can be booked. The announced Azure version changes provider syntax and cloud-resource behavior, not the durable Terraform domains. **VERIFY CURRENT:** provider-version availability, the resources exposed in the environment, permitted documentation, keyboard constraints, and exam delivery details immediately before scheduling. The library will recheck the late-2026 Azure announcement on October 28; this is a review checkpoint, not a vendor launch date.
+Choose AWS or Azure before practice. The same Terraform domains apply across both versions. Use the resource list for the selected provider when rehearsing imports, state changes and troubleshooting. **VERIFY CURRENT** for the provider version, permitted documentation, keyboard constraints and delivery details.
 
 Treat each lab as a small production change:
 

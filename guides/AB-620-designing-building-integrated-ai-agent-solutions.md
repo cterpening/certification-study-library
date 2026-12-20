@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-11-23
-upcoming_change_status: scheduled
-upcoming_change_checked: 2026-11-20
+last_verified: 2026-12-20
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-20
 ---
 
 # AB-620 Designing and Building Integrated AI Agent Solutions in Copilot Studio Study Guide
@@ -19,9 +19,8 @@ upcoming_change_checked: 2026-11-20
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles this complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-03.md#ab-620) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#ab-620-coverage-record). Source limits and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620) is authoritative.
 
-**Current baseline:** The study-guide page shows last updated October 16, 2026; Microsoft publishes no separate skills-effective date. All 44 detailed objective wordings match the accepted baseline checked October 28, 2026. Page metadata is not an effective exam-revision date.<br>
+**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620) now lists these skills. **VERIFY CURRENT** for other languages. The December 20 check covers scope, with full technical and human review pending.<br>
 **Exam state:** Active (no longer labeled beta on the credential page) as verified September 28, 2026.<br>
-**Upcoming English outline — December 18, 2026.** The exam notice calls the upcoming runtime “GHCP.” The product documentation uses Microsoft Copilot harness. The original Standard-harness lessons remain available through Learn search. Use the current objective map for preparation before that date. Check the language and version for your appointment. The [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-01.md#ab-620) identify the announced edition and its domain weights.<br>
 **Training availability:** The official self-paced paths and three-day English AB-620T00-A course page are live as checked October 28, 2026. Provider delivery dates and availability vary; the earlier September 30 scheduled-date note is historical.<br>
 **Official source:** [AB-620 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620)
 
@@ -49,7 +48,7 @@ The [Microsoft Copilot harness agent overview](https://learn.microsoft.com/en-us
 
 The [AI at Work roadmap transition](https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/08/25/one-always-on-roadmap-dynamics-365-power-platform-and-dataverse-join-the-ai-at-work-roadmap/) changes where future Power Platform and Dynamics capabilities are announced, not the current AB-620 blueprint. Use the roadmap for discovery and current Learn pages for implementation. The independent courses in Places to learn can add demonstrations; flag any older product vocabulary and map it to the current object model before relying on it.
 
-The [September deep review](../docs/research/2026-09-28-ab-620-deep-review.md) maps all **44 unchanged detailed objectives**. It adds six worked examples, two labs, 48 answered checks, and two blog exercises. Current implementation changes include Activity-protocol prerequisites, harness-specific Fabric integration, preview approval packaging limits, and expanded evaluation methods. No cloud lab was executed during this review.
+The [September deep review](../docs/research/2026-09-28-ab-620-deep-review.md) maps the **44 earlier objectives**. It adds six worked examples, two labs, 48 answered checks, and two blog exercises. Current implementation changes include Activity-protocol prerequisites, harness-specific Fabric integration, preview approval packaging limits, and expanded evaluation methods. No cloud lab was executed during this review.
 
 The [credential page](https://learn.microsoft.com/en-us/credentials/certifications/ai-agent-builder-associate/) lists **120 minutes**, English and 12 other languages, and now directs candidates to the sign-in AI Skills Navigator Practice Assessment. Course release dates and third-party mock-test timing do not define the exam's availability or duration. **VERIFY CURRENT:** exam logistics and assessment access.
 
@@ -59,22 +58,27 @@ The target candidate is a professional developer or advanced builder who integra
 
 | Official domain | Weight | Central question |
 |---|---:|---|
-| Plan and configure agent solutions | 30–35% | How should audience, identity, governance, flows, topics, responses, state, and tools fit together? |
-| Integrate and extend agents in Copilot Studio | 40–45% | Which knowledge, connector, API, MCP, computer-use, multi-agent, Fabric, Foundry, and Azure integration is appropriate? |
-| Test and manage agents | 20–25% | How are quality, telemetry, solution dependencies, configuration, and controlled promotion managed? |
+| Plan and configure agent solutions | 50–55% | Which workflow, skill, model, memory and access choices suit this audience? |
+| Integrate and extend agents in Copilot Studio | 20–25% | Which tool, enterprise data source or connected agent should handle the request? |
+| Test and manage agents | 25–30% | How are quality, telemetry, solution dependencies, configuration, and controlled promotion managed? |
 
-### Complete objective-to-guide map
+### December objective map and readiness exercise
 
-| Published objective area | Primary coverage | Practice evidence |
+**VERIFY CURRENT.** The [exam notice](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620) still describes migration to the Microsoft Copilot harness (formerly GitHub Copilot harness) as in progress. Check the runtime before using a lesson. Standard-harness topics, agent flows and computer use below give related implementation context.
+
+| Objective area | Where to practice | Evidence to produce |
 |---|---|---|
-| Plan enterprise integration, identity, channels, deployment, responsible AI, security/governance, reusable components, and internal/external audience design | Sections 1–2 | All scenarios; Labs 1–2 |
-| Create and monitor agent flows with HITL, connectors, inputs/outputs, and error handling | Section 3 | Scenarios 1 and 3; Labs 2–3 |
-| Configure topics, formatting, tools, prompts, knowledge, HTTP, generative answers, Adaptive Cards, and variables | Section 3 | All scenarios; Labs 2–3 |
-| Connect Copilot/Power Platform connectors, Azure AI Search, computer use, MCP, custom connectors, and REST APIs | Section 4 | Scenarios 1–2; Labs 4–5 |
-| Design multi-agent collaboration with child, connected, Foundry, Fabric, and A2A agents | Section 5 | Scenarios 2–3; Lab 6 |
-| Configure Azure AI Search with Foundry, Foundry model-catalog prompts, and Application Insights monitoring | Sections 4–6 | Scenarios 2–3; Labs 4 and 7 |
-| Create test sets, select evaluation methods, and review results | Section 6 | All scenarios; Lab 7 |
-| Package agents in solutions, use environment variables, and implement/extend Power Platform Pipelines | Section 7 | All scenarios; Lab 8 |
+| Audience, integration, identity, channels, deployment and responsible AI | Sections 1–2 | Two users with different rights and a denied operation |
+| Workflows, skills, behavior, memory and model choice | Exercise below and Sections 2–3 | Run history, skill instructions and a user-isolation check |
+| Connectors, MCP, workflows as tools, Foundry IQ, Fabric IQ and connected agents | Exercise below and Sections 4–5 | Tool and data boundary for each request |
+| Test sets, evaluation methods and model comparison | Section 6 | Results by model and failure class |
+| Solutions, environment variables and pipeline extensions | Section 7 | Deployment record and a target-environment test |
+
+**Practice with a returns assistant.** Design a workflow that accepts an order ID and returns a decision and reference. Have a connector check the order. Route exceptions to a human approver and log the failed step on timeout. Inspect the run before retrying to avoid a second refund. Create or upload a reusable skill with instructions naming the lookup tool and the existing returns agent to consult. Reference the skill in the parent agent’s instructions. Keep the permission check at the action boundary.
+
+Allow user-specific memory for a display preference and test with a second account. If the second account sees the first preference, stop deployment. Keep approval and payment state in the business system. In the exercise, route policy retrieval to a Foundry IQ knowledge base and structured business questions to a Fabric IQ model. Contrast an MCP tool invocation with a workflow that waits for approval. Document the identity and permitted records for each route.
+
+**Decision check.** Run the same test set against two model candidates. Compare grounded answers, tool choice and denied requests. Reject a candidate that issues an unauthorized refund even if it scores higher overall. Add the existing agent to a solution, put the target endpoint in an environment variable and extend the deployment pipeline with an approval gate. Repeat the denial test after promotion.
 
 ## 1. Establish the correct Copilot Studio experience
 

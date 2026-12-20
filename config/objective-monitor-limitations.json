@@ -114,6 +114,16 @@
       "reason": "The registered English MLA-C01 HTML is unavailable during the language-specific transition. The registered English PDF and three localized official C01 outlines identify the version.",
       "review_route": "docs/SOURCE-FRESHNESS.md",
       "last_reviewed": "2026-11-23"
+    },
+    {
+      "codes": [
+        "200-301",
+        "200-901"
+      ],
+      "expected_error": "HTTPError: HTTP Error 403: Forbidden",
+      "reason": "The December 8 Actions runner received HTTP 403 from both Cisco exam pages. Local reads on December 20 succeeded. On this exact denial, manually compare the Cisco overview and linked blueprint. Other failures remain errors.",
+      "review_route": "docs/SOURCE-FRESHNESS.md",
+      "last_reviewed": "2026-12-20"
     }
   ]
 }

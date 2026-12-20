@@ -205,7 +205,7 @@ def extract_skills_section(page_html: str) -> str:
     # Learn also links to these sections from its introductory resource table.
     start = next((
         i for i, line in enumerate(lines)
-        if line.casefold().startswith("skills measured as of ")
+        if line.casefold().startswith(("skills measured as of ", "skills at a glance as of "))
         or line.casefold() == "skills at a glance"
     ), None)
     if start is None:
@@ -617,7 +617,8 @@ def extract_comptia_objectives(page_html: str) -> str:
             tuple(prefix.casefold() for prefix in COMPTIA_DETAIL_PREFIXES)
         )
     ]
-    objectives = lines[objective_index:]
+    # The discount link is a global footer item added to existing summaries.
+    objectives = [line for line in lines[objective_index:] if line != "Customer Discount Program"]
     weighted = [line for line in objectives if re.search(r"\(\d+%\)$", line)]
     if not any(line.startswith("Exam series code:") for line in details) or len(weighted) < 4:
         raise ValueError("Extracted CompTIA objective section was unexpectedly short")
@@ -828,8 +829,9 @@ def extract_cisco_objectives(page_html: str) -> str:
         (
             index
             for index, line in enumerate(lines)
-            if re.match(r"^\d{3}-\d{3}\b", line)
-            or line in {"CCNA", "CCNA Automation"}
+            if (re.match(r"^\d{3}-\d{3}\b", line) or line in {"CCNA", "CCNA Automation"})
+            and not line.endswith(" - Cisco")
+            and "Overview" in lines[index + 1 : index + 8]
         ),
         None,
     )
@@ -837,7 +839,7 @@ def extract_cisco_objectives(page_html: str) -> str:
         raise ValueError("Could not find Cisco exam identity")
     end = find_first(
         lines,
-        ("Get the most from your learning journey", "We're here to help"),
+        ("Get the most from your learning journey", "We're here to help", "12 Days of Learning"),
         start + 1,
     )
     if end is None:
@@ -2124,7 +2126,9 @@ def oracle_scope_lines(payload: dict[str, object]) -> list[str]:
         (
             index + 1
             for index, line in enumerate(lines)
-            if line.casefold().startswith("skills you will learn")
+            if line.casefold().startswith((
+                "skills you will learn", "upon completion of this learning path, you will be able to"
+            ))
         ),
         None,
     )
@@ -2134,7 +2138,7 @@ def oracle_scope_lines(payload: dict[str, object]) -> list[str]:
                 index
                 for index in range(start, len(lines))
                 if lines[index].casefold().startswith(
-                    ("this learning path", "target personas", "instructor")
+                    ("this learning path", "target personas", "instructor", "this course is intended for")
                 )
             ),
             len(lines),
@@ -2366,7 +2370,11 @@ def load_config(path: Path, vendor_path: Path) -> list[dict[str, str]]:
 
 
 def snapshot_path(snapshot_dir: Path, code: str) -> Path:
-    return snapshot_dir / f"{code.lower()}-official-objectives.txt"
+    # Early Snowflake objectives used uppercase codes. On Linux a new
+    # lowercase path would report a missing baseline on every CI run.
+    canonical = snapshot_dir / f"{code.lower()}-official-objectives.txt"
+    legacy = snapshot_dir / f"{code.upper()}-official-objectives.txt"
+    return legacy if not canonical.exists() and legacy.is_file() else canonical
 
 
 def status_snapshot_path(snapshot_dir: Path, code: str) -> Path:

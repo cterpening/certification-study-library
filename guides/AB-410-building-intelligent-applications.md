@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-11-23
-upcoming_change_status: scheduled
-upcoming_change_checked: 2026-11-20
+last_verified: 2026-12-20
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-20
 ---
 
 # AB-410 Building Intelligent Applications Study Guide
@@ -19,8 +19,7 @@ upcoming_change_checked: 2026-11-20
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles this complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-05.md#ab-410) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#ab-410-coverage-record). Source limits and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410) is authoritative.
 
-**Current baseline:** Official study guide last updated October 16, 2026; Microsoft does not publish a separate skills-effective date on this blueprint. The 48 detailed objectives match the accepted objective wording.<br>
-**Upcoming English outline — December 18, 2026.** Use the current objective map for preparation before that date. Check the language and version for your appointment. The [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-01.md#ab-410) identify the announced edition and its domain weights.<br>
+**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410) now lists these skills. **VERIFY CURRENT** for other languages. The December 20 check covers scope, with full technical and human review pending.<br>
 **Lifecycle:** The 120-minute exam, currently listed in 13 languages, and [Intelligent Applications Builder Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/intelligent-applications-builder-associate/) are active. The adjacent Power Platform Functional Consultant Associate credential [retired August 31, 2026](https://learn.microsoft.com/en-us/credentials/support/credential-retirement); Microsoft's [retired-course catalog](https://learn.microsoft.com/en-us/credentials/certifications/retired-courses) names AB-410T00 as the replacement for the retired PL-200T00 course, not as a one-to-one replacement statement for every PL-200 credential outcome.<br>
 **Official source:** [AB-410 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410)
 
@@ -42,7 +41,7 @@ Build a small solution in a disposable developer environment. Use both a model-d
 
 ### Living-guide watch — September 28, 2026
 
-The [September 28 deep review](../docs/research/2026-09-28-ab-410-deep-review.md) maps **48 unchanged detailed objectives**. The accepted snapshot's presentation was normalized after comparison; historical evidence bytes remain archived. That September 28 review introduced six worked examples, ten labs and 48 answered checks. Its validation used offline arithmetic, sets and synthetic records. The October 28 worked additions are source-based proposed workflows; no tenant, flow, Power Fx runtime, model, deployment or paid lesson was executed for this refresh.
+The [September 28 deep review](../docs/research/2026-09-28-ab-410-deep-review.md) maps **48 objectives from the September edition**. The accepted snapshot's presentation was normalized after comparison; historical evidence bytes remain archived. That September 28 review introduced six worked examples, ten labs and 48 answered checks. Its validation used offline arithmetic, sets and synthetic records. The October 28 worked additions are source-based proposed workflows; no tenant, flow, Power Fx runtime, model, deployment or paid lesson was executed for this refresh.
 
 The prompt-knowledge documentation contains an unresolved SAP support discrepancy: its connector instructions mention SAP, but its limitations list omits it. Treat that path as unverified rather than promising support. Other listed connectors still require their documented execution context and permissions.
 
@@ -98,7 +97,9 @@ An environment separates apps, flows, connections, agents, and usually a Dataver
 
 Recommend the type together with region/data residency, security group, Dataverse requirement, capacity, licensing, DLP, managed-environment rules, backup/recovery, release ring, and maker/admin ownership. Environment roles do not automatically grant Dataverse data access; Dataverse security must be designed separately.
 
-### Apply a solution and ALM strategy
+### Deploy a solution and ALM strategy
+
+**Deployment check.** Promote a test solution through a pipeline. Bind the target connection reference and environment variable, then run a flow as a test user. A successful import with a failed downstream action calls for a check of the target identity and permissions. Record the version and rollback plan before approval.
 
 A solution is the transport and dependency boundary for tables, apps, flows, prompts, models, connection references, environment variables, and other components. Develop in an unmanaged solution, export a managed build for downstream test and production, and keep source control and release evidence. A managed solution discourages direct downstream customization; it does not eliminate operational change or supply a data rollback automatically.
 

@@ -58,16 +58,6 @@
       "action": "Recheck conflicting AB-100 prerequisite lists: the exam page includes MB-280/PL-200 while the credential page omits both. Retain the warning until Microsoft clarifies eligibility; do not infer a prerequisite from exam availability."
     },
     {
-      "id": "aws-mla-english-transition",
-      "exam_codes": [
-        "MLA-C01",
-        "MLA-C02"
-      ],
-      "review_on": "2026-09-28",
-      "url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
-      "action": "Recheck the September 28 English MLA-C01 deadline and September 29 MLA-C02 delivery; do not apply the English deadline to other languages."
-    },
-    {
       "id": "aws-aib-beta-delivery",
       "exam_codes": [
         "AIB-C01"
@@ -212,15 +202,6 @@
       "review_on": "2026-11-17",
       "url": "https://www.comptia.org/en-us/certifications/security/v8/",
       "action": "Recheck expected SY0-801 launch and its five-domain blueprint. V7 retirement remains language-specific in 2027."
-    },
-    {
-      "id": "ms102-retirement",
-      "exam_codes": [
-        "MS-102"
-      ],
-      "review_on": "2026-11-30",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/m365-administrator-expert/",
-      "action": "Confirm exam and credential retirement, then preserve the historical guide and update catalog status."
     },
     {
       "id": "ccna-v2-transition",
@@ -618,15 +599,6 @@
       "action": "Reconcile current Global Administrator AND external-user July 1 exception across related guides; internal guests stay in February 1 cohort. Verify provider private preview and distinguish preference/registration/enforcement."
     },
     {
-      "id": "ms102-retirement-course-boundary",
-      "exam_codes": [
-        "MS-102"
-      ],
-      "review_on": "2026-11-01",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-102",
-      "action": "Recheck November 30 exam/credential retirement, qualifying associate prerequisites and any officially named replacement. AB-650T00 is a course replacement, not evidence of a direct replacement expert credential."
-    },
-    {
       "id": "sc300-official-weight-conflict",
       "exam_codes": [
         "SC-300"
@@ -808,15 +780,6 @@
       "review_on": "2026-10-05",
       "url": "https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-qualification-agent",
       "action": "Recheck multiple-instance rollout and mode restrictions against current setup and AI at Work roadmap. September historical plan alone does not establish availability."
-    },
-    {
-      "id": "ab210-beta-blueprint",
-      "exam_codes": [
-        "AB-210"
-      ],
-      "review_on": "2026-10-15",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-sales-ai-consultant-associate/",
-      "action": "Recheck beta/GA, practice assessment, exam timing/languages and blueprint dates; maintain explicit Close Agent retirement context while the objective remains listed."
     },
     {
       "id": "ab650-risk-policy-retirement",
@@ -1459,60 +1422,6 @@
       "action": "Recheck Connect Sync application-based authentication enforcement and supported Sync and Health builds."
     },
     {
-      "id": "ab-620-english-scope-2026-12-18",
-      "exam_codes": [
-        "AB-620"
-      ],
-      "review_on": "2026-12-18",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620",
-      "action": "Compare the effective English edition with the captured future outline. Reconcile the objective map and study guidance before accepting a new baseline."
-    },
-    {
-      "id": "ab-210-english-scope-2026-12-18",
-      "exam_codes": [
-        "AB-210"
-      ],
-      "review_on": "2026-12-18",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210",
-      "action": "Compare the effective English edition with the captured future outline. Reconcile the objective map and study guidance before accepting a new baseline."
-    },
-    {
-      "id": "ab-250-english-scope-2026-12-18",
-      "exam_codes": [
-        "AB-250"
-      ],
-      "review_on": "2026-12-18",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250",
-      "action": "Compare the effective English edition with the captured future outline. Reconcile the objective map and study guidance before accepting a new baseline."
-    },
-    {
-      "id": "ab-410-english-scope-2026-12-18",
-      "exam_codes": [
-        "AB-410"
-      ],
-      "review_on": "2026-12-18",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410",
-      "action": "Compare the effective English edition with the captured future outline. Reconcile the objective map and study guidance before accepting a new baseline."
-    },
-    {
-      "id": "mb-500-english-scope-2026-12-18",
-      "exam_codes": [
-        "MB-500"
-      ],
-      "review_on": "2026-12-18",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500",
-      "action": "Compare the effective English edition with the captured future outline. Reconcile the objective map and study guidance before accepting a new baseline."
-    },
-    {
-      "id": "mb-800-english-scope-2026-12-18",
-      "exam_codes": [
-        "MB-800"
-      ],
-      "review_on": "2026-12-18",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800",
-      "action": "Compare the effective English edition with the captured future outline. Reconcile the objective map and study guidance before accepting a new baseline."
-    },
-    {
       "id": "ab-731-english-scope-2027-01-11",
       "exam_codes": [
         "AB-731"
@@ -1540,15 +1449,6 @@
       "action": "Confirm retirement of MB-330, archive the exam guide and verify the current AB-330 credential route."
     },
     {
-      "id": "pl-900-english-scope-2026-12-18",
-      "exam_codes": [
-        "PL-900"
-      ],
-      "review_on": "2026-12-18",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/",
-      "action": "Check for publication of the announced PL-900 English outline. Compare with the July 24 edition and reconcile guide coverage."
-    },
-    {
       "id": "az-401-beta-status-2026-12-31",
       "exam_codes": [
         "AZ-401"
@@ -1574,6 +1474,240 @@
       "review_on": "2027-01-31",
       "url": "https://learn.microsoft.com/en-us/credentials/certifications/supply-chain-management-ai-consultant-associate/",
       "action": "Library follow-up at the end of the forecast launch month. Check the issuer and scheduling pages for actual general availability, exam details and any revised outline."
+    },
+    {
+      "id": "ans-c01-post-retirement-check",
+      "exam_codes": [
+        "ANS-C01"
+      ],
+      "review_on": "2027-01-01",
+      "url": "https://aws.amazon.com/certification/certified-advanced-networking-specialty/",
+      "action": "Verify closure and language exceptions after the December 31 last testing date before archiving."
+    },
+    {
+      "id": "ab620-harness-rollout-check",
+      "exam_codes": [
+        "AB-620"
+      ],
+      "review_on": "2027-01-04",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620",
+      "action": "Check whether Microsoft confirms completion of the harness migration and review runtime-specific labs."
+    },
+    {
+      "id": "ab-730-edition-2027-01-11",
+      "exam_codes": [
+        "AB-730"
+      ],
+      "review_on": "2027-01-11",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730",
+      "action": "Recompare the dated English edition and update the teaching baseline after review. Compare Copilot Chat, Cowork and prebuilt agents. Microsoft now uses Microsoft Copilot in the prompts and collaboration domains. The four weights stay the same."
+    },
+    {
+      "id": "dp-750-edition-2027-01-14",
+      "exam_codes": [
+        "DP-750"
+      ],
+      "review_on": "2027-01-14",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750",
+      "action": "Recompare the dated English edition and update the teaching baseline after review. The revised outline names Genie One instructions for data discovery and compares managed with external tables. Practice identifying who manages storage and what happens to the files if you drop the table."
+    },
+    {
+      "id": "ab-100-edition-2027-01-11",
+      "exam_codes": [
+        "AB-100"
+      ],
+      "review_on": "2027-01-11",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100",
+      "action": "Recompare the dated English edition and update the teaching baseline after review. Recheck the January scope against the November teaching baseline and the appointment language."
+    },
+    {
+      "id": "ges-c02-edition-2027-01-20",
+      "exam_codes": [
+        "GES-C02"
+      ],
+      "review_on": "2027-01-20",
+      "url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C03/?pdf_name=SnowProGenAIStudyGuideC03.pdf",
+      "action": "Check delivery and public scope of GES-C03 during the overlap."
+    },
+    {
+      "id": "ges-c02-edition-2027-03-01",
+      "exam_codes": [
+        "GES-C02"
+      ],
+      "review_on": "2027-03-01",
+      "url": "https://publish-p93462-e887935.adobeaemcloud.com/content/dam/GenAIGES-C03FAQS.pdf",
+      "action": "Confirm closure before archiving GES-C02."
+    },
+    {
+      "id": "mla-c01-edition-2027-01-14",
+      "exam_codes": [
+        "MLA-C01"
+      ],
+      "review_on": "2027-01-14",
+      "url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
+      "action": "Confirm final delivery, languages and transition before archiving C01."
+    },
+    {
+      "id": "az-120-english-scope-2027-01-12",
+      "exam_codes": [
+        "AZ-120"
+      ],
+      "review_on": "2027-01-12",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120",
+      "action": "Confirm the RISE with SAP and Microsoft Marketplace wording before promoting the staged English scope."
+    },
+    {
+      "id": "nse4-76-delivery-2027-03-01",
+      "exam_codes": [
+        "NSE-4-FORTIOS"
+      ],
+      "review_on": "2027-03-01",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortios_administrator_exam",
+      "action": "Verify closure of the 7.6 delivery option and confirm the 8.0 exam contract separately."
+    },
+    {
+      "id": "nse-1-cybersecurity-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-1-CYBERSECURITY"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_1",
+      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+    },
+    {
+      "id": "nse-2-cybersecurity-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-2-CYBERSECURITY"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_2",
+      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+    },
+    {
+      "id": "nse-3-cybersecurity-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-3-CYBERSECURITY"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_3",
+      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+    },
+    {
+      "id": "nse-5-cloud-security-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-5-CLOUD-SECURITY"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_5_cloud_security",
+      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+    },
+    {
+      "id": "nse-5-secure-networking-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-5-SECURE-NETWORKING"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_5_secure_networking",
+      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+    },
+    {
+      "id": "nse-6-cloud-security-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-6-CLOUD-SECURITY"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_6_cloud_security",
+      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+    },
+    {
+      "id": "nse-6-secure-networking-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-6-SECURE-NETWORKING"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_6_secure_networking",
+      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+    },
+    {
+      "id": "nse-8-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-8"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_8",
+      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+    },
+    {
+      "id": "nse-i-ot-security-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-I-OT-SECURITY"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_industry_ot_security",
+      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+    },
+    {
+      "id": "nse-5-sase-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-5-SASE"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortisase_and_sd-wan_core_administrator_exam",
+      "action": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot."
+    },
+    {
+      "id": "nse-5-security-operations-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-5-SECURITY-OPERATIONS"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortianalyzer_analyst_exam",
+      "action": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot."
+    },
+    {
+      "id": "nse-7-cloud-security-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-7-CLOUD-SECURITY"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=public_cloud_security_architect_exam",
+      "action": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot."
+    },
+    {
+      "id": "nse-7-sase-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-7-SASE"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortisase_architect_exam",
+      "action": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot."
+    },
+    {
+      "id": "nse-7-secure-networking-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "NSE-7-SECURE-NETWORKING"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=secure_networking_architect_exam",
+      "action": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot."
+    },
+    {
+      "id": "pces-30-01-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "PCES-30-01"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://pythoninstitute.org/pces-exam-syllabus",
+      "action": "Compare every syllabus item with the curated domain summary. Keep the item counts and dated scope."
+    },
+    {
+      "id": "pcei-30-01-monitor-reconciliation-2026-12",
+      "exam_codes": [
+        "PCEI-30-01"
+      ],
+      "review_on": "2026-12-20",
+      "url": "https://pythoninstitute.org/pcei-exam-syllabus",
+      "action": "Compare every syllabus item with the curated domain summary. Keep the item counts and dated scope."
     }
   ]
 }

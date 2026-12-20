@@ -21,7 +21,7 @@ upcoming_change_checked: 2026-10-28
 **Current baseline:** Detailed official guide for the live version as of September 30, 2025; live three-domain weighted page checked September 28, 2026.<br>
 **Upcoming blueprint change:** None announced as of September 28, 2026. The PDF uses older “Databricks Asset Bundles” and “Lakehouse Monitoring” wording; current documentation uses Declarative Automation Bundles and expanded data-quality/monitoring terminology. Preserve the published objectives and verify current interfaces.<br>
 **Lifecycle status:** Active; valid for two years, with the currently live exam required for recertification.<br>
-**Assessment:** 59 scored multiple-choice questions, 120 minutes, USD 200, no test aids, English, online or test-center delivery. The September PDF lists online proctoring only; the live page controls current delivery metadata.<br>
+**Assessment:** 59 scored multiple-choice questions, 120 minutes, USD 200, no test aids, online or test-center delivery. **VERIFY CURRENT** for booking. The [exam page](https://www.databricks.com/learn/certification/machine-learning-professional) listed English, Japanese and Korean on December 20. The September PDF lists online proctoring only; the live page controls current delivery metadata.<br>
 **Prerequisite:** None required. The official guide highly recommends course attendance and one year of hands-on Databricks experience. This guide assumes associate-level ML/statistics plus production Spark, MLflow, Unity Catalog, testing, CI/CD, monitoring and serving experience.
 
 ## Living-guide watch — October 28, 2026

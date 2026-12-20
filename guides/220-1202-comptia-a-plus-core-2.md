@@ -134,7 +134,7 @@ For Linux evidence, connect `pwd`/`ls` to paths, `cat`/`less`/`grep` to content,
 
 For an ordinary file, mode `640` means owner read/write, group read, others no access: 6 = 4 + 2, 4 = read, 0 = none. Directory execute means search/traversal, so a directory with read permission alone is not equivalent to an accessible file. See the [GNU numeric-permission reference](https://www.gnu.org/software/coreutils/manual/html_node/Numeric-Modes.html). ACLs and additional controls can further affect access; no Linux permission changes were run here.
 
-On a Mac with Apple silicon or T2, automatic storage encryption and enabling FileVault are distinct protection states. FileVault adds password-bound access protection; keep the chosen recovery route usable and separate from the device. See [Apple’s FileVault guidance](https://support.apple.com/en-gb/guide/mac-help/mh11785/27/mac/27). Time Machine backup, iCloud synchronization and a FileVault recovery key solve different problems.
+On a Mac with Apple silicon or T2, automatic storage encryption and enabling FileVault are distinct protection states. FileVault adds password-bound access protection; keep the chosen recovery route usable and separate from the device. See [Apple’s FileVault guidance](https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac). Time Machine backup, iCloud synchronization and a FileVault recovery key solve different problems.
 
 ### Cloud productivity support — objective 1.11
 

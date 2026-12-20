@@ -5,10 +5,10 @@ official_blueprint: https://learn.microsoft.com/en-us/credentials/certifications
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
-review_status: source-validated
-last_verified: 2026-10-28
-upcoming_change_status: scheduled
-upcoming_change_checked: 2026-11-20
+review_status: review-required
+last_verified: 2026-12-20
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-20
 ---
 
 # PL-900 Microsoft Power Platform Fundamentals Study Guide
@@ -17,8 +17,7 @@ upcoming_change_checked: 2026-11-20
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles this complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-04.md#pl-900) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#pl-900-coverage-record). Source limits and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900) is authoritative.
 
-**Current baseline:** Skills measured as of July 24, 2026<br>
-**Upcoming English outline.** The credential page announces a December 18, 2026 update. The study guide still shows July 24. Use the current map until Microsoft publishes the revised tasks. [Source notes](../docs/research/2026-11-20-microsoft-refresh-group-05.md#pl-900).<br>
+**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900) now lists these skills. **VERIFY CURRENT** for other languages. The December 20 check covers scope, with full technical and human review pending.<br>
 **Official source:** [PL-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900)
 
 ## How to use this guide
@@ -44,7 +43,7 @@ Future Dynamics 365, Power Platform, and Dataverse items now move to the [AI at 
 
 For current agent terminology, use the [GitHub Copilot Harness agent overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview). [Agent 365 GA](https://www.microsoft.com/en-us/security/blog/2026/05/01/microsoft-agent-365-now-generally-available-expands-capabilities-and-integrations/) is adjacent governance context, not evidence that every individual Power Platform capability is GA. Independent learning sources later in the guide may explain concepts differently; verify product behavior against Microsoft documentation and exclude recalled-question material.
 
-The [September deep-review report](../docs/research/2026-09-28-pl-900-deep-review.md) maps all 37 objectives. The exam baseline is unchanged; the updates below explain current product boundaries and add original practice scenarios. The [credential page](https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/) currently lists a 45-minute assessment.
+The [September deep-review report](../docs/research/2026-09-28-pl-900-deep-review.md) maps 37 objectives from the earlier edition. The updates below explain current product boundaries and add original practice scenarios. The [credential page](https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/) currently lists a 45-minute assessment.
 
 ## Objective map
 
@@ -210,11 +209,11 @@ Use built-in analytics, flow run history, solution checker, app checker, [Monito
 | Power Pages site | External audience interacting with business data | Requires website identity, table permissions, content, and external security design |
 | Code app | Developer-led web experience using Power Platform capabilities | More code/control and engineering lifecycle responsibility |
 
-The July 2026 blueprint explicitly includes Plan designer, code apps, AI-assisted creation, and “vibe” style generation. [Plans in Power Apps](https://learn.microsoft.com/en-us/power-apps/maker/common/faq-plan-designer) can turn a described business problem into roles, requirements, data, and proposed Power Platform components. [Code apps](https://learn.microsoft.com/en-us/power-apps/developer/code-apps/overview) bring code-first web development and framework choice into a managed Power Platform context. The [Power Apps vibe experience](https://learn.microsoft.com/en-us/power-apps/vibe/overview) is an AI-native, prompt-driven experience that can generate requirements, data, logic, UI, and code-app artifacts. **VERIFY CURRENT:** preview status, labels, regions, languages, prerequisites, supported app types, generated components, limits, and ALM behavior are evolving.
+The December 2026 blueprint includes plan agents, code apps, AI-assisted creation, and “vibe” style generation. [Plans in Power Apps](https://learn.microsoft.com/en-us/power-apps/maker/common/faq-plan-designer) can turn a described business problem into roles, requirements, data, and proposed Power Platform components. [Code apps](https://learn.microsoft.com/en-us/power-apps/developer/code-apps/overview) bring code-first web development and framework choice into a managed Power Platform context. The [Power Apps vibe experience](https://learn.microsoft.com/en-us/power-apps/vibe/overview) is an AI-native, prompt-driven experience that can generate requirements, data, logic, UI, and code-app artifacts. **VERIFY CURRENT:** preview status, labels, regions, languages, prerequisites, supported app types, generated components, limits, and ALM behavior are evolving.
 
 These are not four names for the same artifact:
 
-- **Plan designer/plans** explores the business problem and proposes an end-to-end solution model.
+- **Plan agents** explores the business problem and proposes an end-to-end solution model.
 - **Canvas apps** give makers formula-driven control over screens and interactions.
 - **Model-driven apps** derive much of the experience from Dataverse metadata and processes.
 - **Code apps** give developers code-first UI and toolchain control while using supported Power Platform capabilities.
@@ -252,7 +251,7 @@ For a nondelegable query, the usual local row limit is **500**, configurable up 
 
 [Model-driven apps](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/model-driven-app-overview) start from Dataverse tables, relationships, forms, views, commands, dashboards, and process. They are effective for record-centric work, role-aware navigation, and consistent experiences. Business process flows guide users through stages; they do not replace all workflow automation or enforce every server-side rule.
 
-Plan designer can help turn a business description into a proposed data and solution plan. Treat the output as a draft: validate tables, ownership, relationships, security, duplicate behavior, integration, and lifecycle before building.
+A plan agent can help turn a business description into a proposed data and solution plan. Treat the output as a draft: validate tables, ownership, relationships, security, duplicate behavior, integration, and lifecycle before building.
 
 > **Related item:** Power Pages is in the business-value objective even though it has no separate build domain in this blueprint. Know its value for external websites and preserve the boundary between site access, web roles/table permissions, Dataverse security, and anonymous versus authenticated design.
 
@@ -324,7 +323,7 @@ The [Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilo
 | Channel | Where users interact, such as Teams or a website |
 | Evaluation/analytics | Evidence of quality, usage, failures, and outcomes |
 
-The July 2026 blueprint explicitly includes MCP, agent flows, Agent 365, monitoring, and evaluations. Learn the conceptual roles, and verify exact management surfaces and licensing against current [Copilot Studio documentation](https://learn.microsoft.com/en-us/microsoft-copilot-studio/).
+The December outline covers knowledge, tools including MCP servers, publishing channels, adoption and evaluation. **Related item:** Topics, agent flows and Agent 365 add implementation context outside the named December tasks. Learn the conceptual roles, and verify exact management surfaces and licensing against current [Copilot Studio documentation](https://learn.microsoft.com/en-us/microsoft-copilot-studio/).
 
 #### Follow one agent turn
 
@@ -380,7 +379,7 @@ Remember the ownership boundary: Copilot Studio builds and operates an agent; Po
 |---|---|---|
 | Tailored field-inspection UI over several supported sources | Canvas app | App sharing, source permissions, delegation, responsive/accessibility design |
 | Role-based case management over related Dataverse records | Model-driven app | Forms/views shape experience; security roles and ownership govern data |
-| Describe a process and obtain proposed roles, requirements, data, apps, flows, and agents | Plan designer/plans | AI output is a draft architecture, not an approved production solution |
+| Describe a process and obtain proposed roles, requirements, data, apps, flows, and agents | Plan agents | AI output is a draft architecture, not an approved production solution |
 | Build a framework-based web UI from a code-first IDE on Power Platform | Code app | Developer control adds code, dependency, testing, and ALM responsibility |
 | External supplier submits and tracks requests | Power Pages | Website identity, web roles/table permissions, data privacy, and Dataverse boundary |
 | Email arrival starts record creation and approval | Automated cloud flow | Trigger filtering, connection identity, errors, duplicates, timeout, and stable evidence |
@@ -476,7 +475,7 @@ These original questions follow the 37 objective bullets; they are not recalled 
 | 17 | Do pipelines move all Dataverse business rows? | No. They deploy solutions and target configuration; data movement is separate. |
 | 18 | When should you choose a canvas app? | When a tailored task or device experience matters; verify delegation and source access. |
 | 19 | When should you choose a model-driven app? | For a Dataverse-centered record/process experience built from tables, forms, views, and navigation. |
-| 20 | What does Plan designer contribute? | A reviewable business plan with roles, requirements, data, and proposed solution components. |
+| 20 | What does a plan agent contribute? | A reviewable business plan with roles, requirements, data, and proposed solution components. |
 | 21 | Does code-app Git support imply Power Platform Git integration? | No. Ordinary developer source control and the platform integration are separate capabilities. |
 | 22 | What follows an AI-generated canvas app? | Review formulas, delegation, data connections, accessibility, and permissions; then test realistic cases. |
 | 23 | What follows an AI-generated model-driven app? | Review tables, forms, views, relationships, navigation, and security against user tasks. |
@@ -547,17 +546,17 @@ Use the [plans FAQ](https://learn.microsoft.com/en-us/power-apps/maker/common/fa
 
 | Resource | Access | Estimated time | Best use and caveat |
 |---|---|---:|---|
-| [Microsoft Learn — PL-900 course](https://learn.microsoft.com/en-us/training/courses/pl-900t00) | Free self-study; instructor-led options vary | 1 day (official course) | Official foundation; the public overview still emphasizes apps, flows, and Power Pages, so use the July 2026 blueprint to check the agent/code/Plan-designer gaps |
+| [Microsoft Learn — PL-900 course](https://learn.microsoft.com/en-us/training/courses/pl-900t00) | Free self-study; instructor-led options vary | 1 day (official course) | Official foundation; the public overview still emphasizes apps, flows, and Power Pages, so use the December 2026 blueprint to check the agent/code/plan-agent gaps |
 | [Microsoft — PL-900 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/practice/assessment?assessment-type=practice&assessmentId=34&practice-assessment-type=certification) | Legacy Learn assessment | Previously estimated at 1–2 hours with review | Microsoft no longer updates this version. Use the credential page to launch current practice in AI Skills Navigator with sign-in. |
 | [Microsoft Partner Skilling Hub — LevelUp PL-900](https://www.skilling-hub.com/en-US/listing/o::levelup::2058317) | Partner login required | Current duration not verified | Public fetch returns a shell; confirm eligible-partner access and the current syllabus after sign-in |
 | [Microsoft Learn Power Platform Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/) | Free | Self-paced; current total not published in the fetched overview | Use the credential page to find official preparation and practice; budget lab time separately |
-| [Pluralsight — Introduction to PL-900](https://www.pluralsight.com/courses/intro-microsoft-power-platform-fundamentals-900) | Subscription; public outline inspected only | Published: 24 minutes | Vlad Catrinescu; current landing page says updated October 13, 2026. Orientation and study planning, not a complete current blueprint course. Verify logistics against Microsoft; paid lessons and practice content not inspected |
+| [Pluralsight — PL-900 path](https://www.pluralsight.com/paths/pl-900-microsoft-power-platform-fundamentals) | Subscription, public outline | 2 hours 46 minutes | The header advertises 2h46. Public listings differed on whether Power Automate appeared alongside Power Apps. Check the available modules before subscribing. Use Microsoft Learn for governance, business value and the December agent tasks. Paid lessons unreviewed. |
 | [O'Reilly — Complete PL-900 Masterclass](https://www.oreilly.com/videos/the-complete-masterclass/9781805125044/) | Subscription | Previously listed 16 hours 40 minutes; current listing unverified | Direct access blocked in this review; retain only as an optional older companion, and verify the syllabus before purchase |
 | [Udemy — PL-900 Power Platform Fundamentals](https://www.udemy.com/course/pl-900-microsoft-power-platform-fundamentals-r/) | Purchase or subscription | 11 hours 1 minute (public search listing) | Phillip Burton; public listing shows September 2026, 25 sections/132 lectures. Direct fetch blocked; July-objective coverage was not verified inside the paid course |
 | [LinkedIn Learning — PL-900 Cert Prep by Microsoft Press](https://www.linkedin.com/learning/microsoft-power-platform-fundamentals-pl-900-cert-prep-by-microsoft-press) | Subscription | 6 hours | Craig Zacker course released March 2025; useful for core products but pre-dates the July 2026 agent/code/Plan-designer scope |
 | [Power Platform Well-Architected](https://learn.microsoft.com/en-us/power-platform/well-architected/) | Free | Select 3–6 hours by gap | Related-item depth for reliability, security, operational excellence, performance, and experience |
 | [Copilot Studio guidance](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/) | Free | Select 3–6 hours by gap | Architecture, governance, security, ALM, testing, and business-value depth beyond fundamentals |
-| [MeasureUp — PL-900 practice test](https://www.measureup.com/microsoft-practice-test-pl-900-microsoft-power-platform-fundamentals.html) | Paid test or subscription; free demo available | About 4–8 hours for simulation and review | Tier 6 assessment with 120 questions; public last update is August 2025, so use the July 2026 blueprint for agent, Plan designer, and code-app deltas |
+| [MeasureUp — PL-900 practice test](https://www.measureup.com/microsoft-practice-test-pl-900-microsoft-power-platform-fundamentals.html) | Paid test or subscription; free demo available | About 4–8 hours for simulation and review | Tier 6 assessment with 120 questions; public last update is August 2025, so use the December 2026 blueprint for agents, plan agents and code apps |
 | [Whizlabs — PL-900 practice and videos](https://www.whizlabs.com/microsoft-power-platform-fundamentals-pl-900/) | Paid course or subscription | About 4–8 hours for assessment and review; course total not verified | Use the practice component for gap detection; current instructional runtime and July 2026 delta coverage were not independently verified |
 
 The assessment products above supplement—not replace—explanatory learning and hands-on Power Platform work. See the broader [Places to learn catalog](../docs/LEARNING-RESOURCES.md).

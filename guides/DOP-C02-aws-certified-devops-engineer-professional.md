@@ -5,15 +5,17 @@ official_blueprint: https://docs.aws.amazon.com/aws-certification/latest/devops-
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
-review_status: source-validated
-last_verified: 2026-10-28
+review_status: review-required
+last_verified: 2026-12-20
 upcoming_change_status: scheduled
 upcoming_change_checked: 2026-10-28
 ---
 
 # DOP-C02 AWS Certified DevOps Engineer - Professional Study Guide
 
-> **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** Objective coverage, citations, volatility labels, links, and exam-integrity compliance were reviewed on October 28, 2026, including all 140 detailed knowledge/skill bullets. This is not a guarantee that the guide is error-free or current after that date. See the [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#dop-c02-coverage-record). The [official DOP-C02 exam guide](https://docs.aws.amazon.com/aws-certification/latest/devops-engineer-professional-02/devops-engineer-professional-02.html) is authoritative.
+**December 20, 2026 review.** This check covers the published scope and resource changes only. Full technical and human review remain pending.
+
+> **Independent AI-assisted resource — HISTORICAL SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** Objective coverage, citations, volatility labels, links, and exam-integrity compliance were reviewed on October 28, 2026, including all 140 detailed knowledge/skill bullets. This is not a guarantee that the guide is error-free or current after that date. See the [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#dop-c02-coverage-record). The [official DOP-C02 exam guide](https://docs.aws.amazon.com/aws-certification/latest/devops-engineer-professional-02/devops-engineer-professional-02.html) is authoritative.
 
 **Current baseline:** Current six-domain DOP-C02 AWS Certified DevOps Engineer - Professional guide; 65 scored plus 10 unscored questions<br>
 **Upcoming delivery change:** AWS says the Korean language version retires after December 31, 2026. This is a language-specific delivery change; the DOP-C02 blueprint remains the current study baseline. Checked September 28, 2026. See the [deep-review report](../docs/research/2026-09-28-dop-c02-deep-review.md).<br>
@@ -143,9 +145,9 @@ Use launch templates, AMIs/images, user data, bootstrap, configuration agents, c
 
 ### Recognize historical services without building on unavailable tooling
 
-The exam still names OpsWorks, CodeStar and Proton. The [AWS shutdown reference](https://docs.aws.amazon.com/general/latest/gr/elastictranscoder.html) lists OpsWorks and the CodeStar project service as already shut down. Learn their configuration-management and project-orchestration roles, then use supported IaC, Systems Manager and pipeline components in new labs. CodeStar project retirement does not retire every separately named connection API.
+The exam still names OpsWorks, CodeStar and Proton. The AWS shutdown reference below lists OpsWorks and the CodeStar project service as already shut down. Learn their configuration-management and project-orchestration roles, then use supported IaC, Systems Manager and pipeline components in new labs. CodeStar project retirement does not retire every separately named connection API.
 
-[Proton support ends October 7, 2026](https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html), after closing to new customers October 7, 2025. Preserve templates, deployment ownership and pipeline definitions when planning migration. Existing deployed CloudFormation infrastructure remains; loss of the delivery/control service is still an operational problem. A replacement needs explicit resource/state ownership rather than duplicate provisioning.
+[AWS lists Proton as shut down October 7, 2026](https://docs.aws.amazon.com/general/latest/gr/full_shutdown_services.html). Preserve templates, deployment ownership and pipeline definitions when planning migration. Inventory remaining CloudFormation stacks and confirm who controls updates and cleanup. A replacement needs explicit resource/state ownership rather than duplicate provisioning.
 
 App Runner is also in scope but closed to new customers. Its [product page](https://aws.amazon.com/apprunner/) gives April 30, 2026, while its [API notice](https://docs.aws.amazon.com/apprunner/latest/api/API_CreateService.html) gives March 31, 2026. The exact historical date remains an unresolved vendor discrepancy. Both dates are past; use an eligible supported deployment route for a new lab.
 

@@ -8,7 +8,7 @@ authority: unofficial
 review_status: source-validated
 last_verified: 2026-10-28
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-10-28
+upcoming_change_checked: 2026-12-20
 ---
 
 # MLA-C02 AWS Certified Machine Learning Engineer - Associate Study Guide
@@ -23,7 +23,7 @@ upcoming_change_checked: 2026-10-28
 
 ## Living-guide watch — September 28, 2026
 
-**Scheduling boundary:** The [September announcement](https://aws.amazon.com/blogs/training-and-certification/september-2026-new-offerings/) plans GA for January 14, 2027. The credential page still shows TBD for GA registration and delivery, so this is an announced plan with unresolved source disagreement. English C01 ends September 28; Japanese, Korean and Simplified Chinese continue until C02 GA. The comparison table shows ME1-C02 and the registration button uses MLA-C02. The public pages do not explain the difference.
+**Scheduling boundary:** The [September announcement](https://aws.amazon.com/blogs/training-and-certification/september-2026-new-offerings/) plans GA for January 14, 2027. The credential page still shows TBD for GA registration and delivery, so this is an announced plan with unresolved source disagreement. The September guidance gave September 28 as the English cutoff. See the December conflict note before scheduling. The comparison table shows ME1-C02 and the registration button uses MLA-C02. The public pages do not explain the difference.
 
 **Coverage and resources:** All 107 skills on the four C02 domain pages were reviewed. The automated broad-domain snapshot matches the accepted baseline; it does not track each detailed skill. Provider labels are insufficient: the Tutorials Dojo page now lists C02 domain sections, but still combines 65 questions with 170 minutes, unlike AWS's 85-question beta. Paid-bank coverage remains unverified. See the [review report](../docs/research/2026-09-28-mla-c02-deep-review.md).
 
@@ -31,7 +31,7 @@ upcoming_change_checked: 2026-10-28
 
 ## Current guide watch — October 28, 2026
 
-AWS ended English MLA-C01 delivery September 28. Japanese, Korean and Simplified Chinese C01 delivery continues during the English C02 beta. The September announcement targets January 14, 2027 for standard C02 delivery and the C01 language transition. The credential page still gives TBD for GA. Verify the language, exam code and date in your appointment. [MLA-C02 official exam guide](https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html) · [AWS transition announcement](https://aws.amazon.com/blogs/training-and-certification/updates-to-aws-certified-machine-learning-engineer-associate-mla-c02/)
+**VERIFY CURRENT — conflicting dates.** The [AWS certification page](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) gives January 13, 2027 as the final day for MLA-C01 in all languages. Its older English cutoff and the [version comparison](https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/mla-02-comparison.html) give September 28, 2026 for English. Confirm the code, language and date in the scheduler before paying. Do not assume that an English C01 seat is available.
 
 ## How to use this guide
 
