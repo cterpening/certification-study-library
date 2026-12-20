@@ -1031,6 +1031,83 @@ Start with a tabletop worksheet: list the initiating identity, target identity, 
 
 ---
 
+## Key terms and phrases
+
+**Build the hybrid mental model**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Active Directory Domain Services (AD DS)](#distinguish-the-three-directory-services) | The directory service providing domain identities, authentication, policy and directory replication for Windows domains. |
+| [Microsoft Entra ID](#distinguish-the-three-directory-services) | Microsoft's cloud identity and access management service for users, applications and workloads. |
+| [Entra Domain Services](#distinguish-the-three-directory-services) | A managed domain service offering capabilities such as domain join and LDAP for supported workloads. |
+| [Domain join](#distinguish-the-three-directory-services) | Creating a computer relationship with a directory domain so supported centralized authentication and management can apply. |
+
+**Deploy and manage AD DS (30–35%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Domain controller](#design-and-deploy-domain-controllers) | A server that hosts a domain directory replica and provides domain authentication and directory services. |
+| [Global catalog](#design-and-deploy-domain-controllers) | A domain controller role holding a searchable representation of objects across the Active Directory forest. |
+| [FSMO role](#understand-fsmo-roles) | A specialized directory operation assigned to one domain controller to coordinate work requiring a single owner. |
+| [Read-only domain controller (RODC)](#choose-writable-dc-or-rodc) | A domain controller with a read-only directory replica and configurable credential caching for sites with limited physical security. |
+| [Forest](#design-forests-domains-and-trusts) | The top-level Active Directory boundary containing one or more domains with a shared schema and configuration. |
+| [Domain](#design-forests-domains-and-trusts) | A directory namespace and replication boundary for a set of accounts and other directory objects. |
+| [Trust](#design-forests-domains-and-trusts) | A relationship allowing principals in one domain or forest to be recognized for access decisions in another. |
+| [Active Directory site](#map-sites-subnets-and-replication) | A representation of connected IP subnets that helps clients locate services and helps administrators control replication. |
+| [Site link](#map-sites-subnets-and-replication) | An AD object defining connectivity, cost and schedules used for replication between sites. |
+| [Security group](#manage-users-groups-and-service-accounts) | A collection of principals that can be used to assign rights or resource permissions together. |
+| [Group managed service account (gMSA)](#service-account-choice) | A domain service identity whose password Active Directory manages and that authorized hosts can use. |
+| [Service principal name (SPN)](#service-account-choice) | The name associating a service instance with its account for Kerberos authentication. |
+| [Directory synchronization](#implement-hybrid-identity) | Copying selected identities and attributes between directory environments under specified authority and filtering rules. |
+| [Group Policy Object (GPO)](#implement-group-policy-and-preferences) | A collection of policy settings linked to directory scopes to manage users or computers. |
+| [Group Policy preference](#implement-group-policy-and-preferences) | A user or computer configuration item delivered through Group Policy with its own targeting and application behavior. |
+| [Organizational unit (OU)](#implement-group-policy-and-preferences) | A directory container used to group objects, delegate administration and link Group Policy. |
+
+**Manage Windows Servers in a hybrid environment (10–15%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Just Enough Administration (JEA)](#powershell-remoting-second-hop-and-jea) | A PowerShell remoting arrangement that delegates a restricted set of administrative commands. |
+| [PowerShell remoting](#powershell-remoting-second-hop-and-jea) | Executing PowerShell commands in a session on another computer through a configured transport and authorization boundary. |
+| [Second-hop problem](#powershell-remoting-second-hop-and-jea) | The inability of an initial remote session to automatically reuse a caller's credentials to reach a third system. |
+| [Azure Arc-enabled server](#connect-and-manage-servers-with-azure-arc) | A machine outside Azure connected to Azure management through an installed agent and a corresponding Azure resource. |
+| [Azure VM extension](#apply-configuration-updates-and-automation) | A managed component installed on a supported machine to perform tasks such as monitoring or configuration. |
+
+**Manage virtual machines and containers (15–20%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Hyper-V](#configure-hyper-v-hosts-and-guests) | The Windows virtualization platform that runs and manages virtual machines on a host. |
+| [Virtual hard disk](#manage-virtual-disks-checkpoints-and-availability) | A disk image file presented as storage to a virtual machine. |
+| [Checkpoint](#manage-virtual-disks-checkpoints-and-availability) | A retained point in a Hyper-V VM's state used to return the VM to an earlier configuration. |
+| [Live migration](#manage-virtual-disks-checkpoints-and-availability) | Moving a running virtual machine between eligible hosts while limiting interruption. |
+| [Windows container](#manage-windows-containers) | An isolated Windows application environment that uses a matching runtime and image compatibility model. |
+
+**Implement on-premises and hybrid networking (15–20%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [DNS zone](#design-name-resolution) | An administrative portion of the DNS namespace containing the authoritative records for its names. |
+| [DNS forwarding](#build-hybrid-dns-with-azure-private-resolver) | Sending queries for specified names or suffixes to another resolver. |
+| [DHCP scope](#manage-dhcp-and-ipam) | A defined range of addresses and options a DHCP server can offer to clients on a network. |
+| [DHCP reservation](#manage-dhcp-and-ipam) | A binding that consistently leases a selected address to a particular client identifier. |
+| [DHCP lease](#manage-dhcp-and-ipam) | An address assignment granted to a client for a bounded time, subject to renewal or release. |
+
+**Manage storage and file services (15–20%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Share permission](#model-file-access-as-layered-authorization) | Access granted at the SMB share boundary, evaluated alongside underlying file-system permissions. |
+| [NTFS permission](#model-file-access-as-layered-authorization) | A filesystem access rule applied to a Windows file or directory for a principal. |
+| [Cloud tiering](#design-azure-file-sync) | An Azure File Sync feature that can keep often-used content locally and retrieve tiered content from the cloud when needed. |
+| [Sync group](#design-azure-file-sync) | A set of Azure File Sync endpoints kept in sync through a shared cloud endpoint. |
+| [Server endpoint](#design-azure-file-sync) | A path on a registered Windows Server participating in an Azure File Sync sync group. |
+| [Distributed File System (DFS) Namespace](#configure-windows-server-shares-fsrm-and-dfs) | A logical folder tree that gives users consistent paths to shares hosted on one or more servers. |
+| [File screening](#configure-windows-server-shares-fsrm-and-dfs) | An FSRM control used to monitor or prevent selected file types from being saved in defined paths. |
+| [SMB](#compare-smb-transport-and-performance-features) | Server Message Block, the protocol Windows commonly uses for shared access to files over a network. |
+| [Storage Spaces](#configure-disks-volumes-and-filesystems) | Windows storage virtualization that uses pooled disks to create virtual disks with selected resiliency. |
+| [ReFS](#configure-disks-volumes-and-filesystems) | Resilient File System, a Windows filesystem whose integrity and workload capabilities differ from NTFS. |
+
 ## Places to learn
 
 **Suggested practice.** Use the AZ-802 syllabus to crosswalk current server administration topics against the historical AZ-800 guide before selecting a module. 5 days of instructor-led training (publisher listing); provider scheduling and fees vary. [Administer Windows Server](https://learn.microsoft.com/en-us/training/courses/az-802t00)

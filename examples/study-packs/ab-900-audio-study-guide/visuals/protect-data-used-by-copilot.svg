@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="318" viewBox="0 0 1000 318" role="img" aria-labelledby="title description">
+<title id="title">Investigating a surprising citation</title>
+<desc id="description">Copilot cites a workbook — Trace the cited document → Source file, links and groups; Source file, links and groups — Correct grants with the owner → Retest intended audience</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9" fill="#334155"/></marker></defs>
+<rect width="1000" height="318" rx="12" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#0f172a">
+<text x="28" y="36" font-size="23" font-weight="bold">Investigating a surprising citation</text>
+<rect x="28" y="86" width="320" height="98" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="116" font-size="17">Copilot cites a workbook</text>
+<rect x="652" y="86" width="320" height="98" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="116" font-size="17">Source file, links and groups</text>
+<path d="M360,165 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="113" text-anchor="middle" font-size="16">Trace the cited</text>
+<text x="500" y="135" text-anchor="middle" font-size="16">document</text>
+<rect x="28" y="202" width="320" height="98" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="232" font-size="17">Source file, links and groups</text>
+<rect x="652" y="202" width="320" height="98" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="232" font-size="17">Retest intended audience</text>
+<path d="M360,281 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="229" text-anchor="middle" font-size="16">Correct grants</text>
+<text x="500" y="251" text-anchor="middle" font-size="16">with the owner</text>
+</g>
+</svg>

@@ -442,6 +442,77 @@ Field sellers need mobile updates, Teams calls, quote approval and regional anal
 - [ ] I can explain the Close Agent retirement and the unresolved Opportunity custom-field support boundary.
 - [ ] I use original practice and source review without seeking live exam content.
 
+## Key terms and phrases
+
+**Configure Dynamics 365 Sales core features for AI**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Server-side synchronization](#configure-mailboxes-and-collaboration) | The service that synchronizes supported email and activity data between Dynamics 365 and a configured mailbox. |
+| [Mailbox approval](#configure-mailboxes-and-collaboration) | Authorization for a mailbox to participate in supported synchronization and email processing under organizational policy. |
+| [Activity](#configure-mailboxes-and-collaboration) | A tracked interaction such as a phone call, email or appointment associated with a sales record. |
+| [Security role](#configure-security-and-seller-processes) | A defined set of privileges controlling allowed actions and access depth in Dataverse. |
+| [Business process flow](#configure-security-and-seller-processes) | A guided sequence of stages and steps that helps users perform a business process consistently. |
+| [Seller access](#configure-security-and-seller-processes) | The records and operations available to a seller through privileges, ownership, team membership and sharing. |
+| [Opportunity sales process](#configure-security-and-seller-processes) | The configured sequence of stages and data sellers use to move a qualified deal toward an outcome. |
+| [Price list](#build-the-product-and-pricing-foundation) | A collection of prices that defines what a seller can quote for products under a given pricing arrangement. |
+| [Product catalog](#build-the-product-and-pricing-foundation) | The maintained products, units and pricing information sellers use when preparing opportunities and quotes. |
+| [Unit group](#build-the-product-and-pricing-foundation) | A collection of related units and conversion quantities used when selling or pricing a product. |
+| [Discount list](#build-the-product-and-pricing-foundation) | A defined set of discounts that applies under specified quantity or pricing conditions. |
+| [Price list item](#build-the-product-and-pricing-foundation) | The entry that connects a product and unit to its pricing method within a particular price list. |
+| [Markup](#worked-example-1-markup-and-margin-are-different-prices) | The amount added to cost divided by cost. A product costing 80 and selling for 100 has 25 percent markup. |
+| [Gross margin](#worked-example-1-markup-and-margin-are-different-prices) | Revenue minus cost, expressed as a share of revenue when stated as a percentage. A sale at 100 with cost 80 has 20 percent margin. |
+
+**Optimize AI-driven sales**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Value baseline](#design-an-ai-first-sales-strategy) | A measurement of current performance against which a pilot's benefit and cost can be compared. |
+| [Grounding](#prepare-copilot-and-agents) | Using relevant information the user is permitted to access as evidence for a Copilot response. |
+| [Sequence](#configure-the-sales-accelerator) | A configured series of seller activities that guides follow-up with assigned leads or opportunities. |
+| [Segment](#configure-the-sales-accelerator) | A group of records meeting specified criteria, used to target sales work or assignment. |
+| [Work list](#configure-the-sales-accelerator) | A seller's prioritized list of assigned records and next actions in the Sales accelerator. |
+| [Assignment rule](#configure-the-sales-accelerator) | Conditions that assign matching sales records to eligible sellers or teams. |
+| [Sales accelerator](#configure-the-sales-accelerator) | The sales workspace and assignment capabilities that guide sellers through prioritized records and activities. |
+| [Seller capacity](#worked-example-2-capacity-and-rule-order) | The amount of additional work a seller can accept under the assignment configuration. |
+| [Predictive scoring](#configure-intelligence-and-insights) | A model-based estimate used to prioritize records according to their likelihood of a defined outcome. |
+| [Relationship analytics](#configure-intelligence-and-insights) | Signals from recorded interactions that help assess engagement and identify relationships needing attention. |
+| [Lead score](#configure-intelligence-and-insights) | An estimate used to rank eligible leads for attention, interpreted alongside customer evidence and model coverage. |
+
+**Qualify and prioritize leads by using AI**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Lead](#configure-the-lead-to-opportunity-experience) | A record of a prospective customer or buying interest awaiting qualification. |
+| [Opportunity](#configure-the-lead-to-opportunity-experience) | A potential sale tracked through its sales process with information such as expected value and close date. |
+| [Qualification](#configure-the-lead-to-opportunity-experience) | The decision that a lead has enough verified fit and interest to advance in the sales process. |
+| [Account](#configure-the-lead-to-opportunity-experience) | A business or organization record around which contacts, opportunities and activities can be organized. |
+| [Contact](#configure-the-lead-to-opportunity-experience) | A person record representing an individual connected to sales activity or a customer organization. |
+| [Eligible training record](#worked-example-3-enough-records-is-not-enough-eligible-records) | A historical record meeting the scoring model's conditions for inclusion, such as the required outcome and period. |
+| [Human handoff](#choose-the-sales-qualification-agent-mode) | Routing a lead and the agent's supporting evidence to the seller responsible for the next decision. |
+| [Handoff rate](#worked-example-4-handoff-measures-depend-on-mode) | The fraction of eligible leads passed to sellers under the defined operating mode and denominator. |
+
+**Develop deals by using intelligent opportunity research**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Sales pipeline](#optimize-opportunity-management) | The collection of open opportunities considered by stage, value and expected timing. |
+| [Forecast](#optimize-opportunity-management) | An estimate of future sales performance assembled from opportunity values, categories and time periods. |
+| [Opportunity stage](#optimize-opportunity-management) | A named point in the sales process used to track a deal's current position and remaining work. |
+| [Opportunity research](#distinguish-opportunity-agents) | Gathering evidence about a customer's situation and competitive context to support a seller's deal decisions. |
+| [Base currency](#worked-example-6-reconcile-currency-before-accepting-a-chart) | The organization's reporting currency used to compare amounts recorded in different transaction currencies. |
+| [Human oversight](#govern-agent-operations) | A named person's responsibility to review an agent's evidence and authorize or correct consequential sales actions. |
+| [Least privilege](#govern-agent-operations) | Giving each agent identity only the rights needed for its assigned work. |
+| [Audit trail](#govern-agent-operations) | A record connecting actions to actors, inputs, decisions and results so a reviewer can reconstruct the run. |
+| [Override](#govern-agent-operations) | A recorded human intervention changing an agent's recommendation or proposed action under the responsible owner's authority. |
+
+**Extend and enhance Sales**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Cloud flow](#extend-with-power-platform) | Automation that runs in the cloud in response to an event, a schedule or a manual trigger. |
+| [Connector](#extend-with-power-platform) | A packaged interface through which an app or flow can interact with a service. |
+
 ## Places to learn
 
 **Suggested practice.** Use the qualification module to write a sample handoff from automated lead research to a seller; identify which evidence warrants the handoff. Allow about 20–40 minutes for the worksheet. Microsoft Learn lists 135 minutes across the 3 modules, before additional setup or practice. [Generate and qualify leads using AI in Dynamics 365 Sales](https://learn.microsoft.com/en-us/training/paths/generate-qualify-leads-ai-sales/)

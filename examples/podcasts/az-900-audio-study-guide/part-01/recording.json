@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "audio_file": "az-900-audio-study-guide.mp3",
+  "mp3_sha256": "d620688919a1a8037256038160252b6dee51408b8d9ab49c133100da906406ec",
+  "package_manifest_sha256": "3bc633bf7910d0072b27404538fe486821060afd3e905c16ca17226d851d2fdd",
+  "script_sha256": "73c0b6c5cdad75aaa914ad6e4c7018ba3bf03ab7b07247d4c5113b4dd9b71900",
+  "transcript_sha256": "7366e646fe65cced40fbbd28e1ec935120dab78c7c6ce0d4e5161261da6b54d8",
+  "duration_seconds": 734.4712,
+  "sample_rate": 44100,
+  "channels": 1,
+  "format": "MPEG_LAYER_III",
+  "voices": {
+    "host": "F1",
+    "learner": "M1"
+  },
+  "model": "Supertone/supertonic-3",
+  "model_revision": "3cadd1ee6394adea1bd021217a0e650ede09a323",
+  "license_url": "https://huggingface.co/Supertone/supertonic-3/blob/3cadd1ee6394adea1bd021217a0e650ede09a323/LICENSE",
+  "engine": "offline ONNX Runtime CPU",
+  "supertonic_version": "1.3.1",
+  "onnxruntime_version": "1.32.0",
+  "soundfile_version": "0.14.0",
+  "synthesis": {
+    "language": "en",
+    "speed": 1.05,
+    "steps": 8,
+    "global_gain": 1.34364,
+    "mp3_bitrate_mode": "variable",
+    "mp3_compression_level": 0.45
+  },
+  "notice": "Both voices are synthetic. The script received independent AI review. Human content and listening review are pending.",
+  "chapters": [
+    {
+      "title": "Introduction",
+      "start_seconds": 0.0
+    },
+    {
+      "title": "Cloud concepts and shared responsibility",
+      "start_seconds": 12.959
+    },
+    {
+      "title": "Where Azure resources live and how they connect",
+      "start_seconds": 187.154
+    },
+    {
+      "title": "How Azure stores data and controls access",
+      "start_seconds": 372.284
+    },
+    {
+      "title": "Managing Azure cost, configuration and health",
+      "start_seconds": 541.529
+    },
+    {
+      "title": "Next steps",
+      "start_seconds": 724.606
+    }
+  ],
+  "sources_checked_for_recording": [
+    "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+    "https://learn.microsoft.com/en-us/azure/migrate/migrate-services-overview?view=migrate",
+    "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets",
+    "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/pricing-calculator",
+    "https://learn.microsoft.com/en-us/azure/virtual-machines/states-billing",
+    "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility",
+    "https://learn.microsoft.com/en-us/azure/reliability/regions-paired",
+    "https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview",
+    "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/overview",
+    "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources",
+    "https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy",
+    "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview",
+    "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+    "https://learn.microsoft.com/en-us/azure/role-based-access-control/overview",
+    "https://learn.microsoft.com/en-us/azure/service-health/overview",
+    "https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview",
+    "https://learn.microsoft.com/en-us/azure/app-service/overview",
+    "https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security",
+    "https://learn.microsoft.com/en-us/azure/databox/data-box-overview",
+    "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview",
+    "https://learn.microsoft.com/en-us/azure/advisor/advisor-overview",
+    "https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview",
+    "https://learn.microsoft.com/en-us/azure/azure-arc/overview",
+    "https://learn.microsoft.com/en-us/azure/governance/policy/overview",
+    "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction",
+    "https://learn.microsoft.com/en-us/purview/purview"
+  ],
+  "audio_check": {
+    "audio_sha256": "d620688919a1a8037256038160252b6dee51408b8d9ab49c133100da906406ec",
+    "method": "Full unprompted offline English speech recognition of the final tagged MP3, alignment to the reviewed script, independent examination of every flagged difference and focused blind redecodes. Decoded samples, chapter tags and render receipt were checked separately.",
+    "recognizer": "faster-whisper 1.2.1 / CTranslate2 int8, Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+    "reference_word_count_for_alignment": 1883,
+    "word_error_rate_before_adjudication": 0.0228,
+    "opening_and_closing_checked": true,
+    "finding_disposition": "Final full and focused decodes recovered both pickups: the AZ-900 introduction and AI-assisted disclosure, and the Azure Files service name. Five example amounts ($200 budget, $150 spent, $230 forecast, $50 remaining and $30 overrun) and the budget's notification-only behavior were recovered. The migration section distinguishes the shipped Data Box, the exam's Azure Migrate and the product name Azure Catalyst. Guest and platform ownership, the writable database, archive rehydration, scoped access, resource locks and the three monitoring services retain their meaning. Remaining alignment differences include homophones, word boundaries, grammatical endings and short recognizer repetitions. All 34 turns follow the reviewed script; the tagged MP3 contains the introduction, four correctly titled chapters and next steps, with four measured 3.65-second recall gaps. The complete final sentence is present.",
+    "material_omissions_or_number_changes_outstanding": 0,
+    "human_listening_review": "pending"
+  },
+  "package_reconciliation": {
+    "date": "2026-12-20",
+    "original_package_manifest_sha256": "16ba4bbeff8c4c071438f778ab9f811fba0c321ee695468df2911bd3a1087509",
+    "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
+  }
+}

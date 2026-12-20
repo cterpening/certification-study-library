@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "exam_code": "AB-100",
+  "format": "audio-study-guide",
+  "target_minutes": null,
+  "duration_policy": "Topic boundaries; estimates only, no hard episode limit",
+  "episodes": [
+    {
+      "path": "part-01",
+      "unit_ids": [
+        "key-terms-and-phrases",
+        "plan-business-value",
+        "grounding-and-access",
+        "adoption-prompts-and-models",
+        "cost-per-accepted-handoff",
+        "design-agents-and-actions",
+        "connect-tools-and-supervise-agents",
+        "orchestrate-service-sales-and-stock",
+        "deploy-and-verify",
+        "promote-and-recover",
+        "govern-reads-and-writes",
+        "distinctions-without-notes"
+      ],
+      "word_count": 6394,
+      "estimated_minutes": 44.1,
+      "warnings": []
+    }
+  ]
+}

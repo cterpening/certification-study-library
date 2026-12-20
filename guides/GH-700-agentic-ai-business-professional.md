@@ -65,6 +65,70 @@ Suppose a draft says a delivery is complete. The linked issue is open and the pu
 
 **Readiness check.** Run the exercise on paper twice, once with read-only access and once with permission to propose a pull request. In each case, identify who can publish the brief, what evidence makes approval reasonable, and what happens if that reviewer is unavailable. Save the inputs, draft, decision and follow-up action so another reviewer can reconstruct the result.
 
+## Key terms and phrases
+
+**Organize the work before asking for a summary**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Project view](#organize-the-work-before-asking-for-a-summary) | A table, board or other presentation of project items configured for a particular audience or decision. |
+| [Issue](#organize-the-work-before-asking-for-a-summary) | A record that tracks a deliverable or problem, its owner and the discussion about its progress. |
+| [Pull request](#organize-the-work-before-asking-for-a-summary) | A proposal to merge changes from one branch into another, with a place to discuss and review the differences. |
+| [Assignee](#organize-the-work-before-asking-for-a-summary) | The person given responsibility for following up on an issue or completing a tracked task. |
+| [Project field](#organize-the-work-before-asking-for-a-summary) | A structured property of a project item, such as its status or due date, used for grouping and filtering work. |
+| [Board view](#organize-the-work-before-asking-for-a-summary) | A project layout displaying items in columns, often grouped by their current status. |
+| [Table view](#organize-the-work-before-asking-for-a-summary) | A project layout displaying items as rows with selected fields as columns. |
+| [Filtered view](#organize-the-work-before-asking-for-a-summary) | A view restricted to matching items, such as open deliverables due this week. |
+
+**Get a draft you can check**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Prompt](#get-a-draft-you-can-check) | The request and context supplied to the model for a particular task, such as drafting a weekly brief. |
+| [Custom instructions](#get-a-draft-you-can-check) | Standing guidance that carries recurring requirements, such as citing each reported risk, across requests. |
+| [Agent skill](#get-a-draft-you-can-check) | A reusable bundle of instructions and resources for a particular kind of work. |
+| [Model Context Protocol (MCP) server](#get-a-draft-you-can-check) | A service that makes specific tools or data available to an AI client through a common protocol. |
+| [Grounding](#get-a-draft-you-can-check) | Supplying relevant source material so the assistant can base its response on inspectable evidence. |
+| [Context](#get-a-draft-you-can-check) | The code, conversation and selected supporting material available to the model for the current request. |
+| [Token](#get-a-draft-you-can-check) | A unit of model input or output that may represent part of a word, a whole word or another symbol. |
+| [Source link](#get-a-draft-you-can-check) | A reference back to the record supporting a claim in a generated brief. |
+| [Model choice](#get-a-draft-you-can-check) | The decision about which model to use based on the task's quality, cost and response requirements. |
+
+**Design the workflow around a decision**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Safe output](#design-the-workflow-around-a-decision) | A declared type of change an agentic workflow is allowed to request, such as opening an issue for review. |
+| [Trigger](#design-the-workflow-around-a-decision) | The event or schedule that starts an automated process. |
+| [Workflow input](#design-the-workflow-around-a-decision) | Information supplied at the start of a workflow, such as a set of project items to summarize. |
+| [Stop condition](#design-the-workflow-around-a-decision) | A stated condition that ends a run, such as a revision limit or unresolved conflict. |
+| [Deterministic check](#design-the-workflow-around-a-decision) | A repeatable rule, such as testing whether every item has an owner, that yields the same result for the same inputs. |
+
+**Rehearse the handoffs**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Custom agent](#rehearse-the-handoffs) | A specialized assistant configuration with instructions and a chosen set of tools. |
+| [Plan mode](#rehearse-the-handoffs) | A working mode for analyzing a request and proposing steps before the user authorizes implementation. |
+| [Session](#rehearse-the-handoffs) | A particular conversation or work context whose messages and tool activity help interpret later requests. |
+| [Job](#rehearse-the-handoffs) | A group of steps assigned to a runner. Dependencies can require another job to finish first. |
+| [Step](#rehearse-the-handoffs) | One unit within a job that runs a command or calls a reusable action. |
+| [Tool permissions](#rehearse-the-handoffs) | The allowed operations and resources available to an agent when it invokes a tool. |
+| [Cost limit](#rehearse-the-handoffs) | A spending boundary used to bound authorized agent activity. |
+| [Escalation](#rehearse-the-handoffs) | Routing an unresolved issue or decision to the person with the authority to resolve it. |
+| [Retry](#rehearse-the-handoffs) | Another attempt after a failure, made after checking whether the earlier attempt already produced any effects. |
+| [Run log](#rehearse-the-handoffs) | The recorded events and outputs used to locate the first failure in a workflow run. |
+
+**Practice human review**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Human oversight](#practice-human-review) | A person's responsibility to check a proposed result against the original evidence and approve, return or escalate it. |
+| [Approval](#practice-human-review) | A named reviewer's decision to authorize a specific proposed action on the evidence available. |
+| [Revision request](#practice-human-review) | A review decision that returns a draft for changes and identifies the unsupported or incorrect part. |
+| [Read-only access](#practice-human-review) | Permission to inspect records without changing them. |
+| [Review evidence](#practice-human-review) | The source records, proposed output and recorded decision that let another person reconstruct the review. |
+
 ## Places to learn
 
 This is a starting sequence, not a complete list. Times are editorial estimates for the selected activities. Reading is public. Running Copilot or Actions depends on account access, organizational policy and applicable usage limits.

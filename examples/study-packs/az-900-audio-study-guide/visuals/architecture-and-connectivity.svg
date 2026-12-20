@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="412" viewBox="0 0 1000 412" role="img" aria-labelledby="title description">
+<title id="title">Follow one registration</title>
+<desc id="description">Student reaches the app — Send the request → Healthy app has capacity; Healthy app has capacity — Save the registration → Reachable database accepts the write; Reachable database accepts the write — Confirm the saved record → Student can retrieve the registration</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9" fill="#334155"/></marker></defs>
+<rect width="1000" height="412" rx="12" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#0f172a">
+<text x="28" y="36" font-size="23" font-weight="bold">Follow one registration</text>
+<rect x="28" y="86" width="320" height="76" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="116" font-size="17">Student reaches the app</text>
+<rect x="652" y="86" width="320" height="76" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="116" font-size="17">Healthy app has capacity</text>
+<path d="M360,143 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="113" text-anchor="middle" font-size="16">Send the request</text>
+<rect x="28" y="180" width="320" height="98" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="210" font-size="17">Healthy app has capacity</text>
+<rect x="652" y="180" width="320" height="98" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="210" font-size="17">Reachable database accepts the</text>
+<text x="668" y="232" font-size="17">write</text>
+<path d="M360,259 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="207" text-anchor="middle" font-size="16">Save the</text>
+<text x="500" y="229" text-anchor="middle" font-size="16">registration</text>
+<rect x="28" y="296" width="320" height="98" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="326" font-size="17">Reachable database accepts the</text>
+<text x="44" y="348" font-size="17">write</text>
+<rect x="652" y="296" width="320" height="98" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="326" font-size="17">Student can retrieve the</text>
+<text x="668" y="348" font-size="17">registration</text>
+<path d="M360,375 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="323" text-anchor="middle" font-size="16">Confirm the saved</text>
+<text x="500" y="345" text-anchor="middle" font-size="16">record</text>
+</g>
+</svg>

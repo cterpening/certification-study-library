@@ -534,6 +534,79 @@ These original questions follow the 37 objective bullets; they are not recalled 
 
 ---
 
+## Key terms and phrases
+
+**The Power Platform mental model**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Power Pages](#1-the-power-platform-mental-model) | A Power Platform service for websites that expose selected business data to external users. A supplier portal can use web roles and Dataverse table permissions to limit the records each supplier sees. |
+| [Process cycle time](#1-the-power-platform-mental-model) | Elapsed time from the start of a business process to its completion, including waiting. Reducing form entry by two minutes may have little effect if an approval still takes two days. |
+
+**Dataverse and data integration**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Dataverse](#dataverse-concepts) | A managed business data platform with tables, relationships, security and business logic shared across applications. |
+| [Dataverse table](#dataverse-concepts) | A definition of a business entity's records, columns and relationships. |
+| [Primary key](#dataverse-concepts) | The identifier that uniquely distinguishes each record in a table. |
+| [Lookup column](#dataverse-concepts) | A column that refers to a row in another table, such as a request's assigned customer. |
+| [Dataverse relationship](#dataverse-concepts) | A defined association between business records, such as one customer having many service requests. |
+| [Choice column](#dataverse-concepts) | A field restricted to a defined selection of options that provide consistent categories for records. |
+| [Connector](#connectors-and-data-movement) | A packaged interface through which an app or flow can interact with a service. |
+| [Custom connector](#connectors-and-data-movement) | A description of an API's operations and authentication that makes it usable from Power Platform. |
+| [Connection](#connectors-and-data-movement) | An authenticated binding to a service through which a flow's actions operate. |
+
+**Environments, security, governance, and ALM**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Environment](#security-layers) | A managed boundary containing an application's Dataverse data, apps, flows and security configuration. |
+| [Security role](#security-layers) | A defined set of privileges controlling allowed actions and access depth in Dataverse. |
+| [Record sharing](#security-layers) | Granting another user or team access to a specific record within the applicable security model. |
+| [Data policy](#security-layers) | An environment or tenant rule that governs how connectors can be combined or used in supported Power Platform workloads. |
+| [Solution](#solutions-and-lifecycle) | A package of related Power Platform components that can be moved between environments. |
+| [Managed solution](#solutions-and-lifecycle) | A packaged downstream deployment whose components are managed according to solution layering and dependencies. |
+| [Unmanaged solution](#solutions-and-lifecycle) | An editable collection of customizations used as the development source of a solution. |
+| [Environment variable](#solutions-and-lifecycle) | A named deployment setting whose value can differ by environment while the solution logic stays reusable. |
+| [Deployment pipeline](#solutions-and-lifecycle) | A repeatable process for promoting a solution and its target configuration through environments. |
+
+**Power Apps**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Canvas app](#canvas-apps) | An app built by arranging controls on screens and using formulas to work with connected data. |
+| [Gallery](#canvas-apps) | A canvas app control that repeats a layout for each record in its data source. |
+| [Power Fx](#canvas-apps) | The formula language used to express calculations and interactions in Power Apps. |
+| [Component](#canvas-apps) | A reusable unit of interface or behavior that can be shared across screens or applications. |
+| [Model-driven app](#model-driven-apps) | An app built around Dataverse tables, forms, views and relationships for a structured business process. |
+| [Form](#model-driven-apps) | The layout and controls used to view or edit an individual Dataverse record. |
+| [View](#model-driven-apps) | A saved selection of table columns, filters and sorting for a list of records. |
+| [Business rule](#model-driven-apps) | Declarative Dataverse logic for actions such as validating or setting field values under specified conditions. |
+
+**Power Automate**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Cloud flow](#automation-types) | Automation that runs in the cloud in response to an event, a schedule or a manual trigger. |
+| [Flow trigger](#automation-types) | The event, schedule or direct request that starts a cloud flow and supplies its initial inputs. |
+| [Scheduled flow](#automation-types) | A cloud flow that starts on a defined recurrence. |
+| [Instant flow](#automation-types) | A cloud flow started explicitly, such as by selecting a button or invoking it from an app. |
+| [Automated flow](#automation-types) | A cloud flow that starts when a configured event occurs in a connected system. |
+| [Approval](#approvals-and-common-integrations) | A flow step that asks designated people to record a decision before subsequent actions continue. |
+| [Desktop flow](#reliability-and-desktop-automation) | Automation that interacts with desktop applications and user interfaces to perform repetitive tasks. |
+| [Robotic process automation (RPA)](#reliability-and-desktop-automation) | Automating repetitive interactions with software through interface actions when a suitable application integration is unavailable. |
+
+**Copilot Studio agents**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Topic](#topics-knowledge-and-orchestration) | A defined conversation path that guides an agent through a particular intent or set of questions. |
+| [Knowledge source](#topics-knowledge-and-orchestration) | A collection of information an agent can retrieve to ground an answer, subject to access controls. |
+| [Agent flow](#topics-knowledge-and-orchestration) | A defined sequence of actions an agent can invoke for a business operation. |
+| [Model Context Protocol (MCP)](#tools-and-mcp) | A protocol through which a client can discover and use tools or context supplied by a server. |
+| [Publishing](#publish-monitor-and-evaluate) | Making a tested version of an agent available through its configured channel for the intended audience. |
+
 ## Places to learn
 
 **Suggested practice.** Use a small business request to distinguish the shared data layer, the user-facing app and the automated flow before following the corresponding course units. 1 day of instructor-led training (publisher listing); provider scheduling and fees vary. [Introduction to Microsoft Power Platform](https://learn.microsoft.com/en-us/training/courses/pl-900t00)

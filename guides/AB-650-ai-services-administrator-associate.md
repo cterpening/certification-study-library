@@ -519,6 +519,68 @@ Tabletop overlapping spending scopes, hidden discovery, disabled Anthropic, a pr
 - I can interpret cost, usage, adoption, service-health, audit, DLP, and security signals without confusing activity with value or proof.
 - I have rechecked the blueprint and credential page immediately before scheduling.
 
+## Key terms and phrases
+
+**Configure and manage Microsoft 365 tenants and workloads**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Tenant](#tenant-foundation-domains-licenses-and-operational-health) | The organization-specific Microsoft 365 and Entra boundary where identities, licenses and policies are administered. |
+| [Subscription](#tenant-foundation-domains-licenses-and-operational-health) | A commercial entitlement for a service or product, managed separately from who receives an assigned license. |
+| [Security group](#tenant-foundation-domains-licenses-and-operational-health) | An Entra group used to grant access or target policies for a set of members. |
+| [Microsoft 365 group](#tenant-foundation-domains-licenses-and-operational-health) | A group identity and membership that underpins shared collaboration resources such as a team or group mailbox. |
+| [Service health incident](#tenant-foundation-domains-licenses-and-operational-health) | A provider-reported service disruption whose affected services and tenant impact should be checked before local remediation. |
+| [Recovery point](#backup-scope-recovery-points-and-connectivity-evidence) | A retained state from which a protected workload or file can be restored. |
+| [Recovery time objective (RTO)](#backup-scope-recovery-points-and-connectivity-evidence) | The target for how long a workload may remain unavailable after a disruption. |
+| [Recovery point objective (RPO)](#backup-scope-recovery-points-and-connectivity-evidence) | The target for how far back in time recovered data may be relative to the disruption. |
+| [Restore point selection](#backup-scope-recovery-points-and-connectivity-evidence) | Choosing the recovered data time and recovery operation according to the specific workload and affected items. |
+| [Exchange Online](#workload-administration) | The Microsoft 365 service that hosts organizational mailboxes and mail flow. |
+| [SharePoint site](#workload-administration) | A collaboration boundary for pages, lists and document libraries with configurable access. |
+| [OneDrive](#workload-administration) | A user's organizational file storage and sharing location within Microsoft 365. |
+
+**Govern and secure Microsoft 365 tenants and workloads**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Administrative role](#identity-lifecycle-and-delegated-administration) | A defined set of management permissions that can be delegated to a principal at an applicable scope. |
+| [Administrative unit](#identity-lifecycle-and-delegated-administration) | An Entra container that can scope selected administrative responsibilities to a subset of directory objects. |
+| [Privileged Identity Management (PIM)](#identity-lifecycle-and-delegated-administration) | A service for governing privileged roles, including time-limited activation of eligible assignments. |
+| [Least privilege](#identity-lifecycle-and-delegated-administration) | Assigning administrative rights only for the operations and scopes the operator needs. |
+| [Conditional Access](#authentication-conditional-access-and-risk) | A policy decision that uses sign-in context to require controls or block access. |
+| [Multifactor authentication (MFA)](#authentication-conditional-access-and-risk) | Requiring evidence from more than one type of authentication factor, such as a password and a possession factor. |
+| [Sign-in risk](#authentication-conditional-access-and-risk) | An assessment of the likelihood that a particular authentication request came from someone other than the legitimate user. |
+| [User risk](#authentication-conditional-access-and-risk) | An assessment of the likelihood that a user's identity itself has been compromised. |
+| [Authentication strength](#authentication-conditional-access-and-risk) | A named requirement specifying which combinations of authentication methods satisfy a particular access policy. |
+| [Quarantine](#defender-for-office-365-and-incident-response) | A controlled location for messages held by a mail protection policy pending authorized review or release. |
+| [Incident](#defender-for-office-365-and-incident-response) | A case that groups related alerts and entities so an analyst can investigate and coordinate a response. |
+| [Safe Links](#defender-for-office-365-and-incident-response) | A Defender for Office 365 capability that evaluates eligible URLs under policy, including certain checks at time of click. |
+| [Safe Attachments](#defender-for-office-365-and-incident-response) | A Defender for Office 365 capability that evaluates eligible attachments under policy to identify harmful content. |
+| [Data loss prevention (DLP)](#purview-protection-lifecycle-and-ai-data-security) | Controls that identify sensitive content and govern actions involving it in supported services or devices. |
+| [Sensitivity label](#purview-protection-lifecycle-and-ai-data-security) | A classification applied to content that can also carry protection settings such as encryption. |
+| [Oversharing](#purview-protection-lifecycle-and-ai-data-security) | Granting broader access to information than its owners intend, allowing already-authorized users or their tools to discover it. |
+| [eDiscovery](#purview-protection-lifecycle-and-ai-data-security) | A process for finding, preserving and reviewing information needed for a legal or investigative matter. |
+| [Retention label](#purview-protection-lifecycle-and-ai-data-security) | A retention setting applied to an item, allowing its lifecycle and, where configured, record status to be managed individually. |
+| [Retention policy](#purview-protection-lifecycle-and-ai-data-security) | Rules applied across a location or set of locations to retain or delete content on a defined timeline. |
+
+**Manage and secure AI services in Microsoft 365**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Grounding](#copilot-readiness-and-tenant-controls) | Using relevant information the user is permitted to access as evidence for a Copilot response. |
+| [Consumption](#cowork-access-and-consumption) | Metered service use attributable to an activity, tracked against budget as well as user entitlement. |
+| [Agent identity](#agent-identity-and-access) | The identity used to recognize an agent and evaluate its authorized access to resources. |
+| [Service principal](#agent-identity-and-access) | A tenant-local identity representing an application or workload that can receive permissions. |
+| [Delegated access](#agent-identity-and-access) | An agent operation performed on behalf of a user, bounded by the effective permissions and approvals. |
+| [Agent registry](#agent-registry-and-lifecycle) | An inventory used to discover agents and inspect their ownership, status and governance context. |
+| [Agent owner](#agent-registry-and-lifecycle) | The accountable person or team that can approve agent changes, assess access and respond to incidents. |
+| [Policy template](#tenant-agent-settings-and-policy-templates) | A reusable starting configuration for governance settings whose effective scope and assignments must be inspected. |
+| [Agent tool](#agent-tools-mcp-servers-plugins-and-skills) | An operation exposed to an agent, such as retrieving a record or proposing a change, with its own authorization requirements. |
+| [Agent skill](#agent-tools-mcp-servers-plugins-and-skills) | A package of instructions and supporting material for a particular task that an agent can use when relevant. |
+| [Model Context Protocol (MCP)](#agent-tools-mcp-servers-plugins-and-skills) | A protocol through which a client can discover and use tools or context supplied by a server. |
+| [Consent](#agent-tools-mcp-servers-plugins-and-skills) | Authorization for an application to use specified permissions under the relevant user or administrator authority. |
+| [Audit trail](#agent-365-security-compliance-cost-and-monitoring) | A record connecting actions to actors, inputs, decisions and results so a reviewer can reconstruct the run. |
+| [Usage attribution](#agent-365-security-compliance-cost-and-monitoring) | Associating recorded agent activity or cost with an agent, owner and business scenario. |
+
 ## Places to learn
 
 **Suggested practice.** Use the final two modules to distinguish labeling an item from preventing a disclosure and keeping or deleting that item under policy. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Govern and secure Microsoft 365 tenants and workloads](https://learn.microsoft.com/en-us/training/paths/govern-secure-microsoft-365-tenants-workloads/)

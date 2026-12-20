@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "exam_code": "AZ-900",
+  "title": "Microsoft Azure Fundamentals",
+  "blueprint_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+  "baseline": "Skills measured as of July 20, 2026",
+  "blueprint_last_checked": "2026-10-28",
+  "language": "en",
+  "scope_note": "A listening guide to cloud concepts, Azure architecture and services, and management and governance. Four chapters teach selected decisions from each published domain in blueprint order.",
+  "content_status": "ai-generated-draft",
+  "hash_normalization": "UTF-8 text; CRLF/CR normalized to LF",
+  "guide_path": "guides/AZ-900-microsoft-azure-fundamentals.md",
+  "objective_path": "data/objective-snapshots/az-900-official-objectives.txt",
+  "content_path": "data/study-content/az-900-audio-study-guide.json",
+  "input_fingerprints": {
+    "config/exams.json": "3f746bcd7c7b0ae9a56cafa7a46a6468e7a0c0b463ccc02f50e99286bd937673",
+    "data/objective-snapshots/az-900-official-objectives.txt": "8b4c89d325b3ce339eb881aa2dc4b251888e6d7a07d6351d81bcc2123b1c4449",
+    "data/objective-snapshots/az-900-official-status.json": "0f30a5d589be04e1a7b6ed102fa537494796db50e4160607f8e49199d1c2eb0a",
+    "data/source-health.json": "0a81c0758f77509924607afffb90b201734a86bb21e983001c636174807c36b1",
+    "data/sources.json": "1ca2fee4c4e7ec6ba8a48680930ed506c4c5e61bbe651e7be0047de97646c1f2",
+    "data/study-content/az-900-audio-study-guide.json": "2c729f7e4cae1a3c602fa3cf0b19e3c082cbcfb6d1330c161379ece86c3dc08e",
+    "guides/AZ-900-microsoft-azure-fundamentals.md": "c8aa3d118b3f601aab75e72b4cf6be014601f98a43d84fa7a822666423fee28a"
+  },
+  "artifacts": {
+    "flashcards.json": "beb50ece07b380459f0b0e74f2e70ad86e416163d02fd315815bf12d545db90c",
+    "study-guide.md": "ce1e8fbd574c42e8dfcfcefc77d645505d468f0730bbc515f4c407be9f8bd423",
+    "units.json": "2c729f7e4cae1a3c602fa3cf0b19e3c082cbcfb6d1330c161379ece86c3dc08e",
+    "visuals/architecture-and-connectivity.svg": "64ebc1c16b9c287ceca78eeeb747481d1c82392640cc72468da4760a9c8e74d1",
+    "visuals/cloud-concepts.svg": "a6f5809b43bd69cbcf2034154700b6c21f495fd0eb55ab0663c52033e7912911",
+    "visuals/management-and-governance.svg": "d39c7229c82dd2e77a9f60c84d36de238f7b16b83b4964064da2cf0fdc008a52",
+    "visuals/storage-and-identity.svg": "469713441dc566580641a6595a936925ecc0b3f4908a5b88b6806b428d0d0d95"
+  }
+}

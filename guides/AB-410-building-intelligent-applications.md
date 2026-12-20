@@ -541,6 +541,66 @@ If an answer is only a feature name, deepen it: state the requirement, data, ide
 
 ---
 
+## Key terms and phrases
+
+**Create a foundation for intelligent applications**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Environment](#recommend-an-environment-and-governance-boundary) | A managed boundary containing an application's Dataverse data, apps, flows and security configuration. |
+| [Application lifecycle management (ALM)](#deploy-a-solution-and-alm-strategy) | The practices used to version, test, promote and maintain a solution across environments. |
+| [Environment variable](#deploy-a-solution-and-alm-strategy) | A named deployment setting whose value can differ by environment while the solution logic stays reusable. |
+| [Connection reference](#deploy-a-solution-and-alm-strategy) | A solution component that lets an integration bind to a connection appropriate to the target environment. |
+| [Dataverse relationship](#build-a-dataverse-model-from-business-meaning) | A defined association between business records, such as one customer having many service requests. |
+| [Dataverse table](#build-a-dataverse-model-from-business-meaning) | A definition of a business entity's records, columns and relationships. |
+| [Primary key](#build-a-dataverse-model-from-business-meaning) | The identifier that uniquely distinguishes each record in a table. |
+| [Lookup column](#build-a-dataverse-model-from-business-meaning) | A column that refers to a row in another table, such as a request's assigned customer. |
+| [Prompt column](#distinguish-prompt-columns-row-summaries-and-deterministic-columns) | A column whose value is generated from instructions and record context, so the result may need freshness and quality checks. |
+| [Calculated column](#distinguish-prompt-columns-row-summaries-and-deterministic-columns) | A column whose value is derived according to a defined expression over supported inputs. |
+| [Rollup column](#distinguish-prompt-columns-row-summaries-and-deterministic-columns) | A column containing an aggregate over related records whose recalculation timing affects freshness. |
+| [Row summary](#distinguish-prompt-columns-row-summaries-and-deterministic-columns) | A generated synopsis of a record intended to help someone understand its contents. |
+| [Security role](#configure-dataverse-security-as-layered-authorization) | A defined set of privileges controlling allowed actions and access depth in Dataverse. |
+| [Record sharing](#configure-dataverse-security-as-layered-authorization) | Granting another user or team access to a specific record within the applicable security model. |
+| [Business unit](#configure-dataverse-security-as-layered-authorization) | A Dataverse organizational boundary used with roles and ownership to scope access. |
+| [Owner team](#configure-dataverse-security-as-layered-authorization) | A Dataverse team that can own records and receive security roles. |
+
+**Create intelligent applications**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Model-driven app](#build-a-model-driven-app-from-the-data-model) | An application whose navigation, forms and views are built around a Dataverse data model. |
+| [Form](#build-a-model-driven-app-from-the-data-model) | The layout and controls used to view or edit an individual Dataverse record. |
+| [View](#build-a-model-driven-app-from-the-data-model) | A saved selection of table columns, filters and sorting for a list of records. |
+| [Canvas app](#build-a-canvas-app-that-remains-usable-and-correct) | An application where the maker controls the screens and uses formulas to bind controls to data and actions. |
+| [Delegation](#build-a-canvas-app-that-remains-usable-and-correct) | Passing a supported query operation to the data source so it can evaluate the full relevant data set. |
+| [Gallery](#build-a-canvas-app-that-remains-usable-and-correct) | A canvas app control that repeats a layout for each record in its data source. |
+| [Patch](#worked-build-data-selection-and-a-verified-save) | A Power Fx operation that creates or updates selected fields of a record through a connected source. |
+| [Power Fx](#reuse-formulas-and-components-deliberately) | The formula language used to express calculations and interactions in Power Apps. |
+| [Component](#reuse-formulas-and-components-deliberately) | A reusable unit of interface or behavior that can be shared across screens or applications. |
+| [Flow response](#automate-from-the-app-and-handle-failures) | The structured success or failure information a cloud flow returns to the calling app. |
+
+**Build business application logic and automation**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Flow trigger](#choose-the-cloud-flow-trigger-and-connection-model) | The event, schedule or direct request that starts a cloud flow and supplies its initial inputs. |
+| [Connection](#choose-the-cloud-flow-trigger-and-connection-model) | An authenticated binding to a service through which a flow's actions operate. |
+| [Approval](#compose-reliable-flow-control-and-approvals) | A flow step that asks designated people to record a decision before subsequent actions continue. |
+| [Run-after condition](#compose-reliable-flow-control-and-approvals) | A flow setting specifying which outcomes of a preceding action allow a later action to run. |
+| [Idempotency](#worked-example-3-deduplicate-a-business-operation-not-just-a-row) | Designing an operation so processing the same request again does not repeat its business effect. |
+| [Idempotency key](#worked-example-3-deduplicate-a-business-operation-not-just-a-row) | An identifier for one intended operation that lets a service recognize a retry and avoid applying the effect twice. |
+| [Timeout](#worked-example-4-separate-interactive-and-business-deadlines) | The time limit after which an app interaction or background process must stop waiting or choose a recovery path. |
+| [Prompt](#build-a-prompt-as-a-governed-input-output-contract) | A reusable set of instructions, inputs and output expectations for an AI task in an application. |
+| [Output contract](#build-a-prompt-as-a-governed-input-output-contract) | The expected fields, types and validation rules for a generated result consumed by an app or flow. |
+| [Ground truth](#use-ai-models-where-their-task-and-evidence-fit) | The expected labels, answers or outcomes used to judge model behavior on the evaluation set. |
+| [Optical character recognition (OCR)](#worked-build-consume-an-ocr-model-through-both-surfaces) | The extraction of readable text from an image or scanned page, before field interpretation or business validation. |
+| [Confidence score](#worked-build-consume-an-ocr-model-through-both-surfaces) | A service's estimated confidence in an extracted value that should be tested against representative ground truth. |
+| [Coverage](#worked-example-5-coverage-and-correctness-are-different-measures) | The proportion of eligible inputs for which the process produced a result, measured separately from correctness. |
+| [Business rule](#select-the-correct-business-logic-surface) | Declarative Dataverse logic for actions such as validating or setting field values under specified conditions. |
+| [Business process flow](#worked-build-a-guided-triage-process) | A guided sequence of stages and steps that helps users perform a business process consistently. |
+| [Stage](#worked-build-a-guided-triage-process) | A named phase of a business process flow that groups related steps for users. |
+| [Aggregation grain](#worked-example-6-an-aggregate-can-be-correct-for-the-wrong-instant) | The business level represented by one summarized result, such as one total per request or per customer. |
+
 ## Places to learn
 
 **Suggested practice.** Choose a business process and use the process-mapping and component-selection units to justify where an agent, flow or user makes each decision. 33 minutes for the module (Microsoft Learn, 7 units). [Design AI-powered business solutions with Microsoft Power Platform](https://learn.microsoft.com/en-us/training/modules/design-ai-powered-solutions-power-platform/)

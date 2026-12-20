@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "exam_code": "AB-900",
+  "title": "Microsoft 365 Copilot and Agent Administration Fundamentals",
+  "blueprint_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900",
+  "baseline": "Skills measured as of October 14, 2026",
+  "blueprint_last_checked": "2026-10-28",
+  "language": "en",
+  "scope_note": "This audio study guide follows the three AB-900 domains in order. It teaches representative decisions about Microsoft 365 services, data protection and administering Copilot and agents. The written guide has additional objectives, settings and practice tasks.",
+  "content_status": "ai-generated-draft",
+  "hash_normalization": "UTF-8 text; CRLF/CR normalized to LF",
+  "guide_path": "guides/AB-900-microsoft-365-copilot-agent-administration-fundamentals.md",
+  "objective_path": "data/objective-snapshots/ab-900-official-objectives.txt",
+  "content_path": "data/study-content/ab-900-audio-study-guide.json",
+  "input_fingerprints": {
+    "config/exams.json": "3f746bcd7c7b0ae9a56cafa7a46a6468e7a0c0b463ccc02f50e99286bd937673",
+    "data/objective-snapshots/ab-900-official-objectives.txt": "018108511a1adc2906066d50ff9d8a3459e702b1b61f4e973653d6d75ed591ba",
+    "data/objective-snapshots/ab-900-official-status.json": "60a9791bd471ef3a8b134c72653039291e1a19a4cc3b6063deb095efc809b16d",
+    "data/source-health.json": "0a81c0758f77509924607afffb90b201734a86bb21e983001c636174807c36b1",
+    "data/sources.json": "1ca2fee4c4e7ec6ba8a48680930ed506c4c5e61bbe651e7be0047de97646c1f2",
+    "data/study-content/ab-900-audio-study-guide.json": "d5301da73663207c8121c27f6aef046f78c14fcdbd52c9000b8b82cd7f1b408d",
+    "guides/AB-900-microsoft-365-copilot-agent-administration-fundamentals.md": "5bb63398a7157f27aab9d42256da6b7cb335b56091499699c492c158e25d6d7e"
+  },
+  "artifacts": {
+    "flashcards.json": "a68fab89ad4b49a26566e4cd354b2af22be995ab6de972a75665f388f50e5424",
+    "study-guide.md": "e0f20b1120dcadb9962c02a0a7123bfd61c1ecd3204895b41e40c92753b0ac33",
+    "units.json": "d5301da73663207c8121c27f6aef046f78c14fcdbd52c9000b8b82cd7f1b408d",
+    "visuals/administer-copilot-and-agents.svg": "d35eccffc5c340f9a4368f2593a59e55beb87faf38fc30af4296e6679458260e",
+    "visuals/microsoft-365-services-and-access.svg": "38cd80f3f1584a9f74608107578bd1dc4f491db1f0410ab2aabefe001ebf2953",
+    "visuals/protect-data-used-by-copilot.svg": "46f188051e934977d05f31dd44cf1dc3bc5e18c85824f7bf213e955d57324c9a"
+  }
+}

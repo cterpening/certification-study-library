@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "format": "genfm-source-handoff",
+  "exam_code": "DP-900",
+  "content_status": "ai-generated-draft",
+  "package_path": "examples/study-packs/dp-900-data-decisions",
+  "package_manifest_sha256": "69ce12fcaa00a73da31c4039f35c0651e5ac17ef0fdd0036133b6d1d11204f26",
+  "hash_normalization": "UTF-8 text; CRLF/CR normalized to LF",
+  "artifacts": {
+    "instructions.txt": "5ce58a2aa616318a0db9ad7af049b61c3b483c47307f526a41d54249598b534b",
+    "source.txt": "dcd8b0259b341aa840a168f8594937da8a80c050a2734accce3ea1f530691248"
+  }
+}

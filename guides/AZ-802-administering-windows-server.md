@@ -1052,6 +1052,93 @@ These original checks test reasoning from the public objectives. Answer from the
 
 ---
 
+## Key terms and phrases
+
+**Deploy and manage AD DS (20–25%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Active Directory Domain Services (AD DS)](#deploy-domain-controllers-locally-and-in-azure) | The directory service providing domain identities, authentication, policy and directory replication for Windows domains. |
+| [Domain controller](#deploy-domain-controllers-locally-and-in-azure) | A server that hosts a domain directory replica and provides domain authentication and directory services. |
+| [Read-only domain controller (RODC)](#deploy-and-secure-rodcs) | A domain controller with a read-only directory replica and configurable credential caching for sites with limited physical security. |
+| [FSMO role](#manage-fsmo-roles) | A Flexible Single Master Operations role assigns a particular directory operation to one domain controller to avoid conflicting changes. |
+| [Active Directory site](#configure-sites-and-replication) | A representation of connected IP subnets that helps clients locate services and helps administrators control replication. |
+| [Site link](#configure-sites-and-replication) | An AD object defining connectivity, cost and schedules used for replication between sites. |
+| [Forest](#configure-trusts-and-multiple-forestsdomains) | The top-level Active Directory boundary containing one or more domains with a shared schema and configuration. |
+| [Domain](#configure-trusts-and-multiple-forestsdomains) | A directory namespace and replication boundary for a set of accounts and other directory objects. |
+| [Trust](#configure-trusts-and-multiple-forestsdomains) | A relationship allowing principals in one domain or forest to be recognized for access decisions in another. |
+| [Group managed service account (gMSA)](#choose-service-accounts) | A service account whose password Active Directory maintains for authorized hosts running the service. |
+| [Group Policy Object (GPO)](#implement-group-policy-and-preferences) | A collection of policy settings linked to directory scopes to manage users or computers. |
+| [Group Policy preference](#implement-group-policy-and-preferences) | A user or computer configuration item delivered through Group Policy with its own targeting and application behavior. |
+| [Organizational unit (OU)](#implement-group-policy-and-preferences) | A directory container used to group objects, delegate administration and link Group Policy. |
+
+**Manage Windows Server instances and workloads in a hybrid environment (10–15%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Just Enough Administration (JEA)](#configure-powershell-remoting-second-hop-and-jea) | A constrained PowerShell endpoint that gives an operator access to the commands needed for a delegated task. |
+| [PowerShell remoting](#configure-powershell-remoting-second-hop-and-jea) | Executing PowerShell commands in a session on another computer through a configured transport and authorization boundary. |
+| [Second-hop problem](#configure-powershell-remoting-second-hop-and-jea) | The inability of an initial remote session to automatically reuse a caller's credentials to reach a third system. |
+| [Azure Arc-enabled server](#connect-non-azure-servers-through-azure-arc) | A non-Azure machine represented as an Azure resource so administrators can apply supported management services. |
+| [Automation runbook](#manage-updates-and-automation-runbooks) | A stored and scheduled automation procedure for supported management tasks under an assigned identity. |
+
+**Manage virtual machines (10–15%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Hyper-V](#configure-hyper-v-guests-and-management-paths) | The Windows virtualization platform that runs and manages virtual machines on a host. |
+| [Hyper-V checkpoint](#manage-checkpoints-availability-disks-and-adapters) | A saved point in a virtual machine's state used to return to an earlier configuration or disk state. |
+| [Virtual hard disk](#manage-checkpoints-availability-disks-and-adapters) | A disk image file presented as storage to a virtual machine. |
+| [Hyper-V Replica](#configure-hyper-v-switches-and-replica) | Asynchronous replication of a virtual machine to another host for recovery after an outage. |
+| [Virtual switch](#configure-hyper-v-switches-and-replica) | A Hyper-V networking component connecting virtual network adapters to each other and eligible external networks. |
+
+**Implement and manage on-premises and hybrid networking (10–15%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [DNS zone](#design-name-resolution-from-authority-outward) | An administrative portion of the DNS namespace containing the authoritative records for its names. |
+| [DNS forwarding](#resolve-names-across-hybrid-networks) | Sending queries for specified names or suffixes to another resolver. |
+| [DNSSEC](#use-dns-policies-and-dnssec) | DNS Security Extensions add verifiable signatures to DNS data so validating resolvers can check its integrity. |
+| [Dynamic Host Configuration Protocol (DHCP) reservation](#configure-dhcp-scopes-reservations-and-options) | A binding that repeatedly assigns a chosen IP address to a specific DHCP client identifier. |
+| [DHCP scope](#configure-dhcp-scopes-reservations-and-options) | A defined range of addresses and options a DHCP server can offer to clients on a network. |
+| [DHCP failover](#implement-dhcp-high-availability) | Coordination between eligible DHCP servers to provide address-leasing continuity for a scope. |
+
+**Manage storage and file services (15–20%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Share permission](#model-file-access-as-layered-authorization) | Access granted at the SMB share boundary, evaluated alongside underlying file-system permissions. |
+| [NTFS permission](#model-file-access-as-layered-authorization) | A filesystem access rule applied to a Windows file or directory for a principal. |
+| [Azure File Sync](#configure-and-monitor-azure-file-sync) | A service that synchronizes Windows Server file endpoints with an Azure file share. |
+| [Cloud tiering](#configure-and-monitor-azure-file-sync) | An Azure File Sync feature that can keep often-used content locally and retrieve tiered content from the cloud when needed. |
+| [Sync group](#configure-and-monitor-azure-file-sync) | A set of Azure File Sync endpoints kept in sync through a shared cloud endpoint. |
+| [Server endpoint](#configure-and-monitor-azure-file-sync) | A path on a registered Windows Server participating in an Azure File Sync sync group. |
+| [DFS Namespace](#configure-windows-file-shares-fsrm-and-dfs) | A logical folder tree that gives users consistent paths to shares hosted on one or more servers. |
+| [File screening](#configure-windows-file-shares-fsrm-and-dfs) | An FSRM control used to monitor or prevent selected file types from being saved in defined paths. |
+| [SMB over QUIC](#configure-smb-over-quic-and-smb-settings) | An SMB transport that uses QUIC and TLS to protect supported file-sharing connections. |
+| [Storage Spaces](#configure-disks-volumes-file-systems-and-storage-spaces) | Windows storage virtualization that uses pooled disks to create virtual disks with selected resiliency. |
+| [BitLocker recovery key](#protect-storage-with-bitlocker) | Recovery information used to unlock an encrypted volume when its normal protector is unavailable. |
+
+**Secure Windows Server infrastructure (10–15%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Windows LAPS](#implement-windows-laps) | Windows Local Administrator Password Solution manages and backs up local administrator account passwords under policy. |
+| [Defender for Servers](#configure-defender-for-servers-and-windows-firewall) | A Defender for Cloud workload-protection plan for eligible server workloads. |
+| [Multifactor authentication (MFA)](#secure-ad-ds-accounts-and-authentication) | Requiring evidence from more than one type of authentication factor, such as a password and a possession factor. |
+
+**Monitor and troubleshoot Windows Server environments (15–20%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Performance counter](#use-performance-monitor-and-data-collector-sets) | A sampled numeric measure of a system resource or application component used to investigate behavior over time. |
+| [Data Collector Set](#use-performance-monitor-and-data-collector-sets) | A configuration for collecting performance counters, events and other diagnostic information on a schedule. |
+| [System Insights](#use-windows-admin-center-system-insights-and-event-logs) | Windows Server predictive analytics based on local system data for selected capacity and operational forecasts. |
+| [Data collection rule](#configure-azure-monitor-data-collection-and-alerts) | A definition that tells Azure Monitor which data to collect, how to process it and where to send it. |
+| [Log Analytics workspace](#configure-azure-monitor-data-collection-and-alerts) | A destination for collected logs where operators can run queries and investigate events. |
+| [Alert rule](#configure-azure-monitor-data-collection-and-alerts) | A condition evaluated against monitoring data that creates an alert when its criteria are met. |
+| [Action group](#configure-azure-monitor-data-collection-and-alerts) | A reusable set of notification or automation responses attached to Azure Monitor alerts. |
+
 ## Places to learn
 
 **Suggested practice.** Compare a baseline collector set with a later workload capture and state which counter would justify investigating a particular bottleneck. About 40 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Lab: Monitoring and troubleshooting Windows Server](https://microsoftlearning.github.io/AZ-802-Windows-Server-Administrator-Associate/Instructions/Labs/LAB_08_Monitoring_and_troubleshooting_Windows_Server.html)

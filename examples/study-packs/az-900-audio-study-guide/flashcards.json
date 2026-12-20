@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "exam_code": "AZ-900",
+  "content_status": "ai-generated-draft",
+  "cards": [
+    {
+      "id": "cloud-concepts",
+      "question": "A customer needs its own application and must install a driver in a guest operating system it administers. Who patches that operating system? What if the customer instead buys a finished online application?",
+      "answer": "An Azure virtual machine supplies the required guest control. The customer owns guest updates and Microsoft maintains the physical host. With finished software, the provider operates the application and the customer still manages its users and their access.",
+      "objectives": [
+        "Define cloud computing",
+        "Define cloud models, including public, private, and hybrid",
+        "Describe the consumption-based model",
+        "Describe the benefits of high availability and scalability in the cloud",
+        "Describe the shared responsibility model",
+        "Describe serverless",
+        "Identify appropriate use cases for each cloud service type (IaaS, PaaS, and SaaS)"
+      ],
+      "source_ids": [
+        "g03-learning-describe-cloud-concepts-learning-path",
+        "azure-shared-responsibility",
+        "azure-compute-decision-guide",
+        "az900-vm-states"
+      ]
+    },
+    {
+      "id": "architecture-and-connectivity",
+      "question": "Two app servers run in different zones but every registration writes to one database in the failed zone. What must the operator check before saying the service has recovered?",
+      "answer": "Check that a database capable of accepting the write survived, the healthy app can reach it and the student can save and retrieve a registration. Two healthy app instances alone do not demonstrate recovery.",
+      "objectives": [
+        "Describe Azure regions, region pairs, and sovereign regions",
+        "Describe availability zones",
+        "Describe the hierarchy of resource groups, subscriptions, and management groups",
+        "Compare compute types, including containers, virtual machines, and functions",
+        "Describe virtual networking, including the purpose of Azure virtual networks, subnets, peering, Azure DNS, Azure VPN Gateway, and ExpressRoute",
+        "Define public and private endpoints"
+      ],
+      "source_ids": [
+        "azure-regions-list",
+        "az305-regions",
+        "azure-resource-manager-overview",
+        "azure-compute-decision-guide",
+        "azure-networking-overview",
+        "azure-private-endpoint-overview"
+      ]
+    },
+    {
+      "id": "storage-and-identity",
+      "question": "A staff member signed in using a second factor and can reach the storage service over a private network. Reading an enrollment document is still denied. What evidence should the operator look for?",
+      "answer": "Check the caller identity and the role assignment that grants blob data read access at the relevant scope. Authentication and connectivity do not by themselves grant the data operation.",
+      "objectives": [
+        "Compare Azure Storage services",
+        "Describe storage tiers",
+        "Describe redundancy options",
+        "Describe migration options, including Azure Migrate and Azure Data Box",
+        "Describe Microsoft Entra Conditional Access",
+        "Describe Azure role-based access control (RBAC)",
+        "Describe the concept of Zero Trust",
+        "Describe the purpose of Microsoft Defender for Cloud"
+      ],
+      "source_ids": [
+        "azure-storage-introduction",
+        "azure-storage-redundancy",
+        "az900-tiers",
+        "azure-migrate-services-overview",
+        "azure-data-box-overview",
+        "microsoft-entra-overview",
+        "microsoft-entra-conditional-access-overview",
+        "azure-rbac-overview"
+      ]
+    },
+    {
+      "id": "management-and-governance",
+      "question": "A monthly budget is two hundred dollars. The forecast is two hundred and thirty dollars but actual spending is one hundred and fifty dollars. What does a forecast alert tell the owner, and what should they inspect?",
+      "answer": "The forecast is thirty dollars above the budget while actual spending is fifty dollars below it. The owner can review cost by service, resource or available billing tags and act on the cause. The budget alert itself does not stop the workload.",
+      "objectives": [
+        "Describe factors that can affect costs in Azure",
+        "Explore the pricing calculator",
+        "Describe cost management capabilities in Azure",
+        "Describe the purpose of tags",
+        "Describe the purpose of Microsoft Purview in Azure",
+        "Describe the purpose of Azure Policy",
+        "Describe the purpose of resource locks",
+        "Describe the purpose of Azure Arc",
+        "Describe infrastructure as code (IaC)",
+        "Describe Azure Resource Manager (ARM) and ARM templates",
+        "Describe the purpose of Azure Advisor",
+        "Describe Azure Service Health",
+        "Describe Azure Monitor, including Log Analytics, Azure Monitor alerts, and Azure Monitor Application Insights"
+      ],
+      "source_ids": [
+        "az900-budgets",
+        "az900-tags",
+        "azure-policy-overview",
+        "azure-resource-locks",
+        "microsoft-purview-overview",
+        "azure-resource-manager-overview",
+        "azure-arc-overview",
+        "azure-service-health-overview",
+        "azure-monitor-documentation",
+        "azure-advisor-overview"
+      ]
+    }
+  ]
+}

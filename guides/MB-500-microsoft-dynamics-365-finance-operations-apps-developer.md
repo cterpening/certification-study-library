@@ -490,6 +490,80 @@ Original conceptual prompts, not recalled exam items. Answer first, then compare
 
 The December 18, 2026 study guide defines scope. Microsoft Learn, developer docs and MIT course labs support behavior but may include adjacent or transitioning portal content. Commercial material is supplemental and does not define objectives. All questions and labs here are original; no dumps or recalled items were used.
 
+## Key terms and phrases
+
+**Apply developer tools**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Extension model](#2-apply-developer-tools) | A group of custom code and metadata with explicit dependencies used to extend finance and operations apps. |
+| [Package](#2-apply-developer-tools) | A deployable compilation boundary containing application models and their metadata or code. |
+| [Model reference](#2-apply-developer-tools) | A declared dependency allowing one application model to use types or metadata from another. |
+
+**Design and develop AOT elements**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Form extension](#ui-and-navigation) | An extension that adds supported controls or behavior to an existing application form. |
+| [Menu item](#ui-and-navigation) | An application entry point that opens a display, invokes an action or produces output under security controls. |
+| [Form pattern](#ui-and-navigation) | A supported design structure for a form that determines appropriate layout and interaction behavior. |
+| [Table extension](#data-model) | A supported addition to an existing table's metadata, such as a new field, index or relation. |
+| [Extended data type (EDT)](#data-model) | A reusable definition of a field's underlying type and business properties. |
+| [Table relation](#data-model) | Metadata describing how records from two tables are associated. |
+| [Table index](#data-model) | A defined access path on table fields that can improve queries and enforce uniqueness when configured accordingly. |
+| [Table map](#model-one-common-field-without-merging-table-identities) | An X++ abstraction that exposes common fields or behavior across mapped tables while retaining their separate identities. |
+| [Chain of Command](#classes-and-extensibility) | An extension mechanism that wraps an eligible method so custom logic can participate in its execution. |
+| [Event handler](#classes-and-extensibility) | An extension method attached to a published event to run custom behavior at the event boundary. |
+| [Attribute](#classes-and-extensibility) | X++ metadata attached to supported program elements so frameworks can discover and apply declared behavior. |
+
+**Develop and test code**
+
+| Term or phrase | Meaning |
+|---|---|
+| [X++](#4-develop-and-test-code) | The application language for finance and operations business logic, including database operations, classes and transactions. |
+| [Exception](#build-three-small-x-contracts) | A runtime failure or explicit condition that interrupts normal execution and requires defined handling. |
+| [Transaction scope](#transaction-and-retry-failures-to-rehearse) | The boundary within which a set of database changes must complete together or be rolled back. |
+| [Transaction level](#transaction-and-retry-failures-to-rehearse) | The nesting level of an X++ transaction, relevant to selecting and updating records safely. |
+| [Optimistic concurrency](#transaction-and-retry-failures-to-rehearse) | Detecting that a record changed between reading and updating it, then handling the conflict deliberately. |
+| [Workflow approval](#implement-a-workflow-and-a-linked-table-extension-deliberately) | A configured review step that routes a business document to an authorized decision maker and records the outcome. |
+
+**Implement reporting**
+
+| Term or phrase | Meaning |
+|---|---|
+| [SSRS](#5-implement-reporting) | SQL Server Reporting Services, used for formatted and paginated operational reports. |
+| [Electronic reporting](#5-implement-reporting) | A configuration-driven framework for transforming business data into required electronic documents or messages. |
+| [Entity store](#trace-a-report-from-source-to-deployed-output) | An analytical store that stages aggregate measurements for reporting separately from transactional processing. |
+| [Aggregate measurement](#trace-a-report-from-source-to-deployed-output) | An analytical definition of grouped measures and dimensions used to support reporting workloads. |
+
+**Integrate and manage data solutions**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Synchronous integration](#select-the-pattern) | A request-response exchange in which the caller waits for the destination to finish or return a result. |
+| [Business event](#select-the-pattern) | A notification of a business operation intended to inform downstream systems of a meaningful state change. |
+| [Batch integration](#select-the-pattern) | Transferring or processing a group of records asynchronously under a scheduled or queued operation. |
+| [Data entity](#manage-data-through-entities) | A business-oriented representation that exposes related application data for import, export or integration. |
+| [OData](#manage-data-through-entities) | A standardized HTTP protocol through which supported public data entities expose query and data operations. |
+| [Data package](#manage-data-through-entities) | A collection of files and metadata used to import or export entity data through data management. |
+| [Staging table](#manage-data-through-entities) | An intermediate table used by supported import or export processes to validate and transform entity data. |
+| [Dual-write](#connect-the-ecosystem) | Synchronization of mapped data between finance and operations apps and Dataverse. |
+| [Dataverse](#connect-the-ecosystem) | Microsoft's business data platform used in this context as an integration partner for mapped finance and operations data. |
+| [Key Vault](#configure-a-vault-reference-and-test-failure) | A managed service for controlling access to secrets, keys and certificates. |
+
+**Implement security and optimize performance**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Privilege](#7-implement-security-and-optimize-performance) | A security definition granting access to specific entry points that can be assembled into duties and roles. |
+| [Security role](#7-implement-security-and-optimize-performance) | A set of duties or privileges assigned to users to authorize a business responsibility. |
+| [Duty](#7-implement-security-and-optimize-performance) | A security grouping of privileges representing an area of responsibility such as maintaining vendor records. |
+| [Entry point](#7-implement-security-and-optimize-performance) | The menu item or service operation at which application access can be controlled. |
+| [Entity privilege](#security-boundaries-and-performance-semantics) | Authorization to perform specified operations on a data entity at the relevant integration boundary. |
+| [Data security policy](#security-boundaries-and-performance-semantics) | A configured constraint on which records users may access in addition to the entry-point permissions their roles grant. |
+| [Singleton](#distinguish-cache-lifetime-from-asynchronous-execution) | A design in which a class controls access to one instance within its defined lifetime and execution scope. |
+| [Asynchronous execution](#distinguish-cache-lifetime-from-asynchronous-execution) | Queuing work to complete later so the caller does not wait for the entire operation. |
+
 ## Places to learn
 
 **Suggested practice.** Record one business action and a start/end boundary, then compare its trace with the result shown in Trace Parser. About 25–45 minutes to inspect a trace and document a reproducible finding in a prepared development environment (editorial estimate). [Lab 1: Work with trace and import it into the Trace Parser tool](https://microsoftlearning.github.io/MB-500-Microsoft-Dynamics-365-Finance-and-Operations-Apps-Developer/Instructions/Labs/Lab%20-%201%20-%20Work%20with%20trace%20and%20import%20it%20to%20Trace%20Parser.html)

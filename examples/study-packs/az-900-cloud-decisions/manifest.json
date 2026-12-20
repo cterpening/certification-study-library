@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "exam_code": "AZ-900",
+  "title": "Microsoft Azure Fundamentals",
+  "blueprint_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+  "baseline": "Skills measured as of July 20, 2026",
+  "blueprint_last_checked": "2026-10-28",
+  "language": "en",
+  "scope_note": "Two decisions in Azure fundamentals: keeping reservations available during a location failure and choosing who maintains a ticketing application. These cases cover selected public objectives.",
+  "content_status": "ai-generated-draft",
+  "hash_normalization": "UTF-8 text; CRLF/CR normalized to LF",
+  "guide_path": "guides/AZ-900-microsoft-azure-fundamentals.md",
+  "objective_path": "data/objective-snapshots/az-900-official-objectives.txt",
+  "content_path": "data/study-content/az-900-cloud-decisions.json",
+  "input_fingerprints": {
+    "config/exams.json": "3f746bcd7c7b0ae9a56cafa7a46a6468e7a0c0b463ccc02f50e99286bd937673",
+    "data/objective-snapshots/az-900-official-objectives.txt": "8b4c89d325b3ce339eb881aa2dc4b251888e6d7a07d6351d81bcc2123b1c4449",
+    "data/objective-snapshots/az-900-official-status.json": "0f30a5d589be04e1a7b6ed102fa537494796db50e4160607f8e49199d1c2eb0a",
+    "data/source-health.json": "0a81c0758f77509924607afffb90b201734a86bb21e983001c636174807c36b1",
+    "data/sources.json": "1ca2fee4c4e7ec6ba8a48680930ed506c4c5e61bbe651e7be0047de97646c1f2",
+    "data/study-content/az-900-cloud-decisions.json": "0a77142dafe55dd6aed3935652349040290eddf9c2457f6ca49f8d85be7d982d",
+    "guides/AZ-900-microsoft-azure-fundamentals.md": "c8aa3d118b3f601aab75e72b4cf6be014601f98a43d84fa7a822666423fee28a"
+  },
+  "artifacts": {
+    "flashcards.json": "9ca35abda4a3d06a716293b2324cae35cbe28ed344750ed6543b80a5e8713876",
+    "study-guide.md": "c1db9f7b7449e193e54d0144159c54e8bc1ce4925839ee034526fe560ff2ca93",
+    "units.json": "0a77142dafe55dd6aed3935652349040290eddf9c2457f6ca49f8d85be7d982d",
+    "visuals/keep-the-booking-desk-open.svg": "c9fb2bf247d4fc752177322d586e4d8d9852eea4b2eea913f3526f9b220abbdc",
+    "visuals/who-patches-the-ticket-counter.svg": "96d6d6f1a85a87897692773ca53bf4bfb21a5c4825b4e78f4a058d76db850c1c"
+  }
+}

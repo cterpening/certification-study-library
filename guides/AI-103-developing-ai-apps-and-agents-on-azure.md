@@ -1161,6 +1161,104 @@ Recheck model versions, deployment types, SDKs, quotas, pricing, regions, previe
 
 ---
 
+## Key terms and phrases
+
+**Build the platform mental model**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Model card](#choose-a-model-with-evidence) | Documentation of a model's intended uses, capabilities, limitations and evaluation evidence. |
+
+**Set up, deploy, secure, and operate Foundry solutions**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Private endpoint](#design-the-azure-infrastructure) | A private IP address through which an application reaches a supported service resource over a virtual network. |
+| [Managed identity](#worked-identity-example-the-same-definition-can-have-different-permissions) | An identity managed by Azure that a workload can use to request access tokens without storing a client secret. |
+| [Model deployment](#treat-deployments-as-versioned-configuration) | A selected model version and serving configuration made available to clients through an endpoint. |
+| [Quota](#manage-quota-scale-rate-limits-and-cost) | The capacity allocated within a service scope that constrains deployment or request volume. |
+| [Rate limit](#manage-quota-scale-rate-limits-and-cost) | A restriction on requests or tokens within a time interval that clients must handle when demand spikes. |
+| [Trace](#observe-the-entire-system) | A linked record of the calls made for one request, useful for locating time or errors in retrieval, generation or tool use. |
+
+**Responsible AI is a lifecycle control**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Content filter](#threat-and-control-map) | A control that evaluates material against configured safety categories at an input or output boundary. |
+| [Human-in-the-loop](#human-oversight-modes) | A workflow design that asks a person to make a decision during execution when authority or judgment is required. |
+
+**Build generative applications and retrieval-augmented generation**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Temperature](#control-generation-deliberately) | A generation parameter that changes how strongly output sampling favors higher-probability tokens. |
+| [Token](#control-generation-deliberately) | A unit of model input or output that may represent part of a word, a whole word or another symbol. |
+| [Context window](#control-generation-deliberately) | The finite amount of input and output a model can handle together in an interaction. |
+| [Retrieval-augmented generation (RAG)](#understand-the-rag-pipeline) | An application retrieves relevant evidence and includes it in the model's input when generating an answer. |
+| [Chunk](#understand-the-rag-pipeline) | A bounded portion of a source document indexed and retrieved as a unit of evidence. |
+| [Embedding](#understand-the-rag-pipeline) | A numeric vector representing content for comparisons such as semantic similarity. |
+| [Vector search](#understand-the-rag-pipeline) | Finding stored representations near a query vector according to a chosen distance or similarity measure. |
+| [Hybrid search](#understand-the-rag-pipeline) | Combining keyword and vector retrieval so a query can match both exact terms and semantic similarity. |
+| [Reranking](#understand-the-rag-pipeline) | Ordering retrieved candidates again using a relevance model or scoring stage before choosing evidence for generation. |
+| [Document index](#understand-the-rag-pipeline) | A searchable collection of records with text, vector and metadata fields used by the retrieval pipeline. |
+| [Groundedness](#evaluate-the-application-not-only-the-model) | How well the claims in a generated answer are supported by the evidence supplied to the model. |
+| [Evaluation slice](#evaluate-the-application-not-only-the-model) | A subset of examples representing a meaningful population, risk category or operating condition. |
+| [Retrieval relevance](#worked-retrieval-example-separate-finding-evidence-from-using-it) | How well the retrieved passages address the request, measured separately from the quality of the generated answer. |
+| [Citation](#worked-retrieval-example-separate-finding-evidence-from-using-it) | An inspectable reference identifying which source record or passage is offered in support of an answer. |
+
+**Build and operate agents**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Tool contract](#design-tools-as-security-sensitive-apis) | The declared inputs, outputs, permissions and failure behavior of an operation an agent can request. |
+| [Function calling](#design-tools-as-security-sensitive-apis) | Allowing a model to propose a named function and arguments for the application to validate and execute. |
+| [Conversation state](#separate-conversation-state-memory-and-knowledge) | The information needed to continue the current interaction, including its prior turns or pending steps. |
+| [Memory](#separate-conversation-state-memory-and-knowledge) | Information retained for later reasoning, such as a preference or a fact learned in a previous session. |
+| [Long-term memory](#separate-conversation-state-memory-and-knowledge) | Selected information retained beyond a single interaction, subject to ownership, access and retention rules. |
+| [Sequential orchestration](#multi-agent-orchestration) | Passing work from one agent to the next when later stages depend on earlier results. |
+| [Parallel orchestration](#multi-agent-orchestration) | Assigning independent tasks to workers concurrently, then reconciling their outputs. |
+| [Tool error](#diagnose-an-agent-failure-by-phase) | A failure returned while validating or executing an agent operation, distinct from a model failing to choose the correct tool. |
+
+**Implement computer vision and multimodal workflows**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Multimodal input](#visual-understanding) | Input combining or selecting among forms such as text, images and audio for a model to interpret. |
+
+**Implement text, speech, and translation solutions**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Named entity recognition](#text-analysis-controls) | Identifying spans of text that refer to entities such as people, places or organizations and assigning their types. |
+| [Sentiment analysis](#text-analysis-controls) | Estimating the opinion expressed in a text passage, such as positive, neutral or negative. |
+| [Structured output](#structured-output-syntax-schema-and-business-meaning) | A model response constrained to an expected format or schema. The values still need business validation. |
+| [Speech recognition](#speech-pipeline) | Converting a spoken utterance to text that a downstream application can interpret or translate. |
+| [Speech synthesis](#speech-pipeline) | Generating spoken audio from text, often as the output stage of a speech application. |
+| [Speech translation](#speech-pipeline) | Converting spoken content in one language into text or speech in another, with recognition and meaning both checked. |
+| [Translation](#worked-speech-example-preserve-intent-across-modalities) | Converting meaning from a source language into a target language while preserving relevant context. |
+
+**Implement information extraction and search**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Indexer](#ingestion-design) | A component that reads source content and prepares records for a searchable index. |
+| [Optical character recognition (OCR)](#ocr-is-a-stage-not-the-finished-answer) | The extraction of readable text from an image or scanned page, before field interpretation or business validation. |
+| [Layout analysis](#ocr-is-a-stage-not-the-finished-answer) | Identifying document structure such as tables, headings or page regions so extracted values retain their context. |
+| [Confidence score](#worked-extraction-example-confidence-is-one-input-to-validation) | A service's estimated confidence in an extracted value that should be tested against representative ground truth. |
+
+**Implementation and operational playbook**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Metadata filter](#engineer-a-retrieval-index) | A condition that restricts eligible search records using attributes such as language, owner or access scope. |
+| [Vector dimension](#engineer-a-retrieval-index) | The number of coordinates produced by an embedding model, which must be compatible with the index definition. |
+
+**Production architecture and incident drills**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Regression case](#design-an-evaluation-set-that-can-reject-a-release) | A previously tested scenario rerun after a change to detect behavior that has deteriorated. |
+
 ## Places to learn
 
 **Suggested practice.** Trace one function call from the agent request to the returned value and identify the cleanup instructions before provisioning anything. About 50 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Use a custom function in an AI agent](https://microsoftlearning.github.io/mslearn-ai-agents/Instructions/Exercises/02-agent-custom-tools.html)

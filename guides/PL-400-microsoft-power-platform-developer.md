@@ -617,6 +617,87 @@ In a disposable environment or tabletop, design a code app with Dataverse data, 
 - For AB-400, I can explain the code-app, background-operation, Python SDK and agent integration additions and verify the exact route, permissions and preview status.
 - I can select the AB-400 blueprint for a new appointment and the archived PL-400 outline for historical study.
 
+## Key terms and phrases
+
+**Create a technical design**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Extension point](#start-with-requirements-and-the-smallest-sufficient-extension) | A supported place to customize behavior, selected to meet a requirement within the platform's execution and maintenance limits. |
+| [Virtual table](#choose-the-data-access-shape) | A Dataverse table that exposes external records without storing the business rows locally in Dataverse. |
+| [Security role](#design-identity-authorization-and-governance-together) | A defined set of privileges controlling allowed actions and access depth in Dataverse. |
+| [Record sharing](#design-identity-authorization-and-governance-together) | Granting another user or team access to a specific record within the applicable security model. |
+
+**Build Power Platform solutions**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Environment](#environments-and-operational-security) | A managed boundary containing an application's Dataverse data, apps, flows and security configuration. |
+| [Solution layer](#solutions-configuration-dependencies-and-layers) | One level in the stack of Dataverse customizations that determines the effective behavior of a component. |
+| [Connection reference](#solutions-configuration-dependencies-and-layers) | A solution component that lets an integration bind to a connection appropriate to the target environment. |
+| [Managed solution](#solutions-configuration-dependencies-and-layers) | A packaged downstream deployment whose components are managed according to solution layering and dependencies. |
+| [Unmanaged solution](#solutions-configuration-dependencies-and-layers) | An editable collection of customizations used as the development source of a solution. |
+| [Environment variable](#solutions-configuration-dependencies-and-layers) | A named deployment setting whose value can differ by environment while the solution logic stays reusable. |
+| [Deployment pipeline](#pipelines-and-cicd) | A repeatable process for promoting a solution and its target configuration through environments. |
+
+**Implement Power Apps improvements**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Power Fx](#advanced-canvas-apps-and-reusable-logic) | The formula language used to express calculations and interactions in Power Apps. |
+| [Component](#advanced-canvas-apps-and-reusable-logic) | A reusable unit of interface or behavior that can be shared across screens or applications. |
+| [Delegation](#advanced-canvas-apps-and-reusable-logic) | Passing a supported query operation to the data source so it can evaluate the full relevant data set. |
+| [Canvas app](#advanced-canvas-apps-and-reusable-logic) | An application where the maker controls the screens and uses formulas to bind controls to data and actions. |
+
+**Extend the user experience**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Form event](#client-api-events-web-api-commands-and-navigation) | A client-side event such as form load or field change that a registered handler can respond to. |
+| [Web API](#client-api-events-web-api-commands-and-navigation) | Dataverse's HTTP interface for operating on exposed records and invoking supported operations. |
+| [Power Apps component framework (PCF)](#power-apps-component-framework) | A framework for creating code-based controls that run inside supported Power Apps experiences. |
+| [Component manifest](#power-apps-component-framework) | A declaration of a component's inputs, resources, capabilities and identity used by its host. |
+| [Component lifecycle](#power-apps-component-framework) | The ordered host calls through which a code component initializes, renders, accepts updates and releases resources. |
+
+**Extend the platform**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Plug-in](#dataverse-plug-ins-and-custom-apis) | Custom server-side code registered to run at selected points in the Dataverse event pipeline. |
+| [Pre-operation stage](#dataverse-plug-ins-and-custom-apis) | A Dataverse pipeline stage before the main operation where a plug-in can adjust relevant inputs under the transaction's rules. |
+| [Post-operation stage](#dataverse-plug-ins-and-custom-apis) | A pipeline stage after the main operation where a registered step can react to the result. |
+| [Execution context](#dataverse-plug-ins-and-custom-apis) | The information provided to plug-in code about the current message, caller, target and execution stage. |
+| [Entity image](#dataverse-plug-ins-and-custom-apis) | A configured snapshot of selected record attributes supplied to a plug-in before or after an operation. |
+| [Execution depth](#dataverse-plug-ins-and-custom-apis) | A value indicating how deeply an operation is nested in the Dataverse pipeline, useful when diagnosing repeated triggers. |
+| [Secure configuration](#dataverse-plug-ins-and-custom-apis) | Protected registration configuration supplied to eligible plug-in execution contexts under the platform's access rules. |
+| [Custom API](#define-custom-apis) | A named Dataverse operation that exposes defined inputs and outputs for reusable business logic. |
+| [Bound operation](#define-custom-apis) | A custom API associated with a particular table or record context. |
+| [Custom connector](#custom-connectors-and-openapi) | A description of an API's operations and authentication that makes it usable from Power Platform. |
+| [OpenAPI](#custom-connectors-and-openapi) | A machine-readable description of an HTTP API's operations, inputs, responses and authentication schemes. |
+| [Throttling](#platform-apis-performance-and-reliability) | Temporary service protection limits that require callers to slow requests and respect retry guidance. |
+| [Idempotency key](#platform-apis-performance-and-reliability) | An identifier for one intended operation that lets a service recognize a retry and avoid applying the effect twice. |
+| [Paging cookie](#platform-apis-performance-and-reliability) | Continuation information used to retrieve subsequent pages of Dataverse query results consistently. |
+| [Cloud flow](#azure-functions-and-cloud-flows) | A Power Automate workflow that coordinates configured triggers and actions in cloud services. |
+| [Function trigger](#azure-functions-and-cloud-flows) | The event or request that causes a particular Azure Function to begin running. |
+
+**Develop integrations**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Dataverse event](#publish-and-consume-dataverse-events) | A notification about a platform operation that an integration can consume for downstream processing. |
+| [Webhook](#publish-and-consume-dataverse-events) | An HTTP callback through which an event sender notifies a configured external receiver. |
+| [Service endpoint](#publish-and-consume-dataverse-events) | A registered destination through which Dataverse can publish supported events to an external messaging service. |
+| [Change tracking](#synchronize-dataverse-data) | A mechanism that helps a synchronization client retrieve records changed since its previous synchronization point. |
+| [Synchronization watermark](#synchronize-dataverse-data) | A saved position indicating the last change successfully processed by an integration. |
+| [Alternate key](#synchronize-dataverse-data) | A unique business identifier declared for a table that integrations can use for lookup or upsert. |
+
+**Implement the current published code and AI scope**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Retry budget](#extend-apis-without-losing-execution-limits) | The maximum number of attempts or elapsed time allowed for retrying recoverable work. |
+| [Model Context Protocol (MCP)](#connect-agents-through-the-correct-protocol-and-identity) | A protocol through which a client can discover and use tools or context supplied by a server. |
+
 ## Places to learn
 
 **Suggested practice.** Compare the AB-400 syllabus with the learner’s intended blueprint before booking; identify where AI-powered application extensibility adds new material. 3 days of instructor-led training (publisher listing); provider scheduling and fees vary. [Extend Microsoft Power Platform Solutions with code and AI](https://learn.microsoft.com/en-us/training/courses/ab-400t00)

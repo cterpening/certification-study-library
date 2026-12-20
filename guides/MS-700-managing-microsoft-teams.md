@@ -421,6 +421,71 @@ Inventory endpoint OS, provider/plugin, Teams build and actual optimization stat
 - I completed or tabletop-tested all ten labs and can prove positive and negative outcomes.
 - I passed an independent readiness check without relying on recalled live-exam content.
 
+## Key terms and phrases
+
+**Configure and manage a Teams environment**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Quality of service (QoS)](#network-readiness-and-media-path) | Marking and prioritizing traffic so time-sensitive media can receive appropriate network treatment. |
+| [Jitter](#network-readiness-and-media-path) | Variation in network packet arrival timing that can disrupt real-time audio or video. |
+| [Packet loss](#network-readiness-and-media-path) | The fraction of network packets that fail to arrive, potentially reducing call quality. |
+| [Round-trip time](#network-readiness-and-media-path) | The elapsed time for a network message to reach the other end and its response to return. |
+| [Media relay](#network-readiness-and-media-path) | A service that relays real-time traffic when the preferred media path cannot be used. |
+| [Sensitivity label](#roles-security-and-compliance) | A classification applied to content that can also carry protection settings such as encryption. |
+| [Retention](#roles-security-and-compliance) | Rules governing how long content is kept and what happens when the retention period ends. |
+| [Data loss prevention (DLP)](#roles-security-and-compliance) | Policies that recognize sensitive information and govern actions such as sharing or transferring it. |
+| [eDiscovery](#roles-security-and-compliance) | A process for finding, preserving and reviewing information needed for a legal or investigative matter. |
+| [Teams policy](#governance-and-policy-assignment) | A collection of settings assigned to users to control capabilities such as meetings, messaging or calling. |
+| [Policy assignment](#governance-and-policy-assignment) | Applying a set of Teams settings to a user or group, with precedence determining the effective policy. |
+| [External access](#external-access-guest-access-and-shared-channels) | Federation that lets users communicate with people in other organizations without adding them as guests to a team. |
+| [Guest access](#external-access-guest-access-and-shared-channels) | Access granted to an external person who is invited into the tenant and added to a team for collaboration. |
+| [Shared channel](#external-access-guest-access-and-shared-channels) | A channel that can include designated participants without making every participant a member of the entire parent team. |
+| [B2B direct connect](#external-access-guest-access-and-shared-channels) | An Entra cross-tenant arrangement used for supported shared-channel collaboration without inviting each participant as a guest. |
+| [Tenant allowlist](#external-access-guest-access-and-shared-channels) | A restriction that allows communication only with specified organizational domains under the configured federation rules. |
+
+**Manage teams, channels, chats, and apps**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Team template](#team-rollout-and-creation) | A reusable starting configuration for a team, including selected settings, channels and apps. |
+| [Private channel](#channel-and-messaging-decisions) | A channel accessible only to a selected subset of its parent team's members. |
+| [Standard channel](#channel-and-messaging-decisions) | A team channel available to all team members under the team's membership boundary. |
+| [Channel moderation](#channel-and-messaging-decisions) | Settings determining which participants may initiate or respond to posts in an eligible channel. |
+| [Channel owner](#channel-and-messaging-decisions) | A member with elevated responsibility for supported channel membership and configuration decisions. |
+| [Teams app](#teams-apps-and-extensibility) | An application integrated into Teams through capabilities such as a tab, bot or message extension. |
+| [Tab](#teams-apps-and-extensibility) | An app surface embedded in a Teams chat, channel or personal view for ongoing access to content. |
+| [Bot](#teams-apps-and-extensibility) | An app component that interacts with users through messages or conversational commands. |
+
+**Manage meetings and calling**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Webinar](#meetings-appointments-webinars-and-town-halls) | A structured event with presenter and attendee experiences and participant registration. |
+| [Meeting](#meetings-appointments-webinars-and-town-halls) | A scheduled or ad hoc interactive session for participants to communicate and collaborate. |
+| [Town hall](#meetings-appointments-webinars-and-town-halls) | A presentation-oriented event with separated organizer, presenter and attendee experiences. |
+| [Meeting policy](#meetings-appointments-webinars-and-town-halls) | An administrative configuration controlling which meeting capabilities are available to assigned users. |
+| [Meeting option](#meetings-appointments-webinars-and-town-halls) | An organizer-configured setting for one meeting within the limits allowed by policy. |
+| [Virtual appointment](#meetings-appointments-webinars-and-town-halls) | A scheduled customer or client interaction managed through the supported Teams appointment workflow. |
+| [Lobby](#meetings-appointments-webinars-and-town-halls) | A waiting area through which meeting participants may need admission under policy and meeting options. |
+| [Call queue](#teams-phone-numbers-policies-and-call-flows) | A voice feature that holds incoming calls and routes them to available agents according to the queue's configuration. |
+| [PSTN connectivity](#teams-phone-numbers-policies-and-call-flows) | The connection that lets Teams Phone users place and receive calls to and from public telephone numbers. |
+| [Direct Routing](#teams-phone-numbers-policies-and-call-flows) | A Teams Phone connectivity model in which a supported session border controller links Teams with a telephony provider or system. |
+| [Auto attendant](#teams-phone-numbers-policies-and-call-flows) | A voice application that answers calls and routes callers according to menus, schedules or directory choices. |
+| [Dynamic emergency calling](#teams-phone-numbers-policies-and-call-flows) | Using a caller's network-derived location and applicable policies to route emergency calls with appropriate location information. |
+| [Resource account](#teams-phone-numbers-policies-and-call-flows) | A service account representing a voice application such as an auto attendant or call queue. |
+| [Calling Plan](#teams-phone-numbers-policies-and-call-flows) | Microsoft-provided PSTN connectivity for eligible Teams Phone users and locations. |
+| [Operator Connect](#teams-phone-numbers-policies-and-call-flows) | A connectivity model in which a participating carrier supplies PSTN service integrated with Teams. |
+
+**Monitor, report on, and troubleshoot Teams**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Call quality analytics](#monitoring-and-reporting) | Telemetry used to investigate patterns in meeting and call quality across users, devices and networks. |
+| [Call Quality Dashboard (CQD)](#monitoring-and-reporting) | An organization-wide reporting tool for identifying patterns in Teams media quality. |
+| [Call analytics](#monitoring-and-reporting) | Per-user or per-call diagnostics used to inspect endpoints, network paths and media quality for a reported issue. |
+| [Network subnet mapping](#monitoring-and-reporting) | Associating organizational address ranges with sites so quality reports can localize network patterns. |
+
 ## Places to learn
 
 **Suggested practice.** Pick an incoming service call and map the roles of an auto attendant, a call queue and the destination user before reading the troubleshooting module. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Manage meetings and calling in Microsoft Teams](https://learn.microsoft.com/en-us/training/paths/manage-meetings-calling-microsoft-teams/)

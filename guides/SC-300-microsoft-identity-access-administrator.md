@@ -727,6 +727,75 @@ You are close to ready when you can:
 - complete the labs safely or produce credible table-top evidence where licensing prevents deployment;
 - score consistently on the official Practice Assessment while explaining every incorrect option from current documentation.
 
+## Key terms and phrases
+
+**Implement and manage user identities**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Tenant](#model-the-tenant-and-administrative-boundary-first) | An organization's Microsoft 365 and identity boundary for managing accounts, services and policies. |
+| [Administrative unit](#model-the-tenant-and-administrative-boundary-first) | An Entra container that can scope selected administrative responsibilities to a subset of directory objects. |
+| [Dynamic group](#create-and-govern-workforce-identities) | A group whose membership is calculated from configured rules over supported identity properties. |
+| [Lifecycle workflow](#create-and-govern-workforce-identities) | An identity governance workflow that automates tasks when employees join, move within or leave an organization. |
+| [Guest user](#implement-external-and-cross-tenant-identity-deliberately) | A user represented with the Guest user type in the resource tenant. An external guest typically authenticates through a home identity provider before accessing a shared resource. |
+| [B2B collaboration](#implement-external-and-cross-tenant-identity-deliberately) | A model that lets external organizational identities access invited resources under the host tenant's governance. |
+| [Cross-tenant access settings](#implement-external-and-cross-tenant-identity-deliberately) | Policies governing how identities and trust signals are accepted or restricted between Entra tenants. |
+| [Hybrid identity](#select-and-operate-hybrid-identity) | An identity arrangement that connects an on-premises directory with Microsoft Entra ID for cloud access. |
+| [Password hash synchronization](#select-and-operate-hybrid-identity) | Sending a derived password hash from the on-premises directory to enable supported cloud authentication. |
+| [Pass-through authentication](#select-and-operate-hybrid-identity) | Validating cloud sign-in credentials through configured on-premises authentication agents. |
+| [Federation](#select-and-operate-hybrid-identity) | Trusting an external identity provider to authenticate users and issue claims accepted by the relying service. |
+| [Password writeback](#select-and-operate-hybrid-identity) | A supported hybrid configuration that sends eligible cloud password changes back to the on-premises directory. |
+
+**Implement authentication and access management**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Multifactor authentication (MFA)](#build-an-authentication-method-strategy) | Requiring evidence from more than one type of authentication factor, such as a password and a possession factor. |
+| [Passwordless authentication](#build-an-authentication-method-strategy) | Proving identity through supported methods such as a passkey or security key without entering a password. |
+| [Temporary Access Pass](#build-an-authentication-method-strategy) | A time-limited credential that can bootstrap registration or recovery of supported authentication methods. |
+| [Authentication strength](#build-an-authentication-method-strategy) | A named requirement specifying which combinations of authentication methods satisfy a particular access policy. |
+| [FIDO2 security key](#build-an-authentication-method-strategy) | A hardware authenticator using public-key credentials for supported phishing-resistant sign-in. |
+| [Conditional Access](#design-test-and-troubleshoot-conditional-access) | The Entra policy system that evaluates signals about sign-in context and decides what access conditions to require. |
+| [Report-only mode](#design-test-and-troubleshoot-conditional-access) | A policy evaluation mode that records anticipated outcomes without enforcing the access decision. |
+| [Authentication context](#design-test-and-troubleshoot-conditional-access) | A named policy context applications can request for a sensitive action to trigger applicable Conditional Access requirements. |
+| [Sign-in risk](#manage-identity-risk-and-registration) | An assessment of the likelihood that a particular authentication request came from someone other than the legitimate user. |
+| [User risk](#manage-identity-risk-and-registration) | An assessment of the likelihood that a user's identity itself has been compromised. |
+| [Private Access](#implement-global-secure-access-as-identity-aware-networking) | The Entra network access capability for connecting authorized users to defined private resources. |
+| [Traffic forwarding profile](#implement-global-secure-access-as-identity-aware-networking) | A configuration determining which traffic is routed through an authorized Global Secure Access service path. |
+
+**Plan and implement workload identities**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Managed identity](#select-the-correct-nonhuman-identity) | An Azure-managed workload identity that obtains tokens without an application storing a secret. |
+| [Service principal](#select-the-correct-nonhuman-identity) | A tenant-local identity representing an application or workload that can receive permissions. |
+| [System-assigned managed identity](#select-the-correct-nonhuman-identity) | An Azure-managed identity whose lifecycle is tied to a particular resource. |
+| [User-assigned managed identity](#select-the-correct-nonhuman-identity) | An independently created managed identity that can be associated with eligible resources. |
+| [Workload identity federation](#select-the-correct-nonhuman-identity) | A trust arrangement allowing an external workload to exchange signed identity evidence for an access token without a stored secret. |
+| [Enterprise application](#integrate-and-govern-enterprise-applications) | The local service principal representing an application in a particular tenant, where assignments and consent can be managed. |
+| [Consent](#integrate-and-govern-enterprise-applications) | Authorization for an application to use specified permissions under the relevant user or administrator authority. |
+| [App registration](#register-applications-securely) | The application's identity definition, distinct from the service principal created in each tenant that uses it. |
+| [Delegated permission](#register-applications-securely) | A scope that lets an app call an API on behalf of a signed-in user. For Microsoft Graph, the app can act only within both its consented scopes and the user’s own access. |
+| [Application permission](#register-applications-securely) | A permission exercised by an application identity without a signed-in user. |
+| [Redirect URI](#register-applications-securely) | The registered destination to which an identity provider returns a response after an interactive authorization request. |
+
+**Plan and automate identity governance**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Access package](#design-entitlement-management-as-a-lifecycle) | A bundle of resources and assignment policies that a user can request through entitlement management. |
+| [Catalog](#design-entitlement-management-as-a-lifecycle) | The governance container that organizes resources and access packages for entitlement management. |
+| [Entitlement assignment policy](#design-entitlement-management-as-a-lifecycle) | The eligibility, approval, duration and review rules under which people receive an access package. |
+| [Access package assignment](#design-entitlement-management-as-a-lifecycle) | The actual grant of resources through an access package to a user under a specified policy and duration. |
+| [Access review](#implement-access-reviews-that-actually-remove-stale-access) | A recurring or one-time decision process that checks whether assigned access should continue and applies configured outcomes. |
+| [Privileged Identity Management (PIM)](#implement-privileged-access-and-emergency-recovery) | A service for governing privileged roles, including time-limited activation of eligible assignments. |
+| [Eligible assignment](#implement-privileged-access-and-emergency-recovery) | A privileged role assignment that requires activation before its permissions can be used. |
+| [Active assignment](#implement-privileged-access-and-emergency-recovery) | A role assignment that currently grants its permissions without a separate activation step. |
+| [Break-glass access](#implement-privileged-access-and-emergency-recovery) | A separately controlled emergency path for restoring administrative access after ordinary authentication fails. |
+| [Activation approval](#implement-privileged-access-and-emergency-recovery) | A check requiring a designated reviewer to approve an eligible privileged assignment before it becomes active. |
+| [Sign-in log](#monitor-identity-activity-and-prove-control-effectiveness) | A record of an authentication attempt, its context and the result of applicable access checks. |
+| [Directory audit log](#monitor-identity-activity-and-prove-control-effectiveness) | A record of changes to directory objects or configuration that identifies the actor and target. |
+
 ## Places to learn
 
 **Suggested practice.** Follow an access grant from request to periodic review and removal, naming the owner and evidence for each stage. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Plan and implement an identity governance strategy](https://learn.microsoft.com/en-us/training/paths/plan-implement-identity-governance-strategy/)

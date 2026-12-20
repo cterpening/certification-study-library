@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "exam_code": "AB-900",
+  "format": "audio-study-guide",
+  "target_minutes": null,
+  "duration_policy": "Topic boundaries; estimates only, no hard episode limit",
+  "episodes": [
+    {
+      "path": "part-01",
+      "unit_ids": [
+        "microsoft-365-services-and-access",
+        "protect-data-used-by-copilot",
+        "administer-copilot-and-agents"
+      ],
+      "word_count": 1684,
+      "estimated_minutes": 11.6,
+      "warnings": []
+    }
+  ]
+}

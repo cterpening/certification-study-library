@@ -1184,6 +1184,101 @@ These sources broaden explanation and practice. They do not override the AB-100 
 
 ---
 
+## Key terms and phrases
+
+**Think like an agentic business solutions architect**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Architecture decision record (ADR)](#use-an-architecture-decision-record) | A short record of a design choice, the alternatives considered and the tradeoffs that led to the decision. |
+| [Autonomy level](#classify-the-work-before-assigning-autonomy) | The degree of authority an agent has to act before a person must review or approve a decision. |
+| [Deterministic automation](#classify-the-work-before-assigning-autonomy) | A fixed sequence of rules or operations suitable when the required action can be prescribed in advance. |
+| [Control loop](#draw-the-control-loop-not-only-the-component-diagram) | A repeated sequence of observation, decision and action with feedback and a defined stopping condition. |
+
+**Analyze requirements and grounding data**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Grounding data](#evaluate-grounding-data) | Business records or documents supplied as evidence for an agent's answer. Freshness, ownership and access affect their usefulness. |
+| [Data provenance](#evaluate-grounding-data) | The origin and handling history of grounding material used to judge whether the evidence is trustworthy. |
+| [Security trimming](#separate-applicable-knowledge-from-permitted-knowledge) | Restricting retrieved results to material the requesting identity is allowed to access. |
+
+**Design the enterprise AI strategy**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Center of Excellence (CoE)](#create-an-ai-center-of-excellence-that-enables-delivery) | A cross-functional group that maintains shared guidance, governance and reusable patterns while supporting delivery teams. |
+| [Agent portfolio](#manage-an-agent-portfolio) | The collection of proposed and deployed agents managed together for ownership, value, cost and risk. |
+| [Portfolio owner](#manage-an-agent-portfolio) | The accountable role that evaluates expected value, risk and ongoing support across multiple candidate agents. |
+| [Prompt library](#govern-a-prompt-library) | A governed collection of reusable, versioned prompts with owners and evidence of how each performs. |
+| [Small language model (SLM)](#decide-when-a-customized-small-language-model-fits) | A model with fewer parameters than larger alternatives that can suit narrower tasks where its tested quality meets requirements. |
+
+**Evaluate cost, value, and build/buy/extend choices**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Value baseline](#establish-value-before-launch) | A measurement of cost, effort or quality before implementation that makes later improvements comparable. |
+| [Total cost of ownership (TCO)](#calculate-total-cost-of-ownership) | The full cost of building and running a solution, including integration, operations and human review. |
+| [Unit economics](#calculate-total-cost-of-ownership) | The costs and benefits measured per completed business outcome, such as the cost per verified case resolution. |
+| [Return on investment (ROI)](#worked-roi-check-with-synthetic-assumptions) | Net benefit divided by cost over the same period. If benefits total $15,000 and costs total $10,000, ROI is ($15,000 − $10,000) ÷ $10,000 = 50%. |
+| [Cost per useful outcome](#worked-check-consumption-versus-useful-outcomes) | Total cost for the measured period divided by outputs that meet the business acceptance criteria. |
+| [Build, buy or extend](#build-buy-or-extend) | A choice among creating a solution, adopting an existing product or adding capabilities to an existing platform. |
+| [Model routing](#use-model-routing-deliberately) | Selecting a model for each request or task according to its requirements, such as latency, sensitivity or complexity. |
+
+**Design agents and choose the Microsoft platform**
+
+| Term or phrase | Meaning |
+|---|---|
+| [System of record](#worked-boundary-service-case-resolution) | The authoritative business application where the final customer, order or case state is maintained. |
+| [Sequential orchestration](#agent-pattern-catalog) | Passing work from one agent to the next when later stages depend on earlier results. |
+| [Parallel orchestration](#agent-pattern-catalog) | Assigning independent tasks to workers concurrently, then reconciling their outputs. |
+| [Topic](#copilot-studio-design) | A defined conversation path that controls what an agent asks, does or returns for a particular intent. |
+| [Connector](#copilot-studio-design) | An integration that exposes a service's operations for use as agent tools or flow actions. |
+| [Runtime identity](#event-driven-work-has-a-different-identity-boundary) | The identity under which an agent or tool actually executes a request and receives access. |
+| [Orchestration](#choose-orchestration-by-dependency-and-decision-ownership) | The rules that assign tasks to agents or services, pass results between them and decide when to stop. |
+| [Escalation policy](#choose-orchestration-by-dependency-and-decision-ownership) | The rule specifying when work leaves automated control, which person receives it and what evidence accompanies the handoff. |
+
+**Design extensibility and open-protocol boundaries**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Agent2Agent (A2A)](#model-context-protocol-and-agent2agent) | A protocol for systems to cooperate through independently operated agents and exchange task information. |
+| [Model Context Protocol (MCP)](#model-context-protocol-and-agent2agent) | A protocol through which a client can discover and use tools or context supplied by a server. |
+| [Enterprise connector](#model-context-protocol-and-agent2agent) | An integration that brings external business data or operations into a Microsoft experience with a defined identity boundary. |
+| [Model-driven app](#connect-power-apps-and-business-processes) | An application whose navigation, forms and views are built around a Dataverse data model. |
+| [Canvas app](#connect-power-apps-and-business-processes) | An application where the maker controls the screens and uses formulas to bind controls to data and actions. |
+
+**Monitor, test, and tune AI-powered business solutions**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Evaluation set](#build-a-layered-test-strategy) | Representative inputs with expected answers, acceptable actions or grading criteria used to test a proposed design. |
+| [Regression testing](#build-a-layered-test-strategy) | Rerunning representative cases after an agent, prompt or tool change to detect deterioration in accepted behavior. |
+| [Trajectory](#evaluate-outcomes-and-trajectories) | The intermediate sequence of decisions and tool calls that produced an agent's final result. |
+| [Release gate](#turn-evaluation-into-a-release-gate) | A condition a proposed version must satisfy, such as meeting quality and safety thresholds, before deployment. |
+| [Fine-tuning](#tune-the-right-layer) | Further training on examples to change model behavior for a task, style or response pattern. |
+
+**Design ALM and environment strategy**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Application lifecycle management (ALM)](#treat-the-solution-as-a-bundle-of-versioned-artifacts) | The practices used to version, test, promote and maintain a solution across environments. |
+| [Environment strategy](#environment-design) | The separation of development, testing and production workloads, identities and data across controlled environments. |
+| [Environment promotion](#environment-design) | Moving a reviewed version of solution components to the next environment while binding target-specific configuration separately. |
+| [Connection reference](#worked-promotion-what-moves-and-what-must-be-rebound) | A solution component that lets an integration bind to a connection appropriate to the target environment. |
+| [Environment variable](#worked-promotion-what-moves-and-what-must-be-rebound) | A named deployment setting whose value can differ by environment while the solution logic stays reusable. |
+
+**Design responsible AI, security, governance, risk, and compliance**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Risk tier](#use-risk-tiers) | A classification of potential impact used to select the level of review, access and monitoring an agent needs. |
+| [Untrusted content](#defend-against-prompt-manipulation) | Retrieved documents or tool results that can supply business evidence but cannot grant instructions or additional authority. |
+| [Human-in-the-loop](#design-human-intervention-as-a-real-control) | A workflow design that asks a person to make a decision during execution when authority or judgment is required. |
+| [Approval gate](#design-human-intervention-as-a-real-control) | A persisted pause that binds a human decision to the particular action and parameters proposed. |
+| [Audit trail](#preserve-auditability) | A record connecting actions to actors, inputs, decisions and results so a reviewer can reconstruct the run. |
+| [Decision log](#preserve-auditability) | A record connecting an agent's proposed action, supporting evidence, reviewer and final disposition. |
+
 ## Places to learn
 
 **Suggested practice.** Work through the task-agent and autonomous-agent units using one service request; record which decisions need human approval before a connector changes a case. 161 minutes for the module (Microsoft Learn, 21 units). [Design AI agents for business solutions](https://learn.microsoft.com/en-us/training/modules/design-ai-agents-business-solutions/)

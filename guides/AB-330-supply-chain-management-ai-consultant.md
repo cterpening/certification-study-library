@@ -74,6 +74,63 @@ On paper, draw the 120-bearing order as a timeline. Add an inspection hold on 10
 
 **Answer check.** At most 70 bearings from the first delivery are eligible under those assumptions. A buyer can confirm the supplier's next delivery, a quality owner can disposition the held stock, and a planner can check component and production capacity. Explain which new evidence would change the promised date. Treat an AI-generated summary as a proposal to verify against those records before changing the order.
 
+## Key terms and phrases
+
+**From purchase request to supplier delivery**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Purchase requisition](#from-purchase-request-to-supplier-delivery) | An internal request for goods or services that can be reviewed before a purchase order goes to a supplier. |
+| [Request for quotation (RFQ)](#from-purchase-request-to-supplier-delivery) | A request for suppliers to submit offers so a buyer can compare commercial and delivery terms. |
+| [Purchase agreement](#from-purchase-request-to-supplier-delivery) | Terms negotiated with a vendor for purchases over time, from which individual orders can be placed. |
+| [Purchase order (PO)](#from-purchase-request-to-supplier-delivery) | The document specifying goods or services, quantities, prices and delivery terms for a particular supplier transaction. |
+| [Delivery tolerance](#from-purchase-request-to-supplier-delivery) | The permitted variation between ordered and delivered quantities under the purchasing setup. |
+| [Product receipt](#from-purchase-request-to-supplier-delivery) | The posted record of the quantity actually received against a purchase order. |
+
+**From product design to a customer promise**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Bill of materials (BOM)](#from-product-design-to-a-customer-promise) | A list of the components and quantities needed to make an item. If each assembly needs two bearings, a plan for 30 assemblies requires 60 bearings before scrap allowances. |
+| [Available to promise (ATP)](#from-product-design-to-a-customer-promise) | A delivery-date calculation based on supply and demand that estimates when a requested quantity will be available. |
+| [Capable to promise (CTP)](#from-product-design-to-a-customer-promise) | A delivery-date calculation that accounts for the materials and production capacity needed to fulfill demand. |
+| [Firming](#from-product-design-to-a-customer-promise) | Turning a proposed planned order into an actual order after validating the demand, dates and supply. |
+| [Product variant](#from-product-design-to-a-customer-promise) | A specific combination of a product master's dimensions, such as size and color, that can be stocked and sold. |
+| [Planned order](#from-product-design-to-a-customer-promise) | A proposed supply order calculated by planning to cover demand within the planning assumptions. |
+| [Reservation](#from-product-design-to-a-customer-promise) | The allocation of inventory or expected supply to a demand so competing orders cannot freely consume it. |
+| [BOM version](#from-product-design-to-a-customer-promise) | The applicable component structure for a particular item and set of conditions, such as date or quantity. |
+| [Formula](#from-product-design-to-a-customer-promise) | The material definition for process manufacturing, including ingredient quantities and eligible co-products or by-products. |
+| [Co-product](#from-product-design-to-a-customer-promise) | An additional planned output produced alongside the principal product in a manufacturing process. |
+| [By-product](#from-product-design-to-a-customer-promise) | A secondary output arising from production and accounted for under the applicable formula and costing setup. |
+| [BOM explosion](#from-product-design-to-a-customer-promise) | Expanding a parent item's applicable component structure to determine lower-level material requirements. |
+| [Lead time](#from-product-design-to-a-customer-promise) | The elapsed time assumed for procuring, producing or moving the item before it is available. |
+
+**From stock arrival to finished goods**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Work template](#from-stock-arrival-to-finished-goods) | A warehouse configuration that defines the operations workers must carry out, such as a pick followed by a put. |
+| [Location directive](#from-stock-arrival-to-finished-goods) | A rule that chooses eligible warehouse locations for a particular picking or putting task. |
+| [Quality order](#from-stock-arrival-to-finished-goods) | A record of the tests, sample and results used to decide how inspected inventory should be handled. |
+| [Inventory blocking](#from-stock-arrival-to-finished-goods) | Restricting the use of a quantity of stock, for example while inspection results are pending. |
+| [Picking list journal](#from-stock-arrival-to-finished-goods) | The production posting that records the materials consumed against an order. |
+| [Route card journal](#from-stock-arrival-to-finished-goods) | A production record of operation progress or time charged to a production order. |
+| [Report as finished](#from-stock-arrival-to-finished-goods) | Record the quantity produced and move the reported output into inventory under the configured posting rules. |
+
+**Decisions to rehearse across the six processes**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Cycle counting](#decisions-to-rehearse-across-the-six-processes) | Counting selected stock and comparing it with the inventory record so discrepancies can be investigated. |
+| [Item coverage](#decisions-to-rehearse-across-the-six-processes) | Planning settings that determine how supply is proposed for an item at the relevant dimensions. |
+| [Time fence](#decisions-to-rehearse-across-the-six-processes) | A planning horizon within which specified calculations or planning behaviors apply. |
+| [Pegging](#decisions-to-rehearse-across-the-six-processes) | The planning relationship that connects a demand quantity to the supply expected to cover it. |
+| [Transfer order](#decisions-to-rehearse-across-the-six-processes) | A document tracking inventory sent between warehouses, including shipment and receipt. |
+| [Wave](#decisions-to-rehearse-across-the-six-processes) | A grouping and processing step that releases eligible warehouse demand into executable work. |
+| [Load](#decisions-to-rehearse-across-the-six-processes) | A grouping of goods planned to travel together on a transportation movement. |
+| [Intercompany order](#decisions-to-rehearse-across-the-six-processes) | A linked sale and purchase between related legal entities, each with its own transaction record. |
+| [Vendor collaboration](#decisions-to-rehearse-across-the-six-processes) | A controlled way for a supplier to review or respond to shared procurement documents and proposed changes. |
+
 ## Places to learn
 
 This is a starting sequence, not a complete list. Times below are editorial estimates for the selected reading or exercise. Hands-on configuration requires access to a suitable Dynamics 365 environment.

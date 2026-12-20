@@ -471,6 +471,71 @@ For each article, write one requirement, one predicted ledger/document state, on
 
 The June 30, 2026 study guide defines exam scope. Microsoft Learn, product documentation and public course labs support behavior but may include adjacent features or localization-dependent steps. Commercial sources are optional supplements and never define the objective contract. All scenarios, labs and checks here are original; no dumps or recalled questions were used.
 
+## Key terms and phrases
+
+**Set up Business Central**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Configuration package](#create-a-company-and-move-data) | A defined collection of table data used to move setup or master records into a company. |
+| [Company](#create-a-company-and-move-data) | A Business Central data and accounting boundary representing a particular business or legal entity. |
+| [Permission set](#manage-users-and-security) | A collection of object permissions that can be assigned to grant a user defined access. |
+| [Security group](#manage-users-and-security) | A group used to assign permissions to multiple Business Central users consistently. |
+| [Dimension](#set-up-dimensions) | A reusable analysis category, such as department or project, attached to transactions for reporting. |
+| [Dimension value](#set-up-dimensions) | A member of a dimension, such as Sales within the Department dimension. |
+| [Default dimension](#set-up-dimensions) | A suggested or required dimension value from a master record that can flow to transaction lines. |
+| [Dimension combination](#set-up-dimensions) | Rules governing which dimension values may appear together on an entry. |
+| [Approval workflow](#manage-approvals-with-workflows) | A rule-driven sequence that routes a document or action to the authorized approver before it proceeds. |
+| [Approval entry](#manage-approvals-with-workflows) | The record connecting an approval request to its assigned approver, status and outcome. |
+| [Approval user setup](#manage-approvals-with-workflows) | The configuration identifying approvers, approval limits and the user relationships used in approval workflows. |
+
+**Configure financials**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Chart of accounts](#financial-policy-and-chart-of-accounts) | The collection of general ledger accounts used to classify transactions and report financial results. |
+| [Posting group](#posting-groups-predict-the-ledger-before-posting) | A mapping that helps determine which general ledger accounts a business transaction will affect. |
+| [General business posting group](#posting-groups-predict-the-ledger-before-posting) | A classification of the business partner that combines with the product classification to determine accounts for posting. |
+| [General product posting group](#posting-groups-predict-the-ledger-before-posting) | A classification of what is sold or purchased that helps determine accounts through posting setup. |
+| [Inventory posting group](#posting-groups-predict-the-ledger-before-posting) | A grouping used with location and posting setup to select inventory-related ledger accounts. |
+| [General journal](#journals-and-bank-accounts) | A place to prepare balanced accounting entries before posting them to the ledger. |
+| [Journal template](#journals-and-bank-accounts) | The definition of a journal's purpose and behavior, under which individual batches are created. |
+| [Journal batch](#journals-and-bank-accounts) | A named working set of journal lines with its own settings under the journal template. |
+| [Bank reconciliation](#journals-and-bank-accounts) | Matching bank statement activity to bank ledger entries and resolving differences. |
+| [Customer ledger entry](#payables-and-receivables) | A posted financial record of a customer's transaction, such as an invoice or payment. |
+| [Vendor ledger entry](#payables-and-receivables) | A posted financial record of a vendor transaction that can be applied against another open entry. |
+| [Depreciation book](#fixed-assets) | A set of rules and asset entries used to record depreciation on a particular reporting basis. |
+| [Fixed asset card](#fixed-assets) | The master record identifying an asset and its associated depreciation books and posting setup. |
+
+**Configure sales and purchasing**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Item tracking](#inventory-and-item-structure) | Following specific inventory units or groups through transactions by lot or serial information. |
+| [Stockkeeping unit (SKU)](#inventory-and-item-structure) | An item configuration for a particular location or variant that can carry planning or replenishment settings. |
+| [Costing method](#compare-the-cost-assumption-before-choosing-the-item-method) | The rule used to assign inventory costs to issues and remaining quantities, such as FIFO or average cost. |
+| [FIFO](#compare-the-cost-assumption-before-choosing-the-item-method) | First in, first out, a cost assumption that assigns earlier eligible receipt costs to outgoing quantities first. |
+| [Average costing](#compare-the-cost-assumption-before-choosing-the-item-method) | Valuing outgoing inventory using an average unit cost calculated under the relevant costing setup. |
+| [Customer card](#customer-and-vendor-master-data) | The master record holding customer details, payment terms, posting settings and related information. |
+| [Vendor card](#customer-and-vendor-master-data) | The master record holding supplier identity, payment settings and purchasing defaults. |
+| [Line discount](#prices-and-discounts) | A reduction applied to an individual document line under the applicable pricing rules. |
+| [Invoice discount](#prices-and-discounts) | A reduction calculated across the qualifying document amount according to the configured criteria. |
+
+**Perform Business Central operations**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Purchase receipt](#purchase-and-sales-documents) | The posted record that goods from a purchase order have been received. |
+| [Sales shipment](#purchase-and-sales-documents) | The posted record that ordered goods have been shipped to the customer. |
+| [Sales invoice](#purchase-and-sales-documents) | The document that posts a customer receivable and the corresponding revenue or related entries under posting setup. |
+| [Blanket order](#reuse-lines-or-release-a-blanket-quantity) | An agreement-like document whose quantities can be released into individual orders over time. |
+| [Apply entries](#financial-documents-journals-and-payments) | Link a payment, credit or other ledger entry to the open invoice or transaction it settles. |
+| [Prepayment](#combine-fulfilled-lines-and-account-for-deposits) | An amount invoiced or paid before the final delivery or invoice, later applied as configured. |
+| [Combined invoice](#combine-fulfilled-lines-and-account-for-deposits) | A single invoice collecting multiple eligible shipment or receipt lines for a customer or vendor. |
+| [Item ledger entry](#fixed-asset-and-inventory-operations) | A record of a posted item movement used to trace inventory quantity changes. |
+| [Item journal](#fixed-asset-and-inventory-operations) | The mechanism for posting inventory quantity adjustments or movements outside the normal sales and purchase documents. |
+| [Value entry](#prove-depreciation-and-inventory-changes-through-entries) | A posted record of inventory cost associated with an item ledger entry. |
+
 ## Places to learn
 
 **Suggested practice.** Test sample purchase requests below and above an approval limit in a sandbox and record the resulting approval status for each. About 35–60 minutes to follow the setup, approval-user, notification and testing tasks with a prepared sandbox (editorial estimate). [Hands-on-Lab: Set up and use a purchase approval workflow](https://microsoftlearning.github.io/MB-800-Business-Central-Functional-Consultant/Instructions/Labs/Lab05_Set_up_and_use_a_purchase_approval_workflow.html)

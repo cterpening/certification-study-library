@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "audio_file": "ab-100-audio-study-guide.mp3",
+  "mp3_sha256": "df7333a9f1d56df020fcd6429116741c290ccb8214ad2f773d6fc5fbedf9955c",
+  "package_manifest_sha256": "c6487a6f92d0b1b5d4eb4cdf02a482f169a90cfe780052ad89c0c1f0b02bb8a3",
+  "script_sha256": "168828da99049c895882814b112f341893f391c840bcd2912c49a02a85974cfd",
+  "transcript_sha256": "f37ad8dec487f02f0bea1727792f20715676a57367e3b7a77f529994804c3787",
+  "duration_seconds": 2533.0541,
+  "sample_rate": 44100,
+  "channels": 1,
+  "format": "MPEG_LAYER_III",
+  "voices": {
+    "host": "F1",
+    "learner": "M1"
+  },
+  "model": "Supertone/supertonic-3",
+  "model_revision": "3cadd1ee6394adea1bd021217a0e650ede09a323",
+  "license_url": "https://huggingface.co/Supertone/supertonic-3/blob/3cadd1ee6394adea1bd021217a0e650ede09a323/LICENSE",
+  "engine": "offline ONNX Runtime CPU",
+  "supertonic_version": "1.3.1",
+  "onnxruntime_version": "1.32.0",
+  "soundfile_version": "0.14.0",
+  "synthesis": {
+    "language": "en",
+    "speed": 1.05,
+    "steps": 8,
+    "global_gain": 1.20932,
+    "mp3_bitrate_mode": "variable",
+    "mp3_compression_level": 0.45
+  },
+  "notice": "Both voices are synthetic. The script received independent AI review. Human content and listening review are pending.",
+  "chapters": [
+    {
+      "title": "Introduction",
+      "start_seconds": 0.0
+    },
+    {
+      "title": "Key terms and phrases",
+      "start_seconds": 12.577
+    },
+    {
+      "title": "Choosing work and setting limits on autonomy",
+      "start_seconds": 136.734
+    },
+    {
+      "title": "Grounding, applicability and access",
+      "start_seconds": 288.213
+    },
+    {
+      "title": "Adoption, prompts and model choices",
+      "start_seconds": 462.703
+    },
+    {
+      "title": "Cost per useful outcome and return on investment",
+      "start_seconds": 636.515
+    },
+    {
+      "title": "Channels, orchestration and systems of record",
+      "start_seconds": 891.493
+    },
+    {
+      "title": "Connect tools and give reviewers control",
+      "start_seconds": 1133.663
+    },
+    {
+      "title": "Business applications, procedures and operational data",
+      "start_seconds": 1374.593
+    },
+    {
+      "title": "Testing, monitoring and release gates",
+      "start_seconds": 1609.984
+    },
+    {
+      "title": "Deployment and recovery",
+      "start_seconds": 1821.969
+    },
+    {
+      "title": "Permissions, approvals and audit evidence",
+      "start_seconds": 2030.945
+    },
+    {
+      "title": "Distinctions to explain without notes",
+      "start_seconds": 2219.986
+    },
+    {
+      "title": "Next steps",
+      "start_seconds": 2523.189
+    }
+  ],
+  "sources_checked_for_recording": [
+    "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100",
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-add-sharepoint",
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+    "https://learn.microsoft.com/en-us/power-apps/user/supervise-agents-with-agent-feed",
+    "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/copilot/tutorial-agent-knowledge",
+    "https://learn.microsoft.com/en-us/power-platform/well-architected/",
+    "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-agent-applications",
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/mcp-add-existing-server-to-agent",
+    "https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/generative-page-external-tools",
+    "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/"
+  ],
+  "audio_check": {
+    "audio_sha256": "df7333a9f1d56df020fcd6429116741c290ccb8214ad2f773d6fc5fbedf9955c",
+    "method": "Full-length, unprompted English speech recognition on the final tagged MP3, alignment with the reviewed script, comparison with prior adjudicated takes, and focused unprompted checks from the final recording. The producer checked frame counts, clipping, chapter order, spoken example cues, glossary recall, and pause lengths. Human listening review is pending.",
+    "recognizer": "faster-whisper 1.2.1 / CTranslate2 4.9.1 int8, Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+    "reference_word_count_for_alignment": 6465,
+    "word_error_rate_before_adjudication": 0.0295,
+    "opening_and_closing_checked": true,
+    "finding_disposition": "The twelve terms are spoken in the opening lesson and returned to in the closing recall. All eleven worked examples have a spoken transition after the teaching portion. Sixteen 3.65-second pauses include five in the final chapter. The correction to ‘Count each cost once’ and the question about the recorded task number were recovered from the final audio. The cost exercise gives 20 and 15 credits per accepted handoff, a 25 percent improvement. The ROI example gives $38,400 of first-year benefit, $26,400 of cost, six-month payback and about 45 percent return. The release decision holds at 39 of 40 required cases executed, with 100 percent passing among cases run and 97.5 percent execution coverage. In the capstone, 7,200 credits for 240 accepted out of 600 attempted gives 30 credits per accepted result and 40 percent accepted. Focused decodes also recovered the cross-application production checks and the restriction on changing models, instructions and tuning data where the continuous recognizer skipped words. Remaining differences included numeral formatting, equivalent word divisions, homophones and isolated recognition errors. No material omission or changed figure remained apparent.",
+    "material_omissions_or_number_changes_outstanding": 0,
+    "human_listening_review": "pending"
+  },
+  "original_transcript_sha256": "9eba41195b9af9329cb981c2aa0a965e933ed441c57f8d1a1d74a3167a64a210",
+  "package_reconciliation": {
+    "date": "2026-12-20",
+    "original_package_manifest_sha256": "b8f32bf8d264af2c07bac8a2ca010b96d51a056d0f321ee5c8da34166953a0be",
+    "scope": "December maintenance integration. Regenerated script matches the original. Only the unspoken transcript blueprint check date changed from November 20 to December 19. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
+  }
+}

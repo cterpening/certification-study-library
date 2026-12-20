@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "package_path": "examples/study-packs/az-900-audio-study-guide",
+  "package_manifest_sha256": "3bc633bf7910d0072b27404538fe486821060afd3e905c16ca17226d851d2fdd",
+  "script_sha256": "73c0b6c5cdad75aaa914ad6e4c7018ba3bf03ab7b07247d4c5113b4dd9b71900",
+  "transcript_sha256": "7366e646fe65cced40fbbd28e1ec935120dab78c7c6ce0d4e5161261da6b54d8",
+  "word_count": 1875,
+  "estimated_minutes": 12.9,
+  "warnings": [],
+  "review_status_at_preparation": "script-review-pending",
+  "audio_status_at_preparation": "not-generated"
+}

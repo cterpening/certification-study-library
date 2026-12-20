@@ -923,6 +923,74 @@ These are original prompts, not recalled exam questions. Answer with requirement
 
 ---
 
+## Key terms and phrases
+
+**Develop containerized solutions on Azure (20–25%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Image digest](#build-an-image-as-an-immutable-supply-chain-artifact) | A content-derived identifier that selects a particular container image even if a human-readable tag is later moved. |
+| [Container image](#build-an-image-as-an-immutable-supply-chain-artifact) | A packaged filesystem and runtime configuration used to start instances of an application. |
+| [Image tag](#build-an-image-as-an-immutable-supply-chain-artifact) | A human-readable image reference that can be reassigned to another image version. |
+| [Azure Container Registry (ACR)](#store-and-manage-images-with-azure-container-registry) | A managed registry that stores and distributes container images and related artifacts. |
+| [ACR task](#build-and-run-with-acr-tasks) | A registry-side build or automation operation that can build and publish an image when a configured trigger fires. |
+| [Container App revision](#deploy-and-revise-azure-container-apps) | An immutable version of a container application's configuration to which traffic can be directed. |
+| [Replica](#deploy-and-revise-azure-container-apps) | One running instance of a Container Apps revision handling work. |
+| [KEDA](#scale-with-keda) | Kubernetes Event-driven Autoscaling uses signals such as queued work to drive the number of running replicas. |
+| [Pod](#deploy-and-manage-aks-with-manifests) | The Kubernetes unit that runs one or more closely related containers with a shared network context. |
+| [Deployment](#deploy-and-manage-aks-with-manifests) | A Kubernetes controller that maintains the desired application replicas and coordinates updates. |
+| [Service](#deploy-and-manage-aks-with-manifests) | A Kubernetes networking abstraction that exposes a stable destination for a changing set of backend pods. |
+
+**Develop AI solutions with Azure data management services**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Source of truth](#choose-source-of-truth-retrieval-store-and-cache-separately) | The authoritative store for a record against which derived copies, indexes or caches can be reconciled. |
+| [Partition key](#partition-indexing-and-consistency) | The value Cosmos DB uses to group items into logical partitions, affecting targeted reads and distribution of load. |
+| [Request unit (RU)](#partition-indexing-and-consistency) | Cosmos DB's unit for expressing the resource cost of a database operation. |
+| [Logical partition](#partition-indexing-and-consistency) | The set of items in a container sharing a particular partition-key value. |
+| [Consistency level](#partition-indexing-and-consistency) | The selected guarantees about the order and freshness of distributed reads in Cosmos DB. |
+| [Embedding](#store-embeddings-and-run-cosmos-db-vector-search) | A numeric vector representing content for comparisons such as semantic similarity. |
+| [Vector search](#store-embeddings-and-run-cosmos-db-vector-search) | Finding stored representations near a query vector according to a chosen distance or similarity measure. |
+| [Change feed](#process-changes-with-the-cosmos-db-change-feed) | A persistent record of Cosmos DB changes that consumers can read incrementally. Ordering is guaranteed for changes with the same logical partition-key value. |
+| [pgvector](#implement-postgresql-and-pgvector) | A PostgreSQL extension that adds a vector type and similarity operations for applications using embeddings. |
+| [Vector index](#store-and-index-vectors-with-pgvector) | A structure that accelerates similarity searches over stored vectors with tradeoffs in build cost, memory and recall. |
+| [Cache-aside](#integrate-azure-managed-redis) | An application pattern that reads from a cache first and loads missing data from the authoritative store. |
+| [Cache invalidation](#integrate-azure-managed-redis) | Removing or updating cached content when its source changes so future reads do not rely on stale values. |
+
+**Connect to and consume Azure services (20–25%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Event](#distinguish-commandsmessages-from-events) | A notice that something already happened, which subscribers can use to decide whether to react. |
+| [Command](#distinguish-commandsmessages-from-events) | A request to perform a specific action, normally directed to a consumer that owns that operation. |
+| [Message delivery semantics](#distinguish-commandsmessages-from-events) | The guarantees and possible duplicates a receiver must account for when consuming messages. |
+| [Queue](#queue-topic-and-subscription-design) | A message destination that allows workers to compete to process pending work. |
+| [Topic](#queue-topic-and-subscription-design) | A brokered publish-and-subscribe destination where subscriptions can receive independently filtered copies of messages. |
+| [Subscription filter](#queue-topic-and-subscription-design) | A condition deciding which published messages a Service Bus subscription receives. |
+| [Message lock](#receive-settle-and-retry-correctly) | A temporary claim on a received message that must be settled or allowed to expire. |
+| [Settlement](#receive-settle-and-retry-correctly) | The receiver's decision to complete, abandon, defer or dead-letter a brokered message. |
+| [Peek-lock](#receive-settle-and-retry-correctly) | A receive mode that locks a message temporarily so the receiver can process it before settlement. |
+| [Dead-letter queue](#operate-the-dead-letter-queue) | A holding area for messages that could not be processed or delivered, where an operator can inspect the failure reason. |
+| [Event Grid](#implement-event-grid-workflows) | An event distribution service that routes notifications from event sources to interested handlers. |
+| [Event filter](#filter-deliberately) | A subscription condition that narrows which published events should be delivered. |
+| [Function trigger](#trigger-and-binding-semantics) | The event or request that causes a particular Azure Function to begin running. |
+| [Binding](#trigger-and-binding-semantics) | A configured link between a function and a service for reading input or writing output. |
+
+**Secure, monitor, and troubleshoot Azure solutions (20–25%)**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Managed identity](#use-workload-identity-before-application-secrets) | An identity managed by Azure that a workload can use to request access tokens without storing a client secret. |
+| [System-assigned managed identity](#use-workload-identity-before-application-secrets) | An Azure-managed identity whose lifecycle is tied to a particular resource. |
+| [User-assigned managed identity](#use-workload-identity-before-application-secrets) | An independently created managed identity that can be associated with eligible resources. |
+| [Key Vault](#retrieve-and-rotate-secrets-with-key-vault) | A managed service for controlling access to secrets, keys and certificates. |
+| [Secret rotation](#retrieve-and-rotate-secrets-with-key-vault) | Replacing a secret with a new version and updating callers so the old value can be retired safely. |
+| [App Configuration](#centralize-nonsecret-configuration-with-app-configuration) | A service for centrally managing nonsecret application settings and feature flags. |
+| [OpenTelemetry](#instrument-with-opentelemetry) | A standard set of APIs, conventions and tools used to collect traces, metrics and logs. |
+| [Span](#instrument-with-opentelemetry) | The record of one operation within a trace, such as a database query or model call. |
+| [Kusto Query Language (KQL)](#query-telemetry-with-kql) | The tabular query language used to filter, join and summarize telemetry for investigation and hunting. |
+
 ## Places to learn
 
 **Suggested practice.** For one AI feature, sketch a cache entry, an event and a vector search input; explain which Redis workload each represents. Allow about 20–40 minutes for the worksheet. Microsoft Learn lists 222 minutes across the 3 modules, before additional setup or practice. [Enhance AI solutions with Azure Managed Redis](https://learn.microsoft.com/en-us/training/paths/enhance-ai-solutions-azure-managed-redis/)

@@ -540,6 +540,80 @@ These are original study questions, not recalled or reconstructed exam items. An
 - [ ] I completed or tabletop-tested all ten labs and can explain both allowed and denied outcomes.
 - [ ] I passed an independent readiness check without relying on recalled live-exam content.
 
+## Key terms and phrases
+
+**Deploy and manage a Microsoft 365 tenant**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Tenant](#establish-the-tenant-boundary-before-configuring-workloads) | The Microsoft 365 organization boundary in which domains, identities, workloads and administrative settings are managed. |
+| [Custom domain](#establish-the-tenant-boundary-before-configuring-workloads) | An organizational domain verified for use with a Microsoft 365 tenant. |
+| [Service health incident](#establish-the-tenant-boundary-before-configuring-workloads) | A provider-reported service disruption whose affected services and tenant impact should be checked before local remediation. |
+| [Tenant health dashboard](#establish-the-tenant-boundary-before-configuring-workloads) | The administrative view used to distinguish a service-wide incident from a local access or configuration problem. |
+| [Recovery point](#worked-example-1-choose-the-recovery-operation-before-promising-an-rpo) | A retained state from which a protected workload or file can be restored. |
+| [Recovery time objective (RTO)](#worked-example-1-choose-the-recovery-operation-before-promising-an-rpo) | The target for how long a workload may remain unavailable after a disruption. |
+| [Recovery point objective (RPO)](#worked-example-1-choose-the-recovery-operation-before-promising-an-rpo) | The target for how far back in time recovered data may be relative to the disruption. |
+| [Group-based licensing](#manage-identities-collaboration-objects-and-licenses-as-lifecycles) | Assigning licenses through group membership so eligible users inherit the configured entitlements. |
+| [Security group](#manage-identities-collaboration-objects-and-licenses-as-lifecycles) | An Entra group used to grant access or target policies for a set of members. |
+| [Microsoft 365 group](#manage-identities-collaboration-objects-and-licenses-as-lifecycles) | A group identity and membership that underpins shared collaboration resources such as a team or group mailbox. |
+| [Dynamic group](#manage-identities-collaboration-objects-and-licenses-as-lifecycles) | A group whose membership is calculated from configured rules over supported identity properties. |
+| [Guest user](#manage-identities-collaboration-objects-and-licenses-as-lifecycles) | An external identity represented in the resource tenant so it can receive access to shared resources. |
+| [License service plan](#manage-identities-collaboration-objects-and-licenses-as-lifecycles) | An individual service entitlement within a product license that may be enabled or disabled for eligible users. |
+| [Administrative unit](#delegate-control-without-creating-hidden-global-administrators) | An Entra container that can scope selected administrative responsibilities to a subset of directory objects. |
+| [Role-based access control (RBAC)](#delegate-control-without-creating-hidden-global-administrators) | Assigning permissions through roles instead of granting each operation independently to every person. |
+| [Privileged Identity Management (PIM)](#delegate-control-without-creating-hidden-global-administrators) | A service for governing privileged roles, including time-limited activation of eligible assignments. |
+| [Break-glass access](#delegate-control-without-creating-hidden-global-administrators) | A separately controlled emergency path for restoring administrative access after ordinary authentication fails. |
+
+**Implement and manage Microsoft Entra identity and access**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Source of authority](#treat-synchronization-as-a-data-pipeline-with-authority-and-recovery) | The system that controls a synchronized identity attribute and from which its intended value should be changed. |
+| [Hybrid identity](#treat-synchronization-as-a-data-pipeline-with-authority-and-recovery) | An identity arrangement that connects an on-premises directory with Microsoft Entra ID for cloud access. |
+| [Password hash synchronization](#treat-synchronization-as-a-data-pipeline-with-authority-and-recovery) | Sending a derived password hash from the on-premises directory to enable supported cloud authentication. |
+| [Pass-through authentication](#treat-synchronization-as-a-data-pipeline-with-authority-and-recovery) | Validating cloud sign-in credentials through configured on-premises authentication agents. |
+| [Federation](#treat-synchronization-as-a-data-pipeline-with-authority-and-recovery) | Trusting an external identity provider to authenticate users and issue claims accepted by the relying service. |
+| [Directory attribute mapping](#treat-synchronization-as-a-data-pipeline-with-authority-and-recovery) | The rule assigning a source attribute to a target field during synchronization. |
+| [Multifactor authentication (MFA)](#build-authentication-as-registration-policy-recovery-and-evidence) | Requiring evidence from more than one type of authentication factor, such as a password and a possession factor. |
+| [Passwordless authentication](#build-authentication-as-registration-policy-recovery-and-evidence) | Proving identity through supported methods such as a passkey or security key without entering a password. |
+| [Temporary Access Pass](#build-authentication-as-registration-policy-recovery-and-evidence) | A time-limited credential that can bootstrap registration or recovery of supported authentication methods. |
+| [Authentication strength](#build-authentication-as-registration-policy-recovery-and-evidence) | A named requirement specifying which combinations of authentication methods satisfy a particular access policy. |
+| [Conditional Access](#convert-identity-risk-into-controlled-access-decisions) | Entra policies that combine signals about an access request with a decision to block or require specific controls. |
+| [Sign-in risk](#convert-identity-risk-into-controlled-access-decisions) | An assessment of the likelihood that a particular authentication request came from someone other than the legitimate user. |
+| [User risk](#convert-identity-risk-into-controlled-access-decisions) | An assessment of the likelihood that a user's identity itself has been compromised. |
+| [Report-only mode](#convert-identity-risk-into-controlled-access-decisions) | A policy evaluation mode that records anticipated outcomes without enforcing the access decision. |
+
+**Manage security and threats with Microsoft Defender XDR**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Incident](#operate-from-exposure-to-incident-and-verified-remediation) | A unified investigation record that brings related security alerts, affected entities and response actions together. |
+| [Extended detection and response (XDR)](#operate-from-exposure-to-incident-and-verified-remediation) | Correlating detections and response actions across security products, such as endpoint, identity and email protection. |
+| [Alert](#operate-from-exposure-to-incident-and-verified-remediation) | A detection signal requiring investigation, which may contribute to a wider incident. |
+| [Exposure assessment](#operate-from-exposure-to-incident-and-verified-remediation) | The evaluation of configuration gaps and asset relationships used to prioritize security improvement. |
+| [Quarantine](#protect-email-and-collaboration-with-layered-policy) | A controlled location for messages held by a mail protection policy pending authorized review or release. |
+| [Safe Links](#protect-email-and-collaboration-with-layered-policy) | A Defender for Office 365 capability that evaluates eligible URLs under policy, including certain checks at time of click. |
+| [Safe Attachments](#protect-email-and-collaboration-with-layered-policy) | A Defender for Office 365 capability that evaluates eligible attachments under policy to identify harmful content. |
+| [Anti-phishing policy](#protect-email-and-collaboration-with-layered-policy) | Mail protection rules addressing threats such as impersonation and spoofing. |
+| [Policy precedence](#protect-email-and-collaboration-with-layered-policy) | The evaluation order that determines which eligible mail policy applies when configurations overlap. |
+
+**Manage compliance with Microsoft Purview**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Sensitivity label](#separate-detection-labeling-protection-retention-and-investigation) | A classification for information that can carry protection or handling settings. |
+| [Sensitive information type](#separate-detection-labeling-protection-retention-and-investigation) | A classifier that uses evidence such as patterns, keywords and proximity to identify a particular type of sensitive data. |
+| [Retention label](#separate-detection-labeling-protection-retention-and-investigation) | A retention setting applied to an item, allowing its lifecycle and, where configured, record status to be managed individually. |
+| [Retention policy](#separate-detection-labeling-protection-retention-and-investigation) | Rules applied across a location or set of locations to retain or delete content on a defined timeline. |
+| [eDiscovery](#separate-detection-labeling-protection-retention-and-investigation) | A process for finding, preserving and reviewing information needed for a legal or investigative matter. |
+| [Exact data match (EDM)](#separate-detection-labeling-protection-retention-and-investigation) | A classifier that compares candidate sensitive data with a prepared reference dataset under configured matching rules. |
+| [Data loss prevention (DLP)](#design-dlp-from-data-path-to-response) | Policies that evaluate sensitive information in context and govern actions such as sending, copying or sharing it. |
+| [DLP rule condition](#design-dlp-from-data-path-to-response) | The combination of content, context and activity criteria used to decide whether a DLP rule matches. |
+| [Policy tip](#design-dlp-from-data-path-to-response) | A user-facing explanation supplied by a policy when an action matches configured protection conditions. |
+| [Override](#design-dlp-from-data-path-to-response) | An authorized exception to a control that can require justification and leave an audit record. |
+| [Endpoint DLP](#design-dlp-from-data-path-to-response) | DLP enforcement and monitoring on onboarded devices for actions such as copying protected content to removable media. |
+| [Simulation](#design-dlp-from-data-path-to-response) | Evaluating what policy rules would match before enabling enforcement. |
+
 ## Places to learn
 
 **Suggested practice.** Trace one identity from its authoritative source to Microsoft 365, then identify where a mistaken attribute should be corrected and where to verify synchronization. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [MS-102 Implement identity synchronization](https://learn.microsoft.com/en-us/training/paths/implement-identity-synchronization/)

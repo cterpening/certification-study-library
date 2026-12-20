@@ -566,6 +566,73 @@ These 48 original questions include answers for self-review; they are not recall
 - [ ] I can configure Security Copilot workspaces, roles, plugins, and agents with least privilege, data governance, human oversight, and rollback.
 - [ ] I completed or tabletop-tested all ten labs and can explain both successful and failed tests.
 
+## Key terms and phrases
+
+**Manage identity, access, and governance**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Conditional Access](#treat-identity-as-the-control-plane) | Entra policies that evaluate access context and can require controls such as stronger authentication. |
+| [Multifactor authentication (MFA)](#treat-identity-as-the-control-plane) | Requiring evidence from more than one type of authentication factor, such as a password and a possession factor. |
+| [Privileged Identity Management (PIM)](#treat-identity-as-the-control-plane) | A service for governing privileged roles, including time-limited activation of eligible assignments. |
+| [Access review](#treat-identity-as-the-control-plane) | A recurring or one-time decision process that checks whether assigned access should continue and applies configured outcomes. |
+| [Workload identity](#secure-application-and-workload-identities) | An identity used by an application or service to obtain authorized access independently of a human user. |
+| [Managed identity](#secure-application-and-workload-identities) | An Azure-managed workload identity that obtains tokens without an application storing a secret. |
+| [Service principal](#secure-application-and-workload-identities) | A tenant-local identity representing an application or workload that can receive permissions. |
+| [Delegated permission](#secure-application-and-workload-identities) | A scope that lets an app call an API on behalf of a signed-in user. For Microsoft Graph, the app can act only within both its consented scopes and the user’s own access. |
+| [Application permission](#secure-application-and-workload-identities) | A permission exercised by an application identity without a signed-in user. |
+| [Key Vault](#secure-azure-key-vault-as-a-boundary-not-just-a-container) | An Azure service for holding keys, secrets and certificates behind identity, authorization and network controls. |
+| [Secret](#secure-azure-key-vault-as-a-boundary-not-just-a-container) | A protected value used by a workload, such as a password or API credential. |
+| [Certificate](#secure-azure-key-vault-as-a-boundary-not-just-a-container) | A signed statement binding a public key to an identity, commonly used for transport security or authentication. |
+| [Soft delete](#secure-azure-key-vault-as-a-boundary-not-just-a-container) | Retention of a deleted vault or object for a recovery period. |
+| [Purge protection](#secure-azure-key-vault-as-a-boundary-not-just-a-container) | A setting preventing permanent deletion of eligible soft-deleted vault objects before their recovery interval ends. |
+| [Azure Policy](#enforce-governance-without-confusing-policy-permission-and-protection) | A governance service that evaluates resources against assigned rules and can apply supported enforcement effects. |
+| [Role assignment](#enforce-governance-without-confusing-policy-permission-and-protection) | A grant that gives a principal a defined Azure role at a particular scope. |
+| [Policy initiative](#enforce-governance-without-confusing-policy-permission-and-protection) | A group of related policy definitions assigned and assessed together. |
+| [Resource lock](#enforce-governance-without-confusing-policy-permission-and-protection) | A control that restricts deletion or modification through Azure's management plane. |
+| [Security baseline](#enforce-governance-without-confusing-policy-permission-and-protection) | A documented minimum configuration and set of controls against which a workload is assessed. |
+
+**Secure storage, databases, and networking**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Shared access signature (SAS)](#secure-storage-from-identity-through-recovery) | A signed authorization token that grants scoped and time-limited access to specified Azure Storage resources. |
+| [Blob versioning](#secure-storage-from-identity-through-recovery) | Retention of successive versions of a blob so an earlier state can be identified and recovered. |
+| [Customer-managed key](#secure-storage-from-identity-through-recovery) | An encryption key for which the customer controls key permissions, lifecycle and availability. |
+| [Transparent data encryption (TDE)](#layer-azure-sql-security-and-evidence) | Encryption of database files at rest that is transparent to normal authorized queries. |
+| [Row-level security](#layer-azure-sql-security-and-evidence) | A policy that filters rows or blocks writes according to a predicate evaluated for the caller. |
+| [Private endpoint](#build-segmentation-and-private-access-deliberately) | A network interface with a private IP address used to reach a specific service resource through a virtual network. |
+| [Service endpoint](#build-segmentation-and-private-access-deliberately) | A subnet configuration that lets a supported Azure service recognize traffic coming from that virtual network. |
+| [Network security group (NSG)](#build-segmentation-and-private-access-deliberately) | A set of prioritized inbound and outbound traffic rules applied to a subnet or network interface. |
+| [Application security group (ASG)](#build-segmentation-and-private-access-deliberately) | A named grouping of network interfaces used as sources or destinations in NSG rules. |
+| [Azure Firewall](#build-segmentation-and-private-access-deliberately) | A managed stateful network firewall that enforces centrally configured traffic policies. |
+| [Web application firewall (WAF)](#build-segmentation-and-private-access-deliberately) | A control that evaluates HTTP requests against managed or custom rules to protect web applications. |
+
+**Secure compute**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Security trimming](#secure-ai-as-a-connected-system) | Restricting retrieved results to material the requesting identity is allowed to access. |
+| [Tool allowlist](#secure-ai-as-a-connected-system) | An explicit list of operations an agent may invoke within a defined task. |
+| [Defender for Servers](#harden-servers-and-virtual-machines-across-clouds) | A Defender for Cloud workload-protection plan for eligible server workloads. |
+| [Workload identity federation](#secure-containers-serverless-web-apps-and-apis) | An external workload exchanges a trusted identity token for short-lived Azure access. A Kubernetes service account can use this flow without storing a client secret. |
+| [API authorization](#secure-containers-serverless-web-apps-and-apis) | The check that a caller may use a specific operation and data object after its identity is established. |
+
+**Manage and monitor security posture**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Security posture](#turn-defender-for-cloud-findings-into-controlled-remediation) | The state of a workload's security configuration and exposure, assessed to identify needed improvements. |
+| [Cloud security posture management (CSPM)](#turn-defender-for-cloud-findings-into-controlled-remediation) | Assessment of cloud configurations and exposures to identify and prioritize weaknesses. |
+| [Security recommendation](#turn-defender-for-cloud-findings-into-controlled-remediation) | An assessment finding proposing a change to improve an observed security configuration. |
+| [Attack path](#turn-defender-for-cloud-findings-into-controlled-remediation) | A chain of exposures and access relationships that could lead to an important asset, used to prioritize defensive remediation. |
+| [Data connector](#engineer-microsoft-sentinel-ingestion-before-analytics) | An integration that supplies a particular source of security telemetry to Microsoft Sentinel. |
+| [Data collection rule (DCR)](#engineer-microsoft-sentinel-ingestion-before-analytics) | An Azure Monitor definition that specifies which events to collect and where to send them. |
+| [Analytics rule](#engineer-microsoft-sentinel-ingestion-before-analytics) | A Sentinel detection definition that evaluates ingested data and can produce alerts under specified conditions. |
+| [Automation rule](#engineer-microsoft-sentinel-ingestion-before-analytics) | A Sentinel rule that coordinates incident-handling tasks and can invoke a playbook under configured conditions. |
+| [Playbook](#engineer-microsoft-sentinel-ingestion-before-analytics) | An automated response workflow that can take a defined series of actions when an incident meets specified conditions. |
+| [Control evidence](#operate-microsoft-security-copilot-with-the-same-rigor-as-other-privileged-tooling) | An observable record showing whether a control operated at the intended scope and time. |
+
 ## Places to learn
 
 **Suggested practice.** Separate the Defender setting from the Power Platform administrator’s task and identify the status that would show the connection succeeded. 7 minutes for the unit (publisher page). [Enable protection in Microsoft Defender](https://learn.microsoft.com/en-us/training/modules/enable-protection-copilot-studio-agents/3-enable-protection-microsoft-defender)

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "exam_code": "AZ-900",
+  "format": "audio-study-guide",
+  "target_minutes": null,
+  "duration_policy": "Topic boundaries; estimates only, no hard episode limit",
+  "episodes": [
+    {
+      "path": "part-01",
+      "unit_ids": [
+        "cloud-concepts",
+        "architecture-and-connectivity",
+        "storage-and-identity",
+        "management-and-governance"
+      ],
+      "word_count": 1875,
+      "estimated_minutes": 12.9,
+      "warnings": []
+    }
+  ]
+}

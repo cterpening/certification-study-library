@@ -415,6 +415,77 @@ Original learning prompts; no recalled exam items. Try each before opening its a
 
 The August 14, 2026 official study guide is the objective authority. Microsoft Learn paths and product documentation support behavior but can include adjacent topics. MicrosoftLearning labs are linked for independent hands-on use under their repository terms, not copied here. Commercial resources are optional perspectives and were not treated as objective authority. All questions in this guide are original and conceptual; no exam dumps or recalled items were used.
 
+## Key terms and phrases
+
+**Implement financial management**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Main account](#design-the-accounting-foundation) | A ledger account that identifies the financial nature of a posting, such as revenue or cash. |
+| [Financial dimension](#design-the-accounting-foundation) | An additional accounting attribute, such as department or cost center, used to classify and analyze postings. |
+| [Chart of accounts](#design-the-accounting-foundation) | The organized set of main accounts used as the foundation for recording and reporting financial activity. |
+| [Account structure](#design-the-accounting-foundation) | The definition of which main-account and dimension combinations are valid for posting. |
+| [Accounting distribution](#design-the-accounting-foundation) | The allocation of a transaction amount across ledger accounts and dimensions before posting. |
+| [Ledger account alias](#turn-a-shortcut-into-a-controlled-account-combination) | A shortcut that expands into a configured main-account and dimension combination while leaving normal validation in effect. |
+| [Fiscal calendar](#configure-ledgers-fiscal-time-and-currency) | The periods and dates used to organize posting, reporting and closing activities. |
+| [Ledger](#configure-ledgers-fiscal-time-and-currency) | The accounting configuration for a legal entity, including its chart, currencies and calendar. |
+| [Accounting currency](#configure-ledgers-fiscal-time-and-currency) | The primary currency in which a legal entity keeps its accounting records. |
+| [Reporting currency](#configure-ledgers-fiscal-time-and-currency) | An additional currency used for reporting ledger activity under the configured accounting model. |
+| [Exchange rate](#configure-ledgers-fiscal-time-and-currency) | The conversion ratio applied between currencies for a specified rate type and date. |
+| [Posting profile](#configure-ledgers-fiscal-time-and-currency) | A mapping that selects ledger accounts for business transactions such as customer or vendor postings. |
+| [Fiscal period](#configure-ledgers-fiscal-time-and-currency) | A subdivision of the fiscal calendar that governs the accounting interval for posting and reporting. |
+| [Journal](#implement-controlled-journals) | A collection of accounting lines prepared, validated and posted together under journal controls. |
+| [Voucher](#implement-controlled-journals) | The identifying reference linking the related accounting entries for a posted transaction. |
+| [Journal approval](#implement-controlled-journals) | A configured authorization step that must be completed before eligible journal lines can be posted. |
+| [Recurring journal](#retrieve-a-recurring-entry-then-validate-the-actual-journal) | A journal arrangement for preparing repeated accounting entries while retaining validation before posting. |
+| [Bank reconciliation](#manage-cash-banks-and-payments) | Matching bank statement activity with book transactions and explaining outstanding differences. |
+| [Payment proposal](#manage-cash-banks-and-payments) | A system-prepared selection of eligible transactions proposed for payment under stated criteria. |
+| [Cash flow forecast](#schedule-forecast-data-and-configure-cross-company-settlement) | An estimate of expected cash inflows and outflows based on selected source transactions and assumptions. |
+| [Settlement](#schedule-forecast-data-and-configure-cross-company-settlement) | Applying a payment, credit or other offset to open transactions to reduce or clear the balance. |
+| [Consolidation](#perform-close-consolidation-and-tax-work) | Combining financial results from multiple legal entities under a common reporting structure. |
+| [Elimination](#perform-close-consolidation-and-tax-work) | Removing intercompany effects from consolidated results so group activity is not counted twice. |
+| [Sales tax group](#work-a-tax-intersection-through-settlement) | A classification associated with a customer or vendor that helps determine applicable tax codes together with the item's tax group. |
+
+**Implement receivables, credit, collections, and subscription billing**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Accounts receivable](#run-order-to-cash-with-explainable-posting) | Customer balances and the processes for invoicing, collecting payment and settling open items. |
+| [Free text invoice](#run-order-to-cash-with-explainable-posting) | A customer invoice for charges entered without requiring an underlying sales order. |
+| [Credit limit](#control-credit-and-collections) | A threshold used with credit rules to decide whether additional customer exposure requires a hold or review. |
+| [Aging period](#control-credit-and-collections) | A defined time band used to group outstanding balances by their age or overdue status. |
+| [Collection letter](#control-credit-and-collections) | A staged communication issued under collections rules to pursue overdue customer balances. |
+| [Deferral](#configure-subscription-billing-and-deferrals) | Spreading recognition of an amount over the periods it benefits. Under equal monthly recognition, a $1,200 annual prepayment becomes $100 of expense per month. |
+| [Billing schedule](#configure-subscription-billing-and-deferrals) | The recurring dates and amounts governing when subscription-related transactions are invoiced. |
+
+**Implement payables and expenses**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Accounts payable](#control-procure-to-pay) | Vendor obligations and the processes for entering invoices, approving payment and settling balances. |
+| [Three-way matching](#control-procure-to-pay) | Comparing the vendor invoice with the purchase order and recorded receipt before payment. |
+| [Payment terms](#control-procure-to-pay) | The rule defining when an invoice becomes due and, where applicable, how discounts are calculated. |
+| [Expense policy](#govern-employee-expenses) | Rules defining acceptable employee expenses, limits, approvals and required supporting information. |
+
+**Implement budgeting**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Budget control](#separate-three-budgeting-capabilities) | The rules that check proposed spending against available budget at the configured dimensions and stages. |
+| [Budget planning](#separate-three-budgeting-capabilities) | Preparing and reviewing proposed financial targets before they become approved budget amounts. |
+| [Budget register entry](#separate-three-budgeting-capabilities) | The transaction recording a budget amount or adjustment for defined accounts, dimensions and periods. |
+
+**Manage fixed assets**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Depreciation book](#configure-books-and-depreciation) | A record of the depreciation rules and transactions applied to a fixed asset for a particular reporting basis. |
+| [Depreciation](#configure-books-and-depreciation) | Systematic allocation of a fixed asset's depreciable cost over its useful life. |
+| [Useful life](#configure-books-and-depreciation) | The period over which an asset is expected to provide benefit for a particular depreciation calculation. |
+| [Depreciation profile](#configure-books-and-depreciation) | The calculation method and conventions governing an asset book's depreciation schedule. |
+| [Acquisition](#process-the-asset-lifecycle) | The transaction that recognizes an asset's initial capitalized value in its book. |
+| [Disposal](#process-the-asset-lifecycle) | Removing an asset's value from the books and recognizing the applicable gain or loss. |
+
 ## Places to learn
 
 **Suggested practice.** Trace a voucher from its source to the split entries, compare the accounts and amounts and check the reconciliation total. About 20–35 minutes to trace the example voucher and reconcile the resulting amounts in an available training environment (editorial estimate). [Lab 3: Breakdown of voucher](https://microsoftlearning.github.io/MB-310-Microsoft-Dynamics-365-Finance/Instructions/Labs/LP3%20Lab%20-%20Breakdown%20of%20voucher.html)

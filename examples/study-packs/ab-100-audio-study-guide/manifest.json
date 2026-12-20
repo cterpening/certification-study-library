@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "exam_code": "AB-100",
+  "title": "Agentic AI Business Solutions Architect",
+  "blueprint_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100",
+  "baseline": "Skills measured as of November 16, 2026",
+  "blueprint_last_checked": "2026-12-19",
+  "language": "en",
+  "scope_note": "Start with twelve key terms. Each teaching section explains its concepts, then applies them to a service case after a spoken worked-example cue. The closing chapter reviews the guide’s distinctions, revisits the pilot and asks you to recall the opening terms. The written guide includes the detailed references, additional scenarios and hands-on exercises for the November 16, 2026 English objectives.",
+  "content_status": "ai-generated-draft",
+  "hash_normalization": "UTF-8 text; CRLF/CR normalized to LF",
+  "guide_path": "guides/AB-100-agentic-ai-business-solutions-architect.md",
+  "objective_path": "data/objective-snapshots/ab-100-official-objectives.txt",
+  "content_path": "data/study-content/ab-100-audio-study-guide.json",
+  "input_fingerprints": {
+    "config/exams.json": "3f746bcd7c7b0ae9a56cafa7a46a6468e7a0c0b463ccc02f50e99286bd937673",
+    "data/objective-snapshots/ab-100-official-objectives.txt": "cbe7ecb510ab59d0da6f89dbc8f22e7ded45b008d0750c13ee07388ca3717526",
+    "data/objective-snapshots/ab-100-official-status.json": "40ae3ced35731157ec8b2d4c5746ebfc960324cad59833e8be7d9c52c95d2d23",
+    "data/source-health.json": "0a81c0758f77509924607afffb90b201734a86bb21e983001c636174807c36b1",
+    "data/sources.json": "1ca2fee4c4e7ec6ba8a48680930ed506c4c5e61bbe651e7be0047de97646c1f2",
+    "data/study-content/ab-100-audio-study-guide.json": "03e347b942d6e8a10a5560f82ee62330109d8a6c10334c602b1d907ad2d864d8",
+    "guides/AB-100-agentic-ai-business-solutions-architect.md": "96b884ac63166c88c572442812c5df1b68f2de7a39c9107d9d4420ea282c2d1e"
+  },
+  "artifacts": {
+    "flashcards.json": "0094afa5fc3ee7cbf353f48166fa9c06068862389effd66369962468c93ea6d6",
+    "study-guide.md": "565863808fd2571f60ed6ab70c66762b6a563fde06492a71b29dae98e765743c",
+    "units.json": "03e347b942d6e8a10a5560f82ee62330109d8a6c10334c602b1d907ad2d864d8",
+    "visuals/adoption-prompts-and-models.svg": "98962a4c2448ab8dfcc1f9b839caa96d19b4caf96632160b1836c6ee18d82db6",
+    "visuals/connect-tools-and-supervise-agents.svg": "ab19e1959bca5e3ab6bbbc806d453ea1729e6b6a87453021385f2c1e06a99df5",
+    "visuals/cost-per-accepted-handoff.svg": "4dac92cf86feaacd74f575870b14798264211b1f0d50de0d8654607c7995af26",
+    "visuals/deploy-and-verify.svg": "58b1b69106ff172b57667feeca8c9e52abd108832105f67dc6d412e6db02f15c",
+    "visuals/design-agents-and-actions.svg": "02661d3173942578f451dfb61b1bee946cbfa869f2f62dfba7a7c1e1fed5f1a5",
+    "visuals/distinctions-without-notes.svg": "5556b93990489cf04d7d6469799531d2ca769a18a89af80cf58598e7efd23b58",
+    "visuals/govern-reads-and-writes.svg": "1a4490ce2f58a23c79d4623ad73efed89aa88108c85d7d6d23a862db31a6fe13",
+    "visuals/grounding-and-access.svg": "ad779bebce6029c6ecb92d7d916d1fbaf9e92cb2495acaa90af8059f393c5b94",
+    "visuals/key-terms-and-phrases.svg": "5e5a1c43f35b858389c290a781dedb12c25cc604820dc0f972ace7917f9303a1",
+    "visuals/orchestrate-service-sales-and-stock.svg": "7dddc0e46b5d2c0d9bb576ff9377682796c1ed4aac79b05d4ecfba9eca53d20e",
+    "visuals/plan-business-value.svg": "43c330187c632ab0f1f71d77dd604ba46e243a9b9461e481bd558c9421788ae4",
+    "visuals/promote-and-recover.svg": "6b9f22e3777806fffe8622002f808e0ef96c8fdd8f324c73652595c6471657ec"
+  }
+}

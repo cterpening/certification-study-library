@@ -622,6 +622,71 @@ Inventory app/OS/OEM/Agent/cloud versions, portal access and AOSP compliance. Re
 - I can use Teams admin center, Rooms Pro Management, PowerShell, Call Analytics, CQD, device and SBC/carrier evidence without erasing the incident first.
 - I have completed the current blueprint checklist, hands-on labs and at least two timed readiness attempts using original, source-explained questions.
 
+## Key terms and phrases
+
+**Plan and design collaboration communications systems**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Meeting](#meeting-and-event-architecture) | A scheduled or ad hoc interactive session for participants to communicate and collaborate. |
+| [Webinar](#meeting-and-event-architecture) | A structured event with presenter and attendee experiences and participant registration. |
+| [Town hall](#meeting-and-event-architecture) | A presentation-oriented event with separated organizer, presenter and attendee experiences. |
+| [Public switched telephone network (PSTN) connectivity](#teams-phone-and-pstn-connectivity) | The connection that lets Teams Phone users place and receive calls to and from public telephone numbers. |
+| [Calling Plan](#teams-phone-and-pstn-connectivity) | Microsoft-provided PSTN connectivity for eligible Teams Phone users and locations. |
+| [Operator Connect](#teams-phone-and-pstn-connectivity) | A connectivity model in which a participating carrier supplies PSTN service integrated with Teams. |
+| [Teams Phone](#teams-phone-and-pstn-connectivity) | The cloud phone system providing calling features that can connect to the PSTN through a supported connectivity model. |
+| [Direct Routing](#direct-routing-extensions-and-survivability) | A Teams Phone connectivity model in which a supported session border controller links Teams with a telephony provider or system. |
+| [Session border controller (SBC)](#direct-routing-extensions-and-survivability) | The device or service at a telephony boundary that manages signaling and media between systems. |
+| [Dial plan](#direct-routing-extensions-and-survivability) | Normalization rules that translate dialed numbers into the form required for routing. |
+| [Voice route](#direct-routing-extensions-and-survivability) | A configuration associating matching called numbers with eligible PSTN gateways and usage records. |
+| [Survivable Branch Appliance (SBA)](#direct-routing-extensions-and-survivability) | A branch component supporting certain local calling scenarios when connectivity to the cloud fails. |
+| [Normalization rule](#direct-routing-extensions-and-survivability) | A pattern and transformation that convert locally dialed digits into the number format required for routing. |
+| [Teams Rooms](#teams-rooms-and-certified-device-design) | A dedicated meeting-room system that combines a resource account, certified devices and room-focused software. |
+| [Quality of service (QoS)](#network-and-media-design) | Marking and prioritizing traffic so time-sensitive media can receive appropriate network treatment. |
+| [Jitter](#network-and-media-design) | Variation in network packet arrival timing that can disrupt real-time audio or video. |
+| [Packet loss](#network-and-media-design) | The fraction of network packets that fail to arrive, potentially reducing call quality. |
+| [Call Quality Dashboard (CQD)](#network-and-media-design) | An organization-wide reporting tool for identifying patterns in Teams media quality. |
+| [Round-trip time](#network-and-media-design) | The elapsed time for a network message to reach the other end and its response to return. |
+| [Bandwidth planning](#network-and-media-design) | Estimating media demand per location and checking whether network capacity and policies handle expected concurrency. |
+
+**Configure and manage Teams meetings, webinars, and town halls**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Meeting policy](#meeting-policy-stack-and-advanced-experiences) | An administrative configuration controlling which meeting capabilities are available to assigned users. |
+| [Meeting option](#meeting-policy-stack-and-advanced-experiences) | An organizer-configured setting for one meeting within the limits allowed by policy. |
+| [Policy package](#create-and-assign-policy-packages) | A collection of Teams policy assignments intended for a particular user role. |
+| [Audio Conferencing](#audio-conferencing) | A service that lets participants join a meeting's audio using a telephone number. |
+| [Registration](#webinars-and-town-halls) | Collecting attendee information before a webinar and using it to manage participation. |
+| [Attendee role](#webinars-and-town-halls) | The event participation role with capabilities constrained relative to organizers and presenters. |
+| [Enterprise content delivery network (eCDN)](#town-halls-across-teams-viva-engage-and-recorded-video) | A network distribution approach that helps deliver large live video events efficiently within an organization. |
+
+**Implement and configure Teams Phone**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Caller ID policy](#user-calling-configuration-and-policies) | A rule that determines which calling identity is displayed or whether caller information is presented for eligible calls. |
+| [Auto attendant](#auto-attendants-and-call-queues) | A voice application that answers calls and routes callers according to menus, schedules or directory choices. |
+| [Call queue](#auto-attendants-and-call-queues) | A voice application that holds callers while distributing calls to designated agents. |
+| [Resource account](#auto-attendants-and-call-queues) | A service account representing a voice application such as an auto attendant or call queue. |
+| [Greeting](#auto-attendants-and-call-queues) | The announcement played to callers at a configured point in a voice application's flow. |
+| [Overflow](#auto-attendants-and-call-queues) | A rule determining what happens when a queue reaches a configured limit. |
+| [Timeout](#auto-attendants-and-call-queues) | A rule routing or handling a caller who has waited longer than the configured period. |
+| [Business hours routing](#auto-attendants-and-call-queues) | Rules directing calls differently during open, closed or holiday periods for a voice application. |
+| [Dynamic emergency calling](#dynamic-emergency-calling) | Using a caller's network-derived location and applicable policies to route emergency calls with appropriate location information. |
+| [Emergency location](#dynamic-emergency-calling) | The address or place associated with a caller's network context for emergency calling. |
+| [Emergency calling policy](#dynamic-emergency-calling) | A policy governing how Teams handles emergency call notifications or related behavior for a user or site. |
+
+**Configure and manage Teams Rooms and devices**
+
+| Term or phrase | Meaning |
+|---|---|
+| [Room account](#resource-accounts-enrollment-and-secure-access) | An account representing a physical meeting space for calendar booking and device sign-in. |
+| [SIP handset](#provision-a-supported-sip-handset) | A phone using Session Initiation Protocol for call signaling through a supported provisioning and service path. |
+| [Device tag](#create-and-manage-teams-device-tags) | An administrator-defined label used to organize and target supported Teams devices. |
+| [Hotline](#enable-and-verify-hotline-on-a-shared-phone) | A shared-phone configuration that automatically calls a specified destination under the configured dialing behavior. |
+| [Room inventory](#room-features-and-flexible-workspaces) | The record of room systems, peripherals, locations and ownership used to plan updates and support. |
+
 ## Places to learn
 
 **Suggested practice.** Use the policy guided project and the room-preparation project as separate exercises: save a policy assignment plan and a room readiness checklist. Allow about 20–40 minutes for the worksheet. Microsoft Learn lists 485 minutes across the 8 modules, before additional setup or practice. [MS-721 Manage Teams collaboration communications systems](https://learn.microsoft.com/en-us/training/paths/manage-teams-voice/)
