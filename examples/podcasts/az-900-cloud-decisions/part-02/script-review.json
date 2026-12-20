@@ -2,9 +2,9 @@
   "schema_version": 1,
   "reviewer": "Independent podcast script reviewer",
   "kind": "ai",
-  "notes": "Reviewed the customer and provider maintenance responsibilities for finished software, managed web hosting and the guest operating system on a virtual machine. Rechecked the episode-specific opening and changed-constraint exercise.",
-  "reviewed_at": "2026-11-25T02:01:42.849859+00:00",
-  "script_sha256": "714fc8f3d91ce333dd8aa57bd5578ff0840d49114c6625c6a29e969c4af0583c",
-  "package_manifest_sha256": "0128dce7ca20366139a6bf667c7f5dfde2bf3091537f23a903e3de8625a42791",
+  "notes": "Checked the built-in Windows hosting configuration on Azure App Service, the barcode dependency and deployed release evidence, the driver placement and vendor support constraint, Azure VM guest updates and the SaaS refund permission against Microsoft documentation. Checked all dialogue turns, recall prompts and the companion diagram.",
+  "reviewed_at": "2026-11-25T16:31:14.574457+00:00",
+  "script_sha256": "4348d0ec1642f0817608f1bc5b749b508af87ed996336c22fafaac2037a88631",
+  "package_manifest_sha256": "3e6b56574ea145ced10c72b61e4c17b1742e45653af4cc4dbdaf16c4900c85f1",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
 }

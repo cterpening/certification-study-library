@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="412" viewBox="0 0 1000 412" role="img" aria-labelledby="title description">
+<title id="title">Investigate a forecast alert</title>
+<desc id="description">Forecast crosses budget threshold — Inspect actual and projected cost → Find the service causing the change; Find the service causing the change — Filter by resource or cost tag → Identify the accountable team; Identify the accountable team — Choose a response → Change the workload or adjust the plan</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9" fill="#334155"/></marker></defs>
+<rect width="1000" height="412" rx="12" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#0f172a">
+<text x="28" y="36" font-size="23" font-weight="bold">Investigate a forecast alert</text>
+<rect x="28" y="86" width="320" height="98" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="116" font-size="17">Forecast crosses budget</text>
+<text x="44" y="138" font-size="17">threshold</text>
+<rect x="652" y="86" width="320" height="98" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="116" font-size="17">Find the service causing the</text>
+<text x="668" y="138" font-size="17">change</text>
+<path d="M360,165 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="113" text-anchor="middle" font-size="16">Inspect actual and</text>
+<text x="500" y="135" text-anchor="middle" font-size="16">projected cost</text>
+<rect x="28" y="202" width="320" height="98" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="232" font-size="17">Find the service causing the</text>
+<text x="44" y="254" font-size="17">change</text>
+<rect x="652" y="202" width="320" height="98" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="232" font-size="17">Identify the accountable team</text>
+<path d="M360,281 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="229" text-anchor="middle" font-size="16">Filter by resource</text>
+<text x="500" y="251" text-anchor="middle" font-size="16">or cost tag</text>
+<rect x="28" y="318" width="320" height="76" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="348" font-size="17">Identify the accountable team</text>
+<rect x="652" y="318" width="320" height="76" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="348" font-size="17">Change the workload or adjust</text>
+<text x="668" y="370" font-size="17">the plan</text>
+<path d="M360,375 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="345" text-anchor="middle" font-size="16">Choose a response</text>
+</g>
+</svg>

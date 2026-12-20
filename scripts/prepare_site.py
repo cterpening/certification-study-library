@@ -74,6 +74,34 @@ PUBLIC_DOCUMENTS = (
     "examples/visual-exercises/dp-900-data-freshness/practice.svg",
     "docs/GENFM-PILOT.md",
     "examples/podcasts/README.md",
+    "examples/podcasts/az-900-audio-study-guide/part-01/az-900-audio-study-guide.mp3",
+    "examples/podcasts/az-900-audio-study-guide/part-01/transcript.md",
+    "examples/study-packs/az-900-audio-study-guide/study-guide.md",
+    "examples/study-packs/az-900-audio-study-guide/visuals/cloud-concepts.svg",
+    "examples/study-packs/az-900-audio-study-guide/visuals/architecture-and-connectivity.svg",
+    "examples/study-packs/az-900-audio-study-guide/visuals/storage-and-identity.svg",
+    "examples/study-packs/az-900-audio-study-guide/visuals/management-and-governance.svg",
+    "examples/podcasts/ab-900-audio-study-guide/part-01/ab-900-audio-study-guide.mp3",
+    "examples/podcasts/ab-900-audio-study-guide/part-01/transcript.md",
+    "examples/study-packs/ab-900-audio-study-guide/study-guide.md",
+    "examples/study-packs/ab-900-audio-study-guide/visuals/microsoft-365-services-and-access.svg",
+    "examples/study-packs/ab-900-audio-study-guide/visuals/protect-data-used-by-copilot.svg",
+    "examples/study-packs/ab-900-audio-study-guide/visuals/administer-copilot-and-agents.svg",
+    "examples/podcasts/ab-100-audio-study-guide/part-01/ab-100-audio-study-guide.mp3",
+    "examples/podcasts/ab-100-audio-study-guide/part-01/transcript.md",
+    "examples/study-packs/ab-100-audio-study-guide/study-guide.md",
+    "examples/study-packs/ab-100-audio-study-guide/visuals/key-terms-and-phrases.svg",
+    "examples/study-packs/ab-100-audio-study-guide/visuals/plan-business-value.svg",
+    "examples/study-packs/ab-100-audio-study-guide/visuals/grounding-and-access.svg",
+    "examples/study-packs/ab-100-audio-study-guide/visuals/adoption-prompts-and-models.svg",
+    "examples/study-packs/ab-100-audio-study-guide/visuals/cost-per-accepted-handoff.svg",
+    "examples/study-packs/ab-100-audio-study-guide/visuals/design-agents-and-actions.svg",
+    "examples/study-packs/ab-100-audio-study-guide/visuals/connect-tools-and-supervise-agents.svg",
+    "examples/study-packs/ab-100-audio-study-guide/visuals/orchestrate-service-sales-and-stock.svg",
+    "examples/study-packs/ab-100-audio-study-guide/visuals/deploy-and-verify.svg",
+    "examples/study-packs/ab-100-audio-study-guide/visuals/promote-and-recover.svg",
+    "examples/study-packs/ab-100-audio-study-guide/visuals/govern-reads-and-writes.svg",
+    "examples/study-packs/ab-100-audio-study-guide/visuals/distinctions-without-notes.svg",
     "examples/podcasts/az-900-governance/part-01/episode.mp3",
     "examples/podcasts/dp-900-data-decisions/part-01/episode.mp3",
     "examples/podcasts/az-900-cloud-decisions/part-01/episode.mp3",
@@ -564,8 +592,12 @@ def render_guide_start(exam: dict[str, object], markdown: str) -> str:
     review_label = REVIEW_LABELS.get(review_status, review_status)
     podcast_section = {"AZ-900": "azure-fundamentals-az-900", "DP-900": "azure-data-fundamentals-dp-900"}.get(code)
     podcast_link = (
-        f' <a href="../../examples/podcasts/#{podcast_section}">Listen to the {code} study podcasts.</a>'
+        f' <a href="../../examples/podcasts/#{podcast_section}">Try the {code} practice scenarios.</a>'
         if podcast_section else ""
+    )
+    audio_guide_link = (
+        f' <a href="../../examples/podcasts/#{code.lower()}-audio-study-guide">Listen to the {code} audio study guide.</a>'
+        if code in {"AZ-900", "AB-900", "AB-100"} else ""
     )
     terms_link = (
         ' Review the <a href="#key-terms-and-phrases">key terms and phrases</a>.'
@@ -588,7 +620,7 @@ def render_guide_start(exam: dict[str, object], markdown: str) -> str:
   </div>
   <p><strong>Prerequisites:</strong> {escape(str(exam['study_prerequisites']))}</p>
   <div class="guide-start__paths">
-    <div><strong>Exam essentials</strong><span>Read the objective map, key distinctions, and readiness checklist.{terms_link}</span></div>
+    <div><strong>Exam essentials</strong><span>Read the objective map, key distinctions, and readiness checklist.{terms_link}{audio_guide_link}</span></div>
     <div><strong>Deep understanding</strong><span>Work through every domain, including decisions, failure modes, and related items.{podcast_link}</span></div>
     <div><strong>Hands-on labs</strong><span>Begin with {first_lab}, then use the remaining labs to produce evidence you can inspect and explain.</span></div>
   </div>

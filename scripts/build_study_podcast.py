@@ -96,7 +96,12 @@ def split_parts(units: list[dict], target_minutes: float | None) -> list[list[di
 
 
 def episode_script(manifest: dict, units: list[dict], part: int, total: int, *, version: int = 1) -> dict:
-    if version == 2:
+    if version == 3:
+        installment = f" Part {part} of {total}." if total > 1 else ""
+        intro = (f"Welcome to the {manifest['exam_code']} audio study guide.{installment} "
+                 "We'll work through selected objectives from the written guide. "
+                 "Both voices are synthetic. This independent, AI-assisted guide is awaiting human review.")
+    elif version == 2:
         titles = [unit["title"].rstrip() for unit in units]
         topics = " ".join(title if title.endswith((".", "?", "!")) else title + "." for title in titles)
         intro = (
@@ -115,11 +120,11 @@ def episode_script(manifest: dict, units: list[dict], part: int, total: int, *, 
             f"Its recorded blueprint check was {checked}; preparing this episode does not renew that review. "
             f"Today's scope: {manifest['scope_note']}"
         )
-    sections = [{"unit_id": "introduction", "title": "Introduction", "turns": [
-        {"speaker": "host", "text": spoken_text(intro)},
-        {"speaker": "learner", "text": "We will work through the ideas, compare common choices, and pause for recall. The linked guide and show notes contain the sources and visual aids."},
-    ]}]
-    for unit in units:
+    opening = [{"speaker": "host", "text": spoken_text(intro)}]
+    if version != 3:
+        opening.append({"speaker": "learner", "text": "We will work through the ideas, compare common choices, and pause for recall. The linked guide and show notes contain the sources and visual aids."})
+    sections = [{"unit_id": "introduction", "title": "Introduction", "turns": opening}]
+    for chapter, unit in enumerate(units, 1):
         turns = []
         for turn in unit["dialogue"]:
             if turn.get("speaker") not in SPEAKERS:
@@ -127,11 +132,22 @@ def episode_script(manifest: dict, units: list[dict], part: int, total: int, *, 
             turns.append({"speaker": turn["speaker"], "text": spoken_text(turn["text"])})
         if {turn["speaker"] for turn in turns} != SPEAKERS:
             raise ValueError(f"Unit {unit['id']} needs both speakers")
+        if version == 3:
+            title = unit["title"].strip()
+            if not title.endswith((".", "?", "!")):
+                title += "."
+            turns[0]["text"] = f"Chapter {chapter}. {title} {turns[0]['text']}"
         sections.append({"unit_id": unit["id"], "title": unit["title"], "turns": turns})
-    sections.append({"unit_id": "recap", "title": "Next steps", "turns": [
-        {"speaker": "learner", "text": "Before moving on, explain the distinctions from this episode without looking at your notes. Use the original practice questions in the study pack to find gaps."},
-        {"speaker": "host", "text": "Then check the current official sources and complete the relevant hands-on work. This conversation covers selected objectives; listening alone is not evidence of readiness or complete exam coverage."},
-    ]})
+    if version == 3:
+        closing = [{"speaker": "host", "text": (
+            "When you're ready to practice, pick a question from the companion and explain your answer aloud. "
+            "The transcript links to the written guide and the official exam objectives.")}]
+    else:
+        closing = [
+            {"speaker": "learner", "text": "Before moving on, explain the distinctions from this episode without looking at your notes. Use the original practice questions in the study pack to find gaps."},
+            {"speaker": "host", "text": "Then check the current official sources and complete the relevant hands-on work. This conversation covers selected objectives; listening alone is not evidence of readiness or complete exam coverage."},
+        ]
+    sections.append({"unit_id": "recap", "title": "Next steps", "turns": closing})
     return {"schema_version": version, "exam_code": manifest["exam_code"], "language": manifest["language"],
             "part": part, "total_parts": total, "unit_ids": [unit["id"] for unit in units],
             "sections": sections}
@@ -139,7 +155,12 @@ def episode_script(manifest: dict, units: list[dict], part: int, total: int, *, 
 
 def transcript(script: dict, package_manifest: dict, units: list[dict], sources: dict,
                companion_path: str | None = None, guide_path: str | None = None) -> str:
-    lines = [f"# {package_manifest['exam_code']} study conversation — Part {script['part']}", "",
+    title = f"{package_manifest['exam_code']} study conversation — Part {script['part']}"
+    if script["schema_version"] == 3:
+        title = f"{package_manifest['exam_code']} audio study guide"
+        if script["total_parts"] > 1:
+            title += f" — Part {script['part']}"
+    lines = [f"# {title}", "",
              "> Independent AI-assisted resource — AI-GENERATED DRAFT; HUMAN REVIEW PENDING.", "",
              f"The [official blueprint]({package_manifest['blueprint_url']}) is authoritative.", "",
              f"{'Series scope' if script['schema_version'] == 2 else 'Scope'}: {package_manifest['scope_note']}", "",
@@ -162,21 +183,25 @@ def transcript(script: dict, package_manifest: dict, units: list[dict], sources:
     return "\n".join(lines) + "\n"
 
 
-def prepare(package: Path, output: Path, target_minutes: float | None = None, root: Path = ROOT) -> dict:
+def prepare(package: Path, output: Path, target_minutes: float | None = None, root: Path = ROOT,
+            *, audio_study_guide: bool = False) -> dict:
     package = safe_path(root, repository_relative(package, root))
     package_manifest = load_package(package, root)
     sources = {row["id"]: row for row in read_json(safe_path(root, "data/sources.json"))["sources"]}
     content = read_json(package / "units.json")
     parts = split_parts(content["units"], target_minutes)
     # Validate every part before creating the output directory.
-    scripts = [episode_script(package_manifest, part, index, len(parts), version=2 if len(parts) > 1 else 1)
+    version = 2 if len(parts) > 1 else 1
+    if audio_study_guide:
+        version = 3
+    scripts = [episode_script(package_manifest, part, index, len(parts), version=version)
                for index, part in enumerate(parts, 1)]
     output = safe_path(root, repository_relative(output, root))
     if output.exists() or output.is_symlink():
         raise ValueError("Choose a new podcast output directory")
     output.mkdir(parents=True)
     series = {"schema_version": 1, "exam_code": package_manifest["exam_code"],
-              "format": "two-host-conversation", "target_minutes": target_minutes,
+              "format": "audio-study-guide" if audio_study_guide else "two-host-conversation", "target_minutes": target_minutes,
               "duration_policy": "Topic boundaries; estimates only, no hard episode limit", "episodes": []}
     for index, (units, script) in enumerate(zip(parts, scripts), 1):
         episode = output / f"part-{index:02d}"
@@ -231,7 +256,7 @@ def load_episode(episode: Path, root: Path = ROOT) -> tuple[dict, dict, dict]:
     if type(part) is not int or type(total) is not int or not 1 <= part <= total <= 100:
         raise ValueError("Invalid episode part numbers")
     version = script.get("schema_version")
-    if type(version) is not int or version not in {1, 2}:
+    if type(version) is not int or version not in {1, 2, 3}:
         raise ValueError("Unsupported podcast script version")
     expected = episode_script(package_manifest, selected, part, total, version=version)
     sources = {row["id"]: row for row in read_json(safe_path(root, "data/sources.json"))["sources"]}
@@ -434,6 +459,7 @@ def main() -> int:
     prep.add_argument("--package", type=Path, required=True)
     prep.add_argument("--output-dir", type=Path, required=True)
     prep.add_argument("--target-minutes", type=float, help="Soft target; split only at learning-unit boundaries")
+    prep.add_argument("--audio-study-guide", action="store_true", help="Introduce the exam and speak each chapter title")
     for name in ("check", "plan", "review", "render"):
         sub = subparsers.add_parser(name)
         sub.add_argument("--episode-dir", type=Path, required=True)
@@ -446,7 +472,7 @@ def main() -> int:
     args = parser.parse_args()
     try:
         if args.command == "prepare":
-            result = prepare(args.package, args.output_dir, args.target_minutes)
+            result = prepare(args.package, args.output_dir, args.target_minutes, audio_study_guide=args.audio_study_guide)
         elif args.command == "review":
             result = review(args.episode_dir, args.reviewer, args.kind, args.notes)
         elif args.command == "render":

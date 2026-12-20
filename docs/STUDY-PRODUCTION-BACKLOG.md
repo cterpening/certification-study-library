@@ -18,11 +18,12 @@ new exam intake continue through the existing [maintenance process](AUTOMATION.m
 | Next | Extend paired visuals to matching and boundary activities | AZ-900 locks/data/recovery and tags/cost; DP-900 Blob/Files/Cosmos access patterns and operational/analytical workloads |
 | Next | Tighten DP-900 visual-selection citation | Register the [specific verified lesson](https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/5-report-visuals), replace the broad training-hub citation, and regenerate affected packages; current low review note is recorded in the [DP-900 pilot report](research/2026-11-10-dp900-study-production.md) |
 | Next | Select two licensed stock voices and run a small ElevenLabs pilot | Service credentials configured outside Git; measured cost, actual audio, listening review, pronunciation fixes |
-| Next | Expand one complete certification as a coherent series | Objective coverage map, source review, guide/visual/recall consistency, episode index and unresolved gaps |
+| Recorded pilots | [AZ-900, AB-900 and AB-100 audio study guides](../examples/podcasts/README.md) | Three chaptered recordings with transcripts, study packs and script reviews. Human content and listening reviews remain open. |
+| Next | Check audio guides against revised objectives | Start with the January 2027 AB-100 edition. Compare affected units, visuals, cards and chapters before recording changes. |
 | Next | Add source-driven authoring through a selected agent runtime | Bounded work packets, source evidence, budget limit, useful draft PRs, independent review; no false review completion |
 | Next | Feed changed objectives and guide sections into regeneration selection | A source change identifies affected study units and episodes; unaffected outputs remain reusable |
 | Later | Second speech provider | Same reviewed-script contract, failure tests, documented availability and cost comparison |
-| Later | Audio mastering, chapters, and accessibility | Measured duration, complete transcript, pronunciation dictionary, normalized loudness, tested playable outputs |
+| Later | Audio mastering and accessibility | Verify chapter seeking across browsers, pronunciation, loudness and accessible playback on the recorded pilots |
 | Later | Podcast hosting and RSS | Explicit destination, episode metadata, stable enclosure URLs, correction/version policy, publication test |
 | Later | Learner-selected study routes and spaced review | Exportable recall cards, objective-level progress, no claim of exam readiness from a score alone |
 

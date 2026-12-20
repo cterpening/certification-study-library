@@ -20,8 +20,8 @@
     },
     {
       "id": "who-patches-the-ticket-counter",
-      "question": "A theater can deploy its booking code to a supported managed web platform. A new vendor component requires an administrator to install an operating-system driver, and the component must run on the same machine. Which hosting choice now deserves evaluation, and who maintains the operating system?",
-      "answer": "Evaluate an Azure virtual machine with a supported guest operating system and confirm driver compatibility. The theater gains guest-level control and takes responsibility for guest patching, its own application and its data. Microsoft maintains the physical host.",
+      "question": "A build named Friday includes the fixed barcode library. Production still reports Thursday, but a test ticket scans. Can the theater close the alert? What changes if a new driver must run inside Windows on the booking server?",
+      "answer": "Deploy Friday, confirm production is serving the build that contains the fixed library, then repeat the ticket scan. The older build can also issue a readable ticket. A mandatory, vendor-supported server driver makes a Windows guest on Azure Virtual Machines a candidate. The theater then owns guest patches as well as the application. Microsoft maintains the physical host.",
       "objectives": [
         "Describe the shared responsibility model",
         "Describe infrastructure as a service (IaaS)",

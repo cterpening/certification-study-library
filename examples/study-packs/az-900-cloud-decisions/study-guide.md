@@ -44,9 +44,9 @@ Follow a customer reserving a bicycle. Two web servers can share a point of fail
 
 **Answer and reasoning:** Only 60 reservations per minute of app capacity remain, leaving a shortfall of 20 per minute. Plan for sufficient surviving capacity, a functioning route and a booking database that can still serve the application. Verify a complete booking under the failure condition.
 
-## Who patches the ticket counter?
+## Who patches the ticket counter on Azure App Service?
 
-A ticket office can buy a finished reservation service, deploy its own web app on a managed platform, or administer a virtual machine. Trace which layer the team needs to control and which jobs stay on its maintenance calendar.
+Two update notices reach the theater before doors open. Follow a barcode fix from build to production, decide where a new driver must run, and check the result of a guest update on a virtual machine. A cashier’s refund access tests what the theater still owns with a finished ticketing service.
 
 **Supporting sources:** [Shared responsibility in the cloud](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility), [Choose an Azure compute service](https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree), [Azure Virtual Machines overview](https://learn.microsoft.com/en-us/azure/virtual-machines/overview)
 
@@ -66,14 +66,15 @@ A ticket office can buy a finished reservation service, deploy its own web app o
 
 **Remember:**
 
-- Software as a service provides a finished application. The customer configures its use, manages its users and protects its data.
-- With Azure App Service as a managed platform for application code, Microsoft manages the underlying operating system. The application team remains responsible for its own code, dependencies, data, access and settings.
-- An Azure virtual machine provides control over the guest operating system. The customer is responsible for maintaining it and the application, while Microsoft operates the physical host and facility.
-- Start with the requirement that forces control of a particular layer. Ask which work can move to the provider and which tasks the team must still own.
+- Azure App Service can host the theater’s code in a built-in Windows environment. Microsoft patches the platform operating system. The theater updates the libraries it includes with its code, rebuilds the app and deploys the release.
+- Match the release serving production to the build that contains the fixed package. Then issue and scan a test ticket. Version evidence and a functional test answer different questions.
+- A scanner driver installed on a lobby laptop can leave the cloud app in place. A vendor-supported driver that must load into the same Windows guest as the booking process calls for guest-level control, which Azure Virtual Machines provides.
+- With infrastructure as a service, the theater owns guest updates and its application. Microsoft operates the physical host. For a supported machine, Azure Update Manager can schedule guest updates and show installation results.
+- With a finished ticketing application delivered as software as a service, the provider maintains the software. The theater manages its staff accounts, refund permissions and customer data.
 
-**Try it:** A theater can deploy its booking code to a supported managed web platform. A new vendor component requires an administrator to install an operating-system driver, and the component must run on the same machine. Which hosting choice now deserves evaluation, and who maintains the operating system?
+**Try it:** A build named Friday includes the fixed barcode library. Production still reports Thursday, but a test ticket scans. Can the theater close the alert? What changes if a new driver must run inside Windows on the booking server?
 
-**Answer and reasoning:** Evaluate an Azure virtual machine with a supported guest operating system and confirm driver compatibility. The theater gains guest-level control and takes responsibility for guest patching, its own application and its data. Microsoft maintains the physical host.
+**Answer and reasoning:** Deploy Friday, confirm production is serving the build that contains the fixed library, then repeat the ticket scan. The older build can also issue a readable ticket. A mandatory, vendor-supported server driver makes a Windows guest on Azure Virtual Machines a candidate. The theater then owns guest patches as well as the application. Microsoft maintains the physical host.
 
 ## Places to learn
 

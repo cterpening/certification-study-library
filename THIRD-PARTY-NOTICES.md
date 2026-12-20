@@ -4,7 +4,7 @@ This file records third-party material that materially influenced the structure,
 
 ## Synthetic narration for the study podcasts
 
-The six recordings in [Study podcasts](examples/podcasts/README.md) use the
+The recordings in [Study podcasts](examples/podcasts/README.md) use the
 built-in F1 and M1 voices from Supertone’s Supertonic 3. The introduction identifies
 both voices as synthetic. Each recording has a production record with the script
 and audio fingerprints. The model and voice files are available from their

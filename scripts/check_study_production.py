@@ -27,16 +27,26 @@ def check_recorded_series(slug: str) -> None:
         metadata, script, _ = load_episode(episode)
         require_review(episode, metadata)
         recording = read_json(episode / "recording.json")
-        if (recording["package_manifest_sha256"] != metadata["package_manifest_sha256"]
+        filename = f"{slug}.mp3" if series["format"] == "audio-study-guide" else "episode.mp3"
+        if (recording["audio_file"] != filename
+                or recording["package_manifest_sha256"] != metadata["package_manifest_sha256"]
                 or recording["script_sha256"] != metadata["script_sha256"]
                 or recording["transcript_sha256"] != metadata["transcript_sha256"]
-                or recording["mp3_sha256"] != sha256((episode / "episode.mp3").read_bytes()).hexdigest()):
+                or recording["mp3_sha256"] != sha256((episode / filename).read_bytes()).hexdigest()):
             raise ValueError(f"Recording differs from its reviewed script, transcript or audio in {episode}")
         audio_check = recording["audio_check"]
         if audio_check["audio_sha256"] != recording["mp3_sha256"]:
             raise ValueError(f"Audio check refers to a different recording in {episode}")
         if audio_check["material_omissions_or_number_changes_outstanding"] != 0:
             raise ValueError(f"Recording has unresolved delivery errors in {episode}")
+        if series["format"] == "audio-study-guide":
+            chapters = recording["chapters"]
+            if [c["title"] for c in chapters] != [s["title"] for s in script["sections"]]:
+                raise ValueError(f"Audio chapters differ from the reviewed script in {episode}")
+            starts = [c["start_seconds"] for c in chapters]
+            if (not starts or starts[0] != 0 or starts[-1] >= recording["duration_seconds"]
+                    or any(before >= after for before, after in zip(starts, starts[1:]))):
+                raise ValueError(f"Audio chapter timestamps are out of order or range in {episode}")
         if (entry["unit_ids"] != script["unit_ids"] or script["part"] != index
                 or script["total_parts"] != len(series["episodes"])):
             raise ValueError(f"Episode index differs from the recorded series in {episode}")
@@ -47,7 +57,8 @@ def check_recorded_series(slug: str) -> None:
 
 
 def main() -> None:
-    for slug in ("az-900-cloud-decisions", "dp-900-data-in-motion", "az-900-governance", "dp-900-data-decisions"):
+    for slug in ("az-900-cloud-decisions", "dp-900-data-in-motion", "az-900-governance", "dp-900-data-decisions",
+                 "az-900-audio-study-guide", "ab-900-audio-study-guide", "ab-100-audio-study-guide"):
         check_recorded_series(slug)
     subprocess.run([sys.executable, str(ROOT / "scripts/check_visual_assets.py")], cwd=ROOT, check=True)
     output = ROOT / ".learning-output"

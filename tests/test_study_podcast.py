@@ -56,10 +56,10 @@ class PodcastTests(unittest.TestCase):
     def write_json(self, name, value):
         return self.write(name, podcast.json_text(value))
 
-    def prepare(self, target=None):
+    def prepare(self, target=None, **options):
         self.content_path.write_text(podcast.json_text(self.content), encoding="utf-8")
         pack_builder.build(self.content_path, self.package, self.root)
-        return podcast.prepare(self.package, self.output, target, self.root)
+        return podcast.prepare(self.package, self.output, target, self.root, **options)
 
     def review(self):
         return podcast.review(self.episode, "Test reviewer", "ai", "Checked script against the source unit; no audio listened to.", self.root)
@@ -83,6 +83,21 @@ class PodcastTests(unittest.TestCase):
         self.assertEqual({"host", "learner"}, {turn["speaker"] for section in script["sections"] for turn in section["turns"]})
         spoken = " ".join(turn["text"] for section in script["sections"] for turn in section["turns"])
         self.assertNotIn("https://", spoken)
+
+    def test_audio_guide_speaks_the_chapters_in_source_order(self):
+        second = copy.deepcopy(self.content["units"][0])
+        second.update(id="scope", title="Where does the permission apply?")
+        self.content["units"].append(second)
+        series = self.prepare(audio_study_guide=True)
+        _, script, _ = podcast.load_episode(self.episode, self.root)
+        self.assertEqual("audio-study-guide", series["format"])
+        self.assertEqual(1, len(series["episodes"]))
+        self.assertIn("audio study guide", script["sections"][0]["turns"][0]["text"])
+        chapters = script["sections"][1:-1]
+        self.assertTrue(chapters[0]["turns"][0]["text"].startswith("Chapter 1. Permissions."))
+        self.assertTrue(chapters[1]["turns"][0]["text"].startswith("Chapter 2. Where does the permission apply?"))
+        self.assertEqual(self.content["units"][1]["dialogue"][1], chapters[1]["turns"][1])
+        self.assertTrue((self.episode / "transcript.md").read_text(encoding="utf-8").startswith("# EX-100 audio study guide"))
 
     def test_soft_duration_splits_between_topics_without_truncation(self):
         self.content["units"][0]["dialogue"][0]["text"] = "Explain this important concept. " * 70

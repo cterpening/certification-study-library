@@ -18,13 +18,13 @@
     "data/objective-snapshots/az-900-official-status.json": "0f30a5d589be04e1a7b6ed102fa537494796db50e4160607f8e49199d1c2eb0a",
     "data/source-health.json": "0ef97fe759c722baea36e223a4c5f90ddcafed1ddc7de7889fe94cfaef6f2fe8",
     "data/sources.json": "eb7706aba4237dd50b7311785320e14582536df6ff8cd1e2f01ea85fc15035cc",
-    "data/study-content/az-900-cloud-decisions.json": "d705abd4f616299a8e20886a193373694cf5494a7a9ff9b88126dff829b72ceb",
+    "data/study-content/az-900-cloud-decisions.json": "0a77142dafe55dd6aed3935652349040290eddf9c2457f6ca49f8d85be7d982d",
     "guides/AZ-900-microsoft-azure-fundamentals.md": "dfecc858f4d47d1ba3a1b0fefcf91f56c334d25abbf0394961814b3eb6d56c88"
   },
   "artifacts": {
-    "flashcards.json": "7e09e9031fe5877261712751173ea907556fcf260d8d7fa556f7801372c86cbf",
-    "study-guide.md": "ae004f7e2d302e3f545d3df0f082d0dd4b720d7befafaa854199ca8fa6ea85e7",
-    "units.json": "d705abd4f616299a8e20886a193373694cf5494a7a9ff9b88126dff829b72ceb",
+    "flashcards.json": "9ca35abda4a3d06a716293b2324cae35cbe28ed344750ed6543b80a5e8713876",
+    "study-guide.md": "c1db9f7b7449e193e54d0144159c54e8bc1ce4925839ee034526fe560ff2ca93",
+    "units.json": "0a77142dafe55dd6aed3935652349040290eddf9c2457f6ca49f8d85be7d982d",
     "visuals/keep-the-booking-desk-open.svg": "c9fb2bf247d4fc752177322d586e4d8d9852eea4b2eea913f3526f9b220abbdc",
     "visuals/who-patches-the-ticket-counter.svg": "96d6d6f1a85a87897692773ca53bf4bfb21a5c4825b4e78f4a058d76db850c1c"
   }

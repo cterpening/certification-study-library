@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="456" viewBox="0 0 1000 456" role="img" aria-labelledby="title description">
+<title id="title">Trace an authorized read</title>
+<desc id="description">Identify the caller — Evaluate the access policy → Meet the sign-in conditions; Meet the sign-in conditions — Check the permission and scope → Role allows reading this data; Role allows reading this data — Authorize the operation → Read the enrollment file</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9" fill="#334155"/></marker></defs>
+<rect width="1000" height="456" rx="12" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#0f172a">
+<text x="28" y="36" font-size="23" font-weight="bold">Trace an authorized read</text>
+<rect x="28" y="86" width="320" height="98" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="116" font-size="17">Identify the caller</text>
+<rect x="652" y="86" width="320" height="98" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="116" font-size="17">Meet the sign-in conditions</text>
+<path d="M360,165 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="113" text-anchor="middle" font-size="16">Evaluate the</text>
+<text x="500" y="135" text-anchor="middle" font-size="16">access policy</text>
+<rect x="28" y="202" width="320" height="120" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="232" font-size="17">Meet the sign-in conditions</text>
+<rect x="652" y="202" width="320" height="120" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="232" font-size="17">Role allows reading this data</text>
+<path d="M360,303 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="229" text-anchor="middle" font-size="16">Check the</text>
+<text x="500" y="251" text-anchor="middle" font-size="16">permission and</text>
+<text x="500" y="273" text-anchor="middle" font-size="16">scope</text>
+<rect x="28" y="340" width="320" height="98" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="370" font-size="17">Role allows reading this data</text>
+<rect x="652" y="340" width="320" height="98" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="370" font-size="17">Read the enrollment file</text>
+<path d="M360,419 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="367" text-anchor="middle" font-size="16">Authorize the</text>
+<text x="500" y="389" text-anchor="middle" font-size="16">operation</text>
+</g>
+</svg>

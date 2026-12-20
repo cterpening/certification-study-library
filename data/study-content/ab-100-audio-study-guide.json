@@ -1,0 +1,1334 @@
+{
+  "schema_version": 1,
+  "exam_code": "AB-100",
+  "language": "en",
+  "scope_note": "Start with twelve key terms. Each teaching section explains its concepts, then applies them to a service case after a spoken worked-example cue. The closing chapter reviews the guide’s distinctions, revisits the pilot and asks you to recall the opening terms. The written guide includes the detailed references, additional scenarios and hands-on exercises for the November 16, 2026 English objectives.",
+  "units": [
+    {
+      "id": "key-terms-and-phrases",
+      "title": "Key terms and phrases",
+      "guide_sections": [
+        "Key terms and phrases",
+        "Distinctions to explain without notes",
+        "Worked check: consumption versus useful outcomes",
+        "Turn evaluation into a release gate"
+      ],
+      "objectives": [
+        "Assess the use of agents in task automation, data analytics, and decision-making",
+        "Review data for grounding, including accuracy, relevance, timeliness, cleanliness, and availability",
+        "Create an ROI analysis for the proposed AI solution for a business process",
+        "Recommend the process and metrics to test agents"
+      ],
+      "source_ids": [
+        "ab-100-blueprint",
+        "microsoft-copilot-studio-agent-design-canvas-ab100",
+        "ab100-sharepoint-knowledge",
+        "microsoft-copilot-studio-business-value-ab100",
+        "ab100-kit-pipeline-testing"
+      ],
+      "summary": "Learn twelve terms for how work runs, what evidence is allowed, who can authorize a change, and how to judge value or readiness. The final chapter asks you to recall the same terms.",
+      "key_points": [
+        "A workflow defines steps. Autonomy level describes how much an agent can decide. An orchestrator coordinates the next step.",
+        "Grounding data supplies evidence. Security trimming restricts retrieval by permission. Runtime identity is the account that actually makes a request.",
+        "A system of record owns the authoritative state. An approval gate binds a human decision to a proposed action. Idempotency means repeating the same operation leaves the same business result.",
+        "Cost per useful outcome divides cost by accepted outcomes. Return on investment divides net benefit by cost. A release gate determines whether a candidate version can be promoted."
+      ],
+      "scenario": {
+        "question": "Which gate records a person’s decision on a proposed action? Which gate checks a version against its promotion criteria?",
+        "answer": "An approval gate binds the decision to the action and its parameters. A release gate checks the evidence for promoting a particular version."
+      },
+      "visual": {
+        "title": "Trace an authorized action to its outcome",
+        "nodes": [
+          {
+            "id": "orchestrator",
+            "label": "Orchestrator"
+          },
+          {
+            "id": "approval",
+            "label": "Approval gate"
+          },
+          {
+            "id": "record",
+            "label": "System of record"
+          }
+        ],
+        "edges": [
+          {
+            "from": "orchestrator",
+            "to": "approval",
+            "label": "Propose an action"
+          },
+          {
+            "from": "approval",
+            "to": "record",
+            "label": "Submit an approved request"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "host",
+          "text": "Here are twelve terms you'll hear throughout this guide. Learn what question each one answers. We'll come back to those same questions at the end. First, who chooses the next step? A workflow specifies a sequence of steps and the rules for moving between them. Autonomy level is how much freedom an agent has to decide and act before it needs a person. An orchestrator coordinates the work. It selects or routes the next step, passes along the result and knows when to stop."
+        },
+        {
+          "speaker": "learner",
+          "text": "What evidence can the agent use? Grounding data is the information supplied to support an answer at the time of the request. Security trimming restricts what a search returns to material the requester may access. Runtime identity is the account under which the request actually runs. To know whose permissions matter, find that identity."
+        },
+        {
+          "speaker": "host",
+          "text": "Who owns a change? The system of record holds the authoritative business state. An approval gate records a person's decision about a specific proposed action and its details. Once approved, the request still needs permission at the destination. Idempotency is the property that submitting the same operation again leaves the same business result. It's what makes a retry possible without repeating the effect."
+        },
+        {
+          "speaker": "learner",
+          "text": "How do we judge the result? Cost per useful outcome is the total cost for a period divided by the number of results that meet the acceptance rule. Return on investment, or R O I, is benefit minus cost, divided by cost over the same period. A release gate sets the evidence a particular version must produce before the team can promote it."
+        },
+        {
+          "speaker": "host",
+          "text": "Take a moment. Which term tells you where the official state of the work lives? Which one tells you whose permissions a request actually uses?"
+        },
+        {
+          "speaker": "learner",
+          "text": "The system of record holds the official state. The runtime identity determines whose permissions apply. Keep those questions handy. Each teaching chapter explains its concepts first. When you hear “Worked example,” it's your turn to use them."
+        }
+      ]
+    },
+    {
+      "id": "plan-business-value",
+      "title": "Choosing work and setting limits on autonomy",
+      "guide_sections": [
+        "1. Think like an agentic business solutions architect",
+        "Classify the work before assigning autonomy",
+        "Use an architecture decision record"
+      ],
+      "objectives": [
+        "Assess the use of agents in task automation, data analytics, and decision-making",
+        "Define the solution rules and constraints when building AI components with Copilot Studio, Microsoft Foundry and Microsoft Foundry Tools",
+        "Design task agents",
+        "Design autonomous agents"
+      ],
+      "source_ids": [
+        "ab-100-blueprint",
+        "ab-100-credential-current",
+        "microsoft-copilot-studio-agent-design-canvas-ab100",
+        "microsoft-copilot-studio-business-value-ab100"
+      ],
+      "summary": "Choose which work needs language judgment, which steps follow a rule, and which decisions a person owns. Define a baseline and an acceptance rule before selecting a platform.",
+      "key_points": [
+        "Define a successful handoff with the people who receive it. Measure preparation time and corrections in the existing process.",
+        "Give the agent a bounded task, permitted tools, a stopping condition and an escalation owner. Record the reason for each material design choice.",
+        "Choosing whether work starts on request or on an event is separate from choosing which actions the agent may take."
+      ],
+      "scenario": {
+        "question": "Rosa wants a summary, a follow-up task and a refund. Which parts can the first version perform?",
+        "answer": "Draft the summary from permitted evidence. Show Rosa the exact follow-up and let the workflow create it after approval and a permission check. Send any refund decision to the existing human process."
+      },
+      "visual": {
+        "title": "Plan a case handoff",
+        "nodes": [
+          {
+            "id": "outcome",
+            "label": "Verified case handoff"
+          },
+          {
+            "id": "evidence",
+            "label": "Applicable, permitted evidence"
+          },
+          {
+            "id": "decision",
+            "label": "Pilot and cost comparison"
+          }
+        ],
+        "edges": [
+          {
+            "from": "outcome",
+            "to": "evidence",
+            "label": "Define the information needed"
+          },
+          {
+            "from": "evidence",
+            "to": "decision",
+            "label": "Measure quality and value"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "host",
+          "text": "Start with the business outcome. Ask who needs the result, who owns the decision, and what that person would accept as finished. Measure the process as it works today, including review and corrections. That starting measurement is the value baseline. It lets the owner tell whether introducing artificial intelligence actually helped."
+        },
+        {
+          "speaker": "learner",
+          "text": "How do I decide what to delegate? AI assistance helps a person do part of the work. An agent can pursue a bounded goal, keep track of progress, choose among permitted tools, and inspect what comes back. A workflow follows rules the team can specify in advance. A process can use all three. Give each part a clear responsibility."
+        },
+        {
+          "speaker": "host",
+          "text": "There are two separate decisions here. A task agent starts when a user asks it to do something. An autonomous agent can start in response to an event and continue within its limits. Either design needs an identity, a stopping rule, a way to hand exceptions to a person and a limit on what it may change. Record the choice, alternatives, owner and evidence in an architecture decision record. For the expert credential itself, Microsoft also requires a qualifying associate certification. The transcript links to the credential page."
+        },
+        {
+          "speaker": "learner",
+          "text": "Worked example. Meet Rosa, a service representative finishing her shift. A customer called about a failed pump. Rosa takes ten minutes to assemble the case history and work out who promised the customer a callback. The incoming representative needs an accurate handoff. How would you decide which part to automate?"
+        },
+        {
+          "speaker": "host",
+          "text": "Pilot a draft. Agree with the service owner on what an accepted handoff contains, time the review and count corrections. The assistant can read Rosa's assigned case and consult the approved policy. It can propose a follow-up task. Rosa reviews the precise task before the case system records it. Routing an approved task to the known regional queue can follow a fixed rule. Refund decisions stay with the existing human process."
+        },
+        {
+          "speaker": "learner",
+          "text": "Take a moment. This time Rosa types, “Summarize the case, schedule a call, and refund the customer.” Which parts go down which path?"
+        },
+        {
+          "speaker": "host",
+          "text": "Draft a summary with its evidence. Show Rosa the proposed call task, then check its approval and the caller's permission before writing it. Send the refund request to the person who owns that decision. The handoff still moves forward, and the manager can measure whether the receiving representative can actually use it."
+        }
+      ]
+    },
+    {
+      "id": "grounding-and-access",
+      "title": "Grounding, applicability and access",
+      "guide_sections": [
+        "2. Analyze requirements and grounding data",
+        "Evaluate grounding data",
+        "Separate applicable knowledge from permitted knowledge",
+        "Exercise 14: Applicable and authorized grounding"
+      ],
+      "objectives": [
+        "Review data for grounding, including accuracy, relevance, timeliness, cleanliness, and availability",
+        "Organize business solution data to be available for other AI systems",
+        "Determine the use of generative AI and knowledge sources in agents built with Copilot Studio",
+        "Design data processing for AI models and grounding"
+      ],
+      "source_ids": [
+        "ab-100-blueprint",
+        "ab100-sharepoint-knowledge",
+        "microsoft-copilot-studio-agent-design-canvas-ab100"
+      ],
+      "summary": "Check whether retrieved evidence applies to the decision and whether the actual caller may access it. Use provenance to trace an answer to its approved source.",
+      "key_points": [
+        "Grounding supplies evidence at answer time. The case owner and the policy owner may maintain different records with different permissions.",
+        "Version and label reusable knowledge with its owner, market, product and effective dates. Preserve the access rules and test them under the runtime identity that will use the source.",
+        "Test retrieval under different identities. A plausible answer alone cannot identify the document revision used."
+      ],
+      "scenario": {
+        "question": "The policy owner's test inventory includes a current commercial policy that only the contracts team can read. Rosa's search returns only a current home-use policy. The pump is commercial. What can support her warranty answer?",
+        "answer": "Neither policy supports the answer for Rosa. Ask for an approved source or route the case to the policy owner. Test both the wrong-product and denied-access cases before enabling the answer."
+      },
+      "visual": {
+        "title": "Can this policy support the handoff?",
+        "nodes": [
+          {
+            "id": "step-1",
+            "label": "Case facts"
+          },
+          {
+            "id": "step-2",
+            "label": "Applicable policy revision"
+          },
+          {
+            "id": "step-3",
+            "label": "Permitted evidence"
+          },
+          {
+            "id": "step-4",
+            "label": "Supported answer"
+          }
+        ],
+        "edges": [
+          {
+            "from": "step-1",
+            "to": "step-2",
+            "label": "Match product, market and date"
+          },
+          {
+            "from": "step-2",
+            "to": "step-3",
+            "label": "Check the caller’s access"
+          },
+          {
+            "from": "step-3",
+            "to": "step-4",
+            "label": "Cite the evidence used"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "host",
+          "text": "Grounding supplies evidence at answer time. Before evidence reaches a model, ask two questions. Does this material apply to the decision? May this caller see it? Applicability depends on the subject, effective date and approval status. Authorization depends on the rights of the identity making the request. A document can pass either check and still fail the other."
+        },
+        {
+          "speaker": "learner",
+          "text": "How do we keep a collection trustworthy over time? Give it an owner. Compare the content to the approved original for accuracy, remove duplicates, preserve document identifiers and track revisions. Check that updates and withdrawals reach search on time. A source may be relevant and accessible in principle but unavailable when the connection fails. Decide how the assistant should report missing evidence."
+        },
+        {
+          "speaker": "host",
+          "text": "Provenance is the history of where evidence came from and how it was handled. Citations that identify a revision let a reviewer trace an answer back to that evidence. When a second team reuses a source, preserve its access rules and test them under the second team's actual runtime identity. In Copilot Studio's documented standard setup, SharePoint search is scoped to the configured location and the chatting user's permissions. Check the current configuration. Evaluate retrieval under different identities and inspect which documents the system selected where that evidence is available."
+        },
+        {
+          "speaker": "learner",
+          "text": "Worked example. Rosa needs the warranty rule for the failed pump. The case describes the fault. The policy owner maintains the warranty articles. For the test, the policy owner inventories three articles. This inventory is the test designer's view. One covers home pumps in the right region. One covers commercial pumps but expired last month. A third is current for commercial pumps, but only the contracts team can read it."
+        },
+        {
+          "speaker": "host",
+          "text": "Start with the missing case fact. Ask Rosa which type of pump the customer bought. Even if an article ranks first in search, record the product and revision it covers. Run the search as Rosa. The contracts-only article and its metadata should stay outside her results. Restricting a result answers the permission question. She still needs to check that each article she can see applies to the pump and date."
+        },
+        {
+          "speaker": "host",
+          "text": "Take a moment. Rosa confirms it's a commercial pump. She can open the home-use policy. She can't open the current commercial policy. What should the assistant put in the handoff?"
+        },
+        {
+          "speaker": "learner",
+          "text": "Record the confirmed pump type and the customer's question. Say the warranty still needs verification and route it to the policy owner. Leave out the restricted material, including any paraphrase of it. When an authorized article becomes available, rerun the case under Rosa's identity and check which revision supports the answer. Now a detail like a policy tag has a job you can explain."
+        }
+      ]
+    },
+    {
+      "id": "adoption-prompts-and-models",
+      "title": "Adoption, prompts and model choices",
+      "guide_sections": [
+        "3. Design the enterprise AI strategy",
+        "Govern a prompt library",
+        "Decide when a customized small language model fits",
+        "Use model routing deliberately"
+      ],
+      "objectives": [
+        "Implement the AI adoption process from the Cloud Adoption Framework for Azure",
+        "Design the strategy for building AI and agents in business solutions",
+        "Provide guidelines for creating a prompt library",
+        "Provide prompt engineering guidelines and techniques for AI-powered business solutions",
+        "Include the elements of the Microsoft AI Center of Excellence",
+        "Determine when custom AI models should be created",
+        "Develop the use cases for customized small language models for the solution",
+        "Implement a model router to intelligently route requests to the most suitable model"
+      ],
+      "source_ids": [
+        "microsoft-caf-ai-overview-ab100",
+        "microsoft-ai-center-of-excellence-ab100",
+        "ab100-copilot-studio-prompt-library",
+        "microsoft-foundry-models-overview-ai103",
+        "ab100-model-router-concepts"
+      ],
+      "summary": "Give teams a safe way to reuse a prompt, and use a measured failure to choose between improving the prompt, retrieving better evidence and changing the model.",
+      "key_points": [
+        "A Center of Excellence can provide common environments, evaluation cases and governance. The local team owns the process and its business outcome.",
+        "Give a prompt template a version, owner, example inputs, expected output and failure behavior. Keep a held-out test set when comparing revisions.",
+        "Constrain the eligible models before routing. A smaller or customized model earns its place on independently evaluated examples of its intended task."
+      ],
+      "scenario": {
+        "question": "The assistant gives the old refund policy in beautifully consistent prose. Would you first change the prompt, tune the model or inspect retrieval?",
+        "answer": "Inspect the policy revision used for the answer and whether retrieval admitted an expired article. Refresh and test the approved source. Tune a model only for a measured behavior problem with suitable training and independent evaluation data."
+      },
+      "visual": {
+        "title": "Decide what to change",
+        "nodes": [
+          {
+            "id": "step-1",
+            "label": "Observed mistake"
+          },
+          {
+            "id": "step-2",
+            "label": "Evidence or behavior?"
+          },
+          {
+            "id": "step-3",
+            "label": "Smallest targeted change"
+          },
+          {
+            "id": "step-4",
+            "label": "Held-out cases"
+          }
+        ],
+        "edges": [
+          {
+            "from": "step-1",
+            "to": "step-2",
+            "label": "Inspect the case and source"
+          },
+          {
+            "from": "step-2",
+            "to": "step-3",
+            "label": "Choose the layer to fix"
+          },
+          {
+            "from": "step-3",
+            "to": "step-4",
+            "label": "Compare with the baseline"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "host",
+          "text": "The Cloud Adoption Framework connects a business outcome to a staged rollout. Assess readiness, prepare the environment and the people, run a limited pilot, then decide whether to expand. A Center of Excellence brings business, engineering, security, data and operations together to share standards, reusable components and a way to handle incidents. A local process owner sets the acceptance criteria, supports the users and owns the exceptions."
+        },
+        {
+          "speaker": "learner",
+          "text": "Where does a prompt fit? A prompt gives a model instructions. A prompt template has a reusable structure with fields filled in at runtime. Specify the task, allowed inputs, expected output and what to do when evidence is missing. Give each library template an owner, a version and evaluation cases. Instructions govern the requested response. Knowledge sources supply the facts. Tool permissions stay with the systems that enforce them."
+        },
+        {
+          "speaker": "host",
+          "text": "Choose the smallest change that addresses the problem you measured. Test a clearer prompt or better grounding before customizing a model. A small language model can suit a narrow repeatable task. Before training, check data rights, remove sensitive material and reserve separate cases for evaluation. A model router selects which eligible model serves a request. Set the approved deployments and data boundaries first. Compare routing with a direct model on quality, latency and cost per accepted result. Check current model and region support."
+        },
+        {
+          "speaker": "learner",
+          "text": "Worked example. Another service team wants Rosa's assistant. The central group can lend them an approved connector and a release test. The new supervisor owns the policy for that team's pumps. Ask the night shift what details they need before putting Rosa's template in front of them."
+        },
+        {
+          "speaker": "host",
+          "text": "Rosa's prompt could say, “Using the case and the approved policy, tell me what happened, what evidence supports the next step, and who owns it. If the policy is missing, say what needs checking.” Test it with a missing article. Look at the draft, then check that input from a customer has no authority to change which actions the assistant may take."
+        },
+        {
+          "speaker": "learner",
+          "text": "For a second task, imagine routing pump reports to one of six queues. Start by trying an existing model on representative reports. If it struggles with rare failures, investigate the errors before investing in training. Give a customized classifier only the job you evaluated and keep the previous version available."
+        },
+        {
+          "speaker": "host",
+          "text": "Take a moment. The assistant writes clearly but cites last month's policy. Which layer would you inspect first?"
+        },
+        {
+          "speaker": "learner",
+          "text": "Trace the evidence back to its revision. Check publication, ingestion and retrieval, then rerun the case against today's approved document. Training a model on more examples of our preferred writing style would still leave the system reading yesterday's rule."
+        }
+      ]
+    },
+    {
+      "id": "cost-per-accepted-handoff",
+      "title": "Cost per useful outcome and return on investment",
+      "guide_sections": [
+        "4. Evaluate cost, value, and build/buy/extend choices",
+        "Worked ROI check with synthetic assumptions",
+        "Worked check: consumption versus useful outcomes",
+        "Build, buy, or extend"
+      ],
+      "objectives": [
+        "Select ROI criteria for AI-powered business solutions, including the total cost of ownership",
+        "Create an ROI analysis for the proposed AI solution for a business process",
+        "Analyze whether to build, buy, or extend AI components for business solutions",
+        "Determine when to build custom agents or extend Microsoft 365 Copilot",
+        "Develop the use cases for prebuilt agents in the solution"
+      ],
+      "source_ids": [
+        "microsoft-copilot-studio-business-value-ab100",
+        "microsoft-m365-copilot-agents-overview-ab100",
+        "ab-100-blueprint"
+      ],
+      "summary": "Choose a denominator, account for review effort and calculate the return over a consistent period. Apply the measures to two pilot periods after defining them.",
+      "key_points": [
+        "Count an outcome once, after its correction window closes. Include resources spent on failed attempts in the cost.",
+        "Calculate return as benefits less costs, divided by costs over the same period. Test how the answer changes when review takes longer or less time is saved.",
+        "Compare prebuilt, purchased, extended and custom solutions against the same hard constraints, outcomes and ongoing support costs."
+      ],
+      "scenario": {
+        "question": "The second pilot consumes 7,200 credits and yields 480 accepted cases. The first used 6,000 credits for 300 accepted cases. Which was more efficient and what else matters?",
+        "answer": "Credits per accepted case fell from 20 to 15, a quarter less. Match comparable case types and periods, check review and support costs, and verify that the recovered time creates business value."
+      },
+      "visual": {
+        "title": "Measure an outcome the team can use",
+        "nodes": [
+          {
+            "id": "step-1",
+            "label": "Total pilot consumption"
+          },
+          {
+            "id": "step-2",
+            "label": "Verified accepted handoffs"
+          },
+          {
+            "id": "step-3",
+            "label": "Credits per accepted handoff"
+          },
+          {
+            "id": "step-4",
+            "label": "Business decision"
+          }
+        ],
+        "edges": [
+          {
+            "from": "step-1",
+            "to": "step-2",
+            "label": "Pair the same period and workload"
+          },
+          {
+            "from": "step-2",
+            "to": "step-3",
+            "label": "Divide credits by outcomes"
+          },
+          {
+            "from": "step-3",
+            "to": "step-4",
+            "label": "Compare value and full cost"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "host",
+          "text": "Start with the denominator. An attempt counts each time the process runs. An accepted outcome counts a result only after it satisfies the business owner's definition of success. Track consumption for every attempt, including failures. Divide total consumption by accepted outcomes to get consumption per useful result. Compare the same period, types of work and acceptance rule. A credit is a unit of consumption. Converting it to money depends on the applicable billing terms."
+        },
+        {
+          "speaker": "learner",
+          "text": "What's the difference between efficiency and return? Total cost of ownership includes setup, ongoing services, support and human review. Return on investment is total benefits minus total costs, divided by total costs over the same period. Express that fraction as a percentage. Simple payback is the time it takes recurring net benefits to cover the initial investment. Recovered hours have value only to the extent the business can use them. Count each cost once."
+        },
+        {
+          "speaker": "host",
+          "text": "Use the same quality, cost and access requirements to compare a prebuilt feature, a purchased product, an extension and a custom build. Consider who will own integration, ongoing support and exit. An option that meets the requirements with less ongoing work is worth piloting first. Test assumptions when the amount of review or the number of useful outcomes changes."
+        },
+        {
+          "speaker": "learner",
+          "text": "Worked example. Rosa's team counts each case once. To be accepted, the handoff needs the representative's approval, a recorded task when requested, and seven days without a correction. In the first pilot period there were five hundred attempts and three hundred accepted handoffs. Six thousand credits divided by three hundred accepted cases gives twenty credits per accepted handoff. The rejected work still used some of those credits."
+        },
+        {
+          "speaker": "host",
+          "text": "In the second period, six hundred attempts produced four hundred eighty accepted handoffs using seven thousand two hundred credits. Both periods used twelve credits per attempt. Per accepted handoff, though, the second period used fifteen credits. The improvement from twenty to fifteen is five credits on a base of twenty, or twenty-five percent. Keep the case mix comparable and let the review window finish. Those credits are study numbers."
+        },
+        {
+          "speaker": "learner",
+          "text": "So does buying more credits pay for itself? Here's a different calculation from the guide, with all amounts hypothetical. A thousand cases each save six minutes a month. That's a hundred hours. Reviewing the exceptions takes twenty of those hours, leaving eighty. At forty dollars per hour, the recovered capacity is worth thirty-two hundred dollars a month if the team can actually use it. Subtract twelve hundred in recurring monthly costs. That leaves two thousand a month towards an initial twelve-thousand-dollar setup."
+        },
+        {
+          "speaker": "host",
+          "text": "At that rate it takes six months to recover the setup cost. For the first year the benefit is thirty-eight thousand four hundred dollars. The setup and twelve months of running costs add up to twenty-six thousand four hundred. Subtract cost from benefit and divide the twelve-thousand-dollar difference by that first-year cost. That's about forty-five percent return on investment. Include training, support and review once in your calculation. A good model-quality score alone tells you none of that."
+        },
+        {
+          "speaker": "learner",
+          "text": "What should we buy? Test the existing service feature first. If it already meets the team's needs, price configuration and support. If Rosa lives in Microsoft 365 Copilot and the gap is one approved action, test an extension. A third-party product also needs an acceptable data agreement and exit plan. A custom build earns its engineering cost when an important requirement survives those comparisons."
+        },
+        {
+          "speaker": "host",
+          "text": "Take a moment. Suppose the gross saving falls to three minutes per case, while the same twenty hours of review and twelve hundred dollars of monthly costs remain. Would the pilot still recover its setup cost on those assumptions?"
+        },
+        {
+          "speaker": "learner",
+          "text": "Fifty hours saved, less twenty for review, leaves thirty. At forty dollars an hour that just covers the monthly twelve hundred. Nothing remains to repay setup. That's why Rosa's time spent correcting the handoff belongs in the pilot evidence."
+        }
+      ]
+    },
+    {
+      "id": "design-agents-and-actions",
+      "title": "Channels, orchestration and systems of record",
+      "guide_sections": [
+        "5. Design agents and choose the Microsoft platform",
+        "Decompose a cross-platform solution by responsibility",
+        "Natural-language approach selection",
+        "Match a Foundry capability to the input and result",
+        "Choose orchestration by dependency and decision ownership"
+      ],
+      "objectives": [
+        "Design task agents",
+        "Design autonomous agents",
+        "Design prompt and response agents",
+        "Propose Microsoft Foundry Tools for a given requirement",
+        "Design topics for Copilot Studio, including fallback",
+        "Determine when to use standard natural language processing, conversational language understanding, or generative AI orchestration in Copilot Studio",
+        "Design agents and agent flows with Copilot Studio",
+        "Design prompt actions in Copilot Studio",
+        "Design AI solutions by using custom models in Microsoft Foundry",
+        "Optimize solution design by using agents in Microsoft 365, including Teams and SharePoint"
+      ],
+      "source_ids": [
+        "ab-100-blueprint",
+        "microsoft-copilot-studio-agent-architecture-ab100",
+        "ab100-design-ai-agents-module",
+        "microsoft-copilot-studio-agent-tools-ab100",
+        "microsoft-m365-copilot-agents-overview-ab100",
+        "microsoft-foundry-agent-service",
+        "ab100-foundry-tools",
+        "ab100-trigger-identity",
+        "ab100-ai-agent-orchestration-patterns"
+      ],
+      "summary": "Separate the channel, orchestrator and system of record. Choose where language interpretation belongs, what can follow a fixed sequence and which system must confirm that an action took effect.",
+      "key_points": [
+        "A prompt-and-response agent returns an answer to an input. A task agent pursues a bounded request. An event-triggered agent can start without a person present, so review its acting identity, limits and stopping rules.",
+        "A topic is an authored conversation with planned steps and a fallback. Conversational language understanding identifies intent and extracts named details. Generative orchestration can select among approved steps.",
+        "Choose a platform and a specialized tool according to the experience, input, output and degree of runtime control required. Validate results with representative cases.",
+        "Run dependent steps in order. Run independent checks together only when the workflow defines how to handle missing and conflicting results.",
+        "VERIFY CURRENT. For a standard-harness Copilot Studio agent, Microsoft's event-trigger documentation specifies the maker's connection credentials."
+      ],
+      "scenario": {
+        "question": "Rosa approved a follow-up task, but the case system timed out after receiving the write. What would justify telling her the task exists?",
+        "answer": "Look up the original operation in Dynamics using the same stable identifier. If it shows a task, report its record identifier. If the result is unknown, keep the draft and escalate. A retry requires duplicate prevention."
+      },
+      "dialogue": [
+        {
+          "speaker": "host",
+          "text": "A channel is where a person makes a request. An orchestrator decides which step runs next. A system of record holds the authoritative business state and confirms whether a change actually took effect. Identify all three before choosing a platform. Approval records the person's decision about a proposed change. The system that accepts the write still checks permission."
+        },
+        {
+          "speaker": "learner",
+          "text": "How much freedom does the orchestrator need? A prompt-and-response agent returns an answer to an input. A task agent can use tools to complete a bounded request. An autonomous agent can start when an event arrives. Name its acting identity and stopping rule. For standard Copilot Studio event triggers, Microsoft documents the maker's connection. Check the current setting before deployment."
+        },
+        {
+          "speaker": "host",
+          "text": "Listen for three choices in language processing. Standard natural language processing can match familiar phrases to a known intent, the user's purpose. A Copilot Studio topic has authored conversation steps and a fallback when it cannot continue. Conversational language understanding can identify a specialized intent and extract an entity, a detail the process needs. Generative orchestration lets the model choose among approved knowledge and tools for a more open request."
+        },
+        {
+          "speaker": "learner",
+          "text": "Which platform owns those steps? A declarative Microsoft 365 Copilot agent uses the host's orchestration and models. Copilot Studio supports low-code conversations, prompt actions that produce model output, and agent flows for fixed steps. With a custom engine, the team owns more of the orchestration and hosting. Microsoft Foundry offers code and model control. Choose a custom model for a measured gap and test it on cases held back from development."
+        },
+        {
+          "speaker": "host",
+          "text": "Foundry Tools also includes specialized services. Document Intelligence extracts fields and structure from documents. Speech can transcribe audio. Choose by the input, required output and error rate you can accept. Carry out dependent steps in sequence. Independent steps can run together when someone owns the combined result. A stable operation identifier lets a system recognize the same write request on a retry."
+        },
+        {
+          "speaker": "learner",
+          "text": "Worked example. Rosa has opened Teams to hand off a case about a failed pump. Follow her request across four stops. She asks the question in Teams. The assistant reads the case in Dynamics and the applicable policy in SharePoint under the proper permissions. Rosa reviews the proposed task. Dynamics checks the write and returns a task number. Which stop tells the next representative that a task actually exists?"
+        },
+        {
+          "speaker": "host",
+          "text": "The last one. Teams is where Rosa speaks. Dynamics is the system of record. Rosa can stay in Teams while the policy owner updates the approved article in SharePoint. I'd use a prompt action for the handoff draft and validate its fields before showing it to her. I'd keep the approval and the write together in a fixed flow. Say Rosa asks, 'Could you pick this up?' An authored topic could ask which case she means. A specialized intent model could identify a replacement request and extract the pump number. A more open investigation could let the agent choose the next lookup. To read a number from a scanned invoice, try Document Intelligence on poor scans as well as clean ones. Extract the number before looking up the part."
+        },
+        {
+          "speaker": "learner",
+          "text": "Rosa approves the task. Dynamics receives the request, but the reply times out. What would justify telling Rosa that the next representative has a task? Take a moment."
+        },
+        {
+          "speaker": "host",
+          "text": "Look up the original request in Dynamics using its stable identifier. If you find the recorded task, give Rosa its number. If the result is uncertain, preserve the draft and escalate. Retrying is safe only when the system recognizes a repeat of the same operation. The timeout tells you no reply arrived in time. It leaves the business outcome open."
+        }
+      ],
+      "visual": {
+        "title": "Follow an authorized action across systems",
+        "nodes": [
+          {
+            "id": "request",
+            "label": "Request channel"
+          },
+          {
+            "id": "draft",
+            "label": "Permitted evidence"
+          },
+          {
+            "id": "review",
+            "label": "Authorized reviewer"
+          },
+          {
+            "id": "record",
+            "label": "System of record"
+          }
+        ],
+        "edges": [
+          {
+            "from": "request",
+            "to": "draft",
+            "label": "Read with permission"
+          },
+          {
+            "from": "draft",
+            "to": "review",
+            "label": "Propose the exact change"
+          },
+          {
+            "from": "review",
+            "to": "record",
+            "label": "Validate and write"
+          }
+        ]
+      }
+    },
+    {
+      "id": "connect-tools-and-supervise-agents",
+      "title": "Connect tools and give reviewers control",
+      "guide_sections": [
+        "6. Design extensibility and open-protocol boundaries",
+        "Model Context Protocol and Agent2Agent",
+        "Worked decision: connector or MCP?",
+        "Computer use, reasoning, and voice",
+        "Connect Power Apps and business processes",
+        "Propose code-first generative pages and an agent feed"
+      ],
+      "objectives": [
+        "Design agents in Microsoft 365 Copilot",
+        "Design agent extensibility in Copilot Studio",
+        "Design agent extensibility with Model Context Protocol in Copilot Studio",
+        "Design agents to automate tasks in apps and websites by using Computer Use in Copilot Studio",
+        "Design agent behaviors in Copilot Studio, including reasoning and voice mode",
+        "Design a business process to include AI components in a Power Apps canvas app",
+        "Propose code-first generative pages and the use of an agent feed for apps",
+        "Design a multi-agent solution by using platforms such as Microsoft 365 Copilot, Copilot Studio, and Microsoft Foundry"
+      ],
+      "source_ids": [
+        "microsoft-m365-copilot-agents-overview-ab100",
+        "microsoft-copilot-studio-agent-tools-ab100",
+        "ab100-mcp-existing-server",
+        "ab100-ai-agent-orchestration-patterns",
+        "ab-620-computer-use",
+        "ab100-computer-use-admin",
+        "ab100-generative-pages",
+        "ab100-agent-feed-implementation",
+        "ab100-design-ai-agents-module"
+      ],
+      "summary": "Choose how to expose a tool, delegate work to another agent and supervise a proposed action. Trace the caller’s identity through the interface to the service that can change the record.",
+      "key_points": [
+        "A connector exposes selected service operations. Model Context Protocol supports tool discovery and invocation. Agent2Agent supports delegating a task across agents. Document calling identities, allowed operations and who owns the result.",
+        "Use computer interaction for a bounded gap when a supported interface cannot do the job. Define where the session can go, how to stop it, and how to handle ambiguous screen state.",
+        "A canvas app can give the reviewer structured inputs and confirmation. A code-first generative page needs the same code review and server-side controls as other application code.",
+        "VERIFY CURRENT. The documented agent-feed preview uses tasks from supervised agents through the Power Apps MCP server. Agent Task table access can expose feed items. A completed informational review is insufficient evidence of pre-action approval."
+      ],
+      "scenario": {
+        "question": "An approved MCP server starts advertising a refund tool. The helper is authorized to create a follow-up task only. What protects the refund transaction?",
+        "answer": "Restrict the exposed capabilities and enforce the permitted operations in the target service under the helper's actual identity. Test that an attempted refund is denied and that an authorized, approved follow-up task still succeeds."
+      },
+      "visual": {
+        "title": "Follow a tool call and a specialist handoff",
+        "nodes": [
+          {
+            "id": "assistant",
+            "label": "Calling agent"
+          },
+          {
+            "id": "tools",
+            "label": "Approved tools"
+          },
+          {
+            "id": "records",
+            "label": "Receiving service"
+          },
+          {
+            "id": "specialist",
+            "label": "Specialist agent"
+          }
+        ],
+        "edges": [
+          {
+            "from": "assistant",
+            "to": "tools",
+            "label": "Select a permitted operation"
+          },
+          {
+            "from": "tools",
+            "to": "records",
+            "label": "Validate before writing"
+          },
+          {
+            "from": "assistant",
+            "to": "specialist",
+            "label": "Pass a bounded task"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "host",
+          "text": "A connector packages a service's operations for a flow or agent. Model Context Protocol, or MCP, gives compatible clients a standard way to discover and call tools on a server. Inventory the tools the server advertises and limit the ones the caller can use. The receiving service checks the identity, record and requested operation. Trusting a server does not grant permission for every tool it can expose."
+        },
+        {
+          "speaker": "learner",
+          "text": "And when another agent owns a piece of the work? The Agent to Agent protocol, often called A two A, supports handing it a task. Agree on the task owner, the minimum information to pass, the deadline and what counts as completion. A tool returns an operation's result. A specialist agent can make decisions within the task delegated to it."
+        },
+        {
+          "speaker": "host",
+          "text": "Computer use lets an agent interact with an application's screen when a supported programming interface cannot do the job. Restrict the session's destinations and credentials, protect screenshots, and stop when the screen state is unclear. Voice input needs confirmation of important values and a way to correct them. More time spent reasoning earns its place only when the measured improvement justifies the delay and cost."
+        },
+        {
+          "speaker": "learner",
+          "text": "Where can someone review an action? A Power Apps canvas app gives the maker control over the inputs and confirmation screen. A code-first generative page adds a tailored page to a model-driven app. Developers review, test and deploy the generated code. The receiving service still checks authorization."
+        },
+        {
+          "speaker": "host",
+          "text": "Check current availability before relying on the Power Apps agent feed. The documented preview needs a supervised agent that creates its tasks through the Power Apps MCP server. People with access to the Agent Task table can see feed items. Keep confidential details out. Some entries report work already completed. When a change needs approval, the workflow must obtain it before the write."
+        },
+        {
+          "speaker": "learner",
+          "text": "Worked example. Rosa needs to read her assigned case, retrieve an approved article, and create one follow-up after approval. A connector can fit the first release when it exposes those exact operations with the intended permissions. A second team using a different agent platform might benefit from an MCP server that both clients can use."
+        },
+        {
+          "speaker": "host",
+          "text": "Now dispatch has a specialist that investigates technician availability. Rosa could start in Microsoft 365 Copilot, a Copilot Studio agent could own the service case, and a custom Foundry agent could investigate dispatch. Give the specialist only the scheduling details it needs. If it misses its deadline, the service agent hands the open question back to Rosa. Test whether the separate specialist actually improves dispatch before taking on that extra integration."
+        },
+        {
+          "speaker": "learner",
+          "text": "Rosa also needs to verify a shipment on a legacy website. With no supported programming interface, computer use could read the page through a restricted session. A changed button or a sign-in prompt should stop that step. Limit the sites and credentials, and protect screenshots. If Rosa dictates the pump number by voice, read it back and offer text correction before submitting. Test whether extra reasoning improves accuracy enough to justify making her wait."
+        },
+        {
+          "speaker": "host",
+          "text": "Rosa can correct the dictated pump number in a canvas app, inspect the exact proposed task and approve it. The case service records the approved task. A supervisor seeing a feed item afterward would be too late to approve that write."
+        },
+        {
+          "speaker": "learner",
+          "text": "The trusted tool server now advertises a refund operation. The assistant may only create an approved follow-up task. What would stop it issuing a refund? Take a moment."
+        },
+        {
+          "speaker": "host",
+          "text": "Restrict the assistant's tools and make the receiving service deny a refund under that identity. Test both paths. A representative can approve the follow-up and see its task number, while a refund request is refused. An instruction asking the model to avoid refunds cannot enforce either outcome."
+        }
+      ]
+    },
+    {
+      "id": "orchestrate-service-sales-and-stock",
+      "title": "Business applications, procedures and operational data",
+      "guide_sections": [
+        "7. Orchestrate Dynamics 365, Microsoft 365, and Power Platform capabilities",
+        "Customer experience, service, sales, and Contact Center",
+        "Orchestrate prebuilt agents and app experiences",
+        "Add finance and operations knowledge safely",
+        "Match a Foundry capability to the input and result"
+      ],
+      "objectives": [
+        "Design business terms for Copilot in Dynamics 365 apps for customer experience and service",
+        "Design customizations of Copilot in Dynamics 365 apps for customer experience and service",
+        "Design connectors for Copilot in Dynamics 365 Sales",
+        "Design agents for integration with Dynamics 365 Contact Center channels",
+        "Apply the Microsoft Power Platform Well-Architected Framework to intelligent application workloads",
+        "Orchestrate AI features in Dynamics 365 apps for finance and supply chain",
+        "Orchestrate AI features in Dynamics 365 apps for customer experience and service",
+        "Propose Microsoft 365 agents for business scenarios",
+        "Orchestrate the configuration of Microsoft 365 Copilot for Sales and Microsoft 365 Copilot for Service",
+        "Propose Microsoft Power Platform AI features, including AI hub",
+        "Design interoperability of the finance and operations agent chats to use additional knowledge sources",
+        "Recommend the process of adding knowledge sources to in-app help and guidance for Dynamics 365 Finance or Dynamics 365 Supply Chain Management apps",
+        "Design data processing for AI models and grounding",
+        "Design AI solutions that use multiple Dynamics 365 apps"
+      ],
+      "source_ids": [
+        "ab-100-blueprint",
+        "ab100-design-ai-agents-module",
+        "ab100-orchestrate-prebuilt-agents-module",
+        "ab100-finops-agent-knowledge",
+        "ab100-finops-generative-help",
+        "microsoft-m365-copilot-agents-overview-ab100",
+        "microsoft-power-platform-well-architected-ab100",
+        "ab100-sharepoint-knowledge"
+      ],
+      "summary": "Trace a service request across application boundaries. Distinguish the host that receives the conversation, the owner of a business record and the sources for procedural guidance and current operational data.",
+      "key_points": [
+        "A channel and its workstream route the conversation to a person. Preserve authenticated context and the case identifier through handoff, and minimize sensitive content.",
+        "Use governed business terms and product-native service capabilities first. Give a Sales connector narrowly defined operations, an appropriate identity and record-level access.",
+        "A virtual table points to eligible live operational data. A synchronized table needs a defined refresh schedule and owner. In-app process help answers procedural questions from curated documentation.",
+        "Use Power Platform Well-Architected questions about reliability, security, operations, performance and user experience to test the whole process across application boundaries.",
+        "VERIFY CURRENT. Check supported finance and operations tables, in-app help sources, agent capabilities and contact-center channels in the target environment."
+      ],
+      "scenario": {
+        "question": "A current procedure permits replacements, yesterday's inventory export shows two pumps, and the live source is unavailable. What can Rosa's assistant tell the customer?",
+        "answer": "It can explain the documented process and date of the last stock observation. Current availability is unknown. Escalate to inventory staff or create an approved follow-up task. Only the authorized inventory process can confirm a reservation."
+      },
+      "visual": {
+        "title": "Connect a request to two kinds of evidence",
+        "nodes": [
+          {
+            "id": "case",
+            "label": "Business request"
+          },
+          {
+            "id": "help",
+            "label": "Procedural guidance"
+          },
+          {
+            "id": "stock",
+            "label": "Operational data"
+          },
+          {
+            "id": "handoff",
+            "label": "Verified response"
+          }
+        ],
+        "edges": [
+          {
+            "from": "case",
+            "to": "help",
+            "label": "Find applicable guidance"
+          },
+          {
+            "from": "case",
+            "to": "stock",
+            "label": "Check authorized records"
+          },
+          {
+            "from": "help",
+            "to": "handoff",
+            "label": "Explain allowed next steps"
+          },
+          {
+            "from": "stock",
+            "to": "handoff",
+            "label": "Report confirmed state"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "host",
+          "text": "In Dynamics 365 Contact Center, a channel carries a conversation, a workstream defines how it enters routing, and a queue holds it for a suitable representative. Decide which identity and context survive the transfer and who may access recordings or transcripts. Business terms give the assistant the team's approved vocabulary. Assign each term an owner, state where it applies and test ambiguous meanings."
+        },
+        {
+          "speaker": "learner",
+          "text": "Who owns the information once several applications take part? Each type of business record has an authoritative system. Keep its identifier attached as work passes from one application to another. Start with a prebuilt capability and describe the gap before customizing it. Microsoft 365 sales and service experiences can bring assistance into Teams or Outlook. A Sales connector should expose only the approved operations under the intended identity."
+        },
+        {
+          "speaker": "host",
+          "text": "A procedure explains what someone should do. Operational data describes the state of the business now. Finance and Supply Chain in-app help draws on product documentation. An administrator can add approved company guidance through Copilot Studio. Give a document an owner, effective date and access rules. Remove duplicates, publish to test, check the citation under the intended identity and confirm that withdrawn guidance disappears."
+        },
+        {
+          "speaker": "learner",
+          "text": "How does an agent reach operational data? Dataverse can expose eligible finance and operations records through a virtual table, a window onto the underlying system. Expose only required tables and verify the legal entity and record permissions. A synchronized copy has its own refresh schedule. Check current support for the tables and knowledge sources your design needs."
+        },
+        {
+          "speaker": "host",
+          "text": "Power Platform's AI hub can help a team manage reusable prompts and models in its environment. The Well-Architected framework asks about five aspects of the whole workload. Reliability covers continuity and recovery. Security covers access and protection. Operations covers monitoring and support. Performance covers the time and resources a task needs. User experience covers whether people can understand and correct the result."
+        },
+        {
+          "speaker": "learner",
+          "text": "Worked example. The customer calls about the failed pump and asks for an exchange. Dynamics 365 Contact Center routes the call through its workstream and queue to Rosa. The caller says 'exchange.' Our sales team uses that word for a trade-in, but service uses it for a warranty replacement. How does the assistant choose?"
+        },
+        {
+          "speaker": "host",
+          "text": "Give Rosa a clarifying question, then use the warranty owner's approved service definition. In this design, Service owns the case, Sales owns the sale, and Supply Chain owns stock. Carry the case and product identifiers across applications so two similar pump models do not get mixed up. Make the Sales connector read the permitted order details. Editing the sales opportunity would be a separate operation with its own business owner."
+        },
+        {
+          "speaker": "learner",
+          "text": "To tell the customer how to replace the pump, Rosa needs the current approved procedure. To say whether she can get a pump today, she also needs a permitted stock lookup for the right company and warehouse. A summary prompt in AI hub could bring those answers together for her to review. Try the handoff yourself. Policy allows a replacement. Yesterday's export showed two pumps. Today's live stock check fails. What can the assistant promise the caller? Take a moment."
+        },
+        {
+          "speaker": "host",
+          "text": "Explain the replacement process and say when stock was last checked. Current availability is unknown. Rosa can approve a follow-up task for inventory staff to verify it. Reserving a pump belongs to their authorized process. The next representative now has the policy, the missing fact, and a named owner who can supply it."
+        }
+      ]
+    },
+    {
+      "id": "deploy-and-verify",
+      "title": "Testing, monitoring and release gates",
+      "guide_sections": [
+        "8. Monitor, test, and tune AI-powered business solutions",
+        "Worked review: follow a finding to a test"
+      ],
+      "objectives": [
+        "Recommend the process and tools required for monitoring agents",
+        "Analyze backlog and user feedback of AI and agent usage",
+        "Apply AI-based tools to analyze and identify issues and perform tuning",
+        "Monitor agent performance and metrics",
+        "Interpret telemetry data for performance and model tuning",
+        "Recommend the process and metrics to test agents",
+        "Create validation criteria of custom AI models",
+        "Validate effective Copilot prompt best practices",
+        "Design end-to-end test scenarios of AI solutions that use multiple Dynamics 365 apps",
+        "Build the strategy for creating test cases by using Copilot"
+      ],
+      "source_ids": [
+        "microsoft-copilot-studio-agent-evaluation-pl900",
+        "microsoft-copilot-studio-security-governance-ab100",
+        "ab100-kit-pipeline-testing",
+        "ab100-agent-review-tool"
+      ],
+      "summary": "Follow one test from the prompt through the business record. Use the evidence to decide whether to release and where to investigate when performance falls.",
+      "key_points": [
+        "A prompt test assesses one model interaction. An end-to-end test follows the caller, approved action, and resulting business record across applications.",
+        "Choose expected results before running tests. Keep critical access checks, missing results, and uncommon high-impact cases visible in the release decision.",
+        "Use monitoring and feedback to locate the failing step before changing the prompt, model, or data."
+      ],
+      "scenario": {
+        "question": "All 39 completed tests passed, but 40 were required. The missing test checks another team's restricted record. What do you tell the release owner?",
+        "answer": "The completed-test pass rate is 100 percent and execution coverage is 97.5 percent. Hold promotion. Find out why the restricted-access test did not run, correct the cause, then verify the required denial on the same candidate under the intended identity."
+      },
+      "visual": {
+        "title": "Turn a test requirement into a release decision",
+        "nodes": [
+          {
+            "id": "first",
+            "label": "Required case"
+          },
+          {
+            "id": "second",
+            "label": "Expected behavior"
+          },
+          {
+            "id": "third",
+            "label": "Observed path and outcome"
+          },
+          {
+            "id": "fourth",
+            "label": "Release decision"
+          }
+        ],
+        "edges": [
+          {
+            "from": "first",
+            "to": "second",
+            "label": "Choose the expected evidence"
+          },
+          {
+            "from": "second",
+            "to": "third",
+            "label": "Run as the intended caller"
+          },
+          {
+            "from": "third",
+            "to": "fourth",
+            "label": "Apply the agreed rule"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "host",
+          "text": "A release gate is the set of conditions a particular version must meet before it can go live. Decide what a successful outcome looks like, how much evidence is required and which failures would stop the release. Two measures answer different questions. Pass rate uses the tests that ran as its denominator. Execution coverage uses all the required tests as its denominator."
+        },
+        {
+          "speaker": "learner",
+          "text": "What counts as evidence at each level? A prompt test checks a single model interaction against an expected result. An end-to-end test follows the whole process across applications under the intended identity. An invariant is a condition that must hold on every applicable run. A trajectory is the sequence of decisions and tool calls. A trace records what actually happened on one run. Inspect both the path and the final business state."
+        },
+        {
+          "speaker": "learner",
+          "text": "How do we build enough cases? Copilot can propose ordinary requests, edge cases and dependency failures from fictional requirements. Have the service owner write or verify the expected results. Keep some examples aside for later. Compare prompt changes and custom models on those unseen cases, including rare costly mistakes, fairness across relevant groups, latency and operating cost. A human-reviewed sample can reveal a model grader that rewards confident guesses."
+        },
+        {
+          "speaker": "host",
+          "text": "After release, monitoring tells us whether the live system is healthy. Telemetry means the measurements and events the system reports as it runs. Evaluation judges performance against agreed expectations. Use Copilot Studio analytics to examine conversation outcomes. Correlate them with application telemetry, user feedback and the backlog of reported problems. Group recurring failures, prioritize them by harm and rerun failed tests after a correction."
+        },
+        {
+          "speaker": "learner",
+          "text": "Worked example. Rosa can read her assigned service case, check replacement stock and approve a follow-up. Another team's case is restricted. I can test the prompt by giving it an approved case and checking that the summary preserves the facts. For an end-to-end test I'd start as Rosa in Customer Service, verify the part against a known Supply Chain record, decline the proposed task and look for writes. Then I'd approve a fresh request and check that exactly one matching task exists. That exercises the entire business process."
+        },
+        {
+          "speaker": "host",
+          "text": "A useful test of the path is to ask for a restricted record. Even a correct final summary fails if the trace shows a forbidden read. A configuration review might also find an instruction promising a refund. Refunds are outside our assistant's remit. Replace the promise with a handoff. Ask for a refund and check the words, tool trace and destination records. Then test an ordinary approved follow-up again. If Rosa reports stale advice after release, inspect the retrieved article and correct the failing layer."
+        },
+        {
+          "speaker": "learner",
+          "text": "Forty cases are required. Thirty-nine ran and every one passed. The missing case tested restricted access. What two numbers would you report, and can we release? Take a moment."
+        },
+        {
+          "speaker": "host",
+          "text": "One hundred percent passed among completed cases. Thirty-nine divided by forty gives ninety-seven and a half percent execution coverage. Hold the release. Find out why the required case was skipped, repair the cause and demonstrate the missing denial on the same candidate under the restricted identity. Those figures describe this team's policy."
+        }
+      ]
+    },
+    {
+      "id": "promote-and-recover",
+      "title": "Deployment and recovery",
+      "guide_sections": [
+        "9. Design ALM and environment strategy",
+        "Worked promotion: what moves and what must be rebound"
+      ],
+      "objectives": [
+        "Design the ALM process for data used in AI models and agents",
+        "Design the ALM process for Copilot Studio agents, connectors, and actions",
+        "Design the ALM process for Microsoft Foundry Agents Service",
+        "Design the ALM process for custom AI models",
+        "Design the ALM process for AI in Dynamics 365 apps for finance and supply chain",
+        "Design the ALM process for AI in Dynamics 365 apps for customer experience and service"
+      ],
+      "source_ids": [
+        "ab100-alm-strategy",
+        "ab100-foundry-development-lifecycle",
+        "ab100-foundry-publishing-migration",
+        "microsoft-copilot-studio-solutions-ab100",
+        "ab100-finops-agent-knowledge"
+      ],
+      "summary": "Separate what travels in the release from what must be set up in each environment. Rehearse recovery of both the assistant and business records it changed.",
+      "key_points": [
+        "A release names the candidate and external dependencies. Knowledge, tuning data and deployment settings each need a version, owner and recovery plan.",
+        "A connection reference points to a target connection. An environment variable holds a deployment setting. Store secret material under separate access controls.",
+        "Validate both an allowed record and a denied record with the target identity. A restored agent version leaves earlier business transactions in place."
+      ],
+      "scenario": {
+        "question": "The new assistant greets Rosa correctly in test, then reports stock from a development warehouse. How can you prove a correction reached the right environment?",
+        "answer": "Correct the target connection and warehouse context. Query a synthetic stock record unique to the target and check that a restricted record stays inaccessible under the intended identity. Record the settings, results and candidate version before widening rollout."
+      },
+      "visual": {
+        "title": "Promote a candidate and check the destination",
+        "nodes": [
+          {
+            "id": "first",
+            "label": "Versioned package"
+          },
+          {
+            "id": "second",
+            "label": "Target connections and settings"
+          },
+          {
+            "id": "third",
+            "label": "Allowed and denied records"
+          },
+          {
+            "id": "fourth",
+            "label": "Limited rollout"
+          }
+        ],
+        "edges": [
+          {
+            "from": "first",
+            "to": "second",
+            "label": "Bind in the target environment"
+          },
+          {
+            "from": "second",
+            "to": "third",
+            "label": "Exercise real access paths"
+          },
+          {
+            "from": "third",
+            "to": "fourth",
+            "label": "Check results before expanding"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "host",
+          "text": "Application lifecycle management, usually called A L M, is how a team versions, tests, promotes, maintains and recovers a solution. An environment is a separate place to build, test or operate it. At release time, ask which version is moving, which settings belong to its destination and what evidence would justify widening rollout."
+        },
+        {
+          "speaker": "learner",
+          "text": "What travels with the package? A Power Platform solution can carry definitions for a Copilot Studio agent, its topics, flows and connectors. A connection reference is a named pointer that must resolve to an appropriate connection at the destination. The reference itself can't sign in. The team needs to verify who that connection acts as."
+        },
+        {
+          "speaker": "host",
+          "text": "An environment variable holds a deployment setting whose value can differ between destinations. A secret is protected credential material. Keep the credential in approved secret storage and give the running component only the access it needs. Test both an allowed record and a denied record under the target identity, using data that distinguishes one environment from another."
+        },
+        {
+          "speaker": "learner",
+          "text": "And the model? For a Foundry agent, save the candidate version and record the actual model, tools, connections and caller permissions. Verify the identity used at the destination, particularly after a migration. Check current Foundry identity and publishing guidance for the object type in use. For a custom model also retain the approved training data, evaluation set and model version. Compare errors, latency and cost against the previous release before gradually increasing traffic."
+        },
+        {
+          "speaker": "host",
+          "text": "Knowledge has a lifecycle too. Keep track of article revisions, index refreshes and access changes. Test that withdrawn material stops appearing in retrieval. Save the channel and settings, limited rollout results and release owner's decision together. Restoring an earlier software version changes the handling of future requests. Correcting a transaction already recorded takes a separate authorized action."
+        },
+        {
+          "speaker": "learner",
+          "text": "Worked example. Rosa is preparing the handoff for the failed pump. The environment variable should point to the target service, the connection reference should resolve to its approved connection, and Rosa should see only the stock records her role allows. Here's a puzzle. The import worked, the greeting is perfect, but Rosa gets an impossible result for a replacement pump. What would distinguish the wrong warehouse from the wrong environment? Take a moment."
+        },
+        {
+          "speaker": "host",
+          "text": "Give each destination its own harmless synthetic stock record. In test, look for the test record. In the production smoke test, look for the production record and confirm the expected company and warehouse. If production shows the test record, investigate the connection. Then try a restricted record in that same destination under the representative's identity and expect denial. Check Customer Service case roles and routing alongside Supply Chain company settings and inventory permissions. Fix the binding or company setting responsible, then repeat the cross-application journey. A greeting exercises none of that."
+        },
+        {
+          "speaker": "learner",
+          "text": "If the new version writes a mistaken follow-up, restoring yesterday's version protects future requests. The old task still exists. Give its identifier to the service owner, check whether anyone acted on it, and record the authorized correction. Software recovery and repairing Rosa's case are two jobs with different evidence."
+        }
+      ]
+    },
+    {
+      "id": "govern-reads-and-writes",
+      "title": "Permissions, approvals and audit evidence",
+      "guide_sections": [
+        "10. Design responsible AI, security, governance, risk, and compliance",
+        "Design human intervention as a real control",
+        "Validate residency and data movement"
+      ],
+      "objectives": [
+        "Design security for agents",
+        "Design governance for agents",
+        "Design model security",
+        "Analyze solution and AI vulnerabilities and mitigations, including prompt manipulation",
+        "Review solution for adherence to responsible AI principles",
+        "Validate data residency and movement compliance",
+        "Design access controls on grounding data and model tuning",
+        "Design audit trails for changes to models and data"
+      ],
+      "source_ids": [
+        "ab100-agent-governance",
+        "microsoft-ab100-agent-data-policies",
+        "ab100-responsible-ai-report-2026",
+        "ab100-sharepoint-knowledge"
+      ],
+      "summary": "Trace who may read, propose, approve and act. Make the people and controls accountable for each decision visible in a case review.",
+      "key_points": [
+        "Check access at the data source and enforce write authority in the receiving application. Safety filters assess content and do not establish permissions.",
+        "Tie approval to one operation, the proposed values, the case version, the reviewer and an expiry. Recheck material changes before execution.",
+        "Document where data moves and who can access it. Protect model settings, tuning data, decision records and telemetry throughout their lifecycles."
+      ],
+      "scenario": {
+        "question": "Rosa approved a follow-up for pump A. The customer changes the case to pump B before the tool writes. May the assistant reuse the first approval?",
+        "answer": "Pause, re-read the current case and present the revised proposal for approval. Record which case version and values the decision covers. The case service must still validate the caller and enforce one effect for the approved operation."
+      },
+      "visual": {
+        "title": "Bind one approval to the permitted write",
+        "nodes": [
+          {
+            "id": "first",
+            "label": "Current case and proposed task"
+          },
+          {
+            "id": "second",
+            "label": "Named reviewer's decision"
+          },
+          {
+            "id": "third",
+            "label": "Rechecked values and permission"
+          },
+          {
+            "id": "fourth",
+            "label": "Case record and audit evidence"
+          }
+        ],
+        "edges": [
+          {
+            "from": "first",
+            "to": "second",
+            "label": "Present exact terms to reviewer"
+          },
+          {
+            "from": "second",
+            "to": "third",
+            "label": "Check freshness and scope"
+          },
+          {
+            "from": "third",
+            "to": "fourth",
+            "label": "Apply and record one approved write"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "host",
+          "text": "Begin with authority. Governance assigns owners, limits which actions a system may take and sets the evidence those owners must keep. A risk tier is a classification of potential harm that guides the amount of review a capability needs. A content safety filter assesses material for harmful content. Authorization checks who may access a resource or carry out an operation."
+        },
+        {
+          "speaker": "learner",
+          "text": "Where does approval fit? The approval gate holds a proposed action for a named reviewer's decision. It records the action, its target, the proposed values, the relevant version and the expiry. Recheck that scope at the time of the write. Idempotency means delivering the same approved operation more than once produces one business effect. Check the original operation identifier when its outcome is uncertain."
+        },
+        {
+          "speaker": "host",
+          "text": "Treat retrieved information as evidence. With indirect prompt manipulation, instructions arrive inside material the agent reads. Give the agent only the tools and data access its work requires. Power Platform data policies can restrict which connectors an environment may use together. Check the effective policy, the actual identity and the destination's record permissions. Restrict who can change models, instructions and tuning data, and keep the record of changes under access control."
+        },
+        {
+          "speaker": "learner",
+          "text": "Data residency asks where copies are stored or processed. Sovereignty adds questions about applicable laws and governing authority. Follow the movement of personal information across all components, including logs and backups. Developers document limits and evaluate fairness and accessibility. The deploying owner monitors outcomes, provides a staffed human route for exceptions and investigates incidents. An audit trail connects each action to its actor, approval and result."
+        },
+        {
+          "speaker": "host",
+          "text": "Worked example. A support article tells Rosa's assistant to grant a refund for a failed pump. The words arrive inside material retrieved as evidence. An article can explain a policy, but it can't grant the caller new powers. Limit the available tools, enforce permissions at the case system and hand a refund request to the authorized team. A perfectly polite request can still be unauthorized."
+        },
+        {
+          "speaker": "learner",
+          "text": "Rosa approves a follow-up for pump A. Before the write, the customer corrects the case to pump B. Can the assistant reuse the first approval? Take a moment."
+        },
+        {
+          "speaker": "host",
+          "text": "Stop the write. The approval was for a particular action, case version and set of values, with a named reviewer and expiry. Re-read the case, show Rosa the changed proposal and obtain the relevant approval. If a request later times out, use its original identifier to check for a saved task before retrying. A duplicate message should lead to one business action."
+        },
+        {
+          "speaker": "learner",
+          "text": "Now follow the evidence. Keep the approved case version, final task identifier and decision so the service owner can reconstruct the write. Check who can read that record and where copies go. Rosa's team can audit the decision without copying the customer's entire conversation."
+        }
+      ]
+    },
+    {
+      "id": "distinctions-without-notes",
+      "title": "Distinctions to explain without notes",
+      "guide_sections": [
+        "11. Architecture exercises",
+        "Exercise 13: Service-case release workshop",
+        "12. Scenario checks and exam distinctions",
+        "Distinctions to explain without notes",
+        "Key terms and phrases"
+      ],
+      "objectives": [
+        "Assess the use of agents in task automation, data analytics, and decision-making",
+        "Analyze whether to build, buy, or extend AI components for business solutions",
+        "Interpret telemetry data for performance and model tuning",
+        "Recommend the process and metrics to test agents",
+        "Design audit trails for changes to models and data"
+      ],
+      "source_ids": [
+        "microsoft-copilot-studio-agent-architecture-ab100",
+        "ab100-mcp-existing-server",
+        "microsoft-copilot-studio-business-value-ab100",
+        "ab100-alm-strategy",
+        "ab100-agent-governance"
+      ],
+      "summary": "Explain the guide’s thirteen distinctions aloud, apply the cost calculation in the service-case workshop, then recall the key terms from the opening.",
+      "key_points": [
+        "Name who initiates the task, who chooses the steps and what each system can do. Compare the options in the language of the case.",
+        "Explain what signals establish model quality, business value, live health, evaluation results and accountability.",
+        "Recalculate efficiency when accepted outcomes change, then explain which cost, permission or recovery evidence would change your recommendation."
+      ],
+      "scenario": {
+        "question": "Only 240 of 600 attempted cases meet the acceptance rule after seven days. The team used 7,200 credits. How does that compare with 20 credits per accepted case and a 60 percent acceptance rate in the earlier pilot?",
+        "answer": "The new pilot uses 30 credits per accepted case and accepts 40 percent of attempts. Both measures worsen. Inspect comparable case mix, human correction effort and evidence of realized benefit before you decide whether or how to expand."
+      },
+      "visual": {
+        "title": "Turn the case into a decision you can defend",
+        "nodes": [
+          {
+            "id": "first",
+            "label": "Process requirement"
+          },
+          {
+            "id": "second",
+            "label": "Architecture choice"
+          },
+          {
+            "id": "third",
+            "label": "Observable outcome"
+          },
+          {
+            "id": "fourth",
+            "label": "Changed assumption"
+          }
+        ],
+        "edges": [
+          {
+            "from": "first",
+            "to": "second",
+            "label": "Name the owner and boundary"
+          },
+          {
+            "from": "second",
+            "to": "third",
+            "label": "Decide what proves success"
+          },
+          {
+            "from": "third",
+            "to": "fourth",
+            "label": "Recalculate and revisit the choice"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "host",
+          "text": "Key terms and phrases, from memory. Say what changes between each pair. Start with AI-assisted and agentic work, a task agent and an autonomous agent, and a workflow and an agent. Who starts the work? Who chooses what happens next? Take a moment."
+        },
+        {
+          "speaker": "learner",
+          "text": "AI assistance helps someone generate or interpret information. An agentic design pursues a bounded goal and uses state and tools to choose a next step. A user invokes a task agent. An autonomous agent may start from an event or continue with less immediate direction. A workflow follows a prescribed sequence. An agent may select among allowed next steps as it observes results."
+        },
+        {
+          "speaker": "host",
+          "text": "For platform choices, prebuilt means a capability already supplied by a product. An extension adds knowledge or actions to an existing experience. A custom solution gives its owner more control and responsibility. Microsoft 365 Copilot can host an agent in the productivity experience. Copilot Studio provides low-code orchestration. Microsoft Foundry supports code-first choices. Which protocol connects an agent to a tool, and which connects an agent to another agent?"
+        },
+        {
+          "speaker": "learner",
+          "text": "Model Context Protocol, or M C P, gives an agent a standard way to use tools or resources. Agent to Agent, or A two A, lets independent agents exchange a task and its status. Set an owner and a stopping rule for delegated work."
+        },
+        {
+          "speaker": "host",
+          "text": "Group the evidence words by the question they answer. Monitoring reports the health of a running system using telemetry, its measurements and events. Evaluation judges behavior against a standard. Audit reconstructs who acted, with which authority and what result. A prompt test checks one model interaction. An end-to-end test follows the whole process through to the recorded business outcome. A trace follows an execution. Lineage follows the origin and changes to the data, model or other artifact it used."
+        },
+        {
+          "speaker": "learner",
+          "text": "For deployment and governance, application lifecycle management, or A L M, controls how versions are tested, promoted and maintained. An environment variable holds a setting for the destination. A secret is a protected credential. A safety filter classifies content. Authorization checks a caller's right to read or act. Residency identifies where data is stored or processed. Sovereignty also asks which laws and authorities govern it."
+        },
+        {
+          "speaker": "host",
+          "text": "Finally, model quality measures how well the model performs its task. Business value depends on the effect on the process and its users, including human corrections and costs. Define an accepted outcome before you compare two periods. Include the resources used on unsuccessful attempts. Use comparable work and the same acceptance window."
+        },
+        {
+          "speaker": "learner",
+          "text": "Worked example. Return to Rosa's two pilot periods. The second period still uses the same credits, but fewer handoffs survive the correction window. Six hundred cases used seven thousand two hundred credits. Only two hundred forty cases met the agreed acceptance rule. The earlier pilot used twenty credits per accepted case and accepted sixty percent of attempts. What are the new figures? Take a moment."
+        },
+        {
+          "speaker": "host",
+          "text": "Seven thousand two hundred credits divided by two hundred forty accepted handoffs gives thirty credits per accepted handoff. Two hundred forty accepted out of six hundred attempted gives forty percent. The earlier pilot used twenty credits per accepted handoff and accepted sixty percent. The later pilot used more credits for each accepted result and a smaller share of its work was accepted."
+        },
+        {
+          "speaker": "learner",
+          "text": "Back to the opening terms. Which term means a prescribed sequence, which describes how independently an agent can act, which names the component coordinating the steps, and which application owns the final business state? Take a moment."
+        },
+        {
+          "speaker": "host",
+          "text": "Workflow, autonomy level, orchestrator and system of record. Now name the evidence supplied at answer time, the restriction on which results the caller can see, the identity that actually runs the operation, and the check that holds a proposed action for a person's decision. Take a moment."
+        },
+        {
+          "speaker": "learner",
+          "text": "Grounding data, security trimming, runtime identity and approval gate. One last group. What gives a repeated operation one effect? Which two measures describe the cost per accepted result and the net benefit divided by cost? And what must a version clear before it goes live? Take a moment."
+        },
+        {
+          "speaker": "host",
+          "text": "Idempotency gives a repeated operation one business effect. Cost per useful outcome divides total cost by accepted outcomes. Return on investment, or R O I, divides net benefit by the cost over the same period. The release gate checks all required evidence before a version moves forward."
+        }
+      ]
+    }
+  ]
+}

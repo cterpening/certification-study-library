@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="434" viewBox="0 0 1000 434" role="img" aria-labelledby="title description">
+<title id="title">Promote a candidate and check the destination</title>
+<desc id="description">Versioned package — Bind in the target environment → Target connections and settings; Target connections and settings — Exercise real access paths → Allowed and denied records; Allowed and denied records — Check results before expanding → Limited rollout</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9" fill="#334155"/></marker></defs>
+<rect width="1000" height="434" rx="12" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#0f172a">
+<text x="28" y="36" font-size="23" font-weight="bold">Promote a candidate and check the destination</text>
+<rect x="28" y="86" width="320" height="98" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="116" font-size="17">Versioned package</text>
+<rect x="652" y="86" width="320" height="98" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="116" font-size="17">Target connections and</text>
+<text x="668" y="138" font-size="17">settings</text>
+<path d="M360,165 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="113" text-anchor="middle" font-size="16">Bind in the target</text>
+<text x="500" y="135" text-anchor="middle" font-size="16">environment</text>
+<rect x="28" y="202" width="320" height="98" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="232" font-size="17">Target connections and</text>
+<text x="44" y="254" font-size="17">settings</text>
+<rect x="652" y="202" width="320" height="98" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="232" font-size="17">Allowed and denied records</text>
+<path d="M360,281 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="229" text-anchor="middle" font-size="16">Exercise real</text>
+<text x="500" y="251" text-anchor="middle" font-size="16">access paths</text>
+<rect x="28" y="318" width="320" height="98" rx="10" fill="#dbeafe" stroke="#64748b"/>
+<text x="44" y="348" font-size="17">Allowed and denied records</text>
+<rect x="652" y="318" width="320" height="98" rx="10" fill="#dcfce7" stroke="#64748b"/>
+<text x="668" y="348" font-size="17">Limited rollout</text>
+<path d="M360,397 H637" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="500" y="345" text-anchor="middle" font-size="16">Check results</text>
+<text x="500" y="367" text-anchor="middle" font-size="16">before expanding</text>
+</g>
+</svg>

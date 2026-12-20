@@ -292,6 +292,10 @@ exam_code: GH-999
             with self.subTest(code=code):
                 podcast_guide = prepare_site.render_guide_start({**self.exams[0], "code": code}, guide)
                 self.assertIn(f'href="../../examples/podcasts/#{anchor}"', podcast_guide)
+        for code in ("AZ-900", "AB-900", "AB-100"):
+            with self.subTest(code=code):
+                audio_guide = prepare_site.render_guide_start({**self.exams[0], "code": code}, guide)
+                self.assertIn(f'href="../../examples/podcasts/#{code.lower()}-audio-study-guide"', audio_guide)
 
 
 if __name__ == "__main__":

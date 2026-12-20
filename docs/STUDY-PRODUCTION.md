@@ -7,10 +7,9 @@ authored content into a study companion, recall cards, and editable SVG diagrams
 Podcast production consumes a particular study package and creates a two-host
 script, transcript, and parts that can be rendered through a speech service.
 
-The [study podcast library](../examples/podcasts/README.md) includes recordings of
-the two original pilots and four follow-up conversations about cloud reliability,
-hosting responsibilities, delayed event counts and relational joins. The index
-provides audio, measured durations and transcripts.
+The [study podcast library](../examples/podcasts/README.md) includes chaptered
+audio guides for AZ-900, AB-900 and AB-100, plus practice episodes for AZ-900 and
+DP-900. The index provides audio, measured durations and transcripts.
 
 The first example teaches three AZ-900 governance distinctions: role-based access
 control versus Policy, resource locks versus data protection, and tags versus access
@@ -187,6 +186,10 @@ into coherent parts at unit boundaries. A single long topic can exceed the targe
 split its authoring units if it needs an editorial break. Estimated spoken duration
 is not a measured audio runtime.
 
+For a continuous audio study guide, prepare the authored package with
+`--audio-study-guide` and omit `--target-minutes`. The script introduces the
+exam and announces each chapter in the order of the source units.
+
 ```powershell
 python scripts/build_study_podcast.py prepare --package .learning-output/az900-study --output-dir .learning-output/az900-podcast --target-minutes 15
 ```
@@ -212,7 +215,7 @@ and can incur service charges. Repeat the plan/review/render steps for each part
 The initial speech adapter uses ElevenLabs Text to Dialogue. See the
 [service comparison and setup](../adapters/podcast-services.md) for account,
 voice, API, request-size, and cost considerations. The service renderer requires
-an account and two configured voices. The six MP3s in the podcast library were
+an account and two configured voices. The MP3s in the podcast library were
 produced separately using local Supertonic 3 inference and its stock voices. Each
 episode folder includes a recording record that binds the MP3 to its script and
 transcript. [Narration provenance](../THIRD-PARTY-NOTICES.md#synthetic-narration-for-the-study-podcasts)
