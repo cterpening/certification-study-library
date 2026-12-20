@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "episode.mp3",
   "mp3_sha256": "421ed72caedc79981940cbd32112f6849ef72bcca5c4fbf6027286467bf9976a",
-  "package_manifest_sha256": "3e6b56574ea145ced10c72b61e4c17b1742e45653af4cc4dbdaf16c4900c85f1",
+  "package_manifest_sha256": "97c41b7e0cd93353e2ed65684be353a810c46275c61a98f1d74357d4fd98c4e2",
   "script_sha256": "59d65cfeb7e9ef7cbba5193ebb0ccdc70a1e25b3562e4f7886d04e66510d93e0",
   "transcript_sha256": "c5456c5d3d19bc778c914388603e586e0921d593784af99b59f6ded8db2a5655",
   "duration_seconds": 261.0048,
@@ -60,5 +60,10 @@
     "finding_disposition": "Both outage cases, all sixty/eighty/twenty figures, disclosure and complete final sentence recovered. Datacenter spacing and Azure spelling account for the lexical differences.",
     "material_omissions_or_number_changes_outstanding": 0,
     "human_listening_review": "pending"
+  },
+  "package_reconciliation": {
+    "date": "2026-12-20",
+    "original_package_manifest_sha256": "3e6b56574ea145ced10c72b61e4c17b1742e45653af4cc4dbdaf16c4900c85f1",
+    "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
   }
 }

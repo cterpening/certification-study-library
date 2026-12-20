@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "ab-900-audio-study-guide.mp3",
   "mp3_sha256": "3388e58a1eba28863f28c2081dca167028cbe14710730a6ce3f6ccd4441cc952",
-  "package_manifest_sha256": "8e6be4070028d453e9d897817f4906ad7e773d341cd5a15ee7ac4d349dea041f",
+  "package_manifest_sha256": "856c9e2eee9c769d9073cba2c6ee07ec965bba36337abcf696a675998c89f16f",
   "script_sha256": "83a88d87deb6fbe61367ac6ca63bb2af342e9d36224742b8960bcda7b0f18fe2",
   "transcript_sha256": "bbb217fe997134001fa436e326a31a7155dbced68b462f112413f1aa511d06fe",
   "duration_seconds": 660.6415,
@@ -92,5 +92,10 @@
     "finding_disposition": "The final decode recovered the opening AB-900 and AI-assisted disclosure, hiring example and every Copilot pickup (transcribed as co-pilot). Entra, Conditional Access, DLP and its possible rule outcomes, both explorers, and the notification-only budget retained their meanings. Focused decodes recovered the entire closing sentence and Entra log exercise and rendered Purview phonetically. The three content chapter markers match their spoken starts. All three recall pauses measured 3.65 seconds. The remaining word-boundary, suffix and short-word differences preserved the technical decisions.",
     "material_omissions_or_number_changes_outstanding": 0,
     "human_listening_review": "pending"
+  },
+  "package_reconciliation": {
+    "date": "2026-12-20",
+    "original_package_manifest_sha256": "8e6be4070028d453e9d897817f4906ad7e773d341cd5a15ee7ac4d349dea041f",
+    "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
   }
 }

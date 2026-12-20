@@ -501,7 +501,7 @@ The five official paths retain their **September 1 duration estimates**; Septemb
 | Five official paths from [PL-300T00](https://learn.microsoft.com/en-us/training/courses/pl-300t00) | Public | 19h52 historical estimate; allow 35–60 hours with exercises and notes |
 | PL-300T00 instructor-led course | Paid/partner delivery | 3 days listed |
 | [Official MicrosoftLearning PL-300 labs](https://github.com/MicrosoftLearning/PL-300-Microsoft-Power-BI-Data-Analyst) (MIT) | Public | 15–25 hours estimated; repeat without step-by-step help |
-| [Microsoft PL-300 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/practice/assessment?assessment-type=practice&assessmentId=48&practice-assessment-type=certification) | Public | 45–75 minutes per attempt plus source review |
+| [PL-300 Practice Assessment on Microsoft AI Skills Navigator](https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-7ae676ea8b80d2b4eb3dded90f9ae3f956b1027e09eade134c38bba6dbf78235) | Free; sign-in required | 45–75 minutes per attempt plus source review |
 | [Microsoft Reactor PL-300 orientation](https://www.youtube.com/watch?v=tDwNtxAB49k) | Public | 1 hour listed; June 2026 overview, not a complete course |
 | [Pluralsight PL-300 path](https://www.pluralsight.com/paths/microsoft-certified-microsoft-power-bi-data-analyst-pl-300) | Paid | 12 hours, 4 courses, 4 labs, and practice exam listed; courses Sep 2025–Jan 2026, labs Jul 2026 |
 | [O'Reilly PL-300 Study Guide](https://www.oreilly.com/library/view/microsoft-power-bi/9781098175276/) by Paul Turley | Paid | Earlier listing: 12h07 / 478 pages, March 2026, based on 2025 revisions; access blocked on recheck |

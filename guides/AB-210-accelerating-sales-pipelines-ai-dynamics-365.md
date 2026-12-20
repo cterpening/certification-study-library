@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-10-28
-upcoming_change_status: scheduled
-upcoming_change_checked: 2026-11-20
+last_verified: 2026-12-20
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-20
 ---
 
 # AB-210 Accelerating Sales Pipelines with AI in Dynamics 365 Study Guide
@@ -17,9 +17,8 @@ upcoming_change_checked: 2026-11-20
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles the complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-01.md#ab-210) and the [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#ab-210-coverage-record). Known source conflicts and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210) is authoritative.
 
-**Current baseline:** Official study guide last updated June 18, 2026; Microsoft publishes no separate skills-effective date.<br>
-**Upcoming English outline — December 18, 2026.** Use the current objective map for preparation before that date. Check the language and version for your appointment. The [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-01.md#ab-210) identify the announced edition and its domain weights.<br>
-**Lifecycle:** The [Dynamics 365 Sales AI Consultant Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-sales-ai-consultant-associate/) lists a 120-minute exam with scheduling and a delayed beta-scoring notice. General availability and score timing remain unconfirmed. As checked September 28, 2026, Microsoft lists English, Chinese (Simplified), French, German, Japanese, Portuguese (Brazil), and Spanish; verify languages during booking because the undated credential page can change. October 28 follow-up: the credential page still includes beta/delayed-results wording, but now advertises a Practice Assessment on AI Skills Navigator with sign-in. Availability and beta messaging are separate observations; no assessment was opened.<br>
+**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210) now lists these skills. **VERIFY CURRENT** for other languages. The December 20 check covers scope, with full technical and human review pending.<br>
+**Lifecycle.** The [credential page](https://learn.microsoft.com/en-us/credentials/certifications/d365-sales-ai-consultant-associate/) lists a 120-minute assessment with Pearson VUE scheduling and no longer shows the earlier beta or delayed-scoring notice. **VERIFY CURRENT** for appointment language and result timing. The listing does not establish an exact general availability date.<br>
 **Transition:** AB-210 replaced the retired MB-280 credential in [Microsoft partner skilling changes](https://learn.microsoft.com/en-us/partner-center/announcements/2026-july). This partner mapping does not make the objectives identical; use the AB-210 course and blueprint for its current scope.<br>
 **Official source:** [AB-210 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210)
 
@@ -43,7 +42,7 @@ Build in a trial or nonproduction environment where licensing permits. Use synth
 
 **Practice check.** The published Sales Close Agent schedule stopped new instances on September 30 and set October 30, 2026 for removal of existing instances. For a new design, evaluate Sales Development agent and recheck its prerequisites. Rehearse legacy Close configuration only as a historical comparison. [Removed or deprecated features in Dynamics 365 Sales | Microsoft Learn](https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales)
 
-The [current Sales agent roster](https://learn.microsoft.com/en-us/dynamics365/sales/ai-agent-overview) is useful for capability discovery but changes faster than the blueprint. Most importantly, Microsoft's [Sales deprecation ledger](https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales) says new Sales Close Agent instances stop September 30, 2026 and existing instances are removed October 30, with Sales Development agent named as the migration path. Retain the Close Agent objectives for exam preparation. For a new implementation, evaluate the replacement and its separate prerequisites below; do not assume an automatic configuration or entitlement transfer.
+The [current Sales agent roster](https://learn.microsoft.com/en-us/dynamics365/sales/ai-agent-overview) is useful for capability discovery but changes faster than the blueprint. Most importantly, Microsoft's [Sales deprecation ledger](https://learn.microsoft.com/en-us/dynamics365/sales/deprecations-sales) says new Sales Close Agent instances stop September 30, 2026 and existing instances are removed October 30, with Sales Development agent named as the migration path. The December outline names Sales Development Agent for outreach. Treat the Close Agent material as historical migration context. For a new implementation, evaluate the replacement and its separate prerequisites below; do not assume an automatic configuration or entitlement transfer.
 
 [Consumption-based billing guidance](https://learn.microsoft.com/en-us/dynamics365/sales/copilot-consumption-based-billing) is explicitly preview and documents prepaid and pay-as-you-go capacity plus service loss when quota is exhausted. Learn the durable capacity and monitoring decision, not current prices or preview UI. For future capability discovery use the [AI at Work roadmap](https://www.microsoft.com/en-us/microsoft-365/roadmap), and check the [Power Platform deprecation ledger](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) before reproducing an older lab. The [historical 2026 wave 1 plan](https://learn.microsoft.com/en-us/dynamics365/release-plan/2026wave1/sales/dynamics365-sales/planned-features) labels month-only dates as planned; its September multiple-Qualification-Agent entry is not evidence of deployment in your tenant. Independent courses in Places to learn can provide alternate walkthroughs, but must be mapped back to the current blueprint and these lifecycle sources.
 
@@ -52,10 +51,10 @@ The [current Sales agent roster](https://learn.microsoft.com/en-us/dynamics365/s
 | Published domain | Weight | Central question |
 |---|---:|---|
 | Configure Dynamics 365 Sales core features for AI | 15–20% | Is Sales, its data, security, collaboration and product catalog ready? |
-| Optimize AI-driven sales | 20–25% | Can you design and operate Copilot, intelligence, assignments, forecasts and agent capacity? |
+| Optimize AI-driven sales | 25–30% | Can you design and operate Copilot, intelligence, assignments, forecasts and agent capacity? |
 | Qualify and prioritize leads by using AI | 15–20% | Can you configure scoring and the Qualification Agent with an appropriate autonomy boundary? |
-| Develop deals by using intelligent opportunity research | 25–30% | Can you configure opportunity data, pipeline views and the Opportunity, Close and Research agents? |
-| Extend and enhance Sales | 10–15% | Can you select mobile, calling, SMS or Power Platform extensions without duplicating core capability? |
+| Develop deals by using intelligent opportunity research | 15–20% | Can you configure opportunity data, pipeline views and the Opportunity, Sales Development and Research agents? |
+| Extend and enhance Sales | 15–20% | Can you select mobile, calling, SMS or Power Platform extensions without duplicating core capability? |
 
 ---
 
@@ -195,6 +194,10 @@ In a synthetic engage-mode cohort of 50 completed assessments, 32 meet purchase-
 
 ## 4. Develop deals by using intelligent opportunity research
 
+**Deal review.** A seller keeps discovery notes in OneNote and wants a follow-up with a named prospect. Check that the seller can open the correct notebook from the record. Plan the outreach with the Sales Development Agent and distinguish that task from gathering deal intelligence with the Sales Research Agent. Add the agreed products to the opportunity and verify currency, price list and quantities before using its value in a forecast.
+
+**Check your reasoning.** Two units at 400 and three at 100 give 1,100 before discounts. If the record shows 800, check for a missing line or a pricing override before adjusting the forecast. An outreach summary cannot establish a negotiated price.
+
 ### Optimize opportunity management
 
 An opportunity should have customer, owner, stage/status, estimated close date, probability/category, currency, price list and products/revenue suitable for the process. Configure the pipeline view to show actionable stages, values, dates and signals; define edits, grouping and access. Stale dates and inflated values degrade forecasts and agent decisions.
@@ -206,7 +209,8 @@ Opportunity products connect commercial scope and pricing. Test unit, quantity, 
 | Agent | Primary role | Human/operational boundary |
 |---|---|---|
 | Sales Opportunity Agent | Monitors/researches opportunities and surfaces risk or needed attention | Seller validates insight and chooses action |
-| Sales Close Agent | Retiring preview for autonomous engagement and low-complexity deal closure | Study historical setup and escalation; assess the separate Sales Development replacement before any deployment |
+| Sales Development Agent | Coordinate sales outreach and prospect management | Check ownership, permitted contact and escalation before engaging a prospect |
+| Sales Close Agent | Historical preview for autonomous engagement and low-complexity deal closure | Study historical setup and escalation; assess the separate Sales Development replacement before any deployment |
 | Sales Research Agent | Answers/analyzes sales questions and performance in a research canvas | Users verify definitions, filters, source data and inference |
 
 Configure the Sales Opportunity Agent’s eligible pipeline, signals and ownership. Determine how its insights appear and how sellers respond. Monitor false/low-value alerts, coverage and effect on deal progression. The [Opportunity Agent overview](https://learn.microsoft.com/en-us/dynamics365/sales/sales-opportunity-agent) identifies an initial pass over all matching open opportunities before subsequent refreshes. A broad initial scope can consume substantial capacity.
@@ -303,7 +307,7 @@ A seller team receives thousands of leads. Clean source/consent/ownership data, 
 
 ### Scenario 2: stalled enterprise opportunities
 
-Require opportunity close dates, products, pricing and recent activities. Configure the pipeline view and Opportunity Agent to surface risk. Study Close Agent follow-up as a retiring blueprint capability; evaluate a supported transition for actual workloads. Pricing or term changes still require accountable approval. Sales Research Agent answers pipeline questions, forecasts organize manager judgment and goals track defined metrics. Compare progression/conversion and customer complaints with the baseline.
+Require opportunity close dates, products, pricing and recent activities. Configure the pipeline view and Opportunity Agent to surface risk. Plan outreach with Sales Development Agent. Verify consent and assign a seller to handle exceptions. Pricing or term changes still require accountable approval. Sales Research Agent answers pipeline questions, forecasts organize manager judgment and goals track defined metrics. Compare progression/conversion and customer complaints with the baseline.
 
 ### Scenario 3: governed mobile seller extension
 
@@ -357,7 +361,7 @@ Field sellers need mobile updates, Teams calls, quote approval and regional anal
 26. Why can a high lead-engagement volume still be a poor result?
 27. Which opportunity fields support useful pipeline intelligence?
 28. What is the Sales Opportunity Agent’s primary role?
-29. What is the Sales Close Agent’s primary role and boundary?
+29. Which agent coordinates prospect outreach, and what requires seller approval?
 30. What is the Sales Research Agent/research canvas used for?
 31. Why must natural-language sales analysis state period, hierarchy and currency?
 32. Which measures belong in an agent operational scorecard?
@@ -404,7 +408,7 @@ Field sellers need mobile updates, Teams calls, quote approval and regional anal
 26. Volume can conceal unwanted outreach, incorrect recipients, low acceptance and poor conversion; measure outcomes and complaints.
 27. Keep customer, owner, stage, close date, currency, products/prices and activity current and consistent.
 28. Opportunity Agent researches and prioritizes deals and surfaces risks; it does not share Qualification Agent’s outreach role.
-29. The retiring Close Agent handles low-complexity engagement and closure with escalation; preserve control over commitments and migration.
+29. Use Sales Development Agent for outreach. Route proposed price or contract changes to an authorized seller before making a commitment.
 30. Research Agent supports natural-language analysis and iterative research with inspected sources, visuals and Show work.
 31. Those definitions determine which rows and values are being compared; ambiguous context can make a plausible result wrong.
 32. Track correctness, coverage, acceptance, latency, usage, exceptions, complaints and downstream conversion with explicit denominators.
@@ -433,7 +437,7 @@ Field sellers need mobile updates, Teams calls, quote approval and regional anal
 - [ ] I can defend Qualification Agent research-only versus research-and-engage mode.
 - [ ] I can explain Opportunity, Close and Research Agent configuration, action evidence and monitoring.
 - [ ] I can select mobile, Teams calling, SMS and Power Platform extension patterns.
-- [ ] I verify beta status, license/plan, feature availability, capacity, credits and billing immediately before use.
+- [ ] I verify appointment details, license/plan, feature availability, capacity, credits and billing immediately before use.
 - [ ] I reconcile agent handoffs, CRM qualification, completed runs and booked revenue as separate outcomes.
 - [ ] I can explain the Close Agent retirement and the unresolved Opportunity custom-field support boundary.
 - [ ] I use original practice and source review without seeking live exam content.
@@ -511,7 +515,7 @@ Field sellers need mobile updates, Teams calls, quote approval and regional anal
 
 ## Places to learn
 
-**Suggested practice.** Use the qualification module to write a sample handoff from automated lead research to a seller; identify which evidence warrants the handoff. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Generate and qualify leads using AI in Dynamics 365 Sales](https://learn.microsoft.com/en-us/training/paths/generate-qualify-leads-ai-sales/)
+**Suggested practice.** Use the qualification module to write a sample handoff from automated lead research to a seller; identify which evidence warrants the handoff. Allow about 20–40 minutes for the worksheet. Microsoft Learn lists 135 minutes across the 3 modules, before additional setup or practice. [Generate and qualify leads using AI in Dynamics 365 Sales](https://learn.microsoft.com/en-us/training/paths/generate-qualify-leads-ai-sales/)
 
 ### October 28 learning route and evidence task
 

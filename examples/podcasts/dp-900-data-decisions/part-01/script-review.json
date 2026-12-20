@@ -5,6 +5,11 @@
   "notes": "The glossary changed the linked full-guide fingerprint. Recompilation reproduced all authored study units, flashcards, diagrams, script and transcript. The source export changed only its displayed guide hash. The prior script content review was AI-assisted. The prior Power BI learning-hub citation finding remains open.",
   "reviewed_at": "2026-11-25T00:58:11.942463+00:00",
   "script_sha256": "6de74c826eb667126c7e4707265c68656ddd92583de35e010a4dbd7bcbbcdcc6",
-  "package_manifest_sha256": "6447cef1c74ac17c97c44be7d9bd7b188e92517025613dee4fa2b71df9dbc76c",
-  "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
+  "package_manifest_sha256": "69ce12fcaa00a73da31c4039f35c0651e5ac17ef0fdd0036133b6d1d11204f26",
+  "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation",
+  "package_reconciliation": {
+    "date": "2026-12-20",
+    "original_package_manifest_sha256": "6447cef1c74ac17c97c44be7d9bd7b188e92517025613dee4fa2b71df9dbc76c",
+    "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
+  }
 }

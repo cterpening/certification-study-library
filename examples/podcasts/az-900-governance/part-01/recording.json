@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "episode.mp3",
   "mp3_sha256": "6d290e0d0266fe04ed6ebfce1d737f21ec824452db70e3730749ef69d7ef135b",
-  "package_manifest_sha256": "1d9ccfac2b84153a926e330751b7e4a4850e77ece5203592d2c5698316b0befe",
+  "package_manifest_sha256": "05b3233047de346395edfa7f1128fe9051072f5a7a33227b900e36be4a54ce07",
   "script_sha256": "dc05cff6ccef090f8e9a243d4162ce8027a69a0894d642aad7f135b22666a232",
   "transcript_sha256": "57605e310d4afdd6cdae53472e803ccf043ca686938ef6e2d9ecf329e8097861",
   "duration_seconds": 575.1446,
@@ -71,5 +71,10 @@
     "finding_disposition": "The opening gives July 20, 2026, October 28, 2026, and November 10, 2026 as in the source. Role-based access control, the control/data boundary and cost allocation all occur at their expected positions. Native segment text confirms $300 plus $500 plus a shared $200 becomes $400 and $600, totaling $1,000. The recognizer represents acronyms and currency symbols differently from the written script. Disclosure and complete closing were recovered.",
     "material_omissions_or_number_changes_outstanding": 0,
     "human_listening_review": "pending"
+  },
+  "package_reconciliation": {
+    "date": "2026-12-20",
+    "original_package_manifest_sha256": "1d9ccfac2b84153a926e330751b7e4a4850e77ece5203592d2c5698316b0befe",
+    "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
   }
 }

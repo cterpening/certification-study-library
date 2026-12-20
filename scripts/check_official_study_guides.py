@@ -19,10 +19,10 @@ from pathlib import Path
 import re
 import sys
 from typing import Iterable
-from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, quote, urljoin, urlparse
 from urllib.request import Request
 
+from monitor_retry import REQUEST_ERRORS, retry_transient
 from objective_adapter_registry import checked_implementations
 from url_policy import open_public_https, same_site_hosts, validate_public_https_url
 
@@ -139,6 +139,10 @@ class VisibleTextParser(HTMLParser):
 
 
 def fetch(url: str, timeout: int = 45) -> str:
+    return retry_transient(lambda: _fetch_once(url, timeout))
+
+
+def _fetch_once(url: str, timeout: int) -> str:
     hostname = validate_public_https_url(url, label="Objective URL")
     request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
     with open_public_https(
@@ -201,7 +205,7 @@ def extract_skills_section(page_html: str) -> str:
     # Learn also links to these sections from its introductory resource table.
     start = next((
         i for i, line in enumerate(lines)
-        if line.casefold().startswith("skills measured as of ")
+        if line.casefold().startswith(("skills measured as of ", "skills at a glance as of "))
         or line.casefold() == "skills at a glance"
     ), None)
     if start is None:
@@ -254,10 +258,122 @@ def extract_exam_status(page_html: str) -> dict[str, list[str]]:
     }
 
 
+class HashiCorpStudyTable(HTMLParser):
+    """Read the first two fields of numbered study objectives within a main element."""
+
+    HEADER = ["", "Exam objective and sub-topics", "Documentation", "Tutorials"]
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.in_main = False
+        self.heading_parts: list[str] | None = None
+        self.heading = ""
+        self.table: list[list[str]] | None = None
+        self.row: list[str] = []
+        self.cell: list[str] | None = None
+        self.objective_tables: list[list[list[str]]] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag == "main":
+            self.in_main = True
+        if not self.in_main:
+            return
+        if tag == "h1":
+            self.heading_parts = []
+        elif tag == "table":
+            self.table = []
+        elif self.table is not None:
+            if tag == "tr":
+                self.row = []
+            elif tag in {"td", "th"}:
+                self.cell = []
+            elif tag == "br" and self.cell is not None:
+                self.cell.append(" ")
+
+    def handle_data(self, value: str) -> None:
+        if self.heading_parts is not None:
+            self.heading_parts.append(value)
+        if self.cell is not None:
+            self.cell.append(value)
+
+    def handle_endtag(self, tag: str) -> None:
+        if not self.in_main:
+            return
+        if tag == "h1" and self.heading_parts is not None:
+            self.heading = " ".join("".join(self.heading_parts).split())
+            self.heading_parts = None
+        elif tag in {"td", "th"} and self.cell is not None:
+            self.row.append(" ".join("".join(self.cell).split()))
+            self.cell = None
+        elif tag == "tr" and self.table is not None:
+            self.table.append(self.row)
+        elif tag == "table" and self.table is not None:
+            if self.table and self.table[0] == self.HEADER:
+                self.objective_tables.append(self.table[1:])
+            self.table = None
+        elif tag == "main":
+            self.in_main = False
+
+
+def hashicorp_associate_study_page(
+    page_html: str, lines: list[str]
+) -> tuple[list[str], str, list[str]] | None:
+    parser = HashiCorpStudyTable()
+    parser.feed(page_html)
+    parser.close()
+    terraform = parser.heading == "Exam Content List - Terraform Associate 004"
+    vault = parser.heading == "Exam content list - Vault Associate (003)"
+    if not (terraform or vault):
+        return None
+    if not parser.objective_tables:
+        # Vault's older standalone guide uses the same h1 and an Objective ID header.
+        # Its existing extractor still recognizes the archived representation.
+        if vault and find_exact(lines, "Objective ID") is not None:
+            return None
+        raise ValueError("Missing numbered HashiCorp study table")
+    if len(parser.objective_tables) != 1:
+        raise ValueError("Ambiguous numbered HashiCorp study tables")
+
+    title = find_exact(lines, parser.heading)
+    if title is None:
+        raise ValueError("Could not locate the HashiCorp study-page title")
+    end = find_exact(lines, "Continue studying", title + 1)
+    if end is None:
+        raise ValueError("Could not find the end of the HashiCorp study page")
+    section = lines[title:end]
+    if terraform:
+        matches = [m.group(1) for line in section
+                   if (m := re.fullmatch(r"Tests on Terraform version (\d+\.\d+(?:\.\d+)?)", line))]
+        if len(matches) != 1:
+            raise ValueError("Expected one tested Terraform product version")
+        label = f"Product version tested: Terraform {matches[0]}"
+        prefix = [HASHICORP_ASSOCIATE_TITLE, label, "Exam objectives"]
+        version = f"{HASHICORP_ASSOCIATE_TITLE} - {label}"
+    else:
+        prefix = [parser.heading, "Objective ID", "Exam objective"]
+        version = parser.heading
+
+    rows = parser.objective_tables[0]
+    if len(rows) < 10:
+        raise ValueError("Extracted HashiCorp objective table was unexpectedly short")
+    seen: set[str] = set()
+    for fields in rows:
+        if (len(fields) != 4 or not re.fullmatch(r"[1-9]\d*[a-z]?", fields[0])
+                or not fields[1] or fields[0] in seen):
+            raise ValueError("Invalid or duplicate numbered HashiCorp objective")
+        seen.add(fields[0])
+        prefix.extend(fields[:2])
+    return prefix, version, section
+
+
 def extract_hashicorp_objectives(page_html: str) -> str:
     """Extract a supported HashiCorp certification objective table."""
 
     lines = normalize_lines(visible_text(page_html))
+    study_page = hashicorp_associate_study_page(page_html, lines)
+    if study_page is not None:
+        objective_lines, _, _ = study_page
+        return "\n".join(objective_lines) + "\n"
     title = find_first(lines, (HASHICORP_ASSOCIATE_TITLE,))
     if title is not None:
         start = find_exact(lines, "Exam objectives", title + 1)
@@ -304,7 +420,10 @@ def extract_hashicorp_status(page_html: str) -> dict[str, list[str]]:
 
     lines = normalize_lines(visible_text(page_html))
     title = find_first(lines, (HASHICORP_ASSOCIATE_TITLE,))
-    if title is not None:
+    study_page = hashicorp_associate_study_page(page_html, lines)
+    if study_page is not None:
+        _, version_label, section = study_page
+    elif title is not None:
         product_version = find_first(lines, ("Product version tested:",), title + 1)
         if product_version is None:
             raise ValueError("Could not find the tested Terraform version")
@@ -498,7 +617,8 @@ def extract_comptia_objectives(page_html: str) -> str:
             tuple(prefix.casefold() for prefix in COMPTIA_DETAIL_PREFIXES)
         )
     ]
-    objectives = lines[objective_index:]
+    # The discount link is a global footer item added to existing summaries.
+    objectives = [line for line in lines[objective_index:] if line != "Customer Discount Program"]
     weighted = [line for line in objectives if re.search(r"\(\d+%\)$", line)]
     if not any(line.startswith("Exam series code:") for line in details) or len(weighted) < 4:
         raise ValueError("Extracted CompTIA objective section was unexpectedly short")
@@ -709,8 +829,9 @@ def extract_cisco_objectives(page_html: str) -> str:
         (
             index
             for index, line in enumerate(lines)
-            if re.match(r"^\d{3}-\d{3}\b", line)
-            or line in {"CCNA", "CCNA Automation"}
+            if (re.match(r"^\d{3}-\d{3}\b", line) or line in {"CCNA", "CCNA Automation"})
+            and not line.endswith(" - Cisco")
+            and "Overview" in lines[index + 1 : index + 8]
         ),
         None,
     )
@@ -718,7 +839,7 @@ def extract_cisco_objectives(page_html: str) -> str:
         raise ValueError("Could not find Cisco exam identity")
     end = find_first(
         lines,
-        ("Get the most from your learning journey", "We're here to help"),
+        ("Get the most from your learning journey", "We're here to help", "12 Days of Learning"),
         start + 1,
     )
     if end is None:
@@ -936,6 +1057,77 @@ def extract_isc2_status(page_html: str) -> dict[str, list[str]]:
     }
 
 
+class NvidiaWeightedHeadings(HTMLParser):
+    """Pair each topics subheading with the weighted domain heading in its card."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.headings: list[tuple[str, str]] = []
+        self.heading: tuple[str, str] | None = None
+        self.tag = ""
+        self.weight = ""
+        self.parts: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag in {"h2", "h3"}:
+            self.heading = None
+        if tag == "h3":
+            label = dict(attrs).get("data-verticalnav-customtitle") or ""
+            match = re.search(r":\s*(\d+%)$", label)
+            self.weight = match.group(1) if match else ""
+        if tag in {"h2", "h3", "h4"}:
+            self.tag = tag
+            self.parts = []
+
+    def handle_data(self, value: str) -> None:
+        if self.tag:
+            self.parts.append(value)
+
+    def handle_endtag(self, tag: str) -> None:
+        if not self.tag or tag != self.tag:
+            return
+        text = " ".join("".join(self.parts).split())
+        if tag == "h3" and self.weight:
+            self.heading = (text, self.weight)
+        elif tag == "h4" and text.endswith(" Potential Exam Topics:") and self.heading:
+            self.headings.append(self.heading)
+            self.heading = None
+        self.tag = ""
+        self.parts = []
+
+
+def extract_ncp_aio_cards(page_html: str, lines: list[str], code_index: int, start: int) -> str:
+    end = find_exact(lines, "Practice Questions", start + 1)
+    if end is None:
+        raise ValueError("Could not find the end of NVIDIA AI Operations topics")
+    content = lines[start:end]
+    headings = NvidiaWeightedHeadings()
+    headings.feed(page_html)
+    headings.close()
+    suffix = " Potential Exam Topics:"
+    topics = [index for index, line in enumerate(content) if line.endswith(suffix)]
+    weights = [index for index, line in enumerate(content) if re.fullmatch(r"\d+%", line)]
+    if (len(topics) < 3 or len(topics) != len(weights) or len(topics) != len(headings.headings)
+            or len({name for name, _ in headings.headings}) != len(topics)
+            or sum(int(content[i][:-1]) for i in weights) != 100):
+        raise ValueError("Incomplete NVIDIA AI Operations domain cards")
+    selected = [*lines[code_index - 2:code_index + 1], lines[start]]
+    after_previous = 0
+    for (name, header_weight), topic, weight in zip(headings.headings, topics, weights):
+        caption = content[topic].removesuffix(suffix)
+        # The reviewed troubleshooting card repeats the installation caption. Its h3
+        # and displayed weight still identify the card; fail on any other mismatch.
+        known_caption = name == "Troubleshooting and Optimization" and caption == "Install and Deploy"
+        if (not name or name not in content[after_previous:topic]
+                or (name != caption and not known_caption)
+                or weight <= topic + 1 or weight + 1 >= len(content)
+                or content[weight + 1] != "Exam Weight" or content[weight] != header_weight):
+            raise ValueError("Incomplete NVIDIA AI Operations domain cards")
+        selected.extend([name, header_weight, *content[topic + 1:weight]])
+        after_previous = weight + 2
+    return "\n".join(selected) + "\n"
+
+
 def extract_nvidia_objectives(page_html: str) -> str:
     """Capture an NVIDIA certification's public weighted blueprint."""
 
@@ -950,6 +1142,12 @@ def extract_nvidia_objectives(page_html: str) -> str:
     )
     if code_index is None or code_index < 2:
         raise ValueError("Could not find NVIDIA certification identity")
+    if lines[code_index] == "(NCP-AIO)":
+        ncp_preparation = find_exact(
+            lines, "NCP-AIO Exam Preparation Topics, Recommended Training and Reading", code_index + 1
+        )
+        if ncp_preparation is not None:
+            return extract_ncp_aio_cards(page_html, lines, code_index, ncp_preparation)
     preparation_heading = (
         f"{lines[code_index].strip('()')} Exam Preparation Topics and Recommended Reading"
     )
@@ -972,15 +1170,28 @@ def extract_nvidia_objectives(page_html: str) -> str:
         )
         content = lines[preparation:end]
         weights = [int(line[:-1]) for line in content if re.fullmatch(r"\d+%", line)]
+        named_suffix = " Potential Exam Topics:"
+        topic_positions = [
+            index for index, line in enumerate(content)
+            if line == "Exam Topics:" or line.endswith(named_suffix)
+        ]
         if (
             len(weights) < 3
             or sum(weights) != 100
-            or content.count("Exam Topics:") != len(weights)
+            or len(topic_positions) != len(weights)
             or content.count("Exam Weight") != len(weights)
         ):
             raise ValueError("Extracted NVIDIA preparation topics were incomplete")
-        topic_positions = [index for index, line in enumerate(content) if line == "Exam Topics:"]
         weight_positions = [index for index, line in enumerate(content) if re.fullmatch(r"\d+%", line)]
+        named_topics = any(content[pos].endswith(named_suffix) for pos in topic_positions)
+        selected = [*lines[code_index - 2 : code_index + 1], preparation_heading]
+        if named_topics:
+            card_headings = NvidiaWeightedHeadings()
+            card_headings.feed(page_html)
+            card_headings.close()
+            if len(card_headings.headings) != len(topic_positions):
+                raise ValueError("Extracted NVIDIA preparation topics were incomplete")
+        seen_domains: set[str] = set()
         for number, (topic, weight) in enumerate(zip(topic_positions, weight_positions)):
             next_topic = topic_positions[number + 1] if number + 1 < len(topic_positions) else len(content)
             if (
@@ -989,7 +1200,16 @@ def extract_nvidia_objectives(page_html: str) -> str:
                 or content[weight + 1] != "Exam Weight"
             ):
                 raise ValueError("Extracted NVIDIA preparation topics were incomplete")
-        selected = [*lines[code_index - 2 : code_index + 1], *content]
+            if named_topics:
+                domain = content[topic].removesuffix(named_suffix)
+                if (not content[topic].endswith(named_suffix) or not domain
+                        or card_headings.headings[number] != (domain, content[weight])
+                        or domain in seen_domains):
+                    raise ValueError("Extracted NVIDIA preparation topics were incomplete")
+                seen_domains.add(domain)
+                selected.extend([domain, content[weight], *content[topic + 1:weight]])
+        if not named_topics:
+            selected = [*lines[code_index - 2 : code_index + 1], *content]
         return "\n".join(selected).strip() + "\n"
     blueprint = next(
         (
@@ -1043,6 +1263,18 @@ def extract_nvidia_status(page_html: str) -> dict[str, list[str]]:
     )
     if code:
         details.insert(0, code.strip("()"))
+    if code == "(NCP-AIO)" and find_exact(
+        lines, "NCP-AIO Exam Preparation Topics, Recommended Training and Reading"
+    ) is not None:
+        structure = find_exact(lines, "Exam Structure")
+        end = find_exact(lines, "Certification Learning Path", structure + 1) if structure is not None else None
+        if structure is None or end is None:
+            raise ValueError("Incomplete NVIDIA AI Operations assessment details")
+        section = lines[structure + 1:end]
+        if (not any("multiple-choice" in line and "performance-based" in line for line in section)
+                or not any("challenge" in line.casefold() for line in section)):
+            raise ValueError("Incomplete NVIDIA AI Operations assessment details")
+        details.extend(section)
     if len(details) < 6:
         raise ValueError("Could not find NVIDIA exam status details")
     announcements = [
@@ -1894,7 +2126,9 @@ def oracle_scope_lines(payload: dict[str, object]) -> list[str]:
         (
             index + 1
             for index, line in enumerate(lines)
-            if line.casefold().startswith("skills you will learn")
+            if line.casefold().startswith((
+                "skills you will learn", "upon completion of this learning path, you will be able to"
+            ))
         ),
         None,
     )
@@ -1904,7 +2138,7 @@ def oracle_scope_lines(payload: dict[str, object]) -> list[str]:
                 index
                 for index in range(start, len(lines))
                 if lines[index].casefold().startswith(
-                    ("this learning path", "target personas", "instructor")
+                    ("this learning path", "target personas", "instructor", "this course is intended for")
                 )
             ),
             len(lines),
@@ -1987,12 +2221,14 @@ def fetch_oracle_mylearn_payload(url: str, timeout: int = 45) -> str:
         login_url,
         headers={"User-Agent": USER_AGENT, "Accept": "text/html"},
     )
-    with open_public_https(
-        login_request,
-        timeout=timeout,
-        allowed_redirect_hosts=allowed_hosts,
-    ) as response:
-        redirect_url = response.geturl()
+
+    def guest_redirect() -> str:
+        with open_public_https(
+            login_request, timeout=timeout, allowed_redirect_hosts=allowed_hosts
+        ) as response:
+            return response.geturl()
+
+    redirect_url = retry_transient(guest_redirect)
     token = parse_qs(urlparse(redirect_url).query).get("access_t", [""])[0]
     if not token:
         raise ValueError("Oracle MyLearn guest login did not return an access token")
@@ -2009,12 +2245,14 @@ def fetch_oracle_mylearn_payload(url: str, timeout: int = 45) -> str:
             "Authorization": f"Bearer {token}",
         },
     )
-    with open_public_https(
-        api_request,
-        timeout=timeout,
-        allowed_redirect_hosts=allowed_hosts,
-    ) as response:
-        return response.read().decode("utf-8")
+
+    def page_data() -> bytes:
+        with open_public_https(
+            api_request, timeout=timeout, allowed_redirect_hosts=allowed_hosts
+        ) as response:
+            return response.read()
+
+    return retry_transient(page_data).decode("utf-8")
 
 
 OBJECTIVE_ADAPTERS = checked_implementations({
@@ -2132,7 +2370,11 @@ def load_config(path: Path, vendor_path: Path) -> list[dict[str, str]]:
 
 
 def snapshot_path(snapshot_dir: Path, code: str) -> Path:
-    return snapshot_dir / f"{code.lower()}-official-objectives.txt"
+    # Early Snowflake objectives used uppercase codes. On Linux a new
+    # lowercase path would report a missing baseline on every CI run.
+    canonical = snapshot_dir / f"{code.lower()}-official-objectives.txt"
+    legacy = snapshot_dir / f"{code.upper()}-official-objectives.txt"
+    return legacy if not canonical.exists() and legacy.is_file() else canonical
 
 
 def status_snapshot_path(snapshot_dir: Path, code: str) -> Path:
@@ -2270,7 +2512,7 @@ def monitor(
                 result["status_written"] = True
             if write and result["changed"]:
                 result["written"] = True
-        except (HTTPError, URLError, TimeoutError, ValueError) as exc:
+        except (*REQUEST_ERRORS, ValueError) as exc:
             error = f"{type(exc).__name__}: {exc}"
             limitation = limitations.get(code)
             expected_manual_review = bool(

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "episode.mp3",
   "mp3_sha256": "900376f9eef48300a7447e9ca64b68738e9782ea9e50ba399657a72b95f611be",
-  "package_manifest_sha256": "6447cef1c74ac17c97c44be7d9bd7b188e92517025613dee4fa2b71df9dbc76c",
+  "package_manifest_sha256": "69ce12fcaa00a73da31c4039f35c0651e5ac17ef0fdd0036133b6d1d11204f26",
   "script_sha256": "6de74c826eb667126c7e4707265c68656ddd92583de35e010a4dbd7bcbbcdcc6",
   "transcript_sha256": "cc0ed9c8fd1947b5a3abfcacddbf8e467e6e608095ced5ad4e737b7fc931aa97",
   "duration_seconds": 703.2338,
@@ -84,5 +84,10 @@
     "finding_disposition": "July 21, 2026, October 28, 2026, November 10, 2026, the four topics and the complete closing were recognized. SQL, NoSQL, file-sharing protocols and JSON have phonetic or acronym spelling alternatives in the raw decode. The native segment text preserves 10:00, the three- and five-minute intermediate steps, quarter past, and both 15- and 10-minute delay figures. The first-pass decoder dropped the negative prefix of “unsearchable.” A blind decode of the complete sentence cut from the final MP3, and the retained original WAV, both recovered the complete reference sentence including “unsearchable.” No pickup was required.",
     "material_omissions_or_number_changes_outstanding": 0,
     "human_listening_review": "pending"
+  },
+  "package_reconciliation": {
+    "date": "2026-12-20",
+    "original_package_manifest_sha256": "6447cef1c74ac17c97c44be7d9bd7b188e92517025613dee4fa2b71df9dbc76c",
+    "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
   }
 }

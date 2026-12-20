@@ -5,10 +5,10 @@ official_blueprint: https://learn.microsoft.com/en-us/credentials/certifications
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
-review_status: review-required
+review_status: retired
 last_verified: 2026-10-28
-upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-11-20
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-20
 ---
 
 # MS-102 Microsoft 365 Administrator Study Guide
@@ -17,11 +17,11 @@ upcoming_change_checked: 2026-11-20
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles the complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-01.md#ms-102) and the [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#ms-102-coverage-record). Known source conflicts and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-102) is authoritative.
 
-**Current baseline:** Skills measured as of April 28, 2026.<br>
-**Retirement:** The exam and Microsoft 365 Certified: Administrator Expert certification retire November 30, 2026, at 11:59 PM Central Standard Time. They cannot be earned or renewed after that date.<br>
-**Transition.** Microsoft pairs the retiring expert certification with AB-650, the Microsoft 365 and AI Services Administrator Associate credential. Partner Center names AB-650 for the Modern Work skilling metric. The expert and associate awards have different requirements. [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-04.md#ms-102).<br>
-**Upcoming blueprint change:** Retirement is announced; no separate pre-retirement objective revision is announced.<br>
-**Practice Assessment:** A free Microsoft Practice Assessment is available.<br>
+**Historical baseline:** Skills measured as of April 28, 2026.<br>
+**Retired November 30, 2026.** Microsoft retired both the exam and the [Administrator Expert credential](https://learn.microsoft.com/en-us/credentials/certifications/m365-administrator-expert/). Use this guide for historical reference only.<br>
+**Transition.** Microsoft pairs the former expert certification with AB-650, the Microsoft 365 and AI Services Administrator Associate credential. Partner Center names AB-650 for the Modern Work skilling metric. The expert and associate awards have different requirements. [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-04.md#ms-102).<br>
+**Archived outline.** The April snapshot is retained for historical study.<br>
+**Practice assessment.** Microsoft now directs candidates to its signed-in AI Skills Navigator. On November 23 the published short links opened Bing. The legacy Learn assessment still opens, and Microsoft says that version receives no new updates. The resource table below links to it.<br>
 **Official source:** [MS-102 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-102)
 
 ## October 28 implementation notes
@@ -620,7 +620,7 @@ These are original study questions, not recalled or reconstructed exam items. An
 
 ### October 28 learning route and evidence task
 
-The [official MS-102 course](https://learn.microsoft.com/en-us/training/courses/ms-102t00) still publishes **five instructor-led days**. The [Pluralsight path](https://www.pluralsight.com/paths/microsoft-365-certified-administrator-expert-microsoft-365-administrator-ms-102) still lists five 2025 courses totaling 7 hours 44 minutes (header rounded to 8 hours). These are content-consumption figures; they do not include tenant preparation, negative tests or source review. Choose one route and use the April 2026 objective map to identify gaps. Existing blocked book/Udemy details remain historical; class availability and retirement timing require their own current checks.
+The [official MS-102 course](https://learn.microsoft.com/en-us/training/courses/ms-102t00) still publishes **five instructor-led days**. The [Pluralsight path](https://www.pluralsight.com/paths/microsoft-365-certified-administrator-expert-microsoft-365-admin) advertises 7 hours 47 minutes. The five 2025 course cards total 7 hours 44 minutes. These are content-consumption figures; they do not include tenant preparation, negative tests or source review. Choose one route and use the April 2026 objective map to identify gaps. Existing blocked book/Udemy details remain historical; class availability and retirement timing require their own current checks.
 
 **Original resource-gap audit (about 45–60 minutes, editorial estimate):** Choose one task from tenant operations, identity, Defender and Purview. Map each to a specific lesson, current product reference, lab evidence and unresolved limitation. Prioritize a missing high-impact task rather than replaying a familiar whole course.
 
@@ -644,12 +644,12 @@ The nine official paths linked from the MS-102 course list **39 modules**. Their
 | [Official MS-102 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-102) and [Administrator Expert credential page](https://learn.microsoft.com/en-us/credentials/certifications/m365-administrator-expert/) | Public | 1–2 hours initially; 15 minutes on each recheck |
 | Nine official Microsoft Learn paths linked from the [MS-102T00 course syllabus](https://learn.microsoft.com/en-us/training/courses/ms-102t00) | Public | Historical 28h45; allow an estimated 45–65 hours with exercises and notes |
 | [MS-102T00 instructor-led course](https://learn.microsoft.com/en-us/training/courses/ms-102t00) | Paid/partner delivery | 5 days listed |
-| [Microsoft MS-102 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/practice/assessment?assessment-type=practice&assessmentId=75) | Public | 45–75 minutes per attempt plus source review |
+| [Legacy Microsoft Learn MS-102 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/practice/assessment?assessment-type=practice&assessmentId=75) | Legacy Learn route. Microsoft directs learners to the signed-in AI Skills Navigator for updates. | 45–75 minutes per attempt plus source review |
 | [O'Reilly MS-102 certification course](https://www.oreilly.com/videos/microsoft-365-administrator/0642572062019/) with Aaron Guilmette | Paid | Historical 4h23, January 2025; page blocked. Reconcile the April 2026 changes and retirement baseline |
 | [O'Reilly/Microsoft Press Exam Ref MS-102](https://www.oreilly.com/library/view/exam-ref-ms-102/9780138199517/) by Orin Thomas | Paid | Historical 7h37 / 305 pages, November 2023; page blocked and current edition/content unverified. Check April objectives |
 | [Udemy MS-102 course with simulations](https://www.udemy.com/course/ms100course/) by John Christopher | Paid | Historical 15h05, August 2026 update; page blocked. Current runtime, lessons and objective coverage unverified |
 | [MeasureUp MS-102 practice test](https://www.measureup.com/practice-test-ms-102-microsoft-365-administrator-exam.html) | Paid | Public listing: 123 questions (36/30/36/21 by domain), last update November 2025. Paid content unreviewed; about 5–9 hours is a planning estimate. Vendor language claiming the exam alone earns the expert credential omits the associate prerequisite |
-| [Pluralsight MS-102 path](https://www.pluralsight.com/paths/microsoft-365-certified-administrator-expert-microsoft-365-administrator-ms-102) | Paid | Five public course listings total 7h44 (path rounds to eight hours), dated June–December 2025. April 2026 coverage and paid practice content unverified |
+| [Pluralsight MS-102 path](https://www.pluralsight.com/paths/microsoft-365-certified-administrator-expert-microsoft-365-admin) | Paid | The path advertises 7h47. Five course cards total 7h44, dated June–December 2025. April 2026 coverage and paid practice content unverified |
 
 | [Microsoft Mechanics](https://www.youtube.com/@MSFTMechanics) | Public | 2–8 hours selectively for current Microsoft 365, Entra, Defender, Purview, and admin demonstrations; not an objective-mapped MS-102 course |
 | [Microsoft Reactor](https://www.youtube.com/@MicrosoftReactor) | Public | 2–8 hours selectively; use current Microsoft 365 security, identity, compliance, and Copilot sessions only where they close a mapped gap |

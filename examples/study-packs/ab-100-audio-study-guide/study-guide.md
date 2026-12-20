@@ -8,7 +8,7 @@
 
 **Accepted objective baseline:** Skills measured as of November 16, 2026
 
-**Blueprint last checked in the catalog:** 2026-11-20. This build performs no live source refresh.
+**Blueprint last checked in the catalog:** 2026-12-19. This build performs no live source refresh.
 
 **Scope:** Start with twelve key terms. Each teaching section explains its concepts, then applies them to a service case after a spoken worked-example cue. The closing chapter reviews the guide’s distinctions, revisits the pilot and asks you to recall the opening terms. The written guide includes the detailed references, additional scenarios and hands-on exercises for the November 16, 2026 English objectives.
 

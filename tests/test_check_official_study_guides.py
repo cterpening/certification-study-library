@@ -17,7 +17,113 @@ assert SPEC.loader is not None
 SPEC.loader.exec_module(monitor)
 
 
+def hashicorp_review_html(heading: str, terraform: bool) -> str:
+    # The current site puts the product comparison before the objective table.
+    comparison = """
+      <h2>Content differences between the 003 and 004 exams</h2>
+      <ul><li>4f: comparison text, not an objective row</li>
+          <li>Tests on Terraform version 1.12</li></ul>
+      <h2>Exam content list</h2>
+    """ if terraform else ""
+    ids = ["1", "1a", "1b", "1c", "1d", "2", "2a", "2b", "2c", "2d"]
+    rows = "".join(
+        f"<tr><td><strong>{item}</strong></td>"
+        f"<td>Task <code>{item}</code> &amp; context</td>"
+        f"<td><a href='/docs'>Extra reading</a><br/><a href='/other'>Another</a></td>"
+        f"<td><a href='/learn'>Practice tutorial</a></td></tr>"
+        for item in ids
+    )
+    return f"""<html><body><nav>Exam content list</nav><main>
+      <header><h1>{heading}</h1></header>
+      <p>Introductory material and a sample <code>1a</code> identifier.</p>
+      {comparison}
+      <table><tr><th>Metadata</th></tr><tr><td>Ignore me</td></tr></table>
+      <div><table><thead><tr><th></th><th><strong>Exam objective and sub-topics</strong></th>
+        <th>Documentation</th><th>Tutorials</th></tr></thead>
+        <tbody>{rows}</tbody></table></div>
+      <p>* API was added to objective 5g in 2025.</p>
+      <h2>Continue studying</h2><p>This exam will retire on December 1, 2030.</p>
+      </main><footer>{heading}</footer></body></html>"""
+
+
 class ObjectiveExtractionTests(unittest.TestCase):
+    def test_ncp_aio_cards_and_performance_section(self) -> None:
+        def card(name: str, weight: int, caption: str, topic: str) -> str:
+            return (f'<h3 data-verticalnav-customtitle="{name}: {weight}%" id="domain">{name}</h3>'
+                    f"<p>Overview of {name}.</p><h4>{caption} Potential Exam Topics:</h4>"
+                    f"<ul><li>{topic}</li></ul><p><strong>{weight}%</strong><br><strong>Exam Weight</strong></p>"
+                    "<h4><button>Recommended Training and Suggested Reading:</button></h4><p>Extra resources</p>")
+        domains = ("Install and Deploy", "Administration", "Workload Management", "Troubleshooting and Optimization")
+        weights = (31, 23, 23, 23)
+        tasks = ("Deploy a container.", "Configure a quota.", "Inspect a queue.", "Diagnose storage.")
+        body = ("<p>NVIDIA-Certified Professional</p><h1>NVIDIA AI Operations Certification Exam</h1>"
+                "<p>(NCP-AIO)</p><h2>Certification Exam Details</h2><p>Duration: 120 minutes</p>"
+                "<p>Price: $500</p><p>Number of questions: 30</p><p>Hands-on lab: Yes</p>"
+                "<p>Scoring: Pass/Fail</p><p>Language: English</p><h2>Exam Structure</h2>"
+                "<p>The multiple-choice and performance-based sections each count 50%.</p>"
+                "<p>The lab has three challenges in a live virtual machine.</p>"
+                "<h2>Certification Learning Path</h2><p>Training recommendation</p>"
+                "<h2>NCP-AIO Exam Preparation Topics, Recommended Training and Reading</h2>"
+                + "<ul>" + "".join(f"<li>{d}</li>" for d in domains) + "</ul>"
+                + "".join(card(name, weight, name if i < 3 else domains[0], task)
+                          for i, (name, weight, task) in enumerate(zip(domains, weights, tasks)))
+                + "<h2>Practice Questions</h2><p>Outside objective scope</p><h2>Get Certified</h2>")
+        objectives = monitor.extract_nvidia_objectives(body)
+        self.assertTrue(objectives.endswith("Troubleshooting and Optimization\n23%\nDiagnose storage.\n"))
+        self.assertNotIn("Extra resources", objectives)
+        self.assertNotIn("Outside objective scope", objectives)
+        details = monitor.extract_nvidia_status(body)["skills_versions"]
+        self.assertIn("The multiple-choice and performance-based sections each count 50%.", details)
+        self.assertIn("The lab has three challenges in a live virtual machine.", details)
+        self.assertNotIn("Training recommendation", details)
+        for broken in (
+            body.replace('data-verticalnav-customtitle="Workload Management: 23%"', 'data-verticalnav-customtitle="Workload Management: 24%"'),
+            body.replace("Administration Potential Exam Topics:", "Unknown Potential Exam Topics:"),
+            body.replace("Diagnose storage.", ""),
+            body.replace("<h2>Practice Questions</h2>", ""),
+        ):
+            with self.subTest(broken=broken[-30:]), self.assertRaises(ValueError):
+                monitor.extract_nvidia_objectives(broken)
+        with self.assertRaises(ValueError):
+            monitor.extract_nvidia_status(body.replace("Exam Structure</h2>", "Other</h2>"))
+
+    def test_extracts_named_nvidia_potential_topics_and_limits(self) -> None:
+        code = "NCA-AIIO"
+        title = f"{code} Exam Preparation Topics and Recommended Reading"
+        def card(domain: str, weight: int, topics: list[str]) -> str:
+            items = "".join(f"<li>{topic}</li>" for topic in topics)
+            return (f'<h3 data-verticalnav-customtitle="{domain}: {weight}%">{domain}</h3>'
+                    f"<p>Overview of {domain}.</p>"
+                    f"<h4>{domain} Potential Exam Topics:</h4><ul>{items}</ul>"
+                    f"<p><strong>{weight}%</strong><br><strong>Exam Weight</strong></p>"
+                    f"<h4><button>Recommended Training and Suggested Reading on {domain}:</button></h4>"
+                    "<p>Suggested Reading</p><a href='/reading'>Unrelated resource</a>")
+        body = ("<p>NVIDIA-Certified Associate</p><h1>AI Infrastructure and Operations</h1>"
+                f"<p>({code})</p><h2>{title}</h2>"
+                "<ul><li>Essential AI Knowledge</li><li>AI Infrastructure</li><li>AI Operations</li></ul>"
+                + card("Essential AI Knowledge", 38, ["Explain the stack.", "Compare compute."])
+                + card("AI Infrastructure", 40, ["Choose hardware.", "Plan capacity."])
+                + card("AI Operations", 22, ["Describe monitoring.", "Choose metrics."])
+                + "<h2>Practice Questions</h2><p>Outside objective text.</p><h2>Get Certified</h2>")
+        wrong_heading = body.replace(">Essential AI Knowledge</h3>", ">Different domain</h3>")
+        with self.assertRaisesRegex(ValueError, "incomplete"):
+            monitor.extract_nvidia_objectives(wrong_heading)
+        result = monitor.extract_nvidia_objectives(body)
+        self.assertIn("Essential AI Knowledge\n38%\nExplain the stack.", result)
+        self.assertIn("AI Infrastructure\n40%\nChoose hardware.", result)
+        self.assertTrue(result.endswith("AI Operations\n22%\nDescribe monitoring.\nChoose metrics.\n"))
+        for unwanted in ("Suggested Reading", "Unrelated resource", "Outside objective", "Overview of"):
+            self.assertNotIn(unwanted, result)
+        for broken in (
+            body.replace("AI Infrastructure Potential Exam Topics:", "Unknown Potential Exam Topics:"),
+            body.replace("AI Operations Potential Exam Topics:", "Exam Topics:"),
+            body.replace("<li>Choose hardware.</li><li>Plan capacity.</li>", ""),
+            body.replace("<strong>22%</strong>","<strong>21%</strong>"),
+            body.replace("<strong>Exam Weight</strong>",""),
+        ):
+            with self.subTest(broken=broken[-70:]), self.assertRaisesRegex(ValueError, "incomplete"):
+                monitor.extract_nvidia_objectives(broken)
+
     def test_fetch_rejects_unsafe_url_before_opening(self) -> None:
         with patch.object(monitor, "open_public_https") as opener:
             for url in (
@@ -409,9 +515,37 @@ class ObjectiveExtractionTests(unittest.TestCase):
         )
         self.assertEqual([], status["upcoming_announcements"])
 
+    def test_oracle_outcomes_exclude_promotion_and_audience(self) -> None:
+        description = (
+            "<p>Welcome</p><h2>Upon completion of this Learning Path, you will be able to</h2>"
+            "<p>Write classes</p><p>Use modules</p><p>Handle exceptions</p>"
+            "<p>This course is intended for those who:</p><p>Know Java</p>"
+        )
+        self.assertEqual(monitor.oracle_scope_lines({"description": description}),
+                         ["Write classes", "Use modules", "Handle exceptions"])
+
+    def test_existing_uppercase_baseline_on_case_sensitive_runner(self) -> None:
+        directory = Path("snapshots")
+        legacy = directory / "COF-C03-official-objectives.txt"
+        with patch.object(Path, "exists", return_value=False), patch.object(
+            Path, "is_file", autospec=True, side_effect=lambda p: p.name == legacy.name
+        ):
+            self.assertEqual(monitor.snapshot_path(directory, "COF-C03").name, legacy.name)
+            self.assertEqual(monitor.snapshot_path(directory, "AZ-900").name,
+                             "az-900-official-objectives.txt")
+
+    def test_dated_skills_at_a_glance(self) -> None:
+        heading = "Skills at a glance as of January 2026"
+        body = "<p>See skills at a glance</p><h2>" + heading + "</h2>"
+        body += "".join(f"<p>Task {n}</p>" for n in range(12))
+        body += "<h2>Change log</h2><p>Older version</p>"
+        expected = [heading, *(f"Task {n}" for n in range(12))]
+        self.assertEqual(monitor.extract_skills_section(body).splitlines(), expected)
+
     def test_extracts_cisco_exam_baseline_and_status(self) -> None:
         body = """
         <html><body><main>
+          <p>200-301 CCNA - Cisco</p><p>Ask Cisco</p>
           <h1>200-301 CCNA</h1><h2>Cisco Certified Network Associate</h2>
           <h2>Overview</h2>
           <p>Implementing and Administering Cisco Solutions (200-301 CCNA)
@@ -423,6 +557,7 @@ class ObjectiveExtractionTests(unittest.TestCase):
           <h3>Duration</h3><p>120 minutes</p>
           <h3>Price</h3><p>$US300</p>
           <h2>Prepare for your exam</h2><p>Cisco U. learning path</p>
+          <h2>12 Days of Learning</h2><p>Sign up today</p>
           <h2>Get the most from your learning journey</h2>
           <p>Do not include this text.</p>
         </main></body></html>
@@ -431,7 +566,8 @@ class ObjectiveExtractionTests(unittest.TestCase):
         objectives = monitor.extract_cisco_objectives(body)
         status = monitor.extract_cisco_status(body)
 
-        self.assertIn("200-301 CCNA", objectives)
+        self.assertTrue(objectives.startswith("200-301 CCNA\n"))
+        self.assertNotIn("Sign up today", objectives)
         self.assertIn("Automation and programmability", objectives)
         self.assertNotIn("Do not include this text", objectives)
         self.assertIn("Duration: 120 minutes", status["skills_versions"])
@@ -464,6 +600,32 @@ class ObjectiveExtractionTests(unittest.TestCase):
         self.assertTrue(
             any("December 1, 2027" in item for item in status["upcoming_announcements"])
         )
+
+    def test_extracts_hashicorp_associate_study_tables(self) -> None:
+        for heading, terraform in [
+            ("Exam Content List - Terraform Associate 004", True),
+            ("Exam content list - Vault Associate (003)", False),
+        ]:
+            with self.subTest(heading=heading):
+                body = hashicorp_review_html(heading, terraform)
+                objectives = monitor.extract_hashicorp_objectives(body)
+                status = monitor.extract_hashicorp_status(body)
+                self.assertIn("1a\nTask 1a & context\n", objectives)
+                self.assertTrue(objectives.endswith("2d\nTask 2d & context\n"))
+                for unwanted in ("Extra reading", "Practice tutorial", "comparison text", "Ignore me", "API was added", "Continue studying"):
+                    self.assertNotIn(unwanted, objectives)
+                self.assertEqual(["Terraform Associate (004) - Product version tested: Terraform 1.12"] if terraform else [heading], status["skills_versions"])
+                self.assertEqual([], status["upcoming_announcements"])
+                broken = body.replace("<td><strong>2d</strong></td>", "<td><strong>2c</strong></td>")
+                with self.assertRaisesRegex(ValueError, "duplicate"):
+                    monitor.extract_hashicorp_objectives(broken)
+                with self.assertRaises(ValueError):
+                    monitor.extract_hashicorp_objectives(body.replace("<th>Tutorials</th>", "<th>Unexpected header</th>"))
+
+    def test_hashicorp_study_page_requires_current_terraform_version(self) -> None:
+        body = hashicorp_review_html("Exam Content List - Terraform Associate 004", True)
+        with self.assertRaisesRegex(ValueError, "product version"):
+            monitor.extract_hashicorp_status(body.replace("Tests on Terraform version 1.12", "Old version 1.12"))
 
     def test_extracts_hashicorp_terraform_associate_objectives(self) -> None:
         rows = "".join(

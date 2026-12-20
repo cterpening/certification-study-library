@@ -1,8 +1,12 @@
 # Certification Study Library
 
-An independent, AI-assisted library of certification study guides grounded in official objectives and registered public sources. The collection spans GitHub, Microsoft, HashiCorp, Databricks, AWS, and additional vendor catalogs as they expand. Each guide provides original explanations, practical exercises, source citations, readiness checks, and links to public learning resources.
+An independent, AI-assisted library of certification study guides grounded in official objectives and registered public sources. The collection covers cloud platforms, security, infrastructure, data, programming and enterprise applications. Each guide provides original explanations, practical exercises, source citations, readiness checks, and links to public learning resources.
 
 The project was created by [Chris Terpening](https://www.linkedin.com/in/christopherterpening/), an Azure-focused infrastructure architect and engineer who works as a consultant. He began by developing study guides for certifications he had already earned, then repeated that process and expanded it with AI assistance. The goal is to keep the library useful, update it roughly monthly when possible, and add more material as time permits and AI capabilities improve.
+
+The [November 23, 2026 refresh](docs/research/2026-11-23-library-refresh.md) covers 240 certification records across 26 providers, with sources and review status for each.
+
+**Website:** [Browse the searchable study library](https://cterpening.github.io/certification-study-library/)
 
 **Latest maintenance:** The [September 27, 2026 repository review](docs/research/2026-09-27-repository-maintenance.md) covers all 223 guides, October exam changes, Security+ V8, and source-access limits. The [recurring maintenance process](docs/AUTOMATION.md#complete-recurring-maintenance-review) produces a weekly review task and per-guide evidence.
 
@@ -11,6 +15,16 @@ The project was created by [Chris Terpening](https://www.linkedin.com/in/christo
 > **Independent project:** This repository is not affiliated with, sponsored by, or endorsed by AWS, GitHub, Microsoft, HashiCorp, Databricks, IBM, or any listed certification or training provider.
 
 > **Use the official blueprint:** Guides may contain errors or become outdated. The current official vendor exam guide is always authoritative. Recheck every item marked **VERIFY CURRENT** before relying on it.
+
+## How the library stays current
+
+1. **Detect:** GitHub Actions compares official exam blueprints with reviewed snapshots. It keeps future changes separate from what's active now.
+2. **Triage:** The monitor saves candidate differences and opens a GitHub issue. It lists sources it couldn't check separately. An unchecked exam does not count as unchanged.
+3. **Verify and review:** A maintainer checks the official sources before accepting a new snapshot or editing a guide. Substantial edits get a separate AI review against the evidence, followed by repository and site validation. A scan does not edit guides, open a pull request, or merge changes.
+
+**A real example:** In November, [one failed source check prevented the monitor from opening a review issue](https://github.com/cterpening/certification-study-library/issues/30). [The fix](https://github.com/cterpening/certification-study-library/pull/35) separated evidence delivery from run status. The next [scheduled run still reported a failure](https://github.com/cterpening/certification-study-library/actions/runs/48188247691), but it [queued 14 candidate differences and named three exams it could not check](https://github.com/cterpening/certification-study-library/issues/36). The candidates were still awaiting review, not published as accepted changes.
+
+See [Automation and maintenance](docs/AUTOMATION.md) for the schedules, reviewer roles, and validation steps.
 
 ## What this library is
 
@@ -276,8 +290,8 @@ The scheduled objective monitor:
 2. Selects the provider's registered objective adapter and extracts a normalized objective section.
 3. Records the published baseline labels and explicit future-update or retirement announcements.
 4. Compares both records with the reviewed snapshots in `data/objective-snapshots`.
-5. Proposes changed snapshots through a pull request.
-6. Creates a review task instead of mechanically rewriting a guide.
+5. Saves a report and candidate diff, and opens a review issue when it detects differences.
+6. Reports unchecked sources separately. The monitor does not edit guides, accept snapshots, or open or merge pull requests.
 
 See [Automation and maintenance](docs/AUTOMATION.md).
 

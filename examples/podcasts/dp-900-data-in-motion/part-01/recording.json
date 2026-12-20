@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "episode.mp3",
   "mp3_sha256": "d2207ee58bd8ccfc23e7e7ef70f6523ab0cfd97920da2ceb52df3c4bb0fb8543",
-  "package_manifest_sha256": "dce90ca3ef96fe4ddfd6fdf882b4705b40e9c80951b4de764c437af5cc18639a",
+  "package_manifest_sha256": "08d76a851c86f3020db5382086f0f97375ed676074fdcba20ac5403eb959df9a",
   "script_sha256": "485438c2b0d1514507cdb22c3894993521ebd25a3757daa0571595d55a7127d3",
   "transcript_sha256": "5f4bf96e58bed8b82451b69026d3860a6e4e67b248c628c66bd554577d3c6d00",
   "duration_seconds": 248.9251,
@@ -61,5 +61,10 @@
     "finding_disposition": "Three pronunciation pickups fixed a repeatable mishearing of “retry.” All three now decode correctly, as do 11:59 and 12:01. A complete-file ASR skip at a pause was resolved by a focused independent decode of seconds 99–122.9, which recovered “How many distinct admissions do you know about? Three messages. Two admissions.” Names have ordinary phonetic spelling variants. Disclosure and final sentence are present.",
     "material_omissions_or_number_changes_outstanding": 0,
     "human_listening_review": "pending"
+  },
+  "package_reconciliation": {
+    "date": "2026-12-20",
+    "original_package_manifest_sha256": "dce90ca3ef96fe4ddfd6fdf882b4705b40e9c80951b4de764c437af5cc18639a",
+    "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
   }
 }

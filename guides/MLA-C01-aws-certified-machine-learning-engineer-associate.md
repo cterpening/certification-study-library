@@ -5,25 +5,31 @@ official_blueprint: https://docs.aws.amazon.com/aws-certification/latest/machine
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
-review_status: source-validated
-last_verified: 2026-10-28
+review_status: review-required
+last_verified: 2026-12-20
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_checked: 2026-12-20
 ---
 
 # MLA-C01 AWS Certified Machine Learning Engineer - Associate Study Guide
 
-> **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** Objective coverage, citations, transition warnings, links, and exam-integrity compliance were reviewed again on September 28, 2026 against the available official PDF; current HTML blueprint access remains unresolved. This is not a guarantee that the guide is error-free or current after that date. See the [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#mla-c01-coverage-record). The [official MLA-C01 exam guide](https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf) is authoritative.
+**December 20, 2026 review.** This check covers the published scope and resource changes only. Full technical and human review remain pending.
+
+**Language-specific objectives (November 23, 2026).** AWS publishes MLA-C01 HTML outlines in Japanese, Korean and Simplified Chinese. Each lists domain weights of 28%, 26%, 22% and 24%. The English HTML route returns 404. The previously published official English PDF remains available. Use the version and language on your booking. [Sources and study resources](../docs/research/2026-11-23-refresh-24.md#mla-c01)
+
+> **Independent AI-assisted resource — HISTORICAL SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** Objective coverage, citations, transition warnings, links, and exam-integrity compliance were reviewed again on September 28, 2026 against the available official PDF; current HTML blueprint access remains unresolved. This is not a guarantee that the guide is error-free or current after that date. See the [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#mla-c01-coverage-record). The [official MLA-C01 exam guide](https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf) is authoritative.
 
 **Current baseline:** MLA-C01, four scored domains, 50 scored plus 15 unidentified unscored questions, and a 720 minimum scaled score<br>
-**Upcoming blueprint change:** **Retirement announced. September 28, 2026 is the last day to take MLA-C01 in English.** Korean, Japanese, and Simplified Chinese remain available until MLA-C02 general availability. The September announcement gives **January 14, 2027 as the planned date**, while the credential page still says **TBD**; recheck the language-specific appointment before relying on that date. Registration for MLA-C02 opened September 1; its English-only beta delivery code is **ME1-C02**, with delivery beginning September 29. Verify the live [certification page](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) before booking.<br>
+**Retirement announced.** AWS gives January 13, 2027 as the all-language cutoff. English delivery dates conflict. See the appointment guidance below.<br>
 **Replacement:** [MLA-C02 study guide](MLA-C02-aws-certified-machine-learning-engineer-associate.md), which links its official blueprint. New learners should normally prepare for MLA-C02. This page exists for candidates already scheduled for C01 and for historical/reference use; passing C01 earns the certification, not an automatic exam-version conversion.<br>
 **Important freshness boundary:** MLA-C01 emphasizes traditional ML engineering and MLOps, with limited foundation-model selection/fine-tuning context. MLA-C02 explicitly adds generative AI, Amazon Bedrock, foundation-model development, agentic workflows, and their operations. Do not assume a C01 course covers C02 merely because the credential name is unchanged.<br>
 **Official source:** [AWS Certified Machine Learning Engineer - Associate exam guide](https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf)
 
+**English guide access, November 23.** The old C01 HTML guide returned 404. The [AWS credential page](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) still identifies non-English C01 delivery during the English-only C02 beta. Use the [23-page official C01 guide](https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf) for the historical scope. [November sources](../docs/research/2026-11-23-refresh-04.md#mla-c01)
+
 ## Living-guide watch — September 28, 2026
 
-**Transition evidence:** The [September announcement](https://aws.amazon.com/blogs/training-and-certification/september-2026-new-offerings/) gives a January 14, 2027 plan, but the credential page still leaves GA registration and delivery as TBD. English C01 ends September 28; the other three languages follow GA. Existing credentials retain their original validity.
+**Transition evidence:** The [September announcement](https://aws.amazon.com/blogs/training-and-certification/september-2026-new-offerings/) gives a January 14, 2027 plan, but the credential page still leaves GA registration and delivery as TBD. The September guidance gave September 28 as the English cutoff. See the December conflict note before scheduling. Existing credentials retain their original validity.
 
 **Blueprint access gap:** The C01 HTML landing page and all four domain pages returned 404 during this review. The [official static PDF, version 1.0](https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf), remained accessible: all 70 detailed skill bullets were mapped, with knowledge requirements read alongside them. This is a historical baseline, not confirmation that no later revision exists. Keep the automated HTML check unresolved until AWS restores or identifies its replacement; do not replace C01 objectives with C02's. The [review report](../docs/research/2026-09-28-mla-c01-deep-review.md) records the evidence.
 
@@ -33,7 +39,7 @@ upcoming_change_checked: 2026-10-28
 
 ## Current guide watch — October 28, 2026
 
-English delivery of MLA-C01 ended September 28, 2026. AWS says Japanese, Korean and Simplified Chinese delivery continues during the MLA-C02 beta until the standard MLA-C02 launch on January 14, 2027. This guide preserves the C01 blueprint for historical/current non-English candidates; English candidates should prepare against MLA-C02 instead. The retired C01 guide URL now returns 404, so its preserved objective snapshot is the reference for this guide. [AWS September 2026 certification update](https://aws.amazon.com/blogs/training-and-certification/september-2026-new-offerings/)
+**VERIFY CURRENT — conflicting dates.** The [AWS certification page](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) gives January 13, 2027 as the final day for MLA-C01 in all languages. Its older English cutoff and the [version comparison](https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/mla-02-comparison.html) give September 28, 2026 for English. Confirm the code, language and date in the scheduler before paying. Do not assume that an English C01 seat is available.
 
 ## How to use this guide
 
@@ -526,7 +532,7 @@ This is **not a complete list**, and it is not meant to be consumed end to end. 
 | [Machine Learning Lens](https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/machine-learning-lens.html) | Public | 4–8 hours selected lifecycle review |
 | [Pluralsight MLA-C01 path](https://www.pluralsight.com/paths/aws-certified-machine-learning-engineer-associate-mlac01) | Paid/trial | 20 hours; five courses, eight labs, and practice exam listed |
 | [AWS Certified Machine Learning Engineer Study Guide](https://www.oreilly.com/library/view/aws-certified-machine/9781394319954/) by Dario Cabianca | Paid/subscription | Allow 15–25 hours as a reading estimate; current edition, length and test-bank access were not reverified |
-| [LinkedIn Learning MLA-C01 Cert Prep](https://www.linkedin.com/learning/aws-certified-machine-learning-engineer-associate-mla-c01-cert-prep) | Paid/trial | 24h 58m plus exercises |
+| [LinkedIn Learning MLA-C02 Cert Prep](https://www.linkedin.com/learning/aws-certified-machine-learning-engineer-associate-mla-c02-cert-prep) | Paid subscription or trial | 30h 56m, released October 15, 2026. The course follows MLA-C02; use the official C01 guide for C01 preparation. |
 | [Nikolai Schuler MLA-C01 course](https://www.udemy.com/course/aws-certified-machine-learning-engineer-associate-mla-c01-exam-prep/) | Paid | About 25–35 hours including demos and one practice exam; verify displayed runtime |
 | [Stéphane Maarek and Abhishek Singh MLA-C01 practice exams](https://www.udemy.com/course/practice-exams-aws-certified-machine-learning-engineer-associate/) | Paid | Allow 6–10 hours for practice and rationale review; current bank size was not reverified |
 | [MLA-C01 full course by Tech With Lucy](https://www.youtube.com/watch?v=bUHJ8IPakQY) | Public | Allow 4–8 hours including pauses; runtime and video contents were not reverified |

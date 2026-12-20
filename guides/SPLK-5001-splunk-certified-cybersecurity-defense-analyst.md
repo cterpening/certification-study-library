@@ -5,15 +5,17 @@ official_blueprint: https://www.splunk.com/en_us/training/certification-track/sp
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
-review_status: source-validated
-last_verified: 2026-10-29
+review_status: review-required
+last_verified: 2026-12-20
 upcoming_change_status: none-announced
 upcoming_change_checked: 2026-10-29
 ---
 
 # Splunk Certified Cybersecurity Defense Analyst Study Guide
 
-> **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** The September 29, 2026 [deep review](../docs/research/2026-09-29-splk-5001-deep-review.md) maps all 24 public blueprint objectives, answers 40 original prompts and includes three worked scenarios plus 49 executed offline Python checks. Eight Splunk activities remain proposed; no Splunk, ES or SOAR instance was used. See the [coverage record](../docs/SOURCE-VALIDATION.md#splk-5001-coverage-record).
+**December 20, 2026 review.** This check covers the published scope and resource changes only. Full technical and human review remain pending.
+
+> **Independent AI-assisted resource — HISTORICAL SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** The September 29, 2026 [deep review](../docs/research/2026-09-29-splk-5001-deep-review.md) maps all 24 public blueprint objectives, answers 40 original prompts and includes three worked scenarios plus 49 executed offline Python checks. Eight Splunk activities remain proposed; no Splunk, ES or SOAR instance was used. See the [coverage record](../docs/SOURCE-VALIDATION.md#splk-5001-coverage-record).
 
 **Current baseline:** The Cyber Landscape, Frameworks, and Standards (10%); Threat and Attack Types, Motivations, and Tactics (20%); Defenses, Data Sources, and SIEM Best Practices (20%); Investigation, Event Handling, Correlation, and Risk (20%); SPL and Efficient Searching (20%); Threat Hunting and Remediation (10%). The blueprint warns that related topics can appear and its guidelines can change without notice.<br>
 **Exam contract:** Splunk lists an intermediate, 66-question multiple-choice exam with 75 total minutes, including three minutes for the exam agreement. The live page lists $130 USD per attempt and Pearson VUE delivery. There is no prerequisite exam, but the blueprint recommends Power User-level Splunk Enterprise knowledge.<br>
@@ -573,7 +575,6 @@ This is not a complete list, and it is not a prescription to consume everything.
 | Maintained expert walkthroughs for detection, investigation, threat intelligence, hunting and response | [Splunk Lantern security use cases](https://lantern.splunk.com/Security_Use_Cases) | Public | 4–12 hr selected cases |
 | Inspect analytic stories, data dependencies, tests, mappings and playbooks as content—not hidden exam questions | [Splunk Security Content](https://research.splunk.com/) | Public | 3–8 hr selected stories/detections |
 | Official demonstrations; begin with the two Security Domain videos named by the blueprint | [Splunk How-To YouTube](https://www.youtube.com/@SplunkHowTo) | Free/YouTube | 4–10 hr selected playlists |
-| Public January 2026 listing; lesson interiors unreviewed; short visual orientation to Splunk security, ES, SOAR and investigations; not full blueprint coverage | [Splunk 9: Introduction to Splunk for Security Detection and Monitoring](https://www.pluralsight.com/courses/splunk-9-splunk-security-introduction) | Paid | 1 hr 36 min |
 | Public page blocked; prior metadata unverified; broad SPL/core foundation for learners below Power User level; supplement security and ES domains | [The Complete Splunk Beginner Course](https://www.udemy.com/course/splunker/) | Paid | Previously listed 3 hr 45 min; not reverified |
 | Durable hypothesis, data, workflow and program concepts; not Splunk product or exam-contract authority | [Threat Hunting](https://www.oreilly.com/library/view/threat-hunting/9781492028260/) | Paid/O'Reilly | 4–7 hr estimate |
 | Public scope and five-stage access boundary | [The Art of Investigation description](https://www.splunk.com/en_us/pdfs/training/the-art-of-investigation-course-description.pdf) | Public PDF; actual course access varies | Three ride-alongs total 3 hr 20 min–4 hr 45 min; excludes introduction and quiz |

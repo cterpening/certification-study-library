@@ -7,8 +7,8 @@ generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
 last_verified: 2026-10-28
-upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_status: scheduled
+upcoming_change_checked: 2026-12-20
 ---
 
 # AB-730 AI Business Professional Study Guide
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-10-28
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 refresh maps all 41 detailed objectives in the October 20, 2026 English outline. See the [current deep-review evidence](../docs/research/2026-10-28-microsoft-wave1-deep-review.md#ab-730) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#ab-730-coverage-record). Microsoft's [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730) is authoritative. Live product labs and human review remain pending; public-source review does not guarantee correctness.
 
 **Current English baseline:** Skills measured as of October 20, 2026. The former July 22 snapshot is preserved with the historical reviews.<br>
-**Blueprint status (checked October 28, 2026):** The October 20 date has passed. The four-domain outline below is current English scope; no later revision is announced on the checked study guide. Localized exams can lag English updates, so verify the outline for your appointment language.<br>
+**English update effective January 11, 2027.** Compare Copilot Chat, Cowork and prebuilt agents. Microsoft now uses Microsoft Copilot in the prompts and collaboration domains. The four weights stay the same. Use the [new outline](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730) for appointments from that date. Verify localized versions separately.<br>
 **Lifecycle:** The [AI Business Professional credential](https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/) and 45-minute exam are active; the credential page currently lists 13 languages. Recheck the revision date for your exam language.<br>
 **Official source:** [AB-730 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730)
 
@@ -605,7 +605,7 @@ This is a selective starting set, not a complete list and not a requirement to c
 
 - **Primary route:** [Microsoft Learn AB-730T00](https://learn.microsoft.com/en-us/training/courses/ab-730t00) and the linked [Enhance business workflows with AI path](https://learn.microsoft.com/en-us/training/paths/transform-business-workflows-with-ai/). It now lists four modules: content, data/visuals, meetings/collaboration, and Cowork. It is no longer the earlier six-module listing; use the full course and objective map to identify remaining fundamentals and prompt-management needs.
 - **Targeted current-scope reading:** [Get ready to work with Microsoft Copilot](https://learn.microsoft.com/en-us/training/modules/get-ready-work-microsoft-365-copilot/) introduces Work IQ, protection and prompting. [Get more done with Copilot Cowork](https://learn.microsoft.com/en-us/training/modules/delegate-work-copilot-cowork/) has ten units; selected how-it-works, guardrails and a 15-minute exercise entry were inspected. Use synthetic data and a plan/progress/result worksheet. The course's simple approval description must be read alongside product documentation on existing session approvals and preauthorization; the module is not proof that every action prompts again. No exercise launcher or tenant task was run.
-- **Readiness:** [free official Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/practice/assessment?assessment-type=practice&assessmentId=650120434&practice-assessment-type=certification) and [official AB-730 prep video](https://www.youtube.com/live/T_Y3GTEb8pY). Use the assessment diagnostically; investigate every miss in first-party documentation.
+- **Readiness:** [AB-730 Practice Assessment on Microsoft AI Skills Navigator](https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-2f2cc43d5ed0f16864f60719ec39ebfd17a4918401cbedbecfdf6065d6330c5e) (free; sign-in required) and [official AB-730 prep video](https://www.youtube.com/live/T_Y3GTEb8pY). Use the assessment diagnostically; investigate every miss in first-party documentation.
 - **Structured subscription path:** [Pluralsight AB-730](https://www.pluralsight.com/paths/ab-730-ai-business-professional) now lists three courses totaling 4h26: 1h16 fundamentals (August 22), 1h45 prompts/conversations (September 11) and 1h25 business-content training (October 6), plus a practice exam. The path remains in production and its three-domain description does not establish complete October 20 coverage.
 - **Live guided preparation:** [O'Reilly AB-730 Crash Course](https://www.oreilly.com/live-events/microsoft-ai-business-professional-ab-730-crash-course/0642572353940/0642572353933/) by Renaldi Gondosubroto has a 180-minute teaching/exercise agenda plus breaks. It still describes three domains and custom-agent construction; verify October coverage, the actual event date and local start/end time before enrolling.
 - **Paid assessment:** [MeasureUp AB-730](https://www.measureup.com/microsoft-ab-730-ai-business-professional-practice-test.html), 110 questions released June 2026. Its generic overview text incorrectly mentions Azure AI workloads, while its detailed mapping follows the earlier three-domain AB-730 scope. Neither establishes coverage of the new October agent domain; verify revision coverage before purchase.

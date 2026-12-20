@@ -5,12 +5,17 @@
   "notes": "Reviewed zone and region boundaries, the end-to-end booking path, and the shortfall of 20 bookings per minute. Rechecked the episode-specific opening and spoken diagram.",
   "reviewed_at": "2026-11-25T02:01:42.557133+00:00",
   "script_sha256": "59d65cfeb7e9ef7cbba5193ebb0ccdc70a1e25b3562e4f7886d04e66510d93e0",
-  "package_manifest_sha256": "3e6b56574ea145ced10c72b61e4c17b1742e45653af4cc4dbdaf16c4900c85f1",
+  "package_manifest_sha256": "97c41b7e0cd93353e2ed65684be353a810c46275c61a98f1d74357d4fd98c4e2",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation",
   "package_rebind": {
     "previous_manifest_sha256": "0128dce7ca20366139a6bf667c7f5dfde2bf3091537f23a903e3de8625a42791",
     "checked_on": "2026-11-25",
     "kind": "ai",
     "notes": "A fresh-context reviewer compared this unit, guide chapter, flashcard, diagram, script, transcript and recording with the previously reviewed versions after part 2 changed. The original script review and audio check still apply."
+  },
+  "package_reconciliation": {
+    "date": "2026-12-20",
+    "original_package_manifest_sha256": "3e6b56574ea145ced10c72b61e4c17b1742e45653af4cc4dbdaf16c4900c85f1",
+    "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
   }
 }

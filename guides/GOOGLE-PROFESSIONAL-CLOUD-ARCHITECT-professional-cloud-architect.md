@@ -16,12 +16,12 @@ upcoming_change_checked: 2026-10-28
 > **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** Objective coverage, citations, volatility labels, links, and exam-integrity compliance were checked on October 28, 2026. Human review is still pending. See the [coverage record](../docs/SOURCE-VALIDATION.md#google-professional-cloud-architect-coverage-record). The [official certification page](https://cloud.google.com/learn/certification/cloud-architect) and [detailed exam guide](https://services.google.com/fh/files/misc/professional_cloud_architect_exam_guide_english.pdf) are authoritative.
 
 **Current baseline:** Six domains weighted approximately 25%, 17.5%, 17.5%, 15%, 12.5%, and 12.5%; actual seven-page guide and all four case-study PDFs read October 28, 2026; 101 mapped statements (96 bullets plus five standalone objectives) under 22 numbered objectives<br>
-**Published change notice:** Google says the exam was updated for recent branding changes and directs candidates to the exam guide for current product names. No future effective date is announced.<br>
+**December 20 scope check.** The earlier branding notice no longer appears in the monitored text. The six-domain objective digest is unchanged.<br>
 **Official source:** [Certification page](https://cloud.google.com/learn/certification/cloud-architect) · [exam guide](https://services.google.com/fh/files/misc/professional_cloud_architect_exam_guide_english.pdf) · [Architecture Center](https://cloud.google.com/architecture)
 
 ## Refresh check — October 28, 2026
 
-Google’s live page still lists the six architecture abilities and says the exam was updated for recent product-branding changes. Google’s certification hub separately notes broader Next ’26 exam-guide updates; it does not name a new PCA effective date or domain set. Keep the official PCA PDF linked below as the scope authority and map legacy product names to current documentation only when needed. Google lists both a renewal exam and eligible Google Skills course/badge route for active holders. [PCA certification page](https://cloud.google.com/learn/certification/cloud-architect) · [certification hub](https://cloud.google.com/learn/certification).
+At the October check Google listed six architecture abilities and said the exam was updated for recent product-branding changes. Google’s certification hub separately notes broader Next ’26 exam-guide updates; it does not name a new PCA effective date or domain set. Keep the official PCA PDF linked below as the scope authority and map legacy product names to current documentation only when needed. Google lists both a renewal exam and eligible Google Skills course/badge route for active holders. [PCA certification page](https://cloud.google.com/learn/certification/cloud-architect) · [certification hub](https://cloud.google.com/learn/certification).
 
 ## How to use this guide
 
@@ -536,7 +536,7 @@ This is **not a complete list**, and it is not meant to be consumed in full. Pic
 | [Whizlabs Professional Cloud Architect](https://www.whizlabs.com/google-cloud-certified-professional-cloud-architect/) | Paid; limited free material may vary | Full current catalog not exposed; verify before purchase | Direct fetch returned a title-only shell, so course/lab quantities and current objective alignment were not verified |
 | [Well-Architected Framework](https://cloud.google.com/architecture/framework) and [Architecture Center](https://cloud.google.com/architecture) | Public | 12–30h targeted reading | Production tradeoffs and all six cross-cutting pillars |
 
-A current [Pluralsight PCA path](https://www.pluralsight.com/paths/google-certified-professional-cloud-architect-by-pluralsight) lists seven Victor Dantas courses and four labs. The course cards total **7h17m**; the labs total **2h30m** (regional MIG, hybrid zero trust, cost/storage lifecycle, and reliability/rollouts), or **9h47m** versus the rounded 10-hour header. The cost/storage lab is dated October 22, 2026. Compare current AI/agent/case objectives explicitly; public titles and dates do not establish complete paid-lesson coverage. No verified MeasureUp PCA item is added.
+A current [Pluralsight PCA path](https://www.pluralsight.com/paths/google-certified-professional-cloud-architect-by-pluralsight) lists seven courses, seven labs, a practice exam and 13 hours in total. Compare current AI/agent/case objectives explicitly; public titles and dates do not establish complete paid-lesson coverage. No verified MeasureUp PCA item is added.
 
 ### Current-version gap checklist
 

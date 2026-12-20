@@ -6,19 +6,20 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-10-28
-upcoming_change_status: scheduled
-upcoming_change_checked: 2026-11-20
+last_verified: 2026-12-20
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-20
 ---
 
 # AB-410 Building Intelligent Applications Study Guide
+
+**Review status.** The November 23 check covered the published exam information and the resources updated below. The previous full source review is historical. Full validation of this revision is pending.
 
 [November 20 source check and study resources](../docs/research/2026-11-20-microsoft-refresh-group-01.md#ab-410)
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles this complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-05.md#ab-410) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#ab-410-coverage-record). Source limits and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410) is authoritative.
 
-**Current baseline:** Official study guide last updated October 16, 2026; Microsoft does not publish a separate skills-effective date on this blueprint. The 48 detailed objectives match the accepted objective wording.<br>
-**Upcoming English outline — December 18, 2026.** Use the current objective map for preparation before that date. Check the language and version for your appointment. The [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-01.md#ab-410) identify the announced edition and its domain weights.<br>
+**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410) now lists these skills. **VERIFY CURRENT** for other languages. The December 20 check covers scope, with full technical and human review pending.<br>
 **Lifecycle:** The 120-minute exam, currently listed in 13 languages, and [Intelligent Applications Builder Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/intelligent-applications-builder-associate/) are active. The adjacent Power Platform Functional Consultant Associate credential [retired August 31, 2026](https://learn.microsoft.com/en-us/credentials/support/credential-retirement); Microsoft's [retired-course catalog](https://learn.microsoft.com/en-us/credentials/certifications/retired-courses) names AB-410T00 as the replacement for the retired PL-200T00 course, not as a one-to-one replacement statement for every PL-200 credential outcome.<br>
 **Official source:** [AB-410 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410)
 
@@ -40,11 +41,11 @@ Build a small solution in a disposable developer environment. Use both a model-d
 
 ### Living-guide watch — September 28, 2026
 
-The [September 28 deep review](../docs/research/2026-09-28-ab-410-deep-review.md) maps **48 unchanged detailed objectives**. The accepted snapshot's presentation was normalized after comparison; historical evidence bytes remain archived. That September 28 review introduced six worked examples, ten labs and 48 answered checks. Its validation used offline arithmetic, sets and synthetic records. The October 28 worked additions are source-based proposed workflows; no tenant, flow, Power Fx runtime, model, deployment or paid lesson was executed for this refresh.
+The [September 28 deep review](../docs/research/2026-09-28-ab-410-deep-review.md) maps **48 objectives from the September edition**. The accepted snapshot's presentation was normalized after comparison; historical evidence bytes remain archived. That September 28 review introduced six worked examples, ten labs and 48 answered checks. Its validation used offline arithmetic, sets and synthetic records. The October 28 worked additions are source-based proposed workflows; no tenant, flow, Power Fx runtime, model, deployment or paid lesson was executed for this refresh.
 
 The prompt-knowledge documentation contains an unresolved SAP support discrepancy: its connector instructions mention SAP, but its limitations list omits it. Treat that path as unverified rather than promising support. Other listed connectors still require their documented execution context and permissions.
 
-Before following an older Power Apps, Power Automate, or Power Virtual Agents exercise, check Microsoft's [Power Platform deprecation ledger](https://learn.microsoft.com/en-us/power-platform/important-changes-coming). For current agent-building terminology, compare the blueprint with the [GitHub Copilot Harness agent overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview). A renamed surface or retired client does not by itself change the underlying exam objective; record the current object, supported replacement, and security boundary.
+Before following an older Power Apps, Power Automate, or Power Virtual Agents exercise, check Microsoft's [Power Platform deprecation ledger](https://learn.microsoft.com/en-us/power-platform/important-changes-coming). For current agent-building terminology, compare the blueprint with the [Microsoft Copilot harness agent overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview). A renamed surface or retired client does not by itself change the underlying exam objective; record the current object, supported replacement, and security boundary.
 
 Future business-application features now move to the [AI at Work roadmap](https://www.microsoft.com/en-us/microsoft-365/roadmap) under the [September 2026 transition](https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/08/25/one-always-on-roadmap-dynamics-365-power-platform-and-dataverse-join-the-ai-at-work-roadmap/). Treat roadmap dates as volatile planning evidence. The independent courses listed later are useful for a second explanation and guided build, but their screenshots and names require validation against Microsoft Learn.
 
@@ -96,7 +97,9 @@ An environment separates apps, flows, connections, agents, and usually a Dataver
 
 Recommend the type together with region/data residency, security group, Dataverse requirement, capacity, licensing, DLP, managed-environment rules, backup/recovery, release ring, and maker/admin ownership. Environment roles do not automatically grant Dataverse data access; Dataverse security must be designed separately.
 
-### Apply a solution and ALM strategy
+### Deploy a solution and ALM strategy
+
+**Deployment check.** Promote a test solution through a pipeline. Bind the target connection reference and environment variable, then run a flow as a test user. A successful import with a failed downstream action calls for a check of the target identity and permissions. Record the version and rollback plan before approval.
 
 A solution is the transport and dependency boundary for tables, apps, flows, prompts, models, connection references, environment variables, and other components. Develop in an unmanaged solution, export a managed build for downstream test and production, and keep source control and release evidence. A managed solution discourages direct downstream customization; it does not eliminate operational change or supply a data rollback automatically.
 
@@ -242,7 +245,7 @@ The blueprint includes creating a Copilot Studio agent from a canvas app. Define
 
 The [app-to-agent procedure](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/agent-builder) extracts metadata and convertible actions from a **canvas app**, then requires review and Copilot Studio testing/publishing. Missing connections can leave actions absent. Its prerequisites include Dataverse, the publish-AI setting, a supported Copilot Studio solution version and allowing unmanaged customization in the authoring environment. Do not weaken production controls to reproduce a tutorial.
 
-Keep that creation route distinct from [Copilot Studio harness selection](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview). Current GitHub Copilot harness agents and standard agents cannot simply be transferred between harnesses. The name identifies Copilot Studio technology; it does not imply that the agent runs in the GitHub Copilot service. Verify the chosen harness's tools, billing and publishing support.
+For a reasoned workflow, a customer voice or chat service, or a structured topic flow, compare the Microsoft Copilot, Customer Conversation and standard runtimes in [Copilot Studio harness selection](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview). The [preview upgrade](https://learn.microsoft.com/en-us/microsoft-copilot-studio/upgrade-to-microsoft-copilot-from-standard-harness) creates a separate Microsoft Copilot harness agent from a standard-harness agent. Review the migration report, tools, billing, grounding and publishing support before rollout. Microsoft Copilot harness agents cannot transfer back to the standard harness.
 
 Test benign, ambiguous, unsupported, sensitive, adversarial, and prompt-injection inputs. Verify citations or grounding where available, authorization for every action, confirmation before consequential operations, and a useful fallback when confidence is low. Monitor task success, unsafe output, tool failures, latency, cost, and human escalation—not just whether the agent produced fluent text.
 
@@ -545,9 +548,9 @@ If an answer is only a feature name, deepen it: state the requirement, data, ide
 | Term or phrase | Meaning |
 |---|---|
 | [Environment](#recommend-an-environment-and-governance-boundary) | A managed boundary containing an application's Dataverse data, apps, flows and security configuration. |
-| [Application lifecycle management (ALM)](#apply-a-solution-and-alm-strategy) | The practices used to version, test, promote and maintain a solution across environments. |
-| [Environment variable](#apply-a-solution-and-alm-strategy) | A named deployment setting whose value can differ by environment while the solution logic stays reusable. |
-| [Connection reference](#apply-a-solution-and-alm-strategy) | A solution component that lets an integration bind to a connection appropriate to the target environment. |
+| [Application lifecycle management (ALM)](#deploy-a-solution-and-alm-strategy) | The practices used to version, test, promote and maintain a solution across environments. |
+| [Environment variable](#deploy-a-solution-and-alm-strategy) | A named deployment setting whose value can differ by environment while the solution logic stays reusable. |
+| [Connection reference](#deploy-a-solution-and-alm-strategy) | A solution component that lets an integration bind to a connection appropriate to the target environment. |
 | [Dataverse relationship](#build-a-dataverse-model-from-business-meaning) | A defined association between business records, such as one customer having many service requests. |
 | [Dataverse table](#build-a-dataverse-model-from-business-meaning) | A definition of a business entity's records, columns and relationships. |
 | [Primary key](#build-a-dataverse-model-from-business-meaning) | The identifier that uniquely distinguishes each record in a table. |

@@ -5,24 +5,26 @@ official_blueprint: https://learn.snowflake.com/en/certifications/snowpro-GenAI-
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
-review_status: source-validated
-last_verified: 2026-10-28
-upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+review_status: review-required
+last_verified: 2026-12-20
+upcoming_change_status: retirement-announced
+upcoming_change_checked: 2026-12-20
 ---
 
 # SnowPro Specialty: Gen AI (GES-C02) Study Guide
 
-> **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** Public scope, citations, links, lifecycle evidence and exam-integrity compliance were checked October 28, 2026. See the [coverage record](../docs/SOURCE-VALIDATION.md#ges-c02-coverage-record).
+**December 20, 2026 review.** This check covers the published scope and resource changes only. Full technical and human review remain pending.
+
+> **Independent AI-assisted resource — HISTORICAL SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** Public scope, citations, links, lifecycle evidence and exam-integrity compliance were checked October 28, 2026. See the [coverage record](../docs/SOURCE-VALIDATION.md#ges-c02-coverage-record).
 
 **Current baseline:** GES-C02 is the active SnowPro Specialty: Gen AI exam. Snowflake publishes four abilities and recommends one or more years of enterprise Gen AI experience with Snowflake. Prior data-engineering and SQL knowledge are assumed; the candidate profile says applicants may have Python proficiency.<br>
-**Upcoming change:** No future revision or retirement announcement was present on the checked official page October 28, 2026.<br>
+**Choose the right edition.** The [Snowflake transition FAQ](https://publish-p93462-e887935.adobeaemcloud.com/content/dam/GenAIGES-C03FAQS.pdf) schedules GES-C03 for January 20, 2027 and GES-C02 retirement for February 28, 2027. During the overlap check the code on your booking. This guide covers C02. For C03, review the agent lifecycle and governance requirements and check the revised scope before spending time on third-party models in Snowpark Container Services.<br>
 **Public scope boundary:** Snowflake distributes the detailed study guide through a web form. This guide maps the four live public abilities to current first-party documentation; it does not reconstruct inaccessible subobjectives or weights. Reconcile it with the official guide you receive before scheduling.<br>
 **Credential contract:** The [public certification catalog](https://learn.snowflake.com/en/certifications/) lists Specialty attempts at USD 225. Current policy says SnowPro certifications expire after two years, uses a 0–1000 scale with 750 passing, and defines renewal and retake rules. 750 is a scaled score, not a statement that 75% of questions is sufficient. Confirm price, format, question count, delivery, language, policy and accommodations at registration. [Program policies](https://learn.snowflake.com/en/pages/snowpro-policies/) govern eligible renewal before expiration; an expired credential cannot use the continuing-education route. Failed attempts require a seven-day wait, with at most four retakes in twelve months.
 
 ## Refresh check — October 28, 2026
 
-Snowflake continues to list **GES-C02** as its Gen AI Specialty exam. The public profile retains four abilities spanning Gen AI principles, Cortex AI/LLMs, open-source model work with Snowpark Container Services and Model Registry, and document processing. It recommends one or more years of enterprise Snowflake Gen AI experience and says prior data engineering/SQL knowledge is assumed. The official [catalog](https://learn.snowflake.com/en/certifications/) currently shows no GES-C02 retirement notice; use the linked study guide for detailed scope.
+Snowflake continues to list **GES-C02** as its Gen AI Specialty exam. The public profile retains four abilities spanning Gen AI principles, Cortex AI/LLMs, open-source model work with Snowpark Container Services and Model Registry, and document processing. It recommends one or more years of enterprise Snowflake Gen AI experience and says prior data engineering/SQL knowledge is assumed. The official [catalog](https://learn.snowflake.com/en/certifications/) showed no GES-C02 retirement notice at that October check; use the linked study guide for detailed scope.
 
 A recent official example relevant to multimodal document work is Cortex AI_SUMMARIZE, announced in public preview September 14 for summarizing text, images, and documents. Treat it as a changing preview feature and a practical example; it does not alter the four public exam abilities or establish that this preview is required. [Release note](https://docs.snowflake.com/en/release-notes/2026/other/2026-09-14-ai-summarize-multimodal-preview).
 
@@ -167,7 +169,7 @@ For batch inference, design deterministic versioned inputs and outputs with idem
 
 ## 4. Build, manage and optimize document parsing pipelines
 
-**VERIFY CURRENT:** Older course notebook instructions need migration review. The [legacy-notebook notice](https://docs.snowflake.com/en/release-notes/bcr-bundles/un-bundled/bcr-disable-legacy-notebooks) states creation was disabled September 1, 2026 and run/edit removal is planned for November; view/export and migration paths are distinct. No notebook was created, executed or migrated during this review.
+**VERIFY CURRENT.** Snowflake schedules the general cutoff for creating legacy notebooks for April 30, 2027 and full deprecation for May 31, 2027. Accounts with no legacy notebook activity in the 60 days before November 1, 2026 already have creation disabled. Practise migration in Workspaces and check the account before an exercise. [legacy-notebook notice](https://docs.snowflake.com/en/release-notes/bcr-bundles/un-bundled/bcr-disable-legacy-notebooks)
 
 ### Start with a document contract
 
@@ -473,7 +475,7 @@ These are original answered study prompts, not exam items. Explain each answer u
 32. **What separates Registry USAGE and READ?** USAGE supports warehouse inference without internal inspection; READ covers container inference and metadata under the documented model path.
 33. **Does a model appearing in the UI prove Registry API support?** No. Cortex fine-tuned model visibility and API management support differ.
 34. **What must a model rollback restore?** A compatible model/tokenizer/prompt/image/dependency/endpoint/caller bundle, with observed outputs and quality.
-35. **What notebook course instructions need updating?** Legacy creation was disabled in September and run/edit removal is planned for November; verify migration/export paths.
+35. **What notebook course instructions need updating?** Snowflake schedules the general cutoff for creating legacy notebooks for April 30, 2027 and full deprecation for May 31, 2027. Accounts with no legacy notebook activity in the 60 days before November 1, 2026 already have creation disabled. Practise migration in Workspaces and check the account before an exercise. [Snowflake notice](../docs/research/2026-11-23-refresh-07.md#ges-c02)
 36. **What is AI_PARSE_DOCUMENT’s default mode?** OCR. Explicitly request LAYOUT when structure/images are needed.
 37. **What is its ordinary return type and failure behavior?** A JSON-formatted string, or SQL NULL for a failed row; successful rows can still complete.
 38. **What changes with return_error_details?** An object wrapper provides value, error and metadata; inspect nulls/errors and document-level results.

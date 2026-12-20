@@ -58,7 +58,7 @@ Functions suit bounded event-driven work; API Gateway provides a managed API bou
 
 Treat Terraform configuration, provider constraints, modules, state, plans, policies, and promotion as one delivery system. Pin intentional versions, make inputs and outputs clear, protect remote state, and review saved plans before applying. Separate reusable modules from environment composition and avoid secrets in configuration, state, logs, or outputs.
 
-Resource Manager provides managed Terraform stacks, jobs, state, configuration sources, drift detection, and private endpoints. Check that the identity running the job has permission to operate on the target resources. [Oracle Resource Manager permissions evidence](../docs/research/2026-11-24-key-terms.md#oracle-resource-manager-job-permissions) A successful apply is not sufficient evidence: verify service behavior, alarms, policy boundaries, and rollback or forward-fix options.
+Resource Manager provides managed Terraform stacks, jobs, state, configuration sources, drift detection, and private endpoints. Give the stack principal only the permissions needed by its resources. A successful apply is not sufficient evidence: verify service behavior, alarms, policy boundaries, and rollback or forward-fix options.
 
 Drift requires a decision. Import or codify an approved emergency change, replace an invalid resource, or revert unauthorized state. Do not automatically overwrite production simply to make configuration and reality match.
 

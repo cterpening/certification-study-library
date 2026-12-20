@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "az-900-audio-study-guide.mp3",
   "mp3_sha256": "d620688919a1a8037256038160252b6dee51408b8d9ab49c133100da906406ec",
-  "package_manifest_sha256": "16ba4bbeff8c4c071438f778ab9f811fba0c321ee695468df2911bd3a1087509",
+  "package_manifest_sha256": "3bc633bf7910d0072b27404538fe486821060afd3e905c16ca17226d851d2fdd",
   "script_sha256": "73c0b6c5cdad75aaa914ad6e4c7018ba3bf03ab7b07247d4c5113b4dd9b71900",
   "transcript_sha256": "7366e646fe65cced40fbbd28e1ec935120dab78c7c6ce0d4e5161261da6b54d8",
   "duration_seconds": 734.4712,
@@ -93,5 +93,10 @@
     "finding_disposition": "Final full and focused decodes recovered both pickups: the AZ-900 introduction and AI-assisted disclosure, and the Azure Files service name. Five example amounts ($200 budget, $150 spent, $230 forecast, $50 remaining and $30 overrun) and the budget's notification-only behavior were recovered. The migration section distinguishes the shipped Data Box, the exam's Azure Migrate and the product name Azure Catalyst. Guest and platform ownership, the writable database, archive rehydration, scoped access, resource locks and the three monitoring services retain their meaning. Remaining alignment differences include homophones, word boundaries, grammatical endings and short recognizer repetitions. All 34 turns follow the reviewed script; the tagged MP3 contains the introduction, four correctly titled chapters and next steps, with four measured 3.65-second recall gaps. The complete final sentence is present.",
     "material_omissions_or_number_changes_outstanding": 0,
     "human_listening_review": "pending"
+  },
+  "package_reconciliation": {
+    "date": "2026-12-20",
+    "original_package_manifest_sha256": "16ba4bbeff8c4c071438f778ab9f811fba0c321ee695468df2911bd3a1087509",
+    "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
   }
 }

@@ -14,6 +14,11 @@ def changes_body(report: dict, run_url: str) -> str:
              "These are detected differences, not accepted exam updates. Review each official source and "
              "update its guide and snapshot separately. Close this task only after the affected exams have "
              "been reviewed or explicitly deferred with a reason.", ""]
+    if report.get("errors"):
+        lines.extend([
+            "Coverage is partial. Could not check: **" + ", ".join(report["errors"])
+            + "**. These exams are not counted as unchanged.", "",
+        ])
     for row in report.get("results", []):
         if row.get("status") != "changed":
             continue

@@ -245,30 +245,5 @@
     ],
     "verdict": "Pass for publication as AI-assisted beta drafts and an evidence-bounded inventory intake on the exact hashes above. No open material findings.",
     "limitations": "No purchase, seat search, scheduling, authenticated practice assessment, product/lab execution, or human technical review. The two-guide intake review does not establish exhaustive discovery, full source-validation or official provider endorsement."
-  },
-  "companion_binding_recheck": {
-    "scope": "Unrelated global catalog additions changed the AZ-900 and DP-900 teaching package fingerprints. Rebuilt package, GenFM and visual bindings and verified identical study artifacts, script, transcript, accepted objectives and selected source rows. The receipts below preserve the immediately preceding script reviews.",
-    "prior_script_review_receipts": {
-      "examples/podcasts/az-900-governance/part-01/script-review.json": {
-        "schema_version": 1,
-        "reviewer": "November Microsoft refresh companion reviewer",
-        "kind": "ai",
-        "notes": "Independent November 20 recheck passed. Authored units, exact script, transcript, selected objectives and supporting sources were checked. Script text matches the November 10 version. Current manifest binds the refreshed guide and catalog. The dated refresh evidence preserves the preceding receipt. No audio or human review.",
-        "reviewed_at": "2026-11-20T21:18:07.947148+00:00",
-        "script_sha256": "dc05cff6ccef090f8e9a243d4162ce8027a69a0894d642aad7f135b22666a232",
-        "package_manifest_sha256": "f4e513ff12ca2baf89076b92e5591068a22052fec5d2d2b6722a1e487cb229c7",
-        "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
-      },
-      "examples/podcasts/dp-900-data-decisions/part-01/script-review.json": {
-        "schema_version": 1,
-        "reviewer": "November Microsoft refresh companion reviewer",
-        "kind": "ai",
-        "notes": "Independent November 20 recheck passed with the existing broad Power BI hub citation noted. Authored units, exact script, transcript, selected objectives and supporting sources were checked. Script text matches the November 10 version. Current manifest binds the refreshed guide and catalog. The dated refresh evidence preserves the preceding receipt. No audio or human review.",
-        "reviewed_at": "2026-11-20T21:18:08.855317+00:00",
-        "script_sha256": "6de74c826eb667126c7e4707265c68656ddd92583de35e010a4dbd7bcbbcdcc6",
-        "package_manifest_sha256": "813aa4c748c3e503eb3bfe8e6684dc3c7cb44ca828bd6e089d77f45ca5117ce6",
-        "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
-      }
-    }
   }
 }

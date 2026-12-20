@@ -1,3 +1,43 @@
+Skills measured as of December 18, 2026
+Audience profile
+As a candidate for this Microsoft Certification, you’re a
+professional who builds AI-powered solutions in Microsoft Power Platform
+by using Microsoft Copilot, agents, natural language prompts, and
+low-code tools. You create apps, data models, and flows that connect to
+agents, AI models and prompts, and visualizations to enrich these
+experiences.
+In this role, your responsibilities include:
+Developing Dataverse data models, model-driven apps, and canvas apps.
+Integrating agents and Copilot features into canvas apps, model-driven
+apps, and Power Pages sites.
+Creating cloud flows and business logic.
+You collaborate with:
+Environment and security administrators for policies, roles, identity,
+and authentication.
+Governance teams on responsible AI principles, application lifecycle
+management (ALM), solutions, pipelines, and monitoring.
+Agent developers, solution architects, and other app builders for
+business solution building.
+Business stakeholders to gather requirements, iterate business
+solutions, and promote user adoption.
+For this exam, you should have experience with:
+Using natural language to create solution assets.
+Dataverse modeling.
+Power Automate cloud flows.
+AI capabilities in Microsoft Power Platform.
+Power Apps development.
+Power Pages sites.
+Prerequisites for the exam include:
+Familiarity with using Copilot in Power Apps, Copilot in Power
+Automate, Copilot, Power Pages, and Copilot in Dataverse.
+Awareness of creating agents with Microsoft Copilot Studio.
+Foundational knowledge of AI models and prompts in AI Hub.
+Ability to map business processes to flows, agents, or app
+capabilities.
+Ability to work with Dataverse as a core data platform.
+Familiarity with low-code automation, including Power Fx.
+Awareness of environment governance, roles, policies, and solution
+lifecycle steps.
 Skills at a glance
 Create a foundation for intelligent applications (25–30%)
 Create intelligent applications (25–30%)
@@ -9,7 +49,7 @@ implementation
 Evaluate built-in agents to include in the business solution
 Recommend extensibility options
 Recommend environment types
-Apply a Microsoft Power Platform solution and ALM strategy
+Deploy a Microsoft Power Platform solution and ALM strategy
 Build data models
 Create and edit tables in the data workspace
 Create and modify standard tables

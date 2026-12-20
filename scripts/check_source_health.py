@@ -9,15 +9,17 @@ from datetime import date, datetime, timezone
 from hashlib import sha256
 from html import unescape
 from html.parser import HTMLParser
+from http.client import IncompleteRead
 import json
 from pathlib import Path
 import re
 import sys
 from typing import Callable
-from urllib.error import HTTPError, URLError
+from urllib.error import HTTPError
 from urllib.parse import parse_qs, urlparse, urlunparse
 from urllib.request import Request, urlopen
 
+from monitor_retry import REQUEST_ERRORS, retry_transient
 from url_policy import open_public_https
 
 
@@ -193,17 +195,29 @@ def fetch_source(
         "signal_fingerprint": "",
         "error": "",
     }
-    try:
-        response = open_public_https(
-            request,
-            timeout=timeout,
-            opener=opener,
-        )
-        with response:
+
+    def read_source() -> tuple[int, str, str, bytes]:
+        with open_public_https(request, timeout=timeout, opener=opener) as response:
             status = int(response.getcode() or 200)
-            final_url = str(response.geturl())
-            content_type = str(response.headers.get("Content-Type", ""))
             body = response.read(MAX_RESPONSE_BYTES + 1)
+            remaining = getattr(response, "length", None)
+            # A bounded HTTPResponse.read can return short at EOF without raising.
+            # Don't confuse that with the monitor's intentional size cap.
+            if (
+                len(body) <= MAX_RESPONSE_BYTES
+                and isinstance(remaining, int)
+                and remaining > 0
+            ):
+                raise IncompleteRead(body, remaining)
+            return (
+                status,
+                str(response.geturl()),
+                str(response.headers.get("Content-Type", "")),
+                body,
+            )
+
+    try:
+        status, final_url, content_type, body = retry_transient(read_source)
         redirect = urlparse(final_url)
         if "SAMLRequest" in parse_qs(redirect.query):
             # An identity-provider response is not the requested course. Do not
@@ -244,7 +258,7 @@ def fetch_source(
                 "error": normalize_text(exc.reason),
             }
         )
-    except (URLError, TimeoutError, OSError, ValueError) as exc:
+    except (*REQUEST_ERRORS, OSError, ValueError, LookupError) as exc:
         base["error"] = normalize_text(exc)
     return base
 
@@ -389,10 +403,11 @@ def render_markdown_report(report: dict[str, object]) -> str:
             lines.extend(["", f"_Showing 50 of {len(entries)} findings._"])
 
     add_table(
-        "Broken or missing",
+        "Missing or unavailable sources",
         findings.get("broken"),
         lambda item: (
-            f"{item.get('status')} / HTTP {item.get('http_status') or 'n/a'} — "
+            f"{'Missing' if item.get('status') == 'missing' else 'Could not check'}"
+            f" / HTTP {item.get('http_status') or 'n/a'} — "
             f"{item.get('error') or 'review required'}"
         ),
     )

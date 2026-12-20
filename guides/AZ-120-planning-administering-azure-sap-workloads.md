@@ -6,19 +6,21 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-10-28
-upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+last_verified: 2026-12-20
+upcoming_change_status: scheduled
+upcoming_change_checked: 2026-12-20
 ---
 
 # AZ-120 Planning and Administering Microsoft Azure for SAP Workloads Study Guide
+
+**December 20, 2026 review.** This check covers the published scope and resource changes only. Full technical and human review remain pending.
 
 [November 20 source check and study resources](../docs/research/2026-11-20-microsoft-refresh-group-03.md#az-120)
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles this complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-05.md#az-120) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#az-120-coverage-record). Source limits and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120) is authoritative.
 
 **Current baseline:** Skills measured as of April 17, 2026<br>
-**Upcoming blueprint change:** None announced on the official study guide as of October 28, 2026.<br>
+**January 12, 2027 English update.** The [revised outline](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120) uses RISE with SAP for integration and networking tasks and Microsoft Marketplace for operating system images. Check the language and date on your booking.<br>
 **Certification lifecycle:** Active; no retirement or replacement is announced on the [official credential page](https://learn.microsoft.com/en-us/credentials/certifications/azure-for-sap-workloads-specialty/) as of October 28, 2026.<br>
 **Official source:** [AZ-120 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120)
 
@@ -161,7 +163,7 @@ Group systems into waves by dependency and risk rather than moving isolated serv
 6. validate infrastructure, database, SAP transactions, interfaces, jobs, monitoring and backup;
 7. stabilize before decommissioning the source.
 
-The [Cloud Adoption Framework SAP plan](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/sap/plan) distinguishes rehost, replatform and rearchitect decisions. The [SAP landing-zone guidance](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/sap/ready) provides the platform context.
+[Microsoft’s SAP on Azure service selection guide](https://learn.microsoft.com/en-us/azure/sap/choose-sap-services-by-scenario) compares services by workload scenario. The [Azure landing zone overview](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/) describes general platform and workload landing zones.
 
 ### Design the management hierarchy and controls
 
@@ -216,8 +218,8 @@ The [RISE network guidance](https://learn.microsoft.com/en-us/azure/sap/workload
 #### Primary references
 
 - [SAP on Azure supported products](https://learn.microsoft.com/en-us/azure/sap/workloads/supported-product-on-azure)
-- [Cloud Adoption Framework plan for SAP](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/sap/plan)
-- [Azure landing zone for SAP](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/sap/ready)
+- [SAP on Azure service scenarios and selection guidance](https://learn.microsoft.com/en-us/azure/sap/choose-sap-services-by-scenario)
+- [Azure landing zone overview](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)
 - [Integrate Azure with SAP RISE managed workloads](https://learn.microsoft.com/en-us/azure/sap/workloads/rise-integration)
 
 ---
@@ -324,7 +326,7 @@ Encryption is a dependency in recovery. A backup without the required keys, cert
 
 ### Automate repeatable deployment
 
-ARM templates and Bicep describe Azure resources; OS/database/SAP configuration needs additional automation. Microsoft’s [SAP Deployment Automation Framework](https://learn.microsoft.com/en-us/azure/sap/automation/tutorial) uses a control plane, workload zones and system deployments, with Terraform and Ansible. [Azure Center for SAP solutions](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/overview) offers guided deployment plus registration and management through a Virtual Instance for SAP solutions (VIS).
+ARM templates and Bicep describe Azure resources; OS/database/SAP configuration needs additional automation. Microsoft’s [SAP Deployment Automation Framework](https://learn.microsoft.com/en-us/azure/sap/automation/tutorial) uses a control plane, workload zones and system deployments, with Terraform and Ansible. [Azure Workload Center for SAP (Azure Center for SAP solutions in older material)](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/overview) offers guided deployment plus registration and management through a Virtual Instance for SAP solutions (VIS).
 
 | Approach | Best fit | Watch for |
 |---|---|---|
@@ -353,7 +355,7 @@ Microsoft's [Sapphire 2026 update](https://techcommunity.microsoft.com/blog/sapa
 
 - [Plan and implement an SAP deployment on Azure](https://learn.microsoft.com/en-us/azure/virtual-machines/workloads/sap/planning-guide)
 - [SAP HANA VM storage configurations](https://learn.microsoft.com/en-us/azure/sap/workloads/hana-vm-operations-storage)
-- [Azure Center for SAP solutions overview](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/overview)
+- [Azure Workload Center for SAP overview](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/overview)
 - [SAP Deployment Automation Framework enterprise tutorial](https://learn.microsoft.com/en-us/azure/sap/automation/tutorial)
 
 ---
@@ -957,17 +959,13 @@ This is **not a complete list**, and it is not a recommendation to consume every
 | [Official AZ-120 blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120) | Free; authoritative objectives and update history | 45–75 min initially; 10–15 min before exam |
 | [Microsoft Learn AZ-120 course](https://learn.microsoft.com/en-us/training/courses/az-120t00/) | Free self-paced paths; instructor-led delivery may be paid; official page lists 3 days | Exact current self-paced runtime not reproduced from the loading syllabus; plan 38–55 hr with notes and exercises |
 | [SAP on Azure training videos](https://learn.microsoft.com/en-us/shows/sap-on-azure-training-videos/) | Free Microsoft technical video series | Pick relevant episodes; plan 2–6 hr |
-| [Pluralsight: SAP on Azure—The Big Picture](https://www.pluralsight.com/courses/sap-azure-big-picture) | Subscription/trial; Steve Buchanan; updated June 2026 | 1 hr 28 min video; plan 2–3 hr |
-| [Pluralsight: Building and Deploying Azure for SAP Workloads](https://www.pluralsight.com/courses/building-deploying-azure-sap-workloads) | Subscription/trial; Tim Warner; updated June 2026 | 2 hr 52 min video; plan 4–6 hr |
-| [Pluralsight: Designing and Implementing Azure Infrastructure to Support SAP Workloads](https://www.pluralsight.com/courses/azure-infrastructure-designing-implementing-sap-workloads-cert) | Subscription/trial; Steve Buchanan; updated June 2026 | 1 hr 14 min video; plan 2–3 hr |
-| [Pluralsight: Designing and Implementing HA/DR for SAP Workloads](https://www.pluralsight.com/courses/azure-sap-workloads-designing-implementing-ha-disaster-recovery-cert) | Subscription/trial; Roosevelt Wilmot; updated June 2026 | 1 hr 12 min video; plan 2–3 hr |
 | [O'Reilly: SAP on Azure Implementation Guide](https://www.oreilly.com/library/view/sap-on-azure/9781838983987/) | Subscription/book; 2020 Packt title, useful for durable SAP architecture and migration context but pre-dates current objectives and services | 242 pages confirmed through the indexed publisher/platform listing; former 6 hr 56 min platform estimate not reverified; plan 10–16 hr plus current-doc reconciliation |
 | [Udemy: AZ-120 Microsoft Azure for SAP Workloads Exam Preparation](https://www.udemy.com/course/microsoft-azure-for-sap-workloads-az-120-exam-preparation/) | Paid; ReTeam Labs listing found; direct access blocked. Prior 5 hr 42 min / September 2021 metadata not reverified | Plan 8–12 hr and verify every service/objective against 2026 sources |
 | [MeasureUp AZ-120 practice test](https://www.measureup.com/microsoft-practice-test-az-120-planning-and-administering-microsoft-azure-for-sap-workloads.html) | Paid; public page lists 115 questions and December 2021 release; its older outline includes HLI and does not establish complete current coverage | Plan 3–6 hr across baseline, review and retest; reconcile gaps against the current blueprint |
 
 The official credential page did not offer a free Microsoft Practice Assessment for AZ-120 during the September 28, 2026 review. Do not substitute remembered or leaked exam questions for learning. Use legitimate practice questions to expose reasoning gaps, then return to the official documentation and a lab or tabletop exercise.
 
-The four listed Pluralsight pages each show **June 5, 2026**, totaling **6 hr 46 min** of video. Their update labels do not prove complete coverage of current SAP support details. Paid lessons/questions were not accessed. MeasureUp's product-specific 115 count is distinct from its generic FAQ estimates; use Microsoft's 100-minute exam metadata rather than the provider's conflicting duration/question-count claims. The Microsoft course currently lists three days and English, simplified Chinese and Japanese; course languages differ from the seven exam languages.
+Four previously listed SAP courses were unavailable on December 20. Use the Microsoft videos and labs for infrastructure and recovery practice. MeasureUp's product-specific 115 count is distinct from its generic FAQ estimates; use Microsoft's 100-minute exam metadata rather than the provider's conflicting duration/question-count claims. The Microsoft course currently lists three days and English, simplified Chinese and Japanese; course languages differ from the seven exam languages.
 
 ### Selected Microsoft blog exercises
 
@@ -985,7 +983,7 @@ These are supplementary reading tied to decisions and original exercises. They d
 
 1. Azure administrator/networking/storage prerequisites.
 2. Microsoft Learn course and Big Picture course.
-3. Infrastructure plus HA/DR Pluralsight courses.
+3. Microsoft SAP on Azure videos on infrastructure, availability and recovery.
 4. Labs 2–8 and current Microsoft/SAP support documents.
 5. Legitimate practice test, gap review and retest.
 

@@ -7,8 +7,8 @@ generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: source-validated
 last_verified: 2026-10-28
-upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_status: scheduled
+upcoming_change_checked: 2026-11-23
 ---
 
 # ISC2 Certified Information Systems Security Professional (CISSP) Study Guide
@@ -16,7 +16,9 @@ upcoming_change_checked: 2026-10-28
 > **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** The April 15, 2024 outline, claims, links, credential contract and exam-integrity boundary were checked September 29, 2026. This review maps all 62 numbered objectives and executes 23 local risk-register checks; independent human review and infrastructure activities remain pending. See the [coverage record](../docs/SOURCE-VALIDATION.md#cissp-coverage-record).
 
 **Current baseline:** The April 15, 2024 CISSP outline remains active. The CAT exam is three hours with 100–150 multiple-choice/advanced items, 700/1000 passing, and Chinese, English, German, Japanese and Spanish delivery at selected authorized Pearson testing centers; Chinese appointments use selected windows.<br>
-**Upcoming change:** No later revision or retirement announcement was present on the checked outline September 29, 2026. The baseline is older than two years, so recheck it frequently rather than assuming age means retirement.<br>
+
+**Upcoming outline.** ISC2 has published the edition effective April 15, 2027. Use the April 2024 edition for earlier appointments and select the edition for your exam language and date. [Issuer’s current and future outlines](../docs/research/2026-11-23-refresh-03.md#cissp)
+**Language and timing.** ISC2 links English, Chinese, Japanese, German and Spanish editions under its April 15, 2027 notice.<br>
 **Exam versus certification:** ISC2 requires five cumulative years of experience in at least two current CISSP domains. A relevant degree or credential on the approved list can waive one year only; part-time work and internships may count. A passer without enough experience can become an Associate of ISC2 and has six years to earn it. Confirm endorsement/application rules.<br>
 **Maintenance — VERIFY CURRENT:** The [member policies](https://www.isc2.org/policies-procedures/member-policies) require 120 CPEs over three years: at least 90 Group A and another 30 Group A or B. Forty annually is suggested. Member AMF is USD 135; Associates instead have annual 15 Group A and USD 50 requirements. Verify your category and cycle.
 
@@ -28,7 +30,7 @@ The [CAT policy](https://www.isc2.org/certifications/computerized-adaptive-testi
 
 ## Current guide watch — October 28, 2026
 
-ISC2 continues to show the current outline effective April 15, 2024 and has announced that a new outline takes effect April 15, 2027. Detailed future scope is not yet published on the official outline page, so keep the current eight-domain map for exams before that date and recheck the official page before planning for the new version. [ISC2 CISSP outline and transition notice](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline)
+The 2027 outline is available in the five listed exam languages. Compare the edition that matches your appointment before choosing a study checklist. [ISC2 outline and downloads](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline)
 
 ## How to use this guide
 
@@ -668,7 +670,7 @@ This is not a complete list. Start with the official scope and one teaching rout
 | [Current CISSP outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline): canonical April 2024 scope, eight weights and 62 objectives. | Public | 8–12h mapping and review estimate. |
 | [ISC2 self-study resources](https://www.isc2.org/certifications/cissp/cissp-self-study-resources): route to the outline, adaptive study, cards and support resources. | Public links; some account/paid resources | 1–2h selection estimate; study varies. |
 | [Official adaptive CISSP training](https://www.isc2.org/training/online-self-paced/cissp-online-self-paced): English, eight domains, assessments and eTextbook. Public completion threshold is 60% for domain/final assessments plus acknowledgement and survey; this is not an exam passing percentage. | Paid/account; 90/180-day access starts at purchase | No fixed runtime reverified; earlier “official 20–40h” claim removed. Plan additional practice. |
-| [Pluralsight CISSP 2024 path](https://www.pluralsight.com/paths/cisspr-certified-information-systems-security-professional-certification): 16 course cards and seven labs; 14 certification courses plus two supplemental courses. Public alignment claim is April 2024. | Paid/trial; public catalog | Header 37h; listed course cards total 27h07m and labs 9h15m, or 36h22m combined. Dates span 2021–2026; no interior alignment validation. |
+| [Pluralsight CISSP 2024 path](https://www.pluralsight.com/paths/cisspr-certified-information-systems-security-professional-certi): 16 course cards and seven labs; 14 certification courses plus two supplemental courses. Public alignment claim is April 2024. | Paid/trial; public catalog | The public path lists 36h32m. Dates span 2021–2026; no interior alignment validation. |
 | [LinkedIn Learning / Mike Chapple CISSP 2024](https://www.linkedin.com/learning/isc2-certified-information-systems-security-professional-cissp-2024-cert-prep): advanced, April 25, 2024; public outline spans eight domains and lists 51 quizzes. | Paid/trial; public contents | Header 21h27m; 365 listed clips total exactly 21h27m. Add practice and current policy review; quizzes were not opened. |
 | [O'Reilly / Sybex Official Study Guide, 10th edition](https://www.oreilly.com/library/view/isc2-cissp-certified/9781394254699/): access blocked HTTP 403. Earlier June 2024, 1,248-page and 40h26m metadata was not reverified. | Paid/trial or book; catalog blocked | Current duration and contents unverified; do not treat an old runtime as a current promise. |
 | [Udemy / Andrew Ramdayal CISSP course](https://www.udemy.com/course/cisspcertification/): access blocked HTTP 403. Earlier October 2025 and 41h27m claims remain unverified. | Paid; catalog blocked | Current runtime and alignment unverified. |
