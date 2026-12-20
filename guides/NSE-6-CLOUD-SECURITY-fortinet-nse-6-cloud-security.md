@@ -17,7 +17,7 @@ upcoming_change_checked: 2026-10-28
 
 **Current baseline:** This is a certification pathway. Hold active **NSE 4 FortiOS** and pass **one** proctored Cloud Security exam within two years: FortiCNAPP Analyst, FortiMail Administrator, or FortiDDoS Administrator. The credential is active for two years from the date the most recent certification requirement is completed.<br>
 **Exam contract:** FortiCNAPP 26 lists 75 minutes and 30–40 questions; FortiMail 7.4 lists 65 minutes and 30–40 questions; FortiDDoS 7.2 lists 60 minutes and 30–40 questions. Each has its own role and blueprint.<br>
-**Announced option:** Fortinet’s track page forecasts Q4 2026 for FortiMail WorkSpace Security 26 Administrator. On November 23 its exam page still said **Coming Soon** and listed an audience and product description. Check for published objectives and a delivery contract before booking.<br>
+**Announced option — VERIFY CURRENT.** FortiMail WorkSpace Security 26 has a published outline. The exam page still says **Coming Soon** as of December 20, 2026.<br>
 **Integrity:** Use only authorized official samples and original practice. Avoid recalled, leaked, “real,” or guaranteed-match exam content.
 
 > **September 17, 2026 contract check:** Current official exam and track pages were inspected; the exam times and prerequisite statements above reflect that check. Historical objective snapshots and full technical-review dates remain unchanged. See the [exam validation report](../docs/research/2026-09-17-exam-validation.md).
@@ -36,9 +36,9 @@ Study the selected official page in full. This guide does not combine option per
 |---|---|---|
 | NSE 4 FortiOS | Required active foundation | FortiOS credential |
 | FortiCNAPP Analyst | Fundamentals 25–35%; End-to-end risk 35–45%; Threat detection/response 25–35% | FortiCNAPP 26 |
-| FortiMail Administrator | Initial deployment; email flow/authentication; email security; encryption; server/transparent modes | FortiMail 7.4 |
+| FortiMail Administrator | Initial deployment 25–35%, flow and authentication 15–25%, email security 25–35%, encryption 10–20%, server and transparent modes 10–20% | FortiMail 7.4 |
 | FortiDDoS Administrator | Fundamentals 20–30%; deployment/configuration/baselining 25–35%; protection/mitigation 25–35%; monitoring/analysis 10–20% | FortiDDoS 7.2 |
-| FortiMail WorkSpace Security 26 Administrator | Coming Soon on November 23, 2026 | No public objectives or exam contract yet |
+| FortiMail WorkSpace Security 26 Administrator | Coming Soon on December 20, 2026 | English, 60 minutes, 30–40 questions |
 
 ## 1. Credential and shared cloud-service foundation
 
@@ -118,7 +118,9 @@ After an event, preserve time-normalized evidence, identify targeted services an
 
 ## 5. Announced FortiMail WorkSpace option
 
-The track page forecasts Q4 2026, and the direct exam page still says “Coming Soon” as of November 23. It identifies FortiMail Workspace Security 26 and its intended audience, but publishes no objective list, weights, item count, or exam time. Current FortiMail workspace-security documentation may support general learning, but rebaseline when Fortinet publishes the detailed exam contract.
+The [WorkSpace outline](https://training.fortinet.com/local/staticpage/view.php?page=fortimail_workspace_administrator_exam) assigns 15–25% each to email service onboarding and system settings, then 25–35% each to logging and reporting and to integration and browser security. The Q4 forecast alone does not establish delivery.
+
+For a tabletop exercise, trace a synthetic message from service enrollment through the organization’s allow and block rules. Record the matched rule, scan result and any processing error before deciding whether to change a setting. Then compare the incident report with the endpoint and browser evidence. If the endpoint record is missing, verify the integration and the time window before closing the case.
 
 ## Integrated scenarios
 
@@ -189,7 +191,7 @@ Use only owned or authorized nonproduction cloud accounts, mail domains, endpoin
 1. No; it is active NSE 4 plus one qualifying option exam within two years.
 2. NSE 4 FortiOS.
 3. FortiCNAPP Analyst, FortiMail Administrator, and FortiDDoS Administrator.
-4. As announced/Coming soon only; do not infer contract or objectives.
+4. Use the published WorkSpace outline for preparation. Confirm delivery before choosing it for the credential.
 5. To compare all in-scope assets/services with observed, current, and protected coverage instead of reporting a misleading numerator.
 6. Correct IAM/scope, routing/data flow, policy, exceptions, monitoring, evidence, lifecycle, and offboarding.
 7. Principal/trust, actions/resources/conditions, external IDs, regions, created resources, outputs, update, deletion, and audit.
@@ -310,7 +312,7 @@ This is a selective starting set, not a complete list and not a prescription to 
 | [FortiDDoS Administrator exam](https://training.fortinet.com/local/staticpage/view.php?page=fortiddos_administrator_exam) | Public | 45–75 min | Current weighted FortiDDoS 7.2 blueprint |
 | [FortiDDoS 7.2 documentation](https://docs.fortinet.com/product/fortiddos-f/7.2) | Public | 18–35 hr selected | Deployment, baselining, profiles, mitigation, logs and operations |
 | [NSE 6 Cloud Security course library](https://training.fortinet.com/local/library/?category=Certification:NSE_6_Cloud_Security) | Free account; labs/ILT may cost | 15–35 hr per selected lane | Locate current official course; verify title, version and duration after sign-in |
-| [FortiMail WorkSpace exam placeholder](https://training.fortinet.com/local/staticpage/view.php?page=fortimail_workspace_administrator_exam) | Public | 5 min now | Recheck for publication; currently Coming soon |
+| [FortiMail WorkSpace exam outline](https://training.fortinet.com/local/staticpage/view.php?page=fortimail_workspace_administrator_exam) | Public | 20 min estimated | Four domains and proposed format. Verify scheduling separately. |
 | [Fortinet exam policy](https://helpdesk.training.fortinet.com/en/support/solutions/articles/73000672593-exam-policy-recertification) | Public | 20–40 min | Retake, renewal, reuse and timing rules |
 | [Fortinet YouTube](https://www.youtube.com/@Fortinet) | Free/YouTube | 4–10 hr selected | Official demonstrations; reconcile version and product behavior with current docs |
 | AWS, Microsoft Azure, Google Cloud, Kubernetes, SMTP/email-security, and DDoS primary documentation | Public | 15–35 hr selected | Vendor-neutral dependency knowledge; not a replacement for the selected Fortinet blueprint |
@@ -322,5 +324,5 @@ This is a selective starting set, not a complete list and not a prescription to 
 - Recheck the pathway and selected exam page for version, objectives, availability, count, time, language, price, and policies.
 - Confirm active NSE 4 and the two-year relationship between qualifying achievements.
 - Complete only the selected option's deep labs; explain data/traffic path, policy, evidence, failure, exception, and rollback.
-- Treat the Workspace exam as unpublished until its page contains a real contract and objectives.
+- Confirm WorkSpace availability and distinguish its onboarding and browser tasks from FortiMail 7.4 mail routing.
 - Reject unauthorized exam-content sources regardless of seller popularity.

@@ -18481,9 +18481,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "MO-210"
+        "MO-210",
+        "MO-240"
       ],
       "notes": "September 28 MO-210 deep review: Automatic conversion scope and import-as-text guidance read; custom formats cannot recover lost source information. See docs/research/2026-09-28-mo-210-deep-review.md No live infrastructure execution. October 28, 2026 group-05 learning review: Text typing/import and display formats are distinct. Automatic conversion feature has version applicability. Formatting does not restore previously lost input. Read scope: complete substantive instructional body. No product execution, paid content or embedded video reviewed. No reliable publication/update date displayed in the inspected public scope."
     },
@@ -18495,9 +18496,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "MO-210"
+        "MO-210",
+        "MO-240"
       ],
       "notes": "September 28 MO-210 deep review: Main distinction, resolution/reopening and annotation behavior read; complete platform comparison not audited. See docs/research/2026-09-28-mo-210-deep-review.md No live infrastructure execution."
     },
@@ -21667,7 +21669,7 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
         "AZ-400"
       ],
@@ -29326,9 +29328,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-27",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution."
     },
@@ -29340,9 +29343,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-27",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution."
     },
@@ -29354,9 +29358,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-27",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution."
     },
@@ -29368,9 +29373,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-27",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution."
     },
@@ -29382,9 +29388,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-27",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution."
     },
@@ -29396,9 +29403,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-27",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution."
     },
@@ -29410,9 +29418,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-27",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution."
     },
@@ -29424,9 +29433,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution. October 28 group-01 technical reading: Body31–105,260–308: defaults, environment scope, reporting/enforcement and replacement warning; helper implementation appendix not reviewed end-to-end. Observation: Default connect-src is none; custom directives merge except none; submitting directive collection replaces it. An empty source array disables a directive. No product execution; uninspected scope remains in the group report."
     },
@@ -29438,9 +29448,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution. October 28 group-01 technical reading: Body31–76,119–170 and524–604: timeout, privilege, respond-async, monitor resource, cancel and retries. Callback implementation middle appendix not fully read. Observation: Async does not extend the two-minute plug-in limit. Cancel stops only work not started; requests may retry up to three times. No product execution; uninspected scope remains in the group report."
     },
@@ -29452,9 +29463,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution. October 28 group-01 technical reading: Complete substantive body32–86; embedded video and package source not opened. Observation: Python SDK has Azure Identity-compatible credentials, CRUD/paging, bulk and optional transactional changesets. SQL interface is simple read-only SELECT. No product execution; uninspected scope remains in the group report."
     },
@@ -29466,9 +29478,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution. October 28 group-01 technical reading: Complete substantive body30–46: client library alternatives, languages and harness limitation. Samples linked but not cloned/executed. Observation: Copilot Studio client supports standard harness; GitHub Copilot harness not officially supported. No product execution; uninspected scope remains in the group report."
     },
@@ -29480,9 +29493,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-27",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution."
     },
@@ -29494,9 +29508,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-27",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution."
     },
@@ -29538,9 +29553,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution. October 28 group-01 technical reading: Complete substantive body32–59: prerequisites, @envvar references and target resolution. Observation: Solution environment-variable references configure tabular dataset/table arguments and remain references in power.config.json. No product execution; uninspected scope remains in the group report."
     },
@@ -29552,9 +29568,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution. October 28 group-01 technical reading: Complete substantive body32–168: dependencies, discovery, generation, bound-record ID and regeneration. Observation: Requires @microsoft/power-apps1.1.1+; current command route is pa app; operation schema and generated services must refresh when contracts change. No product execution; uninspected scope remains in the group report."
     },
@@ -29608,9 +29625,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution. October 28 group-01 technical reading: Complete substantive body32–243 including generated files, CRUD examples and unsupported scenarios. Observation: Generated TypeScript services support CRUD and paging; metadata CRUD, FetchXML, alternate keys and polymorphic lookups are listed unsupported. No product execution; uninspected scope remains in the group report."
     },
@@ -29622,9 +29640,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution. October 28 group-01 technical reading: Complete substantive body32–191: connection, generation, publication, ExecuteCopilotAsyncV2, response and troubleshooting. Observation: ExecuteCopilotAsyncV2 waits for responses despite its name; legacy ExecuteCopilot returns only conversation ID. No product execution; uninspected scope remains in the group report."
     },
@@ -29636,9 +29655,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-27",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution."
     },
@@ -29650,9 +29670,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution. October 28 group-01 technical reading: Complete substantive body31–145: pa app push, solution targeting, first/subsequent publish, pipelines and limits. Observation: Explicit solution IDs are GUIDs; publishing without Dataverse omits solution. Subsequent push without ID retains membership; built-in source-code integration unsupported. No product execution; uninspected scope remains in the group report."
     },
@@ -29678,9 +29699,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-27",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "September 27 PL-400 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-pl-400-deep-review.md No live infrastructure execution."
     },
@@ -40275,7 +40297,7 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
         "AZ-400"
       ],
@@ -40331,7 +40353,7 @@
       "authority_class": 5,
       "source_type": "third-party-training",
       "access_model": "paid",
-      "last_checked": "2026-09-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
         "AZ-400"
       ],
@@ -40373,7 +40395,7 @@
       "authority_class": 5,
       "source_type": "third-party-training",
       "access_model": "paid",
-      "last_checked": "2026-09-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
         "AZ-400"
       ],
@@ -45587,8 +45609,10 @@
       "authority_class": 1,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-08-31",
-      "supported_exams": ["DP-800"]
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "DP-800"
+      ]
     },
     {
       "id": "dp-800-log-analytics-overview",
@@ -51842,7 +51866,19 @@
       "id": "pl-400-blueprint", "title": "Study guide for Exam PL-400: Microsoft Power Platform Developer", "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-400", "publisher": "Microsoft Learn", "authority_class": 1, "source_type": "exam-blueprint", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["PL-400"], "notes": "Authoritative skills measured as of March 19, 2026; no later update or retirement announced."
     },
     {
-      "id": "pl-400-credential", "title": "Microsoft Certified: Power Platform Developer Associate", "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-developer-associate/", "publisher": "Microsoft Learn", "authority_class": 1, "source_type": "official-training", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["PL-400"], "notes": "Official active intermediate credential with annual renewal; page still displayed a stale pre-March-update notice during review, so the dated study guide controls scope."
+      "id": "pl-400-credential",
+      "title": "Microsoft Certified: Power Platform Developer Associate",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-developer-associate/",
+      "publisher": "Microsoft Learn",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "PL-400",
+        "AB-400"
+      ],
+      "notes": "Official active intermediate credential with annual renewal; page still displayed a stale pre-March-update notice during review, so the dated study guide controls scope."
     },
     {
       "id": "pl-400-course",
@@ -51882,16 +51918,64 @@
       "id": "pl-400-power-fx-functions", "title": "Create and use functions in Microsoft Dataverse", "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/functions-create", "publisher": "Microsoft Learn", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["PL-400"], "notes": "Current server-side Power Fx function authoring and testing documentation; feature is explicitly preview and volatile."
     },
     {
-      "id": "pl-400-event-framework", "title": "Event framework in Microsoft Dataverse", "url": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/event-framework", "publisher": "Microsoft Learn", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["PL-400"], "notes": "Authoritative pipeline-stage, transaction, asynchronous-step and execution-context behavior."
+      "id": "pl-400-event-framework",
+      "title": "Event framework in Microsoft Dataverse",
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/event-framework",
+      "publisher": "Microsoft Learn",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "PL-400",
+        "AB-400"
+      ],
+      "notes": "Authoritative pipeline-stage, transaction, asynchronous-step and execution-context behavior."
     },
     {
-      "id": "pl-400-api-limits", "title": "Dataverse service protection API limits", "url": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/api-limits", "publisher": "Microsoft Learn", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["PL-400"], "notes": "Current 429, Retry-After, throughput and concurrency guidance; numerical limits are explicitly changeable."
+      "id": "pl-400-api-limits",
+      "title": "Dataverse service protection API limits",
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/api-limits",
+      "publisher": "Microsoft Learn",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "PL-400",
+        "AB-400"
+      ],
+      "notes": "Current 429, Retry-After, throughput and concurrency guidance; numerical limits are explicitly changeable."
     },
     {
-      "id": "pl-400-solution-layers", "title": "Solution layers and merge behavior", "url": "https://learn.microsoft.com/en-us/power-platform/alm/solution-layers-alm", "publisher": "Microsoft Learn", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["PL-400"], "notes": "Authoritative managed, unmanaged, active and system layer behavior."
+      "id": "pl-400-solution-layers",
+      "title": "Solution layers and merge behavior",
+      "url": "https://learn.microsoft.com/en-us/power-platform/alm/solution-layers-alm",
+      "publisher": "Microsoft Learn",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "PL-400",
+        "AB-400"
+      ],
+      "notes": "Authoritative managed, unmanaged, active and system layer behavior."
     },
     {
-      "id": "pl-400-platform-pipelines", "title": "Create Power Platform pipelines using the platform host", "url": "https://learn.microsoft.com/en-us/power-platform/alm/platform-host-pipelines", "publisher": "Microsoft Learn", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["PL-400"], "notes": "Current personal/governed pipeline setup, validation and environment behavior; verify current licensing and feature availability."
+      "id": "pl-400-platform-pipelines",
+      "title": "Create Power Platform pipelines using the platform host",
+      "url": "https://learn.microsoft.com/en-us/power-platform/alm/platform-host-pipelines",
+      "publisher": "Microsoft Learn",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "PL-400",
+        "AB-400"
+      ],
+      "notes": "Current personal/governed pipeline setup, validation and environment behavior; verify current licensing and feature availability."
     },
     {
       "id": "pl-400-readiness-zone", "title": "Preparing for PL-400 Exam Readiness Zone series", "url": "https://learn.microsoft.com/en-us/shows/exam-readiness-zone/preparing-for-pl-400-create-a-technical-design", "publisher": "Microsoft", "authority_class": 1, "source_type": "official-training", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["PL-400"], "notes": "Six-episode August 2024 first-party series; useful foundations but it states prior domain weights and must be reconciled with March 2026."
@@ -70838,13 +70922,13 @@
       "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-400",
       "publisher": "Microsoft Learn",
       "authority_class": 1,
-      "source_type": "official-reference",
+      "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-09-17",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "AB-400"
       ],
-      "notes": "Public replacement blueprint effective October 16, 2026, cited for the PL-400 transition. AB-400 is not yet a published guide in this library; existing PL-400 objective coverage is not an AB-400 audit."
+      "notes": "AB-400 successor to PL-400. The current study guide shows a page update without a dated skills-effective heading."
     },
     {
       "id": "ibm-bob-v2-release",
@@ -71661,9 +71745,10 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "Concrete official replacement training destination including code apps and AI extensibility; explains why older PL-400 course links may disappear. Limits: No complete AB-400/PL-400 objective comparison, individual lesson audit or delivery confirmation. Working knowledge includes JavaScript/TypeScript/JSON/Power Fx, C#/Python/HTML/YAML, REST, Azure, Foundry and Copilot Studio. Currentness: Retirement catalog lists PL-400T00 retirement 10/30/2026 and replacement AB-400T00. Opened AB-400 page has an English advanced three-day course, code apps, Foundry and Copilot Studio integration. Access: Public outline; instructor-led delivery may be paid. Course is explicitly aimed at AB-400, so label it a successor/adjacent training route in PL-400. Time basis: Exact opened page At a glance"
     },
@@ -72350,10 +72435,11 @@
       "authority_class": 2,
       "source_type": "official-reference",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
         "DP-600",
-        "DP-700"
+        "DP-700",
+        "AZ-401"
       ],
       "notes": "Selected primary body inspected by exam researcher and independently opened by coordinator October 28. Supports bounded original teaching examples; no SQL/Spark/KQL/Fabric/tenant execution."
     },
@@ -72409,9 +72495,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "Targeted public body read on 2026-10-28. Visible update: not independently extracted in this read. Scope: Body31–119: startup-visibility limitation, SDK initialization, logger, telemetry key qualification and CSP. Remaining telemetry query/sample appendix not read. Application Insights starts after successful load; Monitor is required for startup failures. Telemetry-key envvar limitation is distinct from supported datasource envvars. No live tenant/lab execution. October 28 group-01 technical reading: Body31–119: startup-visibility limitation, SDK initialization, logger, telemetry key qualification and CSP. Remaining telemetry query/sample appendix not read. Observation: Application Insights starts after successful load; Monitor is required for startup failures. Telemetry-key envvar limitation is distinct from supported datasource envvars. No product execution; uninspected scope remains in the group report."
     },
@@ -72453,9 +72540,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "PL-400"
+        "PL-400",
+        "AB-400"
       ],
       "notes": "Selected principles/prerequisites read: 24-hour aggregated metrics and managed-environment admin context; not a real-time application telemetry promise. No tenant changes. Fresh-context review additionally inspected resource-scoped Data review period: code-app-only preview offers 24 hours or 1 hour, while general overview/FAQ still describes daily evaluation. Hourly aggregation is not a measured alert-delivery SLA."
     },
@@ -74305,9 +74393,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
-        "AB-620"
+        "AB-620",
+        "AB-400"
       ],
       "notes": "October 28 group 03 exam-research proposal source. Selected relevant article sections read through browser; supports ab620-pipeline. Public-source original synthesis only; no product, SDK, model, tenant, notification or paid lesson execution. Source availability does not establish an executed outcome. Microsoft Learn/support article; navigation/sign-in notice did not prevent the reviewed body."
     },
@@ -81272,7 +81361,7 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-29",
+      "last_checked": "2026-12-20",
       "supported_exams": [
         "AZ-401"
       ],
@@ -81356,7 +81445,7 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-29",
+      "last_checked": "2026-12-20",
       "supported_exams": [
         "AZ-401"
       ],
@@ -81496,7 +81585,7 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-10-29",
+      "last_checked": "2026-12-20",
       "supported_exams": [
         "AZ-401"
       ],
@@ -82822,6 +82911,384 @@
         "1Z0-830"
       ],
       "notes": "Oracle University public Java SE 21 Developer path. Same exam identity and six learning outcomes. Previous URL: https://learn.oracle.com/ols/learning-path/become-a-java-se-21-developer/117252/138845"
+    },
+    {
+      "id": "mo-240-pdf",
+      "title": "Excel for Operational Management (Microsoft 365 Apps) objective domains",
+      "url": "https://arch-center.azureedge.net/Credentials/mos-excel-for-operational-management-od.pdf",
+      "publisher": "Microsoft",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "Certiport role tasks and assessment format. The credential labels the linked PDF MO-240."
+    },
+    {
+      "id": "mo-240-blueprint",
+      "title": "Microsoft Office Specialist: Excel for Operational Management Associate",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-for-operational-management-associate/",
+      "publisher": "Microsoft",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "Canonical Microsoft scope and identity. See linked detailed skills."
+    },
+    {
+      "id": "ab-400-business",
+      "title": "Business Applications in Work IQ",
+      "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/business-applications-work-iq",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-400"
+      ],
+      "notes": "Business Applications in Work IQ adds Dynamics 365 and Power Apps context while Dataverse permissions and application controls still apply. Verify the renamed Work IQ environment setting."
+    },
+    {
+      "id": "ab-400-control",
+      "title": "StandardControl",
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/component-framework/reference/control",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-400"
+      ],
+      "notes": "StandardControl.init initializes the instance. Handle datasets and changing dimensions in updateView, use manifest-bound names in getOutputs and release resources in destroy."
+    },
+    {
+      "id": "ab-400-integrate",
+      "title": "Integrate custom agents with Microsoft Power Platform",
+      "url": "https://learn.microsoft.com/en-us/training/modules/integrate-custom-agents-power-platform/",
+      "publisher": "Microsoft",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-400"
+      ],
+      "notes": "Five-unit advanced Learn module matching MCP, agent connections, Work IQ and Copilot Studio client objectives. Assumes Python or C#, authenticated API requests and Foundry familiarity. Profile credit needs sign-in, Azure resources may cost extra. Learn gs-duration 28 minutes."
+    },
+    {
+      "id": "ab-400-abmod",
+      "title": "Build dataverse code apps",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-dataverse-code-apps/",
+      "publisher": "Microsoft",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-400"
+      ],
+      "notes": "31 min Learn gs-duration. Six-unit module covering table access, actions/functions and environment variables. React, TypeScript, npm, Dataverse skills and maker access to enabled environment for hands-on work. Sign in for profile credit."
+    },
+    {
+      "id": "az-400-azmod",
+      "title": "Learn continuous integration github actions",
+      "url": "https://learn.microsoft.com/en-us/training/modules/learn-continuous-integration-github-actions/",
+      "publisher": "Microsoft",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AZ-400"
+      ],
+      "notes": "70 min Learn gs-duration. Twelve-unit module covering GitHub Actions CI, environment variables, artifacts across jobs, release tags and encrypted secrets. Sign in for profile credit. Compare current actions versions before running."
+    },
+    {
+      "id": "mo-240-goal",
+      "title": "Use goal seek to find the result you want by adjusting an input value",
+      "url": "https://support.microsoft.com/en-us/excel/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "10–20 min estimated. One-input Goal Seek worked tutorial. Adapt loan example to delivery capacity. Test feasible whole units separately."
+    },
+    {
+      "id": "mo-240-forecast",
+      "title": "Create a forecast in excel for windows",
+      "url": "https://support.microsoft.com/en-us/excel/create-a-forecast-in-excel-for-windows",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "15–25 min estimated. Windows Forecast Sheet tutorial. Use consistent time intervals, hindcast and inspect uncertainty. Availability varies by platform."
+    },
+    {
+      "id": "mo-240-unpivot",
+      "title": "Unpivot column",
+      "url": "https://learn.microsoft.com/en-us/power-query/unpivot-column",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "15–25 min estimated. Power Query date-column transformation. Compare fixed selection with unpivoting all except keys after adding a month. UI varies."
+    },
+    {
+      "id": "mo-240-dashboard",
+      "title": "Create and share a dashboard with excel and microsoft groups",
+      "url": "https://support.microsoft.com/en-us/excel/create-and-share-a-dashboard-with-excel-and-microsoft-groups",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "45–75 min estimated. PivotTables, PivotCharts, slicers, timeline and refresh walkthrough. Use local synthetic records. Group sharing optional and permissions dependent."
+    },
+    {
+      "id": "mo-240-mo-functions",
+      "title": "Excel functions (alphabetical)",
+      "url": "https://support.microsoft.com/en-us/excel/excel-functions-alphabetical",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "mo-240-mo-validation",
+      "title": "Apply data validation to cells",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "mo-240-mo-access",
+      "title": "Accessibility Ribbon",
+      "url": "https://support.microsoft.com/en-us/excel/accessibility-ribbon",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "mo-240-mo-protect",
+      "title": "Protect a worksheet",
+      "url": "https://support.microsoft.com/en-us/excel/protect-a-worksheet",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "ab-400-ab-client",
+      "title": "Client API Reference for Model-Driven Apps - Power Apps",
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/model-driven-apps/clientapi/reference",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-400"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "ab-400-ab-events",
+      "title": "Use Webhooks to Create External Handlers for Server Events - Power Apps",
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-webhooks",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-400"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "ab-400-ab-azure",
+      "title": "Azure Service Bus Integration for Dataverse - Power Apps",
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/azure-integration",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-400"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "ab-400-ab-api",
+      "title": "Create and use custom APIs (Microsoft Dataverse) - Power Apps",
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/custom-api",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-400"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "ab-400-ab-tools",
+      "title": "Microsoft Power Platform Build Tools for Azure DevOps - Power Platform",
+      "url": "https://learn.microsoft.com/en-us/power-platform/alm/devops-build-tools",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-400"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "ab-400-ab-connect",
+      "title": "Use custom code in a custom connector",
+      "url": "https://learn.microsoft.com/en-us/connectors/custom-connectors/write-code",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-400"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "ab-400-ab-flow",
+      "title": "Create child Flows - Power Automate",
+      "url": "https://learn.microsoft.com/en-us/power-automate/create-child-flows",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AB-400"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "mo-240-mo-whatif",
+      "title": "Introduction to What-If Analysis",
+      "url": "https://support.microsoft.com/en-us/excel/introduction-to-what-if-analysis",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "mo-240-mo-cpm",
+      "title": "Manage your project's critical path",
+      "url": "https://support.microsoft.com/en-us/project/manage-your-project-s-critical-path",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "mo-240-mo-csv",
+      "title": "Import or export text (.txt or .csv) files",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "mo-240-mo-dupe",
+      "title": "Find and remove duplicates",
+      "url": "https://support.microsoft.com/en-us/excel/find-and-remove-duplicates",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "MO-240"
+      ],
+      "notes": "First-party reference for the guide exercise. Public reading only. Confirm product version and account access."
+    },
+    {
+      "id": "az-401-az37",
+      "title": "Agentic DevOps Engineer Expert launch and prerequisites",
+      "url": "https://techcommunity.microsoft.com/blog/skills-hub-blog/new-microsoft-certified-agentic-devops-engineer-expert/4528356",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "official-announcement",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "AZ-401"
+      ],
+      "notes": "AZ-401 plus GH-300 or AZ-104. AZ-400 credential retires February 1 2027."
     }
 ]
 }

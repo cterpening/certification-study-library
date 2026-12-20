@@ -1,0 +1,733 @@
+{
+  "checked_on": "2026-12-20",
+  "scope": "Source and objective review, same-context edits and independent fresh-context AI rechecks. Guide text uses LF, objective files and PDF use raw bytes. Reference inventories include citations outside the technical spot checks.",
+  "guides": {
+    "AZ-400": {
+      "guide": "guides/AZ-400-designing-implementing-microsoft-devops-solutions.md",
+      "guide_sha256_lf": "b4c4b076ab05f9dd9bb48b9bcfc8a44af5a306b0b3fb925d0890aabdaa870df5",
+      "objective_path": "data/objective-snapshots/az-400-official-objectives.txt",
+      "objective_sha256": "2daece89f2a2ef131293e7299b41532985afbe955aed913bb86dc42bb8650460",
+      "domain_tasks": {
+        "Design and implement processes and communications (10–15%)": 17,
+        "Design and implement a source control strategy (10–15%)": 9,
+        "Design and implement build and release pipelines (50–55%)": 35,
+        "Develop a security and compliance plan (10–15%)": 17,
+        "Implement an instrumentation strategy (5–10%)": 8
+      },
+      "urls": {
+        "az-400-azure-devops-labs": "https://azuredevopslabs.com/",
+        "az400-promotion-blog": "https://devblogs.microsoft.com/devops/azure-developer-cli-from-dev-to-prod-with-azure-devops-pipelines/",
+        "az400-issuer-blog": "https://devblogs.microsoft.com/devops/retirement-of-azure-devops-issuer-in-workload-identity-federation-service-connections/",
+        "az400-connection-blog": "https://devblogs.microsoft.com/devops/you-can-now-use-the-azure-devops-service-connection-instead-of-a-pat-or-build-session-token/",
+        "ms700-connectors-blog": "https://devblogs.microsoft.com/microsoft365dev/retirement-of-office-365-connectors-within-microsoft-teams/",
+        "az-400-microsoft-reactor-agentic-devops": "https://developer.microsoft.com/en-us/reactor/series/s-1625/",
+        "az-400-github-actions-concepts": "https://docs.github.com/en/actions/concepts",
+        "az-400-github-actions-metrics": "https://docs.github.com/en/actions/concepts/metrics",
+        "az-400-github-self-hosted-runners": "https://docs.github.com/en/actions/concepts/runners/self-hosted-runners",
+        "az400-actions-dependency-lockfiles": "https://docs.github.com/en/actions/concepts/security/workflow-dependency-lockfiles",
+        "az400-execution": "https://docs.github.com/en/actions/how-tos/administer/control-workflow-execution",
+        "az400-attest": "https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations",
+        "github-docs-actions-secure-use": "https://docs.github.com/en/actions/reference/security/secure-use",
+        "az-400-github-oidc-azure": "https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-azure",
+        "az-400-github-security-features": "https://docs.github.com/en/code-security/getting-started/github-security-features",
+        "g03-run-in-a-container": "https://docs.github.com/en/code-security/tutorials/customize-code-scanning/run-in-a-container",
+        "github-docs-github-flow": "https://docs.github.com/en/get-started/using-github/github-flow",
+        "github-docs-writing-on-github": "https://docs.github.com/en/get-started/writing-on-github",
+        "az-400-github-mermaid": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams",
+        "g03-about-insights-for-projects": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/viewing-insights-from-your-project/about-insights-for-projects",
+        "az400-merge-queue": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue",
+        "github-docs-branch-protection": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+        "az-400-github-lfs": "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage",
+        "az-400-github-large-files": "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github",
+        "github-actions-retention-expansion-2026": "https://github.blog/changelog/2026-08-27-actions-retention-will-cover-checks-workflow-runs-and-statuses/",
+        "github-actions-early-september-2026": "https://github.blog/changelog/2026-09-03-github-actions-early-september-2026-updates/",
+        "az400-cache-mode": "https://github.blog/changelog/2026-09-10-control-github-actions-cache-access-with-cache-mode/",
+        "az400-execution-ga": "https://github.blog/changelog/2026-09-17-workflow-execution-protections-in-github-actions-generally-available/",
+        "az400-node24": "https://github.blog/changelog/2026-09-23-node-20-is-no-longer-available-in-github-actions/",
+        "github-actions-lockfiles-2026": "https://github.blog/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/",
+        "john-savill-devops-master-class-materials": "https://github.com/johnthebrit/DevOpsMC",
+        "az-400-app-configuration-feature-management": "https://learn.microsoft.com/en-us/azure/azure-app-configuration/concept-feature-management",
+        "g03-manage-feature-flags": "https://learn.microsoft.com/en-us/azure/azure-app-configuration/manage-feature-flags",
+        "az-400-application-insights-opentelemetry": "https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-enable",
+        "ai200-sampling": "https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-sampling",
+        "az400-sampling-classic": "https://learn.microsoft.com/en-us/azure/azure-monitor/app/sampling-classic-api",
+        "az-400-azure-monitor-kql": "https://learn.microsoft.com/en-us/azure/azure-monitor/logs/get-started-queries",
+        "az-400-bicep-what-if": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-what-if",
+        "az-400-defender-devops-security": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-devops-introduction",
+        "g03-quickstart-onboard-devops": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/quickstart-onboard-devops",
+        "g03-quickstart-onboard-github": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/quickstart-onboard-github",
+        "az-400-deployment-environments-concepts": "https://learn.microsoft.com/en-us/azure/deployment-environments/concept-environments-key-concepts",
+        "g03-quickstart-create-access-environments": "https://learn.microsoft.com/en-us/azure/deployment-environments/quickstart-create-access-environments",
+        "az-400-artifacts-concepts": "https://learn.microsoft.com/en-us/azure/devops/artifacts/artifacts-key-concepts?view=azure-devops",
+        "az400-feed-permissions": "https://learn.microsoft.com/en-us/azure/devops/artifacts/feeds/feed-permissions?view=azure-devops",
+        "az400-artifact-promotion": "https://learn.microsoft.com/en-us/azure/devops/artifacts/feeds/views?view=azure-devops",
+        "az-400-boards-github-integration": "https://learn.microsoft.com/en-us/azure/devops/boards/github/connect-to-github?view=azure-devops",
+        "az400-devops-identities": "https://learn.microsoft.com/en-us/azure/devops/integrate/get-started/authentication/service-principal-managed-identity?view=azure-devops",
+        "az400-public-projects": "https://learn.microsoft.com/en-us/azure/devops/organizations/projects/public-projects-retirement?view=azure-devops",
+        "g03-change-project-level-permissions": "https://learn.microsoft.com/en-us/azure/devops/organizations/security/change-project-level-permissions?tabs=preview-page&view=azure-devops",
+        "g03-add-teams": "https://learn.microsoft.com/en-us/azure/devops/organizations/settings/add-teams?view=azure-devops",
+        "g03-learning-create-your-first-azure-pipeline": "https://learn.microsoft.com/en-us/azure/devops/pipelines/create-first-pipeline?view=azure-devops",
+        "g03-dotnet-core": "https://learn.microsoft.com/en-us/azure/devops/pipelines/ecosystems/dotnet-core?tabs=yaml-editor&view=azure-devops",
+        "az400-devops-connection": "https://learn.microsoft.com/en-us/azure/devops/pipelines/library/add-devops-entra-service-connection?view=azure-devops",
+        "az-400-azure-wif-service-connection": "https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure?view=azure-devops",
+        "az400-pipeline-retention": "https://learn.microsoft.com/en-us/azure/devops/pipelines/policies/retention?view=azure-devops",
+        "az-400-pipeline-approvals-checks": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals?view=azure-devops",
+        "az400-conditions": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/conditions?view=azure-devops",
+        "g03-templates": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates?view=azure-devops",
+        "az400-variables": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/variables?view=azure-devops",
+        "az-400-pipeline-reports": "https://learn.microsoft.com/en-us/azure/devops/pipelines/reports/pipelinereport?view=azure-devops",
+        "g03-publish-test-results-contract": "https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/publish-test-results-v2?view=azure-pipelines",
+        "az-400-code-coverage": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/review-code-coverage-results?view=azure-devops",
+        "az-400-test-analytics": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/test-analytics?view=azure-devops",
+        "az400-sprint276": "https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/sprint-276-update",
+        "az-400-analytics-widgets": "https://learn.microsoft.com/en-us/azure/devops/report/dashboards/analytics-widgets?view=azure-devops",
+        "az400-codeql-default": "https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-code-scanning?view=azure-devops",
+        "g03-remediation-options": "https://learn.microsoft.com/en-us/azure/governance/machine-configuration/concepts/remediation-options",
+        "az-400-automation-state-migration": "https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/migrating-from-azure-automation",
+        "g03-azure-developer-retired-credential": "https://learn.microsoft.com/en-us/credentials/certifications/azure-developer/",
+        "az-400-credential": "https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/",
+        "az-400-microsoft-practice-assessment": "https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/?practice-assessment-type=certification",
+        "az-400-blueprint": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400",
+        "ab-410-credential-retirement": "https://learn.microsoft.com/en-us/credentials/support/credential-retirement",
+        "az-400-exam-readiness-zone": "https://learn.microsoft.com/en-us/shows/exam-readiness-zone/?terms=AZ-400",
+        "az-400-microsoft-learn-course": "https://learn.microsoft.com/en-us/training/courses/az-400t00",
+        "az-400-azmod": "https://learn.microsoft.com/en-us/training/modules/learn-continuous-integration-github-actions/",
+        "g03-learning-azure-devops-yaml-historical-lab": "https://www.azuredevopslabs.com/labs/azuredevops/yaml/",
+        "az-400-measureup-practice-test": "https://www.measureup.com/microsoft-practice-test-az-400-designing-and-implementing-microsoft-devops-solutions.html",
+        "az-400-oreilly-tim-warner-crash-course": "https://www.oreilly.com/live-events/exam-az-400-microsoft-azure-devops-solutions-crash-course/0636920382614/",
+        "az-400-pluralsight-path": "https://www.pluralsight.com/paths/az-400-designing-and-implementing-microsoft-devops-solutions",
+        "az-400-udemy-alan-rodrigues": "https://www.udemy.com/course/azure100/",
+        "az-400-whizlabs": "https://www.whizlabs.com/microsoft-azure-certification-az-400/",
+        "john-savill-devops-master-class": "https://www.youtube.com/playlist?list=PLlVtbbG169nFr8RzQ4GIxUEznpNR53ERq"
+      },
+      "domain_sections": [
+        {
+          "objective_group": "Design and implement processes and communications (10–15%)",
+          "guide_sections": [
+            "2. Processes and communications (10–15%)"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a source control strategy (10–15%)",
+          "guide_sections": [
+            "3. Source control strategy (10–15%)"
+          ]
+        },
+        {
+          "objective_group": "Design and implement build and release pipelines (50–55%)",
+          "guide_sections": [
+            "4. Build and release pipelines (50–55%)"
+          ]
+        },
+        {
+          "objective_group": "Develop a security and compliance plan (10–15%)",
+          "guide_sections": [
+            "5. Security and compliance plan (10–15%)"
+          ]
+        },
+        {
+          "objective_group": "Implement an instrumentation strategy (5–10%)",
+          "guide_sections": [
+            "6. Instrumentation strategy (5–10%)"
+          ]
+        }
+      ],
+      "limits": "Recheck the February 1 retirement and public-project rollout. The recorded Udemy access block is separate from the official objectives. No paid interiors reviewed."
+    },
+    "AZ-401": {
+      "guide": "guides/AZ-401-designing-implementing-microsoft-agentic-devops-solutions.md",
+      "guide_sha256_lf": "9b66e5ca6cc17f88cb49c6c948d5122a945d15b53e038b03e9fe3bd8093fe17d",
+      "objective_path": "data/objective-snapshots/az-401-official-objectives.txt",
+      "objective_sha256": "3f481a86887c964f093eda2ad530570309ddf3f501e5018c2ad8a4aa195e42dd",
+      "domain_tasks": {
+        "Design and implement processes and communications (15–20%)": 11,
+        "Design and implement a source control strategy (10–15%)": 10,
+        "Design and implement build and release pipelines (35–40%)": 30,
+        "Design and implement a security and compliance plan (15–20%)": 13,
+        "Implement an instrumentation strategy (15–20%)": 12
+      },
+      "urls": {
+        "github-docs-actions-overview": "https://docs.github.com/en/actions",
+        "github-az401-token-auth": "https://docs.github.com/en/actions/security-for-github-actions/security-guides/automatic-token-authentication",
+        "github-agentic-workflows-tutorial": "https://docs.github.com/en/actions/tutorials/develop-agentic-workflows-in-github-actions",
+        "github-az401-app-auth": "https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/about-authentication-with-a-github-app",
+        "github-docs-code-security": "https://docs.github.com/en/code-security",
+        "github-ghas-ai-coding-agents": "https://docs.github.com/en/code-security/how-tos/use-ghas-with-ai-coding-agents",
+        "github-copilot-mcp-concepts": "https://docs.github.com/en/copilot/concepts/customizations/mcp",
+        "github-az401-copilot-review": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review",
+        "github-az401-agent-sessions": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/manage-and-track-agents",
+        "github-az401-copilot-logs": "https://docs.github.com/en/copilot/how-tos/troubleshoot-copilot/view-logs",
+        "github-docs-branch-protection": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+        "github-az401-repository-graphs": "https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/about-repository-graphs",
+        "github-az401-repository-traffic": "https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-traffic-to-a-repository",
+        "microsoftlearning-mslearn-devops-repo": "https://github.com/MicrosoftLearning/mslearn-devops",
+        "microsoft-azure-observability-best-practices": "https://learn.microsoft.com/en-us/azure/azure-monitor/aiops/observability-agent-best-practices",
+        "microsoft-azure-observability-governance": "https://learn.microsoft.com/en-us/azure/azure-monitor/aiops/observability-agent-governance-faq",
+        "microsoft-azure-observability-agent": "https://learn.microsoft.com/en-us/azure/azure-monitor/aiops/observability-agent-overview",
+        "dp-800-application-insights-overview": "https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview",
+        "microsoft-defender-cloud-devops-security": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/enable-enhanced-security",
+        "az-400-artifacts-concepts": "https://learn.microsoft.com/en-us/azure/devops/artifacts/artifacts-key-concepts?view=azure-devops",
+        "microsoft-az401-artifacts-views": "https://learn.microsoft.com/en-us/azure/devops/artifacts/concepts/views?view=azure-devops",
+        "az-400-boards-github-integration": "https://learn.microsoft.com/en-us/azure/devops/boards/github/connect-to-github?view=azure-devops",
+        "microsoft-az401-github-integration": "https://learn.microsoft.com/en-us/azure/devops/cross-service/github-integration?view=azure-devops",
+        "microsoft-azure-devops-mcp-overview": "https://learn.microsoft.com/en-us/azure/devops/mcp-server/mcp-server-overview?view=azure-devops",
+        "microsoft-azure-devops-remote-mcp": "https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server?view=azure-devops",
+        "microsoft-azure-pipelines-docs": "https://learn.microsoft.com/en-us/azure/devops/pipelines/?view=azure-devops",
+        "microsoft-az401-service-connections": "https://learn.microsoft.com/en-us/azure/devops/pipelines/library/service-endpoints?view=azure-devops",
+        "microsoft-azure-pipeline-approvals": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals?tabs=check-pass&view=azure-devops",
+        "microsoft-az401-agent-demands": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/demands?tabs=yaml&view=azure-devops",
+        "microsoft-azure-pipeline-variables": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/variables?tabs=yaml&view=azure-devops",
+        "microsoft-azure-pipelines-workload-identity": "https://learn.microsoft.com/en-us/azure/devops/pipelines/release/configure-workload-identity?view=azure-devops",
+        "microsoft-az401-github-pipelines": "https://learn.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops",
+        "microsoft-azure-pipelines-security": "https://learn.microsoft.com/en-us/azure/devops/pipelines/security/overview?view=azure-devops",
+        "microsoft-azure-pipeline-resource-permissions": "https://learn.microsoft.com/en-us/azure/devops/pipelines/security/resources",
+        "g03-publish-test-results-contract": "https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/publish-test-results-v2?view=azure-pipelines",
+        "microsoft-az401-pipeline-coverage": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/codecoverage-for-pullrequests",
+        "azure-key-vault-overview-sc900": "https://learn.microsoft.com/en-us/azure/key-vault/general/overview",
+        "microsoft-azure-sre-agent-run-modes": "https://learn.microsoft.com/en-us/azure/sre-agent/run-modes",
+        "microsoft-az-401-credential": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-devops-engineer-expert/",
+        "microsoft-az-401-exam": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-401/",
+        "microsoft-az-401-study-guide": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401",
+        "microsoft-entra-secretless-auth": "https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/secretless-authentication",
+        "refresh-g01-summarize": "https://learn.microsoft.com/en-us/kusto/query/summarize-operator?view=microsoft-fabric",
+        "microsoft-agentic-devops-module": "https://learn.microsoft.com/en-us/training/modules/introduction-agentic-devops-microsoft-tools-azure/",
+        "ai-500-learn-govern-path": "https://learn.microsoft.com/en-us/training/paths/aaai-3-deploy-govern-agentic-ai-solutions-azure/",
+        "microsoftlearning-mslearn-devops": "https://microsoftlearning.github.io/mslearn-devops/",
+        "microsoftlearning-agentic-boards-lab": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/ai-assisted-azure-boards.html",
+        "microsoftlearning-ado-mcp-lab": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/manage-ado-using-mcp-server.html",
+        "microsoftlearning-sre-agent-lab": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/optimize-azure-reliability-using-sre-agent.html",
+        "microsoftlearning-multiagent-iac-lab": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/transition-traditional-ops-using-agent-automation.html",
+        "az-401-az37": "https://techcommunity.microsoft.com/blog/skills-hub-blog/new-microsoft-certified-agentic-devops-engineer-expert/4528356"
+      },
+      "domain_sections": [
+        {
+          "objective_group": "Design and implement processes and communications (15–20%)",
+          "guide_sections": [
+            "1. Design and implement processes and communications — 15–20%"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a source control strategy (10–15%)",
+          "guide_sections": [
+            "2. Design and implement a source control strategy — 10–15%"
+          ]
+        },
+        {
+          "objective_group": "Design and implement build and release pipelines (35–40%)",
+          "guide_sections": [
+            "3. Design and implement build and release pipelines — 35–40%"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a security and compliance plan (15–20%)",
+          "guide_sections": [
+            "4. Design and implement a security and compliance plan — 15–20%"
+          ]
+        },
+        {
+          "objective_group": "Implement an instrumentation strategy (15–20%)",
+          "guide_sections": [
+            "5. Implement an instrumentation strategy — 15–20%"
+          ]
+        }
+      ],
+      "limits": "Beta scoring and scheduling can change. The credential skills block conflicts with the exam page. Follow the dedicated outline and recheck December 31."
+    },
+    "MO-240": {
+      "guide": "guides/MO-240-excel-for-operational-management.md",
+      "guide_sha256_lf": "3ff35278fe78b4269965e04a60ee8ab759f198970e6dcb53b41b42b8d0e168c5",
+      "objective_path": "data/objective-snapshots/mo-240-official-objectives.txt",
+      "objective_sha256": "920b7205813cdb2b65ba827c825f1ef02379dad52506380d8af6e5168e323b07",
+      "domain_tasks": {
+        "Data Management": 15,
+        "Process Management": 11,
+        "Resource Management": 9,
+        "Reporting and Visualization": 6
+      },
+      "urls": {
+        "mo-240-pdf": "https://arch-center.azureedge.net/Credentials/mos-excel-for-operational-management-od.pdf",
+        "mo-240-blueprint": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-for-operational-management-associate/",
+        "mo-240-unpivot": "https://learn.microsoft.com/en-us/power-query/unpivot-column",
+        "mo-240-mo-access": "https://support.microsoft.com/en-us/excel/accessibility-ribbon",
+        "mo-240-forecast": "https://support.microsoft.com/en-us/excel/create-a-forecast-in-excel-for-windows",
+        "mo-240-dashboard": "https://support.microsoft.com/en-us/excel/create-and-share-a-dashboard-with-excel-and-microsoft-groups",
+        "mo-240-mo-functions": "https://support.microsoft.com/en-us/excel/excel-functions-alphabetical",
+        "mo-240-mo-dupe": "https://support.microsoft.com/en-us/excel/find-and-remove-duplicates",
+        "mo-240-mo-validation": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+        "mo-240-mo-csv": "https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files",
+        "mo-240-mo-whatif": "https://support.microsoft.com/en-us/excel/introduction-to-what-if-analysis",
+        "excel-leading-zeroes": "https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers",
+        "mo-240-mo-protect": "https://support.microsoft.com/en-us/excel/protect-a-worksheet",
+        "excel-comments-notes": "https://support.microsoft.com/en-us/excel/the-difference-between-threaded-comments-and-notes",
+        "mo-240-goal": "https://support.microsoft.com/en-us/excel/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value",
+        "mo-240-mo-cpm": "https://support.microsoft.com/en-us/project/manage-your-project-s-critical-path"
+      },
+      "domain_sections": [
+        {
+          "objective_group": "Data Management",
+          "guide_sections": [
+            "Data management"
+          ]
+        },
+        {
+          "objective_group": "Process Management",
+          "guide_sections": [
+            "Process management"
+          ]
+        },
+        {
+          "objective_group": "Resource Management",
+          "guide_sections": [
+            "Resource management"
+          ]
+        },
+        {
+          "objective_group": "Reporting and Visualization",
+          "guide_sections": [
+            "Reporting and visualization"
+          ]
+        }
+      ],
+      "limits": "The monitor covers the four HTML headings. Recheck the linked PDF separately for the 41 tasks and confirm timing with Certiport. No dedicated training listed.",
+      "pdf_sha256": "eb768e4b964905972347bf8076bf531b1ef57725e780f320b6acddbaf572cfcf",
+      "task_check": {
+        "data": [
+          2,
+          4,
+          2,
+          5,
+          2
+        ],
+        "process": [
+          3,
+          3,
+          3,
+          2
+        ],
+        "resource": [
+          3,
+          3,
+          3
+        ],
+        "reporting": [
+          4,
+          2
+        ]
+      }
+    },
+    "AB-400": {
+      "guide": "guides/AB-400-extending-microsoft-power-platform-solutions-with-code-and-ai.md",
+      "guide_sha256_lf": "4464f85bd53456589972dd03bbf28a4b62a8969c3b33ea5b71adf39ba082b8ca",
+      "objective_path": "data/objective-snapshots/ab-400-official-objectives.txt",
+      "objective_sha256": "5bd6d3e0bcf8f063f8e64e3c150174917be2d03a05feee282fbac25de2ab3bc3",
+      "domain_tasks": {
+        "Build Microsoft Power Platform solutions (15–20%)": 22,
+        "Extend the user experience (25–30%)": 22,
+        "Extend Microsoft Power Platform (35–40%)": 30,
+        "Develop integrations (10–15%)": 14
+      },
+      "urls": {
+        "pl400-foundry-work-iq": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/work-iq",
+        "pl400-openapi": "https://learn.microsoft.com/en-us/connectors/custom-connectors/define-openapi-definition",
+        "ab-400-ab-connect": "https://learn.microsoft.com/en-us/connectors/custom-connectors/write-code",
+        "pl-400-credential": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-developer-associate/",
+        "ab-400-transition-blueprint": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-400",
+        "pl400-agent-client": "https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/integrate-with-mcs",
+        "pl400-code-actions": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/add-dataverse-action-function",
+        "pl400-code-flows": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/add-flows",
+        "pl400-code-alm": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/alm",
+        "pl400-code-agent": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/connect-to-copilot-studio",
+        "pl400-code-dataverse": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/connect-to-dataverse",
+        "pl400-code-csp": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/content-security-policy",
+        "g01-20261028-code-appinsights": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/set-up-azure-app-insights",
+        "pl400-code-env": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/use-environment-variables",
+        "ab-400-control": "https://learn.microsoft.com/en-us/power-apps/developer/component-framework/reference/control",
+        "pl-400-api-limits": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/api-limits",
+        "ab-400-ab-azure": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/azure-integration",
+        "pl400-background": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/background-operations",
+        "ab-400-ab-api": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/custom-api",
+        "pl-400-event-framework": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/event-framework",
+        "pl400-register-plugin": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/register-plug-in",
+        "pl400-transactions": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/scalable-customization-design/database-transactions",
+        "pl400-python": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/sdk-python/overview",
+        "pl400-change-tracking": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-change-tracking-synchronize-data-external-systems",
+        "pl400-upsert": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record",
+        "ab-400-ab-events": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-webhooks",
+        "ab-400-ab-client": "https://learn.microsoft.com/en-us/power-apps/developer/model-driven-apps/clientapi/reference",
+        "ab-400-business": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/business-applications-work-iq",
+        "pl400-dataverse-mcp": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp",
+        "ab-400-ab-flow": "https://learn.microsoft.com/en-us/power-automate/create-child-flows",
+        "pl400-work-iq-access": "https://learn.microsoft.com/en-us/power-platform/admin/business-applications-work-iq/manage-ai-experience-access",
+        "refresh-g01-pl400-monitor-alerts": "https://learn.microsoft.com/en-us/power-platform/admin/monitoring/alerts",
+        "pl400-plugin-managed-identity": "https://learn.microsoft.com/en-us/power-platform/admin/set-up-managed-identity",
+        "ab-400-ab-tools": "https://learn.microsoft.com/en-us/power-platform/alm/devops-build-tools",
+        "g03-exam-a-27": "https://learn.microsoft.com/en-us/power-platform/alm/extend-pipelines",
+        "pl-400-platform-pipelines": "https://learn.microsoft.com/en-us/power-platform/alm/platform-host-pipelines",
+        "pl-400-solution-layers": "https://learn.microsoft.com/en-us/power-platform/alm/solution-layers-alm",
+        "ab-400-official-course": "https://learn.microsoft.com/en-us/training/courses/ab-400t00",
+        "ab-400-abmod": "https://learn.microsoft.com/en-us/training/modules/build-dataverse-code-apps/",
+        "ab-400-integrate": "https://learn.microsoft.com/en-us/training/modules/integrate-custom-agents-power-platform/"
+      },
+      "domain_sections": [
+        {
+          "objective_group": "Build Microsoft Power Platform solutions (15–20%)",
+          "guide_sections": [
+            "Build Microsoft Power Platform solutions"
+          ]
+        },
+        {
+          "objective_group": "Extend the user experience (25–30%)",
+          "guide_sections": [
+            "Extend the user experience"
+          ]
+        },
+        {
+          "objective_group": "Extend Microsoft Power Platform (35–40%)",
+          "guide_sections": [
+            "Extend Microsoft Power Platform"
+          ]
+        },
+        {
+          "objective_group": "Develop integrations (10–15%)",
+          "guide_sections": [
+            "Develop integrations"
+          ]
+        }
+      ],
+      "limits": "Keep harness compatibility, preview background operations, identity configuration and Work IQ support under review. No separate skills effective date was stated."
+    }
+  },
+  "technical_checks": [
+    {
+      "url": "https://devblogs.microsoft.com/devops/retirement-of-azure-devops-issuer-in-workload-identity-federation-service-connections/",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "July 1 2027 planned retirement for Azure DevOps issuer, scoped to public cloud and single-tenant apps or managed identities."
+    },
+    {
+      "url": "https://docs.github.com/en/actions/concepts/security/workflow-dependency-lockfiles",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "Actions lockfile covers step actions and transitive dependencies. Job reusable workflow calls must be pinned separately by full SHA. Correct AZ-400 section 4."
+    },
+    {
+      "url": "https://docs.github.com/en/actions/how-tos/administer/control-workflow-execution",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "Public repositories default block pull_request_target. Evaluate provides policy insight. Do not promise exact plan availability."
+    },
+    {
+      "url": "https://docs.github.com/en/actions/tutorials/develop-agentic-workflows-in-github-actions",
+      "guides": [
+        "AZ-401"
+      ],
+      "observation": "Review both Markdown and generated .lock.yml; frontmatter edits require gh aw compile. Different artifact from actions.lock."
+    },
+    {
+      "url": "https://github.blog/changelog/2026-08-27-actions-retention-will-cover-checks-workflow-runs-and-statuses/",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "From Oct 1 retention includes checks, runs and statuses including third parties. Ninety-day default and public maximum. Inspect enterprise and organization caps."
+    },
+    {
+      "url": "https://github.blog/changelog/2026-09-17-workflow-execution-protections-in-github-actions-generally-available/",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "Dec 2 supersedes Nov 2. Affected public repositories using default before GA. Verify active policy rather than assume enforcement."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/aiops/observability-agent-governance-faq",
+      "guides": [
+        "AZ-401"
+      ],
+      "observation": "Signed-in user RBAC for interactive investigation. Resource managed identity needs Monitoring Contributor for workspace issue creation. Scope and permissions, no per-field filtering."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/aiops/observability-agent-overview",
+      "guides": [
+        "AZ-401"
+      ],
+      "observation": "Autonomous operations preview covers alert correlation and issues."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server?view=azure-devops",
+      "guides": [
+        "AZ-401"
+      ],
+      "observation": "Combine X-MCP-Readonly true and X-MCP-Toolsets repos,wiki,wit. Not a restriction on the assistant or other tools."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/devops/organizations/projects/public-projects-retirement?view=azure-devops",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "February 2027 restrict new repos and wikis; March private conversion after 60 inactive days. Plan for authenticated badges, packages and private hosted capacity."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/library/add-devops-entra-service-connection?view=azure-devops",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "Use separate scoped identities for pipelines and grant necessary resource permissions. Hosted CLI available; verify Azure DevOps extension on self-hosted."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals?tabs=check-pass&view=azure-devops",
+      "guides": [
+        "AZ-401"
+      ],
+      "observation": "Resource owners control approvals and checks outside YAML."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/sprint-276-update",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "CodeQL default GA, C/C++ supported, initial scan at enablement."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-devops-engineer-expert/",
+      "guides": [
+        "AZ-401"
+      ],
+      "observation": "Beta, unrelated AI business solutions skills still shown. Use dedicated exam page for skills."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "Retires February 1 2027. Azure Administrator or Azure Developer Associate listed."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-401/",
+      "guides": [
+        "AZ-401"
+      ],
+      "observation": "Beta, English, passing score 700, delayed scoring, no retirement listed. Related-certification copy incongruous."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "July 27 2026 edition. Retirement February 1 2027."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401",
+      "guides": [
+        "AZ-401"
+      ],
+      "observation": "Last updated Oct 13 2026; five DevOps domains."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-400/",
+      "guides": [],
+      "observation": "July 27 English update. Retirement February 1 2027."
+    },
+    {
+      "url": "https://github.blog/changelog/2026-09-23-node-20-is-no-longer-available-in-github-actions/",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "Node 20 removed for JS actions and Node 24 current. Old opt-out unavailable."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/deployment-environments/quickstart-create-access-environments",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "ADE retires February 22 2027."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-code-scanning?view=azure-devops",
+      "guides": [
+        "AZ-400"
+      ],
+      "observation": "Default branch only, no Go or Swift; pool and frequency configurable organization wide."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/sre-agent/run-modes",
+      "guides": [
+        "AZ-401"
+      ],
+      "observation": "Default Review gates Azure infrastructure operations, not e-mail, Teams and external queries. Hooks or Tool Access Policies can add controls."
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/skills-hub-blog/new-microsoft-certified-agentic-devops-engineer-expert/4528356",
+      "guides": [],
+      "observation": "AZ-401 plus GH-300 or AZ-104. AZ-400 credential retires February 1 2027."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/integrate-with-mcs",
+      "updated": "2026-11-12",
+      "observations": "Microsoft 365 Agents SDK offers .NET, JavaScript and Python clients. Copilot Studio client library supports standard harness only. Microsoft Copilot harness remains unsupported."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/background-operations",
+      "updated": "2026-02-11",
+      "observations": "Preview. Submit asynchronous operations and monitor the background operations table or status URL. Submission does not establish successful completion."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/business-applications-work-iq",
+      "updated": "2026-11-17",
+      "observations": "Business Applications in Work IQ adds Dynamics 365 and Power Apps context while Dataverse permissions and application controls still apply. Verify the renamed Work IQ environment setting."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/connect-to-copilot-studio",
+      "updated": "2026-08-20",
+      "observations": "Use the Copilot Studio connector, connection ID and generated service. Treat the example preview API version as volatile."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/alm",
+      "updated": "2026-08-27",
+      "observations": "Solution-based transport needs Dataverse. Without it the app publishes outside a solution."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/content-security-policy",
+      "updated": "2026-04-07",
+      "observations": "Separate reporting from enforcement. A customized directive appends values to the default list."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/use-environment-variables",
+      "updated": "2026-08-19",
+      "observations": "The data source holds an environment variable reference. Check target value resolution and connection separately."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/add-flows",
+      "updated": "2026-11-25",
+      "observations": "Only solution-aware instant flows using the Power Apps trigger. Scheduled and automated flows are excluded."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/component-framework/reference/control",
+      "updated": "2024-12-04",
+      "observations": "StandardControl.init initializes the instance. Handle datasets and changing dimensions in updateView, use manifest-bound names in getOutputs and release resources in destroy."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp",
+      "updated": "2026-11-13",
+      "observations": "The environment MCP endpoint exposes both read and write tools. search_data targets content while search targets schemas and business skills. Recheck tool-name filters."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/work-iq",
+      "updated": "2026-12-11",
+      "observations": "Microsoft 365 context specifically. Built-in work_iq_preview uses the preview A2A endpoint. New agents should prefer the GA MCP connection in the documented scenarios. Avoid extrapolating to all Dataverse features."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/modules/integrate-custom-agents-power-platform/",
+      "updated": "2026-10-27",
+      "observations": "Five-unit advanced Learn module matching MCP, agent connections, Work IQ and Copilot Studio client objectives. Assumes Python or C#, authenticated API requests and Foundry familiarity. Profile credit needs sign-in, Azure resources may cost extra. Learn gs-duration 28 minutes."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/connectors/custom-connectors/define-openapi-definition",
+      "updated": "2026-06-03",
+      "observations": "This custom connector import route accepts OpenAPI 2.0 and excludes 3.0. Header names and values must be ASCII."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-platform/admin/set-up-managed-identity",
+      "updated": "2026-06-15",
+      "observations": "Use version 2 for plug-ins and packages. Its federation subject derives from the certificate full distinguished name hash. Resource authorization is a separate check."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/sdk-python/overview",
+      "updated": "2026-05-30",
+      "observations": "Dataverse SDK supports direct data operations in Python. The documented SQL route is limited to simple read-only SELECT statements with paging."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/register-plug-in",
+      "updated": "2026-04-27",
+      "observations": "Register the assembly and individual message processing steps. Verify image availability by message and stage and include required steps in the solution."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/power-platform/admin/business-applications-work-iq/manage-ai-experience-access",
+      "updated": "2026-11-17",
+      "observations": "The Microsoft 365 audience setting, environment application access and user data permissions are distinct controls. Third-party apps lack preauthorized access."
+    }
+  ],
+  "learning": [
+    {
+      "exam": "AB-400",
+      "url": "https://learn.microsoft.com/en-us/training/courses/ab-400t00",
+      "catalog_id": "ab-400-official-course",
+      "updated": "2026-10-21",
+      "time": "3 days provider duration",
+      "scope": "Advanced course on Power Apps code apps, Copilot Studio and Foundry. Public outline, classes may cost extra. Delivery not confirmed."
+    },
+    {
+      "exam": "AB-400",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-dataverse-code-apps/",
+      "catalog_id": null,
+      "updated": "2026-10-27",
+      "time": "31 min Learn gs-duration",
+      "scope": "Six-unit module covering table access, actions/functions and environment variables. React, TypeScript, npm, Dataverse skills and maker access to enabled environment for hands-on work. Sign in for profile credit."
+    },
+    {
+      "exam": "AB-400",
+      "url": "https://learn.microsoft.com/en-us/power-apps/developer/code-apps/how-to/connect-to-dataverse",
+      "catalog_id": "pl400-code-dataverse",
+      "updated": "2026-11-25",
+      "time": "20–35 min estimated",
+      "scope": "Tutorial on table connectivity and generated services. Omit read-only columns on create. Developer environment required to reproduce."
+    },
+    {
+      "exam": "AZ-400",
+      "url": "https://learn.microsoft.com/en-us/training/courses/az-400t00",
+      "catalog_id": "az-400-microsoft-learn-course",
+      "updated": "2025-11-14",
+      "time": "4 days provider duration",
+      "scope": "Advanced course from source control through CI, dependencies, release and feedback. Provider delivery may be paid. Confirm latest blueprint fit."
+    },
+    {
+      "exam": "AZ-400",
+      "url": "https://learn.microsoft.com/en-us/training/modules/learn-continuous-integration-github-actions/",
+      "catalog_id": null,
+      "updated": "2026-10-28",
+      "time": "70 min Learn gs-duration",
+      "scope": "Twelve-unit module covering GitHub Actions CI, environment variables, artifacts across jobs, release tags and encrypted secrets. Sign in for profile credit. Compare current actions versions before running."
+    },
+    {
+      "exam": "AZ-400",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/conditions?view=azure-devops",
+      "catalog_id": "az400-conditions",
+      "updated": "2025-10-27",
+      "time": "15–25 min estimated",
+      "scope": "Azure Pipelines conditions examples. Custom conditions replace defaults. Trace cancellation and parent status before choosing a gate. Separate engine from GitHub Actions."
+    },
+    {
+      "exam": "MO-240",
+      "url": "https://support.microsoft.com/en-us/excel/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value",
+      "catalog_id": null,
+      "updated": null,
+      "time": "10–20 min estimated",
+      "scope": "One-input Goal Seek worked tutorial. Adapt loan example to delivery capacity. Test feasible whole units separately."
+    },
+    {
+      "exam": "MO-240",
+      "url": "https://support.microsoft.com/en-us/excel/create-a-forecast-in-excel-for-windows",
+      "catalog_id": null,
+      "updated": null,
+      "time": "15–25 min estimated",
+      "scope": "Windows Forecast Sheet tutorial. Use consistent time intervals, hindcast and inspect uncertainty. Availability varies by platform."
+    },
+    {
+      "exam": "MO-240",
+      "url": "https://learn.microsoft.com/en-us/power-query/unpivot-column",
+      "catalog_id": null,
+      "updated": "2025-07-10",
+      "time": "15–25 min estimated",
+      "scope": "Power Query date-column transformation. Compare fixed selection with unpivoting all except keys after adding a month. UI varies."
+    },
+    {
+      "exam": "MO-240",
+      "url": "https://support.microsoft.com/en-us/excel/create-and-share-a-dashboard-with-excel-and-microsoft-groups",
+      "catalog_id": null,
+      "updated": null,
+      "time": "45–75 min estimated",
+      "scope": "PivotTables, PivotCharts, slicers, timeline and refresh walkthrough. Use local synthetic records. Group sharing optional and permissions dependent."
+    }
+  ]
+}

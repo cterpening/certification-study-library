@@ -15,7 +15,7 @@ upcoming_change_checked: 2026-10-28
 
 > **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** The live Cloud Security certification and Public Cloud Security 7.6.4 Architect exam pages, current Fortinet product documentation, and public AWS/Azure guidance were checked October 28, 2026. Fortinet's live pages remain authoritative.
 
-**Current baseline:** Public Cloud Security 7.6.4 Architect, using FortiOS 7.6 and FortiWeb 7.4. Published domains are Security solutions deployment; Automation tools; Cloud infrastructure monitoring; and Troubleshooting. Fortinet does **not** publish weights for these domains, so this guide does not invent them.<br>
+**Current baseline:** Public Cloud Security 7.6.4 Architect, using FortiOS 7.6 and FortiWeb 7.4. See the weighted map below.<br>
 **Exam contract:** 35–40 questions, 75 minutes, English, Pearson VUE, pass/fail. It includes design scenarios, configuration extracts, and troubleshooting captures.<br>
 **Delivery:** Since September 21, 2026, NSE 7 exams are available only at Pearson VUE-authorized test centers; OnVUE remote delivery ended. Check current local availability when scheduling.<br>
 **Certification contract checked September 17, 2026:** Hold NSE 4 FortiOS and either NSE 5 Cloud Security or NSE 6 Cloud Security, then pass the NSE 7 Public Cloud Security Architect exam within two years of the last prerequisite exam. The credential is active for two years from the later qualifying exam. The current track page now uses this consistent prerequisite rule; it resolves the earlier wording discrepancy.<br>
@@ -37,10 +37,14 @@ Use owned or explicitly authorized AWS/Azure sandboxes, synthetic applications, 
 
 | Domain | Published weight | Evidence of readiness |
 |---|---:|---|
-| Security solutions deployment | Not published | Explain and validate IaaS/CaaS protection and cloud-native integration |
-| Automation tools | Not published | Repeatable, reviewed Terraform/Ansible/Bicep/CloudFormation deployment and rollback |
-| Cloud infrastructure monitoring | Not published | Correlated AWS/Azure/Fortinet telemetry with known-event and silence detection |
-| Troubleshooting | Not published | Isolate AWS/Azure connectivity and SDN-connector failures from live evidence |
+| Security solutions deployment | 30–40% | Explain and validate IaaS/CaaS protection and cloud-native integration |
+| Automation tools | 15–25% | Repeatable, reviewed Terraform/Ansible/Bicep/CloudFormation deployment and rollback |
+| Cloud infrastructure monitoring | 20–30% | Correlated AWS/Azure/Fortinet telemetry with known-event and silence detection |
+| Troubleshooting | 20–30% | Isolate AWS/Azure connectivity and SDN-connector failures from live evidence |
+
+The [exam outline](https://training.fortinet.com/local/staticpage/view.php?page=public_cloud_security_architect_exam) names both FortiCNAPP and FortiCNP. For an EKS or AKS workload, explain which exposed path and asset importance make one FortiCNAPP risk more urgent. Compare the consequences of losing one protection node in AWS and Azure. For the FortiCNP tasks, trace cloud onboarding, resource discovery, Resource Risk Insights and a risk policy through to a finding and its state. A quiet dashboard could mean the account was never onboarded. Check a known resource and its telemetry before accepting the report.
+
+**Practice.** A critical service and a disposable test service show the same configuration change. Use the Resource Risk Insights view to explain the difference in business exposure. Compare the risk policy and criticality modifier with the underlying change event. Choose a findings report for the responder and a risk summary for the owner. Record the current finding state, evidence, assigned owner and the new observation required before changing its disposition.
 
 ## 1. Security solutions deployment
 
@@ -187,7 +191,7 @@ These are original prompts, not Fortinet exam questions.
 | 28 | What is cloud shared responsibility? | Provider secures underlying cloud; customer owns configuration, identity, workloads/data, controls, and validation. |
 | 29 | What is cost evidence? | Usage and unit-cost data for appliances, gateways, transfer, logs, IPs, and retained telemetry. |
 | 30 | How handle secrets in evidence? | Redact values, protect artifacts, use references/managed stores, and rotate exposed credentials. |
-| 31 | Does the blueprint publish domain weights? | No; do not invent them. |
+| 31 | Which domain has the highest published weighting? | Security solutions deployment at 30–40%. |
 | 32 | Current exam baseline? | 35–40 questions, 75 minutes, English; FortiOS 7.6 and FortiWeb 7.4. |
 | 33 | What prerequisites does the current track require? | NSE 4 FortiOS plus NSE 5 or NSE 6 Cloud Security, followed by the NSE 7 exam within two years of the last prerequisite. |
 | 34 | Why avoid old FCSS guides as contract authority? | They describe previous program identities/versions and may teach a retired credential path. |
@@ -280,7 +284,7 @@ This is not a complete list, and it is not a prescription to consume everything.
 
 | Resource | Access | Estimated time | Best use |
 |---|---|---:|---|
-| [Public Cloud Security Architect exam](https://training.fortinet.com/local/staticpage/view.php?page=public_cloud_security_architect_exam) | Public | 30–50 min | Current contract, exact unweighted objectives, products, experience, and official resources |
+| [Public Cloud Security Architect exam](https://training.fortinet.com/local/staticpage/view.php?page=public_cloud_security_architect_exam) | Public | 30–50 min | Current contract, exact weighted objectives, products, experience, and official resources |
 | [NSE 7 in Cloud Security](https://training.fortinet.com/local/staticpage/view.php?page=nse_7_cloud_security) | Public | 20–30 min | Track purpose, prerequisite language, validity, and recertification; verify noted inconsistency |
 | [Fortinet Training Institute library](https://training.fortinet.com/local/library/?category=Certification%3ANSE_7+-+Cloud+Security) | Free account; labs/ILT may cost | 20–40 min selection; course varies | Locate current Public Cloud Security 7.6.4 Architect course and lab, avoiding older versions |
 | [Public Cloud Security 7.6.4 Architect course outline](https://training.fortinet.com/local/staticpage/view.php?page=library_public-cloud-security-architect) | Account/enrollment; separate cloud subscriptions and costs apply | 6 hr lecture + 10 hr estimated labs | Official course covers cloud design, IaC, deployment, monitoring and troubleshooting. Fortinet states students need their own AWS and Azure accounts and estimates about USD $15 per cloud vendor per day; verify current prerequisites and costs. Outline reviewed, lessons not completed. |

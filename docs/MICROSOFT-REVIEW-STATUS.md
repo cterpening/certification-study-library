@@ -4,16 +4,14 @@ As of 2026-12-20; program started 2026-09-27.
 
 Recorded deep reviews in this program, separate from historical source validation, live labs and automated monitoring.
 
-57 guides; 53 have review work or unresolved blockers; 53 are eligible for review now.
+59 guides; 51 have review work or unresolved blockers; 51 are eligible for review now.
 
-Next batch: AZ-400, AZ-401, AB-250, AB-410, AB-730, DP-750, MD-102, SC-100, SC-300, SC-401.
+Next batch: AB-250, AB-410, AB-730, DP-750, MD-102, SC-100, SC-300, SC-401, SC-500, SC-900.
 
 A reviewed guide can still have unexecuted labs. Blockers stay visible. Recently reviewed guides wait for a later dated event or the review interval; changed guide text returns immediately. Events dated on or before the latest review remain visible in the work packet but do not repeatedly schedule that same review. Set a later review date for an unresolved event that needs another check.
 
 | Exam | Deep-review state | Reviewed | Next eligible review | Lab execution |
 |---|---|---|---|---|
-| [AZ-400](../guides/AZ-400-designing-implementing-microsoft-devops-solutions.md) | changed-since-review | 2026-10-28 | 2026-12-20 | not-executed |
-| [AZ-401](../guides/AZ-401-designing-implementing-microsoft-agentic-devops-solutions.md) | pending | Pending | 2026-12-20 | not-recorded |
 | [AB-250](../guides/AB-250-transforming-contact-center-experiences-ai-dynamics-365.md) | changed-since-review | 2026-10-28 | 2026-12-20 | not-executed |
 | [AB-410](../guides/AB-410-building-intelligent-applications.md) | changed-since-review | 2026-10-28 | 2026-12-20 | not-executed |
 | [AB-730](../guides/AB-730-ai-business-professional.md) | changed-since-review | 2026-10-28 | 2026-12-20 | not-executed |
@@ -31,6 +29,7 @@ A reviewed guide can still have unexecuted labs. Blockers stay visible. Recently
 | [AB-100](../guides/AB-100-agentic-ai-business-solutions-architect.md) | changed-since-review | 2026-10-28 | 2026-12-20 | not-executed |
 | [AB-731](../guides/AB-731-ai-transformation-leader.md) | changed-since-review | 2026-10-28 | 2026-12-20 | not-executed |
 | [AZ-120](../guides/AZ-120-planning-administering-azure-sap-workloads.md) | changed-since-review | 2026-10-28 | 2026-12-20 | not-executed |
+| [AZ-401](../guides/AZ-401-designing-implementing-microsoft-agentic-devops-solutions.md) | reviewed | 2026-12-20 | 2026-12-31 | not-executed |
 | [AB-330](../guides/AB-330-supply-chain-management-ai-consultant.md) | pending | Pending | 2026-12-20 | not-recorded |
 | [MB-330](../guides/MB-330-microsoft-dynamics-365-supply-chain-management-functional-consultant.md) | changed-since-review | 2026-10-28 | 2026-12-20 | not-executed |
 | [AB-210](../guides/AB-210-accelerating-sales-pipelines-ai-dynamics-365.md) | changed-since-review | 2026-10-28 | 2026-12-20 | not-executed |
@@ -65,8 +64,11 @@ A reviewed guide can still have unexecuted labs. Blockers stay visible. Recently
 | [MS-721](../guides/MS-721-collaboration-communications-systems-engineer.md) | changed-since-review | 2026-10-28 | 2026-12-20 | not-executed |
 | [PL-900](../guides/PL-900-microsoft-power-platform-fundamentals.md) | changed-since-review | 2026-10-28 | 2026-12-20 | not-executed |
 | [SC-200](../guides/SC-200-microsoft-security-operations-analyst.md) | changed-since-review | 2026-10-28 | 2026-12-20 | not-executed |
+| [AZ-400](../guides/AZ-400-designing-implementing-microsoft-devops-solutions.md) | reviewed | 2026-12-20 | 2027-01-19 | not-executed |
+| [AB-400](../guides/AB-400-extending-microsoft-power-platform-solutions-with-code-and-ai.md) | reviewed | 2026-12-20 | 2027-01-19 | not-executed |
 | [AZ-800](../guides/AZ-800-administering-windows-server-hybrid-core-infrastructure.md) | archived | 2026-09-27 | Archived | offline-only |
 | [AZ-801](../guides/AZ-801-configuring-windows-server-hybrid-advanced-services.md) | archived | 2026-09-27 | Archived | offline-only |
+| [MO-240](../guides/MO-240-excel-for-operational-management.md) | reviewed | 2026-12-20 | 2027-01-19 | not-executed |
 | [MS-102](../guides/MS-102-microsoft-365-administrator.md) | archived | 2026-10-28 | Archived | not-executed |
 | [PL-400](../guides/PL-400-microsoft-power-platform-developer.md) | archived | 2026-10-28 | Archived | not-executed |
 

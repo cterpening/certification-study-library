@@ -15,10 +15,10 @@ upcoming_change_checked: 2026-10-28
 
 > **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** Fortinet's live NSE 5 Security Operations track, FortiAnalyzer 7.6 Analyst exam, Analyst and Administrator courses, and current FortiAnalyzer documentation were rechecked October 28, 2026. The [exam page](https://training.fortinet.com/local/staticpage/view.php?page=fortianalyzer_analyst_exam) is authoritative for scope.
 
-**Current baseline:** Fortinet NSE 5 - FortiAnalyzer 7.6 Analyst. The official page publishes four unweighted groups: Features and concepts; Log Analysis; SOC operation and automation; Reports. Do not invent weights.<br>
+**Current baseline:** FortiAnalyzer 7.6 Analyst covers features and components (15–25%), log analysis (25–35%), SOC operation and automation (25–35%) and reports (20–30%).<br>
 **Exam contract:** 30–35 questions, 65 minutes, English and Japanese, FortiAnalyzer 7.6, pass/fail score report, multiple-choice and drag-and-drop under Fortinet's proctored-exam rules. Fortinet recommends six months to one year of FortiGate and FortiAnalyzer hands-on experience.<br>
-**Credential contract:** Hold active NSE 4 FortiOS and pass the proctored FortiAnalyzer Analyst exam within two years. The track page says the credential is active for two years from completion of the second requirement. Recheck renewal and exam-reuse rules before booking.<br>
-**Upcoming change:** No replacement or retirement was announced October 28, 2026. The track page currently lists only FortiAnalyzer Analyst despite using "one of" in some requirement text; do not assume retired FortiSandbox or re-leveled exams remain eligible.<br>
+**Credential contract:** Hold active NSE 4 FortiOS and pass the proctored FortiAnalyzer Analyst exam within two years. The track page says the credential is active for two years from completion of the latest requirement. Recheck renewal and exam-reuse rules before booking.<br>
+**VERIFY CURRENT.** The track lists FortiAnalyzer Analyst. Check eligibility before relying on any previous exam credit.<br>
 **October 28, 2026 operations note:** FortiAnalyzer 7.6.7 adds a FortiSOC Connector for log forwarding with root-ADOM and token requirements, plus new anomaly-login and FortiDeceptor incident reports. Use this as an optional integration and report-triage example; it is not an NSE 5 requirement. Verify token age, access, and product version in the [FortiAnalyzer 7.6.7 notes](https://docs.fortinet.com/document/fortianalyzer/7.6.0/new-features/893972/7-6-7) before configuring a connector.<br>
 **Integrity:** Use official samples only for scope and format. All checks here are original; reject leaked or recalled questions and handle logs as potentially sensitive evidence.
 
@@ -32,12 +32,12 @@ Work the analyst loop: define a question, verify data sources and time, search n
 
 | Published group | Evidence of readiness |
 |---|---|
-| Features and concepts | Draw Fabric/log data flow, explain parsing/normalization and SOC capabilities, and expose missing telemetry |
+| Features and components | Draw Fabric/log data flow, explain parsing/normalization and SOC capabilities, and expose missing telemetry |
 | Log Analysis | Reconstruct a scoped incident from raw logs, events, FortiView, widgets, and report diagnostics |
 | SOC operation and automation | Build event handler, indicator, incident, playbook, and Fabric automation with safe tests and rollback |
 | Reports | Produce, schedule, validate, attach, export, and troubleshoot a report from datasets/charts/macros |
 
-## 1. Features and concepts
+## 1. Features and components
 
 ### Security Fabric and log collection
 
@@ -63,6 +63,8 @@ FortiAI can assist explanation or investigation under current capabilities. Trea
 
 ### Search with purpose
 
+Pick a synthetic authentication event. Compare its source timestamp, account and device with the corresponding SIEM log analytics table. Explain how a time zone conversion or a missing normalized field can hide the row from a query. Check those mappings before broadening the search.
+
 Start with hypothesis, affected asset/user, time range/time zone, event versus receive time, and expected data sources. Use normalized fields for broad search and raw/source-specific fields for precision. Filter and pivot by device, interface, IP/port before and after NAT, user, application, policy, action, threat, URL/domain, VPN, and correlation identifier.
 
 Distinguish zero results from no activity: check source registration/health, last event, correct ADOM, time, parser, filter, retention, permissions, and indexing delay. Save useful filters with clear purpose, owner, relative time assumptions, and review date.
@@ -82,6 +84,8 @@ Use FortiView to move from aggregate to raw records and verify the denominator, 
 When report generation fails, separate schedule/trigger, permissions/ADOM, dataset/SQL, chart/macro, time range, data availability, storage, resource/queue, template, output, email/external storage, and version compatibility. Preserve the exact error and job state before retrying.
 
 ## 3. SOC operation and automation
+
+The [Analyst task list](https://training.fortinet.com/local/staticpage/view.php?page=fortianalyzer_analyst_exam) includes FortiAI, automation stitches, playbook transfer and outbreak alerts. On paper, trace an outbreak alert to the original log and compare the analyst’s interpretation with a proposed AI summary. Before using an imported playbook, inventory its local connectors, credentials and action permissions. Show where a stitch could duplicate an existing response and how an operator would recognize that from the event history.
 
 ### Events, handlers, incidents, and indicators
 
@@ -216,7 +220,7 @@ Use owned or explicitly authorized FortiAnalyzer/FortiGate labs with synthetic i
 
 ## Key terms and phrases
 
-**Features and concepts**
+**Features and components**
 
 | Term or phrase | Meaning |
 |---|---|

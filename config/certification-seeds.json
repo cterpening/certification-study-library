@@ -2935,7 +2935,7 @@
       "status": "active",
       "source_id": "microsoft-october-discovery-2026",
       "lifecycle": {
-        "checked_on": "2026-11-20",
+        "checked_on": "2026-12-20",
         "source_urls": [
           "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-400/",
           "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-400"
@@ -2951,12 +2951,12 @@
       "status": "active",
       "source_id": "microsoft-office-october-discovery-2026",
       "lifecycle": {
-        "checked_on": "2026-11-20",
+        "checked_on": "2026-12-20",
         "source_urls": [
           "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-for-operational-management-associate/",
           "https://arch-center.azureedge.net/Credentials/mos-excel-for-operational-management-od.pdf"
         ],
-        "notes": "Current credential offers Certiport scheduling, lists English and links an MO-240 skills outline; no beta label observed. This is current-label/scheduling evidence, not an established launch date. Research-only: complete guide/source review pending. Current credential displays renewal frequency 60 months. Record as current page observation and VERIFY CURRENT; do not extrapolate to other MOS credentials. Exam code is visible in the credential PDF link label; PDF itself emphasizes role-based performance tasks and does not print MO-240 in its title. Formal prerequisite requirements not established by this bounded identity check."
+        "notes": "Current credential offers Certiport scheduling, lists English and links an MO-240 skills outline; no beta label observed. This is current-label/scheduling evidence, not an established launch date. Current credential displays renewal frequency 60 months. Record as current page observation and VERIFY CURRENT; do not extrapolate to other MOS credentials. Exam code is visible in the credential PDF link label; PDF itself emphasizes role-based performance tasks and does not print MO-240 in its title. Formal prerequisite requirements not established by this bounded identity check."
       }
     },
     {

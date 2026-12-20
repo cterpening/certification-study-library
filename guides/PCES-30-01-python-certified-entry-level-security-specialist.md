@@ -103,7 +103,7 @@ Cloud/SaaS responsibility is shared: providers secure defined platform layers wh
 | 2.4.2 | Password policy |
 | 2.4.3 | Authentication factors |
 | 2.5.1 | Cloud storage |
-| 2.5.2 | Remote access |
+| 2.5.2 | SaaS security and remote access |
 
 A firewall filters according to rules; IDS detects and reports, while IPS can block inline traffic. A VPN protects a transport path but does not make a compromised endpoint trustworthy. Least privilege, approved devices, separation of production/test data, peer review and training address different failure paths. Review changes when requirements are formed, not only after deployment. Pseudonymized logs can remain linkable personal data; the workbook's keyed identifiers are explicitly not anonymous.
 
@@ -136,7 +136,7 @@ Scheduled jobs need idempotence, lock/overlap handling, timeout, retry bounds, l
 | 3.1.1 | Authorized port checks |
 | 3.1.2 | Configuration weaknesses |
 | 3.1.3 | Information gathering |
-| 3.2.1 | Website certificates |
+| 3.2.1 | Website maintenance and certificate evidence |
 | 3.2.2 | Process monitoring |
 | 3.2.3 | Controlled responses |
 | 3.2.4 | OS command boundaries |

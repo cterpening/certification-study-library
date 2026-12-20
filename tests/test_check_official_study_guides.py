@@ -169,6 +169,19 @@ class ObjectiveExtractionTests(unittest.TestCase):
         self.assertNotIn("Do not include this", objectives)
         self.assertIn("Retirement date: none", status["skills_versions"])
 
+    def test_role_based_mos_requires_outline_and_scheduling_without_inferred_duration(self) -> None:
+        body = """
+        <h1>Microsoft Office Specialist: Excel for Operational Management Associate</h1>
+        <h2>Assessed on this exam</h2><p>Data Management</p>
+        <p>Schedule exam</p><a>Exam MO-240 skills outline</a>
+        """
+        status = monitor.extract_microsoft_office_status(body)
+        self.assertIn("Exam MO-240 skills outline", status["skills_versions"])
+        self.assertNotIn("minutes", str(status))
+        for required in ("Schedule exam", "Exam MO-240 skills outline", "Assessed on this exam"):
+            with self.assertRaises(ValueError):
+                monitor.extract_microsoft_office_status(body.replace(required, ""))
+
     def test_extracts_ibm_machine_readable_objectives(self) -> None:
         import json
 

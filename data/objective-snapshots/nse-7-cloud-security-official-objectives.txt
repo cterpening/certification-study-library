@@ -1,25 +1,107 @@
-Fortinet NSE 7 - Public Cloud Security 7.6.4 Architect objective snapshot
-Source: https://training.fortinet.com/local/staticpage/view.php?page=public_cloud_security_architect_exam
-Verified: 2026-09-02
-Published weights: none
-
-1. Security solutions deployment
-1.1 Deploy Fortinet solutions to protect IaaS
-1.2 Deploy Fortinet solutions to protect CaaS
-1.3 Integrate Fortinet solutions with cloud-native tools
-
-2. Automation tools
-2.1 Deploy cloud infrastructure using Terraform and Ansible
-2.2 Deploy Fortinet solutions using Azure Bicep
-2.3 Deploy Fortinet solutions using AWS CloudFormation
-
-3. Cloud infrastructure monitoring
-3.1 Monitor AWS networks
-3.2 Monitor Azure networks
-3.3 Use Fortinet monitoring tools for cloud workloads
-
-4. Troubleshooting
-4.1 Troubleshoot AWS connectivity issues
-4.2 Troubleshoot Azure connectivity issues
-4.3 Troubleshoot AWS and Azure SDN connectors
-
+Exam Topics
+Successful candidates have applied knowledge and skills in the following areas and tasks:
+Security solutions deployment (30–40%)
+Tasks
+Details
+Deploy Fortinet solutions to protect Infrastructure-as-a-Service (IaaS)
+Deploying Fortinet solutions to protect IaaS
+High-availability (HA) solutions in Azure
+HA solutions in AWS
+Deploy Fortinet solutions to protect Containers-as-a-Service (CaaS)
+Containers and Kubernetes
+Amazon Elastic Kubernetes Service (EKS)
+Azure Kubernetes Service (AKS)
+Fortinet solutions with EKS and AKS
+Detecting risks with FortiCNAPP
+Risks across cloud accounts, workloads, and applications
+Attack paths on the FortiCNAPP GUI
+Risk rankings
+Prioritizing risks with FortiCNAPP
+Various remediation options
+Reducing noise and false positives
+Security events and composite alerts using the FortiCNAPP threat engine
+Threat alerts
+Remediating and fine-tuning threats
+Investigating threat events
+Manual or automated threat response actions
+Customizing alerting
+Limitations of threat fine-tuning
+Integrate Fortinet solutions with cloud native tools
+Cloud adoption challenges and risks
+AWS network security
+Azure network security
+Fortinet cloud security
+FortiCNP overview and use cases
+FortiCNP features
+Use cases—risk management, and threat management data security container security and compliance
+FortiCNP user onboarding
+AWS accounts within FortiCNP—security hub, guard duty and inspector, and flow logs
+Administrator accounts
+Resource groups for cloud protection
+FortiCloud identity and access management (IAM)
+API access
+FortiCNP integration with cloud providers
+AWS cloud stacks to FortiCNP
+Azure integration on FortiCNP
+FortiCNP to discover Azure resources
+FortiCNP integration with FortiGate
+Storage scans
+Automation tools (15–25%)
+Tasks
+Details
+Deploy cloud infrastructure using Terraform and Ansible
+Concept of infrastructure as code (IaC)
+Cloud infrastructure with Terraform
+Cloud infrastructure in AWS with CloudFormation
+Cloud infrastructure in Azure with Bicep
+Fundamental concepts of Ansible
+Use cases
+Deploy Fortinet solutions using Azure Bicep
+Cloud infrastructure in Azure with Bicep
+Use cases
+Deploy Fortinet solutions using AWS CloudFormation
+Cloud infrastructure in AWS with CloudFormation
+Use cases
+Monitoring cloud infrastructure (20–30%)
+Tasks
+Details
+Monitor AWS networks
+Use cases—monitoring AWS networks
+Monitor Azure networks
+Use cases—monitoring Azure networks
+Use Fortinet monitoring tools for cloud workloads
+Explain FortiCNP Resource Risk Insights (RRI)
+Analyze FortiCNP insights and findings
+FortiCNP insights reporting on vulnerabilities, and traffic and cloud configuration changes
+FortiCNP findings that configured security policies triggered
+Finding states assigned to findings events
+Operate—add notes, send to, and change state
+FortiCNP policies and configuration
+Risk management policy
+Customizing threat detection policy
+Data scan policies
+Custom and predefined policies
+Auto remediation policies
+Risk score modifier to define mission critical workloads
+Generating and analyzing FortiCNP reports
+Compliance reports on cloud workloads
+Compliance standards reports and recommendations
+Yearly, quarterly, and monthly C-level reports
+Findings reports
+User activity reports
+Use cases
+Troubleshooting (20–30%)
+Tasks
+Details
+Troubleshoot AWS connectivity issues
+Logging and monitoring
+Troubleshooting procedures
+Use cases
+Troubleshoot Azure connectivity issues
+Logging and monitoring
+Troubleshooting procedures
+Use cases
+Troubleshoot AWS and Azure SDN connectors
+Logging and monitoring
+Troubleshooting procedures
+Use cases

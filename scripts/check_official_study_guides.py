@@ -1992,6 +1992,14 @@ def extract_microsoft_office_status(page_html: str) -> dict[str, list[str]]:
         ),
         None,
     )
+    # Role-based MOS pages can identify the exam only in the outline link
+    # and omit the timed-assessment sentence used by application exams.
+    outline = next((line for line in lines if re.fullmatch(r"Exam MO-\d+ skills outline", line)), None)
+    role_based = not title and outline and "Schedule exam" in lines and "Assessed on this exam" in lines
+    if role_based:
+        title = next((line for line in lines if line.startswith("Microsoft Office Specialist: ")
+                      and line.endswith(" Associate")), None)
+        details.append(outline)
     if title:
         details.append(title)
     details.extend(
@@ -2006,7 +2014,7 @@ def extract_microsoft_office_status(page_html: str) -> dict[str, list[str]]:
         else "none listed"
     )
     details.append(f"Retirement date: {retirement}")
-    if not title or not any("assessment" in line for line in details):
+    if not title or (not role_based and not any("assessment" in line for line in details)):
         raise ValueError("Could not find the active Microsoft Office exam contract")
     announcements = [] if retirement.casefold() in {"none", "none listed"} else [
         f"Retirement date: {retirement}"
