@@ -38,7 +38,7 @@ Draw Purdue/zone-conduit style boundaries only as useful models, not universal t
 | Network security | Industrial-protocol inspection, virtual patching and bounded automation with failure/rollback evidence |
 | Monitoring and risk assessment | FortiAnalyzer handlers/reports, FortiSIEM context, risk decisions, data-health and incident evidence |
 
-No weights are published; do not assign percentages.
+Use the ranges above for planning. A range does not predict the number of tasks in a particular sitting.
 
 ## 1. Credential architecture and OT principles
 
@@ -208,7 +208,7 @@ Use a simulator, cyber range, spare equipment, or explicitly authorized nonprodu
 2. NSE 7 must match the track of the qualifying NSE 5 or NSE 6.
 3. Pass the industry exam within two years of the last prerequisite exam under the live wording.
 4. FortiOS 7.6, FortiAnalyzer 7.6, FortiSIEM 7.4, and FortiNAC 7.6.
-5. Fortinet lists groups without percentages; invented weights create false prioritization.
+5. The published intervals describe emphasis. Assigning fixed percentages would imply precision the blueprint does not provide.
 6. Process/safety impact, dependencies, window, owners/approvals, representative tests, stop conditions, backup, rollback, monitoring, and recovery.
 7. Scans, traffic, blocking, reboot, or exploit activity can disrupt physical process and safety.
 8. Hazards introduced by the control, safeguards, test evidence, residual risk, and accountable approval.

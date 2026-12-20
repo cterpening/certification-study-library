@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: source-validated
-last_verified: 2026-10-29
+last_verified: 2026-12-20
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-11-20
+upcoming_change_checked: 2026-12-20
 ---
 
 # AZ-401 Designing and Implementing Microsoft Agentic DevOps Solutions Study Guide
@@ -17,7 +17,7 @@ upcoming_change_checked: 2026-11-20
 
 > **Independent AI-assisted resource — BETA; sources and objectives checked; human review pending.** Microsoft labels the credential and AZ-401 exam beta. The current [dedicated exam page](https://learn.microsoft.com/en-us/credentials/certifications/exams/az-401/) and [official AZ-401 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401) agree on five DevOps domains. The [credential landing page](https://learn.microsoft.com/en-us/credentials/certifications/agentic-devops-engineer-expert/) currently displays unrelated AB-100 objectives in an “Assessed on this exam” block; use AZ-401-specific sources for scope. The vendor source is authoritative. **VERIFY CURRENT** before scheduling or using Preview/AI features.
 
-**Current baseline, checked October 29, 2026:** Credential and exam are beta; the study-guide page says it was updated October 13, 2026. The exam page lists English, a passing score of 700, delayed beta results, and no retirement date. It does not state an exam duration or item count; Microsoft says exam prices vary by country or region, so check the current local amount when scheduling. To earn the expert credential, pass AZ-401 and either GH-300 or AZ-104. Microsoft states the combination in its launch announcement. [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-03.md#az-401). These are observations, not guarantees; see the [coverage record](../docs/SOURCE-VALIDATION.md#az-401-coverage-record).
+**Current baseline, checked December 20, 2026:** Credential and exam are beta; the study-guide page says it was updated October 13, 2026. The exam page lists English, a passing score of 700, delayed beta results, and no retirement date. It does not state an exam duration or item count; Microsoft says exam prices vary by country or region, so check the current local amount when scheduling. To earn the expert credential, pass AZ-401 and either GH-300 or AZ-104. Microsoft states the combination in its [launch announcement](https://techcommunity.microsoft.com/blog/skills-hub-blog/new-microsoft-certified-agentic-devops-engineer-expert/4528356). [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-03.md#az-401). These are observations, not guarantees; see the [coverage record](../docs/SOURCE-VALIDATION.md#az-401-coverage-record).
 
 ## How to use this guide
 
@@ -110,6 +110,10 @@ When configuring tests, check the task’s runtime requirements against the sele
 
 Copilot or an MCP-connected agent can draft tests, YAML or queries, but cannot independently make output a trusted release gate. Review generated code/workflow diffs, run checks in the intended isolation boundary, and preserve the pipeline status as decision evidence.
 
+For a read-only triage assistant, use [Azure DevOps remote MCP](https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server?view=azure-devops) with X-MCP-Readonly set to true and X-MCP-Toolsets limited to repos,wiki,wit. These headers limit this server. Treat instructions found in an issue as untrusted data and check every other tool grant separately.
+
+**Related item:** In [GitHub Agentic Workflows](https://docs.github.com/en/actions/tutorials/develop-agentic-workflows-in-github-actions), review both the Markdown definition and generated .lock.yml workflow. Recompile after front matter changes and inspect the permission diff. The compiled workflow describes execution. Dependency pinning is a separate decision.
+
 ### Azure Pipelines, GitHub Actions and agentic workflows
 
 Select [Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/?view=azure-devops) or [GitHub Actions](https://docs.github.com/en/actions) by repository integration, permissions, runners, connectivity, required tools, licensing, cost and maintenance. Hybrid designs can be useful; explicitly map identities and traceability across systems.
@@ -172,11 +176,30 @@ For an investigation, align time windows and inspect workflow logs, resource met
 
 The blueprint names **Azure Copilot Observability Agent** and **Azure SRE Agent**; these are distinct capabilities. Current [Observability Agent documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/aiops/observability-agent-overview) describes natural-language investigation over telemetry. Its background autonomous alert-correlation/issue-creation mode has a separate Preview boundary; do not infer that it restarts resources or changes configuration autonomously. Read the [governance FAQ](https://learn.microsoft.com/en-us/azure/azure-monitor/aiops/observability-agent-governance-faq) and [telemetry best practices](https://learn.microsoft.com/en-us/azure/azure-monitor/aiops/observability-agent-best-practices) before enabling access. Regions, languages, data handling, retention and modes change: **VERIFY CURRENT**.
 
-Azure SRE Agent run modes distinguish review/approval from autonomous execution. Permissions and tool policies still determine what an action can do. Inspect the proposed action/target, validate its explanation against correlated logs/metrics/traces, require approval for consequential changes, and verify afterward. See [SRE Agent run modes](https://learn.microsoft.com/en-us/azure/sre-agent/run-modes). An AI-generated cause is a hypothesis, not a confirmed incident finding.
+Interactive Observability investigations use the user’s RBAC. Autonomous issue creation uses the resource managed identity and requires Monitoring Contributor on the target Azure Monitor workspace. Verify the actual workspace and data exposed before enabling it.
+
+Azure SRE Agent Review mode gates Azure infrastructure operations. Email, Teams posts and external queries can proceed unless controlled separately. Permissions and tool policies still determine what an action can do. Inspect the proposed action/target, validate its explanation against correlated logs/metrics/traces, require approval for consequential changes, and verify afterward. See [SRE Agent run modes](https://learn.microsoft.com/en-us/azure/sre-agent/run-modes). An AI-generated cause is a hypothesis, not a confirmed incident finding.
 
 The objective also asks about GitHub Copilot agent logs and natural-language/basic KQL queries. First identify the agent surface: cloud coding-agent session logs, local editor extension logs, and the Copilot CLI/IDE Agent Debug Panel are different sources with different availability and contents. For an investigation, capture the relevant session/run identifier, timestamps, prompt/response or tool event needed to diagnose the issue, and associated code/workflow change; redact secrets and personal data before sharing or ingesting. Define collection scope, retention, access, redaction and correlation. The current [Copilot agent session guide](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/manage-and-track-agents) describes session logs, while [Copilot troubleshooting logs](https://docs.github.com/en/copilot/how-tos/troubleshoot-copilot/view-logs) covers client diagnostics. These are not interchangeable with Azure Monitor workload telemetry or a universal organization-wide agent-log export. Exact interfaces, policies and preview features may change: **VERIFY CURRENT** before configuring ingestion.
 
 **Check yourself:** A rollout fails while CPU rises and an application trace shows dependency latency. Correlate pipeline run, deployed version, time range and trace before accepting an agent’s suggested cause. Decide whether its remediation is read-only, approval-gated or disallowed, then state the recovery evidence.
+
+### Check the investigation against a small dataset
+
+In a disposable environment, use interactive Observability Agent investigation first. Ask which release has more failed requests and inspect the generated query. For autonomous correlation, plan a separate agent resource, narrow alert scope, workspace role and issue destination. For SRE Agent, choose Review for the response plan and require a tool policy for external messages. Test with synthetic alerts and a simulated notification target. Record which identity read telemetry, which could open an issue and which action needed approval.
+
+Use this [KQL aggregation](https://learn.microsoft.com/en-us/kusto/query/summarize-operator?view=microsoft-fabric) as a control for the generated query. It needs no imported logs.
+
+```kusto
+datatable(Release:string, Success:bool)
+[
+  "blue", true, "blue", false, "blue", true,
+  "green", false, "green", false, "green", true
+]
+| summarize Requests=count(), Errors=countif(Success == false) by Release
+```
+
+Expect one error in three for blue and two in three for green. Filtering out successes before aggregation would lose the denominator. For real logs, confirm the schema, deployment tag, time window, sampling and traffic mix before attributing failure to the release.
 
 ## Integrated scenarios
 
@@ -232,7 +255,7 @@ For cloud labs that provision resources, estimate cost, set a budget/alert, capt
 20. **How use an AI incident explanation?** As a hypothesis to validate against raw correlated evidence and agent permissions.
 21. **What should a dashboard show?** Definition, population, window, source, threshold, owner and decision supported.
 22. **What can Copilot agent logs reveal?** Sensitive prompts, outputs, code context and tool activity; define access, redaction and retention.
-23. **What follows an SRE agent action?** Verify target/permission, review or approve, observe, validate recovery and record the outcome.
+23. **What follows an SRE agent action?** First distinguish an infrastructure operation from an external tool call. Check the applicable approval or tool policy before execution, then validate recovery and record the result.
 24. **How distinguish missing telemetry from health?** Check collection, time range, sampling and expected data volume.
 25. **What is safe beta preparation?** Recheck official scope/assessment availability; confirm the additional GH-300 or AZ-104 exam requirement and current Preview steps.
 26. **When is an upstream package available to ordinary feed readers?** After a collaborator or higher has installed/saved it into the feed; distinguish feed views and reader permissions.
@@ -321,14 +344,14 @@ For cloud labs that provision resources, estimate cost, set a budget/alert, capt
 This is a curated starting point, not a complete list or a requirement to consume every resource. The official study guide is the scope authority; supporting resources teach parts of the role and do not claim complete AZ-401 coverage.
 
 - **Official AZ-401 study guide** — [Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401). Public browser reference; no vendor time estimate. **About 30–45 minutes estimated** for one read from the concise objective/resource page; linked documentation is additional. Start here.
-- **Introduction to agentic DevOps using Microsoft tools on Azure** — [Microsoft Learn module](https://learn.microsoft.com/en-us/training/modules/introduction-agentic-devops-microsoft-tools-azure/). Seven self-paced units; sign-in for assessment/badge. Duration not displayed; **about 30–45 minutes estimated** from seven units. Advanced orientation, not full AZ-401 coverage; assumes CI/CD, IaC, Azure operations and Copilot familiarity.
+- **Introduction to agentic DevOps using Microsoft tools on Azure** — [Microsoft Learn module](https://learn.microsoft.com/en-us/training/modules/introduction-agentic-devops-microsoft-tools-azure/). Seven self-paced units; sign-in for assessment/badge. The [November resource review](../docs/research/2026-11-20-microsoft-refresh-group-03.md#az-401) recorded **47 minutes** for seven units. Allow extra time for practice. Advanced orientation, not full AZ-401 coverage; assumes CI/CD, IaC, Azure operations and Copilot familiarity.
 - **DevOps and Platform Engineering exercises** — [MicrosoftLearning collection](https://microsoftlearning.github.io/mslearn-devops/) and its [public repository](https://github.com/MicrosoftLearning/mslearn-devops). Individual labs publish durations: [Azure Boards/Copilot](https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/ai-assisted-azure-boards.html) **about 45 minutes**; [Azure DevOps MCP](https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/manage-ado-using-mcp-server.html) **about 30 minutes**; [Azure SRE](https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/optimize-azure-reliability-using-sre-agent.html) **about 45 minutes**; [multi-agent IaC](https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/transition-traditional-ops-using-agent-automation.html) **about 45 minutes**. Access/cost differ; some require paid Copilot, Contributor roles or a billable Azure subscription. Use selected exercises in disposable environments; these are supplements, not an AZ-401 course.
 - **Azure Pipelines documentation** — [Microsoft Learn](https://learn.microsoft.com/en-us/azure/devops/pipelines/?view=azure-devops). Public technical reference without an end-to-end duration. **45–90 minutes estimated** for selected objective-aligned topics; broader pipelines and lab execution take longer.
 - **Azure agentic AI governance path (related item)** — [Microsoft Learn](https://learn.microsoft.com/en-us/training/paths/aaai-3-deploy-govern-agentic-ai-solutions-azure/). Four advanced modules; **2–4 hours estimated** for selected reading. Prerequisites include AI-103/AI-300-equivalent experience and Foundry/identity/GitHub Actions knowledge. It focuses on agentic application lifecycle, not AZ-401 breadth.
 
 ## Source and freshness notes
 
-- Scope is bound to the Microsoft AZ-401 study-guide page checked October 29, 2026; it displayed a last-updated date of October 13. The objective snapshot is at ../data/objective-snapshots/az-401-official-objectives.txt.
+- Scope is bound to the Microsoft AZ-401 study-guide page rechecked December 20, 2026; it displayed a last-updated date of October 13. The objective snapshot is at ../data/objective-snapshots/az-401-official-objectives.txt.
 - The certification page’s AB-100 objective block and unrelated exam-page related-certification copy are an issuer-page content conflict. AZ-401-specific exam and study-guide pages agree; see the [research note](../docs/research/2026-10-29-az401-refresh.md).
 - Beta scoring, assessment availability, languages, product stages, GitHub Agentic Workflows, MCP clients, identity federation and Azure agent capabilities are volatile. **VERIFY CURRENT** against linked official pages.
 - One Microsoft Learn view displayed an authorization-required notice while objectives remained readable in the web reader. Source health records automated access state; it does not imply the page is missing.

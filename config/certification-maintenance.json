@@ -1566,148 +1566,76 @@
       "action": "Verify closure of the 7.6 delivery option and confirm the 8.0 exam contract separately."
     },
     {
-      "id": "nse-1-cybersecurity-monitor-reconciliation-2026-12",
-      "exam_codes": [
-        "NSE-1-CYBERSECURITY"
-      ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_1",
-      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
-    },
-    {
-      "id": "nse-2-cybersecurity-monitor-reconciliation-2026-12",
-      "exam_codes": [
-        "NSE-2-CYBERSECURITY"
-      ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_2",
-      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
-    },
-    {
-      "id": "nse-3-cybersecurity-monitor-reconciliation-2026-12",
-      "exam_codes": [
-        "NSE-3-CYBERSECURITY"
-      ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_3",
-      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
-    },
-    {
-      "id": "nse-5-cloud-security-monitor-reconciliation-2026-12",
-      "exam_codes": [
-        "NSE-5-CLOUD-SECURITY"
-      ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_5_cloud_security",
-      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
-    },
-    {
-      "id": "nse-5-secure-networking-monitor-reconciliation-2026-12",
+      "id": "nse-5-secure-networking-wireless-lan-2027-01",
       "exam_codes": [
         "NSE-5-SECURE-NETWORKING"
       ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_5_secure_networking",
-      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+      "review_on": "2027-01-04",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=secure_wireless_lan_administrator_exam",
+      "action": "Recheck incomplete wireless ranges. The three published upper bounds total only 90%."
     },
     {
-      "id": "nse-6-cloud-security-monitor-reconciliation-2026-12",
+      "id": "nse-5-cloud-security-fortiadc-2027-01",
+      "exam_codes": [
+        "NSE-5-CLOUD-SECURITY"
+      ],
+      "review_on": "2027-01-04",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortiadc_administrator_exam",
+      "action": "Check FortiADC delivery after the missed forecast."
+    },
+    {
+      "id": "nse-6-cloud-security-fortimail-workspace-2027-01",
       "exam_codes": [
         "NSE-6-CLOUD-SECURITY"
       ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_6_cloud_security",
-      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+      "review_on": "2027-01-04",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortimail_workspace_administrator_exam",
+      "action": "Verify actual WorkSpace availability against the announced outline."
     },
     {
-      "id": "nse-6-secure-networking-monitor-reconciliation-2026-12",
+      "id": "nse-6-secure-networking-fortivoice-2027-01",
       "exam_codes": [
         "NSE-6-SECURE-NETWORKING"
       ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_6_secure_networking",
-      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+      "review_on": "2027-01-04",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortivoice_administrator_exam",
+      "action": "Look for a public FortiVoice exam card and confirm delivery."
     },
     {
-      "id": "nse-8-monitor-reconciliation-2026-12",
+      "id": "nse-6-secure-networking-fortimanager-2027-01",
+      "exam_codes": [
+        "NSE-6-SECURE-NETWORKING"
+      ],
+      "review_on": "2027-01-04",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortimanager_administrator_exam",
+      "action": "Check 8.0 availability and any change to 7.6.1."
+    },
+    {
+      "id": "nse-8-881-secure-2027-01",
       "exam_codes": [
         "NSE-8"
       ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_8",
-      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+      "review_on": "2027-01-04",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=881_secure_networking_exam",
+      "action": "Confirm Secure Networking elective delivery, time and task count."
     },
     {
-      "id": "nse-i-ot-security-monitor-reconciliation-2026-12",
+      "id": "nse-8-elective-882-2027",
       "exam_codes": [
-        "NSE-I-OT-SECURITY"
+        "NSE-8"
       ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_industry_ot_security",
-      "action": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail."
+      "review_on": "2027-01-31",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=882_application_security_exam",
+      "action": "Verify Application Security elective delivery, timing and task count against the forecast."
     },
     {
-      "id": "nse-5-sase-monitor-reconciliation-2026-12",
+      "id": "nse-8-elective-883-2027",
       "exam_codes": [
-        "NSE-5-SASE"
+        "NSE-8"
       ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortisase_and_sd-wan_core_administrator_exam",
-      "action": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot."
-    },
-    {
-      "id": "nse-5-security-operations-monitor-reconciliation-2026-12",
-      "exam_codes": [
-        "NSE-5-SECURITY-OPERATIONS"
-      ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortianalyzer_analyst_exam",
-      "action": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot."
-    },
-    {
-      "id": "nse-7-cloud-security-monitor-reconciliation-2026-12",
-      "exam_codes": [
-        "NSE-7-CLOUD-SECURITY"
-      ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=public_cloud_security_architect_exam",
-      "action": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot."
-    },
-    {
-      "id": "nse-7-sase-monitor-reconciliation-2026-12",
-      "exam_codes": [
-        "NSE-7-SASE"
-      ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortisase_architect_exam",
-      "action": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot."
-    },
-    {
-      "id": "nse-7-secure-networking-monitor-reconciliation-2026-12",
-      "exam_codes": [
-        "NSE-7-SECURE-NETWORKING"
-      ],
-      "review_on": "2026-12-20",
-      "url": "https://training.fortinet.com/local/staticpage/view.php?page=secure_networking_architect_exam",
-      "action": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot."
-    },
-    {
-      "id": "pces-30-01-monitor-reconciliation-2026-12",
-      "exam_codes": [
-        "PCES-30-01"
-      ],
-      "review_on": "2026-12-20",
-      "url": "https://pythoninstitute.org/pces-exam-syllabus",
-      "action": "Compare every syllabus item with the curated domain summary. Keep the item counts and dated scope."
-    },
-    {
-      "id": "pcei-30-01-monitor-reconciliation-2026-12",
-      "exam_codes": [
-        "PCEI-30-01"
-      ],
-      "review_on": "2026-12-20",
-      "url": "https://pythoninstitute.org/pcei-exam-syllabus",
-      "action": "Compare every syllabus item with the curated domain summary. Keep the item counts and dated scope."
+      "review_on": "2027-03-31",
+      "url": "https://training.fortinet.com/local/staticpage/view.php?page=883_security_operations_exam",
+      "action": "Verify Security Operations elective delivery, timing and task count against the forecast."
     }
   ]
 }

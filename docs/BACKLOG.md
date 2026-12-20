@@ -15,6 +15,13 @@ skills baseline, beta status, and retirement or replacement announcements. A
 checked item means its guide has been published and registered; it does not, by
 itself, mean the guide has completed human practitioner review.
 
+## December 20, 2026 update
+
+- [x] [AB-400 — Extending Microsoft Power Platform Solutions with Code and AI](../guides/AB-400-extending-microsoft-power-platform-solutions-with-code-and-ai.md) covers the successor to PL-400.
+- [x] [MO-240 — Excel for Operational Management](../guides/MO-240-excel-for-operational-management.md) maps the four domains and 41 role tasks.
+
+The [Microsoft review queue](MICROSOFT-REVIEW-STATUS.md) tracks later changes. These AI-assisted guides still need practitioner review. Earlier dated discovery notes below describe the backlog at the time.
+
 ## Agreed delivery sequence
 
 New discovery candidates and announced exam transitions found September 17, 2026

@@ -1,40 +1,122 @@
-Fortinet NSE 5 in Security Operations objective snapshot
-Track source: https://training.fortinet.com/local/staticpage/view.php?page=nse_5_security_operations
-Exam source: https://training.fortinet.com/local/staticpage/view.php?page=fortianalyzer_analyst_exam
-Verified: 2026-09-02
-
-Certification requirement
-- Hold active NSE 4 FortiOS.
-- Pass one proctored NSE 5 Security Operations exam within 2 years while NSE 4 is active.
-- Certification is active for 2 years from completion of the second requirement.
-
-Current listed exam
-- Fortinet NSE 5 - FortiAnalyzer 7.6 Analyst
-- Status: Available
-- Time: 65 minutes
-- Questions: 30-35
-- Languages: English and Japanese
-- Product: FortiAnalyzer 7.6
-
-Published topic groups (no weights published)
-1. Features and concepts
-   - Explain Fabric integration and log collection.
-   - Explain log data flow, normalization, and parsing.
-   - Explain SOC features on FortiAnalyzer.
-2. Log Analysis
-   - Analyze logs, events, and incidents.
-   - Analyze FortiView dashboards and widgets.
-   - Diagnose and troubleshoot report generation issues.
-3. SOC operation and automation
-   - Configure/manage events and event handlers.
-   - Configure incidents and indicators.
-   - Configure playbooks and Fabric automation.
-   - Troubleshoot playbook and Fabric automation issues.
-4. Reports
-   - Explain reports, charts, and datasets.
-   - Configure reports.
-   - Troubleshoot report generation.
-
-Boundary note
-- The track currently lists only FortiAnalyzer Analyst. Do not infer eligibility from retired FortiSandbox or exams moved to another NSE level.
-
+Exam Topics
+Successful candidates have applied knowledge and skills in the following areas and tasks:
+Features and components (15–25%)
+Tasks
+Details
+Explain Fabric integration and log collection
+FortiAnalyzer Security Fabric integration
+ogging in a Security Fabric
+FortiAnalyzer Fabric deployments
+FortiAnalyzer operating modes
+Use cases: FortiAnalyzer configuration tools
+Explain log data flow, normalization, and, parsing
+FortiAnalyzer log parsing and normalization process
+Log parser validation
+Log search using normalized fields
+Logs in the log view
+Real-time views and historical views
+Use cases: log file import
+Explain SOC features on FortiAnalyzer
+SOC objectives
+SOC responsibilities
+SOC roles
+Role of FortiAnalyzer in a SOC
+Log analysis (25–35%)
+Tasks
+Details
+Analyze logs, events, and incidents
+Event generation on FortiAnalyzer
+Event management
+Indicators
+Incident creation
+Incident analysis
+Incident settings
+Event management
+Event handlers
+Custom event handlers
+Incident management
+Threat hunting
+Outbreak Detection Service
+Use cases
+Analyze FortiView dashboards and widgets
+Logs in the log view
+Real-time views and historical views
+Saved filters and dashboards
+Summary data in FortiView
+Dashboards and widget features
+Log view
+FortiView
+Log statistics and used storage information
+Use cases
+Diagnose and troubleshoot report generation issues
+Diagnosing report generation issues
+Troubleshooting report generation issues
+Use cases
+SOC operation and automation (25–35%)
+Tasks
+Details
+Configure and manage events and event handlers
+Events
+Event handler configuration and management
+Predefined event handlers
+Event management
+Event handlers
+Custom event handlers
+Predefined event handler customization
+Use cases
+Configure incidents and indicators
+Indicators
+Incident creation
+Incident analysis
+Incident settings
+Incident management
+Event generation and enrich indicators
+Automation stitches
+FortiAI
+Use cases
+Configure playbooks and fabric automation
+FortiAnalyzer automation capabilities
+Playbook concepts
+Trigger types and characteristics
+Connector types
+Playbook creation
+Variables in tasks
+Playbook monitoring
+Playbook export and import
+Automation stitches
+FortiAI
+Event handlers with automation stitches
+Playbook import and customization
+Use cases: simple playbooks with an on-demand trigger
+Use cases: simple playbooks with incident triggers or event triggers
+Troubleshoot playbook and fabric automation issues
+FortiAI operations and use cases
+Threat hunting
+Log count charts
+SIEM log analytics tables
+Outbreak alerts
+Log volume statistics
+Automation stitches
+Reports (20–30%)
+Tasks
+Details
+Explain the use of reports, charts, and datasets
+Predefined reports
+Reports with macros, custom charts, and datasets
+External storage for reports
+Group reports
+Charts and datasets
+eports and charts
+Reports and incidents
+Use cases: predefined reports generation
+Use cases: custom datasets, custom charts based on log searches, custom reports
+Configure reports
+External storage
+Group reports
+Custom reports
+Scheduling reports
+Output profile to include a report in an email
+Use cases
+Troubleshoot report generation
+Troubleshooting report generation
+Use cases

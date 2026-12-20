@@ -17,7 +17,7 @@ upcoming_change_checked: 2026-10-28
 
 **Current baseline:** This is a certification pathway, not one composite exam. Hold an active **NSE 4 FortiOS** certification and pass **one** current proctored Secure Networking exam within two years: FortiManager Administrator, FortiNAC Administrator or FortiAnalyzer Administrator. The certification is active for two years from the date the most recent certification requirement is completed.<br>
 **Exam contract:** Each option has its own version, duration, question count, language, and blueprint. FortiManager currently lists 70 minutes, 30–40 questions, FortiManager 7.6.1/FortiOS 7.6; FortiNAC-F lists 60 minutes, 30–35 questions, FortiNAC-F 7.6/FortiOS 7.6. FortiAnalyzer Administrator lists 35–40 questions in 65 minutes, in English, on FortiAnalyzer 7.6 and FortiOS 7.6. Verify the selected version before booking.<br>
-**Exam availability:** The FortiAnalyzer 7.6 Administrator exam is available. The track page forecasts FortiVoice Administrator for Q4 2026, and its direct page still says **Coming soon** as of November 23.<br>
+**December 20, 2026 — VERIFY CURRENT.** FortiAnalyzer 7.6 is available. The [FortiManager exam page](https://training.fortinet.com/local/staticpage/view.php?page=fortimanager_administrator_exam) lists 8.0 as Coming Soon alongside the available 7.6.1 form. Check your booked version. The Q4 FortiVoice forecast has no visible exam card on its linked page.<br>
 **Integrity:** Use official sample questions only as a format/scope illustration. Reject recalled, leaked, “real,” or guaranteed-match questions.
 
 > **September 17, 2026 contract check:** Current official exam and track pages were inspected; the exam times and prerequisite statements above reflect that check. Historical objective snapshots and full technical-review dates remain unchanged. See the [exam validation report](../docs/research/2026-09-17-exam-validation.md).
@@ -37,7 +37,7 @@ This guide teaches the shared decision model and current option lanes. It does n
 | NSE 4 FortiOS | Required and must be active | FortiOS administration foundation |
 | FortiManager Administrator | Detailed exam available | Administration 15–25%; Device manager 20–30%; Policy and objects 25–35%; Advanced configuration 10–20%; Troubleshooting 20–30% |
 | FortiNAC Administrator | Detailed exam available | Concepts/initial configuration 10–20%; Deployment/provisioning 30–40%; Integration 15–25%; Visibility/monitoring 25–35% |
-| FortiVoice Administrator | Coming soon on November 23, 2026 | No public objectives or contract yet |
+| FortiVoice Administrator | Announced, delivery unconfirmed | No visible exam contract or objectives on December 20 |
 | FortiAnalyzer 7.6 Administrator | Available | Initial configuration 25–35%, device management 10–20%, logs and reports management 15–25%, administration 30–40% |
 
 ## 1. Understand the credential contract
@@ -279,7 +279,7 @@ These terms span several electives. Use the linked sections to find the ones tha
 | [Fortinet Security Fabric](#ha-integrations-and-visibility) | Fortinet’s framework for integrating products so they can exchange context and coordinate visibility or policy-driven actions. |
 | [High availability (HA)](#ha-integrations-and-visibility) | A deployment that lets a peer take over when a device fails. The peer still needs working network paths and a valid configuration. |
 
-**Announced FortiVoice and FortiAnalyzer options**
+**FortiAnalyzer and the announced FortiVoice option**
 
 | Term or phrase | Meaning |
 |---|---|
@@ -303,7 +303,7 @@ This is a selective starting set, not a complete list and not a prescription to 
 | [FortiNAC Administrator exam](https://training.fortinet.com/local/staticpage/view.php?page=fortinac_administrator_exam) | Public | 45–75 min | Current contract, weighted objectives and official source links |
 | [NSE 6 Secure Networking course library](https://training.fortinet.com/local/library/?category=Certification:NSE_6_Secure_Networking) | Free account; labs/ILT may cost | 15–30 hr selected | Find the current FortiNAC course and future option courses; verify duration/version after sign-in |
 | [FortiNAC-F 7.6 documentation](https://docs.fortinet.com/product/fortinac-f/7.6) | Public | 20–40 hr selected | Architecture, deployment, Manager, access, integrations and operations |
-| [FortiVoice Administrator placeholder](https://training.fortinet.com/local/staticpage/view.php?page=fortivoice_administrator_exam) and [FortiVoice 8.0 documentation](https://docs.fortinet.com/product/fortivoice-enterprise/8.0) | Public | 6–12 hr fundamentals | Pre-study only; the exam page still says Coming soon, and product documentation does not establish exam scope |
+| [FortiVoice Administrator placeholder](https://training.fortinet.com/local/staticpage/view.php?page=fortivoice_administrator_exam) and [FortiVoice 8.0 documentation](https://docs.fortinet.com/product/fortivoice-enterprise/8.0) | Public | 6–12 hr fundamentals | Pre-study only; no exam card was visible, and product documentation does not establish exam scope |
 | [FortiAnalyzer 7.6 Administrator exam](https://training.fortinet.com/local/staticpage/view.php?page=fortianalyzer_administrator_exam) and [FortiAnalyzer 7.6 docs](https://docs.fortinet.com/product/fortianalyzer/7.6) | Public | 8–16 hr fundamentals | Use the weighted exam outline for scope and the product documentation for configuration practice |
 | [Fortinet Training Institute exam policy](https://helpdesk.training.fortinet.com/en/support/solutions/articles/73000672593-exam-policy-recertification) | Public | 20–40 min | Retake, reuse, renewal and timing rules |
 | [Fortinet YouTube](https://www.youtube.com/@Fortinet) | Free/YouTube | 3–8 hr selected | Official architecture and feature demonstrations; verify product version in current docs |

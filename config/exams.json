@@ -355,9 +355,9 @@
       "status": "changing",
       "study_guide_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400",
       "guide_path": "guides/AZ-400-designing-implementing-microsoft-devops-solutions.md",
-      "blueprint_last_checked": "2026-10-28",
+      "blueprint_last_checked": "2026-12-20",
       "upcoming_change_status": "retirement-announced",
-      "upcoming_change_checked": "2026-11-20",
+      "upcoming_change_checked": "2026-12-20",
       "review_status": "source-validated",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Hands-on Azure administration or development, Git and source-control workflows, CI/CD, testing, identity and security, infrastructure as code, monitoring, and experience implementing both GitHub and Azure DevOps solutions."
@@ -370,9 +370,9 @@
       "status": "beta",
       "study_guide_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401",
       "guide_path": "guides/AZ-401-designing-implementing-microsoft-agentic-devops-solutions.md",
-      "blueprint_last_checked": "2026-10-29",
+      "blueprint_last_checked": "2026-12-20",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-11-20",
+      "upcoming_change_checked": "2026-12-20",
       "review_status": "source-validated",
       "content_basis": "public-sources-only",
       "study_prerequisites": "For the expert credential, Microsoft requires AZ-401 and either GH-300 or AZ-104. DevOps engineering experience supports the guide exercises."
@@ -3406,6 +3406,36 @@
       "review_status": "ai-generated-draft",
       "content_basis": "public-sources-only",
       "study_prerequisites": "GitHub lists no prerequisites. Familiarity with issues, pull requests, projects and AI-assisted work will help with the exercises."
+    },
+    {
+      "code": "AB-400",
+      "level": "intermediate",
+      "vendor_id": "microsoft",
+      "title": "Extending Microsoft Power Platform Solutions with Code and AI",
+      "status": "active",
+      "study_guide_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-400",
+      "guide_path": "guides/AB-400-extending-microsoft-power-platform-solutions-with-code-and-ai.md",
+      "blueprint_last_checked": "2026-12-20",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-20",
+      "review_status": "source-validated",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "Practice with Dataverse, Power Apps, JavaScript or TypeScript, C#, cloud flows and authenticated APIs. Check current eligibility with Microsoft."
+    },
+    {
+      "code": "MO-240",
+      "level": "intermediate",
+      "vendor_id": "microsoft-office",
+      "title": "Microsoft Office Specialist: Excel for Operational Management Associate",
+      "status": "active",
+      "study_guide_url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-for-operational-management-associate/",
+      "guide_path": "guides/MO-240-excel-for-operational-management.md",
+      "blueprint_last_checked": "2026-12-20",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-20",
+      "review_status": "source-validated",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "Practice Excel formulas, operational decisions and workbook editing. About 150 hours is a preparation profile. Check current eligibility with Certiport."
     }
   ]
 }

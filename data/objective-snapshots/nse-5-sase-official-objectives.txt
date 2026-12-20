@@ -1,42 +1,156 @@
-Fortinet NSE 5 in SASE objective snapshot
-Track source: https://training.fortinet.com/local/staticpage/view.php?page=nse_5_sase
-Exam source: https://training.fortinet.com/local/staticpage/view.php?page=fortisase_and_sd-wan_core_administrator_exam
-Verified: 2026-10-28
-
-Certification requirement
-- Hold active NSE 4 FortiOS.
-- Pass Fortinet NSE 5 - FortiSASE and SD-WAN Core Administrator within 2 years.
-- Certification is active for 2 years from the NSE 5 exam date.
-
-Current exam baseline
-- Fortinet NSE 5 - FortiSASE and SD-WAN 26 Core Administrator
-- Time: 65 minutes
-- Questions: 30-35
-- Language: English and Japanese
-- Product versions: FortiSASE 26, FortiOS 7.6, FortiClient 7.0, FortiAuthenticator 6.5, FortiManager 7.6
-
-Published domains and ranges
-1. Decentralized SD-WAN (20-30%)
-   - Implement a basic SD-WAN setup.
-   - Configure members and zones.
-   - Configure performance SLAs.
-2. Rules and routing (15-25%)
-   - Configure SD-WAN rules.
-   - Configure SD-WAN routing.
-3. SASE deployment (20-30%)
-   - Configure administration settings.
-   - Use available user-onboarding methods.
-   - Describe FortiSASE integration with SD-WAN.
-4. Secure internet access and secure SaaS access (15-25%)
-   - Implement security profiles for content inspection.
-   - Deploy compliance rules to managed endpoints.
-5. Analytics (15-25%)
-   - Analyze SD-WAN logs for rule/session behavior.
-   - Describe FortiSASE logs used to identify potential threats.
-   - Explain reports used to identify user traffic and security issues.
-
-Transition
-- FortiSASE and SD-WAN 7.6 Core Administrator remains available only until 2026-11-14 and uses FortiSASE 25; Fortinet lists the 26 exam as Available.
-
-Boundary note
-- Use only the selected version's live exam page. Do not combine versioned scope into a fictional average.
+Exam Topics
+Successful candidates have applied knowledge and skills in the following areas and tasks:
+Decentralized SD-WAN (20–30%)
+Tasks
+Details
+Implement a basic SD-WAN setup
+Introduction to SD-WAN and use cases
+SD-WAN
+Architecture components
+Use case identification
+SD-WAN direct internet access (DIA)
+DIA topologies
+DIA best practices and recommended settings
+SD-WAN fundamentals
+SD-WAN basic components
+Basic SD-WAN DIA setup
+SD-WAN basic monitoring
+SD-WAN traffic distribution and member health
+SD-WAN widgets
+SD-WAN traffic logs and events
+Configure SD-WAN members and zones
+Underlay and overlay links
+Members and zones configuration
+Use cases
+Configure performance service-level agreements (SLA)
+SLA targets
+Active and passive monitoring
+SLA configuration
+SLA monitoring
+Member status and performance
+Advanced settings
+Member state change actions
+How ICMP probes pass SLA information
+Advanced performance SLA settings
+Use case
+Rules and routing (15–25%)
+Tasks
+Details
+Configure SD-WAN rules
+User-defined SD-WAN rules
+SD-WAN rule lookup process
+SD-WAN for local-out traffic
+Implicit SD-WAN rule
+SD-WAN rule status monitoring
+SD-WAN rule strategies
+Uses case: SD-WAN rules with the FortiGate GUI
+Use case: monitor SD-WAN rule status
+Rule criteria
+SD-WAN rule traffic matching criteria
+Application steering and application learning phases
+Internet services as destination criteria
+Manual strategies
+Preferred members election with the manual strategy
+Load balancing with manual rules
+Best quality strategy
+Quality metrics
+Higher priority member advantage
+Lowest cost (SLA) strategy
+Preferred member election with the lowest cost (SLA) strategy
+SLA target maps
+Impact of the minimum-SLA-meet-members parameter
+Configure SD-WAN routing
+Routing fundamentals
+Key routing principles in SD-WAN
+Policy routes
+Route lookup process
+Member static routes
+Static routes for zones
+Member probe routes
+Sessions
+Session table
+Different protocol states
+Common session flags
+Session reevaluation and triggers
+Routing changes in source network address translation (SNAT) sessions
+Introduction to central management
+FortiManager basics
+FortiManager features for SD-WAN
+SASE deployment (20–30%)
+Tasks
+Details
+Configure SASE administration settings
+Traditional architecture
+Current evolving market trends
+The challenges of work-from-anywhere
+SASE architecture and components
+SASE definition
+Fortinet SASE solution
+SASE architecture
+SASE components
+FortiSASE provisioning
+Data residency
+Data sovereignty
+Licensing: FortiSASE license types
+Use available user onboarding methods
+User onboarding: agent-based mode andFortiClient agent
+User onboarding: secure web gateway (SWG) mode and agentless proxy client
+Authentication server configuration
+Remote authentication with LDAP and RADIUS
+SAML single sign-on (SSO)
+Use cases: FCT installation and local user and user group on FortiSASE
+Use cases: local user to default VPN policy and FortiClient configuration to connect to FortiSASE
+Use cases: VPN SSO authentication on FortiSASE
+Use cases: User group to include the SSO server and test authentication
+Use cases: SSO authentication for agentless deployment
+Describe how FortiSASE is integrated with SD-WAN
+Use cases
+SIA and SSA (15–25%)
+Tasks
+Details
+Implement security profiles to perform content inspection
+Geofencing
+IP address management (IPAM) configuration
+Secure internet access (SIA) for FortiClient agent-based remote users
+SIA for agentless remote users
+Secure SaaS access (SSA) using inline cloud access security broker (CASB) and SSA using FortiCASB
+Security profiles
+Security profile groups
+Certificate inspection and SSL deep inspection
+Web filter with inline CASB (SSA)
+Application control with inline CASB (SSA)
+Antivirus
+Data loss prevention (DLP)
+Video filter
+Intrusion prevention system (IPS) sensor
+Deploy compliance rules to managed endpoints
+Endpoint profiles
+Endpoint profile provisioning and maintenance
+Use cases: custom security profile group and antivirus profiles
+Use cases: FortiGuard categories for web filtering and inline-CASB for web filtering
+Use cases: application control with inline-CASB and endpoint protection in the endpoint profile
+Analytics (15–25%)
+Tasks
+Details
+Analyze SD-WAN logs to monitor rules and sessions behavior
+FortiView and dashboards
+FortiView and its purpose
+FortiView consoles
+Dashboards
+Logging and reports
+Log workflow
+Log types and subtypes
+Log forwarding
+Log anonymization
+Enabling and running reports
+Information contained in reports
+Use cases: FortiSASE dashboards, FortiView widgets for VPN policy events, and on-demand reports on FortiSASE
+Describe the FortiSASE logs that are used to identify potential security threats
+Feature monitor
+Security events and logs
+Dashboards
+External log servers
+Use cases: log analysis for identification of potentional security threats
+Explain the reports used to identify user traffic and security issues
+Report types
+Use cases: evaluation of the reports

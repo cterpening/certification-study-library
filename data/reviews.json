@@ -83,7 +83,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-29",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/pces-30-01-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-pces-30-01-official-objectives.txt",
       "blueprint_snapshot_sha256": "20acb805135538b41982013c936788e9324272472a840145161037a56ef6f38f",
       "objective_coverage": [
         {
@@ -141,7 +141,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-29",
       "outcome": "blocked",
-      "blueprint_snapshot_path": "data/objective-snapshots/pcei-30-01-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-pcei-30-01-official-objectives.txt",
       "blueprint_snapshot_sha256": "e5fdda2adf0c6e0b035be96b13269a63f7ca7aaf52183c123a3d2af3a9a1301e",
       "objective_coverage": [
         {
@@ -13588,7 +13588,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-30",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/pces-30-01-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-pces-30-01-official-objectives.txt",
       "blueprint_snapshot_sha256": "20acb805135538b41982013c936788e9324272472a840145161037a56ef6f38f",
       "objective_coverage": [
         {
@@ -13720,7 +13720,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-30",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/pcei-30-01-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-pcei-30-01-official-objectives.txt",
       "blueprint_snapshot_sha256": "e5fdda2adf0c6e0b035be96b13269a63f7ca7aaf52183c123a3d2af3a9a1301e",
       "objective_coverage": [
         {
@@ -15964,7 +15964,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-02",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-7-secure-networking-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-7-secure-networking-official-objectives.txt",
       "blueprint_snapshot_sha256": "efd3f0187c4e4561e7eef93b46cfa08fe8082fe5261beff0e9e763c85bda60ca",
       "objective_coverage": [
         {
@@ -16025,7 +16025,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-02",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-7-sase-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-7-sase-official-objectives.txt",
       "blueprint_snapshot_sha256": "d16c69aa3a18263d75937cc625556bbd11a697b6bf12d7d70906adac4f181a68",
       "objective_coverage": [
         {
@@ -16086,7 +16086,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-02",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-7-cloud-security-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-7-cloud-security-official-objectives.txt",
       "blueprint_snapshot_sha256": "22927de9215a1c05ce16cec640852c25dc4d17a071a791dcd2c5a87ff1d3ba72",
       "objective_coverage": [
         {
@@ -16194,7 +16194,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-06",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-8-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-8-official-objectives.txt",
       "blueprint_snapshot_sha256": "ff371eaa2d7b366af3265083122eefe8c0daebdab52c88137e926fe09a58ea07",
       "objective_coverage": [
         {
@@ -16332,7 +16332,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-02",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-1-cybersecurity-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-1-cybersecurity-official-objectives.txt",
       "blueprint_snapshot_sha256": "43efb7dbce9188ebb6c2048f955015564de7bec3e07a0530788fe4821284967c",
       "objective_coverage": [
         {
@@ -16428,7 +16428,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-02",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-2-cybersecurity-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-2-cybersecurity-official-objectives.txt",
       "blueprint_snapshot_sha256": "6a8c018a66d7d93364d14a95c107186a205d5d0e7d042ab76cd9989806212ede",
       "objective_coverage": [
         {
@@ -16517,7 +16517,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-02",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-3-cybersecurity-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-3-cybersecurity-official-objectives.txt",
       "blueprint_snapshot_sha256": "920241b7c63ba868fa041e18036e1c337e144f4128f166c1e663298890b1eaae",
       "objective_coverage": [
         {
@@ -16838,7 +16838,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-02",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-5-security-operations-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-security-operations-official-objectives.txt",
       "blueprint_snapshot_sha256": "f78670ac5a8264c35f041c6505263af3c1d6037302f66ce33bbf225a8b0c96f7",
       "objective_coverage": [
         {
@@ -28035,7 +28035,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-1-cybersecurity-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-1-cybersecurity-official-objectives.txt",
       "blueprint_snapshot_sha256": "43efb7dbce9188ebb6c2048f955015564de7bec3e07a0530788fe4821284967c",
       "objective_coverage": [
         {
@@ -28131,7 +28131,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-2-cybersecurity-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-2-cybersecurity-official-objectives.txt",
       "blueprint_snapshot_sha256": "6a8c018a66d7d93364d14a95c107186a205d5d0e7d042ab76cd9989806212ede",
       "objective_coverage": [
         {
@@ -28220,7 +28220,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-3-cybersecurity-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-3-cybersecurity-official-objectives.txt",
       "blueprint_snapshot_sha256": "920241b7c63ba868fa041e18036e1c337e144f4128f166c1e663298890b1eaae",
       "objective_coverage": [
         {
@@ -28386,7 +28386,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-5-cloud-security-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-cloud-security-official-objectives.txt",
       "blueprint_snapshot_sha256": "058569ef0acb8d185e004a1b7100f56d5cb3088f369add4bf28d3d2693b61755",
       "objective_coverage": [
         {
@@ -28433,7 +28433,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-5-sase-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-sase-official-objectives.txt",
       "blueprint_snapshot_sha256": "5da7fcd14dcb7c1c88edac3c997cc168fd4194e3a385ec1f30b460e5bdeb52cd",
       "objective_coverage": [
         {
@@ -28494,7 +28494,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-5-secure-networking-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-secure-networking-official-objectives.txt",
       "blueprint_snapshot_sha256": "4e484d47f37076fb725c46a4361b7149b6f80b0a962f240f06da53c2b7f344ee",
       "objective_coverage": [
         {
@@ -28541,7 +28541,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-5-security-operations-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-security-operations-official-objectives.txt",
       "blueprint_snapshot_sha256": "f78670ac5a8264c35f041c6505263af3c1d6037302f66ce33bbf225a8b0c96f7",
       "objective_coverage": [
         {
@@ -28595,7 +28595,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-6-cloud-security-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-6-cloud-security-official-objectives.txt",
       "blueprint_snapshot_sha256": "a8935c5b12491b416808caecccd7a584c8196fe004fc81aab36fd4683504c13d",
       "objective_coverage": [
         {
@@ -28829,7 +28829,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-6-secure-networking-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-6-secure-networking-official-objectives.txt",
       "blueprint_snapshot_sha256": "590e6c7dcd2829ce07adf647aa99c5edaa7039cf28bfbe0a4784c8be312151a3",
       "objective_coverage": [
         {
@@ -29051,7 +29051,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-7-cloud-security-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-7-cloud-security-official-objectives.txt",
       "blueprint_snapshot_sha256": "22927de9215a1c05ce16cec640852c25dc4d17a071a791dcd2c5a87ff1d3ba72",
       "objective_coverage": [
         {
@@ -29105,7 +29105,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-7-sase-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-7-sase-official-objectives.txt",
       "blueprint_snapshot_sha256": "d16c69aa3a18263d75937cc625556bbd11a697b6bf12d7d70906adac4f181a68",
       "objective_coverage": [
         {
@@ -29166,7 +29166,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-7-secure-networking-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-7-secure-networking-official-objectives.txt",
       "blueprint_snapshot_sha256": "efd3f0187c4e4561e7eef93b46cfa08fe8082fe5261beff0e9e763c85bda60ca",
       "objective_coverage": [
         {
@@ -29281,7 +29281,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/nse-i-ot-security-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-i-ot-security-official-objectives.txt",
       "blueprint_snapshot_sha256": "57b6b7679dd8d5c82e3bcb3f7d98594c5db06ded2baca2e01fc814fb72368066",
       "objective_coverage": [
         {
@@ -41112,7 +41112,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-11-23",
       "outcome": "blocked",
-      "blueprint_snapshot_path": "data/objective-snapshots/pcei-30-01-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-pcei-30-01-official-objectives.txt",
       "blueprint_snapshot_sha256": "e5fdda2adf0c6e0b035be96b13269a63f7ca7aaf52183c123a3d2af3a9a1301e",
       "objective_coverage": [
         {
@@ -42976,6 +42976,218 @@
         "missing_or_error": 0
       },
       "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
+    },
+    {
+      "id": "az-400-2026-12-20-source-validation",
+      "exam_code": "AZ-400",
+      "guide_path": "guides/AZ-400-designing-implementing-microsoft-devops-solutions.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/az-400-official-objectives.txt",
+      "blueprint_snapshot_sha256": "2daece89f2a2ef131293e7299b41532985afbe955aed913bb86dc42bb8650460",
+      "objective_coverage": [
+        {
+          "objective_group": "Design and implement processes and communications (10–15%)",
+          "guide_sections": [
+            "2. Processes and communications (10–15%)"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a source control strategy (10–15%)",
+          "guide_sections": [
+            "3. Source control strategy (10–15%)"
+          ]
+        },
+        {
+          "objective_group": "Design and implement build and release pipelines (50–55%)",
+          "guide_sections": [
+            "4. Build and release pipelines (50–55%)"
+          ]
+        },
+        {
+          "objective_group": "Develop a security and compliance plan (10–15%)",
+          "guide_sections": [
+            "5. Security and compliance plan (10–15%)"
+          ]
+        },
+        {
+          "objective_group": "Implement an instrumentation strategy (5–10%)",
+          "guide_sections": [
+            "6. Instrumentation strategy (5–10%)"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 84,
+        "reachable": 83,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      },
+      "notes": "Recheck the February 1 retirement and public-project rollout. The recorded Udemy access block is separate from the official objectives. No paid interiors reviewed. See docs/research/2026-12-20-microsoft-development.md. AI source and objective review only. No human or live product validation."
+    },
+    {
+      "id": "az-401-2026-12-20-source-validation",
+      "exam_code": "AZ-401",
+      "guide_path": "guides/AZ-401-designing-implementing-microsoft-agentic-devops-solutions.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/az-401-official-objectives.txt",
+      "blueprint_snapshot_sha256": "3f481a86887c964f093eda2ad530570309ddf3f501e5018c2ad8a4aa195e42dd",
+      "objective_coverage": [
+        {
+          "objective_group": "Design and implement processes and communications (15–20%)",
+          "guide_sections": [
+            "1. Design and implement processes and communications — 15–20%"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a source control strategy (10–15%)",
+          "guide_sections": [
+            "2. Design and implement a source control strategy — 10–15%"
+          ]
+        },
+        {
+          "objective_group": "Design and implement build and release pipelines (35–40%)",
+          "guide_sections": [
+            "3. Design and implement build and release pipelines — 35–40%"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a security and compliance plan (15–20%)",
+          "guide_sections": [
+            "4. Design and implement a security and compliance plan — 15–20%"
+          ]
+        },
+        {
+          "objective_group": "Implement an instrumentation strategy (15–20%)",
+          "guide_sections": [
+            "5. Implement an instrumentation strategy — 15–20%"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 51,
+        "reachable": 51,
+        "access_blocked": 0,
+        "missing_or_error": 0
+      },
+      "notes": "Beta scoring and scheduling can change. The credential skills block conflicts with the exam page. Follow the dedicated outline and recheck December 31. See docs/research/2026-12-20-microsoft-development.md. AI source and objective review only. No human or live product validation."
+    },
+    {
+      "id": "mo-240-2026-12-20-source-validation",
+      "exam_code": "MO-240",
+      "guide_path": "guides/MO-240-excel-for-operational-management.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/mo-240-official-objectives.txt",
+      "blueprint_snapshot_sha256": "920b7205813cdb2b65ba827c825f1ef02379dad52506380d8af6e5168e323b07",
+      "objective_coverage": [
+        {
+          "objective_group": "Data Management",
+          "guide_sections": [
+            "Data management"
+          ]
+        },
+        {
+          "objective_group": "Process Management",
+          "guide_sections": [
+            "Process management"
+          ]
+        },
+        {
+          "objective_group": "Resource Management",
+          "guide_sections": [
+            "Resource management"
+          ]
+        },
+        {
+          "objective_group": "Reporting and Visualization",
+          "guide_sections": [
+            "Reporting and visualization"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 16,
+        "reachable": 16,
+        "access_blocked": 0,
+        "missing_or_error": 0
+      },
+      "notes": "The monitor covers the four HTML headings. Recheck the linked PDF separately for the 41 tasks and confirm timing with Certiport. No dedicated training listed. See docs/research/2026-12-20-microsoft-development.md. AI source and objective review only. No human or live product validation."
+    },
+    {
+      "id": "ab-400-2026-12-20-source-validation",
+      "exam_code": "AB-400",
+      "guide_path": "guides/AB-400-extending-microsoft-power-platform-solutions-with-code-and-ai.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/ab-400-official-objectives.txt",
+      "blueprint_snapshot_sha256": "5bd6d3e0bcf8f063f8e64e3c150174917be2d03a05feee282fbac25de2ab3bc3",
+      "objective_coverage": [
+        {
+          "objective_group": "Build Microsoft Power Platform solutions (15–20%)",
+          "guide_sections": [
+            "Build Microsoft Power Platform solutions"
+          ]
+        },
+        {
+          "objective_group": "Extend the user experience (25–30%)",
+          "guide_sections": [
+            "Extend the user experience"
+          ]
+        },
+        {
+          "objective_group": "Extend Microsoft Power Platform (35–40%)",
+          "guide_sections": [
+            "Extend Microsoft Power Platform"
+          ]
+        },
+        {
+          "objective_group": "Develop integrations (10–15%)",
+          "guide_sections": [
+            "Develop integrations"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 40,
+        "reachable": 40,
+        "access_blocked": 0,
+        "missing_or_error": 0
+      },
+      "notes": "Keep harness compatibility, preview background operations, identity configuration and Work IQ support under review. No separate skills effective date was stated. See docs/research/2026-12-20-microsoft-development.md. AI source and objective review only. No human or live product validation."
     }
 ]
 }

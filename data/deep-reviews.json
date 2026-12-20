@@ -6863,6 +6863,70 @@
       "remaining_limits": [
         "No human review is claimed. Paid learning content, exam booking/delivery, private exam content, customer environments and live vendor labs were not accessed or executed. Exact exam logistics with conflicting or stale official labels remain verify-current."
       ]
+    },
+    {
+      "exam_code": "AZ-400",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "b4c4b076ab05f9dd9bb48b9bcfc8a44af5a306b0b3fb925d0890aabdaa870df5",
+      "objective_count": 86,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-microsoft-development.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-development.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Recheck the February 1 retirement and public-project rollout. The recorded Udemy access block is separate from the official objectives. No paid interiors reviewed.",
+        "Proposed exercises only. No tenant, deployment, workbook or exam execution. Independent human review remains pending."
+      ]
+    },
+    {
+      "exam_code": "AZ-401",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "9b66e5ca6cc17f88cb49c6c948d5122a945d15b53e038b03e9fe3bd8093fe17d",
+      "objective_count": 76,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-microsoft-development.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-development.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Beta scoring and scheduling can change. The credential skills block conflicts with the exam page. Follow the dedicated outline and recheck December 31.",
+        "Proposed exercises only. No tenant, deployment, workbook or exam execution. Independent human review remains pending."
+      ]
+    },
+    {
+      "exam_code": "MO-240",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "3ff35278fe78b4269965e04a60ee8ab759f198970e6dcb53b41b42b8d0e168c5",
+      "objective_count": 41,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-microsoft-development.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-development.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "The monitor covers the four HTML headings. Recheck the linked PDF separately for the 41 tasks and confirm timing with Certiport. No dedicated training listed.",
+        "Proposed exercises only. No tenant, deployment, workbook or exam execution. Independent human review remains pending."
+      ]
+    },
+    {
+      "exam_code": "AB-400",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "4464f85bd53456589972dd03bbf28a4b62a8969c3b33ea5b71adf39ba082b8ca",
+      "objective_count": 88,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-microsoft-development.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-microsoft-development.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Keep harness compatibility, preview background operations, identity configuration and Work IQ support under review. No separate skills effective date was stated.",
+        "Proposed exercises only. No tenant, deployment, workbook or exam execution. Independent human review remains pending."
+      ]
     }
 ]
 }

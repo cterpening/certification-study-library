@@ -1,0 +1,631 @@
+{
+  "NSE-1-CYBERSECURITY": {
+    "guide": "guides/NSE-1-CYBERSECURITY-fortinet-nse-1-in-cybersecurity.md",
+    "guide_sha256_lf": "e05021054b986a2cb990e94c168cd8a2e6e7b1ca1a9ac55026cb41c10a96328c",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_1",
+    "original_task": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-1-cybersecurity-official-objectives.txt",
+      "prior_sha256": "43efb7dbce9188ebb6c2048f955015564de7bec3e07a0530788fe4821284967c",
+      "current": "data/objective-snapshots/nse-1-cybersecurity-official-objectives.txt",
+      "current_sha256_lf": "ed8b168120af63034d36338af846f47e79cb09e7888e9ea8c9cabba1490ef0ef"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-1-cybersecurity-official-status.json",
+      "prior_sha256": "50a284f6bc16b2ec9e4797b17d6db713b66d5f7b8ad5f172ae5428dba498fd8d",
+      "current": "data/objective-snapshots/nse-1-cybersecurity-official-status.json",
+      "current_sha256_lf": "232ace4880dc61424021088aac2a02bbfe1125466e35171e37167bce52bb6fab"
+    },
+    "decision": "10/10 topics and 5/5 objectives agree, 11h. Networking, protocols, OS and hardware background.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_cybersecurity-and-cloud-fundamentals": [
+        "nse-1-cybersecurity-source-1"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse": [
+        "nse-1-cybersecurity-source-2"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_1": [
+        "nse-1-cybersecurity-blueprint"
+      ]
+    },
+    "coverage": {
+      "library_cybersecurity-and-cloud-fundamentals": 10
+    }
+  },
+  "NSE-2-CYBERSECURITY": {
+    "guide": "guides/NSE-2-CYBERSECURITY-fortinet-nse-2-in-cybersecurity.md",
+    "guide_sha256_lf": "8e37ab20d805853e0cb3cb4f9b48faafdfbbe79bad3a8a42a511e0cdc3ac2f7e",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_2",
+    "original_task": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-2-cybersecurity-official-objectives.txt",
+      "prior_sha256": "6a8c018a66d7d93364d14a95c107186a205d5d0e7d042ab76cd9989806212ede",
+      "current": "data/objective-snapshots/nse-2-cybersecurity-official-objectives.txt",
+      "current_sha256_lf": "6bd1f6e7e78ca7c70a07d1fb4e068f97e054e1ac98b548e2c38dd5f5daa12291"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-2-cybersecurity-official-status.json",
+      "prior_sha256": "647c3a3712146a0ef3e49a155790cbcb88bdad11fd8f2893cefe5d3b8d3aa5c3",
+      "current": "data/objective-snapshots/nse-2-cybersecurity-official-status.json",
+      "current_sha256_lf": "db5c59b9b5a917bb30f50aae3ee435d706356f7b100dc6d19d7f5bafc22a0aad"
+    },
+    "decision": "9/9 topics and 3/3 objectives agree, 2h. Network fundamentals and NSE 1 knowledge or equivalent recommended.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_introduction-to-next-generation-firewall": [
+        "nse-2-cybersecurity-source-1"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_2": [
+        "nse-2-cybersecurity-blueprint"
+      ]
+    },
+    "coverage": {
+      "library_introduction-to-next-generation-firewall": 9
+    }
+  },
+  "NSE-3-CYBERSECURITY": {
+    "guide": "guides/NSE-3-CYBERSECURITY-fortinet-nse-3-in-cybersecurity.md",
+    "guide_sha256_lf": "e2673c4d34ee3d68a9c254b14e006bbde2c18d0323e598f4691ab7b0177c3f28",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_3",
+    "original_task": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-3-cybersecurity-official-objectives.txt",
+      "prior_sha256": "920241b7c63ba868fa041e18036e1c337e144f4128f166c1e663298890b1eaae",
+      "current": "data/objective-snapshots/nse-3-cybersecurity-official-objectives.txt",
+      "current_sha256_lf": "bfbf9a976df8b6aad6ccb9b03bcc4a1c33c9f0ff19d721817ba545f51ac3dafe"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-3-cybersecurity-official-status.json",
+      "prior_sha256": "d91788f310e6170e1ea6c856f6b3688ef03d5883f1efdae93c4f3e1c9e7815fa",
+      "current": "data/objective-snapshots/nse-3-cybersecurity-official-status.json",
+      "current_sha256_lf": "62c32feb5de0df09b37cbfcb417cd71a1f1c1d4e20f8cabb67805b21d76350f8"
+    },
+    "decision": "20/20 topics and 5/5 objectives agree, 8h FortiOS 7.6. Networking and NSE 1/2 knowledge or equivalent recommended.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator": [
+        "nse-3-cybersecurity-source-1"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_3": [
+        "nse-3-cybersecurity-blueprint"
+      ]
+    },
+    "coverage": {
+      "library_fortigate-operator": 20
+    }
+  },
+  "NSE-5-CLOUD-SECURITY": {
+    "guide": "guides/NSE-5-CLOUD-SECURITY-fortinet-nse-5-in-cloud-security.md",
+    "guide_sha256_lf": "78ec3e9b794274a46d82fb0f77ecb824a0324c223dd668a2f7170f6749132725",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_5_cloud_security",
+    "original_task": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-cloud-security-official-objectives.txt",
+      "prior_sha256": "058569ef0acb8d185e004a1b7100f56d5cb3088f369add4bf28d3d2693b61755",
+      "current": "data/objective-snapshots/nse-5-cloud-security-official-objectives.txt",
+      "current_sha256_lf": "e7b43f511f145945b670ad318e002f3d30b4b92ed9ee70ab8c1b25eacc0b11ab"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-cloud-security-official-status.json",
+      "prior_sha256": "b4e9bd7293a06259e97be204eb3c6822ead0212b6976107dee2becd22973aaca",
+      "current": "data/objective-snapshots/nse-5-cloud-security-official-status.json",
+      "current_sha256_lf": "45c6ece43e8ed186ed4057d10f50c71208bfcbcbb3d378d2daed1a30297b5530"
+    },
+    "decision": "Add FortiWeb ranges, distinguish FortiAppSec Cloud 26 product 26.2. FortiADC track Q3 2026 forecast remains contradicted by coming soon. No delivery date established.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortiadc_administrator_exam": [
+        "nse-5-cloud-fortiadc-exam-status"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortiappsec_cloud_administrator_exam": [
+        "nse-5-cloud-security-source-2"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortiweb_administrator_exam": [
+        "nse-5-cloud-security-source-1"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_fortiadc-administrator": [
+        "nse-5-cloud-security-source-6"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_fortiappsec-cloud-administrator": [
+        "nse-5-cloud-security-source-4"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_fortiweb-administrator": [
+        "nse-5-cloud-security-source-3"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_5_cloud_security": [
+        "nse-5-cloud-security-blueprint"
+      ]
+    },
+    "coverage": {
+      "fortiappsec_cloud_administrator_exam": [
+        "Platform architecture and deployment (10–20%)",
+        "Web application and API protection (30–40%)",
+        "Bot protection and traffic management (30–40%)",
+        "Monitoring and analytics (10–20%)"
+      ],
+      "fortiweb_administrator_exam": [
+        "Deployment and configuration (25–35%)",
+        "Web application and API security with botnet mitigation (30–40%)",
+        "Application delivery and additional configuration (10–20%)",
+        "Compliance and troubleshooting (15–25%)"
+      ]
+    }
+  },
+  "NSE-5-SECURE-NETWORKING": {
+    "guide": "guides/NSE-5-SECURE-NETWORKING-fortinet-nse-5-in-secure-networking.md",
+    "guide_sha256_lf": "380c36b7fbe9e469c3b8139ebc6f62f3a5e3db536b383622c341c0a99dec8cb7",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_5_secure_networking",
+    "original_task": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-secure-networking-official-objectives.txt",
+      "prior_sha256": "4e484d47f37076fb725c46a4361b7149b6f80b0a962f240f06da53c2b7f344ee",
+      "current": "data/objective-snapshots/nse-5-secure-networking-official-objectives.txt",
+      "current_sha256_lf": "45c876696c7c7147db8513300393331c4f6df79f46f3a3e394bac9db8c1c77b8"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-secure-networking-official-status.json",
+      "prior_sha256": "055d9925d88d63700e8d708250aac1914f64a29b98b0da601071ac2ff16e57b6",
+      "current": "data/objective-snapshots/nse-5-secure-networking-official-status.json",
+      "current_sha256_lf": "86aac834b48aae200289244f2d78b18dd0a595fa5501cfeb22aa16c9da50ee0b"
+    },
+    "decision": "Add FortiSwitch and wireless ranges. Wireless lists only three domains with maxima totaling 90%. Scope incomplete, do not normalize. SD-WAN unchanged.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortiswitch_administrator_exam": [
+        "nse-5-secure-networking-source-1"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_fortiswitch-administrator": [
+        "nse-5-secure-networking-source-3"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_sd-wan-core-operations-administrator": [
+        "nse-5-secure-networking-source-7"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_secure-wireless-lan-administrator": [
+        "nse-5-secure-networking-source-5"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_5_secure_networking": [
+        "nse-5-secure-networking-blueprint"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=sd-wan_core_administrator_exam": [
+        "nse-5-secure-networking-sdwan-exam"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=secure_wireless_lan_administrator_exam": [
+        "nse-5-secure-networking-source-2"
+      ]
+    },
+    "coverage": {
+      "fortiswitch_administrator_exam": [
+        "FortiSwitch concepts (30–40%)",
+        "Deployment and management (25–35%)",
+        "Layer 2 control and security (25–35%)",
+        "Monitoring and troubleshooting (10–20%)"
+      ],
+      "sd-wan_core_administrator_exam": [
+        "SD-WAN Architecture and Concept (15–25%)",
+        "SD-WAN Traffic Control, Rules and Routing (35–45%)",
+        "Centralized Management, visibility and troubleshooting (35–45%)"
+      ],
+      "secure_wireless_lan_administrator_exam": [
+        "Wireless fundamentals and FortiAP management (10–20%)",
+        "Wireless monitoring and protection (25–35%)",
+        "Wireless diagnostics and analytics (25–35%)"
+      ]
+    }
+  },
+  "NSE-6-CLOUD-SECURITY": {
+    "guide": "guides/NSE-6-CLOUD-SECURITY-fortinet-nse-6-cloud-security.md",
+    "guide_sha256_lf": "5bca3164d1180bc4d243dc2b55cc56169e1a932c352c27122db4dbddb5867252",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_6_cloud_security",
+    "original_task": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-6-cloud-security-official-objectives.txt",
+      "prior_sha256": "a8935c5b12491b416808caecccd7a584c8196fe004fc81aab36fd4683504c13d",
+      "current": "data/objective-snapshots/nse-6-cloud-security-official-objectives.txt",
+      "current_sha256_lf": "07d632f3b38eae85a98b80e14d8b5408ff9a9cb627b103c5f4be1ef61be108a7"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-6-cloud-security-official-status.json",
+      "prior_sha256": "10536288b5a2f70bcb7753bb19cf5e39d4a3f9e12be263a4854e75a141bf5ac0",
+      "current": "data/objective-snapshots/nse-6-cloud-security-official-status.json",
+      "current_sha256_lf": "21b57997a2843fa805c1142fbceb731b4cdfc039e29c0b7b982efde82d9f624b"
+    },
+    "decision": "NSE-6-CLOUD-SECURITY. Hold NSE4 FortiOS and pass one option in two years. Valid two years from latest requirement. CNAPP26, FortiDDoS7.2 unchanged. FortiMail7.4 five domains now explicitly weighted 25–35/15–25/25–35/10–20/10–20. WorkSpace26 projected Q4, direct page Coming Soon but now publishes English 60 minutes, 30–40, email onboarding and settings each 15–25, logging/reporting and integration/browser each 25–35. Keep separate from available options. Practice onboarding service, organization/allow list precedence, scans/error review, EDR and browser integration.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=forticnapp_analyst_exam": [
+        "nse-6-cloud-security-source-1"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortiddos_administrator_exam": [
+        "nse-6-cloud-security-source-4"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortimail_administrator_exam": [
+        "nse-6-cloud-security-source-2"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortimail_workspace_administrator_exam": [
+        "nse-6-cloud-security-source-7"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_6_cloud_security": [
+        "nse-6-cloud-security-blueprint"
+      ]
+    }
+  },
+  "NSE-6-SECURE-NETWORKING": {
+    "guide": "guides/NSE-6-SECURE-NETWORKING-fortinet-nse-6-secure-networking.md",
+    "guide_sha256_lf": "4f6c45baa496df887852558b7aee98ddd789184757940b916b7e5f742d3d83d0",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_6_secure_networking",
+    "original_task": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-6-secure-networking-official-objectives.txt",
+      "prior_sha256": "590e6c7dcd2829ce07adf647aa99c5edaa7039cf28bfbe0a4784c8be312151a3",
+      "current": "data/objective-snapshots/nse-6-secure-networking-official-objectives.txt",
+      "current_sha256_lf": "62da1962344fc63bb73a3e0ba1529ac2e0973a96ba2038b3e854c7e8af24f344"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-6-secure-networking-official-status.json",
+      "prior_sha256": "e39843db7bf847dfc9765e34c02a92da743ea0d6df6de0342e476b6af8b4fe7f",
+      "current": "data/objective-snapshots/nse-6-secure-networking-official-status.json",
+      "current_sha256_lf": "43871349d074534e3fc73351ec160287cfd4df2792e886be0dd999224f4c9dd2"
+    },
+    "decision": "NSE-6-SECURE-NETWORKING. Same prerequisite/window. FortiAnalyzer7.6 available, 65 min, English 35–40, with FortiOS7.6 and four weights per guide. FortiManager7.6.1 and FortiNAC-F7.6 remain available. FortiManager8.0 Coming Soon, English 70 min 30–40, same weight bands. FortiVoice direct page lacks visible card. Do not reuse commented-out FortiAnalyzer details. Forecast Q4.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortianalyzer_administrator_exam": [
+        "nse-6-secure-networking-source-8"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortimanager_administrator_exam": [
+        "nse-6-secure-networking-source-1"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortinac_administrator_exam": [
+        "nse-6-secure-networking-source-3"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortivoice_administrator_exam": [
+        "nse-6-secure-networking-source-6"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_6_secure_networking": [
+        "nse-6-secure-networking-blueprint"
+      ]
+    }
+  },
+  "NSE-8": {
+    "guide": "guides/NSE-8-fortinet-nse-8-cybersecurity-expert.md",
+    "guide_sha256_lf": "29568f8e7da3875ba30d6ad93b345e742eca260829b73e6317ca98d3fcc86827",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_8",
+    "original_task": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-8-official-objectives.txt",
+      "prior_sha256": "ff371eaa2d7b366af3265083122eefe8c0daebdab52c88137e926fe09a58ea07",
+      "current": "data/objective-snapshots/nse-8-official-objectives.txt",
+      "current_sha256_lf": "6767d315d7b635b37789c7309b04eac13b11288bc14a069fb6de98036dc78be1"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-8-official-status.json",
+      "prior_sha256": "b096f4c8e111a0e81a51f3900c289c56f2d9290fad9d517f194d638f73593812",
+      "current": "data/objective-snapshots/nse-8-official-status.json",
+      "current_sha256_lf": "eb60e558829833d6cce92117e8780841cfaa17a44e80a33d2c9d730edcefa196"
+    },
+    "decision": "NSE-8. Core onsite available now 27 tasks, six-hour appointment with five-hour exam and FortiSASE added without version. Core weights and all 12 elective domains match. Electives still Coming Soon Dec/Jan/Mar, counts/time communicated per exam. Renewal 200 points requires active prerequisite certifications, transitional exam through Jan31 2027 for certificate expiring before July31 2027. ",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=880_core_exam": [
+        "nse-8-source-1"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=881_secure_networking_exam": [
+        "nse-8-source-2"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=882_application_security_exam": [
+        "nse-8-source-3"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=883_security_operations_exam": [
+        "nse-8-source-4"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_8": [
+        "nse-8-blueprint"
+      ]
+    }
+  },
+  "NSE-I-OT-SECURITY": {
+    "guide": "guides/NSE-I-OT-SECURITY-fortinet-industry-ot-security.md",
+    "guide_sha256_lf": "4c009e43afc4dd36bfe53aa7ea752df174ba3636a35c56d4a828b17c9819720a",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_industry_ot_security",
+    "original_task": "Reconcile the requirements page with the separate course and exam evidence. A track description alone omits assessed detail.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-i-ot-security-official-objectives.txt",
+      "prior_sha256": "57b6b7679dd8d5c82e3bcb3f7d98594c5db06ded2baca2e01fc814fb72368066",
+      "current": "data/objective-snapshots/nse-i-ot-security-official-objectives.txt",
+      "current_sha256_lf": "c6b94ad8385d3c47db199cf249624bf9b06babb9ad8375d1f38c2c6d9052e4c1"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-i-ot-security-official-status.json",
+      "prior_sha256": "22b1560160fbacdb5df9cc0b364abfd2be7245e6d81e6ad5794a709d51b55096",
+      "current": "data/objective-snapshots/nse-i-ot-security-official-status.json",
+      "current_sha256_lf": "5df42a6056a537ee17e0eeef32618768ebbee73c90e7faa9268cfde0eb5b9362"
+    },
+    "decision": "NSE-I-OT-SECURITY. Same prerequisite contract, all four ranges and 12 tasks align including wording clarifications configure Fabric in OT, implement segmentation. No delivery inference from NSE7.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_industry_ot_security": [
+        "nse-i-ot-security-blueprint"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=ot_security_architect_exam": [
+        "nse-i-ot-security-source-1",
+        "nse-industry-ot-76-exam"
+      ]
+    }
+  },
+  "NSE-5-SASE": {
+    "guide": "guides/NSE-5-SASE-fortinet-nse-5-in-sase.md",
+    "guide_sha256_lf": "27130f8491cecd267bdae831b601f72c30985058c5604b5490ca37436e74374e",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortisase_and_sd-wan_core_administrator_exam",
+    "original_task": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-sase-official-objectives.txt",
+      "prior_sha256": "5da7fcd14dcb7c1c88edac3c997cc168fd4194e3a385ec1f30b460e5bdeb52cd",
+      "current": "data/objective-snapshots/nse-5-sase-official-objectives.txt",
+      "current_sha256_lf": "fb83fbdb743922620cd9ad23997883b70191afe6c98a7be187d8faab6528f800"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-sase-official-status.json",
+      "prior_sha256": "bf7f12d5bb1a5b1c81916ba8b152064b54bfe50a4cff09cbb2d89395959791e5",
+      "current": "data/objective-snapshots/nse-5-sase-official-status.json",
+      "current_sha256_lf": "6524d8b0dcc8d32d6cdb6f72b1c82908519be197ff13529ed354c6f8e7a5f7df"
+    },
+    "decision": "26 ranges and tasks agree, former 7.6 absent. Award two years from latest requirement. Retain historical transition separately.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortisase_and_sd-wan_core_administrator_exam": [
+        "nse-5-sase-blueprint"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_fortisase-core-administrator": [
+        "nse-5-sase-source-2"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_sd-wan-core-operations-administrator": [
+        "nse-5-secure-networking-source-7"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_5_sase": [
+        "nse-5-sase-source-1"
+      ]
+    },
+    "coverage": {
+      "fortisase_and_sd-wan_core_administrator_exam": [
+        "Decentralized SD-WAN (20–30%)",
+        "Rules and routing (15–25%)",
+        "SASE deployment (20–30%)",
+        "SIA and SSA (15–25%)",
+        "Analytics (15–25%)"
+      ]
+    }
+  },
+  "NSE-5-SECURITY-OPERATIONS": {
+    "guide": "guides/NSE-5-SECURITY-OPERATIONS-fortinet-nse-5-in-security-operations.md",
+    "guide_sha256_lf": "32f06b676461b3a5af992a2596dd0dae9c157b135d71aee090442ea3db425dde",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortianalyzer_analyst_exam",
+    "original_task": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-security-operations-official-objectives.txt",
+      "prior_sha256": "f78670ac5a8264c35f041c6505263af3c1d6037302f66ce33bbf225a8b0c96f7",
+      "current": "data/objective-snapshots/nse-5-security-operations-official-objectives.txt",
+      "current_sha256_lf": "a44c848ad06e7d1e0979475c08e261bf557fda605c9775f3d96c0e242b2b2b3c"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-5-security-operations-official-status.json",
+      "prior_sha256": "20aef990de613be79f2df093dbf7e77a785aebc5ae17e85943e8f9ddcb7e8d21",
+      "current": "data/objective-snapshots/nse-5-security-operations-official-status.json",
+      "current_sha256_lf": "7aa1afc55dd7fa2634543ad60359a1b4d9364c74128bef6ff7a8348228bd37b9"
+    },
+    "decision": "Add all four weights, rename Features and components, preserve original 13 task meanings. Discuss FortiAI, stitches, outbreak alerts, SIEM analytics, report storage and playbook portability. Remove obsolete one of reference.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortianalyzer_analyst_exam": [
+        "nse-5-security-operations-blueprint"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_fortianalyzer-administrator": [
+        "nse-5-security-operations-source-3"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=library_fortianalyzer-analyst": [
+        "nse-5-security-operations-source-2"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_5_security_operations": [
+        "nse-5-security-operations-source-1"
+      ]
+    },
+    "coverage": {
+      "fortianalyzer_analyst_exam": [
+        "Features and components (15–25%)",
+        "Log analysis (25–35%)",
+        "SOC operation and automation (25–35%)",
+        "Reports (20–30%)"
+      ]
+    }
+  },
+  "NSE-7-CLOUD-SECURITY": {
+    "guide": "guides/NSE-7-CLOUD-SECURITY-fortinet-nse-7-cloud-security.md",
+    "guide_sha256_lf": "6237477044ed07aaf21b9cc6b7fd1097212a439e6b3ec63d806e60a93d0be999",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=public_cloud_security_architect_exam",
+    "original_task": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-7-cloud-security-official-objectives.txt",
+      "prior_sha256": "22927de9215a1c05ce16cec640852c25dc4d17a071a791dcd2c5a87ff1d3ba72",
+      "current": "data/objective-snapshots/nse-7-cloud-security-official-objectives.txt",
+      "current_sha256_lf": "b163b21e1192958cfbfc4e770cf13e91a235ba044cad1e09bbfde7d3e5bff719"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-7-cloud-security-official-status.json",
+      "prior_sha256": "c252cfe487fce3f0d3ebcad48e30f9092d8d851df174803a4a392e8024d30c51",
+      "current": "data/objective-snapshots/nse-7-cloud-security-official-status.json",
+      "current_sha256_lf": "3eeed1cc6ee65ba3c371fd29c3e3ee241fa5d368c4ad56c3e4cbf87a665e90ec"
+    },
+    "decision": "NSE-7-CLOUD-SECURITY. All 12 task scopes align. New explicit weights 30–40/15–25/20–30/20–30 with third title Monitoring cloud infrastructure. Add AWS/Azure HA, EKS/AKS, FortiCNAPP risk prioritization, FortiCNP cloud integration, Resource Risk Insights and finding lifecycle to guide. Keep product naming distinct.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_7_cloud_security": [
+        "nse-7-cloud-security-source-1"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=public_cloud_security_architect_exam": [
+        "nse-7-cloud-security-blueprint"
+      ]
+    }
+  },
+  "NSE-7-SASE": {
+    "guide": "guides/NSE-7-SASE-fortinet-nse-7-sase.md",
+    "guide_sha256_lf": "8844856909251b703b8188026d0e2170e15b6d15447ff1f4e93f23b1a6ca6c34",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=fortisase_architect_exam",
+    "original_task": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-7-sase-official-objectives.txt",
+      "prior_sha256": "d16c69aa3a18263d75937cc625556bbd11a697b6bf12d7d70906adac4f181a68",
+      "current": "data/objective-snapshots/nse-7-sase-official-objectives.txt",
+      "current_sha256_lf": "e9fe3fde687330e5d95212c3300759ddc935751c30cf1a2c6417ec545a8d513f"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-7-sase-official-status.json",
+      "prior_sha256": "6f171143ed7a2528d514c86e38508991e5b692bd2dd72a2dc0407b3fb76d90f4",
+      "current": "data/objective-snapshots/nse-7-sase-official-status.json",
+      "current_sha256_lf": "04d61dc5d43aacbf7d0f367679114cc5547c031a811ff0565e944da91c39ea6b"
+    },
+    "decision": "NSE-7-SASE and NSE-7-SECURE-NETWORKING each 15 tasks, five weights and products match summarized tasks. Detail names FortiSASE26 while historic release notice says 7.6. Preserve discrepancy. All three reviewed NSE7 pathways require NSE4 and same-track NSE5 or NSE6, proctored NSE7 within two years of last prerequisite, validity two years from later qualifying exam.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=fortisase_architect_exam": [
+        "nse-7-sase-blueprint"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_7_sase": [
+        "nse-7-sase-source-1"
+      ]
+    }
+  },
+  "NSE-7-SECURE-NETWORKING": {
+    "guide": "guides/NSE-7-SECURE-NETWORKING-fortinet-nse-7-secure-networking.md",
+    "guide_sha256_lf": "ad4c8b9efe23e41b156f7412d75b330f3a7026187baf01f3a17896eeae4c7a58",
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=secure_networking_architect_exam",
+    "original_task": "Cross-check exam topic details and track prerequisites before replacing the multi-source snapshot.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-7-secure-networking-official-objectives.txt",
+      "prior_sha256": "efd3f0187c4e4561e7eef93b46cfa08fe8082fe5261beff0e9e763c85bda60ca",
+      "current": "data/objective-snapshots/nse-7-secure-networking-official-objectives.txt",
+      "current_sha256_lf": "ca592169efa7bd72412c5d9cd10643806796c8d43b92aebc6ca7abea7d42bd96"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-nse-7-secure-networking-official-status.json",
+      "prior_sha256": "dcdcc19ce89b11ed3cbd59f34b102ffcdc7ab8acd1acdcbd17ec1d3d739ca3b8",
+      "current": "data/objective-snapshots/nse-7-secure-networking-official-status.json",
+      "current_sha256_lf": "65cddafda074404e199a961530098038764bd7128197efb15219dc0d5d597658"
+    },
+    "decision": "NSE-7-SASE and NSE-7-SECURE-NETWORKING each 15 tasks, five weights and products match summarized tasks. Detail names FortiSASE26 while historic release notice says 7.6. Preserve discrepancy. All three reviewed NSE7 pathways require NSE4 and same-track NSE5 or NSE6, proctored NSE7 within two years of last prerequisite, validity two years from later qualifying exam.",
+    "references": {
+      "https://training.fortinet.com/local/staticpage/view.php?page=nse_7_secure_networking": [
+        "nse-7-secure-networking-source-1"
+      ],
+      "https://training.fortinet.com/local/staticpage/view.php?page=secure_networking_architect_exam": [
+        "nse-7-secure-networking-blueprint"
+      ]
+    }
+  },
+  "PCES-30-01": {
+    "guide": "guides/PCES-30-01-python-certified-entry-level-security-specialist.md",
+    "guide_sha256_lf": "4b28cdec2bd0365364f8194483d42a64c79fa8aed8d784f5efbc5f279f16ad00",
+    "url": "https://pythoninstitute.org/pces-exam-syllabus",
+    "original_task": "Compare every syllabus item with the curated domain summary. Keep the item counts and dated scope.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-pces-30-01-official-objectives.txt",
+      "prior_sha256": "20acb805135538b41982013c936788e9324272472a840145161037a56ef6f38f",
+      "current": "data/objective-snapshots/pces-30-01-official-objectives.txt",
+      "current_sha256_lf": "9c7563fb8214795b21ef8cbc32443363213446a1de011dbbddf837e52f48996b"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-pces-30-01-official-status.json",
+      "prior_sha256": "364b98802c7e51ed501c38db62bf88df5b4d181e2b40b9f8705cf31ed8b782ce",
+      "current": "data/objective-snapshots/pces-30-01-official-status.json",
+      "current_sha256_lf": "ddebc26554d950c5e8dda2ca1821a0aa819e58bd187db9b0d7db3911038487f2"
+    },
+    "coverage": {
+      "1.1.1": "CIA and accountability",
+      "1.2.1": "Threats and risk",
+      "1.2.2": "Protective layers",
+      "1.3.1": "Loss consequences",
+      "1.3.2": "Theft consequences",
+      "1.3.3": "Alteration consequences",
+      "1.4.1": "Downtime consequences",
+      "1.5.1": "Legal responsibilities",
+      "1.6.1": "Clear reporting",
+      "1.6.2": "Incident coordination",
+      "2.1.1": "Continuous improvement",
+      "2.1.2": "Technical safeguards",
+      "2.1.3": "Organizational safeguards",
+      "2.1.4": "Development review",
+      "2.2.1": "Hardening sequence",
+      "2.3.1": "Service exposure",
+      "2.3.2": "Network configuration",
+      "2.4.1": "Identity and permission",
+      "2.4.2": "Password policy",
+      "2.4.3": "Authentication factors",
+      "2.5.1": "Cloud storage",
+      "2.5.2": "SaaS security and remote access",
+      "3.1.1": "Authorized port checks",
+      "3.1.2": "Configuration weaknesses",
+      "3.1.3": "Information gathering",
+      "3.2.1": "Website maintenance and certificate evidence",
+      "3.2.2": "Process monitoring",
+      "3.2.3": "Controlled responses",
+      "3.2.4": "OS command boundaries",
+      "3.3.1": "Event correlation",
+      "3.4.1": "Structured reporting",
+      "3.4.2": "Actionable findings",
+      "3.5.1": "Scheduling",
+      "3.5.2": "Backup recovery",
+      "3.5.3": "Task sequencing",
+      "4.1.1": "Static checks",
+      "4.1.2": "Injection defenses",
+      "4.1.3": "Output contexts",
+      "4.1.4": "Files and errors",
+      "4.1.5": "Secret configuration",
+      "4.2.1": "Authenticated encryption",
+      "4.2.2": "SSH/SFTP trust",
+      "4.2.3": "Document protection",
+      "4.3.1": "Hash choices",
+      "4.3.2": "Trusted checksums"
+    },
+    "decision": "Every numbered objective maps in order. The previous summary groups subitems. Preserve its dates and counts, use the full item list for monitoring."
+  },
+  "PCEI-30-01": {
+    "guide": "guides/PCEI-30-01-python-certified-entry-level-ai-specialist.md",
+    "guide_sha256_lf": "f7aa70e715864d6254294c6e0e3482d9b6be9a6070b2d62c1872dc464ef39569",
+    "url": "https://pythoninstitute.org/pcei-exam-syllabus",
+    "original_task": "Compare every syllabus item with the curated domain summary. Keep the item counts and dated scope.",
+    "objectives.txt": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-pcei-30-01-official-objectives.txt",
+      "prior_sha256": "e5fdda2adf0c6e0b035be96b13269a63f7ca7aaf52183c123a3d2af3a9a1301e",
+      "current": "data/objective-snapshots/pcei-30-01-official-objectives.txt",
+      "current_sha256_lf": "53cd163d07a339c233106733b891c97d723dbfa463a9eab7589b0df3a97ef0ec"
+    },
+    "status.json": {
+      "prior": "data/objective-snapshots/archive/2026-12-20-before-reconciliation-pcei-30-01-official-status.json",
+      "prior_sha256": "7ed685b95cfe99b2f1601ff2c6264a2315f1243b3f417d976b3ffbf36c9631b7",
+      "current": "data/objective-snapshots/pcei-30-01-official-status.json",
+      "current_sha256_lf": "70829d42c448ba15af88cb1b8d2e8ef4ff8fce992fc8852c0155c36d96e6f3c3"
+    },
+    "coverage": {
+      "1.1": "Describe system components",
+      "1.2": "Identify overlapping subfields",
+      "1.3": "Separate learning and use",
+      "1.4": "Explain capability limits",
+      "1.5": "Define a measurable problem",
+      "2.1": "Identify learning signals",
+      "2.2": "Preserve evaluation separation",
+      "2.3": "Compare algorithm behavior",
+      "2.4": "Implement small Python rules",
+      "2.5": "Interpret measured errors",
+      "3.1": "Parse and validate records",
+      "3.2": "Summarize and organize data",
+      "3.3": "Compare numeric representations",
+      "3.4": "Select and derive features",
+      "3.5": "Explain a useful chart",
+      "3.6": "Trace data-quality effects",
+      "4.1": "Trace a neuron calculation",
+      "4.2": "Compare modeling approaches",
+      "4.3": "Explain text representations",
+      "4.4": "Explain visual representations",
+      "4.5": "Bound generated-output claims",
+      "4.6": "Specify prompt evaluation",
+      "4.7": "Separate reuse and deployment",
+      "5.1": "Identify plausible harms",
+      "5.2": "Protect the data boundary",
+      "5.3": "Consider wider effects",
+      "5.4": "Assign accountable oversight",
+      "5.5": "Verify and override outputs",
+      "6.1": "Test practical feasibility",
+      "6.2": "Estimate lifecycle costs",
+      "6.3": "Iterate with evidence",
+      "6.4": "Coordinate responsible roles",
+      "6.5": "Communicate scope honestly"
+    },
+    "decision": "Every numbered objective maps in order. The previous summary groups subitems. Preserve its dates and counts, use the full item list for monitoring."
+  }
+}
