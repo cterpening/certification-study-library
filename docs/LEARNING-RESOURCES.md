@@ -303,7 +303,7 @@ Use the [plans FAQ](https://learn.microsoft.com/en-us/power-apps/maker/common/fa
 
 | Resource | Access | Estimated time | Best use and caveat |
 |---|---|---:|---|
-| [Microsoft Learn — PL-900 course](https://learn.microsoft.com/en-us/training/courses/pl-900t00) | Free self-study; instructor-led options vary | 1 day (official course) | Official foundation; the public overview still emphasizes apps, flows, and Power Pages, so use the December 2026 blueprint to check the agent/code/plan-agent gaps |
+| [Microsoft Learn — PL-900 course](https://learn.microsoft.com/en-us/training/courses/pl-900t00) | Free self-study; instructor-led options vary | 1 instructor-led day. 1 path, 6 modules, 5h 44m in the December 20 Learn catalog before practice. | Official foundation; the public overview still emphasizes apps, flows, and Power Pages, so use the December 2026 blueprint to check the agent/code/plan-agent gaps |
 | [Microsoft — PL-900 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/practice/assessment?assessment-type=practice&assessmentId=34&practice-assessment-type=certification) | Legacy Learn assessment | Previously estimated at 1–2 hours with review | Microsoft no longer updates this version. Use the credential page to launch current practice in AI Skills Navigator with sign-in. |
 | [Microsoft Partner Skilling Hub — LevelUp PL-900](https://www.skilling-hub.com/en-US/listing/o::levelup::2058317) | Partner login required | Current duration not verified | Public fetch returns a shell; confirm eligible-partner access and the current syllabus after sign-in |
 | [Microsoft Learn Power Platform Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/) | Free | Self-paced; current total not published in the fetched overview | Use the credential page to find official preparation and practice; budget lab time separately |
@@ -728,7 +728,7 @@ Avoid sites selling “real questions,” dumps, guarantees based on recalled ex
 
 Resource details from the [SC-200 guide](../guides/SC-200-microsoft-security-operations-analyst.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-**Suggested practice.** Use two small, synthetic event tables to reason through a time filter and join key; predict how repeating a key could inflate a result count. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Create queries for Microsoft Sentinel using Kusto Query Language (KQL)](https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/)
+**Suggested practice.** Use two small, synthetic event tables to reason through a time filter and join key; predict how repeating a key could inflate a result count. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate for this exercise only). [Create queries for Microsoft Sentinel using Kusto Query Language (KQL)](https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/)
 
 This is a curated starting point, not a complete list. Do **not** try to consume every resource. Pick a primary path that fits how you learn, use documentation and labs for weak areas, and use assessments to decide what to revisit. Verify every course against the October 21, 2026 blueprint—especially data-lake tiers/jobs, Sentinel Graph, agentic investigation, embedded Security Copilot, and Sentinel MCP Server.
 
@@ -745,9 +745,9 @@ The [current four-day Microsoft course](https://learn.microsoft.com/en-us/traini
 | Resource | Access | Estimated time |
 |---|---|---:|
 | Official blueprint, credential/exam page, and change log | Free | 45–75 minutes |
-| Ten official Microsoft Learn paths in the current course syllabus | Free | Earlier 43h12 total is historical; allow 55–75 hours as a study estimate and inspect current modules |
+| Ten official Microsoft Learn paths in the current course syllabus | Free | 10 paths, 59 modules, 43h 12m in the December 20 Learn catalog. Allow 55–75 hours with practice. |
 | SC-200T00-A instructor-led course | Provider/schedule dependent | 4 days |
-| Microsoft Learn free Practice Assessment | Free; launch from credential page | 45–75 minutes per attempt plus 1–3 hours source review |
+| Official practice via the credential page | Sign in to AI Skills Navigator. Legacy Learn practice is no longer updated. | 45–75 minutes per attempt plus 1–3 hours source review |
 | MicrosoftLearning public SC-200 labs | Free; many expect a prepared tenant | 10–20 hours selected labs; full use depends on environment |
 | Microsoft Exam Readiness Zone SC-200 videos | Free | About 1–2 hours; reconcile the recording date with July 2026 |
 | Pluralsight SC-200 path | Paid/trial | 6h09 summed course durations (path rounds to six hours); 2022–2024 recordings |
@@ -763,16 +763,16 @@ The [current four-day Microsoft course](https://learn.microsoft.com/en-us/traini
 - [SC-200 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200) — current accepted October 21 outline and change log; July bytes archived.
 - [Security Operations Analyst Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/) — status, renewal, 100-minute exam, free Practice Assessment, sandbox, and prep-video entry point.
 - [SC-200T00-A course](https://learn.microsoft.com/en-us/training/courses/sc-200t00) — four instructor-led days and the current self-directed syllabus.
-- [Mitigate threats using Defender XDR](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-365-defender/) — earlier 6 hours 6 minutes duration is historical; inspect current modules.
-- [Mitigate threats using Security Copilot](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-copilot-for-security/) — earlier 4 hours 54 minutes duration is historical; inspect current modules.
-- [Mitigate threats using Microsoft Purview](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-purview/) — earlier 4 hours 19 minutes duration is historical; inspect current modules.
-- [Mitigate threats using Defender for Endpoint](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-defender-for-endpoint/) — earlier 5 hours 49 minutes duration is historical; inspect current modules.
-- [Mitigate threats using Defender for Cloud](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-azure-defender/) — earlier 4 hours 17 minutes duration is historical; inspect current modules.
-- [Create Sentinel queries with KQL](https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/) — earlier 2 hours 10 minutes duration is historical; inspect current modules.
-- [Configure your Sentinel environment](https://learn.microsoft.com/en-us/training/paths/sc-200-configure-azure-sentinel-environment/) — earlier 3 hours 45 minutes duration is historical; inspect current modules.
-- [Connect logs to Sentinel](https://learn.microsoft.com/en-us/training/paths/sc-200-connect-logs-to-azure-sentinel/) — earlier 3 hours 4 minutes duration is historical; inspect current modules.
-- [Create detections and investigate with Sentinel](https://learn.microsoft.com/en-us/training/paths/sc-200-create-detections-perform-investigations-azure-sentinel/) — earlier 6 hours 34 minutes duration is historical; inspect current modules.
-- [Perform threat hunting in Sentinel](https://learn.microsoft.com/en-us/training/paths/sc-200-perform-threat-hunting-azure-sentinel/) — earlier 2 hours 14 minutes duration is historical; inspect current modules.
+- [Mitigate threats using Defender XDR](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-365-defender/) — 6h 06m across 6 modules (Learn catalog estimate).
+- [Mitigate threats using Security Copilot](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-copilot-for-security/) — 4h 54m across 5 modules (Learn catalog estimate).
+- [Mitigate threats using Microsoft Purview](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-purview/) — 4h 19m across 4 modules (Learn catalog estimate).
+- [Mitigate threats using Defender for Endpoint](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-microsoft-defender-for-endpoint/) — 5h 49m across 9 modules (Learn catalog estimate).
+- [Mitigate threats using Defender for Cloud](https://learn.microsoft.com/en-us/training/paths/sc-200-mitigate-threats-using-azure-defender/) — 4h 17m across 6 modules (Learn catalog estimate).
+- [Create Sentinel queries with KQL](https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/) — 2h 10m across 4 modules (Learn catalog estimate).
+- [Configure your Sentinel environment](https://learn.microsoft.com/en-us/training/paths/sc-200-configure-azure-sentinel-environment/) — 3h 45m across 6 modules (Learn catalog estimate).
+- [Connect logs to Sentinel](https://learn.microsoft.com/en-us/training/paths/sc-200-connect-logs-to-azure-sentinel/) — 3h 04m across 7 modules (Learn catalog estimate).
+- [Create detections and investigate with Sentinel](https://learn.microsoft.com/en-us/training/paths/sc-200-create-detections-perform-investigations-azure-sentinel/) — 6h 34m across 8 modules (Learn catalog estimate).
+- [Perform threat hunting in Sentinel](https://learn.microsoft.com/en-us/training/paths/sc-200-perform-threat-hunting-azure-sentinel/) — 2h 14m across 4 modules (Learn catalog estimate).
 - [MicrosoftLearning SC-200 lab repository](https://github.com/MicrosoftLearning/SC-200T00A-Microsoft-Security-Operations-Analyst) — public course lab instructions and setup notes.
 - Use the prep-video link on the [credential page](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/) for Microsoft's Exam Readiness Zone material; verify the episode date and its objective weights before relying on it.
 
@@ -1098,7 +1098,7 @@ Public catalogs and official modules were inspected; paid lessons/questions were
 
 Resource details from the [MS-700 guide](../guides/MS-700-managing-microsoft-teams.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-**Suggested practice.** Pick an incoming service call and map the roles of an auto attendant, a call queue and the destination user before reading the troubleshooting module. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Manage meetings and calling in Microsoft Teams](https://learn.microsoft.com/en-us/training/paths/manage-meetings-calling-microsoft-teams/)
+**Suggested practice.** Pick an incoming service call and map the roles of an auto attendant, a call queue and the destination user before reading the troubleshooting module. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate for this exercise only). [Manage meetings and calling in Microsoft Teams](https://learn.microsoft.com/en-us/training/paths/manage-meetings-calling-microsoft-teams/)
 
 This is a curated starting point, **not a complete list**, and it is not meant to be consumed in full. Choose one primary path, practice in a tenant, and select supplements from measured gaps. Reconcile all older resources with the October 27, 2026 blueprint, especially MTO, Copilot/AI troubleshooting, current events, policies and external collaboration.
 
@@ -1110,14 +1110,14 @@ Use the [four-day Microsoft course](https://learn.microsoft.com/en-us/training/c
 
 **Answer checkpoint:** A pinned app, an allowed publisher and a successful consent decision are separate evidence. Accept the workflow only after a permitted persona succeeds and an out-of-scope persona fails. The worksheet can be completed without installing a real third-party app.
 
-The four official paths are [get started](https://learn.microsoft.com/en-us/training/paths/get-started-managing-microsoft-teams/) (3h36), [prepare the environment](https://learn.microsoft.com/en-us/training/paths/prepare-environment-for-microsoft-teams-deployment/) (3h20), [manage chat/teams/channels/apps](https://learn.microsoft.com/en-us/training/paths/manage-chat-teams-channels-apps-microsoft-teams/) (3h02), and [manage meetings/calling](https://learn.microsoft.com/en-us/training/paths/manage-meetings-calling-microsoft-teams/) (9h03), a historical total of **19 hours 1 minute** from the earlier review. Current pages list **20 modules (4/4/3/9)** but do not expose those runtimes in the retrieved text; treat the old times as planning estimates, not freshly verified durations.
+The four official paths are [get started](https://learn.microsoft.com/en-us/training/paths/get-started-managing-microsoft-teams/) (3h36), [prepare the environment](https://learn.microsoft.com/en-us/training/paths/prepare-environment-for-microsoft-teams-deployment/) (3h20), [manage chat/teams/channels/apps](https://learn.microsoft.com/en-us/training/paths/manage-chat-teams-channels-apps-microsoft-teams/) (3h02), and [manage meetings/calling](https://learn.microsoft.com/en-us/training/paths/manage-meetings-calling-microsoft-teams/) (9h03). These are catalog estimates before exercises. Check each lesson against the tenant features available to you.
 
 | Resource | Access | Estimated time |
 |---|---|---:|
 | [Official MS-700 blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-700) and [credential page](https://learn.microsoft.com/en-us/credentials/certifications/m365-teams-administrator-associate/) | Public | 1–2 hours initially; 15 minutes per recheck |
-| Four official paths from [MS-700T00](https://learn.microsoft.com/en-us/training/courses/ms-700t00) | Public | Historical 19h01 estimate; 20 modules currently listed; allow 30–50 hours with labs/notes |
+| Four official paths from [MS-700T00](https://learn.microsoft.com/en-us/training/courses/ms-700t00) | Public | 4 paths, 20 modules, 19h 01m in the December 20 Learn catalog. Allow 30–50 hours with labs and notes. |
 | MS-700T00 instructor-led course | Paid/partner delivery | 4 days listed |
-| [Microsoft MS-700 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/m365-teams-administrator-associate/practice/assessment?assessment-type=practice&assessmentId=55&practice-assessment-type=certification) | Public | 45–75 minutes per attempt plus source review |
+| [MS-700 Practice Assessment on Microsoft AI Skills Navigator](https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-a408cea9e0d34546e7f6ea4f6b1b4d1bdb04eb3ac42d4ca06f148fe4d51e1868) | Free; sign-in required | 45–75 minutes per attempt plus source review |
 | [Pluralsight MS-700 path](https://www.pluralsight.com/paths/managing-microsoft-teams) | Paid | Five public course listings total 18h58 (path rounds to 19h); 2022/2024 dates require current-doc supplements |
 | [O'Reilly/Packt MS-700 Third Edition](https://www.oreilly.com/library/view/ms-700-managing-microsoft/9781835883945/) by Nate Chamberlain and Peter Rising | Paid | Historical 10h41 / 502 pages, August 2024; page blocked on recheck, current edition/content unverified |
 | [O'Reilly/ACI MS-700 video](https://www.oreilly.com/videos/managing-microsoft-teams/9781836643135/) with Adam Gordon | Paid | Historical 31h03, August 2024; page blocked on recheck, current content unverified |
@@ -1154,14 +1154,14 @@ Start with the [five-day Microsoft course](https://learn.microsoft.com/en-us/tra
 
 **Answer checkpoint:** Similar meeting names do not establish the same direction, entitlement or feature set. An advertised interop capability needs a direction-specific acceptance test; reading the synopsis is not successful interoperability execution.
 
-The two official paths are [plan and design Teams collaboration communications systems](https://learn.microsoft.com/en-us/training/paths/plan-configure-teams-voice/) (6h38) and [manage Teams collaboration communications systems](https://learn.microsoft.com/en-us/training/paths/manage-teams-voice/) (8h05), a historical total of **14 hours 43 minutes**. The paths list **15 modules (7/8)**. On November 23 the eight Manage modules still totaled 8 hours 5 minutes. The Plan and Design time and the combined total are historical estimates.
+The two official paths are [plan and design Teams collaboration communications systems](https://learn.microsoft.com/en-us/training/paths/plan-configure-teams-voice/) (6h38) and [manage Teams collaboration communications systems](https://learn.microsoft.com/en-us/training/paths/manage-teams-voice/) (8h05). These are Learn catalog estimates. Allow extra time to validate a voice route and a room configuration.
 
 | Resource | Access | Estimated time |
 |---|---|---:|
 | [Official MS-721 blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-721) and [credential page](https://learn.microsoft.com/en-us/credentials/certifications/m365-collaboration-communications-systems-engineer/) | Public | 1–2 hours initially; 15 minutes per recheck |
-| Two official paths from [MS-721T00](https://learn.microsoft.com/en-us/training/courses/ms-721t00) | Public | Historical 14h43; current 15 modules; allow 30–50 hours with labs/notes |
+| Two official paths from [MS-721T00](https://learn.microsoft.com/en-us/training/courses/ms-721t00) | Public | 2 paths, 15 modules, 14h 43m in the December 20 Learn catalog. Allow 30–50 hours with labs and notes. |
 | MS-721T00 instructor-led course | Paid/partner delivery | 5 days listed |
-| [Microsoft MS-721 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/m365-collaboration-communications-systems-engineer/practice/assessment?assessment-type=practice&assessmentId=78&practice-assessment-type=certification) | Public | 45–75 minutes per attempt plus source review |
+| [Legacy Learn assessment for MS-721](https://learn.microsoft.com/en-us/credentials/certifications/m365-collaboration-communications-systems-engineer/practice/assessment?assessment-type=practice&assessmentId=78&practice-assessment-type=certification) | No longer updated. Use signed-in AI Skills Navigator via the credential page. | 45–75 minutes per attempt plus source review |
 | [Pluralsight MS-721 path](https://www.pluralsight.com/paths/microsoft-collaboration-communications-systems-engineer-ms-721) | Paid | Five public course listings total 8h04 (path rounds to 8h); 2023–March 2024 dates; paid lessons/practice unreviewed |
 | [O'Reilly/Apress MS-721 Certification Companion](https://www.oreilly.com/library/view/microsoft-365-certified/9798868805189/) by Fabrizio Volpe | Paid | Historical 6h08 / 333 pages, October 2024; page blocked on recheck, current edition/content unverified |
 | [MeasureUp MS-721](https://www.measureup.com/ms-721-exam.html) | Paid | 167 questions (47/26/59/35), January 2025 update verified publicly; paid content/April completeness unreviewed; allow 6–10 hours |
@@ -1704,14 +1704,14 @@ Use MicrosoftLearning’s [installation/upgrade lab](https://microsoftlearning.g
 | Resource | Access | Estimated time |
 |---|---|---:|
 | [Official MB-820 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-820) | Free | 1–2 hours to map six domains and freshness gaps |
-| [Application development best practices](https://learn.microsoft.com/en-us/training/paths/use-application-development-business-central/) | Free | 7 modules; runtime not shown; 12–20 hours with AppSource/upgrade/test work |
-| [Customization foundation](https://learn.microsoft.com/en-us/training/paths/foundation-customize-business-central/) | Free | 8 modules; runtime not shown; 22–35 hours building/deploying objects |
-| [Build reports](https://learn.microsoft.com/en-us/training/paths/build-reports/) | Free | 11 modules; runtime not shown; 15–25 hours with layouts/data/performance |
-| [AL application foundation](https://learn.microsoft.com/en-us/training/paths/application-foundation-al-language/) | Free | 10 modules; runtime not shown; 20–35 hours coding/testing exercises |
-| [Data management foundation](https://learn.microsoft.com/en-us/training/paths/data-management-foundation-business-central/) | Free | 3 modules; runtime not shown; 8–15 hours with XMLport/query/file builds |
-| [Interface with Business Central](https://learn.microsoft.com/en-us/training/paths/interface-with-business-central/) | Free | 6 modules; runtime not shown; 12–25 hours with resilient API integrations |
-| [Tailor roles and design the UI](https://learn.microsoft.com/en-us/training/paths/tailor-roles-design-ui/) | Free | 5 modules; runtime not shown; 8–15 hours with onboarding/accessibility |
-| [Essential development standards](https://learn.microsoft.com/en-us/training/paths/essential-development-standards/) | Free | 4 modules; runtime not shown; 10–20 hours implementing standard patterns |
+| [Application development best practices](https://learn.microsoft.com/en-us/training/paths/use-application-development-business-central/) | Free | 7 modules; 6h 17m catalog estimate; 12–20 hours with AppSource/upgrade/test work |
+| [Customization foundation](https://learn.microsoft.com/en-us/training/paths/foundation-customize-business-central/) | Free | 8 modules; 10h 08m catalog estimate; 22–35 hours building/deploying objects |
+| [Build reports](https://learn.microsoft.com/en-us/training/paths/build-reports/) | Free | 11 modules; 8h 02m catalog estimate; 15–25 hours with layouts/data/performance |
+| [AL application foundation](https://learn.microsoft.com/en-us/training/paths/application-foundation-al-language/) | Free | 10 modules; 9h 33m catalog estimate; 20–35 hours coding/testing exercises |
+| [Data management foundation](https://learn.microsoft.com/en-us/training/paths/data-management-foundation-business-central/) | Free | 3 modules; 3h 25m catalog estimate; 8–15 hours with XMLport/query/file builds |
+| [Interface with Business Central](https://learn.microsoft.com/en-us/training/paths/interface-with-business-central/) | Free | 6 modules; 4h 43m catalog estimate; 12–25 hours with resilient API integrations |
+| [Tailor roles and design the UI](https://learn.microsoft.com/en-us/training/paths/tailor-roles-design-ui/) | Free | 5 modules; 4h 16m catalog estimate; 8–15 hours with onboarding/accessibility |
+| [Essential development standards](https://learn.microsoft.com/en-us/training/paths/essential-development-standards/) | Free | 4 modules; 3h 43m catalog estimate; 10–20 hours implementing standard patterns |
 | [MB-820T00-A: Develop solutions with Dynamics 365 Business Central](https://learn.microsoft.com/en-us/training/courses/mb-820t00) | Paid/provider-dependent | 5 days; English |
 | [MicrosoftLearning MB-820 labs](https://github.com/MicrosoftLearning/MB-820-Business-Central-Developer-Certification) | Free; MIT | 12–25 hours editorial estimate for selected work; Lab 02 has a defective displayed upgrade sample (see focused route); review and rewrite before execution |
 | [Current practice assessment via the credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-developer-associate/) · [Legacy Learn assessment](https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-developer-associate/practice/assessment?assessment-type=practice&assessmentId=66154329&practice-assessment-type=certification) | Sign in to AI Skills Navigator for the current assessment. Microsoft has stopped updating the legacy Learn version. | About 45–90 minutes for an attempt and initial review (editorial estimate) |
@@ -1720,7 +1720,7 @@ Use MicrosoftLearning’s [installation/upgrade lab](https://microsoftlearning.g
 | [Microsoft Community MB-820 awareness session](https://techcommunity.microsoft.com/event/d3f367f5-77c3-4097-92a4-2bf95e15d11c/mb-820-certification-essentials-your-complete-guide-to-becoming-a-business-centr/4537934) | Microsoft account sign-in | A public session description, recording and runtime could not be verified from this registration link. |
 | [Microsoft Partner Skilling Hub](https://www.skilling-hub.com/en-US) | Partner login required | Use the five-day course pattern for planning; signed-in event start/end times control |
 
-The eight official paths expose **54 module placements** (7/8/11/10/3/6/5/4). Current public pages do not expose runtime, so the old 50h07 total is withdrawn. Linked units were not exhaustively read; the November outline explicitly includes control add-ins. Check barcode and Dataverse lessons against the named tasks. Allow roughly **120–200 hours** for a developer new to Business Central to build, test, integrate, upgrade and operate the extension portfolio. No exact current Pluralsight, MeasureUp or Whizlabs MB-820 product was independently verified. Earlier Udemy discovery did not establish a suitable course; this pass did not comprehensively repeat those commercial searches.
+The eight selected paths total **50h 07m** across 54 modules. The full course lists 12 paths, 79 modules, 78h 06m in the December 20 Learn catalog. It also covers getting started, deployment and configuration, continuous integration, and Power Apps with Power Automate. Budget separately for hands-on work. Linked units were not exhaustively read; the November outline explicitly includes control add-ins. Check barcode and Dataverse lessons against the named tasks. Allow roughly **120–200 hours** for a developer new to Business Central to build, test, integrate, upgrade and operate the extension portfolio. No exact current Pluralsight, MeasureUp or Whizlabs MB-820 product was independently verified. Earlier Udemy discovery did not establish a suitable course; this pass did not comprehensively repeat those commercial searches.
 
 ### AZ-800 — Administering Windows Server Hybrid Core Infrastructure
 
@@ -2699,7 +2699,7 @@ This is a selective learning path, not a complete list of Word resources or a re
 
 Resource details from the [MO-111 guide](../guides/MO-111-microsoft-word-expert-microsoft-365-apps.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-**Suggested practice.** Import a synthetic postal-code column as text, check that a leading zero survives in Excel, then inspect the corresponding merged field in Word. About 20–35 minutes to prepare a synthetic CSV and inspect a short merged document in a compatible Word/Excel environment (editorial estimate). [Prepare your Excel data source for a Word mail merge](https://support.microsoft.com/en-us/word/prepare-your-excel-data-source-for-a-word-mail-merge)
+**Suggested practice.** Import a synthetic postal-code column as text, check that a leading zero survives in Excel, then inspect the corresponding merged field in Word. About 20–35 minutes to prepare a synthetic CSV and inspect a short merged document in a compatible Word/Excel environment (editorial estimate). [Prepare your Excel data source for a Word mail merge](https://support.microsoft.com/en-us/word/prepare-your-excel-data-source-for-a-word-mail-merge) Use two codes, `02108` and `2108`. Record the exact text expected on each letter. If both recipients display the same code, check the import step before changing the merge template.
 
 This is a selective learning path, not a complete list of Word Expert resources or a requirement to consume every item.
 
@@ -2743,7 +2743,7 @@ This is a selective learning path, not a complete list of Excel resources or a r
 
 Resource details from the [MO-211 guide](../guides/MO-211-microsoft-excel-expert.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-**Suggested practice.** Change the filter on an existing PivotTable and check how the associated chart represents the selected categories. About 20–35 minutes to create a PivotTable and PivotChart from a small dataset and test a filter (editorial estimate). [Create a PivotChart](https://support.microsoft.com/en-us/excel/get-started/create-a-pivotchart)
+**Suggested practice.** Change the filter on an existing PivotTable and check how the associated chart represents the selected categories. About 20–35 minutes to create a PivotTable and PivotChart from a small dataset and test a filter (editorial estimate). [Create a PivotChart](https://support.microsoft.com/en-us/excel/get-started/create-a-pivotchart) Use a column chart with the Region, Status and Amount example above. Start with the original four records. Filtering to Open should leave East at **180** and West at **200**. Reconcile each bar to its PivotTable value.
 
 This is a selective learning path, not a complete list of Excel Expert resources or a requirement to consume every item. All time estimates below are author suggestions.
 
@@ -2772,7 +2772,7 @@ This is a selective learning path, not a complete list of PowerPoint resources o
 
 #### Focused source-to-evidence route
 
-**Practice check.** When every project slide needs the same content placeholder, edit its layout in Slide Master view. Return to Normal view, select the existing slides that use the revised layout, and reapply that layout to pick up the change. [Add, edit, or remove a placeholder on a slide layout | Microsoft Support](https://support.microsoft.com/en-us/powerpoint/add-edit-or-remove-a-placeholder-on-a-slide-layout)
+**Practice check.** When every project slide needs the same content placeholder, edit its layout in Slide Master view. Return to Normal view, select the existing slides that use the revised layout, and reapply that layout to pick up the change. [Add, edit, or remove a placeholder on a slide layout | Microsoft Support](https://support.microsoft.com/en-us/powerpoint/add-edit-or-remove-a-placeholder-on-a-slide-layout) Before switching themes, save the customized theme. Test with two slides using the edited layout and a third using a different layout. Reapply the edited layout to the first two and check that the third keeps its original placeholders.
 
 **A reusable layout, not repeated manual formatting — public references; about 60–90 minutes.** Read [slide-layout concepts](https://support.microsoft.com/en-us/powerpoint/what-is-a-slide-layout) and [editing layout placeholders](https://support.microsoft.com/en-us/powerpoint/add-edit-or-remove-a-placeholder-on-a-slide-layout). In your own five-slide deck, duplicate a layout, add a picture placeholder and change its prompt text; apply it to two slides, revise it, then reapply it. Deliver the `.pptx` and a checklist distinguishing layout changes from individual-slide edits. Estimate basis: two articles, an original deck and a revision pass. **VERIFY CURRENT:** use the matching Windows or Mac desktop steps; PowerPoint for the web cannot edit layout definitions in Slide Master view. These references do not establish SmartArt preview availability or media support. No visible article dates were established; no PowerPoint operation or embedded video was executed.
 

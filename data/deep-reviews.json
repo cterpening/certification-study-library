@@ -7583,6 +7583,166 @@
         "Confirm activation history, billing and review controls before enabling the Payables Agent.",
         "Scoped AI review. Human review and live exercises remain pending."
       ]
+    },
+    {
+      "exam_code": "MB-820",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "e53e6000f6f74c4395d99ec1b30573afc6ed009f2347959a12a8ad9cac6ccf5e",
+      "objective_count": 78,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check installed version and SaaS deployment paths, including automation that uses the older API.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MO-110",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "a43a759af3293cef10dd82d8d99863137059267ce0ae2c731e2dea7135a3af78",
+      "objective_count": 70,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Verify repeating headers and automatic contents updates in a desktop copy.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MO-111",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "27a1a91ec9e184b882f6552d311b6a56a02eba8db5a923660e7d096483ce7cce",
+      "objective_count": 47,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check Save as New Style Set on the target Windows build and preserve the exact menu evidence.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MO-210",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "9b4e32bd433451d578014dcbf40b44c278e93f3d61812c9ba824d3b3783a28b7",
+      "objective_count": 65,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Verify text imports and filtered totals in Excel.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MO-211",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "8dc5c4d0a5b4f4275f63915c8b16b532963c3e89a309c0acd9101893980544cc",
+      "objective_count": 48,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Recalculate the workbook and check formula and formatting results in the target client.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MO-310",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "607a7dbc9c97b1834293290d81210c08fee6796916194e0e9aa7dc4f640b683a",
+      "objective_count": 73,
+      "outcome": "reviewed",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check navigation, layout inheritance and assistive reading order in the delivery build.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MS-700",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "693e4d952208e1810c8d5453e35ff0f2a4a2d5ae214e62f47cd32191e6a313f7",
+      "objective_count": 97,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Verify private-channel posting identity and optimization on the affected Windows endpoints.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "MS-721",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "474b0c6b5b115024d0ae60fd1a06e3aef1088eb36a8d74f8b98aa0efcb3d44f7",
+      "objective_count": 173,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Confirm the device management portal by cloud and device, then test queue routing constraints.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "PL-900",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "59f073d26b578d28c134e7179f89c188b6e884ea3bca589a3ef0814b4b11bee0",
+      "objective_count": 35,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Recheck the December 31 Vibe access deadline and verify destination permissions.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
+    },
+    {
+      "exam_code": "SC-200",
+      "reviewed_on": "2026-12-20",
+      "guide_sha256": "29ae8cc2f04b569b3db22e0bb3f00651c096ee07a9f959f2224695f1706dcb41",
+      "objective_count": 54,
+      "outcome": "reviewed-with-blockers",
+      "report_path": "docs/research/2026-12-20-office-teams.md",
+      "evidence_paths": [
+        "ADLC_Docs/operations/2026-12-20-office-teams.json"
+      ],
+      "lab_execution": "not-executed",
+      "remaining_limits": [
+        "Check Sentinel table and column eligibility in the tenant. Microsoft references still disagree on Continuous detection.",
+        "Scoped AI review. Human review and live exercises remain pending."
+      ]
     }
 ]
 }

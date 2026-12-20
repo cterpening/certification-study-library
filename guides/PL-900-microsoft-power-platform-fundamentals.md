@@ -171,7 +171,7 @@ Managed Environments add governance capabilities for environments at scale. The 
 
 Dataverse privilege grants accumulate: assigning a narrow role does not subtract a broader grant from another role or team. Check the combined access before deciding that a user is restricted.
 
-Classic data policies group connectors as Business, Non-Business, or Blocked where blocking is supported. [All applicable classic policies](https://learn.microsoft.com/en-us/power-platform/admin/dlp-combined-effect-multiple-policies) must allow the combination; one policy’s permission cannot override another’s block. [Advanced connector policies](https://learn.microsoft.com/en-us/power-platform/admin/advanced-connector-policies) use an allowlist. Mixed mode applies both policy systems; ACP-only mode ignores classic policy evaluation for the scope. Current ACP coverage excludes custom, HTTP, and virtual connectors, so switching modes is not a universal migration shortcut. ACP is applied enforcement, including in mixed mode; it is not a report-only test. These controls restrict connector use and never grant source-data access.
+Classic data policies group connectors as Business, Non-Business, or Blocked where blocking is supported. [All applicable classic policies](https://learn.microsoft.com/en-us/power-platform/admin/dlp-combined-effect-multiple-policies) must allow the combination; one policy’s permission cannot override another’s block. [Advanced connector policies](https://learn.microsoft.com/en-us/power-platform/admin/advanced-connector-policies) use an allowlist. Mixed mode applies both policy systems; ACP-only mode ignores classic policy evaluation for the scope. Current ACP coverage excludes custom, HTTP, and virtual connectors, so switching modes is not a universal migration shortcut. Keep classic controls and endpoint filtering for HTTP where appropriate. ACP is applied enforcement, including in mixed mode; it is not a report-only test. These controls restrict connector use and never grant source-data access.
 
 ### Solutions and lifecycle
 
@@ -209,7 +209,7 @@ Use built-in analytics, flow run history, solution checker, app checker, [Monito
 | Power Pages site | External audience interacting with business data | Requires website identity, table permissions, content, and external security design |
 | Code app | Developer-led web experience using Power Platform capabilities | More code/control and engineering lifecycle responsibility |
 
-The December 2026 blueprint includes plan agents, code apps, AI-assisted creation, and “vibe” style generation. [Plans in Power Apps](https://learn.microsoft.com/en-us/power-apps/maker/common/faq-plan-designer) can turn a described business problem into roles, requirements, data, and proposed Power Platform components. [Code apps](https://learn.microsoft.com/en-us/power-apps/developer/code-apps/overview) bring code-first web development and framework choice into a managed Power Platform context. The [Power Apps vibe experience](https://learn.microsoft.com/en-us/power-apps/vibe/overview) is an AI-native, prompt-driven experience that can generate requirements, data, logic, UI, and code-app artifacts. **VERIFY CURRENT:** preview status, labels, regions, languages, prerequisites, supported app types, generated components, limits, and ALM behavior are evolving.
+The December 2026 blueprint includes plan agents, code apps, AI-assisted creation, and “vibe” style generation. [Plans in Power Apps](https://learn.microsoft.com/en-us/power-apps/maker/common/faq-plan-designer) can turn a described business problem into roles, requirements, data, and proposed Power Platform components. [Code apps](https://learn.microsoft.com/en-us/power-apps/developer/code-apps/overview) bring code-first web development and framework choice into a managed Power Platform context. The [Power Apps vibe experience](https://learn.microsoft.com/en-us/power-apps/vibe/overview) used prompts to generate requirements, data, logic, UI and code-app artifacts. **VERIFY CURRENT.** Microsoft has ended editing in that experience. Study the generation workflow separately from the product retirement below.
 
 These are not four names for the same artifact:
 
@@ -217,7 +217,7 @@ These are not four names for the same artifact:
 - **Canvas apps** give makers formula-driven control over screens and interactions.
 - **Model-driven apps** derive much of the experience from Dataverse metadata and processes.
 - **Code apps** give developers code-first UI and toolchain control while using supported Power Platform capabilities.
-- **Vibe** is an AI-assisted creation experience that currently centers generated solution/app work; its outputs still need the same architecture, security, testing, and lifecycle review.
+- **Vibe-style generation** starts with a natural-language description. Review generated relationships, permissions and deployment choices before using any output.
 
 ### Worked creation path: one model, two app experiences
 
@@ -227,7 +227,7 @@ For a [saved plan](https://learn.microsoft.com/en-us/power-apps/maker/plan-desig
 
 ### Current app-building boundaries
 
-As checked September 28, the Power Apps vibe overview still labels that experience **preview**, excludes the default environment, and lists English with supported regions including the United States, Australia, Asia, and India. Its banner points learners toward app building in Copilot Cowork and Copilot Studio. The [September 10 app-building announcement](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-apps-in-copilot-cowork-and-copilot-studio/) describes Cowork access through Frontier and a Copilot Studio public-preview rollout. Treat these as distinct experiences; a new announcement does not make every AI app-building feature generally available.
+**Power Apps Vibe retirement, checked December 20, 2026.** The [retirement notice](https://learn.microsoft.com/en-us/power-apps/vibe/overview) says editing ended November 30. Through December 31, migrate to Copilot Studio or Copilot Cowork for continued editing, or download your apps. After December 31, you can no longer access them in Vibe. For a migration exercise, inventory app ownership and dependencies, then verify permissions and behavior at the destination. The [September 10 app-building announcement](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-apps-in-copilot-cowork-and-copilot-studio/) describes Cowork access through Frontier and a Copilot Studio public-preview rollout. Treat these as distinct experiences; a new announcement does not make every AI app-building feature generally available.
 
 Plans help turn a business problem into requirements, roles, data, and proposed components. Review those artifacts before implementation. Code apps use a developer toolchain and support ordinary source control, but the current overview excludes **Power Platform Git integration** and secure implicit connections. The listed end-user licensing options include Premium, pay-as-you-go, app passes, or eligible license auto-claim; do not assume one universal license route. Check the environment feature setting and the app’s actual authentication path.
 
@@ -442,7 +442,7 @@ Use synthetic data and an approved development environment. Each lab has a paper
 | Lab | Steps and evidence | Expected result and failure case |
 |---|---|---|
 | 1. Equipment request model | Define Employee, Item, and Request tables; identify required columns, relationships, owner, and one validation rule. Draw the model or build it in Dataverse. | One employee can make many requests; a missing employee or invalid quantity is handled deliberately. Explain the difference between a form, view, and table. |
-| 2. Plan and compare experiences | Write requirements for a mobile request screen and an operations queue. Propose canvas and model-driven experiences; optionally inspect an AI-generated plan. | Explain each choice and review generated relationships/security. Record the actual experience, region, language, and preview status before trying code/vibe generation. |
+| 2. Plan and compare experiences | Write requirements for a mobile request screen and an operations queue. Propose canvas and model-driven experiences; optionally inspect an AI-generated plan. | Explain each choice and review generated relationships/security. Use a supported creation experience or a paper design. Identify the migration deadline for an existing Vibe app. |
 | 3. Delegation and accessibility | Use example 2’s 2,500-row fixture; compare local versus full-source filtering. In a canvas app, test keyboard navigation, labels, and an error state. | Detect the zero-versus-400 failure. A clean small demo is insufficient; a screen reader must identify the input and error without relying on color alone. |
 | 4. Identity and policy | Draw separate app-sharing, Dataverse, connection, and connector-policy decisions for five users. Compare one broad and one narrow grant; evaluate two classic policies. | The allowed outcome satisfies every relevant layer. Explain why mixed ACP mode still enforces restrictions and why custom/HTTP coverage requires attention. |
 | 5. Approval lifecycle | Model Pending, Approved, Rejected, Cancelled, and Expired states. Design request and response flows; add a duplicate response and a response after cancellation. | A late response does not revive a cancelled request. Persisted state survives a single run’s lifetime; destination enforcement prevents duplicate effects. |
@@ -452,7 +452,7 @@ Use synthetic data and an approved development environment. Each lab has a paper
 
 ## 9. Knowledge checks and distinctions
 
-These original questions follow the 37 objective bullets; they are not recalled exam questions.
+These 37 original questions include prior-edition and related practice. Use the 35 detailed tasks in the December 18 outline as your scope checklist.
 
 | # | Question | Answer and reasoning |
 |---:|---|---|
@@ -479,7 +479,7 @@ These original questions follow the 37 objective bullets; they are not recalled 
 | 21 | Does code-app Git support imply Power Platform Git integration? | No. Ordinary developer source control and the platform integration are separate capabilities. |
 | 22 | What follows an AI-generated canvas app? | Review formulas, delegation, data connections, accessibility, and permissions; then test realistic cases. |
 | 23 | What follows an AI-generated model-driven app? | Review tables, forms, views, relationships, navigation, and security against user tasks. |
-| 24 | Is every vibe/app-building experience GA? | No. Check the specific surface and release status; the Power Apps vibe overview remains preview in this review. |
+| 24 | What should the owner of a Power Apps Vibe app do in December 2026? | Migrate or download it by December 31. Editing in Vibe has already ended. Verify the migrated app before relying on it. |
 | 25 | Cloud or desktop flow for an API-enabled service? | Usually cloud; use desktop automation when the required operation depends on a UI and account for its runtime. |
 | 26 | Can one approval run wait 45 days? | Not within the documented 30-day cloud-run limit. Persist state and separate request/response handling. |
 | 27 | What is a trigger versus an action? | The trigger starts the flow; actions do the subsequent work. |
@@ -619,7 +619,7 @@ Use the [plans FAQ](https://learn.microsoft.com/en-us/power-apps/maker/common/fa
 
 | Resource | Access | Estimated time | Best use and caveat |
 |---|---|---:|---|
-| [Microsoft Learn — PL-900 course](https://learn.microsoft.com/en-us/training/courses/pl-900t00) | Free self-study; instructor-led options vary | 1 day (official course) | Official foundation; the public overview still emphasizes apps, flows, and Power Pages, so use the December 2026 blueprint to check the agent/code/plan-agent gaps |
+| [Microsoft Learn — PL-900 course](https://learn.microsoft.com/en-us/training/courses/pl-900t00) | Free self-study; instructor-led options vary | 1 instructor-led day. 1 path, 6 modules, 5h 44m in the December 20 Learn catalog before practice. | Official foundation; the public overview still emphasizes apps, flows, and Power Pages, so use the December 2026 blueprint to check the agent/code/plan-agent gaps |
 | [Microsoft — PL-900 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/practice/assessment?assessment-type=practice&assessmentId=34&practice-assessment-type=certification) | Legacy Learn assessment | Previously estimated at 1–2 hours with review | Microsoft no longer updates this version. Use the credential page to launch current practice in AI Skills Navigator with sign-in. |
 | [Microsoft Partner Skilling Hub — LevelUp PL-900](https://www.skilling-hub.com/en-US/listing/o::levelup::2058317) | Partner login required | Current duration not verified | Public fetch returns a shell; confirm eligible-partner access and the current syllabus after sign-in |
 | [Microsoft Learn Power Platform Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/) | Free | Self-paced; current total not published in the fetched overview | Use the credential page to find official preparation and practice; budget lab time separately |

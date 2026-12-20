@@ -18,7 +18,7 @@ upcoming_change_checked: 2026-10-28
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles this complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-05.md#mo-211) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#mo-211-coverage-record). Source limits and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-expert-m365-apps/) is authoritative.
 
 **Assessment:** 50 minutes, proctored; the current page lists seven languages. Approximately 150 hours of instruction and hands-on experience is preparation guidance, not a formal prerequisite. The page has no dedicated Microsoft Learn training collection.<br>
-**Lifecycle:** No retirement or replacement notice found on October 28, 2026. The credential shows a 60-month renewal frequency; read the [current MOS expiration policy](https://learn.microsoft.com/en-us/credentials/support/credential-expiration-policy) for applicability to your award date. Exam retirement and credential expiration are different events.
+**Lifecycle:** No retirement or replacement notice found on December 20, 2026. The credential shows a 60-month renewal frequency; read the [current MOS expiration policy](https://learn.microsoft.com/en-us/credentials/support/credential-expiration-policy) for applicability to your award date. Exam retirement and credential expiration are different events.
 
 ## How to use this guide
 
@@ -45,7 +45,7 @@ Use a separate source and destination workbook to practice external references. 
 
 Unlock intended input cells, configure allowed ranges/actions, then protect the worksheet and test both permitted and forbidden edits. Protecting workbook **structure** controls sheet operations; it does not replace worksheet protection or file access controls. Neither is encryption. Keep formulas locked where the editing requirement calls for it.
 
-Configure calculation mode deliberately. After changing an input in Manual mode, trigger calculation and verify dependent outputs. A strikethrough may identify a stale formula value on supported builds. Turning off **Format Stale Values** hides that indication; it does not calculate anything. External-source values and formulas dependent on Data Table cells have documented gaps in this indication, so the absence of a warning is not proof of freshness. See [current stale-value guidance](https://support.microsoft.com/en-US/Excel/stale-value-formatting).
+Configure calculation mode deliberately. After changing an input in Manual mode, trigger calculation and verify dependent outputs. A strikethrough may identify a stale formula value on supported builds. Turning off **Format Stale Values** hides that indication; it does not calculate anything. External-source values and formulas dependent on Data Table cells have documented gaps in this indication, so the absence of a warning is not proof of freshness. See [current stale-value guidance](https://support.microsoft.com/en-US/Excel/stale-value-formatting). In Partial calculation mode, check Python formulas and What-If Analysis data tables after changing inputs. Recalculate before comparing results.
 
 Enable only locally created or otherwise verified macros within the environment's policy. Retain VBA in `.xlsm` or `.xlsb`; saving as `.xlsx` does not preserve it. To reuse a macro, open both files and copy its module through the Visual Basic Editor's Project Explorer. Inspect references to the original workbook before running the copy. A copied module can exist while execution remains blocked by policy. See [Microsoft's module-copy instructions](https://support.microsoft.com/en-us/excel/copy-a-macro-module-to-another-workbook).
 
@@ -155,6 +155,8 @@ Enter keys `A, B, A` in A2:A4 and amounts `100, 200, 150` in B2:B4. `=XLOOKUP("A
 ### 2. Row rules and multiple criteria
 
 Enter Region, Status, Amount in A1:C1. Rows 2–5 are `East/Open/120`, `East/Closed/80`, `West/Open/200`, `East/Open/60`. `=SUMIFS(C2:C5,A2:A5,"East",B2:B5,"Open")` returns **180**; COUNTIFS with those two criteria returns **2**; AVERAGEIFS returns **90**, MAXIFS **120**, MINIFS **60**. Apply `=AND($A2="East",$B2="Open",$C2>=100)` to A2:C5: only **row 2** qualifies. `$A$2` would incorrectly reuse the first record's region for every row.
+
+**Test a status correction.** Change B3 from Closed to Open. Expect three East/Open rows totaling **260**. Only row 2 still qualifies for the format. Raise C3 to 100. The total becomes **280** and rows 2 and 3 qualify. If the total changes but the shading does not, inspect the rule’s threshold, row references and Applies To range. Restore B3 to **Closed** and C3 to **80** before the filter and sort exercise. Verify the original East/Open total of **180**.
 
 ### 3. Filter and sort different projections
 
@@ -289,7 +291,7 @@ These ten labs are proposed desktop exercises. Keep before/after copies, expecte
 
 ## Places to learn
 
-**Suggested practice.** Change the filter on an existing PivotTable and check how the associated chart represents the selected categories. About 20–35 minutes to create a PivotTable and PivotChart from a small dataset and test a filter (editorial estimate). [Create a PivotChart](https://support.microsoft.com/en-us/excel/get-started/create-a-pivotchart)
+**Suggested practice.** Change the filter on an existing PivotTable and check how the associated chart represents the selected categories. About 20–35 minutes to create a PivotTable and PivotChart from a small dataset and test a filter (editorial estimate). [Create a PivotChart](https://support.microsoft.com/en-us/excel/get-started/create-a-pivotchart) Use a column chart with the Region, Status and Amount example above. Start with the original four records. Filtering to Open should leave East at **180** and West at **200**. Reconcile each bar to its PivotTable value.
 
 This is a selective learning path, not a complete list of Excel Expert resources or a requirement to consume every item. All time estimates below are author suggestions.
 

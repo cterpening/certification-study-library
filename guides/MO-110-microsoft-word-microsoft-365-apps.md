@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-10-28
 
 **Assessment contract:** 50-minute proctored practical assessment. Microsoft recommends about 150 hours of instruction and hands-on use; that is preparation guidance, not a prerequisite.<br>
 **Current scope:** documents; text, paragraphs, and sections; tables and lists; references; graphics; collaboration.<br>
-**Change watch:** No MO-110 retirement or replacement is listed on the credential page or the [exam retirement list](https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams), checked October 28, 2026. The current [credential-expiration policy](https://learn.microsoft.com/en-us/credentials/support/credential-expiration-policy) specifies five years for MOS; check your own earned credential's dates.<br>
+**Change watch:** No MO-110 retirement or replacement is listed on the credential page or the [exam retirement list](https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams), checked December 20, 2026. The current [credential-expiration policy](https://learn.microsoft.com/en-us/credentials/support/credential-expiration-policy) specifies five years for MOS; check your own earned credential's dates.<br>
 **Review depth:** The [three-page skills outline](https://arch-center.azureedge.net/Learning/Credentials/MO-110_OD_MOS365_Word.pdf) contains 70 detailed tasks. The [review report](../docs/research/2026-09-28-mo-110-deep-review.md) records their mapping, sources and limits. No Word desktop lab was executed during this review.
 
 ## How to use this guide
@@ -85,7 +85,7 @@ For lists, distinguish bullets, numbering, and multilevel lists. Continue or res
 
 Splitting a table creates a separate table; splitting a cell subdivides a cell inside it. Cell margins control the inset between content and its border, while cell spacing separates cells. After merging cells, recheck row structure before sorting. Custom list symbols and number formats should use a consistent definition; changing a list level is different from adding spaces before its text.
 
-For [repeating table headers](https://support.microsoft.com/en-us/word/repeat-table-header-on-subsequent-pages), select rows beginning with the table's first row. Verify in Print Layout or print output. Repetition works across automatic page breaks; a manually inserted page break inside the table prevents the expected repetition. Edit the original header rather than trying to edit its repeated display.
+For [repeating table headers](https://support.microsoft.com/en-us/word/repeat-table-header-on-subsequent-pages), select rows beginning with the table's first row. Verify in Print Layout or print output. Repetition works across automatic page breaks; a manually inserted page break inside the table prevents the expected repetition. Edit the original header rather than trying to edit its repeated display. In a practice copy, rename the first heading from **Qty** to **Units** on page one. Inspect page two in Print Layout. If only the first page changes, check whether someone pasted a second header into a separate table.
 
 ### Worked build — a table with a predictable shape
 
@@ -98,6 +98,8 @@ Create and update tables of contents from heading styles. Insert footnotes/endno
 Footnotes appear near their referenced page; endnotes collect at the end of a section or document. Set location, number format and restart behavior in the note dialog, and check the reference mark and note together after edits.
 
 A contents table can be customized for heading depth, page-number alignment and leader style. If headings were renamed or added, [update the entire table](https://support.microsoft.com/en-us/word/update-a-table-of-contents); updating page numbers alone leaves old heading text. A manually typed contents list cannot be regenerated from heading structure. Cross-references are useful additional practice alongside the PDF's note and contents tasks.
+
+**Check the update scope.** Change a heading from **Costs** to **Operating costs** and push it onto the next page. Predict the result of updating page numbers only. The number should change while the entry still reads **Costs**. Update the entire automatic table and verify both the wording and destination. A manually typed list needs manual edits.
 
 ## 5. Graphic elements
 
