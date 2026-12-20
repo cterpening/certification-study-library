@@ -7,8 +7,8 @@ generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
 last_verified: 2026-10-28
-upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_status: scheduled
+upcoming_change_checked: 2026-12-20
 ---
 
 # AB-730 AI Business Professional Study Guide
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-10-28
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 refresh maps all 41 detailed objectives in the October 20, 2026 English outline. See the [current deep-review evidence](../docs/research/2026-10-28-microsoft-wave1-deep-review.md#ab-730) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#ab-730-coverage-record). Microsoft's [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730) is authoritative. Live product labs and human review remain pending; public-source review does not guarantee correctness.
 
 **Current English baseline:** Skills measured as of October 20, 2026. The former July 22 snapshot is preserved with the historical reviews.<br>
-**Blueprint status (checked October 28, 2026):** The October 20 date has passed. The four-domain outline below is current English scope; no later revision is announced on the checked study guide. Localized exams can lag English updates, so verify the outline for your appointment language.<br>
+**English update effective January 11, 2027.** Compare Copilot Chat, Cowork and prebuilt agents. Microsoft now uses Microsoft Copilot in the prompts and collaboration domains. The four weights stay the same. Use the [new outline](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730) for appointments from that date. Verify localized versions separately.<br>
 **Lifecycle:** The [AI Business Professional credential](https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/) and 45-minute exam are active; the credential page currently lists 13 languages. Recheck the revision date for your exam language.<br>
 **Official source:** [AB-730 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730)
 

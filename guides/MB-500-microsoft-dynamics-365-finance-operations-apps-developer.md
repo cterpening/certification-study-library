@@ -5,25 +5,24 @@ official_blueprint: https://learn.microsoft.com/en-us/credentials/certifications
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
-review_status: source-validated
-last_verified: 2026-10-28
-upcoming_change_status: scheduled
-upcoming_change_checked: 2026-11-20
+review_status: review-required
+last_verified: 2026-12-20
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-20
 ---
 
-# MB-500 Microsoft Dynamics 365 Finance and Operations Apps Developer Study Guide
+# MB-500 Developing Finance and Operations Apps with Dynamics 365 Study Guide
 
 [November 20 source check and study resources](../docs/research/2026-11-20-microsoft-refresh-group-05.md#mb-500)
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles this complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-04.md#mb-500) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#mb-500-coverage-record). Source limits and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500) is authoritative.
 
-**Current baseline:** Skills measured as of January 30, 2026.<br>
-**Upcoming English outline — December 18, 2026.** Microsoft will rename the exam *Developing Finance and Operations Apps with Dynamics 365* on that date. Use the current objective map for preparation before that date. Check the language and version for your appointment. The [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-05.md#mb-500) identify the announced edition and its domain weights.<br>
+**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500) now lists these skills. **VERIFY CURRENT** for other languages. The December 20 check covers scope, with full technical and human review pending.<br>
 **Lifecycle:** The [Finance and Operations Apps Developer Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-finance-and-operations-apps-developer-associate/) is active. The exam is 100 minutes, offered in English and Japanese, lists no retirement date, and links a free Practice Assessment. Renewal is every 12 months; the direct practice endpoint returned no substantive body during this review.<br>
 **Platform transition:** Current objectives explicitly include Unified Developer Experience (UDE) environments in Power Platform admin center and the Implementation portal. Treat older LCS/VM-only instructions as context and verify current ownership for each environment action.<br>
 **Official source:** [MB-500 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500)
 
-**September deep review:** All 89 published objectives are mapped in the [review report](../docs/research/2026-09-28-mb-500-deep-review.md). The old repository snapshot was a 22-bullet summary; it is archived, with full canonical wording now restored. This is not a newly announced exam baseline.
+**September deep review:** The 89 objectives from the January edition are mapped in the [review report](../docs/research/2026-09-28-mb-500-deep-review.md). The old repository snapshot was a 22-bullet summary; it is archived, with full canonical wording now restored. Use the December weights below when assigning study time.
 
 ## How to use this guide
 
@@ -45,11 +44,11 @@ Build in a disposable developer environment and keep code in version control. A 
 
 | Domain | Weight | Central question |
 |---|---:|---|
-| Plan architecture and solution design | 5–10% | Can you choose deployment/ecosystem boundaries and promote changes safely? |
-| Apply developer tools | 5–10% | Can you develop, debug, version, merge and deliver metadata/code reproducibly? |
-| Design and develop AOT elements | 15–20% | Can you extend UI, data and classes without overlayering or upgrade breakage? |
+| Plan architecture and solution design | 10–15% | Can you choose deployment/ecosystem boundaries and promote changes safely? |
+| Apply developer tools | 10–15% | Can you develop, debug, version, merge and deliver metadata/code reproducibly? |
+| Design and develop AOT elements | 10–15% | Can you extend UI, data and classes without overlayering or upgrade breakage? |
 | Develop and test code | 20–25% | Can you write correct X++, use frameworks and prove behavior? |
-| Implement reporting | 10–15% | Can you choose and secure the appropriate operational/analytical/document tool? |
+| Implement reporting | 5–10% | Can you choose and secure the appropriate operational/analytical/document tool? |
 | Integrate and manage data solutions | 15–20% | Can you select and operate APIs, entities, events and Power Platform integration? |
 | Implement security and optimize performance | 10–15% | Can you enforce least privilege and tune from evidence? |
 
@@ -86,6 +85,8 @@ In the [unified admin model](https://learn.microsoft.com/en-us/power-platform/ad
 Record application/platform version, environment type, failing operation, exact public error and minimal synthetic reproduction before opening Issue Search. Compare the returned issue's affected versions, status, KB/workaround and prerequisites; a matching phrase is only a lead. For an original package-deployment failure, inspect the failed step's logs, identify a dependency/customization versus servicing problem, and validate the proposed repair in the sandbox before rebuilding/promoting the package. See [Issue Search support workflow](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/lifecycle-services/issue-search-lcs). Keep the issue identifier, source, applied change and regression evidence; do not publish credentials or customer attachments. **VERIFY CURRENT:** portal ownership and support entitlement.
 
 ## 2. Apply developer tools
+
+**Change-review exercise.** A developer uses GitHub Copilot to draft an X++ extension for an operational workspace. Compare this with building an agent in Copilot Studio. Review the generated code, custom control and style sheet in GitHub or Azure DevOps, then check the model dependencies in the Unified Developer Experience (UDE). If the build succeeds but the new field fails at runtime, check database synchronization and the deployed metadata. Keep the pull request, build log and test result as separate evidence.
 
 An extension model groups custom metadata/code and references required packages. Minimize references and dependency direction. Application Explorer exposes AOT metadata; element designers create/extend tables, forms, classes, entities and other elements. Build validates code/metadata, while database synchronization applies data-dictionary changes to the development database. Know when each is required.
 
@@ -487,7 +488,7 @@ Original conceptual prompts, not recalled exam items. Answer first, then compare
 
 ## Source notes
 
-The January 30, 2026 study guide defines scope. Microsoft Learn, developer docs and MIT course labs support behavior but may include adjacent or transitioning portal content. Commercial material is supplemental and does not define objectives. All questions and labs here are original; no dumps or recalled items were used.
+The December 18, 2026 study guide defines scope. Microsoft Learn, developer docs and MIT course labs support behavior but may include adjacent or transitioning portal content. Commercial material is supplemental and does not define objectives. All questions and labs here are original; no dumps or recalled items were used.
 
 ## Places to learn
 

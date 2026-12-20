@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/certification-seed-catalog.schema.json",
   "schema_version": 1,
-  "lifecycle_as_of": "2026-11-23",
+  "lifecycle_as_of": "2026-12-20",
   "catalog_sources": [
     {
       "id": "github-published-guides",
@@ -324,7 +324,7 @@
         "Microsoft Certified: Agentic AI Business Solutions Architect"
       ],
       "lifecycle": {
-        "checked_on": "2026-11-20",
+        "checked_on": "2026-12-20",
         "blueprint_updates": [
           {
             "effective_on": "2026-07-22",
@@ -340,9 +340,14 @@
             "effective_on": "2026-11-16",
             "language": "en",
             "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100"
+          },
+          {
+            "effective_on": "2027-01-11",
+            "language": "en",
+            "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100"
           }
         ],
-        "notes": "The official credential is Microsoft Certified: Agentic AI Business Solutions Architect Expert. The credential requires the AB-100 exam and one of the 13 specifically listed associate certifications. The Power Platform Developer Associate credential is still listed. Its current exam route is AB-400. The effective November 16 English outline was accepted. The older exam listing still differs on two prerequisite options."
+        "notes": "The next English edition is dated 2027-01-11. Recheck the January scope against the November teaching baseline and the appointment language."
       },
       "official_url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/",
       "status": "active",
@@ -356,8 +361,8 @@
       "status": "active",
       "source_id": "microsoft-azure-current",
       "lifecycle": {
-        "checked_on": "2026-11-20",
-        "notes": "Microsoft publishes an English edition dated 2026-12-18. Earlier scope remains the teaching baseline before that date.",
+        "checked_on": "2026-12-20",
+        "notes": "English skills measured as of December 18, 2026. Check localized delivery separately.",
         "blueprint_updates": [
           {
             "effective_on": "2026-12-18",
@@ -500,15 +505,20 @@
       "status": "active",
       "source_id": "microsoft-azure-current",
       "lifecycle": {
-        "checked_on": "2026-11-20",
+        "checked_on": "2026-12-20",
         "blueprint_updates": [
           {
             "effective_on": "2026-04-17",
             "language": "en",
             "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120"
+          },
+          {
+            "effective_on": "2027-01-12",
+            "language": "en",
+            "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120"
           }
         ],
-        "notes": " October 28 group05 complete-guide refresh retains the accepted objective bytes and separately maps current detailed Office PDF tasks. Page update dates do not establish new scope. See group05 report for source gaps, proposed unexecuted workflows and bounded review."
+        "notes": "January 12 English edition renames SAP RISE to RISE with SAP and Azure Marketplace to Microsoft Marketplace."
       }
     },
     {
@@ -717,15 +727,20 @@
       "status": "active",
       "source_id": "microsoft-azure-current",
       "lifecycle": {
-        "checked_on": "2026-11-20",
+        "checked_on": "2026-12-20",
         "blueprint_updates": [
           {
             "effective_on": "2026-10-19",
             "language": "en",
             "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750"
+          },
+          {
+            "effective_on": "2027-01-14",
+            "language": "en",
+            "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750"
           }
         ],
-        "notes": "Current official page labels scope March 11 and article updated October 28, 2026. The accepted version explicitly labels October 19 scope. All four weights agree. The library retains the later explicitly dated teaching baseline and documents the alternate public scope."
+        "notes": "The next English edition is dated 2027-01-14. The revised outline names Genie One instructions for data discovery and compares managed with external tables. Practice identifying who manages storage and what happens to the files if you drop the table."
       }
     },
     {
@@ -793,7 +808,7 @@
       "status": "active",
       "source_id": "microsoft-published-outside-azure",
       "lifecycle": {
-        "checked_on": "2026-11-20",
+        "checked_on": "2026-12-20",
         "blueprint_updates": [
           {
             "effective_on": "2026-07-24",
@@ -803,10 +818,10 @@
           {
             "effective_on": "2026-12-18",
             "language": "en",
-            "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/"
+            "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900"
           }
         ],
-        "notes": "The credential page announces a December 18 English update. The dedicated study guide still displays July 24. Future task details remain unconfirmed."
+        "notes": "English skills measured as of December 18, 2026. Check localized delivery separately."
       }
     },
     {
@@ -921,11 +936,11 @@
       "exam_code": "MS-102",
       "title": "Microsoft 365 Certified: Administrator Expert",
       "official_url": "https://learn.microsoft.com/en-us/credentials/certifications/m365-administrator-expert/",
-      "status": "retirement-announced",
+      "status": "retired",
       "retirement_date": "2026-11-30",
       "source_id": "microsoft-published-outside-azure",
       "lifecycle": {
-        "checked_on": "2026-11-20",
+        "checked_on": "2026-12-20",
         "blueprint_updates": [
           {
             "effective_on": "2026-04-28",
@@ -933,8 +948,9 @@
             "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-102"
           }
         ],
-        "notes": "The official credential is Microsoft 365 Certified: Administrator Expert. Exam and credential retirement scheduled for November 30, 2026. The credential lists one of Endpoint Administrator Associate, Teams Administrator Associate, Identity and Access Administrator Associate and Information Security Administrator Associate. Partner Center names AB-650 for the Modern Work designation path; the roadmap pairs the retiring expert award with the new associate."
-      }
+        "notes": "The exam and expert credential retired November 30, 2026. AB-650 is a distinct associate credential."
+      },
+      "retirement_source_url": "https://learn.microsoft.com/en-us/credentials/certifications/m365-administrator-expert/"
     },
     {
       "vendor_id": "microsoft",
@@ -1106,8 +1122,8 @@
       "status": "active",
       "source_id": "microsoft-published-outside-azure",
       "lifecycle": {
-        "checked_on": "2026-11-20",
-        "notes": "Microsoft publishes an English edition dated 2026-12-18. Earlier scope remains the teaching baseline before that date.",
+        "checked_on": "2026-12-20",
+        "notes": "English skills measured as of December 18, 2026. Check localized delivery separately.",
         "blueprint_updates": [
           {
             "effective_on": "2026-12-18",
@@ -1125,15 +1141,20 @@
       "status": "active",
       "source_id": "microsoft-published-outside-azure",
       "lifecycle": {
-        "checked_on": "2026-11-20",
+        "checked_on": "2026-12-20",
         "blueprint_updates": [
           {
             "effective_on": "2026-10-20",
             "language": "en",
             "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730"
+          },
+          {
+            "effective_on": "2027-01-11",
+            "language": "en",
+            "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730"
           }
         ],
-        "notes": "October28 detailed refresh accepts the current English outline; earlier effective-date notices remain historical. No later English revision announced on checked canonical pages."
+        "notes": "The next English edition is dated 2027-01-11. Compare Copilot Chat, Cowork and prebuilt agents. Microsoft now uses Microsoft Copilot in the prompts and collaboration domains. The four weights stay the same."
       }
     },
     {
@@ -1165,11 +1186,11 @@
       "exam_code": "AB-210",
       "title": "Microsoft Certified: Dynamics 365 Sales AI Consultant Associate",
       "official_url": "https://learn.microsoft.com/en-us/credentials/certifications/d365-sales-ai-consultant-associate/",
-      "status": "beta",
+      "status": "active",
       "source_id": "microsoft-published-outside-azure",
       "lifecycle": {
-        "checked_on": "2026-11-20",
-        "notes": "The official credential is Microsoft Certified: Dynamics 365 Sales AI Consultant Associate. Live certification card supplies Pearson VUE scheduling, a 120-minute exam, seven languages and AI Skills Navigator practice access. The same card retains exam-specific beta text and delayed scoring information. Partner Center describes the MB-280 replacement as available July 9. The card also announces an English blueprint update December 18, 2026.",
+        "checked_on": "2026-12-20",
+        "notes": "The English study guide dates its skills December 18, 2026. The credential page lists scheduling without the earlier beta notice. Exact general availability date unconfirmed.",
         "blueprint_updates": [
           {
             "effective_on": "2026-12-18",
@@ -1187,8 +1208,8 @@
       "status": "active",
       "source_id": "microsoft-published-outside-azure",
       "lifecycle": {
-        "checked_on": "2026-11-20",
-        "notes": "Microsoft publishes an English edition dated 2026-12-18. Earlier scope remains the teaching baseline before that date.",
+        "checked_on": "2026-12-20",
+        "notes": "English skills measured as of December 18, 2026. Check localized delivery separately.",
         "blueprint_updates": [
           {
             "effective_on": "2026-12-18",
@@ -1267,7 +1288,7 @@
       "status": "active",
       "source_id": "microsoft-published-outside-azure",
       "lifecycle": {
-        "checked_on": "2026-11-20",
+        "checked_on": "2026-12-20",
         "blueprint_updates": [
           {
             "effective_on": "2026-01-30",
@@ -1280,7 +1301,7 @@
             "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500"
           }
         ],
-        "notes": "Microsoft publishes an English edition dated 2026-12-18. Earlier scope remains the teaching baseline before that date. Microsoft also announces the future exam title Developing Finance and Operations Apps with Dynamics 365."
+        "notes": "English skills measured as of December 18, 2026. Check localized delivery separately. Exam title changed to Developing Finance and Operations Apps with Dynamics 365. The credential name is unchanged."
       }
     },
     {
@@ -1291,7 +1312,7 @@
       "status": "active",
       "source_id": "microsoft-published-outside-azure",
       "lifecycle": {
-        "checked_on": "2026-11-20",
+        "checked_on": "2026-12-20",
         "blueprint_updates": [
           {
             "effective_on": "2026-06-30",
@@ -1304,7 +1325,7 @@
             "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800"
           }
         ],
-        "notes": "Microsoft publishes an English edition dated 2026-12-18. Earlier scope remains the teaching baseline before that date."
+        "notes": "English skills measured as of December 18, 2026. Check localized delivery separately."
       }
     },
     {
@@ -1465,19 +1486,20 @@
       "title": "AWS Certified Machine Learning Engineer - Associate",
       "official_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html",
       "status": "retirement-announced",
-      "retirement_date": "2026-09-28",
+      "retirement_date": "2027-01-13",
       "replacement_exam_code": "MLA-C02",
       "replacement_official_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html",
       "source_id": "aws-current",
-      "retirement_scope": "English only",
+      "retirement_scope": "All languages per AWS banner. English cutoff disputed.",
       "retirement_source_url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
       "lifecycle": {
-        "checked_on": "2026-09-30",
+        "checked_on": "2026-12-20",
         "source_urls": [
           "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
-          "https://aws.amazon.com/blogs/training-and-certification/september-2026-new-offerings/"
+          "https://aws.amazon.com/blogs/training-and-certification/september-2026-new-offerings/",
+          "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/mla-02-comparison.html"
         ],
-        "notes": "September 28 retirement applies only to English MLA-C01 delivery. Korean, Japanese and Simplified Chinese remain available until MLA-C02 general availability. The September announcement gives January 14, 2027 for general availability, while the credential page still says TBD. More research needed — next pass; do not apply the English retirement date globally."
+        "notes": "AWS now gives January 13, 2027 for all languages. Older English guidance still gives September 28, 2026. Confirm availability in the scheduler."
       }
     },
     {
@@ -1552,7 +1574,8 @@
       "official_url": "https://docs.aws.amazon.com/aws-certification/latest/advanced-networking-specialty-01/advanced-networking-specialty-01.html",
       "status": "retirement-announced",
       "retirement_date": "2026-12-31",
-      "source_id": "aws-current"
+      "source_id": "aws-current",
+      "retirement_source_url": "https://aws.amazon.com/certification/certified-advanced-networking-specialty/"
     },
     {
       "vendor_id": "aws",
@@ -1843,8 +1866,12 @@
       "exam_code": "GES-C02",
       "title": "SnowPro Specialty: Gen AI",
       "official_url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/",
-      "status": "active",
-      "source_id": "snowflake-expansion"
+      "status": "retirement-announced",
+      "source_id": "snowflake-expansion",
+      "retirement_date": "2027-02-28",
+      "retirement_source_url": "https://publish-p93462-e887935.adobeaemcloud.com/content/dam/GenAIGES-C03FAQS.pdf",
+      "replacement_exam_code": "GES-C03",
+      "replacement_official_url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C03/?pdf_name=SnowProGenAIStudyGuideC03.pdf"
     },
     {
       "vendor_id": "isc2",
@@ -2774,7 +2801,7 @@
       "vendor_id": "oracle",
       "exam_code": "1Z0-830",
       "title": "Oracle Certified Professional: Java SE 21 Developer",
-      "official_url": "https://learn.oracle.com/ols/learning-path/become-a-java-se-21-developer/117252/138845",
+      "official_url": "https://mylearn.oracle.com/ou/learning-path/become-a-java-se-21-developer/138845",
       "status": "active",
       "source_id": "oracle-java-pilot"
     },
@@ -3094,6 +3121,21 @@
           "https://developer.hashicorp.com/certifications/terraform-infrastructure-engineer-professional"
         ],
         "notes": "Separate multiple-choice assessment using Terraform 1.15. Checked registration listing and preparation routes."
+      }
+    },
+    {
+      "vendor_id": "snowflake",
+      "exam_code": "GES-C03",
+      "title": "SnowPro Specialty: Gen AI",
+      "official_url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C03/?pdf_name=SnowProGenAIStudyGuideC03.pdf",
+      "status": "announced",
+      "source_id": "snowflake-expansion",
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://publish-p93462-e887935.adobeaemcloud.com/content/dam/GenAIGES-C03FAQS.pdf"
+        ],
+        "notes": "Snowflake schedules GES-C03 for January 20, 2027. Check delivery and objectives before using the new exam code."
       }
     }
   ]

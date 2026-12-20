@@ -3869,7 +3869,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/pl-900-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-pl-900-official-objectives.txt",
       "blueprint_snapshot_sha256": "959c63326efa3e74735cd2abc1cb28246d816506296b218428802240f9f99bd0",
       "objective_coverage": [
         {
@@ -5234,7 +5234,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/ab-620-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ab-620-official-objectives.txt",
       "blueprint_snapshot_sha256": "8b9f6ca0601cf631a000763ce7a0cca802a0177c66d7a4e3cc29d84d52188dfc",
       "objective_coverage": [
         {
@@ -6082,7 +6082,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-28",
       "outcome": "blocked",
-      "blueprint_snapshot_path": "data/objective-snapshots/ab-410-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ab-410-official-objectives.txt",
       "blueprint_snapshot_sha256": "390c1040388541915573525f59b9f2f28753f65d0a3a50e9221dd7ab11c68142",
       "objective_coverage": [
         {
@@ -6232,7 +6232,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-28",
       "outcome": "blocked",
-      "blueprint_snapshot_path": "data/objective-snapshots/ab-210-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ab-210-official-objectives.txt",
       "blueprint_snapshot_sha256": "2595badf528595419ed8da12bf5aed577d899ee8772123a0b1e40d1c2eac0f83",
       "objective_coverage": [
         {
@@ -6298,7 +6298,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-28",
       "outcome": "blocked",
-      "blueprint_snapshot_path": "data/objective-snapshots/ab-250-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ab-250-official-objectives.txt",
       "blueprint_snapshot_sha256": "852f325868be15013f6b67d2fe5e0152744d4e1d8c1f86a82874b2eecaca5e11",
       "objective_coverage": [
         {
@@ -6554,7 +6554,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/mb-500-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-mb-500-official-objectives.txt",
       "blueprint_snapshot_sha256": "30b2b8913d63724b60099adcd9090a67bf818e3b0b42e7e57382a5ab240134cd",
       "objective_coverage": [
         {
@@ -6636,7 +6636,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/mb-800-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-mb-800-official-objectives.txt",
       "blueprint_snapshot_sha256": "36a7035403d51e3f1558e097e03f5cd4da0949d205420aeb46a8bd2b4ff30a9d",
       "objective_coverage": [
         {
@@ -7162,7 +7162,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/databricks-generative-ai-engineer-associate-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-databricks-generative-ai-engineer-associate-official-objectives.txt",
       "blueprint_snapshot_sha256": "27994e2dbc5874f47708356b3ff39a38a9e98d835e9ddcb6cc7d6c9f322fc2ca",
       "objective_coverage": [
         {
@@ -10292,7 +10292,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-29",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/200-901-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-200-901-official-objectives.txt",
       "blueprint_snapshot_sha256": "4fcbdbd0e06859440fb4065e2427af07c4ee5db1e62f66caf0900685974b7cd6",
       "objective_coverage": [
         {
@@ -18285,7 +18285,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-04",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/1z0-1072-26-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-1z0-1072-26-official-objectives.txt",
       "blueprint_snapshot_sha256": "6caee9398656f4de4f4fe669606e1f9862380e061c8fcf9ca417e6516bec14a6",
       "objective_coverage": [
         {
@@ -18335,7 +18335,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-04",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/1z0-1067-26-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-1z0-1067-26-official-objectives.txt",
       "blueprint_snapshot_sha256": "317af1108a35b43d611bee316d39d933ccc8fa1ce00ecbb39336b2fb6c28260b",
       "objective_coverage": [
         {
@@ -18555,7 +18555,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-04",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/1z0-997-26-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-1z0-997-26-official-objectives.txt",
       "blueprint_snapshot_sha256": "179cb12e26fe986b4928ea0c474a4e0840fc4d813e0ae8913c2306f888203006",
       "objective_coverage": [
         {
@@ -18605,7 +18605,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-04",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/1z0-1084-26-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-1z0-1084-26-official-objectives.txt",
       "blueprint_snapshot_sha256": "c706ea7ed83d4723ad60bf7448bc9d3b722855607a38bbfb8dc0e425ce00b396",
       "objective_coverage": [
         {
@@ -18659,7 +18659,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-04",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/1z0-1109-26-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-1z0-1109-26-official-objectives.txt",
       "blueprint_snapshot_sha256": "785c9cc11340f4991070a2c2794c884cdf105ba9f5ed74674004b751e4fd2215",
       "objective_coverage": [
         {
@@ -18705,7 +18705,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-04",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/1z0-1124-26-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-1z0-1124-26-official-objectives.txt",
       "blueprint_snapshot_sha256": "40e613e78b0e72b4a81d91f7c2aec30cdabdf8c633a3b6d99ff4e45878e4e2cb",
       "objective_coverage": [
         {
@@ -19129,7 +19129,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-01",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/ab-210-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ab-210-official-objectives.txt",
       "blueprint_snapshot_sha256": "2595badf528595419ed8da12bf5aed577d899ee8772123a0b1e40d1c2eac0f83",
       "objective_coverage": [
         {
@@ -19370,7 +19370,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-09-01",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/ab-620-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ab-620-official-objectives.txt",
       "blueprint_snapshot_sha256": "8b9f6ca0601cf631a000763ce7a0cca802a0177c66d7a4e3cc29d84d52188dfc",
       "objective_coverage": [
         {
@@ -20445,7 +20445,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-08-31",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/pl-900-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-pl-900-official-objectives.txt",
       "blueprint_snapshot_sha256": "959c63326efa3e74735cd2abc1cb28246d816506296b218428802240f9f99bd0",
       "objective_coverage": [
         {
@@ -23115,7 +23115,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "blocked",
-      "blueprint_snapshot_path": "data/objective-snapshots/ab-210-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ab-210-official-objectives.txt",
       "blueprint_snapshot_sha256": "2595badf528595419ed8da12bf5aed577d899ee8772123a0b1e40d1c2eac0f83",
       "objective_coverage": [
         {
@@ -24486,7 +24486,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/ab-620-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ab-620-official-objectives.txt",
       "blueprint_snapshot_sha256": "8b9f6ca0601cf631a000763ce7a0cca802a0177c66d7a4e3cc29d84d52188dfc",
       "objective_coverage": [
         {
@@ -26005,7 +26005,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/mb-500-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-mb-500-official-objectives.txt",
       "blueprint_snapshot_sha256": "30b2b8913d63724b60099adcd9090a67bf818e3b0b42e7e57382a5ab240134cd",
       "objective_coverage": [
         {
@@ -26170,7 +26170,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/mb-800-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-mb-800-official-objectives.txt",
       "blueprint_snapshot_sha256": "36a7035403d51e3f1558e097e03f5cd4da0949d205420aeb46a8bd2b4ff30a9d",
       "objective_coverage": [
         {
@@ -26588,7 +26588,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/pl-900-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-pl-900-official-objectives.txt",
       "blueprint_snapshot_sha256": "959c63326efa3e74735cd2abc1cb28246d816506296b218428802240f9f99bd0",
       "objective_coverage": [
         {
@@ -26810,7 +26810,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "blocked",
-      "blueprint_snapshot_path": "data/objective-snapshots/ab-250-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ab-250-official-objectives.txt",
       "blueprint_snapshot_sha256": "852f325868be15013f6b67d2fe5e0152744d4e1d8c1f86a82874b2eecaca5e11",
       "objective_coverage": [
         {
@@ -26980,7 +26980,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "blocked",
-      "blueprint_snapshot_path": "data/objective-snapshots/ab-410-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ab-410-official-objectives.txt",
       "blueprint_snapshot_sha256": "390c1040388541915573525f59b9f2f28753f65d0a3a50e9221dd7ab11c68142",
       "objective_coverage": [
         {
@@ -29957,7 +29957,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/1z0-1067-26-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-1z0-1067-26-official-objectives.txt",
       "blueprint_snapshot_sha256": "317af1108a35b43d611bee316d39d933ccc8fa1ce00ecbb39336b2fb6c28260b",
       "objective_coverage": [
         {
@@ -30031,7 +30031,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/1z0-1072-26-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-1z0-1072-26-official-objectives.txt",
       "blueprint_snapshot_sha256": "6caee9398656f4de4f4fe669606e1f9862380e061c8fcf9ca417e6516bec14a6",
       "objective_coverage": [
         {
@@ -30105,7 +30105,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/1z0-1084-26-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-1z0-1084-26-official-objectives.txt",
       "blueprint_snapshot_sha256": "c706ea7ed83d4723ad60bf7448bc9d3b722855607a38bbfb8dc0e425ce00b396",
       "objective_coverage": [
         {
@@ -35715,7 +35715,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/200-901-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-200-901-official-objectives.txt",
       "blueprint_snapshot_sha256": "4fcbdbd0e06859440fb4065e2427af07c4ee5db1e62f66caf0900685974b7cd6",
       "objective_coverage": [
         {
@@ -36443,7 +36443,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/cle-10-01-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-cle-10-01-official-objectives.txt",
       "blueprint_snapshot_sha256": "f21493c90c62aa1fb1ad68ccdd416655ddee8b9f5206a9b992f8829ddf5ee2dd",
       "objective_coverage": [
         {
@@ -36713,7 +36713,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/cpa-21-02-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-cpa-21-02-official-objectives.txt",
       "blueprint_snapshot_sha256": "d0a9b639d54f64ab17900bdcd919f934945cba6d3b69efacd110611c861c6fdc",
       "objective_coverage": [
         {
@@ -36840,7 +36840,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/cpp-22-02-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-cpp-22-02-official-objectives.txt",
       "blueprint_snapshot_sha256": "5869a199ee4632f40f020426475c4df284e614660e7ac83ca8595bb8709b6c7d",
       "objective_coverage": [
         {
@@ -37150,7 +37150,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-28",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/GES-C02-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ges-c02-official-objectives.txt",
       "blueprint_snapshot_sha256": "c6dcc5ab29e74f1ba7c2778039589727d42e249a5b732ff57bbbd323cf002a25",
       "objective_coverage": [
         {
@@ -39513,7 +39513,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-10-29",
       "outcome": "passed",
-      "blueprint_snapshot_path": "data/objective-snapshots/az-401-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-az-401-official-objectives.txt",
       "blueprint_snapshot_sha256": "b74fe4beb2509bb4fd6a13d19783c0ad97ad102abe7bda0d6eefae429dbe4337",
       "objective_coverage": [
         {
@@ -42023,7 +42023,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-11-23",
       "outcome": "blocked",
-      "blueprint_snapshot_path": "data/objective-snapshots/ab-410-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ab-410-official-objectives.txt",
       "blueprint_snapshot_sha256": "390c1040388541915573525f59b9f2f28753f65d0a3a50e9221dd7ab11c68142",
       "objective_coverage": [
         {
@@ -42112,7 +42112,7 @@
       "review_type": "source-validation",
       "reviewed_on": "2026-11-23",
       "outcome": "blocked",
-      "blueprint_snapshot_path": "data/objective-snapshots/ab-620-official-objectives.txt",
+      "blueprint_snapshot_path": "data/objective-snapshots/archive/2026-12-20-prior-ab-620-official-objectives.txt",
       "blueprint_snapshot_sha256": "8b9f6ca0601cf631a000763ce7a0cca802a0177c66d7a4e3cc29d84d52188dfc",
       "objective_coverage": [
         {
@@ -42204,6 +42204,778 @@
         "missing_or_error": 0
       },
       "notes": "Targeted issuer, guide and resource checks are documented in the November 23 packet. The objective coverage below is retained from the prior review. Full source validation of the revised guide remains pending."
+    },
+    {
+      "id": "ab-210-2026-12-20-scoped-check",
+      "exam_code": "AB-210",
+      "guide_path": "guides/AB-210-accelerating-sales-pipelines-ai-dynamics-365.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/ab-210-official-objectives.txt",
+      "blueprint_snapshot_sha256": "b3f4c78c37d387e2393eb702d35400259294a5da4ff2265630d37e17ef78fa07",
+      "objective_coverage": [
+        {
+          "objective_group": "Configure Dynamics 365 Sales core features for AI (15–20%)",
+          "guide_sections": [
+            "1. Configure Dynamics 365 Sales core features for AI"
+          ]
+        },
+        {
+          "objective_group": "Optimize AI-driven sales (25–30%)",
+          "guide_sections": [
+            "2. Optimize AI-driven sales"
+          ]
+        },
+        {
+          "objective_group": "Qualify and prioritize leads by using AI (15–20%)",
+          "guide_sections": [
+            "3. Qualify and prioritize leads by using AI"
+          ]
+        },
+        {
+          "objective_group": "Develop deals by using intelligent opportunity research (15–20%)",
+          "guide_sections": [
+            "4. Develop deals by using intelligent opportunity research"
+          ]
+        },
+        {
+          "objective_group": "Extend and enhance Sales (15–20%)",
+          "guide_sections": [
+            "5. Extend and enhance Sales"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 46,
+        "reachable": 44,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
+    },
+    {
+      "id": "ab-250-2026-12-20-scoped-check",
+      "exam_code": "AB-250",
+      "guide_path": "guides/AB-250-transforming-contact-center-experiences-ai-dynamics-365.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/ab-250-official-objectives.txt",
+      "blueprint_snapshot_sha256": "4f802babc85e04688c86e8d5c8b610a3a54283033943c80621f68a38e80df14a",
+      "objective_coverage": [
+        {
+          "objective_group": "Deploy Dynamics 365 Contact Center (15–20%)",
+          "guide_sections": [
+            "1. Deploy Dynamics 365 Contact Center"
+          ]
+        },
+        {
+          "objective_group": "Implement channels (30–35%)",
+          "guide_sections": [
+            "2. Implement channels"
+          ]
+        },
+        {
+          "objective_group": "Configure agents and AI capabilities (10–15%)",
+          "guide_sections": [
+            "3. Configure agents and AI capabilities"
+          ]
+        },
+        {
+          "objective_group": "Configure work distribution (10–15%)",
+          "guide_sections": [
+            "4. Configure work distribution"
+          ]
+        },
+        {
+          "objective_group": "Configure the representative experience (15–20%)",
+          "guide_sections": [
+            "5. Configure the representative experience"
+          ]
+        },
+        {
+          "objective_group": "Manage analytics (10–15%)",
+          "guide_sections": [
+            "6. Manage analytics"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 80,
+        "reachable": 80,
+        "access_blocked": 0,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
+    },
+    {
+      "id": "ab-410-2026-12-20-scoped-check",
+      "exam_code": "AB-410",
+      "guide_path": "guides/AB-410-building-intelligent-applications.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/ab-410-official-objectives.txt",
+      "blueprint_snapshot_sha256": "10a00c39305014e09cf5cc332caa0256283d48b7aaef67f11d047b5a16d69303",
+      "objective_coverage": [
+        {
+          "objective_group": "Create a foundation for intelligent applications (25–30%)",
+          "guide_sections": [
+            "1. Create a foundation for intelligent applications"
+          ]
+        },
+        {
+          "objective_group": "Create intelligent applications (25–30%)",
+          "guide_sections": [
+            "2. Create intelligent applications"
+          ]
+        },
+        {
+          "objective_group": "Build business application logic and automation (40–45%)",
+          "guide_sections": [
+            "3. Build business application logic and automation"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 59,
+        "reachable": 58,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
+    },
+    {
+      "id": "ab-620-2026-12-20-scoped-check",
+      "exam_code": "AB-620",
+      "guide_path": "guides/AB-620-designing-building-integrated-ai-agent-solutions.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/ab-620-official-objectives.txt",
+      "blueprint_snapshot_sha256": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80",
+      "objective_coverage": [
+        {
+          "objective_group": "Plan and configure agent solutions (50–55%)",
+          "guide_sections": [
+            "1. Establish the correct Copilot Studio experience",
+            "2. Plan identity, channels, governance, and reusable components",
+            "3. Implement agent flows, topics, responses, and state",
+            "December objective map and readiness exercise"
+          ]
+        },
+        {
+          "objective_group": "Integrate and extend agents in Copilot Studio (20–25%)",
+          "guide_sections": [
+            "4. Connect knowledge and tool ecosystems",
+            "5. Design multi-agent and Azure integrations",
+            "December objective map and readiness exercise"
+          ]
+        },
+        {
+          "objective_group": "Test and manage agents (25–30%)",
+          "guide_sections": [
+            "6. Evaluate and monitor agent performance",
+            "7. Implement ALM with solutions, environment variables, and pipelines",
+            "December objective map and readiness exercise"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 62,
+        "reachable": 60,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
+    },
+    {
+      "id": "mb-500-2026-12-20-scoped-check",
+      "exam_code": "MB-500",
+      "guide_path": "guides/MB-500-microsoft-dynamics-365-finance-operations-apps-developer.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/mb-500-official-objectives.txt",
+      "blueprint_snapshot_sha256": "4b603761b892050487dd924e8b2c716cdc44d93dee4984def2d321ff6e8dcc88",
+      "objective_coverage": [
+        {
+          "objective_group": "Plan architecture and solution design (10–15%)",
+          "guide_sections": [
+            "1. Plan architecture and solution design"
+          ]
+        },
+        {
+          "objective_group": "Apply developer tools (10–15%)",
+          "guide_sections": [
+            "2. Apply developer tools"
+          ]
+        },
+        {
+          "objective_group": "Design and develop AOT elements (10–15%)",
+          "guide_sections": [
+            "3. Design and develop AOT elements"
+          ]
+        },
+        {
+          "objective_group": "Develop and test code (20–25%)",
+          "guide_sections": [
+            "4. Develop and test code"
+          ]
+        },
+        {
+          "objective_group": "Implement reporting (5–10%)",
+          "guide_sections": [
+            "5. Implement reporting"
+          ]
+        },
+        {
+          "objective_group": "Integrate and manage data solutions (15–20%)",
+          "guide_sections": [
+            "6. Integrate and manage data solutions"
+          ]
+        },
+        {
+          "objective_group": "Implement security and optimize performance (10–15%)",
+          "guide_sections": [
+            "7. Implement security and optimize performance"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 64,
+        "reachable": 62,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
+    },
+    {
+      "id": "mb-800-2026-12-20-scoped-check",
+      "exam_code": "MB-800",
+      "guide_path": "guides/MB-800-microsoft-dynamics-365-business-central-functional-consultant.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/mb-800-official-objectives.txt",
+      "blueprint_snapshot_sha256": "88be2e6a6e06935631becb6a49f212a5ea72f96c9b0b01f7999b73a58a6bc298",
+      "objective_coverage": [
+        {
+          "objective_group": "Set up Business Central (20–25%)",
+          "guide_sections": [
+            "1. Set up Business Central"
+          ]
+        },
+        {
+          "objective_group": "Configure financials (30–35%)",
+          "guide_sections": [
+            "2. Configure financials"
+          ]
+        },
+        {
+          "objective_group": "Configure sales and purchasing (10–15%)",
+          "guide_sections": [
+            "3. Configure sales and purchasing"
+          ]
+        },
+        {
+          "objective_group": "Perform Business Central operations (30–35%)",
+          "guide_sections": [
+            "4. Perform Business Central operations"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 56,
+        "reachable": 54,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
+    },
+    {
+      "id": "pl-900-2026-12-20-scoped-check",
+      "exam_code": "PL-900",
+      "guide_path": "guides/PL-900-microsoft-power-platform-fundamentals.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/pl-900-official-objectives.txt",
+      "blueprint_snapshot_sha256": "63358b1a13899b97ff3177bb9cefe6ba02237cecdc0405c6f9a5997192dcf14e",
+      "objective_coverage": [
+        {
+          "objective_group": "Describe the business value of Microsoft Power Platform (5–10%)",
+          "guide_sections": [
+            "1. The Power Platform mental model"
+          ]
+        },
+        {
+          "objective_group": "Manage the Microsoft Power Platform environment (20–25%)",
+          "guide_sections": [
+            "2. Dataverse and data integration",
+            "3. Environments, security, governance, and ALM"
+          ]
+        },
+        {
+          "objective_group": "Demonstrate the capabilities of Power Apps (20–25%)",
+          "guide_sections": [
+            "4. Power Apps"
+          ]
+        },
+        {
+          "objective_group": "Demonstrate the capabilities of Power Automate (20–25%)",
+          "guide_sections": [
+            "5. Power Automate"
+          ]
+        },
+        {
+          "objective_group": "Describe features and capabilities of agents in Microsoft Copilot Studio (20–25%)",
+          "guide_sections": [
+            "6. Copilot Studio agents"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 60,
+        "reachable": 58,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
+    },
+    {
+      "id": "az-120-2026-12-20-scoped-check",
+      "exam_code": "AZ-120",
+      "guide_path": "guides/AZ-120-planning-administering-azure-sap-workloads.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/az-120-official-objectives.txt",
+      "blueprint_snapshot_sha256": "9ef2824a901a8ba33075de4315d56f6bd0c7e9b5887028f27c16e6645e6eb3ff",
+      "objective_coverage": [
+        {
+          "objective_group": "Identify requirements for target infrastructure",
+          "guide_sections": [
+            "Discover and size the source landscape",
+            "Treat supportability as a design constraint",
+            "Quotas, capacity, licensing, support and cost",
+            "Choose the target and migration pattern"
+          ]
+        },
+        {
+          "objective_group": "Design and implement an Azure environment to support SAP workloads",
+          "guide_sections": [
+            "Design the management hierarchy and controls",
+            "Worked control — enforce a boundary without an estate-wide surprise",
+            "Build a migration factory"
+          ]
+        },
+        {
+          "objective_group": "Design and implement integration with SAP RISE",
+          "guide_sections": [
+            "Integrate RISE with SAP",
+            "Worked handoff — customer service to a RISE interface"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a compute solution for SAP workloads",
+          "guide_sections": [
+            "Choose certified compute",
+            "Worked deployment record — the same SID through three approaches"
+          ]
+        },
+        {
+          "objective_group": "Design and implement networking for SAP on Azure virtual machines",
+          "guide_sections": [
+            "Design networking from flows",
+            "Worked network changes — placement and private storage resolution"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a storage solution for SAP on Azure virtual machines",
+          "guide_sections": [
+            "Choose and lay out storage",
+            "Encrypt and protect data",
+            "Worked storage assembly — preserve volume role and access"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a high availability solution for SAP on Azure virtual machines",
+          "guide_sections": [
+            "Keep HA, DR and backup distinct",
+            "Design in-region high availability",
+            "Worked HA change plan — listener, replicas and storage ownership",
+            "Understand fencing and split brain",
+            "Design regional disaster recovery"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a disaster recovery solution for SAP on Azure virtual machines",
+          "guide_sections": [
+            "Design regional disaster recovery",
+            "Backup and restore",
+            "HSR backup: identify the protection model first",
+            "Worked restore plan — recover a copy before overwriting anything",
+            "Recovery test scorecard"
+          ]
+        },
+        {
+          "objective_group": "Optimize performance and costs",
+          "guide_sections": [
+            "Optimize performance and cost",
+            "Observe by layer and business service"
+          ]
+        },
+        {
+          "objective_group": "Monitor and maintain SAP on Azure",
+          "guide_sections": [
+            "Observe by layer and business service",
+            "Operate with Azure Center for SAP solutions",
+            "Backup and restore",
+            "Worked connector setup — scoped discovery before lifecycle action"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 54,
+        "reachable": 52,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
+    },
+    {
+      "id": "splk-5001-2026-12-20-scoped-check",
+      "exam_code": "SPLK-5001",
+      "guide_path": "guides/SPLK-5001-splunk-certified-cybersecurity-defense-analyst.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/splk-5001-official-objectives.txt",
+      "blueprint_snapshot_sha256": "a2bd1aa1350f373525e5d2f66cfc38f7023f6b84cf9275f594421412fbd704f5",
+      "objective_coverage": [
+        {
+          "objective_group": "The Cyber Landscape, Frameworks, and Standards (10%)",
+          "guide_sections": [
+            "1. The cyber landscape, frameworks, and standards (10%)",
+            "Worked results for the three scenarios",
+            "Hands-on labs",
+            "Executed offline workbook",
+            "Answer notes"
+          ]
+        },
+        {
+          "objective_group": "Threat and Attack Types, Motivations, and Tactics (20%)",
+          "guide_sections": [
+            "2. Threat and attack types, motivations, and tactics (20%)",
+            "Worked results for the three scenarios",
+            "Hands-on labs",
+            "Executed offline workbook",
+            "Answer notes"
+          ]
+        },
+        {
+          "objective_group": "Defenses, Data Sources, and SIEM Best Practices (20%)",
+          "guide_sections": [
+            "3. Defenses, data sources, and SIEM best practices (20%)",
+            "Worked results for the three scenarios",
+            "Hands-on labs",
+            "Executed offline workbook",
+            "Answer notes"
+          ]
+        },
+        {
+          "objective_group": "Investigation, Event Handling, Correlation, and Risk (20%)",
+          "guide_sections": [
+            "4. Investigation, event handling, correlation, and risk (20%)",
+            "Worked results for the three scenarios",
+            "Hands-on labs",
+            "Executed offline workbook",
+            "Answer notes"
+          ]
+        },
+        {
+          "objective_group": "SPL and Efficient Searching (20%)",
+          "guide_sections": [
+            "5. SPL and efficient searching (20%)",
+            "Worked results for the three scenarios",
+            "Hands-on labs",
+            "Executed offline workbook",
+            "Answer notes"
+          ]
+        },
+        {
+          "objective_group": "Threat Hunting and Remediation (10%)",
+          "guide_sections": [
+            "6. Threat hunting and remediation (10%)",
+            "Worked results for the three scenarios",
+            "Hands-on labs",
+            "Executed offline workbook",
+            "Answer notes"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 30,
+        "reachable": 14,
+        "access_blocked": 15,
+        "missing_or_error": 1
+      },
+      "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
+    },
+    {
+      "id": "mla-c01-2026-12-20-scoped-check",
+      "exam_code": "MLA-C01",
+      "guide_path": "guides/MLA-C01-aws-certified-machine-learning-engineer-associate.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/mla-c01-official-objectives.txt",
+      "blueprint_snapshot_sha256": "91c5a0ed3fae7d2606bfed410b968599e65b38d058eb0047ef72d7b03e0ab4b7",
+      "objective_coverage": [
+        {
+          "objective_group": "Data Preparation for Machine Learning",
+          "guide_sections": [
+            "Section 1",
+            "All integrated scenarios",
+            "Labs 1–3 and 8"
+          ]
+        },
+        {
+          "objective_group": "ML Model Development",
+          "guide_sections": [
+            "Section 2",
+            "All integrated scenarios",
+            "Labs 4 and 6–7"
+          ]
+        },
+        {
+          "objective_group": "Deployment and Orchestration of ML Workflows",
+          "guide_sections": [
+            "Section 3",
+            "All integrated scenarios",
+            "Labs 5–7"
+          ]
+        },
+        {
+          "objective_group": "ML Solution Monitoring, Maintenance, and Security",
+          "guide_sections": [
+            "Section 4",
+            "All integrated scenarios",
+            "Labs 7–8"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 20,
+        "reachable": 17,
+        "access_blocked": 3,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
+    },
+    {
+      "id": "ges-c02-2026-12-20-scoped-check",
+      "exam_code": "GES-C02",
+      "guide_path": "guides/GES-C02-snowpro-specialty-gen-ai.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/GES-C02-official-objectives.txt",
+      "blueprint_snapshot_sha256": "bbd7f2bfe3728c18acdb71df6136aec088577f9e4af2ea4505d043cbfe734357",
+      "objective_coverage": [
+        {
+          "objective_group": "Define and implement Snowflake Gen AI principles, capabilities, and best practices",
+          "guide_sections": [
+            "Section 1",
+            "All scenarios",
+            "Labs 1 and 8"
+          ]
+        },
+        {
+          "objective_group": "Use Snowflake Cortex AI features and functions, including LLMs, to meet customer use cases",
+          "guide_sections": [
+            "Section 2",
+            "Scenarios 1–2",
+            "Labs 2–4 and 8"
+          ]
+        },
+        {
+          "objective_group": "Build and fine-tune open-source models with Snowpark Container Services and Snowflake Model Registry",
+          "guide_sections": [
+            "Section 3",
+            "Scenario 3",
+            "Labs 6–8"
+          ]
+        },
+        {
+          "objective_group": "Use Snowflake document processing functions to build, manage, and optimize document parsing pipelines",
+          "guide_sections": [
+            "Section 4",
+            "Scenarios 1–2",
+            "Labs 3, 5 and 8"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 33,
+        "reachable": 31,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
+    },
+    {
+      "id": "dop-c02-2026-12-20-scoped-check",
+      "exam_code": "DOP-C02",
+      "guide_path": "guides/DOP-C02-aws-certified-devops-engineer-professional.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/dop-c02-official-objectives.txt",
+      "blueprint_snapshot_sha256": "b9484c48770968d736ef141383ef32e85b8f372496e29adeedb9d2d7b4a9f1d9",
+      "objective_coverage": [
+        {
+          "objective_group": "SDLC Automation",
+          "guide_sections": [
+            "Section 1",
+            "Integrated scenarios 1 and 3",
+            "Labs 1–2"
+          ]
+        },
+        {
+          "objective_group": "Configuration Management and IaC",
+          "guide_sections": [
+            "Section 2",
+            "Integrated scenarios 1–2",
+            "Labs 3–4"
+          ]
+        },
+        {
+          "objective_group": "Resilient Cloud Solutions",
+          "guide_sections": [
+            "Section 3",
+            "All integrated scenarios",
+            "Labs 2, 6–7"
+          ]
+        },
+        {
+          "objective_group": "Monitoring and Logging",
+          "guide_sections": [
+            "Section 4",
+            "All integrated scenarios",
+            "Labs 2 and 5–7"
+          ]
+        },
+        {
+          "objective_group": "Incident and Event Response",
+          "guide_sections": [
+            "Section 5",
+            "Integrated scenarios 2–3",
+            "Labs 5–7"
+          ]
+        },
+        {
+          "objective_group": "Security and Compliance",
+          "guide_sections": [
+            "Section 6",
+            "Integrated scenarios 1–2",
+            "Labs 1, 4, and 8"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 34,
+        "reachable": 33,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
     }
 ]
 }

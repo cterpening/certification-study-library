@@ -1,0 +1,2725 @@
+{
+  "checked_on": "2026-12-20",
+  "base_commit": "245d8f8",
+  "issues": {
+    "100-150": {
+      "issues": {
+        "39": "objectives"
+      },
+      "outcome": "monitor",
+      "decision": "Excluded the seasonal promotion. For 200-901, removed the title, global navigation and chat UI before the unchanged body.",
+      "source": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-networking.html",
+      "guide": "guides/100-150-cisco-certified-support-technician-networking.md",
+      "guide_sha256": "a3d40ea43ad81b737ed37829f874e5b1644321c5a9ad4d782a3b8dfb557ec924",
+      "snapshot_path": {
+        "observed_sha256": "06e3901b4e9a03657e2111d7a02b484c1a8629ab595f54b32e03f1197680d194",
+        "accepted_sha256": "06e3901b4e9a03657e2111d7a02b484c1a8629ab595f54b32e03f1197680d194"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "7b90c38a218b48eba04d66ee9615fcc090901198a891a8dfb48aba4375713a5f",
+        "accepted_sha256": "7b90c38a218b48eba04d66ee9615fcc090901198a891a8dfb48aba4375713a5f"
+      }
+    },
+    "100-160": {
+      "issues": {
+        "39": "objectives"
+      },
+      "outcome": "monitor",
+      "decision": "Excluded the seasonal promotion. For 200-901, removed the title, global navigation and chat UI before the unchanged body.",
+      "source": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-cybersecurity.html",
+      "guide": "guides/100-160-cisco-certified-support-technician-cybersecurity.md",
+      "guide_sha256": "5f0867f4dfcc6c9cd00c3a69f551e7cdf0712e78e306164b7b32935bc4081611",
+      "snapshot_path": {
+        "observed_sha256": "8c759c20e7564e89bf453d83dd80b60b78716c3c06790073e531065e5d891418",
+        "accepted_sha256": "8c759c20e7564e89bf453d83dd80b60b78716c3c06790073e531065e5d891418"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "7b90c38a218b48eba04d66ee9615fcc090901198a891a8dfb48aba4375713a5f",
+        "accepted_sha256": "7b90c38a218b48eba04d66ee9615fcc090901198a891a8dfb48aba4375713a5f"
+      }
+    },
+    "1Z0-1067-26": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Oracle removed the year from the learning path title. Exam code and outcomes retained. Introductory prose changed on 1072 and 1124.",
+      "source": "https://mylearn.oracle.com/ou/learning-path/become-an-oci-cloud-operations-professional-2026/163390",
+      "guide": "guides/1Z0-1067-26-oracle-cloud-infrastructure-cloud-operations-professional.md",
+      "guide_sha256": "35b56c08734df09b9ad471511ba9db01de6587cf2bab1892d7060eb7b9c48f8d",
+      "snapshot_path": {
+        "observed_sha256": "9983ac2111374132eff279dc6bea15259f1343383137743d58a0a593ee00a4c3",
+        "accepted_sha256": "9983ac2111374132eff279dc6bea15259f1343383137743d58a0a593ee00a4c3"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "6837a74f77792ada1eedd9f02bf8d0f34e76d5953c4f8861f9c6544e1ebf4d9e",
+        "accepted_sha256": "6837a74f77792ada1eedd9f02bf8d0f34e76d5953c4f8861f9c6544e1ebf4d9e"
+      }
+    },
+    "1Z0-1072-26": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Oracle removed the year from the learning path title. Exam code and outcomes retained. Introductory prose changed on 1072 and 1124.",
+      "source": "https://mylearn.oracle.com/ou/learning-path/become-an-oci-architect-associate-2026/162234",
+      "guide": "guides/1Z0-1072-26-oracle-cloud-infrastructure-architect-associate.md",
+      "guide_sha256": "d8ffa266a25431765e0fbfb3d53200f43418fc7e46239a47e6266988c68fdf0a",
+      "snapshot_path": {
+        "observed_sha256": "433bbb152df60677ad20a5d641d711d8e193cef3622d04fe30251cb6817b0569",
+        "accepted_sha256": "433bbb152df60677ad20a5d641d711d8e193cef3622d04fe30251cb6817b0569"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "b8cf21949e77c5b3b834f5d11bbcb238c6cc1e868cf1901fcfd6313a10ca14ce",
+        "accepted_sha256": "b8cf21949e77c5b3b834f5d11bbcb238c6cc1e868cf1901fcfd6313a10ca14ce"
+      }
+    },
+    "1Z0-1084-26": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Oracle removed the year from the learning path title. Exam code and outcomes retained. Introductory prose changed on 1072 and 1124.",
+      "source": "https://mylearn.oracle.com/ou/learning-path/become-an-oci-developer-professional-2026/162926",
+      "guide": "guides/1Z0-1084-26-oracle-cloud-infrastructure-developer-professional.md",
+      "guide_sha256": "98d5dbbb06ce136ba28981a214e42050239a07045ea5295bc0b97b8bc97b9bb9",
+      "snapshot_path": {
+        "observed_sha256": "cc4a9b1eccc9d3d84ef44ce27640ec900a13da806831ee1b00c93b4e41b553ed",
+        "accepted_sha256": "cc4a9b1eccc9d3d84ef44ce27640ec900a13da806831ee1b00c93b4e41b553ed"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "78c75543f3d5bfaecf00e8feb85feba97ccc00aaed2f34dcd0c380f23315bf1d",
+        "accepted_sha256": "78c75543f3d5bfaecf00e8feb85feba97ccc00aaed2f34dcd0c380f23315bf1d"
+      }
+    },
+    "1Z0-1109-26": {
+      "issues": {
+        "20": "objectives, exam status",
+        "28": "objectives, exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Oracle removed the year from the learning path title. Exam code and outcomes retained. Introductory prose changed on 1072 and 1124.",
+      "source": "https://mylearn.oracle.com/ou/learning-path/become-an-oci-devops-professional-2026/162852",
+      "guide": "guides/1Z0-1109-26-oracle-cloud-infrastructure-devops-professional.md",
+      "guide_sha256": "6c347d3cdcbc54149bbf3428aba56c80e6ff495498ef6e941ae99501fc2aadc1",
+      "snapshot_path": {
+        "observed_sha256": "612091fa8f4d1b3e4ae3308cebefc426376bca96ab30c1904f089fa003ec7334",
+        "accepted_sha256": "612091fa8f4d1b3e4ae3308cebefc426376bca96ab30c1904f089fa003ec7334"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "df1e1c99b0878b21f48b2a710035a83070093b06bbce86a71847ef7eb195f8c3",
+        "accepted_sha256": "df1e1c99b0878b21f48b2a710035a83070093b06bbce86a71847ef7eb195f8c3"
+      }
+    },
+    "1Z0-1124-26": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Oracle removed the year from the learning path title. Exam code and outcomes retained. Introductory prose changed on 1072 and 1124.",
+      "source": "https://mylearn.oracle.com/ou/learning-path/become-an-oracle-cloud-infrastructure-networking-professional-2026/163340",
+      "guide": "guides/1Z0-1124-26-oracle-cloud-infrastructure-networking-professional.md",
+      "guide_sha256": "266fa82147ffdc4acc9e4abd34ac9be4f267832455316f79d40eb377376da82c",
+      "snapshot_path": {
+        "observed_sha256": "eadc92b5507d0cdf761761716bb0a0a7f2da5ed8e01586a4f66b9f9d8277b324",
+        "accepted_sha256": "eadc92b5507d0cdf761761716bb0a0a7f2da5ed8e01586a4f66b9f9d8277b324"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "c7e33d48cf09781a6083a07580b00dd30410d3be173cd35ce6b6b2379a682e8e",
+        "accepted_sha256": "c7e33d48cf09781a6083a07580b00dd30410d3be173cd35ce6b6b2379a682e8e"
+      }
+    },
+    "1Z0-830": {
+      "issues": {
+        "20": "objectives",
+        "28": "objectives"
+      },
+      "outcome": "monitor",
+      "decision": "Use the direct Oracle MyLearn path. Six outcomes unchanged after removing introductory and audience text.",
+      "source": "https://mylearn.oracle.com/ou/learning-path/become-a-java-se-21-developer/138845",
+      "guide": "guides/1Z0-830-oracle-java-se-21-developer-professional.md",
+      "guide_sha256": "9ed3372d646235ca88d689f64f985c1d2797ae6466860cec86332e3e0f33c56d",
+      "snapshot_path": {
+        "observed_sha256": "190f4aa00369d04df712b1479897dc73a90a502008296ba623329e3ff4646f9b",
+        "accepted_sha256": "190f4aa00369d04df712b1479897dc73a90a502008296ba623329e3ff4646f9b"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "959137c4857f683223e0eeb93aa2d7d195e7d11cb150b07db3b786309d0d8aba",
+        "accepted_sha256": "959137c4857f683223e0eeb93aa2d7d195e7d11cb150b07db3b786309d0d8aba"
+      }
+    },
+    "1Z0-997-26": {
+      "issues": {
+        "20": "objectives, exam status",
+        "28": "objectives, exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Oracle removed the year from the learning path title. Exam code and outcomes retained. Introductory prose changed on 1072 and 1124.",
+      "source": "https://mylearn.oracle.com/ou/learning-path/become-an-oci-architect-professional-2026/163270",
+      "guide": "guides/1Z0-997-26-oracle-cloud-infrastructure-architect-professional.md",
+      "guide_sha256": "afcdc18f2356a00e768086f6756d1508bfe4d597018436f06dad1bc1430e6a3b",
+      "snapshot_path": {
+        "observed_sha256": "b4c394dda5d89f27be21c751719fec56f4dfea024de4c8484f57f7f8f016713b",
+        "accepted_sha256": "b4c394dda5d89f27be21c751719fec56f4dfea024de4c8484f57f7f8f016713b"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "27e58fad5eb8ee98ceac7ea69493e69e1634254b61c7df1a5ca709a616da6fd0",
+        "accepted_sha256": "27e58fad5eb8ee98ceac7ea69493e69e1634254b61c7df1a5ca709a616da6fd0"
+      }
+    },
+    "200-901": {
+      "issues": {
+        "23": "objectives"
+      },
+      "outcome": "monitor",
+      "decision": "Excluded the seasonal promotion. For 200-901, removed the title, global navigation and chat UI before the unchanged body.",
+      "source": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccnaauto.html",
+      "guide": "guides/200-901-cisco-certified-network-associate-automation.md",
+      "guide_sha256": "c462ec10da814d5be7cda29536f77545daf6970ee822830545b44d7775a8812d",
+      "snapshot_path": {
+        "observed_sha256": "e57d483721ac6ee6e1c3d302988ab89e88812e5ed95dd034e63276dbb67b4bc3",
+        "accepted_sha256": "e57d483721ac6ee6e1c3d302988ab89e88812e5ed95dd034e63276dbb67b4bc3"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "23b38590ad631f54fd98a5856d5564832e411802ba5448cab284105a8029df75",
+        "accepted_sha256": "23b38590ad631f54fd98a5856d5564832e411802ba5448cab284105a8029df75"
+      }
+    },
+    "220-1202": {
+      "issues": {
+        "39": "objectives"
+      },
+      "outcome": "monitor",
+      "decision": "Only a footer discount link changed. Excluded that exact navigation label.",
+      "source": "https://www.comptia.org/en-us/certifications/a/core-2-v15/",
+      "guide": "guides/220-1202-comptia-a-plus-core-2.md",
+      "guide_sha256": "a58a11520fc2d28ccdf650711b68d3204e5851877ae4fbf8749b54a58888ee4c",
+      "snapshot_path": {
+        "observed_sha256": "802af49e1791f2aca4dd6fa98b272100badecd2be659ab001325bfb8cb5503c9",
+        "accepted_sha256": "802af49e1791f2aca4dd6fa98b272100badecd2be659ab001325bfb8cb5503c9"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "e5eb6bbea5a8e66c42e1f2cddf6db2a8e77a48c06e029467e4c1f459e868e745",
+        "accepted_sha256": "e5eb6bbea5a8e66c42e1f2cddf6db2a8e77a48c06e029467e4c1f459e868e745"
+      }
+    },
+    "AB-100": {
+      "issues": {
+        "20": "objectives, exam status",
+        "28": "objectives, exam status"
+      },
+      "outcome": "future",
+      "decision": "Staged January 11 English edition. Compare on the effective date.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100",
+      "guide": "guides/AB-100-agentic-ai-business-solutions-architect.md",
+      "guide_sha256": "4e823faedd9992fabe8a577d2265f96948d977054a533ef6dbeaaa8537da2c3c",
+      "snapshot_path": {
+        "observed_sha256": "5ed08a56d7652b14b458ee57716c424aeed2b6e5bdb3861be1ec9b23e844288c",
+        "accepted_sha256": "cbe7ecb510ab59d0da6f89dbc8f22e7ded45b008d0750c13ee07388ca3717526"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "4afd283a7d06968b096ab6ab2a444180e32a4f55adb0d7d3a5890c9f33e7cea4",
+        "accepted_sha256": "ace8989e8cfe1ce0db6abc09f2cb16884937b1f4fa90f67d71081ccebdab7f49"
+      }
+    },
+    "AB-250": {
+      "issues": {
+        "36": "objectives, exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "December 18 English edition matched staged text. Updated the scope and archived the prior edition.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250",
+      "guide": "guides/AB-250-transforming-contact-center-experiences-ai-dynamics-365.md",
+      "guide_sha256": "a394e43cdeb50f58a8d675be9a7df4f743e7d069a819f509e4914b7355820db8",
+      "snapshot_path": {
+        "observed_sha256": "4f802babc85e04688c86e8d5c8b610a3a54283033943c80621f68a38e80df14a",
+        "accepted_sha256": "4f802babc85e04688c86e8d5c8b610a3a54283033943c80621f68a38e80df14a"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "cff698d3779dd8d47c8c4e0b9d1175a4c00097a0cde2ab6ffb1fb6a519ce5144",
+        "accepted_sha256": "cff698d3779dd8d47c8c4e0b9d1175a4c00097a0cde2ab6ffb1fb6a519ce5144"
+      }
+    },
+    "AB-620": {
+      "issues": {
+        "36": "objectives, exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "December 18 English edition matched staged text. Updated the scope and archived the prior edition.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620",
+      "guide": "guides/AB-620-designing-building-integrated-ai-agent-solutions.md",
+      "guide_sha256": "e2747d324be5e722f08006394b08859b7167f43fcc7bb16bbb84fa32aca9a7f0",
+      "snapshot_path": {
+        "observed_sha256": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80",
+        "accepted_sha256": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "cff698d3779dd8d47c8c4e0b9d1175a4c00097a0cde2ab6ffb1fb6a519ce5144",
+        "accepted_sha256": "cff698d3779dd8d47c8c4e0b9d1175a4c00097a0cde2ab6ffb1fb6a519ce5144"
+      }
+    },
+    "AB-730": {
+      "issues": {
+        "23": "objectives, exam status"
+      },
+      "outcome": "future",
+      "decision": "Staged January 11 English edition. Compare on the effective date.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730",
+      "guide": "guides/AB-730-ai-business-professional.md",
+      "guide_sha256": "e00a2cfc5b909c27942749a8846a772b565392f1a804bed24f92c558ee8d2875",
+      "snapshot_path": {
+        "observed_sha256": "ec543512befb383bec88bed091228ca067c9ce897c8594bf36714c271573fab1",
+        "accepted_sha256": "2511f7222a02bef9fe9fd9ca6014393ce425720ecdc1a717cd7d27c907f13db4"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "4afd283a7d06968b096ab6ab2a444180e32a4f55adb0d7d3a5890c9f33e7cea4",
+        "accepted_sha256": "19ffe111ab1f436dd2d066908d0c2411ddac1ff6d306ed6a3d0f40456a7ef452"
+      }
+    },
+    "AB-731": {
+      "issues": {
+        "36": "objectives, exam status"
+      },
+      "outcome": "future",
+      "decision": "Staged January 11 English edition. Compare on the effective date.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-731",
+      "guide": "guides/AB-731-ai-transformation-leader.md",
+      "guide_sha256": "9861c8125f618137efafa6647772bb569a886c599bad004c958f9f7b8970a488",
+      "snapshot_path": {
+        "observed_sha256": "68e059230e8aa4603ccfc7fb04fca1648b16f131bd31892f6c1b486c8e86bf1d",
+        "accepted_sha256": "dbb6d89a150d8e1ca630380839f190f05e89b2688a862c3987f14a1df48ea7e7"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "4afd283a7d06968b096ab6ab2a444180e32a4f55adb0d7d3a5890c9f33e7cea4",
+        "accepted_sha256": "cb26ed08ce57563896583d9684d5c6b64b7a6d2128801970026ee1c21a9486c5"
+      }
+    },
+    "AZ-401": {
+      "issues": {
+        "28": "objectives, exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Identical skills after whitespace normalization and removal of locally authored provenance and end notes. Kept prior bytes.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401",
+      "guide": "guides/AZ-401-designing-implementing-microsoft-agentic-devops-solutions.md",
+      "guide_sha256": "81db09b4943a6377cc69025402d5499a3ff1072e7da374ca20785c35b6eea8bd",
+      "snapshot_path": {
+        "observed_sha256": "3f481a86887c964f093eda2ad530570309ddf3f501e5018c2ad8a4aa195e42dd",
+        "accepted_sha256": "3f481a86887c964f093eda2ad530570309ddf3f501e5018c2ad8a4aa195e42dd"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "9bd3506aa2342799c5c55a361d2006f66977cfb7cba7db2bfcce12997b14fab8",
+        "accepted_sha256": "9bd3506aa2342799c5c55a361d2006f66977cfb7cba7db2bfcce12997b14fab8"
+      }
+    },
+    "AZ-800": {
+      "issues": {
+        "20": "exam status"
+      },
+      "outcome": "archived",
+      "decision": "Retired September 30. Keep the archived Windows Server baseline and direct new study to AZ-802.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-800",
+      "guide": "guides/AZ-800-administering-windows-server-hybrid-core-infrastructure.md",
+      "guide_sha256": "6dace5abc2801dfee2782c6725ec9cc9d73fb3060f197fa3ec908913ddf1b56f"
+    },
+    "AZ-801": {
+      "issues": {
+        "20": "exam status"
+      },
+      "outcome": "archived",
+      "decision": "Retired September 30. Keep the archived Windows Server baseline and direct new study to AZ-802.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-801",
+      "guide": "guides/AZ-801-configuring-windows-server-hybrid-advanced-services.md",
+      "guide_sha256": "a8c0f20eca1a7848c39866e83f5a9cd6ceee7ab4ef316b684620f57fcb254fbf"
+    },
+    "CKAD": {
+      "issues": {
+        "20": "exam status"
+      },
+      "outcome": "match",
+      "decision": "Current objective and status extraction matches the stored baseline. No full review inferred.",
+      "source": "https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/",
+      "guide": "guides/CKAD-certified-kubernetes-application-developer.md",
+      "guide_sha256": "de544a250451bbdceb4910d9f468803a32ac13b32e866e63226cc3ddeeb254a5",
+      "snapshot_path": {
+        "observed_sha256": "58b0290b61ba14ad68c02e06bcd2fbec14d23c4e555e69eb67a5615047e02ca1",
+        "accepted_sha256": "58b0290b61ba14ad68c02e06bcd2fbec14d23c4e555e69eb67a5615047e02ca1"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "140f632aa40c8b0691e4ef48937a204c0dd0ad8e0f49633b8265f36c462b2ca6",
+        "accepted_sha256": "140f632aa40c8b0691e4ef48937a204c0dd0ad8e0f49633b8265f36c462b2ca6"
+      }
+    },
+    "CKS": {
+      "issues": {
+        "39": "exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Runtime moved from 1.35 to 1.37 in the status snapshot. Guide already taught 1.37. Updated the curriculum link.",
+      "source": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
+      "guide": "guides/CKS-certified-kubernetes-security-specialist.md",
+      "guide_sha256": "a45392c92bfbd88174b886c5c787303702d05fd79ad2d0b01e48641049fc8708",
+      "snapshot_path": {
+        "observed_sha256": "26ca4b0afc590f0df1dbf0ed60a435ce420efc6ac6d4ae95ec41dac302925c98",
+        "accepted_sha256": "26ca4b0afc590f0df1dbf0ed60a435ce420efc6ac6d4ae95ec41dac302925c98"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "fdaca7657180efbddcd393c830adc0988a314f394e5ad68c7c0dbd3a93a1b09f",
+        "accepted_sha256": "fdaca7657180efbddcd393c830adc0988a314f394e5ad68c7c0dbd3a93a1b09f"
+      }
+    },
+    "CLE-10-01": {
+      "issues": {
+        "23": "objectives, exam status",
+        "36": "objectives"
+      },
+      "outcome": "reviewed",
+      "decision": "Only the local four-line provenance header was absent from the extracted content. Preserved the earlier file.",
+      "source": "https://cppinstitute.org/cle",
+      "guide": "guides/CLE-10-01-c-certified-entry-level-programmer.md",
+      "guide_sha256": "3e5d67b63fd9b3a458f125274db980dac8f12d3fb52b673b54f9597af83a3689",
+      "snapshot_path": {
+        "observed_sha256": "6021bd3dcb56d733e9b261169089fe1d484455ada25b39371fc8a13f1d838e31",
+        "accepted_sha256": "6021bd3dcb56d733e9b261169089fe1d484455ada25b39371fc8a13f1d838e31"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "dd0f847b0e0aeb50bce2c6941420911dd8cce8623b7b1ef3810e9e5733d53389",
+        "accepted_sha256": "dd0f847b0e0aeb50bce2c6941420911dd8cce8623b7b1ef3810e9e5733d53389"
+      }
+    },
+    "COF-C03": {
+      "issues": {
+        "39": "objectives"
+      },
+      "outcome": "monitor",
+      "decision": "CI looked for a lowercase file. Existing uppercase objective file matches the candidate.",
+      "source": "https://learn.snowflake.com/en/certifications/snowpro-core-c03/",
+      "guide": "guides/COF-C03-snowpro-core.md",
+      "guide_sha256": "d77de8364889b8e1aff27bb9f1e5750fd6f1db8ded8ce39fbbf730b47e4a429d",
+      "snapshot_path": {
+        "observed_sha256": "fc6ba90a44c29eb3380a41bd9609357c29247bbe81be8003dcbe89ad71a8063c",
+        "accepted_sha256": "fc6ba90a44c29eb3380a41bd9609357c29247bbe81be8003dcbe89ad71a8063c"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "16d91c9899599c9a9238fac4055f8fcf2edfda6cb9f9d4b637494f05549f976d",
+        "accepted_sha256": "16d91c9899599c9a9238fac4055f8fcf2edfda6cb9f9d4b637494f05549f976d"
+      }
+    },
+    "CPA-21-02": {
+      "issues": {
+        "39": "objectives"
+      },
+      "outcome": "reviewed",
+      "decision": "Only the local four-line provenance header was absent from the extracted content. Preserved the earlier file.",
+      "source": "https://cppinstitute.org/cpa",
+      "guide": "guides/CPA-21-02-cpp-certified-associate-programmer.md",
+      "guide_sha256": "6acafa5f00f55ad279291521b0f84d72a7dee742278c7c70c16e2e533f555432",
+      "snapshot_path": {
+        "observed_sha256": "17550f46f29f74479a1dfb3b01cda915137463347d1c86c2a5a4e981223fa13e",
+        "accepted_sha256": "17550f46f29f74479a1dfb3b01cda915137463347d1c86c2a5a4e981223fa13e"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "d0ec8d16198708cbc01521018c171abe6fe5cb589daad3b97a275d4c0a6af576",
+        "accepted_sha256": "d0ec8d16198708cbc01521018c171abe6fe5cb589daad3b97a275d4c0a6af576"
+      }
+    },
+    "CPP-22-02": {
+      "issues": {
+        "20": "objectives, exam status",
+        "28": "objectives"
+      },
+      "outcome": "reviewed",
+      "decision": "Only the local four-line provenance header was absent from the extracted content. Preserved the earlier file.",
+      "source": "https://cppinstitute.org/cpp",
+      "guide": "guides/CPP-22-02-cpp-certified-professional-programmer.md",
+      "guide_sha256": "75131515dfed7e150516d207c6c2c409d19853ad4b6d2de18022edd64f18ea57",
+      "snapshot_path": {
+        "observed_sha256": "a1a1e663aaace30a2aebb9a5ae31f3c4458381db1348f70f6c87aba352991c6b",
+        "accepted_sha256": "a1a1e663aaace30a2aebb9a5ae31f3c4458381db1348f70f6c87aba352991c6b"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "c55cb44bc03db392e7551486f595d029789c2ce403a4461f318cfbb205b75d3f",
+        "accepted_sha256": "c55cb44bc03db392e7551486f595d029789c2ce403a4461f318cfbb205b75d3f"
+      }
+    },
+    "DATABRICKS-GENERATIVE-AI-ENGINEER-ASSOCIATE": {
+      "issues": {
+        "20": "objectives, exam status",
+        "28": "objectives, exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Dash typography changed. All six domain names and percentages agree. Added missing delivery status.",
+      "source": "https://www.databricks.com/learn/certification/genai-engineer-associate",
+      "guide": "guides/DATABRICKS-GENERATIVE-AI-ENGINEER-ASSOCIATE-databricks-generative-ai-engineer-associate.md",
+      "guide_sha256": "401a2bf605222c9f76e29334a75e60c3dbe3f007bb68280bb9d73495d90cd346",
+      "snapshot_path": {
+        "observed_sha256": "a47e863fa23c1ae501d227ee36016714d90205d29a737e257cc8b63ca7d893dc",
+        "accepted_sha256": "a47e863fa23c1ae501d227ee36016714d90205d29a737e257cc8b63ca7d893dc"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "0ea5db55cd1c7463d6c1b1c273f66474f8bcaa0d1c1c72072050f833460ed748",
+        "accepted_sha256": "0ea5db55cd1c7463d6c1b1c273f66474f8bcaa0d1c1c72072050f833460ed748"
+      }
+    },
+    "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL": {
+      "issues": {
+        "39": "exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Delivery adds Japanese and Korean. Updated the assessment note.",
+      "source": "https://www.databricks.com/learn/certification/machine-learning-professional",
+      "guide": "guides/DATABRICKS-MACHINE-LEARNING-PROFESSIONAL-databricks-machine-learning-professional.md",
+      "guide_sha256": "63d36ff58504ca6ecbf248def69f841ce8a1f271ee454a748a59857a3743ef8c",
+      "snapshot_path": {
+        "observed_sha256": "90c1a98f80cb5fb4bf172563055256b49ba45f967caa4bbe4a0d5a9b88d124f7",
+        "accepted_sha256": "90c1a98f80cb5fb4bf172563055256b49ba45f967caa4bbe4a0d5a9b88d124f7"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "ef89690a16bdaa26cda4e23233e360f2a2f6e1f6e518e414f698c8896987931f",
+        "accepted_sha256": "ef89690a16bdaa26cda4e23233e360f2a2f6e1f6e518e414f698c8896987931f"
+      }
+    },
+    "DEA-C02": {
+      "issues": {
+        "23": "objectives",
+        "36": "objectives"
+      },
+      "outcome": "monitor",
+      "decision": "CI looked for a lowercase file. Existing uppercase objective file matches the candidate.",
+      "source": "https://learn.snowflake.com/en/certifications/snowpro-advanced-dataengineer-C02/",
+      "guide": "guides/DEA-C02-snowpro-advanced-data-engineer.md",
+      "guide_sha256": "4d0b8da4c10cf0a62674f04925c28f62076938cb0f003c88824937560b217861",
+      "snapshot_path": {
+        "observed_sha256": "5d27aac73433eb775a5d5b4ff7af013755ab26751154413fa84c363d200909c0",
+        "accepted_sha256": "5d27aac73433eb775a5d5b4ff7af013755ab26751154413fa84c363d200909c0"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "d5992dba80a0a629b8d6fb6cda2973a819ad6a951760ade9feeb841d392e1ac0",
+        "accepted_sha256": "d5992dba80a0a629b8d6fb6cda2973a819ad6a951760ade9feeb841d392e1ac0"
+      }
+    },
+    "DP-420": {
+      "issues": {
+        "20": "objectives, exam status"
+      },
+      "outcome": "match",
+      "decision": "Current objective and status extraction matches the stored baseline. No full review inferred.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-420",
+      "guide": "guides/DP-420-designing-and-implementing-cloud-native-applications-using-microsoft-azure-cosmos-db.md",
+      "guide_sha256": "90dcd2bcce9f0c5eefb5a51a78ab26e8958cfd982a51ad3df8ab4789e6434f3a",
+      "snapshot_path": {
+        "observed_sha256": "f796c1974699f0196b5e60e449409ceb3ccf9cf17b99e92206a1913d220ae351",
+        "accepted_sha256": "f796c1974699f0196b5e60e449409ceb3ccf9cf17b99e92206a1913d220ae351"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "e81447ebf9867d9e40c7a25fdb065d8abb0a091ef7a97803b9fe4cd4e83603fe",
+        "accepted_sha256": "e81447ebf9867d9e40c7a25fdb065d8abb0a091ef7a97803b9fe4cd4e83603fe"
+      }
+    },
+    "DP-600": {
+      "issues": {
+        "20": "objectives, exam status",
+        "28": "objectives, exam status"
+      },
+      "outcome": "match",
+      "decision": "Current objective and status extraction matches the stored baseline. No full review inferred.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600",
+      "guide": "guides/DP-600-implementing-analytics-solutions-microsoft-fabric.md",
+      "guide_sha256": "459975c40ac45034b558d14de390b6be4b7738c4f10a38d6a46d3109f1398e22",
+      "snapshot_path": {
+        "observed_sha256": "43cf6ad72e66be7ce72a39c58f1e2fcd40b66f4768ca14a399b2e99846449fff",
+        "accepted_sha256": "43cf6ad72e66be7ce72a39c58f1e2fcd40b66f4768ca14a399b2e99846449fff"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "db06b8d1302a5fffa3ebb2f89eae8ae9b650a60982549da99ddf958c1639bcf5",
+        "accepted_sha256": "db06b8d1302a5fffa3ebb2f89eae8ae9b650a60982549da99ddf958c1639bcf5"
+      }
+    },
+    "DP-700": {
+      "issues": {
+        "20": "objectives, exam status",
+        "28": "objectives, exam status"
+      },
+      "outcome": "match",
+      "decision": "Current objective and status extraction matches the stored baseline. No full review inferred.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700",
+      "guide": "guides/DP-700-implementing-data-engineering-solutions-microsoft-fabric.md",
+      "guide_sha256": "2ee7b3d05ec38b290f0d5079227851c8e6cde3325e6f54543dd2896a0875b243",
+      "snapshot_path": {
+        "observed_sha256": "536a8f75830b0951502232b8b1a811524d000a7edf7a745613f46462f7dd3fc5",
+        "accepted_sha256": "536a8f75830b0951502232b8b1a811524d000a7edf7a745613f46462f7dd3fc5"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "db06b8d1302a5fffa3ebb2f89eae8ae9b650a60982549da99ddf958c1639bcf5",
+        "accepted_sha256": "db06b8d1302a5fffa3ebb2f89eae8ae9b650a60982549da99ddf958c1639bcf5"
+      }
+    },
+    "DP-750": {
+      "issues": {
+        "20": "objectives, exam status",
+        "28": "objectives, exam status"
+      },
+      "outcome": "future",
+      "decision": "Staged January 14 English edition. Compare on the effective date.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750",
+      "guide": "guides/DP-750-implementing-data-engineering-solutions-using-azure-databricks.md",
+      "guide_sha256": "bf57e81b23149e6506dec222fd718f4f6b9092c84801603f045dfc4cdf8f4ed1",
+      "snapshot_path": {
+        "observed_sha256": "f6abd770ae854e0b8b903c0c9bbf7383d149c2ffa5918060d18ce3cef31975d2",
+        "accepted_sha256": "d44f3f814718f33dd69dd72f48381609f4cde30d0b5c9fe1656380223fb2571e"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "0baaacb37d64a20aeb60fff8093ca63a8c03aa40affe24a8137e414cbb743138",
+        "accepted_sha256": "db06b8d1302a5fffa3ebb2f89eae8ae9b650a60982549da99ddf958c1639bcf5"
+      }
+    },
+    "GES-C02": {
+      "issues": {
+        "20": "objectives",
+        "28": "objectives"
+      },
+      "outcome": "reviewed",
+      "decision": "FAQ confirms January 20 launch of C03 and February 28 retirement of C02. Retain the four C02 abilities.",
+      "source": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/",
+      "guide": "guides/GES-C02-snowpro-specialty-gen-ai.md",
+      "guide_sha256": "52ffb6e3153cc7103f1338acd7a23ba1118e1e94a56ac0553f8fc8a2ff65366a",
+      "snapshot_path": {
+        "observed_sha256": "bbd7f2bfe3728c18acdb71df6136aec088577f9e4af2ea4505d043cbfe734357",
+        "accepted_sha256": "bbd7f2bfe3728c18acdb71df6136aec088577f9e4af2ea4505d043cbfe734357"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "2419e383580c415bd0f24ba565d2f06040e7cf0b93d0e8b590fb4dbc60eb61ee",
+        "accepted_sha256": "2419e383580c415bd0f24ba565d2f06040e7cf0b93d0e8b590fb4dbc60eb61ee"
+      }
+    },
+    "GOOGLE-PROFESSIONAL-CLOUD-ARCHITECT": {
+      "issues": {
+        "36": "exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Earlier branding notice disappeared. Objective digest unchanged.",
+      "source": "https://cloud.google.com/learn/certification/cloud-architect",
+      "guide": "guides/GOOGLE-PROFESSIONAL-CLOUD-ARCHITECT-professional-cloud-architect.md",
+      "guide_sha256": "f0dfceb94eb113a22c89a8cc1700ea44296f600fa261df5038df6d09cd7c7897",
+      "snapshot_path": {
+        "observed_sha256": "fceaa0587ed0fa26fcf66a037a2abb7e4103231cccb6ad9052153ca3cb328ec2",
+        "accepted_sha256": "fceaa0587ed0fa26fcf66a037a2abb7e4103231cccb6ad9052153ca3cb328ec2"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "ae260c03f43387f65039a21b1519c9368c5e915aa1950cf754062fbc8868df6f",
+        "accepted_sha256": "ae260c03f43387f65039a21b1519c9368c5e915aa1950cf754062fbc8868df6f"
+      }
+    },
+    "GOOGLE-PROFESSIONAL-MACHINE-LEARNING-ENGINEER": {
+      "issues": {
+        "39": "exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Earlier branding notice disappeared. Objective digest unchanged.",
+      "source": "https://cloud.google.com/learn/certification/machine-learning-engineer",
+      "guide": "guides/GOOGLE-PROFESSIONAL-MACHINE-LEARNING-ENGINEER-professional-machine-learning-engineer.md",
+      "guide_sha256": "bc66e660d5619a7b50e080ca90aad5ddf48e826f2fdf3964d0b61bac0fc6ffea",
+      "snapshot_path": {
+        "observed_sha256": "14f8953554d4c9762d0ac1fc7b0b4449d624895b2e1c3c9d4670009726c5bd5c",
+        "accepted_sha256": "14f8953554d4c9762d0ac1fc7b0b4449d624895b2e1c3c9d4670009726c5bd5c"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "db715540716a0081f9ae66a5703924a69517c7048e214d9039592dd6965037fe",
+        "accepted_sha256": "db715540716a0081f9ae66a5703924a69517c7048e214d9039592dd6965037fe"
+      }
+    },
+    "MB-330": {
+      "issues": {
+        "23": "objectives, exam status",
+        "36": "exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "The study-guide warning disappeared. Credential page still confirms February 1 retirement. Keep the retirement event.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-330",
+      "guide": "guides/MB-330-microsoft-dynamics-365-supply-chain-management-functional-consultant.md",
+      "guide_sha256": "5d2fa5061cfab2b803169f5f1539a71c82efdc246761fe4275f28f061aec74a8",
+      "snapshot_path": {
+        "observed_sha256": "5878ae23ebaad7d65dc7e9d36f2e305fdfee592a5975c15eb9673ad3ae1f9e65",
+        "accepted_sha256": "5878ae23ebaad7d65dc7e9d36f2e305fdfee592a5975c15eb9673ad3ae1f9e65"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "4a10a1213107b8b2d03da3e952b2791d172d9e97c4f56de314a5b16424fc466c",
+        "accepted_sha256": "4a10a1213107b8b2d03da3e952b2791d172d9e97c4f56de314a5b16424fc466c"
+      }
+    },
+    "MB-500": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "December 18 English edition matched staged text. Updated the scope and archived the prior edition.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500",
+      "guide": "guides/MB-500-microsoft-dynamics-365-finance-operations-apps-developer.md",
+      "guide_sha256": "973fa1e5a7dc475ce48ab7c4c648c3b3350a2f3637a963b7cc08bd817bd3a3c2",
+      "snapshot_path": {
+        "observed_sha256": "4b603761b892050487dd924e8b2c716cdc44d93dee4984def2d321ff6e8dcc88",
+        "accepted_sha256": "4b603761b892050487dd924e8b2c716cdc44d93dee4984def2d321ff6e8dcc88"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "cff698d3779dd8d47c8c4e0b9d1175a4c00097a0cde2ab6ffb1fb6a519ce5144",
+        "accepted_sha256": "cff698d3779dd8d47c8c4e0b9d1175a4c00097a0cde2ab6ffb1fb6a519ce5144"
+      }
+    },
+    "MS-700": {
+      "issues": {
+        "23": "objectives, exam status"
+      },
+      "outcome": "match",
+      "decision": "Current objective and status extraction matches the stored baseline. No full review inferred.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-700",
+      "guide": "guides/MS-700-managing-microsoft-teams.md",
+      "guide_sha256": "0dcf9a8f1b5213b84c272bccbecba5728984d2a05e30b2a5dc0ebf4bde53a034",
+      "snapshot_path": {
+        "observed_sha256": "4b6fdf9cefc58cdaa8fda057e3f654711ee5f70741c9e819fa6c1f62b2a186fe",
+        "accepted_sha256": "4b6fdf9cefc58cdaa8fda057e3f654711ee5f70741c9e819fa6c1f62b2a186fe"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "5f6f33e39782c1ba5b43bc694e1e6c6e8329615eea4db24feca531e95aa241cd",
+        "accepted_sha256": "5f6f33e39782c1ba5b43bc694e1e6c6e8329615eea4db24feca531e95aa241cd"
+      }
+    },
+    "NSE-1-CYBERSECURITY": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "End-of-course exam confirmed. Landing page description omits the course topics in the annotated baseline. Check the course separately.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=nse_1",
+      "guide": "guides/NSE-1-CYBERSECURITY-fortinet-nse-1-in-cybersecurity.md",
+      "guide_sha256": "3de2b392529e3d9354c6713f5f312169545d1602c57200913bb78bb5dc142d8c",
+      "snapshot_path": {
+        "observed_sha256": "ed8b168120af63034d36338af846f47e79cb09e7888e9ea8c9cabba1490ef0ef",
+        "accepted_sha256": "43efb7dbce9188ebb6c2048f955015564de7bec3e07a0530788fe4821284967c"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "232ace4880dc61424021088aac2a02bbfe1125466e35171e37167bce52bb6fab",
+        "accepted_sha256": "1a00695dc8c836ec882a0126be94c8fcceb6896adb72ac68480ef083a981fdbd"
+      }
+    },
+    "NSE-2-CYBERSECURITY": {
+      "issues": {
+        "23": "objectives, exam status",
+        "36": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "End-of-course exam confirmed. Landing page description omits the course topics in the annotated baseline. Check the course separately.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=nse_2",
+      "guide": "guides/NSE-2-CYBERSECURITY-fortinet-nse-2-in-cybersecurity.md",
+      "guide_sha256": "74c1a7bb88e16771c352856246ff136485544fcf58ffd51bc355d12c543f4c7e",
+      "snapshot_path": {
+        "observed_sha256": "6bd1f6e7e78ca7c70a07d1fb4e068f97e054e1ac98b548e2c38dd5f5daa12291",
+        "accepted_sha256": "6a8c018a66d7d93364d14a95c107186a205d5d0e7d042ab76cd9989806212ede"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "db5c59b9b5a917bb30f50aae3ee435d706356f7b100dc6d19d7f5bafc22a0aad",
+        "accepted_sha256": "a3840552bedc8c25a6df4db021fdf6416d4ff0af4eae063e2659d75c01147b0f"
+      }
+    },
+    "NSE-3-CYBERSECURITY": {
+      "issues": {
+        "23": "objectives, exam status",
+        "36": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "End-of-course exam confirmed. Landing page description omits the course topics in the annotated baseline. Check the course separately.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=nse_3",
+      "guide": "guides/NSE-3-CYBERSECURITY-fortinet-nse-3-in-cybersecurity.md",
+      "guide_sha256": "8c9cb097279e70c9a6db50c7d081445fa49cfa4c4469296cd76fa508e39e128e",
+      "snapshot_path": {
+        "observed_sha256": "bfbf9a976df8b6aad6ccb9b03bcc4a1c33c9f0ff19d721817ba545f51ac3dafe",
+        "accepted_sha256": "920241b7c63ba868fa041e18036e1c337e144f4128f166c1e663298890b1eaae"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "62c32feb5de0df09b37cbfcb417cd71a1f1c1d4e20f8cabb67805b21d76350f8",
+        "accepted_sha256": "8083be2612a8893dafee739405691c17eb2939684c0e51c582cf9d9fc1cd7318"
+      }
+    },
+    "NSE-4-FORTIOS": {
+      "issues": {
+        "23": "objectives, exam status",
+        "36": "exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "8.0 now available. 7.6 remains available until February 28. Existing guide covers both. Keep the separate expiry check.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=fortios_administrator_exam",
+      "guide": "guides/NSE-4-FORTIOS-fortinet-nse-4-fortios.md",
+      "guide_sha256": "d79df201b4d135a5ff1b82bcf16bb19032ea3aeb4c701f0909c2f24afb507c2e",
+      "snapshot_path": {
+        "observed_sha256": "a1bc779b760e1373ce480549181be9cfcace6b1ab081a3eb5c6832d98160ea5b",
+        "accepted_sha256": "a1bc779b760e1373ce480549181be9cfcace6b1ab081a3eb5c6832d98160ea5b"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "88e8c0369479430eccec2f54e7b19601dad3a4006b39bf7ca602616a2ad68c58",
+        "accepted_sha256": "88e8c0369479430eccec2f54e7b19601dad3a4006b39bf7ca602616a2ad68c58"
+      }
+    },
+    "NSE-5-CLOUD-SECURITY": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Program requirements and exam choices alone omit detailed exam evidence. Cross-check the separate exam pages before changing this pathway snapshot.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=nse_5_cloud_security",
+      "guide": "guides/NSE-5-CLOUD-SECURITY-fortinet-nse-5-in-cloud-security.md",
+      "guide_sha256": "c9009582ca0be90a082de09739f42ec6ea7681662ae9599b1a87d0971f56ed6d",
+      "snapshot_path": {
+        "observed_sha256": "e7b43f511f145945b670ad318e002f3d30b4b92ed9ee70ab8c1b25eacc0b11ab",
+        "accepted_sha256": "058569ef0acb8d185e004a1b7100f56d5cb3088f369add4bf28d3d2693b61755"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "45c6ece43e8ed186ed4057d10f50c71208bfcbcbb3d378d2daed1a30297b5530",
+        "accepted_sha256": "0df876c2cfa5d2149872957ab5d7e19e18ca272561e46fb2ea9f4b0f3a47a99e"
+      }
+    },
+    "NSE-5-SASE": {
+      "issues": {
+        "23": "objectives, exam status",
+        "36": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Duration, language and question range align with the guide. Reconcile the full topic extraction with the curated exam and prerequisite summary.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=fortisase_and_sd-wan_core_administrator_exam",
+      "guide": "guides/NSE-5-SASE-fortinet-nse-5-in-sase.md",
+      "guide_sha256": "c37ab14c8a1174f445270f2bbbb641c2f74ea1ff25e42701de96ffdeb62c72cd",
+      "snapshot_path": {
+        "observed_sha256": "fb83fbdb743922620cd9ad23997883b70191afe6c98a7be187d8faab6528f800",
+        "accepted_sha256": "5da7fcd14dcb7c1c88edac3c997cc168fd4194e3a385ec1f30b460e5bdeb52cd"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "6524d8b0dcc8d32d6cdb6f72b1c82908519be197ff13529ed354c6f8e7a5f7df",
+        "accepted_sha256": "b3cb152883d10542a9936a4edd95125b87a6cbdc80042b36f44c51fe3e1b12ff"
+      }
+    },
+    "NSE-5-SECURE-NETWORKING": {
+      "issues": {
+        "23": "objectives, exam status",
+        "36": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Program requirements and exam choices alone omit detailed exam evidence. Cross-check the separate exam pages before changing this pathway snapshot.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=nse_5_secure_networking",
+      "guide": "guides/NSE-5-SECURE-NETWORKING-fortinet-nse-5-in-secure-networking.md",
+      "guide_sha256": "eafd95362d0ac8527ef922038d9d65ec93f3042b174084d0ecf6327f4e535f3f",
+      "snapshot_path": {
+        "observed_sha256": "45c876696c7c7147db8513300393331c4f6df79f46f3a3e394bac9db8c1c77b8",
+        "accepted_sha256": "4e484d47f37076fb725c46a4361b7149b6f80b0a962f240f06da53c2b7f344ee"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "86aac834b48aae200289244f2d78b18dd0a595fa5501cfeb22aa16c9da50ee0b",
+        "accepted_sha256": "bd4cecaa84a1031e5a8efb8ee0f8cfb5b4930a73e02978eaa2c54244901fe4bc"
+      }
+    },
+    "NSE-5-SECURITY-OPERATIONS": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Duration, language and question range align with the guide. Reconcile the full topic extraction with the curated exam and prerequisite summary.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=fortianalyzer_analyst_exam",
+      "guide": "guides/NSE-5-SECURITY-OPERATIONS-fortinet-nse-5-in-security-operations.md",
+      "guide_sha256": "f9387438f6ef596a148e00028af1e9a678b1e024f5a629dadd346cfc048ef2ce",
+      "snapshot_path": {
+        "observed_sha256": "a44c848ad06e7d1e0979475c08e261bf557fda605c9775f3d96c0e242b2b2b3c",
+        "accepted_sha256": "f78670ac5a8264c35f041c6505263af3c1d6037302f66ce33bbf225a8b0c96f7"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "7aa1afc55dd7fa2634543ad60359a1b4d9364c74128bef6ff7a8348228bd37b9",
+        "accepted_sha256": "61347f68baaea340a3e793844de53690c4320bd60e84de92fe53a575cb61a077"
+      }
+    },
+    "NSE-6-CLOUD-SECURITY": {
+      "issues": {
+        "20": "objectives, exam status",
+        "28": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Program requirements and exam choices alone omit detailed exam evidence. Cross-check the separate exam pages before changing this pathway snapshot.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=nse_6_cloud_security",
+      "guide": "guides/NSE-6-CLOUD-SECURITY-fortinet-nse-6-cloud-security.md",
+      "guide_sha256": "213d7b6b7721bad9a32202d9f33885694abeca6c3a479ef66acd985d2246fce1",
+      "snapshot_path": {
+        "observed_sha256": "07d632f3b38eae85a98b80e14d8b5408ff9a9cb627b103c5f4be1ef61be108a7",
+        "accepted_sha256": "a8935c5b12491b416808caecccd7a584c8196fe004fc81aab36fd4683504c13d"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "21b57997a2843fa805c1142fbceb731b4cdfc039e29c0b7b982efde82d9f624b",
+        "accepted_sha256": "8850e50f71519118ad8cc221227503ef7d9d992e553a50142fe728a0ee637974"
+      }
+    },
+    "NSE-6-SECURE-NETWORKING": {
+      "issues": {
+        "20": "objectives, exam status",
+        "28": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Program requirements and exam choices alone omit detailed exam evidence. Cross-check the separate exam pages before changing this pathway snapshot.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=nse_6_secure_networking",
+      "guide": "guides/NSE-6-SECURE-NETWORKING-fortinet-nse-6-secure-networking.md",
+      "guide_sha256": "62523a9821c81d7b28b717c4ab98e4ecc94106d35d5179d1a6806cd1b8510c33",
+      "snapshot_path": {
+        "observed_sha256": "62da1962344fc63bb73a3e0ba1529ac2e0973a96ba2038b3e854c7e8af24f344",
+        "accepted_sha256": "590e6c7dcd2829ce07adf647aa99c5edaa7039cf28bfbe0a4784c8be312151a3"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "43871349d074534e3fc73351ec160287cfd4df2792e886be0dd999224f4c9dd2",
+        "accepted_sha256": "a6b9de3a9e9a5694a03da059de71d4254afed481d5ff1124c48986fab933e58d"
+      }
+    },
+    "NSE-7-CLOUD-SECURITY": {
+      "issues": {
+        "20": "objectives, exam status",
+        "28": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Duration, language and question range align with the guide. Reconcile the full topic extraction with the curated exam and prerequisite summary.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=public_cloud_security_architect_exam",
+      "guide": "guides/NSE-7-CLOUD-SECURITY-fortinet-nse-7-cloud-security.md",
+      "guide_sha256": "c884e1708370c431f9b673ea03d3200ea63267af9d2c0756b82cc3e9556a3d75",
+      "snapshot_path": {
+        "observed_sha256": "b163b21e1192958cfbfc4e770cf13e91a235ba044cad1e09bbfde7d3e5bff719",
+        "accepted_sha256": "22927de9215a1c05ce16cec640852c25dc4d17a071a791dcd2c5a87ff1d3ba72"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "3eeed1cc6ee65ba3c371fd29c3e3ee241fa5d368c4ad56c3e4cbf87a665e90ec",
+        "accepted_sha256": "af624980a14290e2d7d145f9c934ad7957a23148ac3cae515a4af49a662b41d0"
+      }
+    },
+    "NSE-7-SASE": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Duration, language and question range align with the guide. Reconcile the full topic extraction with the curated exam and prerequisite summary.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=fortisase_architect_exam",
+      "guide": "guides/NSE-7-SASE-fortinet-nse-7-sase.md",
+      "guide_sha256": "7a2ffd1ac9e0741019612ad71466c58d49131fb16f65540dd974c0e0204c10aa",
+      "snapshot_path": {
+        "observed_sha256": "e9fe3fde687330e5d95212c3300759ddc935751c30cf1a2c6417ec545a8d513f",
+        "accepted_sha256": "d16c69aa3a18263d75937cc625556bbd11a697b6bf12d7d70906adac4f181a68"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "04d61dc5d43aacbf7d0f367679114cc5547c031a811ff0565e944da91c39ea6b",
+        "accepted_sha256": "a92e1395e6842e1bd1bba5bf735354006b3d000be5e7ffe64de52b9295cb793c"
+      }
+    },
+    "NSE-7-SECURE-NETWORKING": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Duration, language and question range align with the guide. Reconcile the full topic extraction with the curated exam and prerequisite summary.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=secure_networking_architect_exam",
+      "guide": "guides/NSE-7-SECURE-NETWORKING-fortinet-nse-7-secure-networking.md",
+      "guide_sha256": "d13a84000be98e9c3ef9ec4babe902be4c4fa4ea995cb384d6c178105bfdc960",
+      "snapshot_path": {
+        "observed_sha256": "ca592169efa7bd72412c5d9cd10643806796c8d43b92aebc6ca7abea7d42bd96",
+        "accepted_sha256": "efd3f0187c4e4561e7eef93b46cfa08fe8082fe5261beff0e9e763c85bda60ca"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "65cddafda074404e199a961530098038764bd7128197efb15219dc0d5d597658",
+        "accepted_sha256": "84aae22a4d85f930adb6a265437b723da0247448e46626c85595c210d5929683"
+      }
+    },
+    "NSE-8": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Program requirements and exam choices alone omit detailed exam evidence. Cross-check the separate exam pages before changing this pathway snapshot.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=nse_8",
+      "guide": "guides/NSE-8-fortinet-nse-8-cybersecurity-expert.md",
+      "guide_sha256": "69db13f17e1f81bd5df37aef1fe3795a580e0e58e2b98a122b9a15722d741e5a",
+      "snapshot_path": {
+        "observed_sha256": "6767d315d7b635b37789c7309b04eac13b11288bc14a069fb6de98036dc78be1",
+        "accepted_sha256": "ff371eaa2d7b366af3265083122eefe8c0daebdab52c88137e926fe09a58ea07"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "eb60e558829833d6cce92117e8780841cfaa17a44e80a33d2c9d730edcefa196",
+        "accepted_sha256": "724dd25437f90ca7c1651e8de6596979fc97cf2d70fb17cf8ca271d6d5789ae9"
+      }
+    },
+    "NSE-I-OT-SECURITY": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Program requirements and exam choices alone omit detailed exam evidence. Cross-check the separate exam pages before changing this pathway snapshot.",
+      "source": "https://training.fortinet.com/local/staticpage/view.php?page=nse_industry_ot_security",
+      "guide": "guides/NSE-I-OT-SECURITY-fortinet-industry-ot-security.md",
+      "guide_sha256": "2850db26536da20375eeadca3608e705c6ac1826ed21a5b77f72f996da253804",
+      "snapshot_path": {
+        "observed_sha256": "c6b94ad8385d3c47db199cf249624bf9b06babb9ad8375d1f38c2c6d9052e4c1",
+        "accepted_sha256": "57b6b7679dd8d5c82e3bcb3f7d98594c5db06ded2baca2e01fc814fb72368066"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "5df42a6056a537ee17e0eeef32618768ebbee73c90e7faa9268cfde0eb5b9362",
+        "accepted_sha256": "fcec7f6491bf002de7aad906ae6627187f950f9bbab6fa4abc7f527ea4ae14f8"
+      }
+    },
+    "PCAD-31-02": {
+      "issues": {
+        "23": "objectives, exam status"
+      },
+      "outcome": "match",
+      "decision": "Current objective and status extraction matches the stored baseline. No full review inferred.",
+      "source": "https://pythoninstitute.org/pcad-exam-syllabus",
+      "guide": "guides/PCAD-31-02-python-certified-associate-data-analyst.md",
+      "guide_sha256": "32b4d6ae46d46f194ab4ab4ba61d7cb2a7edf98de01bfe4dcabdf1849d9143d7",
+      "snapshot_path": {
+        "observed_sha256": "c0e03d205f2bb78e1902508ab699839dee11825423eebe0da9a68832ca657275",
+        "accepted_sha256": "c0e03d205f2bb78e1902508ab699839dee11825423eebe0da9a68832ca657275"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "8317b654ca89f97073a894cb131d0cb25485689950259881fae1045412d6387c",
+        "accepted_sha256": "8317b654ca89f97073a894cb131d0cb25485689950259881fae1045412d6387c"
+      }
+    },
+    "PCAP-31-03": {
+      "issues": {
+        "23": "objectives, exam status"
+      },
+      "outcome": "match",
+      "decision": "Current objective and status extraction matches the stored baseline. No full review inferred.",
+      "source": "https://pythoninstitute.org/pcap-31-03-exam-syllabus",
+      "guide": "guides/PCAP-31-03-python-certified-associate-python-programmer.md",
+      "guide_sha256": "d31cb11359fbc074806cd30796984f35c6984fb6bab6ae34058f8987110328f2",
+      "snapshot_path": {
+        "observed_sha256": "49589f9a3aaa766a2b2c1a640ac5dbbf7842c01d2517397519ab35ac86a060b0",
+        "accepted_sha256": "49589f9a3aaa766a2b2c1a640ac5dbbf7842c01d2517397519ab35ac86a060b0"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "cd2997b2ea9b74470685715228c247d1d1ad56c8f1053748c0a5e50135bfacac",
+        "accepted_sha256": "cd2997b2ea9b74470685715228c247d1d1ad56c8f1053748c0a5e50135bfacac"
+      }
+    },
+    "PCED-30-02": {
+      "issues": {
+        "23": "objectives, exam status"
+      },
+      "outcome": "match",
+      "decision": "Current objective and status extraction matches the stored baseline. No full review inferred.",
+      "source": "https://pythoninstitute.org/pced-exam-syllabus",
+      "guide": "guides/PCED-30-02-python-certified-entry-level-data-analyst.md",
+      "guide_sha256": "4914a1d141c09c9991c264bb55970f5476edc5ab7c8c35bce2072352fe6b277f",
+      "snapshot_path": {
+        "observed_sha256": "27c6f07ec4b1e1063e5cbb6effd00e13406e15d8ee54a2e748c50dff86c24b90",
+        "accepted_sha256": "27c6f07ec4b1e1063e5cbb6effd00e13406e15d8ee54a2e748c50dff86c24b90"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "eddde82805c9fa006b38ab2b9dcafb61ceec9ab919bedb5e773721fd01f80819",
+        "accepted_sha256": "eddde82805c9fa006b38ab2b9dcafb61ceec9ab919bedb5e773721fd01f80819"
+      }
+    },
+    "PCEI-30-01": {
+      "issues": {
+        "39": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Same dated syllabus and item distribution. Full extractor output differs from a condensed mapping. Recheck all tasks before replacing it.",
+      "source": "https://pythoninstitute.org/pcei-exam-syllabus",
+      "guide": "guides/PCEI-30-01-python-certified-entry-level-ai-specialist.md",
+      "guide_sha256": "3c934026f8cf84e8edff4b04d5e290b6557ee64feec8b105061339390b17f7ef",
+      "snapshot_path": {
+        "observed_sha256": "53cd163d07a339c233106733b891c97d723dbfa463a9eab7589b0df3a97ef0ec",
+        "accepted_sha256": "e5fdda2adf0c6e0b035be96b13269a63f7ca7aaf52183c123a3d2af3a9a1301e"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "70829d42c448ba15af88cb1b8d2e8ef4ff8fce992fc8852c0155c36d96e6f3c3",
+        "accepted_sha256": "8a5a00d2b198082e4b9bad00ad54f59ee9df6685980dfea77e8c2b1f49ee6237"
+      }
+    },
+    "PCES-30-01": {
+      "issues": {
+        "20": "objectives, exam status",
+        "28": "objectives, exam status"
+      },
+      "outcome": "deferred",
+      "decision": "Same dated syllabus and item distribution. Full extractor output differs from a condensed mapping. Recheck all tasks before replacing it.",
+      "source": "https://pythoninstitute.org/pces-exam-syllabus",
+      "guide": "guides/PCES-30-01-python-certified-entry-level-security-specialist.md",
+      "guide_sha256": "f92875b770dcb07471189971695bfe5c914d51d1d1bb941e94bd1d894598c9a9",
+      "snapshot_path": {
+        "observed_sha256": "9c7563fb8214795b21ef8cbc32443363213446a1de011dbbddf837e52f48996b",
+        "accepted_sha256": "20acb805135538b41982013c936788e9324272472a840145161037a56ef6f38f"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "ddebc26554d950c5e8dda2ca1821a0aa819e58bd187db9b0d7db3911038487f2",
+        "accepted_sha256": "ed225ee0830e19ed39e0e18571b8f37363e10c9fb2d381db1c1ed0e33a88b7f7"
+      }
+    },
+    "SC-401": {
+      "issues": {
+        "23": "objectives, exam status"
+      },
+      "outcome": "match",
+      "decision": "Current objective and status extraction matches the stored baseline. No full review inferred.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401",
+      "guide": "guides/SC-401-administering-information-security-microsoft-365.md",
+      "guide_sha256": "e2259ea463f0bb098920789fa1153b22b979e2d2315a55875ae88891b9536445",
+      "snapshot_path": {
+        "observed_sha256": "3a429460a42a21f18a3156812052e4704a06f828f1beb4e9eaea1d75c74938c6",
+        "accepted_sha256": "3a429460a42a21f18a3156812052e4704a06f828f1beb4e9eaea1d75c74938c6"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "8045d6a0ed75822dfca5dd8d0b8f613abaa2ab98bdf0ab79d4ee8518bf69b700",
+        "accepted_sha256": "8045d6a0ed75822dfca5dd8d0b8f613abaa2ab98bdf0ab79d4ee8518bf69b700"
+      }
+    },
+    "SC-900": {
+      "issues": {
+        "20": "objectives, exam status"
+      },
+      "outcome": "match",
+      "decision": "Current objective and status extraction matches the stored baseline. No full review inferred.",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+      "guide": "guides/SC-900-microsoft-security-compliance-identity-fundamentals.md",
+      "guide_sha256": "0d9787f38e83084d9c0833ac93c43bb1bc774911eb823b72bc1c181f5cce7f13",
+      "snapshot_path": {
+        "observed_sha256": "63bf7e483cb07e30a23c192e3f41319ea3987492ab5a1066177dfb4a8eb16a81",
+        "accepted_sha256": "63bf7e483cb07e30a23c192e3f41319ea3987492ab5a1066177dfb4a8eb16a81"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "bf295632ea739dd15dd6763b0dce33223d4ac19588992415b6865b9abdd6bf6f",
+        "accepted_sha256": "bf295632ea739dd15dd6763b0dce33223d4ac19588992415b6865b9abdd6bf6f"
+      }
+    },
+    "SY0-701": {
+      "issues": {
+        "36": "objectives"
+      },
+      "outcome": "monitor",
+      "decision": "Only a footer discount link changed. Excluded that exact navigation label.",
+      "source": "https://www.comptia.org/en-us/certifications/security/v7/",
+      "guide": "guides/SY0-701-comptia-security-plus.md",
+      "guide_sha256": "a979ac29545b2c6329aaa037537f2036b9bc356dfde049a68397ce9c0541a469",
+      "snapshot_path": {
+        "observed_sha256": "152af64f7b23ff8a264ea9aa465c610cc797fcdd6b771d8f7dfe15cdab6b9040",
+        "accepted_sha256": "152af64f7b23ff8a264ea9aa465c610cc797fcdd6b771d8f7dfe15cdab6b9040"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "7b6a83b87fa68b859f2e97dbacc5553e027213f33cbb7b5d710cc67e9f2b91f7",
+        "accepted_sha256": "7b6a83b87fa68b859f2e97dbacc5553e027213f33cbb7b5d710cc67e9f2b91f7"
+      }
+    },
+    "TERRAFORM-AUTHORING-OPERATIONS-PROFESSIONAL": {
+      "issues": {
+        "36": "exam status"
+      },
+      "outcome": "reviewed",
+      "decision": "Removed the stale Azure launch forecast. Both providers are covered in the guide.",
+      "source": "https://developer.hashicorp.com/terraform/tutorials/pro-cert/adv-review",
+      "guide": "guides/TERRAFORM-AUTHORING-OPERATIONS-PROFESSIONAL-hashicorp-terraform-professional.md",
+      "guide_sha256": "3e3a9f4fe6346df8b708dee37c4311f70aaf75a9e5b27223515f895b97b42071",
+      "snapshot_path": {
+        "observed_sha256": "bffbb1760b01378fc12777096f010256534f6177a4247520f6a0db1c08c56c68",
+        "accepted_sha256": "bffbb1760b01378fc12777096f010256534f6177a4247520f6a0db1c08c56c68"
+      },
+      "status_snapshot_path": {
+        "observed_sha256": "3e06b0798a1b43ffc077837fcc9872e04acd1c0b57c7f6eaef8ac7ae5c74b2b4",
+        "accepted_sha256": "3e06b0798a1b43ffc077837fcc9872e04acd1c0b57c7f6eaef8ac7ae5c74b2b4"
+      }
+    }
+  },
+  "other_checks": {
+    "200-301": {
+      "source": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html",
+      "result": "changed",
+      "guide_sha256": "ccef97caf3eed0c98417511dec60dda5a53068e87aa70dce8337332320e259f7",
+      "observed_sha256": "7e724022313d176cc7c5a8d20523c794536952194691a62dabaed9c7727ae759"
+    },
+    "AB-210": {
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210",
+      "result": "changed",
+      "guide_sha256": "e6b0ecab46cb6cbbe5ad74886d94e90ee70c54cf2c4b0370a698c99cb1beaf2f",
+      "observed_sha256": "b3f4c78c37d387e2393eb702d35400259294a5da4ff2265630d37e17ef78fa07"
+    },
+    "AB-410": {
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410",
+      "result": "changed",
+      "guide_sha256": "ebc212be9b729086c8ef6a3af17fba3c32ace037e49c65c28c5891689ce62a09",
+      "observed_sha256": "10a00c39305014e09cf5cc332caa0256283d48b7aaef67f11d047b5a16d69303"
+    },
+    "ANS-C01": {
+      "source": "https://docs.aws.amazon.com/aws-certification/latest/advanced-networking-specialty-01/advanced-networking-specialty-01.html",
+      "result": "unchanged",
+      "guide_sha256": "400fabd12d06198b6d53ed2aeb960d99d9b6eaf6c26d3aa11a1c0b0faaf2fa04",
+      "observed_sha256": "6e641ee1f39d66f182de5da5a84b2664cae1c119bc4377faa184f6de05d64e01"
+    },
+    "AZ-104": {
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+      "result": "unchanged",
+      "guide_sha256": "3ba980760ec78757d5828daa7c508a15a82a1096120fc44887a017e8d1e36ce9",
+      "observed_sha256": "7d2330fbafdd4981b54e6aa8f9ba371f0bbad1edf521fa8d2fa591e2bf8d2ae1"
+    },
+    "AZ-120": {
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120",
+      "result": "changed",
+      "guide_sha256": "4f6a97691aa1bfde49db7cd468113691a3531d29a362d8b89da354a3d2dff144",
+      "observed_sha256": "06387143564c28aad9f1ee095d51f5d79d2f07097c063bd2628584a815d95713"
+    },
+    "DOP-C02": {
+      "source": "https://docs.aws.amazon.com/aws-certification/latest/devops-engineer-professional-02/devops-engineer-professional-02.html",
+      "result": "unchanged",
+      "guide_sha256": "d1a9b93c68f7b23753f20449969b6e6d24997c74dc2afb8aa0c2fcad397099a1",
+      "observed_sha256": "b9484c48770968d736ef141383ef32e85b8f372496e29adeedb9d2d7b4a9f1d9"
+    },
+    "GH-900": {
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900",
+      "result": "unchanged",
+      "guide_sha256": "e5c186c65964d4665fae500bc4e8c2823db4eb01553c9f2ecaf2cba6fd6c1822",
+      "observed_sha256": "bd1c323a21723f8479a7b79ec41a576044ebe6afbc5bf57715acf431fe90828b"
+    },
+    "MB-800": {
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800",
+      "result": "changed",
+      "guide_sha256": "d0c2622f79475f7bd4e5fc4fba863c28431380c740ebface1c9cbb1a6fc77a2d",
+      "observed_sha256": "88be2e6a6e06935631becb6a49f212a5ea72f96c9b0b01f7999b73a58a6bc298"
+    },
+    "MLA-C01": {
+      "source": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html",
+      "result": "manual-review",
+      "guide_sha256": "8fd8f238c3b21d347ac450fd56dd0ad4672a981418e67afcf12a3002add90761",
+      "observed_sha256": null
+    },
+    "MS-102": {
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-102",
+      "result": "unchanged",
+      "guide_sha256": "73586a56680fce7b948c54fd5aab5f0efb66f1e485e97ee49f213e7840f3d7ea",
+      "observed_sha256": "97ce6b34e98fb43947409e8b7997f3de72e6cae7a62102dfdea849bfb177c92a"
+    },
+    "PL-900": {
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900",
+      "result": "changed",
+      "guide_sha256": "ab8e993a31376da40103e296dc879101e90372477c7e4ca9121ee6797b9e79ad",
+      "observed_sha256": "63358b1a13899b97ff3177bb9cefe6ba02237cecdc0405c6f9a5997192dcf14e"
+    },
+    "SPLK-5001": {
+      "source": "https://www.splunk.com/en_us/training/certification-track/splunk-certified-cybersecurity-defense-analyst.html",
+      "result": "unchanged",
+      "guide_sha256": "be96f96a967cce5a417162bdcdee1e00300e17965250c98fe2dd9108ad980a3c",
+      "observed_sha256": "a2bd1aa1350f373525e5d2f66cfc38f7023f6b84cf9275f594421412fbd704f5"
+    }
+  },
+  "source_retries": {
+    "ab100-blog-credit-consumption": {
+      "url": "https://microsoft.github.io/mcscatblog/posts/copilot-credit-consumption-api/",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "AB-100"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "apple-filevault-mac": {
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mh11785/27/mac/27",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "220-1202"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac",
+      "new_id": "apple-filevault-mac",
+      "observation": "Official FileVault guidance at the canonical unversioned Apple page.",
+      "old_url_still_registered": false
+    },
+    "aws-clf-c02-well-architected": {
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "CLF-C02"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable. See aws-clf-c02-well-architected-2026-11.",
+      "old_url_still_registered": true
+    },
+    "aws-mla-c01-blueprint": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "MLA-C01"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "aws-mla-c01-domain1": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain1.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "MLA-C01"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "aws-mla-c01-domain2": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain2.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "MLA-C01"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "aws-mla-c01-domain3": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain3.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "MLA-C01"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "aws-mla-c01-domain4": {
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain4.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "MLA-C01"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "aws-proton-retirement": {
+      "url": "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "DOP-C02"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://docs.aws.amazon.com/general/latest/gr/full_shutdown_services.html",
+      "new_id": "aws-proton-retirement-2026-12",
+      "observation": "AWS full shutdown table lists AWS Proton October 7, 2026. Does not independently support migration handling or new customer cutoff.",
+      "old_url_still_registered": true
+    },
+    "aws-soa-c03-whizlabs": {
+      "url": "https://www.whizlabs.com/aws-certified-cloudops-engineer-associate/",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "SOA-C03"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "az-120-pluralsight-big-picture": {
+      "url": "https://www.pluralsight.com/courses/sap-azure-big-picture",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "AZ-120"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "az-120-pluralsight-building-deploying": {
+      "url": "https://www.pluralsight.com/courses/building-deploying-azure-sap-workloads",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "AZ-120"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "az-120-pluralsight-hadr": {
+      "url": "https://www.pluralsight.com/courses/azure-sap-workloads-designing-implementing-ha-disaster-recovery-cert",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "AZ-120"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "az-120-pluralsight-infrastructure": {
+      "url": "https://www.pluralsight.com/courses/azure-infrastructure-designing-implementing-sap-workloads-cert",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "AZ-120"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "az-700-pluralsight-path": {
+      "url": "https://www.pluralsight.com/paths/microsoft-certified-designing-and-implementing-microsoft-azure-networking-solutions-az-700",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "AZ-700"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://www.pluralsight.com/paths/microsoft-certified-designing-and-implementing-microsoft-azure-n",
+      "new_id": "az-700-pluralsight-path",
+      "observation": "animated_images 7 Courses, science 1 Labs, schedule 44h 9m; public outline opened, subscription/trial, paid content and practice exam unverified. Direct urllib 403, web tool confirms matching new landing page. High confidence.",
+      "old_url_still_registered": false
+    },
+    "az-ssh-direct-centos-stream9-hv-sock-package": {
+      "url": "https://rpmfind.net/linux/RPM/centos-stream/9/baseos/x86_64/kernel-modules-core-5.14.0-704.el9.x86_64.html",
+      "retry": "error",
+      "http": null,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "exams": [
+        "AZ-800",
+        "AZ-802"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "az140-pluralsight-path": {
+      "url": "https://www.pluralsight.com/paths/configuring-and-operating-microsoft-azure-virtual-desktop-az-140-2023",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "AZ-140"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://www.pluralsight.com/paths/configuring-and-operating-microsoft-azure-virtual-desktop-az-140",
+      "new_id": "az140-pluralsight-path",
+      "observation": "animated_images 6 Courses, schedule 9h 16m; public outline opened, subscription/trial, paid content and practice exam unverified. Direct urllib 403, web tool confirms matching new landing page. High confidence.",
+      "old_url_still_registered": false
+    },
+    "cisa-qae-database": {
+      "url": "https://www.isaca.org/store/items/xmxca1712m",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "CISA"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "cka135-curriculum-pdf": {
+      "url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKA_Curriculum_v1.37.pdf",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CKA"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKA_Curriculum.pdf",
+      "new_id": "cka135-curriculum-pdf",
+      "observation": "Current unversioned CNCF curriculum link. Check the version inside the PDF before use.",
+      "old_url_still_registered": false
+    },
+    "ckad135-curriculum-pdf": {
+      "url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKAD_Curriculum_v1.37.pdf",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CKAD"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKAD_Curriculum.pdf",
+      "new_id": "ckad135-curriculum-pdf",
+      "observation": "Current unversioned CNCF curriculum link. Check the version inside the PDF before use.",
+      "old_url_still_registered": false
+    },
+    "cks134-curriculum-pdf": {
+      "url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKS_Curriculum%20v1.34.pdf",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CKS"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "cncf-cka-curriculum": {
+      "url": "https://github.com/cncf/curriculum/blob/master/CKA_Curriculum_v1.37.pdf",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "CKA"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://github.com/cncf/curriculum/blob/main/CKA_Curriculum.pdf",
+      "new_id": "cncf-cka-curriculum",
+      "observation": "Current unversioned CNCF curriculum link. Check the version inside the PDF before use.",
+      "old_url_still_registered": false
+    },
+    "cncf-ckad-curriculum": {
+      "url": "https://github.com/cncf/curriculum/blob/master/CKAD_Curriculum_v1.37.pdf",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "CKAD"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://github.com/cncf/curriculum/blob/main/CKAD_Curriculum.pdf",
+      "new_id": "cncf-ckad-curriculum",
+      "observation": "Current unversioned CNCF curriculum link. Check the version inside the PDF before use.",
+      "old_url_still_registered": false
+    },
+    "cncf-cks-curriculum": {
+      "url": "https://github.com/cncf/curriculum/blob/master/CKS_Curriculum%20v1.34.pdf",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "CKS"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "cncf-cks-curriculum-2026-11": {
+      "url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKS_Curriculum%20v1.37.pdf",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "exams": [
+        "CKS"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKS_Curriculum.pdf",
+      "new_id": "cncf-cks-curriculum-2026-11",
+      "observation": "Current unversioned CNCF curriculum link. Check the version inside the PDF before use.",
+      "old_url_still_registered": false
+    },
+    "databricks-mlp-whizlabs": {
+      "url": "https://www.whizlabs.com/databricks-certified-machine-learning-professional/",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "dp-420-designing-and-implementing-cloud-native-applications-using-microsoft-a": {
+      "url": "https://www.pluralsight.com/paths/designing-and-implementing-cloud-native-applications-using-microsoft-azure-cosmos-db-dp-420",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "DP-420"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://www.pluralsight.com/paths/designing-and-implementing-cloud-native-applications-using-micro",
+      "new_id": "dp-420-designing-and-implementing-cloud-native-applications-using-microsoft-a",
+      "observation": "animated_images 5 Courses, schedule 8h 35m; public outline opened, subscription/trial, paid content and practice exam unverified. Direct urllib 403, web tool confirms matching new landing page. High confidence.",
+      "old_url_still_registered": false
+    },
+    "dp-700-pluralsight": {
+      "url": "https://www.pluralsight.com/paths/implementing-data-engineering-solutions-using-microsoft-fabric-dp-700",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "DP-700"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://www.pluralsight.com/paths/implementing-data-engineering-solutions-using-microsoft-fabric-d",
+      "new_id": "dp-700-pluralsight",
+      "observation": "animated_images 3 Courses, schedule 6h 15m; public outline opened, subscription/trial, paid content and practice exam unverified. Direct urllib 403, web tool confirms matching new landing page. High confidence.",
+      "old_url_still_registered": false
+    },
+    "flake8-quickstart": {
+      "url": "https://flake8.pycqa.org/en/latest/user/quickstart.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "exams": [
+        "PCET-30-01"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable. See flake8-stable-documentation.",
+      "old_url_still_registered": true
+    },
+    "focus-on-force-admin-practice": {
+      "url": "https://focusonforce.com/salesforce/training/platform-administrator-certification-practice-exams/",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "SALESFORCE-PLATFORM-ADMINISTRATOR"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://k2u.ai/salesforce/training/platform-administrator-certification-practice-exams/",
+      "new_id": "focus-on-force-admin-practice",
+      "observation": "K2U, 6 full-length tests and 16 topic exams, 12 months subscription; 2–3 hours per full attempt including feedback estimated. Public outline, paid access untested, high confidence for metadata alone.",
+      "old_url_still_registered": false
+    },
+    "focus-on-force-admin-study": {
+      "url": "https://focusonforce.com/salesforce/training/platform-administrator-certification-study-guide/",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "SALESFORCE-PLATFORM-ADMINISTRATOR"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://k2u.ai/salesforce/training/platform-administrator-certification-study-guide/",
+      "new_id": "focus-on-force-admin-study",
+      "observation": "K2U, 12 months study guide access, check against current Salesforce outline. Keep prior study estimate. Public outline, paid access untested, high confidence for metadata alone.",
+      "old_url_still_registered": false
+    },
+    "fortinet-exam-prices-nov2026": {
+      "url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000671071-what-will-be-the-exam-prices-and-recertification-assessments-after-july-15-2026",
+      "retry": "error",
+      "http": 302,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "exams": [
+        "NSE-8",
+        "NSE-I-MSSP-SECURITY"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000672897",
+      "new_id": "fortinet-exam-prices-nov2026",
+      "observation": "Official fee change effective November 2, 2026. NSE 4-6 USD 210, NSE 7 USD 420, NSE 8 recertification USD 420 and practical USD 840 excluding tax. Verify Industry fees separately.",
+      "old_url_still_registered": false
+    },
+    "g04-pluralsight-pl900-introduction": {
+      "url": "https://www.pluralsight.com/courses/intro-microsoft-power-platform-fundamentals-900",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "exams": [
+        "PL-900"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "gmp-init-set": {
+      "url": "https://gmplib.org/manual/Simultaneous-Integer-Init-_0026-Assign.html",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "exams": [
+        "CLP-12-01"
+      ],
+      "disposition": "recovered"
+    },
+    "gmp-initialization": {
+      "url": "https://gmplib.org/manual/Initializing-Integers",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "exams": [
+        "CLP-12-01"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://gmplib.org/manual/Initializing-Integers.html",
+      "new_id": "gmp-initialization",
+      "observation": "Official GNU MP 6.3.0 manual HTML page returned HTTP 200 with matching section title. Link maintenance only. Reuse existing source if registered.",
+      "old_url_still_registered": false
+    },
+    "gmp-integer-arithmetic": {
+      "url": "https://gmplib.org/manual/Integer-Arithmetic",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CLP-12-01"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://gmplib.org/manual/Integer-Arithmetic.html",
+      "new_id": "gmp-integer-arithmetic",
+      "observation": "Official GNU MP 6.3.0 manual HTML page returned HTTP 200 with matching section title. Link maintenance only. Reuse existing source if registered.",
+      "old_url_still_registered": false
+    },
+    "gmp-integer-exponentiation": {
+      "url": "https://gmplib.org/manual/Integer-Exponentiation",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CLP-12-01"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://gmplib.org/manual/Integer-Exponentiation.html",
+      "new_id": "gmp-integer-exponentiation",
+      "observation": "Official GNU MP 6.3.0 manual HTML page returned HTTP 200 with matching section title. Link maintenance only. Reuse existing source if registered.",
+      "old_url_still_registered": false
+    },
+    "gmp-integer-functions": {
+      "url": "https://gmplib.org/manual/Integer-Functions",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "exams": [
+        "CLP-12-01"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://gmplib.org/manual/Integer-Functions.html",
+      "new_id": "gmp-integer-functions",
+      "observation": "Official GNU MP 6.3.0 manual HTML page returned HTTP 200 with matching section title. Link maintenance only. Reuse existing source if registered.",
+      "old_url_still_registered": false
+    },
+    "gmp-rational-arithmetic": {
+      "url": "https://gmplib.org/manual/Rational-Arithmetic.html",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CLP-12-01"
+      ],
+      "disposition": "recovered"
+    },
+    "gmp-rational-comparison": {
+      "url": "https://gmplib.org/manual/Comparing-Rationals",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CLP-12-01"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://gmplib.org/manual/Comparing-Rationals.html",
+      "new_id": "gmp-rational-comparison",
+      "observation": "Official GNU MP 6.3.0 manual HTML page returned HTTP 200 with matching section title. Link maintenance only. Reuse existing source if registered.",
+      "old_url_still_registered": false
+    },
+    "gmp-rational-functions": {
+      "url": "https://gmplib.org/manual/Rational-Number-Functions",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "exams": [
+        "CLP-12-01"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://gmplib.org/manual/Rational-Number-Functions.html",
+      "new_id": "gmp-rational-functions-2026-12",
+      "observation": "Official GNU MP 6.3.0 manual HTML page returned HTTP 200 with matching section title. Link maintenance only. Reuse existing source if registered.",
+      "old_url_still_registered": true
+    },
+    "gmp-rational-initialization": {
+      "url": "https://gmplib.org/manual/Initializing-Rationals",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CLP-12-01"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://gmplib.org/manual/Initializing-Rationals.html",
+      "new_id": "gmp-rational-initialization",
+      "observation": "Official GNU MP 6.3.0 manual HTML page returned HTTP 200 with matching section title. Link maintenance only. Reuse existing source if registered.",
+      "old_url_still_registered": false
+    },
+    "google-pmle-pluralsight": {
+      "url": "https://www.pluralsight.com/paths/google-cloud-professional-machine-learning-engineer-by-pluralsight",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "GOOGLE-PROFESSIONAL-MACHINE-LEARNING-ENGINEER"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://www.pluralsight.com/paths/google-cloud-professional-machine-learning-engineer-by-pluralsig",
+      "new_id": "google-pmle-pluralsight",
+      "observation": "6 courses 7h28 Public outline, paid access untested, high confidence for metadata alone.",
+      "old_url_still_registered": false
+    },
+    "lf-lfcs-curriculum-path": {
+      "url": "https://training.linuxfoundation.org/wp-content/uploads/2024/10/LFCS.pdf",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "LFCS"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "microsoftlearning-ado-mcp-lab": {
+      "url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/02-manage-ado-using-mcp-server.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "exams": [
+        "AZ-401"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/manage-ado-using-mcp-server.html",
+      "new_id": "microsoftlearning-ado-mcp-lab",
+      "observation": "HTTP 200 and matching MicrosoftLearning repo 597966da928e89bde44913790dacf8409767f93f. Durations unchanged, public text, access and Azure/Copilot costs vary. High confidence, no live lab.",
+      "old_url_still_registered": false
+    },
+    "microsoftlearning-agentic-boards-lab": {
+      "url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/01-ai-assisted-azure-boards.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "exams": [
+        "AZ-401"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/ai-assisted-azure-boards.html",
+      "new_id": "microsoftlearning-agentic-boards-lab",
+      "observation": "HTTP 200 and matching MicrosoftLearning repo 597966da928e89bde44913790dacf8409767f93f. Durations unchanged, public text, access and Azure/Copilot costs vary. High confidence, no live lab.",
+      "old_url_still_registered": false
+    },
+    "microsoftlearning-multiagent-iac-lab": {
+      "url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/06-transition-traditional-ops-using-agent-automation.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "exams": [
+        "AZ-401"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/transition-traditional-ops-using-agent-automation.html",
+      "new_id": "microsoftlearning-multiagent-iac-lab",
+      "observation": "HTTP 200 and matching MicrosoftLearning repo 597966da928e89bde44913790dacf8409767f93f. Durations unchanged, public text, access and Azure/Copilot costs vary. High confidence, no live lab.",
+      "old_url_still_registered": false
+    },
+    "microsoftlearning-sre-agent-lab": {
+      "url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/03-optimize-azure-reliability-using-sre-agent.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "exams": [
+        "AZ-401"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/optimize-azure-reliability-using-sre-agent.html",
+      "new_id": "microsoftlearning-sre-agent-lab",
+      "observation": "HTTP 200 and matching MicrosoftLearning repo 597966da928e89bde44913790dacf8409767f93f. Durations unchanged, public text, access and Azure/Copilot costs vary. High confidence, no live lab.",
+      "old_url_still_registered": false
+    },
+    "ms102-pluralsight": {
+      "url": "https://www.pluralsight.com/paths/microsoft-365-certified-administrator-expert-microsoft-365-administrator-ms-102",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "MS-102"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://www.pluralsight.com/paths/microsoft-365-certified-administrator-expert-microsoft-365-admin",
+      "new_id": "ms102-pluralsight",
+      "observation": "animated_images 5 Courses, schedule 7h 47m; public outline opened, subscription/trial, paid content and practice exam unverified. Direct urllib 403, web tool confirms matching new landing page. High confidence.",
+      "old_url_still_registered": false
+    },
+    "nist-cmvp-faq": {
+      "url": "https://csrc.nist.gov/Projects/cryptographic-module-validation-program/faqs",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CCSP",
+        "CISSP"
+      ],
+      "disposition": "recovered"
+    },
+    "nist-fips1403-transition": {
+      "url": "https://csrc.nist.gov/Projects/FIPS-140-3-Transition-Effort",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CCSP"
+      ],
+      "disposition": "recovered"
+    },
+    "nist-ir-8286-rev1": {
+      "url": "https://csrc.nist.gov/pubs/ir/8286/r1/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "exams": [
+        "CISM",
+        "CISSP",
+        "CRISC"
+      ],
+      "disposition": "recovered"
+    },
+    "nist-ir8286-risk-detail-schema": {
+      "url": "https://csrc.nist.gov/files/pubs/ir/8286/r1/final/docs/risk_detail_record_schema.json",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CISSP"
+      ],
+      "disposition": "recovered"
+    },
+    "nist-ir8286-risk-register-schema": {
+      "url": "https://csrc.nist.gov/files/pubs/ir/8286/r1/final/docs/risk_register_schema.json",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CISSP",
+        "CRISC"
+      ],
+      "disposition": "recovered"
+    },
+    "nist-ir8286a-r1": {
+      "url": "https://csrc.nist.gov/pubs/ir/8286/a/r1/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CRISC"
+      ],
+      "disposition": "recovered"
+    },
+    "nist-ir8286b-upd1": {
+      "url": "https://csrc.nist.gov/pubs/ir/8286/b/upd1/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CRISC"
+      ],
+      "disposition": "recovered"
+    },
+    "nist-sp-800-53-rev5": {
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "CISA"
+      ],
+      "disposition": "recovered"
+    },
+    "nist-sp800-61r2-retired": {
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "100-160"
+      ],
+      "disposition": "recovered"
+    },
+    "nist-sp80034-r1": {
+      "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CISA"
+      ],
+      "disposition": "recovered"
+    },
+    "nist-sp80053a-r5": {
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:50+00:00",
+      "exams": [
+        "CISA"
+      ],
+      "disposition": "recovered"
+    },
+    "nse-2-cybersecurity-source-2": {
+      "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "NSE-2-CYBERSECURITY"
+      ],
+      "disposition": "recovered"
+    },
+    "nse-i-mssp-security-source-2": {
+      "url": "https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "NSE-I-MSSP-SECURITY"
+      ],
+      "disposition": "recovered"
+    },
+    "nse-i-ot-security-source-3": {
+      "url": "https://csrc.nist.gov/pubs/sp/800/82/r3/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "exams": [
+        "NSE-I-OT-SECURITY"
+      ],
+      "disposition": "recovered"
+    },
+    "openedg-jse-40-01-practice": {
+      "url": "https://ums.edube.org/products/0-jsi-jse-4001-pt",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "JSE-40-01"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://ums.edube.org/products/0-jsi-jse-p",
+      "new_id": "openedg-jse-40-01-practice",
+      "observation": "Confirmed live HTTP 200 with repository request headers; JSE-40-01 practice test kit and readiness tools, single-user paid voucher, high confidence for public metadata only.",
+      "old_url_still_registered": false
+    },
+    "panw-cloud-security-professional-source-2": {
+      "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "PANW-CLOUD-SECURITY-PROFESSIONAL"
+      ],
+      "disposition": "recovered"
+    },
+    "panw-cybersecurity-practitioner-source-2": {
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "PANW-CYBERSECURITY-PRACTITIONER",
+        "NSE-2-CYBERSECURITY",
+        "PANW-SECURITY-OPERATIONS-ARCHITECT",
+        "PANW-CYBERSECURITY-APPRENTICE"
+      ],
+      "disposition": "recovered"
+    },
+    "panw-scm-get-started": {
+      "url": "https://docs.paloaltonetworks.com/strata-cloud-manager/navigation/get-started",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "exams": [
+        "PANW-NETWORK-SECURITY-ANALYST"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable. See panw-scm-get-started-2026-11.",
+      "old_url_still_registered": true
+    },
+    "panw-xsiam-engineer-source-4": {
+      "url": "https://csrc.nist.gov/pubs/sp/800/92/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "PANW-XSIAM-ENGINEER",
+        "PANW-SECURITY-OPERATIONS-ARCHITECT"
+      ],
+      "disposition": "recovered"
+    },
+    "pcad-practice-kit": {
+      "url": "https://ums.edube.org/products/1-pi-pcad-3102-pt",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "exams": [
+        "PCAD-31-02"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://ums.edube.org/products/1-pi-pcad-p",
+      "new_id": "pcad-practice-kit-2026-12",
+      "observation": "PCAD-31-02 TestNow kit, two tests with up to ten launches each. Public outline, paid access untested, high confidence for metadata alone.",
+      "old_url_still_registered": true
+    },
+    "pcad-retake-practice-bundle": {
+      "url": "https://ums.edube.org/products/1-pi-pcad-3102-erpt",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "exams": [
+        "PCAD-31-02"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://ums.edube.org/products/1-pi-pcad-erp",
+      "new_id": "pcad-retake-practice-bundle",
+      "observation": "PCAD-31-02 TestNow exam, retake and practice test. Public outline, paid access untested, high confidence for metadata alone.",
+      "old_url_still_registered": false
+    },
+    "pced-practice-kit": {
+      "url": "https://ums.edube.org/products/pced-practice-test",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "exams": [
+        "PCED-30-02"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://ums.edube.org/products/0-pi-pced-p",
+      "new_id": "pced-practice-kit-2026-12",
+      "observation": "PCED-30-02 TestNow kit, two tests with up to ten launches each. Public outline, paid access untested, high confidence for metadata alone.",
+      "old_url_still_registered": true
+    },
+    "pced-retake-practice-bundle": {
+      "url": "https://ums.edube.org/products/0-pi-pced-3002-erpt",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "exams": [
+        "PCED-30-02"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://ums.edube.org/products/0-pi-pced-erp",
+      "new_id": "pced-retake-practice-bundle",
+      "observation": "PCED-30-02 TestNow exam, retake and practice test. Public outline, paid access untested, high confidence for metadata alone.",
+      "old_url_still_registered": false
+    },
+    "pcei-practice-store": {
+      "url": "https://ums.edube.org/products/pcei-exam-prep",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:53+00:00",
+      "exams": [
+        "PCEI-30-01"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://ums.edube.org/products/0-pi-pcei-p",
+      "new_id": "pcei-practice-store-2026-12",
+      "observation": "PCEI-30-01 TestNow prep, up to 30 test launches. Public outline, paid access untested, high confidence for metadata alone.",
+      "old_url_still_registered": true
+    },
+    "pl-400-official-labs": {
+      "url": "https://github.com/MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "PL-400"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "pluralsight-ab-900": {
+      "url": "https://www.pluralsight.com/paths/microsoft-365-copilot-and-agent-administration-fundamentals-ab-900",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "AB-900"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://www.pluralsight.com/paths/microsoft-365-copilot-and-agent-administration-fundamentals-ab-9",
+      "new_id": "pluralsight-ab-900",
+      "observation": "3 courses 8h51 Public outline, paid access untested, high confidence for metadata alone.",
+      "old_url_still_registered": false
+    },
+    "pluralsight-isc2-cissp-2024-path": {
+      "url": "https://www.pluralsight.com/paths/cisspr-certified-information-systems-security-professional-certification",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "CISSP"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://www.pluralsight.com/paths/cisspr-certified-information-systems-security-professional-certi",
+      "new_id": "pluralsight-isc2-cissp-2024-path",
+      "observation": "16 courses 36h32 Public outline, paid access untested, high confidence for metadata alone.",
+      "old_url_still_registered": false
+    },
+    "pluralsight-pl-900": {
+      "url": "https://www.pluralsight.com/paths/microsoft-power-platform-fundamentals-pl-900",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "PL-900"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://www.pluralsight.com/paths/pl-900-microsoft-power-platform-fundamentals",
+      "new_id": "pluralsight-pl-900",
+      "observation": "Path header 2h46. Public listings differed on the available Power Automate module. Verify subscription access and use the December Microsoft outline for gap checks.",
+      "old_url_still_registered": false
+    },
+    "pluralsight-python-catalog": {
+      "url": "https://www.pluralsight.com/browse/software-development/python",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "PCPP-32-101"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable. See pluralsight-python-essentials.",
+      "old_url_still_registered": true
+    },
+    "pluralsight-splunk-9-security-introduction": {
+      "url": "https://www.pluralsight.com/courses/splunk-9-splunk-security-introduction",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "SPLK-5001"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "posix-2024-ioctl": {
+      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/ioctl.html",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:49+00:00",
+      "exams": [
+        "CLP-12-01"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "sc-300-pluralsight-path": {
+      "url": "https://www.pluralsight.com/paths/microsoft-certified-identity-and-access-administrator-associate-sc-300",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "SC-300"
+      ],
+      "disposition": "replacement",
+      "new_url": "https://www.pluralsight.com/paths/microsoft-certified-identity-and-access-administrator-associate-",
+      "new_id": "sc-300-pluralsight-path",
+      "observation": "4 courses 10h22 Public outline, paid access untested, high confidence for metadata alone.",
+      "old_url_still_registered": false
+    },
+    "sc-500-pluralsight-az500-legacy": {
+      "url": "https://www.pluralsight.com/paths/az-500-microsoft-azure-security-technologies",
+      "retry": "missing",
+      "http": 404,
+      "checked_at": "2026-12-20T18:53:51+00:00",
+      "exams": [
+        "SC-500"
+      ],
+      "disposition": "historical",
+      "reason": "December 20, 2026: Historical URL unavailable.",
+      "old_url_still_registered": true
+    },
+    "splk-5003-source-1": {
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+      "retry": "ok",
+      "http": 200,
+      "checked_at": "2026-12-20T18:53:52+00:00",
+      "exams": [
+        "SPLK-5003",
+        "NSE-I-MSSP-SECURITY",
+        "NSE-5-SECURITY-OPERATIONS",
+        "NSE-7-SECURITY-OPERATIONS",
+        "PANW-SECURITY-OPERATIONS-ARCHITECT",
+        "PANW-XDR-ENGINEER",
+        "PANW-XSIAM-ANALYST",
+        "PANW-XSIAM-ENGINEER",
+        "PANW-XSOAR-ENGINEER",
+        "SY0-701",
+        "CISM"
+      ],
+      "disposition": "recovered"
+    }
+  },
+  "review_packets": {
+    "life": {
+      "AB-210": {
+        "review_input_guide": "9bc2d344e272c6ab8d0c74ac188262c033c4f034fcecba3a7832113401f3b3b9",
+        "review_input_objective": "b3f4c78c37d387e2393eb702d35400259294a5da4ff2265630d37e17ef78fa07",
+        "final_guide": "e6b0ecab46cb6cbbe5ad74886d94e90ee70c54cf2c4b0370a698c99cb1beaf2f",
+        "final_objective": "b3f4c78c37d387e2393eb702d35400259294a5da4ff2265630d37e17ef78fa07"
+      },
+      "AB-250": {
+        "review_input_guide": "76206e5374b1beebafb1e99f94283d4d39f5c450e6e866298681d8d9843acd7a",
+        "review_input_objective": "4f802babc85e04688c86e8d5c8b610a3a54283033943c80621f68a38e80df14a",
+        "final_guide": "a394e43cdeb50f58a8d675be9a7df4f743e7d069a819f509e4914b7355820db8",
+        "final_objective": "4f802babc85e04688c86e8d5c8b610a3a54283033943c80621f68a38e80df14a"
+      },
+      "AB-410": {
+        "review_input_guide": "987ec6ff647813a84239757074209a484bc76ac11b056a3ba3950e2c44610dde",
+        "review_input_objective": "10a00c39305014e09cf5cc332caa0256283d48b7aaef67f11d047b5a16d69303",
+        "final_guide": "ebc212be9b729086c8ef6a3af17fba3c32ace037e49c65c28c5891689ce62a09",
+        "final_objective": "10a00c39305014e09cf5cc332caa0256283d48b7aaef67f11d047b5a16d69303"
+      },
+      "AB-620": {
+        "review_input_guide": "7728bdc8096c572ebd97470cee3517954a0420979b4d221d1cd1e7e3f4e4e1ad",
+        "review_input_objective": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80",
+        "final_guide": "e2747d324be5e722f08006394b08859b7167f43fcc7bb16bbb84fa32aca9a7f0",
+        "final_objective": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80"
+      },
+      "MB-500": {
+        "review_input_guide": "d6bec518eb455a33038deefeee51130d09dff210e2f264af74d6e988058ffdcc",
+        "review_input_objective": "4b603761b892050487dd924e8b2c716cdc44d93dee4984def2d321ff6e8dcc88",
+        "final_guide": "973fa1e5a7dc475ce48ab7c4c648c3b3350a2f3637a963b7cc08bd817bd3a3c2",
+        "final_objective": "4b603761b892050487dd924e8b2c716cdc44d93dee4984def2d321ff6e8dcc88"
+      },
+      "MB-800": {
+        "review_input_guide": "16d6325fc3dd183eb0c75651e2502cb961c0ec81390b7b78a7359e3751d5745e",
+        "review_input_objective": "88be2e6a6e06935631becb6a49f212a5ea72f96c9b0b01f7999b73a58a6bc298",
+        "final_guide": "d0c2622f79475f7bd4e5fc4fba863c28431380c740ebface1c9cbb1a6fc77a2d",
+        "final_objective": "88be2e6a6e06935631becb6a49f212a5ea72f96c9b0b01f7999b73a58a6bc298"
+      },
+      "PL-900": {
+        "review_input_guide": "39682edb36902b4ab02220c70423cb24db27b949d8ba26397686cb76ecd9f7f0",
+        "review_input_objective": "63358b1a13899b97ff3177bb9cefe6ba02237cecdc0405c6f9a5997192dcf14e",
+        "final_guide": "ab8e993a31376da40103e296dc879101e90372477c7e4ca9121ee6797b9e79ad",
+        "final_objective": "63358b1a13899b97ff3177bb9cefe6ba02237cecdc0405c6f9a5997192dcf14e"
+      },
+      "MS-102": {
+        "review_input_guide": "4005f2ab2b1a6ba03a741e92257ab78ca07ef42d742bf8c31be7ee77f0769628",
+        "review_input_objective": "97ce6b34e98fb43947409e8b7997f3de72e6cae7a62102dfdea849bfb177c92a",
+        "final_guide": "73586a56680fce7b948c54fd5aab5f0efb66f1e485e97ee49f213e7840f3d7ea",
+        "final_objective": "97ce6b34e98fb43947409e8b7997f3de72e6cae7a62102dfdea849bfb177c92a"
+      },
+      "ANS-C01": {
+        "review_input_guide": "400fabd12d06198b6d53ed2aeb960d99d9b6eaf6c26d3aa11a1c0b0faaf2fa04",
+        "review_input_objective": "6e641ee1f39d66f182de5da5a84b2664cae1c119bc4377faa184f6de05d64e01",
+        "final_guide": "400fabd12d06198b6d53ed2aeb960d99d9b6eaf6c26d3aa11a1c0b0faaf2fa04",
+        "final_objective": "6e641ee1f39d66f182de5da5a84b2664cae1c119bc4377faa184f6de05d64e01"
+      }
+    },
+    "cloud": {
+      "AB-730": {
+        "review_input_guide": "e00a2cfc5b909c27942749a8846a772b565392f1a804bed24f92c558ee8d2875",
+        "review_input_objective": "2511f7222a02bef9fe9fd9ca6014393ce425720ecdc1a717cd7d27c907f13db4",
+        "final_guide": "e00a2cfc5b909c27942749a8846a772b565392f1a804bed24f92c558ee8d2875",
+        "final_objective": "2511f7222a02bef9fe9fd9ca6014393ce425720ecdc1a717cd7d27c907f13db4"
+      },
+      "DP-750": {
+        "review_input_guide": "bf57e81b23149e6506dec222fd718f4f6b9092c84801603f045dfc4cdf8f4ed1",
+        "review_input_objective": "d44f3f814718f33dd69dd72f48381609f4cde30d0b5c9fe1656380223fb2571e",
+        "final_guide": "bf57e81b23149e6506dec222fd718f4f6b9092c84801603f045dfc4cdf8f4ed1",
+        "final_objective": "d44f3f814718f33dd69dd72f48381609f4cde30d0b5c9fe1656380223fb2571e"
+      },
+      "CKA": {
+        "review_input_guide": "7928d451783e7e18ae09b6ef8f2ab953f8bc16ad7bc0dede1f7809d9fb06f939",
+        "review_input_objective": "e4b196b215d9a8a74203f309fa7b755633fe99955e638e541b3a6eac147d2857",
+        "final_guide": "434b2f49c95cc7ec16fdfabb482e59b670d56cf9ec3af98951fef62eb947c74b",
+        "final_objective": "e4b196b215d9a8a74203f309fa7b755633fe99955e638e541b3a6eac147d2857"
+      },
+      "CKAD": {
+        "review_input_guide": "d3b7f43513d965951e8b27c6bb46e0b53728baad5a24a9b4efbb949deda61992",
+        "review_input_objective": "58b0290b61ba14ad68c02e06bcd2fbec14d23c4e555e69eb67a5615047e02ca1",
+        "final_guide": "de544a250451bbdceb4910d9f468803a32ac13b32e866e63226cc3ddeeb254a5",
+        "final_objective": "58b0290b61ba14ad68c02e06bcd2fbec14d23c4e555e69eb67a5615047e02ca1"
+      },
+      "CKS": {
+        "review_input_guide": "0efc32ba8c5e4835c2f75644d951b36b345d21edd226c6bb4480bd04e63c4d4d",
+        "review_input_objective": "26ca4b0afc590f0df1dbf0ed60a435ce420efc6ac6d4ae95ec41dac302925c98",
+        "final_guide": "a45392c92bfbd88174b886c5c787303702d05fd79ad2d0b01e48641049fc8708",
+        "final_objective": "26ca4b0afc590f0df1dbf0ed60a435ce420efc6ac6d4ae95ec41dac302925c98"
+      },
+      "GES-C02": {
+        "review_input_guide": "52ffb6e3153cc7103f1338acd7a23ba1118e1e94a56ac0553f8fc8a2ff65366a",
+        "review_input_objective": "bbd7f2bfe3728c18acdb71df6136aec088577f9e4af2ea4505d043cbfe734357",
+        "final_guide": "52ffb6e3153cc7103f1338acd7a23ba1118e1e94a56ac0553f8fc8a2ff65366a",
+        "final_objective": "bbd7f2bfe3728c18acdb71df6136aec088577f9e4af2ea4505d043cbfe734357"
+      },
+      "MLA-C01": {
+        "review_input_guide": "6b2a16e55be0189be054578b603a88fa47c7c988b9968b73876af25211316d97",
+        "review_input_objective": "91c5a0ed3fae7d2606bfed410b968599e65b38d058eb0047ef72d7b03e0ab4b7",
+        "final_guide": "8fd8f238c3b21d347ac450fd56dd0ad4672a981418e67afcf12a3002add90761",
+        "final_objective": "91c5a0ed3fae7d2606bfed410b968599e65b38d058eb0047ef72d7b03e0ab4b7"
+      },
+      "MLA-C02": {
+        "review_input_guide": "e0e0d340d1120fcb3c25fca337aea9280532fc8d3c1ffce484569d0592ceb5fd",
+        "review_input_objective": "81bd9db7252f56b633e9666c692b98ad8806a21b3602497b82600522070299d7",
+        "final_guide": "b191084b6982f1e932e9f19f8f1b6ed81e1e7c6b8d0278084413477e4e8786ee",
+        "final_objective": "81bd9db7252f56b633e9666c692b98ad8806a21b3602497b82600522070299d7"
+      },
+      "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL": {
+        "review_input_guide": "63d36ff58504ca6ecbf248def69f841ce8a1f271ee454a748a59857a3743ef8c",
+        "review_input_objective": "90c1a98f80cb5fb4bf172563055256b49ba45f967caa4bbe4a0d5a9b88d124f7",
+        "final_guide": "63d36ff58504ca6ecbf248def69f841ce8a1f271ee454a748a59857a3743ef8c",
+        "final_objective": "90c1a98f80cb5fb4bf172563055256b49ba45f967caa4bbe4a0d5a9b88d124f7"
+      },
+      "DOP-C02": {
+        "review_input_guide": "7950f0e58376e17631a8a6b37be0ea61fd6873d1191998394306d937374d5904",
+        "review_input_objective": "b9484c48770968d736ef141383ef32e85b8f372496e29adeedb9d2d7b4a9f1d9",
+        "final_guide": "d1a9b93c68f7b23753f20449969b6e6d24997c74dc2afb8aa0c2fcad397099a1",
+        "final_objective": "b9484c48770968d736ef141383ef32e85b8f372496e29adeedb9d2d7b4a9f1d9"
+      }
+    },
+    "paths": {
+      "AZ-401": {
+        "review_input_guide": "81db09b4943a6377cc69025402d5499a3ff1072e7da374ca20785c35b6eea8bd",
+        "review_input_objective": "3f481a86887c964f093eda2ad530570309ddf3f501e5018c2ad8a4aa195e42dd",
+        "final_guide": "81db09b4943a6377cc69025402d5499a3ff1072e7da374ca20785c35b6eea8bd",
+        "final_objective": "3f481a86887c964f093eda2ad530570309ddf3f501e5018c2ad8a4aa195e42dd"
+      },
+      "AZ-120": {
+        "review_input_guide": "4f6a97691aa1bfde49db7cd468113691a3531d29a362d8b89da354a3d2dff144",
+        "review_input_objective": "9ef2824a901a8ba33075de4315d56f6bd0c7e9b5887028f27c16e6645e6eb3ff",
+        "final_guide": "4f6a97691aa1bfde49db7cd468113691a3531d29a362d8b89da354a3d2dff144",
+        "final_objective": "9ef2824a901a8ba33075de4315d56f6bd0c7e9b5887028f27c16e6645e6eb3ff"
+      },
+      "AZ-140": {
+        "review_input_guide": "2c942906312f52302368d0396b059b46aa27fdca82c1b8edd2ea878c7736fa7b",
+        "review_input_objective": "d40f010042124a6e28c81a7f783b6127e3b7ebf7bb99d9b3ddfccdd40dcede84",
+        "final_guide": "2c942906312f52302368d0396b059b46aa27fdca82c1b8edd2ea878c7736fa7b",
+        "final_objective": "d40f010042124a6e28c81a7f783b6127e3b7ebf7bb99d9b3ddfccdd40dcede84"
+      },
+      "AZ-700": {
+        "review_input_guide": "24cfee20e55048402781f147c185fa1aefce185f1ebb9dc3155e46f443a23956",
+        "review_input_objective": "949dcb2d1b4bbde19b6f41b69fdf59cf33b52391d4b8010e2a46d6a0c94a98dd",
+        "final_guide": "447478a6b9fe3acbf474a45e8e37d8f0bdc244923bb224a0951cf7dd31dea435",
+        "final_objective": "949dcb2d1b4bbde19b6f41b69fdf59cf33b52391d4b8010e2a46d6a0c94a98dd"
+      },
+      "AB-900": {
+        "review_input_guide": "ef9a74702b6b192360e1ff450d728f829c05dc5b812434989e37d099bd23bd3d",
+        "review_input_objective": "018108511a1adc2906066d50ff9d8a3459e702b1b61f4e973653d6d75ed591ba",
+        "final_guide": "ef9a74702b6b192360e1ff450d728f829c05dc5b812434989e37d099bd23bd3d",
+        "final_objective": "018108511a1adc2906066d50ff9d8a3459e702b1b61f4e973653d6d75ed591ba"
+      },
+      "DP-420": {
+        "review_input_guide": "90dcd2bcce9f0c5eefb5a51a78ab26e8958cfd982a51ad3df8ab4789e6434f3a",
+        "review_input_objective": "f796c1974699f0196b5e60e449409ceb3ccf9cf17b99e92206a1913d220ae351",
+        "final_guide": "90dcd2bcce9f0c5eefb5a51a78ab26e8958cfd982a51ad3df8ab4789e6434f3a",
+        "final_objective": "f796c1974699f0196b5e60e449409ceb3ccf9cf17b99e92206a1913d220ae351"
+      },
+      "DP-700": {
+        "review_input_guide": "2ee7b3d05ec38b290f0d5079227851c8e6cde3325e6f54543dd2896a0875b243",
+        "review_input_objective": "536a8f75830b0951502232b8b1a811524d000a7edf7a745613f46462f7dd3fc5",
+        "final_guide": "2ee7b3d05ec38b290f0d5079227851c8e6cde3325e6f54543dd2896a0875b243",
+        "final_objective": "536a8f75830b0951502232b8b1a811524d000a7edf7a745613f46462f7dd3fc5"
+      },
+      "SC-300": {
+        "review_input_guide": "ed6fa6a00ad63312ef854dcd0385df5155bfa7f671308e3debf9c8ddc098b861",
+        "review_input_objective": "acdea1bdef69bcf46191872ee09a1b309e9e50b1cc8f1a7b739d416af6bb2263",
+        "final_guide": "39aba8e60bb419fe283bd12aa29c6d41dc091ce37f0f1ec8633697ff4c44085a",
+        "final_objective": "acdea1bdef69bcf46191872ee09a1b309e9e50b1cc8f1a7b739d416af6bb2263"
+      },
+      "PL-900": {
+        "review_input_guide": "c7296b6d0e7ec7b303cebda201914a2977a43cc9036014bd6d593d6e15cae8da",
+        "review_input_objective": "63358b1a13899b97ff3177bb9cefe6ba02237cecdc0405c6f9a5997192dcf14e",
+        "final_guide": "ab8e993a31376da40103e296dc879101e90372477c7e4ca9121ee6797b9e79ad",
+        "final_objective": "63358b1a13899b97ff3177bb9cefe6ba02237cecdc0405c6f9a5997192dcf14e"
+      },
+      "MS-102": {
+        "review_input_guide": "540622ab0f76db5637ff7081baadadf8d4f50bc4cc45487063652ce67561bd26",
+        "review_input_objective": "97ce6b34e98fb43947409e8b7997f3de72e6cae7a62102dfdea849bfb177c92a",
+        "final_guide": "73586a56680fce7b948c54fd5aab5f0efb66f1e485e97ee49f213e7840f3d7ea",
+        "final_objective": "97ce6b34e98fb43947409e8b7997f3de72e6cae7a62102dfdea849bfb177c92a"
+      }
+    },
+    "resources": {
+      "220-1202": {
+        "review_input_guide": "a58a11520fc2d28ccdf650711b68d3204e5851877ae4fbf8749b54a58888ee4c",
+        "review_input_objective": "802af49e1791f2aca4dd6fa98b272100badecd2be659ab001325bfb8cb5503c9",
+        "final_guide": "a58a11520fc2d28ccdf650711b68d3204e5851877ae4fbf8749b54a58888ee4c",
+        "final_objective": "802af49e1791f2aca4dd6fa98b272100badecd2be659ab001325bfb8cb5503c9"
+      },
+      "CISSP": {
+        "review_input_guide": "aa4b559badbefb0dac05db83d43583309f74d4cba79f556eab0aca6b3f1fd5e4",
+        "review_input_objective": "6a66cbffa4cbd4c4a75f7a09f831886f52335b6020dc54ff7cb2da5a9544a22c",
+        "final_guide": "aa4b559badbefb0dac05db83d43583309f74d4cba79f556eab0aca6b3f1fd5e4",
+        "final_objective": "6a66cbffa4cbd4c4a75f7a09f831886f52335b6020dc54ff7cb2da5a9544a22c"
+      },
+      "GOOGLE-PROFESSIONAL-MACHINE-LEARNING-ENGINEER": {
+        "review_input_guide": "bdc40652d546c3690b8839bf444766bb503213d0439aa7fc170406cbc2f75629",
+        "review_input_objective": "14f8953554d4c9762d0ac1fc7b0b4449d624895b2e1c3c9d4670009726c5bd5c",
+        "final_guide": "bc66e660d5619a7b50e080ca90aad5ddf48e826f2fdf3964d0b61bac0fc6ffea",
+        "final_objective": "14f8953554d4c9762d0ac1fc7b0b4449d624895b2e1c3c9d4670009726c5bd5c"
+      },
+      "PCPP-32-101": {
+        "review_input_guide": "7cfaa56f44ed967ca01f49703e8fe15a25e89bb3ef5f5257f5d03f55ce9e71f4",
+        "review_input_objective": "899426a902f78aba1471211f0c1eeace8016a66eb8dac3407d013d97cdaafcd6",
+        "final_guide": "abd9d6cce4c9c1688e72ce11729804ffe53e2e6f05b60843923eac0569045754",
+        "final_objective": "899426a902f78aba1471211f0c1eeace8016a66eb8dac3407d013d97cdaafcd6"
+      },
+      "SPLK-5001": {
+        "review_input_guide": "be96f96a967cce5a417162bdcdee1e00300e17965250c98fe2dd9108ad980a3c",
+        "review_input_objective": "a2bd1aa1350f373525e5d2f66cfc38f7023f6b84cf9275f594421412fbd704f5",
+        "final_guide": "be96f96a967cce5a417162bdcdee1e00300e17965250c98fe2dd9108ad980a3c",
+        "final_objective": "a2bd1aa1350f373525e5d2f66cfc38f7023f6b84cf9275f594421412fbd704f5"
+      },
+      "1Z0-830": {
+        "review_input_guide": "9ed3372d646235ca88d689f64f985c1d2797ae6466860cec86332e3e0f33c56d",
+        "review_input_objective": "190f4aa00369d04df712b1479897dc73a90a502008296ba623329e3ff4646f9b",
+        "final_guide": "9ed3372d646235ca88d689f64f985c1d2797ae6466860cec86332e3e0f33c56d",
+        "final_objective": "190f4aa00369d04df712b1479897dc73a90a502008296ba623329e3ff4646f9b"
+      }
+    },
+    "oracle": {
+      "1Z0-1072-26": {
+        "review_input_guide": "d8ffa266a25431765e0fbfb3d53200f43418fc7e46239a47e6266988c68fdf0a",
+        "review_input_objective": "433bbb152df60677ad20a5d641d711d8e193cef3622d04fe30251cb6817b0569",
+        "final_guide": "d8ffa266a25431765e0fbfb3d53200f43418fc7e46239a47e6266988c68fdf0a",
+        "final_objective": "433bbb152df60677ad20a5d641d711d8e193cef3622d04fe30251cb6817b0569"
+      },
+      "1Z0-1067-26": {
+        "review_input_guide": "35b56c08734df09b9ad471511ba9db01de6587cf2bab1892d7060eb7b9c48f8d",
+        "review_input_objective": "9983ac2111374132eff279dc6bea15259f1343383137743d58a0a593ee00a4c3",
+        "final_guide": "35b56c08734df09b9ad471511ba9db01de6587cf2bab1892d7060eb7b9c48f8d",
+        "final_objective": "9983ac2111374132eff279dc6bea15259f1343383137743d58a0a593ee00a4c3"
+      },
+      "1Z0-997-26": {
+        "review_input_guide": "afcdc18f2356a00e768086f6756d1508bfe4d597018436f06dad1bc1430e6a3b",
+        "review_input_objective": "b4c394dda5d89f27be21c751719fec56f4dfea024de4c8484f57f7f8f016713b",
+        "final_guide": "afcdc18f2356a00e768086f6756d1508bfe4d597018436f06dad1bc1430e6a3b",
+        "final_objective": "b4c394dda5d89f27be21c751719fec56f4dfea024de4c8484f57f7f8f016713b"
+      },
+      "1Z0-1084-26": {
+        "review_input_guide": "98d5dbbb06ce136ba28981a214e42050239a07045ea5295bc0b97b8bc97b9bb9",
+        "review_input_objective": "cc4a9b1eccc9d3d84ef44ce27640ec900a13da806831ee1b00c93b4e41b553ed",
+        "final_guide": "98d5dbbb06ce136ba28981a214e42050239a07045ea5295bc0b97b8bc97b9bb9",
+        "final_objective": "cc4a9b1eccc9d3d84ef44ce27640ec900a13da806831ee1b00c93b4e41b553ed"
+      },
+      "1Z0-1109-26": {
+        "review_input_guide": "6c347d3cdcbc54149bbf3428aba56c80e6ff495498ef6e941ae99501fc2aadc1",
+        "review_input_objective": "612091fa8f4d1b3e4ae3308cebefc426376bca96ab30c1904f089fa003ec7334",
+        "final_guide": "6c347d3cdcbc54149bbf3428aba56c80e6ff495498ef6e941ae99501fc2aadc1",
+        "final_objective": "612091fa8f4d1b3e4ae3308cebefc426376bca96ab30c1904f089fa003ec7334"
+      },
+      "1Z0-1124-26": {
+        "review_input_guide": "266fa82147ffdc4acc9e4abd34ac9be4f267832455316f79d40eb377376da82c",
+        "review_input_objective": "eadc92b5507d0cdf761761716bb0a0a7f2da5ed8e01586a4f66b9f9d8277b324",
+        "final_guide": "266fa82147ffdc4acc9e4abd34ac9be4f267832455316f79d40eb377376da82c",
+        "final_objective": "eadc92b5507d0cdf761761716bb0a0a7f2da5ed8e01586a4f66b9f9d8277b324"
+      }
+    },
+    "extract": {
+      "200-901": {
+        "review_input_guide": "c462ec10da814d5be7cda29536f77545daf6970ee822830545b44d7775a8812d",
+        "review_input_objective": "e57d483721ac6ee6e1c3d302988ab89e88812e5ed95dd034e63276dbb67b4bc3",
+        "final_guide": "c462ec10da814d5be7cda29536f77545daf6970ee822830545b44d7775a8812d",
+        "final_objective": "e57d483721ac6ee6e1c3d302988ab89e88812e5ed95dd034e63276dbb67b4bc3"
+      },
+      "CLE-10-01": {
+        "review_input_guide": "3e5d67b63fd9b3a458f125274db980dac8f12d3fb52b673b54f9597af83a3689",
+        "review_input_objective": "6021bd3dcb56d733e9b261169089fe1d484455ada25b39371fc8a13f1d838e31",
+        "final_guide": "3e5d67b63fd9b3a458f125274db980dac8f12d3fb52b673b54f9597af83a3689",
+        "final_objective": "6021bd3dcb56d733e9b261169089fe1d484455ada25b39371fc8a13f1d838e31"
+      },
+      "CPP-22-02": {
+        "review_input_guide": "75131515dfed7e150516d207c6c2c409d19853ad4b6d2de18022edd64f18ea57",
+        "review_input_objective": "a1a1e663aaace30a2aebb9a5ae31f3c4458381db1348f70f6c87aba352991c6b",
+        "final_guide": "75131515dfed7e150516d207c6c2c409d19853ad4b6d2de18022edd64f18ea57",
+        "final_objective": "a1a1e663aaace30a2aebb9a5ae31f3c4458381db1348f70f6c87aba352991c6b"
+      },
+      "CPA-21-02": {
+        "review_input_guide": "6acafa5f00f55ad279291521b0f84d72a7dee742278c7c70c16e2e533f555432",
+        "review_input_objective": "17550f46f29f74479a1dfb3b01cda915137463347d1c86c2a5a4e981223fa13e",
+        "final_guide": "6acafa5f00f55ad279291521b0f84d72a7dee742278c7c70c16e2e533f555432",
+        "final_objective": "17550f46f29f74479a1dfb3b01cda915137463347d1c86c2a5a4e981223fa13e"
+      },
+      "DATABRICKS-GENERATIVE-AI-ENGINEER-ASSOCIATE": {
+        "review_input_guide": "401a2bf605222c9f76e29334a75e60c3dbe3f007bb68280bb9d73495d90cd346",
+        "review_input_objective": "a47e863fa23c1ae501d227ee36016714d90205d29a737e257cc8b63ca7d893dc",
+        "final_guide": "401a2bf605222c9f76e29334a75e60c3dbe3f007bb68280bb9d73495d90cd346",
+        "final_objective": "a47e863fa23c1ae501d227ee36016714d90205d29a737e257cc8b63ca7d893dc"
+      },
+      "GOOGLE-PROFESSIONAL-CLOUD-ARCHITECT": {
+        "review_input_guide": "e76d0cb8270654210e8a25fa0a65bf4847faa7ee111e7dd0255d6a758936fba1",
+        "review_input_objective": "fceaa0587ed0fa26fcf66a037a2abb7e4103231cccb6ad9052153ca3cb328ec2",
+        "final_guide": "f0dfceb94eb113a22c89a8cc1700ea44296f600fa261df5038df6d09cd7c7897",
+        "final_objective": "fceaa0587ed0fa26fcf66a037a2abb7e4103231cccb6ad9052153ca3cb328ec2"
+      },
+      "TERRAFORM-AUTHORING-OPERATIONS-PROFESSIONAL": {
+        "review_input_guide": "79b4a20b4d59a54445b219c41aa04e47950263bdbc82962c9b664b6d62f80b6c",
+        "review_input_objective": "bffbb1760b01378fc12777096f010256534f6177a4247520f6a0db1c08c56c68",
+        "final_guide": "3e3a9f4fe6346df8b708dee37c4311f70aaf75a9e5b27223515f895b97b42071",
+        "final_objective": "bffbb1760b01378fc12777096f010256534f6177a4247520f6a0db1c08c56c68"
+      }
+    },
+    "recheck1": {
+      "AB-210": {
+        "review_input_guide": "e6b0ecab46cb6cbbe5ad74886d94e90ee70c54cf2c4b0370a698c99cb1beaf2f",
+        "review_input_objective": "b3f4c78c37d387e2393eb702d35400259294a5da4ff2265630d37e17ef78fa07",
+        "final_guide": "e6b0ecab46cb6cbbe5ad74886d94e90ee70c54cf2c4b0370a698c99cb1beaf2f",
+        "final_objective": "b3f4c78c37d387e2393eb702d35400259294a5da4ff2265630d37e17ef78fa07"
+      },
+      "AB-250": {
+        "review_input_guide": "a394e43cdeb50f58a8d675be9a7df4f743e7d069a819f509e4914b7355820db8",
+        "review_input_objective": "4f802babc85e04688c86e8d5c8b610a3a54283033943c80621f68a38e80df14a",
+        "final_guide": "a394e43cdeb50f58a8d675be9a7df4f743e7d069a819f509e4914b7355820db8",
+        "final_objective": "4f802babc85e04688c86e8d5c8b610a3a54283033943c80621f68a38e80df14a"
+      },
+      "AB-410": {
+        "review_input_guide": "ebc212be9b729086c8ef6a3af17fba3c32ace037e49c65c28c5891689ce62a09",
+        "review_input_objective": "10a00c39305014e09cf5cc332caa0256283d48b7aaef67f11d047b5a16d69303",
+        "final_guide": "ebc212be9b729086c8ef6a3af17fba3c32ace037e49c65c28c5891689ce62a09",
+        "final_objective": "10a00c39305014e09cf5cc332caa0256283d48b7aaef67f11d047b5a16d69303"
+      },
+      "AB-620": {
+        "review_input_guide": "e2747d324be5e722f08006394b08859b7167f43fcc7bb16bbb84fa32aca9a7f0",
+        "review_input_objective": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80",
+        "final_guide": "e2747d324be5e722f08006394b08859b7167f43fcc7bb16bbb84fa32aca9a7f0",
+        "final_objective": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80"
+      },
+      "MB-500": {
+        "review_input_guide": "973fa1e5a7dc475ce48ab7c4c648c3b3350a2f3637a963b7cc08bd817bd3a3c2",
+        "review_input_objective": "4b603761b892050487dd924e8b2c716cdc44d93dee4984def2d321ff6e8dcc88",
+        "final_guide": "973fa1e5a7dc475ce48ab7c4c648c3b3350a2f3637a963b7cc08bd817bd3a3c2",
+        "final_objective": "4b603761b892050487dd924e8b2c716cdc44d93dee4984def2d321ff6e8dcc88"
+      },
+      "MB-800": {
+        "review_input_guide": "d0c2622f79475f7bd4e5fc4fba863c28431380c740ebface1c9cbb1a6fc77a2d",
+        "review_input_objective": "88be2e6a6e06935631becb6a49f212a5ea72f96c9b0b01f7999b73a58a6bc298",
+        "final_guide": "d0c2622f79475f7bd4e5fc4fba863c28431380c740ebface1c9cbb1a6fc77a2d",
+        "final_objective": "88be2e6a6e06935631becb6a49f212a5ea72f96c9b0b01f7999b73a58a6bc298"
+      },
+      "MS-102": {
+        "review_input_guide": "73586a56680fce7b948c54fd5aab5f0efb66f1e485e97ee49f213e7840f3d7ea",
+        "review_input_objective": "97ce6b34e98fb43947409e8b7997f3de72e6cae7a62102dfdea849bfb177c92a",
+        "final_guide": "73586a56680fce7b948c54fd5aab5f0efb66f1e485e97ee49f213e7840f3d7ea",
+        "final_objective": "97ce6b34e98fb43947409e8b7997f3de72e6cae7a62102dfdea849bfb177c92a"
+      },
+      "PL-900": {
+        "review_input_guide": "ab8e993a31376da40103e296dc879101e90372477c7e4ca9121ee6797b9e79ad",
+        "review_input_objective": "63358b1a13899b97ff3177bb9cefe6ba02237cecdc0405c6f9a5997192dcf14e",
+        "final_guide": "ab8e993a31376da40103e296dc879101e90372477c7e4ca9121ee6797b9e79ad",
+        "final_objective": "63358b1a13899b97ff3177bb9cefe6ba02237cecdc0405c6f9a5997192dcf14e"
+      },
+      "AZ-120": {
+        "review_input_guide": "4f6a97691aa1bfde49db7cd468113691a3531d29a362d8b89da354a3d2dff144",
+        "review_input_objective": "9ef2824a901a8ba33075de4315d56f6bd0c7e9b5887028f27c16e6645e6eb3ff",
+        "final_guide": "4f6a97691aa1bfde49db7cd468113691a3531d29a362d8b89da354a3d2dff144",
+        "final_objective": "9ef2824a901a8ba33075de4315d56f6bd0c7e9b5887028f27c16e6645e6eb3ff"
+      }
+    },
+    "recheck2": {
+      "AZ-700": {
+        "review_input_guide": "447478a6b9fe3acbf474a45e8e37d8f0bdc244923bb224a0951cf7dd31dea435",
+        "review_input_objective": "949dcb2d1b4bbde19b6f41b69fdf59cf33b52391d4b8010e2a46d6a0c94a98dd",
+        "final_guide": "447478a6b9fe3acbf474a45e8e37d8f0bdc244923bb224a0951cf7dd31dea435",
+        "final_objective": "949dcb2d1b4bbde19b6f41b69fdf59cf33b52391d4b8010e2a46d6a0c94a98dd"
+      },
+      "SC-300": {
+        "review_input_guide": "39aba8e60bb419fe283bd12aa29c6d41dc091ce37f0f1ec8633697ff4c44085a",
+        "review_input_objective": "acdea1bdef69bcf46191872ee09a1b309e9e50b1cc8f1a7b739d416af6bb2263",
+        "final_guide": "39aba8e60bb419fe283bd12aa29c6d41dc091ce37f0f1ec8633697ff4c44085a",
+        "final_objective": "acdea1bdef69bcf46191872ee09a1b309e9e50b1cc8f1a7b739d416af6bb2263"
+      },
+      "PCPP-32-101": {
+        "review_input_guide": "abd9d6cce4c9c1688e72ce11729804ffe53e2e6f05b60843923eac0569045754",
+        "review_input_objective": "899426a902f78aba1471211f0c1eeace8016a66eb8dac3407d013d97cdaafcd6",
+        "final_guide": "abd9d6cce4c9c1688e72ce11729804ffe53e2e6f05b60843923eac0569045754",
+        "final_objective": "899426a902f78aba1471211f0c1eeace8016a66eb8dac3407d013d97cdaafcd6"
+      },
+      "DOP-C02": {
+        "review_input_guide": "d1a9b93c68f7b23753f20449969b6e6d24997c74dc2afb8aa0c2fcad397099a1",
+        "review_input_objective": "b9484c48770968d736ef141383ef32e85b8f372496e29adeedb9d2d7b4a9f1d9",
+        "final_guide": "d1a9b93c68f7b23753f20449969b6e6d24997c74dc2afb8aa0c2fcad397099a1",
+        "final_objective": "b9484c48770968d736ef141383ef32e85b8f372496e29adeedb9d2d7b4a9f1d9"
+      },
+      "MLA-C01": {
+        "review_input_guide": "8fd8f238c3b21d347ac450fd56dd0ad4672a981418e67afcf12a3002add90761",
+        "review_input_objective": "91c5a0ed3fae7d2606bfed410b968599e65b38d058eb0047ef72d7b03e0ab4b7",
+        "final_guide": "8fd8f238c3b21d347ac450fd56dd0ad4672a981418e67afcf12a3002add90761",
+        "final_objective": "91c5a0ed3fae7d2606bfed410b968599e65b38d058eb0047ef72d7b03e0ab4b7"
+      },
+      "MLA-C02": {
+        "review_input_guide": "b191084b6982f1e932e9f19f8f1b6ed81e1e7c6b8d0278084413477e4e8786ee",
+        "review_input_objective": "81bd9db7252f56b633e9666c692b98ad8806a21b3602497b82600522070299d7",
+        "final_guide": "b191084b6982f1e932e9f19f8f1b6ed81e1e7c6b8d0278084413477e4e8786ee",
+        "final_objective": "81bd9db7252f56b633e9666c692b98ad8806a21b3602497b82600522070299d7"
+      },
+      "CKA": {
+        "review_input_guide": "434b2f49c95cc7ec16fdfabb482e59b670d56cf9ec3af98951fef62eb947c74b",
+        "review_input_objective": "e4b196b215d9a8a74203f309fa7b755633fe99955e638e541b3a6eac147d2857",
+        "final_guide": "434b2f49c95cc7ec16fdfabb482e59b670d56cf9ec3af98951fef62eb947c74b",
+        "final_objective": "e4b196b215d9a8a74203f309fa7b755633fe99955e638e541b3a6eac147d2857"
+      },
+      "CKAD": {
+        "review_input_guide": "de544a250451bbdceb4910d9f468803a32ac13b32e866e63226cc3ddeeb254a5",
+        "review_input_objective": "58b0290b61ba14ad68c02e06bcd2fbec14d23c4e555e69eb67a5615047e02ca1",
+        "final_guide": "de544a250451bbdceb4910d9f468803a32ac13b32e866e63226cc3ddeeb254a5",
+        "final_objective": "58b0290b61ba14ad68c02e06bcd2fbec14d23c4e555e69eb67a5615047e02ca1"
+      },
+      "CKS": {
+        "review_input_guide": "a45392c92bfbd88174b886c5c787303702d05fd79ad2d0b01e48641049fc8708",
+        "review_input_objective": "26ca4b0afc590f0df1dbf0ed60a435ce420efc6ac6d4ae95ec41dac302925c98",
+        "final_guide": "a45392c92bfbd88174b886c5c787303702d05fd79ad2d0b01e48641049fc8708",
+        "final_objective": "26ca4b0afc590f0df1dbf0ed60a435ce420efc6ac6d4ae95ec41dac302925c98"
+      }
+    },
+    "recheck3": {
+      "TERRAFORM-AUTHORING-OPERATIONS-PROFESSIONAL": {
+        "review_input_guide": "3e3a9f4fe6346df8b708dee37c4311f70aaf75a9e5b27223515f895b97b42071",
+        "review_input_objective": "bffbb1760b01378fc12777096f010256534f6177a4247520f6a0db1c08c56c68",
+        "final_guide": "3e3a9f4fe6346df8b708dee37c4311f70aaf75a9e5b27223515f895b97b42071",
+        "final_objective": "bffbb1760b01378fc12777096f010256534f6177a4247520f6a0db1c08c56c68"
+      },
+      "GOOGLE-PROFESSIONAL-CLOUD-ARCHITECT": {
+        "review_input_guide": "f0dfceb94eb113a22c89a8cc1700ea44296f600fa261df5038df6d09cd7c7897",
+        "review_input_objective": "fceaa0587ed0fa26fcf66a037a2abb7e4103231cccb6ad9052153ca3cb328ec2",
+        "final_guide": "f0dfceb94eb113a22c89a8cc1700ea44296f600fa261df5038df6d09cd7c7897",
+        "final_objective": "fceaa0587ed0fa26fcf66a037a2abb7e4103231cccb6ad9052153ca3cb328ec2"
+      },
+      "GOOGLE-PROFESSIONAL-MACHINE-LEARNING-ENGINEER": {
+        "review_input_guide": "bc66e660d5619a7b50e080ca90aad5ddf48e826f2fdf3964d0b61bac0fc6ffea",
+        "review_input_objective": "14f8953554d4c9762d0ac1fc7b0b4449d624895b2e1c3c9d4670009726c5bd5c",
+        "final_guide": "bc66e660d5619a7b50e080ca90aad5ddf48e826f2fdf3964d0b61bac0fc6ffea",
+        "final_objective": "14f8953554d4c9762d0ac1fc7b0b4449d624895b2e1c3c9d4670009726c5bd5c"
+      },
+      "GES-C02": {
+        "review_input_guide": "52ffb6e3153cc7103f1338acd7a23ba1118e1e94a56ac0553f8fc8a2ff65366a",
+        "review_input_objective": "bbd7f2bfe3728c18acdb71df6136aec088577f9e4af2ea4505d043cbfe734357",
+        "final_guide": "52ffb6e3153cc7103f1338acd7a23ba1118e1e94a56ac0553f8fc8a2ff65366a",
+        "final_objective": "bbd7f2bfe3728c18acdb71df6136aec088577f9e4af2ea4505d043cbfe734357"
+      },
+      "SPLK-5001": {
+        "review_input_guide": "be96f96a967cce5a417162bdcdee1e00300e17965250c98fe2dd9108ad980a3c",
+        "review_input_objective": "a2bd1aa1350f373525e5d2f66cfc38f7023f6b84cf9275f594421412fbd704f5",
+        "final_guide": "be96f96a967cce5a417162bdcdee1e00300e17965250c98fe2dd9108ad980a3c",
+        "final_objective": "a2bd1aa1350f373525e5d2f66cfc38f7023f6b84cf9275f594421412fbd704f5"
+      },
+      "MB-330": {
+        "review_input_guide": "5d2fa5061cfab2b803169f5f1539a71c82efdc246761fe4275f28f061aec74a8",
+        "review_input_objective": "5878ae23ebaad7d65dc7e9d36f2e305fdfee592a5975c15eb9673ad3ae1f9e65",
+        "final_guide": "5d2fa5061cfab2b803169f5f1539a71c82efdc246761fe4275f28f061aec74a8",
+        "final_objective": "5878ae23ebaad7d65dc7e9d36f2e305fdfee592a5975c15eb9673ad3ae1f9e65"
+      },
+      "NSE-4-FORTIOS": {
+        "review_input_guide": "d79df201b4d135a5ff1b82bcf16bb19032ea3aeb4c701f0909c2f24afb507c2e",
+        "review_input_objective": "a1bc779b760e1373ce480549181be9cfcace6b1ab081a3eb5c6832d98160ea5b",
+        "final_guide": "d79df201b4d135a5ff1b82bcf16bb19032ea3aeb4c701f0909c2f24afb507c2e",
+        "final_objective": "a1bc779b760e1373ce480549181be9cfcace6b1ab081a3eb5c6832d98160ea5b"
+      },
+      "GH-900": {
+        "review_input_guide": "e5c186c65964d4665fae500bc4e8c2823db4eb01553c9f2ecaf2cba6fd6c1822",
+        "review_input_objective": "bd1c323a21723f8479a7b79ec41a576044ebe6afbc5bf57715acf431fe90828b",
+        "final_guide": "e5c186c65964d4665fae500bc4e8c2823db4eb01553c9f2ecaf2cba6fd6c1822",
+        "final_objective": "bd1c323a21723f8479a7b79ec41a576044ebe6afbc5bf57715acf431fe90828b"
+      }
+    }
+  },
+  "faq_sha256": "634dea1554112817a7af8d1946c96ebfbb493b15089340e5ee309a5b1029173c"
+}

@@ -5,10 +5,10 @@ official_blueprint: https://learn.microsoft.com/en-us/credentials/certifications
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
-review_status: source-validated
-last_verified: 2026-10-28
-upcoming_change_status: scheduled
-upcoming_change_checked: 2026-11-20
+review_status: review-required
+last_verified: 2026-12-20
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-20
 ---
 
 # MB-800 Microsoft Dynamics 365 Business Central Functional Consultant Study Guide
@@ -17,13 +17,12 @@ upcoming_change_checked: 2026-11-20
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles this complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-04.md#mb-800) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#mb-800-coverage-record). Source limits and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800) is authoritative.
 
-**Current baseline:** Skills measured as of June 30, 2026.<br>
-**Upcoming English outline — December 18, 2026.** Use the current objective map for preparation before that date. Check the language and version for your appointment. The [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-05.md#mb-800) identify the announced edition and its domain weights.<br>
+**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800) now lists these skills. **VERIFY CURRENT** for other languages. The December 20 check covers scope, with full technical and human review pending.<br>
 **Lifecycle:** The [Business Central Functional Consultant Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-functional-consultant-associate/) is active, renews every 12 months, and has no announced retirement. The exam is 100 minutes, is offered in eight languages, and has a free Practice Assessment.<br>
 **Recent blueprint change:** The June 2026 update removed the standalone integration objective, added Copilot and agent setup, substantially revised core setup/basic operations, increased operations weighting, and added inventory transactions. Older courses remain useful only after this gap check.<br>
 **Official source:** [MB-800 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800)
 
-The [September deep-review report](../docs/research/2026-09-28-mb-800-deep-review.md) maps all **123 detailed objectives**, explains source corrections and records the limits of this review. The June baseline is unchanged; the older condensed snapshot has been archived.
+The [September deep-review report](../docs/research/2026-09-28-mb-800-deep-review.md) maps all **123 detailed objectives**, explains source corrections and records the limits of this review. That mapping covers the June edition. Use the December wording for recurring journals and dimension correction.
 
 ## How to use this guide
 
@@ -116,9 +115,9 @@ An account-type default applies across a category of accounts; an individual acc
 
 Priorities resolve competing sources per source code, rather than changing the account-versus-type override. Configure the source code and source priorities, then test customer/item/location conflicts and both header-first and line-first entry. Inspect actual line dimensions and any overwrite prompt before posting. This is a proposed sandbox check, not an executed configuration.
 
-Default-dimension priorities resolve competing defaults. Dimension combinations can block a complete pair or selected values. Test documents containing multiple sources because headers, lines and account types may contribute different defaults. Use the Dimension Correction Tool for supported posted-entry corrections with approval and audit evidence; it does not rewrite every operational fact or replace preventive validation.
+Default-dimension priorities resolve competing defaults. Dimension combinations can block a complete pair or selected values. Test documents containing multiple sources because headers, lines and account types may contribute different defaults. Use the Dimension Correction feature for supported posted-entry corrections with approval and audit evidence; it does not rewrite every operational fact or replace preventive validation.
 
-**Posted dimension correction has a defined scope.** The [Dimension Correction Tool](https://learn.microsoft.com/en-us/dynamics365/business-central/finance-troubleshooting-correcting-dimensions) changes G/L entries, not the dimensions on their customer, vendor or item subledger entries. Select and validate the intended entry set, check the required permission, retain the correction history, and decide whether to update analysis views. Cost-accounting synchronization needs separate attention. Reports based on different ledgers can therefore show different dimension allocations after a valid correction.
+**Posted dimension correction has a defined scope.** The [Dimension Correction feature](https://learn.microsoft.com/en-us/dynamics365/business-central/finance-troubleshooting-correcting-dimensions) changes G/L entries, not the dimensions on their customer, vendor or item subledger entries. Select and validate the intended entry set, check the required permission, retain the correction history, and decide whether to update analysis views. Cost-accounting synchronization needs separate attention. Reports based on different ledgers can therefore show different dimension allocations after a valid correction.
 
 ### Manage approvals with workflows
 
@@ -131,6 +130,8 @@ Power Automate can orchestrate adjacent cross-system work, but the native workfl
 ---
 
 ## 2. Configure financials
+
+**Recurring journal check.** For monthly rent, inspect the recurring method, next posting date and amount after the first posting. If the expense is correct but the department is wrong, review the posted general ledger entries for dimension correction. Posting another rent journal would duplicate the expense.
 
 ### Financial policy and chart of accounts
 

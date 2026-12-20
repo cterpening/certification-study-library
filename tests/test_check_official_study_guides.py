@@ -515,9 +515,37 @@ class ObjectiveExtractionTests(unittest.TestCase):
         )
         self.assertEqual([], status["upcoming_announcements"])
 
+    def test_oracle_outcomes_exclude_promotion_and_audience(self) -> None:
+        description = (
+            "<p>Welcome</p><h2>Upon completion of this Learning Path, you will be able to</h2>"
+            "<p>Write classes</p><p>Use modules</p><p>Handle exceptions</p>"
+            "<p>This course is intended for those who:</p><p>Know Java</p>"
+        )
+        self.assertEqual(monitor.oracle_scope_lines({"description": description}),
+                         ["Write classes", "Use modules", "Handle exceptions"])
+
+    def test_existing_uppercase_baseline_on_case_sensitive_runner(self) -> None:
+        directory = Path("snapshots")
+        legacy = directory / "COF-C03-official-objectives.txt"
+        with patch.object(Path, "exists", return_value=False), patch.object(
+            Path, "is_file", autospec=True, side_effect=lambda p: p.name == legacy.name
+        ):
+            self.assertEqual(monitor.snapshot_path(directory, "COF-C03").name, legacy.name)
+            self.assertEqual(monitor.snapshot_path(directory, "AZ-900").name,
+                             "az-900-official-objectives.txt")
+
+    def test_dated_skills_at_a_glance(self) -> None:
+        heading = "Skills at a glance as of January 2026"
+        body = "<p>See skills at a glance</p><h2>" + heading + "</h2>"
+        body += "".join(f"<p>Task {n}</p>" for n in range(12))
+        body += "<h2>Change log</h2><p>Older version</p>"
+        expected = [heading, *(f"Task {n}" for n in range(12))]
+        self.assertEqual(monitor.extract_skills_section(body).splitlines(), expected)
+
     def test_extracts_cisco_exam_baseline_and_status(self) -> None:
         body = """
         <html><body><main>
+          <p>200-301 CCNA - Cisco</p><p>Ask Cisco</p>
           <h1>200-301 CCNA</h1><h2>Cisco Certified Network Associate</h2>
           <h2>Overview</h2>
           <p>Implementing and Administering Cisco Solutions (200-301 CCNA)
@@ -529,6 +557,7 @@ class ObjectiveExtractionTests(unittest.TestCase):
           <h3>Duration</h3><p>120 minutes</p>
           <h3>Price</h3><p>$US300</p>
           <h2>Prepare for your exam</h2><p>Cisco U. learning path</p>
+          <h2>12 Days of Learning</h2><p>Sign up today</p>
           <h2>Get the most from your learning journey</h2>
           <p>Do not include this text.</p>
         </main></body></html>
@@ -537,7 +566,8 @@ class ObjectiveExtractionTests(unittest.TestCase):
         objectives = monitor.extract_cisco_objectives(body)
         status = monitor.extract_cisco_status(body)
 
-        self.assertIn("200-301 CCNA", objectives)
+        self.assertTrue(objectives.startswith("200-301 CCNA\n"))
+        self.assertNotIn("Sign up today", objectives)
         self.assertIn("Automation and programmability", objectives)
         self.assertNotIn("Do not include this text", objectives)
         self.assertIn("Duration: 120 minutes", status["skills_versions"])

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-10-28
-upcoming_change_status: scheduled
-upcoming_change_checked: 2026-11-20
+last_verified: 2026-12-20
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-20
 ---
 
 # AB-250 Transforming Contact Center Experiences with AI in Dynamics 365 Study Guide
@@ -17,8 +17,7 @@ upcoming_change_checked: 2026-11-20
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The October 28, 2026 team refresh reconciles this complete guide and detailed objectives with current public exam, product and learning evidence. See the [October group report](../docs/research/2026-10-28-microsoft-refresh-group-04.md#ab-250) and [sources-and-objectives record](../docs/SOURCE-VALIDATION.md#ab-250-coverage-record). Source limits and unexecuted exercises remain explicit. This is not human review or live product validation. The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250) is authoritative.
 
-**Current baseline:** Official study guide last updated May 15, 2026; Microsoft publishes no separate skills-effective date.<br>
-**Upcoming English outline — December 18, 2026.** Use the current objective map for preparation before that date. Check the language and version for your appointment. The [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-01.md#ab-250) identify the announced edition and its domain weights.<br>
+**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250) now lists these skills. **VERIFY CURRENT** for other languages. The December 20 check covers scope, with full technical and human review pending.<br>
 **Lifecycle:** The [Dynamics 365 Contact Center AI Engineer Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-contact-center-ai-engineer-associate/) lists a 120-minute exam in seven languages. **VERIFY CURRENT:** Microsoft now lists a Practice Assessment through AI Skills Navigator; sign-in is required to launch it. The public [credential page](https://learn.microsoft.com/en-us/credentials/certifications/d365-contact-center-ai-engineer-associate/) establishes availability. The signed-in assessment and its questions were not accessed.<br>
 **Transition:** Microsoft added AB-250 to partner skilling after MB-240 retired, but [explicitly says it is not a direct replacement](https://learn.microsoft.com/en-us/partner-center/announcements/2026-july).<br>
 **Official source:** [AB-250 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250)
@@ -27,7 +26,7 @@ upcoming_change_checked: 2026-11-20
 
 **Practice check.** For a proactive engagement cancellation, identify what is being cancelled before selecting the ID. Microsoft directs a delivery task to CCaaS_CancelProactiveEngagement with DeliveryTaskId, and a scheduled callback to the same API with CallbackConversationId. [Deprecations in Dynamics 365 Contact Center | Microsoft Learn](https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/deprecations-contact-center)
 
-The [September 28 deep review](../docs/research/2026-09-28-ab-250-deep-review.md) maps all **119 detailed objectives**. Their wording is unchanged; the old accepted snapshot used different heading, bullet and wrapping formats. This review adds six worked examples, ten labs and answers to 48 original checks. Only offline arithmetic/set checks were executed; tenant, telephony, campaign, agent, SDK and paid-course exercises remain unexecuted.
+The [September 28 deep review](../docs/research/2026-09-28-ab-250-deep-review.md) maps the **119 objectives in the September edition**. This review adds six worked examples, ten labs and answers to 48 original checks. Only offline arithmetic/set checks were executed; tenant, telephony, campaign, agent, SDK and paid-course exercises remain unexecuted.
 
 **VERIFY CURRENT — checked October 28, 2026:** The [Contact Center migration plan](https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/migrate-from-azure-communication-services) and [deprecation ledger](https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/deprecations-contact-center) retain September 30, 2028 end of service for affected ACS-dependent channels. Their new-customer number restrictions still differ: September 30, 2026 in the plan and September 23 in the ledger. The current [ACS retirement guide](https://learn.microsoft.com/en-us/azure/communication-services/acs-retirement-and-breaking-changes-guide) describes restrictions beginning October 23, 2026 for retiring services and customers without an ACS resource created before that date; supported Teams-aligned scenarios are excluded from those onboarding restrictions. Its number-management and SMS FAQ still uses existing-phone-number eligibility wording. These are materially different date and eligibility statements, not interchangeable definitions of a sign-up cutoff.
 
@@ -65,6 +64,8 @@ Use a nonproduction environment and synthetic customers. Draw an end-to-end conv
 ---
 
 ## 1. Deploy Dynamics 365 Contact Center
+
+**Administration drill.** Simulate a journey and use the Diagnose Dashboard to investigate a conversation that waited despite an available representative. Compare classification, queue membership, presence and capacity with a successful assignment. For the analytics objective, locate both the Quality Assurance agent and the Quality Evaluation agent tasks in the official outline. **VERIFY CURRENT** before treating these labels as separate products or assuming identical controls. The exact mapping to tenant features remains unresolved. Choose a synthetic conversation and a quality rule, specify who reviews a disputed result and record the evidence that would justify changing the rule. A routing trace alone cannot tell you whether a representative followed the script.
 
 ### Choose the architecture and deployment mode
 
@@ -413,7 +414,7 @@ The six worked examples are offline models. No calls, messages, campaigns, credi
 
 1. When does standalone differ from embedded Contact Center mode?
 2. What must a CRM/CCaaS connector contract define?
-3. How do simulation and Health Agent support safer operations?
+3. How would you use simulation and the Diagnose Dashboard to investigate routing?
 4. Which Contact Center artifacts require solution/ALM planning?
 5. How do roles, personas and capacity profiles differ?
 6. What connects a channel interaction to unified routing?
