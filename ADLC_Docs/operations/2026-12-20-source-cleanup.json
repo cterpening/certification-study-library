@@ -1,0 +1,565 @@
+{
+  "checked_on": "2026-12-20",
+  "scope": "34 missing catalog links, one timed-out package page and one closed course. Retired sources point to available alternatives for the topic, not necessarily equivalent products. No paid content or lab execution.",
+  "changes": [
+    {
+      "source_id": "cks134-curriculum-pdf",
+      "previous_url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKS_Curriculum%20v1.34.pdf",
+      "action": "retire",
+      "reference_id": "cncf-cks-curriculum-2026-11",
+      "reference_url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKS_Curriculum.pdf",
+      "evidence": "High confidence. CNCF PDF confirmed through direct HTTPS and parsed first page. Current CKS curriculum, not evidence for historical v1.34 contents."
+    },
+    {
+      "source_id": "aws-proton-retirement",
+      "previous_url": "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html",
+      "action": "retire",
+      "reference_id": "aws-proton-retirement-2026-12",
+      "reference_url": "https://docs.aws.amazon.com/general/latest/gr/full_shutdown_services.html",
+      "evidence": "High confidence. AWS General Reference lists AWS Proton full shutdown on October 7, 2026."
+    },
+    {
+      "source_id": "aws-clf-c02-well-architected",
+      "previous_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
+      "action": "retire",
+      "reference_id": "aws-clf-c02-well-architected-2026-11",
+      "reference_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/definitions.html",
+      "evidence": "High confidence. AWS Definitions explicitly names the six framework pillars."
+    },
+    {
+      "source_id": "aws-clf-c02-containers",
+      "previous_url": "https://docs.aws.amazon.com/decision-guides/latest/containers-on-aws-how-to-choose/containers-on-aws-how-to-choose.html",
+      "action": "replace",
+      "reference_id": "aws-clf-c02-containers",
+      "reference_url": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-container-service.html",
+      "evidence": "High confidence. AWS decision guide compares ECS, EKS and adjacent container services."
+    },
+    {
+      "source_id": "aws-clf-c02-storage",
+      "previous_url": "https://docs.aws.amazon.com/decision-guides/latest/storage-on-aws-how-to-choose/aws-storage-how-to-choose.html",
+      "action": "replace",
+      "reference_id": "aws-clf-c02-storage",
+      "reference_url": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html",
+      "evidence": "High confidence. AWS decision guide compares object, block and file storage including S3."
+    },
+    {
+      "source_id": "aws-mla-c01-blueprint",
+      "previous_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html",
+      "action": "retire",
+      "reference_id": "aws-mla-c01-pdf-static",
+      "reference_url": "https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf",
+      "evidence": "High confidence. Static AWS MLA-C01 PDF v1.0 page 4 lists all four C01 domains (28/26/22/24%). Historical only. Retain original HTML provenance in retired metadata and do not substitute MLA-C02."
+    },
+    {
+      "source_id": "aws-mla-c01-domain1",
+      "previous_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain1.html",
+      "action": "retire",
+      "reference_id": "aws-mla-c01-pdf-static",
+      "reference_url": "https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf",
+      "evidence": "High confidence. Static AWS MLA-C01 PDF v1.0 page 4 lists all four C01 domains (28/26/22/24%). Historical only. Retain original HTML provenance in retired metadata and do not substitute MLA-C02."
+    },
+    {
+      "source_id": "aws-mla-c01-domain2",
+      "previous_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain2.html",
+      "action": "retire",
+      "reference_id": "aws-mla-c01-pdf-static",
+      "reference_url": "https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf",
+      "evidence": "High confidence. Static AWS MLA-C01 PDF v1.0 page 4 lists all four C01 domains (28/26/22/24%). Historical only. Retain original HTML provenance in retired metadata and do not substitute MLA-C02."
+    },
+    {
+      "source_id": "aws-mla-c01-domain3",
+      "previous_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain3.html",
+      "action": "retire",
+      "reference_id": "aws-mla-c01-pdf-static",
+      "reference_url": "https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf",
+      "evidence": "High confidence. Static AWS MLA-C01 PDF v1.0 page 4 lists all four C01 domains (28/26/22/24%). Historical only. Retain original HTML provenance in retired metadata and do not substitute MLA-C02."
+    },
+    {
+      "source_id": "aws-mla-c01-domain4",
+      "previous_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain4.html",
+      "action": "retire",
+      "reference_id": "aws-mla-c01-pdf-static",
+      "reference_url": "https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf",
+      "evidence": "High confidence. Static AWS MLA-C01 PDF v1.0 page 4 lists all four C01 domains (28/26/22/24%). Historical only. Retain original HTML provenance in retired metadata and do not substitute MLA-C02."
+    },
+    {
+      "source_id": "lf-lfcs-curriculum-path",
+      "previous_url": "https://training.linuxfoundation.org/wp-content/uploads/2024/10/LFCS.pdf",
+      "action": "retire",
+      "reference_id": "lf-lfcs-curriculum-path-2026-11",
+      "reference_url": "https://training.linuxfoundation.org/wp-content/uploads/2024/10/LFCS_Curriculum_Path_103026.pdf",
+      "evidence": "High confidence. Linux Foundation one-page LFCS curriculum path PDF opened. Training sequence only."
+    },
+    {
+      "source_id": "cncf-cks-curriculum",
+      "previous_url": "https://github.com/cncf/curriculum/blob/master/CKS_Curriculum%20v1.34.pdf",
+      "action": "retire",
+      "reference_id": "cncf-cks-curriculum-2026-11",
+      "reference_url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKS_Curriculum.pdf",
+      "evidence": "High confidence. CNCF PDF confirmed through direct HTTPS and parsed first page. Current CKS curriculum, not evidence for historical v1.34 contents."
+    },
+    {
+      "source_id": "flake8-quickstart",
+      "previous_url": "https://flake8.pycqa.org/en/latest/user/quickstart.html",
+      "action": "retire",
+      "reference_id": "flake8-stable-documentation",
+      "reference_url": "https://flake8.pycqa.org/en/stable/index.html",
+      "evidence": "High confidence for PCET-30-01 within scope. Stable Flake8 documentation links to usage. Retire obsolete quickstart."
+    },
+    {
+      "source_id": "posix-2024-ioctl",
+      "previous_url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/ioctl.html",
+      "action": "retire",
+      "reference_id": "linux-pipe-manual",
+      "reference_url": "https://man7.org/linux/man-pages/man7/pipe.7.html",
+      "evidence": "High confidence for CLP-12-01 within scope. Linux pipe(7) covers FIONREAD and nonportability in CLP. This is a Linux-only fallback, not a POSIX ioctl specification. Retire failed historical POSIX attempt. General Linux alternative https://www.man7.org/linux/man-pages/man2/ioctl.2.html"
+    },
+    {
+      "source_id": "gmp-rational-functions",
+      "previous_url": "https://gmplib.org/manual/Rational-Number-Functions",
+      "action": "retire",
+      "reference_id": "gmp-rational-functions-2026-12",
+      "reference_url": "https://gmplib.org/manual/Rational-Number-Functions.html",
+      "evidence": "High confidence for CLP-12-01 within scope. GMP 6.3.0 manual documents canonical form and arithmetic requirements."
+    },
+    {
+      "source_id": "ab100-blog-credit-consumption",
+      "previous_url": "https://microsoft.github.io/mcscatblog/posts/copilot-credit-consumption-api/",
+      "action": "retire",
+      "reference_id": "ab100-credit-reports",
+      "reference_url": "https://learn.microsoft.com/en-us/power-platform/admin/manage-copilot-studio-copilot-credits-capacity",
+      "evidence": "High confidence for AB-100 within scope. Official Microsoft capacity and usage reporting guidance replaces withdrawn blog for reporting only. No API equivalence implied."
+    },
+    {
+      "source_id": "pl-400-official-labs",
+      "previous_url": "https://github.com/MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer",
+      "action": "retire",
+      "reference_id": "pl400-register-plugin",
+      "reference_url": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/register-plug-in",
+      "evidence": "High confidence for PL-400 within scope. Microsoft Dataverse registration procedure provides targeted practice only. Retire dead lab repository."
+    },
+    {
+      "source_id": "splunk-cloud-admin-source-6",
+      "previous_url": "https://help.splunk.com/splunk-cloud-platform/get-data-in/get-started-getting-data-in/9.2.2406/get-data-from-files-and-directories/monitor-files-and-directories",
+      "action": "replace",
+      "reference_id": "splunk-cloud-admin-source-6",
+      "reference_url": "https://help.splunk.com/en/splunk-cloud-platform/get-started/get-data-in/10.0.2503/get-data-from-files-and-directories/monitor-files-and-directories",
+      "evidence": "High confidence for SPLUNK-CLOUD-ADMIN within scope. Splunk specifies forwarder monitoring and the single file upload exception. Keep version visible."
+    },
+    {
+      "source_id": "splk-5002-source-1",
+      "previous_url": "https://help.splunk.com/en/splunk-enterprise-security",
+      "action": "retire",
+      "reference_id": "splunk-enterprise-security-8-docs",
+      "reference_url": "https://help.splunk.com/en/splunk-enterprise-security-8",
+      "evidence": "High confidence for SPLK-5002, SPLK-5003 within scope. ES 8 documentation root confirmed. Extend existing supported exams to SPLK-5002 and SPLK-5003. Preserve version-specific child links."
+    },
+    {
+      "source_id": "panw-scm-get-started",
+      "previous_url": "https://docs.paloaltonetworks.com/strata-cloud-manager/navigation/get-started",
+      "action": "retire",
+      "reference_id": "panw-scm-get-started-2026-11",
+      "reference_url": "https://docs.paloaltonetworks.com/strata-cloud-manager/getting-started/core-configuration-elements",
+      "evidence": "High confidence for PANW-NETWORK-SECURITY-ANALYST within scope. Strata Cloud Manager core configuration elements page covers configuration scope."
+    },
+    {
+      "source_id": "az-ssh-direct-centos-stream9-hv-sock-package",
+      "previous_url": "https://rpmfind.net/linux/RPM/centos-stream/9/baseos/x86_64/kernel-modules-core-5.14.0-704.el9.x86_64.html",
+      "action": "replace",
+      "reference_id": "az-ssh-direct-centos-stream9-hv-sock-package",
+      "reference_url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/os/repodata/repomd.xml",
+      "evidence": "High confidence for AZ-800, AZ-802 within scope. Publisher XML HTTP 200 verified directly. Metadata indexes primary and filelists. Opened https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/os/repodata/ and https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/os/Packages/. Use as discovery path only. Prior 2026-11-20 evidence for a specific hv_sock build does not establish current package contents or RHEL support."
+    },
+    {
+      "source_id": "pcad-practice-kit",
+      "previous_url": "https://ums.edube.org/products/1-pi-pcad-3102-pt",
+      "action": "retire",
+      "reference_id": "pcad-practice-kit-2026-12",
+      "reference_url": "https://ums.edube.org/products/1-pi-pcad-p",
+      "evidence": "PCAD-31-02 — https://ums.edube.org/products/1-pi-pcad-p — OpenEDG lists this paid PCAD-31-02 kit, two full practice tests, up to 10 launches each. Purchase and activation untested. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "pced-practice-kit",
+      "previous_url": "https://ums.edube.org/products/pced-practice-test",
+      "action": "retire",
+      "reference_id": "pced-practice-kit-2026-12",
+      "reference_url": "https://ums.edube.org/products/0-pi-pced-p",
+      "evidence": "PCED-30-02 — https://ums.edube.org/products/0-pi-pced-p — OpenEDG lists this paid PCED-30-02 kit, two full practice tests, up to 10 launches each. Purchase and activation untested. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "az-120-pluralsight-big-picture",
+      "previous_url": "https://www.pluralsight.com/courses/sap-azure-big-picture",
+      "action": "retire",
+      "reference_id": "az-120-microsoft-learn-course",
+      "reference_url": "https://learn.microsoft.com/en-us/training/courses/az-120t00/",
+      "evidence": "AZ-120 — https://learn.microsoft.com/en-us/training/courses/az-120t00/ — Microsoft Learn lists a three-day AZ-120 course covering SAP planning, migration and operation. Public outline, instructor access varies. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "az-120-pluralsight-building-deploying",
+      "previous_url": "https://www.pluralsight.com/courses/building-deploying-azure-sap-workloads",
+      "action": "retire",
+      "reference_id": "az-120-microsoft-learn-course",
+      "reference_url": "https://learn.microsoft.com/en-us/training/courses/az-120t00/",
+      "evidence": "AZ-120 — https://learn.microsoft.com/en-us/training/courses/az-120t00/ — Microsoft Learn lists a three-day AZ-120 course covering deployment and configuration of SAP infrastructure. Public outline, instructor access varies. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "az-120-pluralsight-infrastructure",
+      "previous_url": "https://www.pluralsight.com/courses/azure-infrastructure-designing-implementing-sap-workloads-cert",
+      "action": "retire",
+      "reference_id": "az-120-microsoft-learn-course",
+      "reference_url": "https://learn.microsoft.com/en-us/training/courses/az-120t00/",
+      "evidence": "AZ-120 — https://learn.microsoft.com/en-us/training/courses/az-120t00/ — Microsoft Learn lists a three-day AZ-120 course covering virtual machines, networking, storage and identities. Public outline, instructor access varies. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "az-120-pluralsight-hadr",
+      "previous_url": "https://www.pluralsight.com/courses/azure-sap-workloads-designing-implementing-ha-disaster-recovery-cert",
+      "action": "retire",
+      "reference_id": "az-120-disaster-recovery",
+      "reference_url": "https://learn.microsoft.com/en-us/azure/sap/workloads/disaster-recovery-sap-guide",
+      "evidence": "AZ-120 — https://learn.microsoft.com/en-us/azure/sap/workloads/disaster-recovery-sap-guide — Microsoft Learn offers public SAP disaster recovery guidance and complementary high availability documentation at https://learn.microsoft.com/en-us/azure/sap/workloads/sap-high-availability-architecture-scenarios (az-120-ha-architecture). Reading time not measured. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "sc-500-pluralsight-az500-legacy",
+      "previous_url": "https://www.pluralsight.com/paths/az-500-microsoft-azure-security-technologies",
+      "action": "retire",
+      "reference_id": "sc-500-instructor-course",
+      "reference_url": "https://learn.microsoft.com/en-us/training/courses/sc-500t00",
+      "evidence": "SC-500 — https://learn.microsoft.com/en-us/training/courses/sc-500t00 — Microsoft Learn lists a four-day SC-500 course covering cloud and AI security. Public outline, paid instructor access varies. Retire the obsolete AZ-500 training link. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "databricks-mlp-whizlabs",
+      "previous_url": "https://www.whizlabs.com/databricks-certified-machine-learning-professional/",
+      "action": "retire",
+      "reference_id": "databricks-mlp-blueprint",
+      "reference_url": "https://www.databricks.com/learn/certification/machine-learning-professional",
+      "evidence": "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL — https://www.databricks.com/learn/certification/machine-learning-professional — The Databricks public certification page directs learners to recommended training in its exam guide. No equivalent paid practice package verified. Drop the unsupported Whizlabs option. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "aws-soa-c03-whizlabs",
+      "previous_url": "https://www.whizlabs.com/aws-certified-cloudops-engineer-associate/",
+      "action": "retire",
+      "reference_id": "aws-soa-c03-tutorials-dojo-practice",
+      "reference_url": "https://portal.tutorialsdojo.com/courses/aws-certified-cloudops-engineer-associate-practice-exams/",
+      "evidence": "SOA-C03 — https://portal.tutorialsdojo.com/courses/aws-certified-cloudops-engineer-associate-practice-exams/ — Tutorials Dojo lists paid SOA-C03 practice exams. Public listing only. Existing alternative, no claim of matching Whizlabs coverage or duration. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "pluralsight-splunk-9-security-introduction",
+      "previous_url": "https://www.pluralsight.com/courses/splunk-9-splunk-security-introduction",
+      "action": "retire",
+      "reference_id": "splunk-art-investigation-course",
+      "reference_url": "https://www.splunk.com/en_us/pdfs/training/the-art-of-investigation-course-description.pdf",
+      "evidence": "SPLK-5001 — https://www.splunk.com/en_us/pdfs/training/the-art-of-investigation-course-description.pdf — Splunk publishes The Art of Investigation course outline covering investigation skills. Public PDF. Enrollment and full runtime unverified. Complementary coverage only. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "cisa-qae-database",
+      "previous_url": "https://www.isaca.org/store/items/xmxca1712m",
+      "action": "retire",
+      "reference_id": "cisa-qae-database-current",
+      "reference_url": "https://www.isaca.org/store2/product/CISA-QAE-C?category=shop-all",
+      "evidence": "CISA — https://www.isaca.org/store2/product/CISA-QAE-C?category=shop-all — ISACA lists the CISA QAE database under CISA-QAE-C. Public listing. Paid access, subscription and purchase flow untested. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "pluralsight-python-catalog",
+      "previous_url": "https://www.pluralsight.com/browse/software-development/python",
+      "action": "retire",
+      "reference_id": "python-professional-course",
+      "reference_url": "https://pythoninstitute.org/python-professional-1",
+      "evidence": "PCPP-32-101 — https://pythoninstitute.org/python-professional-1 — Python Institute lists a free advanced OOP module of 42 hours in its Professional 1 series, more specific than a general marketplace browse page. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "g04-pluralsight-pl900-introduction",
+      "previous_url": "https://www.pluralsight.com/courses/intro-microsoft-power-platform-fundamentals-900",
+      "action": "retire",
+      "reference_id": "microsoft-pl-900-course",
+      "reference_url": "https://learn.microsoft.com/en-us/training/courses/pl-900t00",
+      "evidence": "PL-900 — https://learn.microsoft.com/en-us/training/courses/pl-900t00 — Microsoft Learn lists the one-day PL-900 introduction. Public outline, instructor access varies. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "pcei-practice-store",
+      "previous_url": "https://ums.edube.org/products/pcei-exam-prep",
+      "action": "retire",
+      "reference_id": "pcei-practice-store-2026-12",
+      "reference_url": "https://ums.edube.org/products/0-pi-pcei-p",
+      "evidence": "PCEI-30-01 — https://ums.edube.org/products/0-pi-pcei-p — OpenEDG lists paid PCEI-30-01 prep with a candidate guide, checklist and dynamic test, up to 30 launches. Purchase and activation untested. High confidence in retirement. Existing matched source retained."
+    },
+    {
+      "source_id": "ab-620-udemy-joshua-practice",
+      "previous_url": "https://www.udemy.com/course/ab-620-practice-exams-copilot-studio-ai-agent-builder/",
+      "action": "retire",
+      "reference_id": "ab-620-course",
+      "reference_url": "https://learn.microsoft.com/en-us/training/courses/ab-620t00",
+      "evidence": "AB-620 — https://learn.microsoft.com/en-us/training/courses/ab-620t00 — Prior signed-out Udemy browser observation showed enrollment closed to new learners. Retire table row and bullet. Microsoft Learn lists a three-day Copilot Studio course. Public outline, instructor access varies. No equivalent timed practice product verified. High confidence in retirement. Existing matched source retained."
+    }
+  ],
+  "link_counts": [
+    {
+      "review": "clf-c02-2026-10-28-source-validation",
+      "before": {
+        "unique_external_links": 37,
+        "reachable": 33,
+        "access_blocked": 4,
+        "missing_or_error": 0
+      },
+      "after": {
+        "unique_external_links": 37,
+        "reachable": 35,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      }
+    },
+    {
+      "review": "ab-620-dec20-memory-check",
+      "before": {
+        "unique_external_links": 63,
+        "reachable": 61,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "after": {
+        "unique_external_links": 62,
+        "reachable": 61,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      }
+    },
+    {
+      "review": "panw-xsoar-engineer-2026-10-28-source-validation",
+      "before": {
+        "unique_external_links": 19,
+        "reachable": 16,
+        "access_blocked": 1,
+        "missing_or_error": 2
+      },
+      "after": {
+        "unique_external_links": 19,
+        "reachable": 18,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      }
+    },
+    {
+      "review": "splk-5003-2026-10-28-source-validation",
+      "before": {
+        "unique_external_links": 17,
+        "reachable": 11,
+        "access_blocked": 5,
+        "missing_or_error": 1
+      },
+      "after": {
+        "unique_external_links": 17,
+        "reachable": 12,
+        "access_blocked": 5,
+        "missing_or_error": 0
+      }
+    },
+    {
+      "review": "c1000-156-2026-10-28-source-validation",
+      "before": {
+        "unique_external_links": 7,
+        "reachable": 5,
+        "access_blocked": 0,
+        "missing_or_error": 2
+      },
+      "after": {
+        "unique_external_links": 7,
+        "reachable": 7,
+        "access_blocked": 0,
+        "missing_or_error": 0
+      }
+    },
+    {
+      "review": "c1000-175-2026-11-23-scoped-refresh",
+      "before": {
+        "unique_external_links": 9,
+        "reachable": 8,
+        "access_blocked": 0,
+        "missing_or_error": 1
+      },
+      "after": {
+        "unique_external_links": 9,
+        "reachable": 9,
+        "access_blocked": 0,
+        "missing_or_error": 0
+      }
+    },
+    {
+      "review": "splk-5001-2026-12-20-scoped-check",
+      "before": {
+        "unique_external_links": 30,
+        "reachable": 14,
+        "access_blocked": 15,
+        "missing_or_error": 1
+      },
+      "after": {
+        "unique_external_links": 30,
+        "reachable": 15,
+        "access_blocked": 15,
+        "missing_or_error": 0
+      }
+    }
+  ],
+  "guide_review": [
+    {
+      "guide": "guides/AB-620-designing-building-integrated-ai-agent-solutions.md",
+      "guide_sha256_lf": "436c6315ac86766bec1ca8898d8396c1c004a35e786d0e39398ae004ec2a34d8",
+      "objectives": "data/objective-snapshots/ab-620-official-objectives.txt",
+      "objectives_sha256_lf": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80"
+    },
+    {
+      "guide": "guides/CLF-C02-aws-certified-cloud-practitioner.md",
+      "guide_sha256_lf": "438800ccf1ec2bce7b4521356807a065ca6f9480d49a89d735cdf1a569b5635e",
+      "objectives": "data/objective-snapshots/clf-c02-official-objectives.txt",
+      "objectives_sha256_lf": "f7672b5ced01847d85eb6909ef171881785be1263868286068422231d7b7a5da"
+    },
+    {
+      "guide": "guides/GOOGLE-ASSOCIATE-CLOUD-ENGINEER-associate-cloud-engineer.md",
+      "guide_sha256_lf": "b3525ef384abb30f15740223e45561f945fe7a58e5103e96dfaa0943d1bdcb38",
+      "objectives": "data/objective-snapshots/google-associate-cloud-engineer-official-objectives.txt",
+      "objectives_sha256_lf": "1c26e61d687b69b9e2b0b00e59d537b271eae0647d525dd9d40284ea28c11d74"
+    },
+    {
+      "guide": "guides/MLA-C01-aws-certified-machine-learning-engineer-associate.md",
+      "guide_sha256_lf": "87fc95f7003fac2e076477829728d9d0e4631420e6cf95601cec068e19c4205c",
+      "objectives": "data/objective-snapshots/mla-c01-official-objectives.txt",
+      "objectives_sha256_lf": "91c5a0ed3fae7d2606bfed410b968599e65b38d058eb0047ef72d7b03e0ab4b7"
+    },
+    {
+      "guide": "guides/SPLK-5002-splunk-certified-cybersecurity-defense-engineer.md",
+      "guide_sha256_lf": "b0e30ffca31207bbc422f7d48c27d32bed4d879d8510fd520429157c34e4c42b",
+      "objectives": "data/objective-snapshots/splk-5002-official-objectives.txt",
+      "objectives_sha256_lf": "8c0b091c2e53985d8ccfd27c19ff36fe4379d18e43fcdfb93c04a0847f18c751"
+    },
+    {
+      "guide": "guides/SPLK-5003-splunk-certified-cybersecurity-defense-architect.md",
+      "guide_sha256_lf": "84857fccc8f24d0ab939625d3d21519be62378d964c55a91babc4a1177c3e081",
+      "objectives": "data/objective-snapshots/splk-5003-official-objectives.txt",
+      "objectives_sha256_lf": "10121cd48a63fb12ca9073996c56aa52248a86bbcf124729f358798ba7331161"
+    },
+    {
+      "guide": "guides/SPLUNK-CLOUD-ADMIN-splunk-cloud-certified-admin.md",
+      "guide_sha256_lf": "fd6d6c33eafd6f17255f9b3c07571c5e5df4556c569564c564b1b4b2a0112de5",
+      "objectives": "data/objective-snapshots/splunk-cloud-admin-official-objectives.txt",
+      "objectives_sha256_lf": "ef925e6aab94980171d47b8162c03c13e5c3800eabc87783f58807030e2b4955"
+    }
+  ],
+  "prior_transport_errors": [
+    {
+      "id": "c1000-156-blueprint",
+      "url": "https://www.ibm.com/training/credentials/getExam/C1000-156",
+      "checked_at": "2026-10-29T01:53:30+00:00",
+      "status": "error",
+      "http_status": null,
+      "final_url": "https://www.ibm.com/training/credentials/getExam/C1000-156",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+    },
+    {
+      "id": "ibm-qradar-75-docs",
+      "url": "https://www.ibm.com/docs/en/qsip/7.5",
+      "checked_at": "2026-10-29T01:53:31+00:00",
+      "status": "error",
+      "http_status": null,
+      "final_url": "https://www.ibm.com/docs/en/qsip/7.5",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+    },
+    {
+      "id": "panw-xsoar-engineer-source-4",
+      "url": "https://learn.microsoft.com/powershell/",
+      "checked_at": "2026-10-29T01:53:30+00:00",
+      "status": "error",
+      "http_status": null,
+      "final_url": "https://learn.microsoft.com/powershell/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+    },
+    {
+      "id": "panw-xsoar-engineer-source-5",
+      "url": "https://owasp.org/API-Security/",
+      "checked_at": "2026-10-29T01:53:30+00:00",
+      "status": "error",
+      "http_status": null,
+      "final_url": "https://owasp.org/API-Security/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+    },
+    {
+      "id": "splk-5003-source-6",
+      "url": "https://www.ntia.gov/page/software-bill-materials",
+      "checked_at": "2026-10-29T01:53:17+00:00",
+      "status": "error",
+      "http_status": null,
+      "final_url": "https://www.ntia.gov/page/software-bill-materials",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>"
+    },
+    {
+      "id": "splunk-certification-candidate-handbook",
+      "url": "https://www.splunk.com/en_us/pdfs/training/splunk-certification-candidate-handbook.pdf",
+      "checked_at": "2026-09-30T11:42:44+00:00",
+      "status": "error",
+      "http_status": null,
+      "final_url": "https://www.splunk.com/en_us/pdfs/training/splunk-certification-candidate-handbook.pdf",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    }
+  ],
+  "health_summary": {
+    "ok": 5981,
+    "blocked": 416
+  },
+  "health_scope": "Current link counts reflect the catalog and transport recheck only. Before values preserve the earlier counts. No review dates were advanced. An HTTP success, including an IBM bot index, does not establish technical accuracy.",
+  "review": {
+    "coordinator": "Checked source mappings, shared resources, links, assessment scheduling and monitor behavior. No paid material or live labs reviewed.",
+    "independent_ai": {
+      "verdict": "pass",
+      "date": "2026-12-20",
+      "scope": "Fresh-context AI review of scoped source cleanup and maintenance changes against origin/main. No human review, full technical audit, paid access, workflow or lab execution.",
+      "resolved": [
+        "AB-620 wording now describes one retained listing. Round7 issue-17-browser-check.html distinguishes closed enrollment from the surviving course.",
+        "PR 37 4ae487da94160ad255951a69c2d7023352c3b106 unsupported alias wording corrected to October 7 summary discrepancy, supported by November 20 group 02 AI-200 section.",
+        "Global PDF guard would disrupt 26 known PDF exceptions. Revised AWS-only extraction passes mock PDF classification for 27 configured cases including MLA-C01, with no errors. MLA probe confirms manual review."
+      ],
+      "checks": [
+        "All seven complete guide files and objectives read programmatically. Checked modified passages and references. All LF hashes match and objective hashes also match raw bytes.",
+        "36 original catalog URL and replacement ID/URL pairs matched, supported exam associations retained in alternative references. Probe shows four reachable and two blocked, which alone cannot validate content.",
+        "PR 29 7fcadf5fc03dc8714fb6f37cdbbb02b1cf25d9a6 pin matches mkdocs-material 9.8.2.",
+        "Fourth of month 03:17 UTC plus manual dispatch, sequential maintenance and visible access blocks with metadata/overdue escalation confirmed by inspection.",
+        "Supplemental check matched six successful retries to their prior errors, seven before/after review counts and all 14 LF hashes. Four of the six sources still need a freshness review."
+      ],
+      "open_findings": []
+    }
+  },
+  "assessment": {
+    "run": 36481774085,
+    "collection_errors": [
+      "objectives exited 1",
+      "MLA-C01 HTML 404"
+    ],
+    "resolution": "Both errors reflected the same unavailable English route. The official PDF now returns HTTP 200 and the targeted collector reports manual-review with unchanged accepted snapshots. Dated transition reviews remain tracked in config/certification-maintenance.json."
+  }
+}

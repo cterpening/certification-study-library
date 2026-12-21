@@ -221,7 +221,7 @@ An AWS Region is a separate geographic area. An Availability Zone is one or more
 | Serverless container task capacity | AWS Fargate | Run ECS/EKS tasks without managing worker servers | Container/workload configuration and scaling rules |
 | Simplified application platform | Elastic Beanstalk | Deploy application versions into managed environment patterns | Application and environment choices |
 
-EC2 instance families trade compute, memory, storage, accelerators, and general-purpose balance. Auto Scaling changes capacity according to policy; Elastic Load Balancing distributes supported traffic across healthy targets. Review [EC2 concepts](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html), [Lambda](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html), and the [AWS container decision guide](https://docs.aws.amazon.com/decision-guides/latest/containers-on-aws-how-to-choose/containers-on-aws-how-to-choose.html).
+EC2 instance families trade compute, memory, storage, accelerators, and general-purpose balance. Auto Scaling changes capacity according to policy; Elastic Load Balancing distributes supported traffic across healthy targets. Review [EC2 concepts](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html), [Lambda](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html), and the [AWS container decision guide](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-container-service.html).
 
 ### Storage: object, block, and file
 
@@ -235,7 +235,7 @@ EC2 instance families trade compute, memory, storage, accelerators, and general-
 | Hybrid storage integration | AWS Storage Gateway | On-premises access patterns integrated with AWS storage |
 | Centralized backup policies | AWS Backup | Policy-driven backup across supported services |
 
-S3 storage classes balance access pattern, retrieval behavior, resilience design, and cost. Lifecycle rules move or expire objects; versioning and Object Lock address different protection needs. Use the [AWS storage decision guide](https://docs.aws.amazon.com/decision-guides/latest/storage-on-aws-how-to-choose/aws-storage-how-to-choose.html) to compare current options.
+S3 storage classes balance access pattern, retrieval behavior, resilience design, and cost. Lifecycle rules move or expire objects; versioning and Object Lock address different protection needs. Use the [AWS storage decision guide](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html) to compare current options.
 
 ### Databases: choose data model and operating boundary
 

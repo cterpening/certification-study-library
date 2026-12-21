@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "package_path": "examples/study-packs/dp-900-data-in-motion",
-  "package_manifest_sha256": "d3b93550197f4fb4d942fe706085f07166bbfda9c0c28726e83f2c0a9b5d329c",
+  "package_manifest_sha256": "259bd57b1f407925e43e5a8f7100f84d78546077d52787cc65fb0dfccbefc6e5",
   "script_sha256": "e3f1df827ba4f55a4e707e8c5095b81992fcfc9e991f4f5f8884b2560d487f28",
   "transcript_sha256": "e3a3211f84f196cf3b4f0c31bd37360a6f5cea1a7503d05d79073402c15376b2",
   "word_count": 687,

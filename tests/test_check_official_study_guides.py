@@ -131,6 +131,10 @@ class ObjectiveExtractionTests(unittest.TestCase):
             with self.subTest(broken=broken[-70:]), self.assertRaisesRegex(ValueError, "incomplete"):
                 monitor.extract_nvidia_objectives(broken)
 
+    def test_aws_pdf_objectives_require_manual_review(self) -> None:
+        with self.assertRaisesRegex(ValueError, "PDF objectives require manual review"):
+            monitor.extract_aws_objectives("%PDF-1.7\n")
+
     def test_fetch_rejects_unsafe_url_before_opening(self) -> None:
         with patch.object(monitor, "open_public_https") as opener:
             for url in (

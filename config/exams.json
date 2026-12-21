@@ -1118,7 +1118,7 @@
       "vendor_id": "aws",
       "title": "AWS Certified Machine Learning Engineer - Associate",
       "status": "changing",
-      "study_guide_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html",
+      "study_guide_url": "https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf",
       "guide_path": "guides/MLA-C01-aws-certified-machine-learning-engineer-associate.md",
       "blueprint_last_checked": "2026-12-20",
       "upcoming_change_status": "retirement-announced",

@@ -5,7 +5,7 @@
   "notes": "Checked the built-in Windows hosting configuration on Azure App Service, the barcode dependency and deployed release evidence, the driver placement and vendor support constraint, Azure VM guest updates and the SaaS refund permission against Microsoft documentation. Checked all dialogue turns, recall prompts and the companion diagram.",
   "reviewed_at": "2026-11-25T16:31:14.574457+00:00",
   "script_sha256": "4348d0ec1642f0817608f1bc5b749b508af87ed996336c22fafaac2037a88631",
-  "package_manifest_sha256": "33c30d23c434a1c60e468977807d4ac2c41bf1d74150d4ec697f9f90cd673c1a",
+  "package_manifest_sha256": "013049528c9261c523db04a95162d9c1f17ccbeb58442183c0211607cd73586a",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation",
   "package_reconciliation": {
     "date": "2026-12-20",

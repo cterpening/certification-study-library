@@ -40,6 +40,29 @@ class FakeResponse:
 
 
 class SourceHealthTests(unittest.TestCase):
+    def test_pacing_groups_member_and_public_hosts_only_for_selected_domains(self) -> None:
+        for host in ("oreilly.com", "www.oreilly.com", "learning.oreilly.com"):
+            self.assertEqual("oreilly.com", source_health.provider_for(f"https://{host}/"))
+        for domain in ("udemy.com", "servicenow.com"):
+            self.assertEqual(domain, source_health.provider_for(f"https://www.{domain}/"))
+        self.assertIsNone(source_health.provider_for("https://notoreilly.com/"))
+        self.assertIsNone(source_health.provider_for("https://example.com/"))
+
+    def test_provider_pacing_includes_retry_and_leaves_other_providers_free(self) -> None:
+        pacer = source_health.ProviderPacer()
+        other = source_health.ProviderPacer()
+        opener = Mock(side_effect=[TimeoutError(), FakeResponse(b"ok")])
+        with patch.object(source_health, "time") as clock, patch("monitor_retry.sleep"):
+            clock.monotonic.side_effect = [10, 10, 10.5, 13, 13, 13, 17, 17]
+            result = source_health.fetch_source(
+                {"id": "course", "url": "https://example.com/course"},
+                timeout=2, opener=opener, pacer=pacer,
+            )
+            self.assertEqual("ok", result["status"])
+            other.run(lambda: (200, "", "", b""))
+            pacer.run(lambda: (200, "", "", b""))
+            clock.sleep.assert_called_once_with(2.5)
+
     def test_saml_login_is_blocked_without_persisting_signed_parameters(self) -> None:
         result = source_health.fetch_source(
             {"id": "course", "url": "https://training.example.com/course?id=123"},

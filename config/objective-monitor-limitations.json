@@ -110,10 +110,10 @@
       "codes": [
         "MLA-C01"
       ],
-      "expected_error": "HTTPError: HTTP Error 404: Not Found",
-      "reason": "The registered English MLA-C01 HTML is unavailable during the language-specific transition. The registered English PDF and three localized official C01 outlines identify the version.",
+      "expected_error": "ValueError: PDF objectives require manual review",
+      "reason": "The English MLA-C01 HTML is unavailable. Compare the historical English PDF with the three localized official C01 outlines and check language-specific availability separately.",
       "review_route": "docs/SOURCE-FRESHNESS.md",
-      "last_reviewed": "2026-11-23"
+      "last_reviewed": "2026-12-20"
     },
     {
       "codes": [

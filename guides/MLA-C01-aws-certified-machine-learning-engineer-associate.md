@@ -1,7 +1,7 @@
 ---
 exam_code: MLA-C01
 vendor_id: aws
-official_blueprint: https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html
+official_blueprint: https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial

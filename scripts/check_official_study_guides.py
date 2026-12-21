@@ -551,6 +551,8 @@ def extract_databricks_status(page_html: str) -> dict[str, list[str]]:
 def extract_aws_objectives(page_html: str) -> str:
     """Extract AWS exam identity, capability summary, and weighted domains."""
 
+    if page_html.startswith("%PDF-"):
+        raise ValueError("PDF objectives require manual review")
     lines = normalize_lines(visible_text(page_html))
     titles = [
         line

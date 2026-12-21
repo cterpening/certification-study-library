@@ -58,6 +58,16 @@ class MaintenanceTests(unittest.TestCase):
         self.assertEqual(result["exams"][0]["objective_status"], "retired-baseline-preserved")
         self.assertTrue(result["exams"][0]["source_issues"])
 
+    def test_access_block_alone_is_visible_but_does_not_create_a_task(self):
+        data = reports()
+        data["health"]["results"][0]["status"] = "blocked"
+        result = build_report([EXAM], [SOURCE], data, POLICY, TODAY)
+        self.assertFalse(result["needs_review"])
+        self.assertEqual(result["exams"][0]["source_issues"][0]["status"], "blocked")
+        for finding in ("changed", "stale"):
+            data["health"]["findings"] = {finding: [{"id": "ex-source"}]}
+            self.assertTrue(build_report([EXAM], [SOURCE], data, POLICY, TODAY)["needs_review"])
+
     def test_manual_access_and_unexpected_errors_remain_distinct(self):
         for status in ("manual-review", "error"):
             data = reports()

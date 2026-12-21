@@ -92,7 +92,7 @@ Monitor inputs follow appended data in files/directories and maintain checkpoint
 
 Define `[monitor://path]`, `index`, `sourcetype`, host behavior, allow/deny lists, recursion, ignore-older, and CRC/checkpoint-related options only from current docs. Overlapping stanzas can apply independently; test rotation, truncation, same-leading-content files, permissions, symlinks/mounts, restart, and backfill.
 
-In Cloud, monitoring almost always occurs on a forwarder that sends to the service. The current [monitor files/directories guidance](https://help.splunk.com/splunk-cloud-platform/get-data-in/get-started-getting-data-in/9.2.2406/get-data-from-files-and-directories/monitor-files-and-directories) distinguishes the collection responsibility.
+In Cloud, monitoring almost always occurs on a forwarder that sends to the service. The current [monitor files/directories guidance](https://help.splunk.com/en/splunk-cloud-platform/get-started/get-data-in/10.0.2503/get-data-from-files-and-directories/monitor-files-and-directories) distinguishes the collection responsibility.
 
 ## 8. Network and other inputs — 10%
 
