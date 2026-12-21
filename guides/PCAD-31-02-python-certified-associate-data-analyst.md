@@ -6,14 +6,14 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-11-23
+last_verified: 2026-12-20
 upcoming_change_status: none-announced
 upcoming_change_checked: 2026-10-29
 ---
 
 # PCAD-31-02 Certified Associate Data Analyst with Python Study Guide
 
-**Review status.** The November 23 check covered the published exam information and the resources updated below. The previous full source review is historical. Full validation of this revision is pending.
+**Review status.** The December 20 follow-up compared the syllabus blocks and standalone practice listing with this guide. The previous full source review is historical. Full validation of this revision is pending.
 
 > **Independent AI-assisted resource — HISTORICAL SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** Deep-reviewed September 29, 2026; original numerical/SQL/extraction workbook executed, Pandas/plotting companion prepared only. The [official PCAD syllabus](https://pythoninstitute.org/pcad-exam-syllabus) is authoritative.
 
@@ -22,7 +22,7 @@ upcoming_change_checked: 2026-10-29
 **Official delivery snapshot:** 48 questions; 60 minutes plus NDA; 75% cumulative passing score; single-/multiple-select and scenario items; TestNow; English<br>
 **Credential snapshot:** no formal prerequisite; PCAP/PCED-equivalent and domain skills recommended; six-year validity; USD 195 exam, USD 225 with retake, USD 215 with practice, USD 245 with both when checked; 15-day wait after a failed attempt<br>
 
-**VERIFY CURRENT — November 23, 2026.** The standalone PCAD practice kit and the exam/retake/practice bundle were listed separately on October 29. At that time the standalone listing showed USD 49 and up to ten launches per test, and the USD 245 bundle showed five launches per test. Both store destinations now return 404 to the public client. Confirm current availability, validity, launch limits and which account profile to use before purchase. The [PCAD credential page](https://pythoninstitute.org/pcad) describes preparation and voucher options, and the [testing policies](https://pythoninstitute.org/pcad-testing-policies) explain how to schedule or reschedule.
+**VERIFY CURRENT — December 20, 2026.** The November check found a broken store link. The [standalone PCAD practice kit](https://ums.edube.org/products/1-pi-pcad-p) lists two practice tests with up to ten launches each. Purchase and activation remain untested. Check price, validity and account requirements on the [PCAD credential page](https://pythoninstitute.org/pcad) and at checkout. Exam bundles may have different limits. Read the [testing policies](https://pythoninstitute.org/pcad-testing-policies) before scheduling.
 
 ## How to use this guide
 
@@ -967,7 +967,7 @@ This is not a complete list and is not meant to be consumed in full. Times label
 | [PCAD syllabus](https://pythoninstitute.org/pcad-exam-syllabus) and this objective map | Free canonical scope; manual comparison after retrieval failure | Author budget: 2–3 hours to map gaps |
 | [Cisco sequence on the exam page](https://pythoninstitute.org/pcad) | Intro to Data Science → Data Science Essentials with Python → Data Analytics Essentials modules 1/2/3/5/6/7/9/10; direct [catalog](https://www.netacad.com/courses/data-analytics-essentials) returned only an application shell | Current course durations/access unverified; earlier 45–70 hour claim removed |
 | [PD101 public outline](https://edube.org/study/pd101) | Free Core lessons/module tests, USD 49 Full/Pro interactive work; explicitly PCED-aligned foundation | Provider: five weeks, about one hour/day; not a complete PCAD preparation claim |
-| [PCAD issuer guidance on practice](https://pythoninstitute.org/pcad) | The issuer advertises a practice option. Current kit access, price and launch limits remain unverified. | Allow time for two study sessions and for reviewing weak topics (library estimate). |
+| [PCAD issuer guidance on practice](https://pythoninstitute.org/pcad) | The standalone listing advertises up to ten launches per test. Verify current price and bundle terms. Purchase and redemption were not tested. | Allow time for two study sessions and for reviewing weak topics (library estimate). |
 | [Python for Data Analysis, third edition](https://wesmckinney.com/book/) | Free author-hosted web edition; landing updated for Pandas 2.0/Python 3.10, so compare newer Pandas 3 behavior | Author budget: 15–25 selected hours; chapters not audited here |
 | [Pandas getting started](https://pandas.pydata.org/docs/getting_started/) and linked contracts above | Free primary documentation; companion still needs runtime execution | Author budget: 6–10 hours with original tables |
 | [Introduction to Statistical Learning](https://www.statlearning.com/) | Retrieval failed; current download/access and chapters unverified | Current duration unverified; use only after inspecting the resource |

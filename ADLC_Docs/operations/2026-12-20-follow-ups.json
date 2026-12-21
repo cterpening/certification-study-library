@@ -1,0 +1,359 @@
+{
+  "checked": "2026-12-20",
+  "scope": "Five ten-guide AI comparisons with local dated evidence. Findings in data/guide-follow-ups.json. No baseline acceptance, live execution, human sign-off or full validation change.",
+  "guides": {
+    "GH-300": {
+      "packet": "qa",
+      "guide": "guides/GH-300-github-copilot.md",
+      "guide_sha256_lf": "ae7db459494fe64ab3e76c5446d418376cc3fcabd6b4f6914283bb1f5fe56022",
+      "snapshot": "data/objective-snapshots/gh-300-official-objectives.txt",
+      "objective_sha256_lf": "2043edf29c68926236ec3a6e417058609e4e6cfec55e1e201e48e57c1b4fff9b"
+    },
+    "AI-103": {
+      "packet": "qa",
+      "guide": "guides/AI-103-developing-ai-apps-and-agents-on-azure.md",
+      "guide_sha256_lf": "40dcc75b5d409079912ed119223ad4457f65d24921fd16fdb80371ae96a58606",
+      "snapshot": "data/objective-snapshots/ai-103-official-objectives.txt",
+      "objective_sha256_lf": "3fbf0ebd6b3d5e591d7354de47f8d87baaea121330a209e9104045447ac70f63"
+    },
+    "AB-100": {
+      "packet": "qa",
+      "guide": "guides/AB-100-agentic-ai-business-solutions-architect.md",
+      "guide_sha256_lf": "274d851fa38a6448643f7c31d0fb8b933aac03067035dcb9a9e693b8451a375b",
+      "snapshot": "data/objective-snapshots/ab-100-official-objectives.txt",
+      "objective_sha256_lf": "cbe7ecb510ab59d0da6f89dbc8f22e7ded45b008d0750c13ee07388ca3717526"
+    },
+    "PL-900": {
+      "packet": "qa",
+      "guide": "guides/PL-900-microsoft-power-platform-fundamentals.md",
+      "guide_sha256_lf": "59f073d26b578d28c134e7179f89c188b6e884ea3bca589a3ef0814b4b11bee0",
+      "snapshot": "data/objective-snapshots/pl-900-official-objectives.txt",
+      "objective_sha256_lf": "63358b1a13899b97ff3177bb9cefe6ba02237cecdc0405c6f9a5997192dcf14e"
+    },
+    "SC-900": {
+      "packet": "qa",
+      "guide": "guides/SC-900-microsoft-security-compliance-identity-fundamentals.md",
+      "guide_sha256_lf": "ff802c375ae727b3b6391203835d8323ee6c3f88b45269873f813aad60599120",
+      "snapshot": "data/objective-snapshots/sc-900-official-objectives.txt",
+      "objective_sha256_lf": "63bf7e483cb07e30a23c192e3f41319ea3987492ab5a1066177dfb4a8eb16a81"
+    },
+    "VAULT-ASSOCIATE-003": {
+      "packet": "qa",
+      "guide": "guides/VAULT-ASSOCIATE-003-hashicorp-vault-associate.md",
+      "guide_sha256_lf": "085c3103e59a682b1067e7c08b9c890fb35936fc381c7ae55fe4087cc1e8503a",
+      "snapshot": "data/objective-snapshots/vault-associate-003-official-objectives.txt",
+      "objective_sha256_lf": "3e1ade047b7229dfb119a424e0d70653b0618219c5878a4d2d39feec51a18a9c"
+    },
+    "AZ-120": {
+      "packet": "qa",
+      "guide": "guides/AZ-120-planning-administering-azure-sap-workloads.md",
+      "guide_sha256_lf": "9c17627b2f353a504cc11659ef84517f0c2eabf5eab43837b9dee02c357a2fcb",
+      "snapshot": "data/objective-snapshots/az-120-official-objectives.txt",
+      "objective_sha256_lf": "9ef2824a901a8ba33075de4315d56f6bd0c7e9b5887028f27c16e6645e6eb3ff"
+    },
+    "AZ-801": {
+      "packet": "qa",
+      "guide": "guides/AZ-801-configuring-windows-server-hybrid-advanced-services.md",
+      "guide_sha256_lf": "7738ad2a6f54dce4aeed4946a9db9098517ebd2b1d2ba05fe4faf697f602cf8a",
+      "snapshot": "data/objective-snapshots/az-801-official-objectives.txt",
+      "objective_sha256_lf": "c279fe648d4e3a6c67df9e119c95335e042937b93b83ffbf6a07d7f0ce51a76f"
+    },
+    "AZ-802": {
+      "packet": "qa",
+      "guide": "guides/AZ-802-administering-windows-server.md",
+      "guide_sha256_lf": "9ff95bf6fca8bdf4b848546f09cd14f6b0ec80c2f51ab34dba872b45131b0ca2",
+      "snapshot": "data/objective-snapshots/az-802-official-objectives.txt",
+      "objective_sha256_lf": "ec584efe0ea08ae5ad6bbcef992c1b4a4e6b18826193ece06a76114757c8f65d"
+    },
+    "DP-800": {
+      "packet": "qa",
+      "guide": "guides/DP-800-developing-ai-enabled-database-solutions.md",
+      "guide_sha256_lf": "edb594cbd50fbd0be03e0dbdc8211cddf798731da679277492ce3a2dcd1e8119",
+      "snapshot": "data/objective-snapshots/dp-800-official-objectives.txt",
+      "objective_sha256_lf": "6e54b91dfcc48967be9eec6efffdc43262d965d8a66a01d467c5ccb9c283d862"
+    },
+    "AI-200": {
+      "packet": "qb",
+      "guide": "guides/AI-200-developing-ai-cloud-solutions-on-azure.md",
+      "guide_sha256_lf": "c90108885ad54209fcb7d45a0e152e0286ae83890981f17ddb74c59186d57392",
+      "snapshot": "data/objective-snapshots/ai-200-official-objectives.txt",
+      "objective_sha256_lf": "3dc5dfbae796cc5345c92061d04d0e671d5ebc7252ac057038ca61b8b8a6e464"
+    },
+    "AI-300": {
+      "packet": "qb",
+      "guide": "guides/AI-300-operationalizing-machine-learning-generative-ai-solutions.md",
+      "guide_sha256_lf": "5db1d720a35a03c93cd5ff086a23205d80a510f6b83e1a7ea5908fb39abb5784",
+      "snapshot": "data/objective-snapshots/ai-300-official-objectives.txt",
+      "objective_sha256_lf": "79d7fabcf253e7ac5f5f7629397075867d22c48045c2483c9d03e1b217215f41"
+    },
+    "AI-500": {
+      "packet": "qb",
+      "guide": "guides/AI-500-designing-implementing-multi-agent-ai-solutions.md",
+      "guide_sha256_lf": "f46a1548bd565cfa27107fbf029cb6ac1c309a317c77c44089d1b2f7dbd270a8",
+      "snapshot": "data/objective-snapshots/ai-500-official-objectives.txt",
+      "objective_sha256_lf": "498ed5ca3e5f1ac958dedea4b84cb33a34a8ff0f5aa239540fd7283bc41360e8"
+    },
+    "AB-620": {
+      "packet": "qb",
+      "guide": "guides/AB-620-designing-building-integrated-ai-agent-solutions.md",
+      "guide_sha256_lf": "436c6315ac86766bec1ca8898d8396c1c004a35e786d0e39398ae004ec2a34d8",
+      "snapshot": "data/objective-snapshots/ab-620-official-objectives.txt",
+      "objective_sha256_lf": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80"
+    },
+    "SC-100": {
+      "packet": "qb",
+      "guide": "guides/SC-100-microsoft-cybersecurity-architect.md",
+      "guide_sha256_lf": "13d3d1fd61d846cdbd4ee8f95526f00ee26c2d292896678a8d8fc21ec2ebfe8f",
+      "snapshot": "data/objective-snapshots/sc-100-official-objectives.txt",
+      "objective_sha256_lf": "ff060882f7f464b9154a8d4b96c581f995ef217fbeb1b9138336690bc4a75ef9"
+    },
+    "SC-200": {
+      "packet": "qb",
+      "guide": "guides/SC-200-microsoft-security-operations-analyst.md",
+      "guide_sha256_lf": "29ae8cc2f04b569b3db22e0bb3f00651c096ee07a9f959f2224695f1706dcb41",
+      "snapshot": "data/objective-snapshots/sc-200-official-objectives.txt",
+      "objective_sha256_lf": "b03a3ed9dfac76ede2eceb81987d4b208c20eee1376f8bba7de1039015fd5bc4"
+    },
+    "SC-300": {
+      "packet": "qb",
+      "guide": "guides/SC-300-microsoft-identity-access-administrator.md",
+      "guide_sha256_lf": "cd5898911f08375fbe21803e057dadd4202db31e4cb1424003a1fbe2209a34df",
+      "snapshot": "data/objective-snapshots/sc-300-official-objectives.txt",
+      "objective_sha256_lf": "acdea1bdef69bcf46191872ee09a1b309e9e50b1cc8f1a7b739d416af6bb2263"
+    },
+    "SC-500": {
+      "packet": "qb",
+      "guide": "guides/SC-500-microsoft-cloud-ai-security-engineer.md",
+      "guide_sha256_lf": "0891ca561be75a8b2dea9c7ad74c8b0357f798802ddbcdbe7db106e23130392c",
+      "snapshot": "data/objective-snapshots/sc-500-official-objectives.txt",
+      "objective_sha256_lf": "9f832db799678f547b3272c902e5529c77077e2cd4272326cf8ad94ef50cf7c6"
+    },
+    "AB-650": {
+      "packet": "qb",
+      "guide": "guides/AB-650-ai-services-administrator-associate.md",
+      "guide_sha256_lf": "db171dda380cd5882b18956ad300f4d70f44cf13f21e65321483835e76f23259",
+      "snapshot": "data/objective-snapshots/ab-650-official-objectives.txt",
+      "objective_sha256_lf": "e70d10682f078cb6887f7dde679f56661e63dfeabb221779f6b0ff4ab08bdf1a"
+    },
+    "MD-102": {
+      "packet": "qb",
+      "guide": "guides/MD-102-managing-securing-microsoft-365-endpoints-intune.md",
+      "guide_sha256_lf": "9719648b13b4530b4eeb7321bcb730a9b61a37661c7a07b84aed9004d5e32531",
+      "snapshot": "data/objective-snapshots/md-102-official-objectives.txt",
+      "objective_sha256_lf": "26e8777b5fae7deaf934748583696fb4b08c54c06a361b6c31c96d3e5f05f8e3"
+    },
+    "MS-700": {
+      "packet": "qc",
+      "guide": "guides/MS-700-managing-microsoft-teams.md",
+      "guide_sha256_lf": "693e4d952208e1810c8d5453e35ff0f2a4a2d5ae214e62f47cd32191e6a313f7",
+      "snapshot": "data/objective-snapshots/ms-700-official-objectives.txt",
+      "objective_sha256_lf": "4b6fdf9cefc58cdaa8fda057e3f654711ee5f70741c9e819fa6c1f62b2a186fe"
+    },
+    "MS-721": {
+      "packet": "qc",
+      "guide": "guides/MS-721-collaboration-communications-systems-engineer.md",
+      "guide_sha256_lf": "474b0c6b5b115024d0ae60fd1a06e3aef1088eb36a8d74f8b98aa0efcb3d44f7",
+      "snapshot": "data/objective-snapshots/ms-721-official-objectives.txt",
+      "objective_sha256_lf": "49ebf5eeab3209453f89ef2701f73e2d1e506fa433c0feaaedff8ede8fafd1c1"
+    },
+    "PL-400": {
+      "packet": "qc",
+      "guide": "guides/PL-400-microsoft-power-platform-developer.md",
+      "guide_sha256_lf": "d3e43353b60d0509110d9932027d2b8777e5dad22072abb14e36483622ab183e",
+      "snapshot": "data/objective-snapshots/pl-400-official-objectives.txt",
+      "objective_sha256_lf": "facfff59976de5c12e31c20f17ad072c6255f1324c9a55419788d6ee70a825d1"
+    },
+    "AB-410": {
+      "packet": "qc",
+      "guide": "guides/AB-410-building-intelligent-applications.md",
+      "guide_sha256_lf": "5af712374b5582c22978cf76d5a54bc02761716f8fd89c6d3decb59c9d468abc",
+      "snapshot": "data/objective-snapshots/ab-410-official-objectives.txt",
+      "objective_sha256_lf": "10a00c39305014e09cf5cc332caa0256283d48b7aaef67f11d047b5a16d69303"
+    },
+    "AB-730": {
+      "packet": "qc",
+      "guide": "guides/AB-730-ai-business-professional.md",
+      "guide_sha256_lf": "67707e14f8fb9cc96fb37222de34ba5a14836e6ae70485e48c8861afd24865d3",
+      "snapshot": "data/objective-snapshots/ab-730-official-objectives.txt",
+      "objective_sha256_lf": "2511f7222a02bef9fe9fd9ca6014393ce425720ecdc1a717cd7d27c907f13db4"
+    },
+    "AB-210": {
+      "packet": "qc",
+      "guide": "guides/AB-210-accelerating-sales-pipelines-ai-dynamics-365.md",
+      "guide_sha256_lf": "be79cdea52c8f0c3be07a1d5d8f2678162468be881403b7348181d3037096467",
+      "snapshot": "data/objective-snapshots/ab-210-official-objectives.txt",
+      "objective_sha256_lf": "b3f4c78c37d387e2393eb702d35400259294a5da4ff2265630d37e17ef78fa07"
+    },
+    "AB-250": {
+      "packet": "qc",
+      "guide": "guides/AB-250-transforming-contact-center-experiences-ai-dynamics-365.md",
+      "guide_sha256_lf": "e5662d5478e021c7afc28fe70e2a933c924944fab62463a444f29f0b146d27e5",
+      "snapshot": "data/objective-snapshots/ab-250-official-objectives.txt",
+      "objective_sha256_lf": "4f802babc85e04688c86e8d5c8b610a3a54283033943c80621f68a38e80df14a"
+    },
+    "MB-230": {
+      "packet": "qc",
+      "guide": "guides/MB-230-microsoft-dynamics-365-customer-service-functional-consultant.md",
+      "guide_sha256_lf": "448d767763ba6df19e067dff8de27b04e2e5b24e5065cbfbaf45246143b84e6d",
+      "snapshot": "data/objective-snapshots/mb-230-official-objectives.txt",
+      "objective_sha256_lf": "e5925c65c9de7fad2e0d1d921564490a83ce02092b95ad95382775abd6352b38"
+    },
+    "MB-500": {
+      "packet": "qc",
+      "guide": "guides/MB-500-microsoft-dynamics-365-finance-operations-apps-developer.md",
+      "guide_sha256_lf": "0288e61a86dc9179e33c0da33a096f753037f9ae48e9887d09531d8ce4d6eee2",
+      "snapshot": "data/objective-snapshots/mb-500-official-objectives.txt",
+      "objective_sha256_lf": "4b603761b892050487dd924e8b2c716cdc44d93dee4984def2d321ff6e8dcc88"
+    },
+    "MB-800": {
+      "packet": "qc",
+      "guide": "guides/MB-800-microsoft-dynamics-365-business-central-functional-consultant.md",
+      "guide_sha256_lf": "ff47af145504a56b5c3f9fe456bba358da1b991251334467eb7bf0a225a62ece",
+      "snapshot": "data/objective-snapshots/mb-800-official-objectives.txt",
+      "objective_sha256_lf": "88be2e6a6e06935631becb6a49f212a5ea72f96c9b0b01f7999b73a58a6bc298"
+    },
+    "MB-820": {
+      "packet": "qd",
+      "guide": "guides/MB-820-microsoft-dynamics-365-business-central-developer.md",
+      "guide_sha256_lf": "e53e6000f6f74c4395d99ec1b30573afc6ed009f2347959a12a8ad9cac6ccf5e",
+      "snapshot": "data/objective-snapshots/mb-820-official-objectives.txt",
+      "objective_sha256_lf": "8abdd75504bf3fba9c6979a3cefad2b95e8ee45278ea06b103ac6ed8ec27fb6c"
+    },
+    "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL": {
+      "packet": "qd",
+      "guide": "guides/DATABRICKS-MACHINE-LEARNING-PROFESSIONAL-databricks-machine-learning-professional.md",
+      "guide_sha256_lf": "4a83b06eae76d2ca5ad0dfc6c6c73650f037dd27287ee919ffcb678de0711758",
+      "snapshot": "data/objective-snapshots/databricks-machine-learning-professional-official-objectives.txt",
+      "objective_sha256_lf": "90c1a98f80cb5fb4bf172563055256b49ba45f967caa4bbe4a0d5a9b88d124f7"
+    },
+    "MLA-C01": {
+      "packet": "qd",
+      "guide": "guides/MLA-C01-aws-certified-machine-learning-engineer-associate.md",
+      "guide_sha256_lf": "87fc95f7003fac2e076477829728d9d0e4631420e6cf95601cec068e19c4205c",
+      "snapshot": "data/objective-snapshots/mla-c01-official-objectives.txt",
+      "objective_sha256_lf": "91c5a0ed3fae7d2606bfed410b968599e65b38d058eb0047ef72d7b03e0ab4b7"
+    },
+    "DOP-C02": {
+      "packet": "qd",
+      "guide": "guides/DOP-C02-aws-certified-devops-engineer-professional.md",
+      "guide_sha256_lf": "e0ce163975c0b96d80ed183da5d9bad4195a029c6a0e2cef747675e519416ca2",
+      "snapshot": "data/objective-snapshots/dop-c02-official-objectives.txt",
+      "objective_sha256_lf": "b9484c48770968d736ef141383ef32e85b8f372496e29adeedb9d2d7b4a9f1d9"
+    },
+    "CKS": {
+      "packet": "qd",
+      "guide": "guides/CKS-certified-kubernetes-security-specialist.md",
+      "guide_sha256_lf": "7e8d6c964002741d4480766d808ef5dfe65e82d9b93220e02ca5438bc7707c3e",
+      "snapshot": "data/objective-snapshots/cks-official-objectives.txt",
+      "objective_sha256_lf": "26ca4b0afc590f0df1dbf0ed60a435ce420efc6ac6d4ae95ec41dac302925c98"
+    },
+    "GES-C02": {
+      "packet": "qd",
+      "guide": "guides/GES-C02-snowpro-specialty-gen-ai.md",
+      "guide_sha256_lf": "ef2bbf5e87ff3c56630045c20159a816bf2d20c196d36f93b36e76642c2f43b2",
+      "snapshot": "data/objective-snapshots/ges-c02-official-objectives.txt",
+      "objective_sha256_lf": "bbd7f2bfe3728c18acdb71df6136aec088577f9e4af2ea4505d043cbfe734357"
+    },
+    "NCA-AIIO": {
+      "packet": "qd",
+      "guide": "guides/NCA-AIIO-nvidia-ai-infrastructure-operations-associate.md",
+      "guide_sha256_lf": "e1c6a49c0402d4b712b1f8c2b6421ab0989360fe628d5ca77505b8d940db52d2",
+      "snapshot": "data/objective-snapshots/nca-aiio-official-objectives.txt",
+      "objective_sha256_lf": "18e631491ac54940d10c59352461a1dc8eee33ed1b6252f7206cc94e96d07ff4"
+    },
+    "NCP-AIO": {
+      "packet": "qd",
+      "guide": "guides/NCP-AIO-nvidia-ai-operations-professional.md",
+      "guide_sha256_lf": "43bbc189c0deefc71b37054ec6d6d811d4bd12ec03eedfb490f031653a597a80",
+      "snapshot": "data/objective-snapshots/ncp-aio-official-objectives.txt",
+      "objective_sha256_lf": "b7bbd393488e7c7e65a9c640ceb0e85b7da8b65b7dfc01ad0c8f3eae7d3e3a5b"
+    },
+    "SPLK-5001": {
+      "packet": "qd",
+      "guide": "guides/SPLK-5001-splunk-certified-cybersecurity-defense-analyst.md",
+      "guide_sha256_lf": "1af122edc396fdd8d39192c5dfc82f3446629a7261b68f6f1f6b6180b1a15b44",
+      "snapshot": "data/objective-snapshots/splk-5001-official-objectives.txt",
+      "objective_sha256_lf": "a2bd1aa1350f373525e5d2f66cfc38f7023f6b84cf9275f594421412fbd704f5"
+    },
+    "CISM": {
+      "packet": "qd",
+      "guide": "guides/CISM-isaca-certified-information-security-manager.md",
+      "guide_sha256_lf": "98f195470882909d75bc96b92242b4b8d72c9982a6c2047c99f20ebe2eb27656",
+      "snapshot": "data/objective-snapshots/cism-official-objectives.txt",
+      "objective_sha256_lf": "51637938b889389ec6514ec18866207b6fa2691357705b625b81ce41eb0a77ca"
+    },
+    "PCEP-30-02": {
+      "packet": "qe",
+      "guide": "guides/PCEP-30-02-python-certified-entry-level-programmer.md",
+      "guide_sha256_lf": "2f53a4c8bf8bb64c16348f559a2e45bafeb7a6301b7572b37a7dc2c2eac4ba53",
+      "snapshot": "data/objective-snapshots/pcep-30-02-official-objectives.txt",
+      "objective_sha256_lf": "fc0a0b67b1f15a4430075b889978a82e162d98642f0b822768bc3796c322ca57"
+    },
+    "PCAP-31-03": {
+      "packet": "qe",
+      "guide": "guides/PCAP-31-03-python-certified-associate-python-programmer.md",
+      "guide_sha256_lf": "d6994d3dd08dda0d12871be6da9fbf70586ef39dc6ff9618eec848e4f608b65d",
+      "snapshot": "data/objective-snapshots/pcap-31-03-official-objectives.txt",
+      "objective_sha256_lf": "49589f9a3aaa766a2b2c1a640ac5dbbf7842c01d2517397519ab35ac86a060b0"
+    },
+    "CLP-12-01": {
+      "packet": "qe",
+      "guide": "guides/CLP-12-01-c-certified-professional-programmer.md",
+      "guide_sha256_lf": "ab2caa4c9ba2f687df882c61442f298156fd6374e4f57aa5d536243ef400743a",
+      "snapshot": "data/objective-snapshots/clp-12-01-official-objectives.txt",
+      "objective_sha256_lf": "8136ac8d71a73622dd2068d08b9c18d513c25adaefddbc64e42ea1e63f402091"
+    },
+    "PCPP-32-101": {
+      "packet": "qe",
+      "guide": "guides/PCPP-32-101-python-certified-professional-programmer-level-1.md",
+      "guide_sha256_lf": "6c734f0b95f5b85f752ef68fd81ac7c007602d7dc073684eeffc00066c241906",
+      "snapshot": "data/objective-snapshots/pcpp-32-101-official-objectives.txt",
+      "objective_sha256_lf": "899426a902f78aba1471211f0c1eeace8016a66eb8dac3407d013d97cdaafcd6"
+    },
+    "PCED-30-02": {
+      "packet": "qe",
+      "guide": "guides/PCED-30-02-python-certified-entry-level-data-analyst.md",
+      "guide_sha256_lf": "fd251ae6db461178530263bb399d2d8e135f6cacf3d8f595d50db39c1f1dd832",
+      "snapshot": "data/objective-snapshots/pced-30-02-official-objectives.txt",
+      "objective_sha256_lf": "27c6f07ec4b1e1063e5cbb6effd00e13406e15d8ee54a2e748c50dff86c24b90"
+    },
+    "PCAD-31-02": {
+      "packet": "qe",
+      "guide": "guides/PCAD-31-02-python-certified-associate-data-analyst.md",
+      "guide_sha256_lf": "4c30196d0067eed51968ecd9b33f9e8eef02d33a626d4e2c13b004b5c39ad6ff",
+      "snapshot": "data/objective-snapshots/pcad-31-02-official-objectives.txt",
+      "objective_sha256_lf": "c0e03d205f2bb78e1902508ab699839dee11825423eebe0da9a68832ca657275"
+    },
+    "PCEI-30-01": {
+      "packet": "qe",
+      "guide": "guides/PCEI-30-01-python-certified-entry-level-ai-specialist.md",
+      "guide_sha256_lf": "59ec2f786f5f060418fc5b431692a4fbb4b1ef1c85d5100ab8b792accec35d26",
+      "snapshot": "data/objective-snapshots/pcei-30-01-official-objectives.txt",
+      "objective_sha256_lf": "53cd163d07a339c233106733b891c97d723dbfa463a9eab7589b0df3a97ef0ec"
+    },
+    "NSE-I-MSSP-SECURITY": {
+      "packet": "qe",
+      "guide": "guides/NSE-I-MSSP-SECURITY-fortinet-industry-mssp-security.md",
+      "guide_sha256_lf": "2fa260a1fad489654374ef368e2782525f75c32bddae5d5b2bafc80820910b9d",
+      "snapshot": "data/objective-snapshots/nse-i-mssp-security-official-objectives.txt",
+      "objective_sha256_lf": "7b187bb841b989219ce28e51eca50370d61dab6d2a51e7b0eca8781b98c7fff4"
+    },
+    "MO-111": {
+      "packet": "qe",
+      "guide": "guides/MO-111-microsoft-word-expert-microsoft-365-apps.md",
+      "guide_sha256_lf": "27a1a91ec9e184b882f6552d311b6a56a02eba8db5a923660e7d096483ce7cce",
+      "snapshot": "data/objective-snapshots/mo-111-official-objectives.txt",
+      "objective_sha256_lf": "0db958488191b514b8598df0288463d19a4cc9b1f7fa81b3855850e6945c8fbc"
+    },
+    "C1000-175": {
+      "packet": "qe",
+      "guide": "guides/C1000-175-ibm-security-qradar-siem-associate.md",
+      "guide_sha256_lf": "99d82b09a00af5b5c06821a61418abae049d6a01fda61a52a690ed0bd1ea3ac8",
+      "snapshot": "data/objective-snapshots/c1000-175-official-objectives.txt",
+      "objective_sha256_lf": "8dac7e2540d973f15e452b531615c21ca6c57cd568f83451e3727b13499577a6"
+    }
+  },
+  "review": "AI review in the editing context and fresh-context review in five packets. Follow-up corrections cover AZ-801 evidence, AB-620 and AB-410 scope, CKS version wording, PCEI reconciliation and practice kit limits. No live lab or human validation.",
+  "catalogs": "Separate fresh AI comparison of the 485 rows and 13 exercises against intake evidence. Broadcom Avi Administrator detail independently confirms 6V0-24.26. Provider introductions retained.",
+  "supplement": "Fresh-context AI comparison of 115 SAP export records, directory observation and GitLab University partner evidence. Confirmed 103 exam-coded records plus C_ABAPX, 12 records without exam codes, nine GitLab listings and 518 primary listings overall. No eligibility, enrollment or appointment verification."
+}

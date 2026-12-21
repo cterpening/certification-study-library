@@ -13,6 +13,57 @@ import prepare_site  # noqa: E402
 
 
 class SitePreparationTests(unittest.TestCase):
+    def test_catalog_paths_include_identifiers_and_availability_limits(self):
+        paths = prepare_site.read_json(ROOT / "config/provider-paths.json")
+        vendors = prepare_site.read_json(ROOT / "data/vendors.json")["vendors"]
+        self.assertFalse(set(paths) - {v["id"] for v in vendors})
+        for provider, data in paths.items():
+            with self.subTest(provider=provider):
+                self.assertTrue(data["scope"].strip())
+                self.assertTrue(data["catalog"].startswith("https://"))
+                page = prepare_site.render_paths(data)
+                seen = set()
+                for item in data["items"]:
+                    self.assertNotIn(item["title"].casefold(), seen)
+                    seen.add(item["title"].casefold())
+                    self.assertTrue(item["url"].startswith("https://"))
+                    self.assertIn(f"[{item['title']}]({item['url']})", page)
+                    self.assertIn(f"### {item['group']}", page)
+                    self.assertIn(item["status"], {"listed", "legacy", "announced", "retired", "beta", "certificate"})
+                    self.assertIn(item["status"].title(), page)
+        self.assertEqual(5, sum(x["status"] == "certificate" for x in paths["atlassian"]["items"]))
+        sap = paths["sap"]
+        self.assertEqual(104, len(sap["items"]))
+        self.assertEqual(116, len({row["url"] for row in sap["items"] + sap["supplemental"]}))
+        self.assertIn("P_THR81", prepare_site.render_paths(sap))
+        self.assertIn("authorized partners", prepare_site.render_paths(paths["gitlab"]))
+        self.assertIn("6V0-24.26", prepare_site.render_paths(paths["vmware"]))
+
+    def test_public_review_text_preserves_scope_and_historical_records(self):
+        original = "> **AI-assisted resource — SOURCES CHECKED; HUMAN REVIEW PENDING.** No lab execution."
+        self.assertEqual("> **AI-assisted resource — SOURCES CHECKED.** No lab execution.",
+                         prepare_site.public_review_text(original))
+        self.assertEqual("Full technical review pending.",
+                         prepare_site.public_review_text("Full technical review pending."))
+        self.assertNotIn("human review", prepare_site.public_review_text(
+            "Public evidence checked, human review pending.").lower())
+
+    def test_queue_tracks_current_flags_and_keeps_archives_separate(self):
+        records = prepare_site.read_json(ROOT / "data/guide-follow-ups.json")
+        exams = prepare_site.read_json(ROOT / "config/exams.json")["exams"]
+        page = prepare_site.render_queue(exams, records)
+        active, archive = page.split("## Archive maintenance")
+        for exam in exams:
+            anchor = f"### {exam['code']} {{#"
+            if exam["review_status"] != "review-required":
+                self.assertNotIn(anchor, page)
+                continue
+            self.assertIn(anchor, archive if exam["status"] == "retired" else active)
+            if exam["code"] in records:
+                row = records[exam["code"]]
+                self.assertTrue((ROOT / row["evidence"]).is_file())
+                self.assertIn(row["remaining"], page)
+
     def setUp(self) -> None:
         self.exams = [
             {

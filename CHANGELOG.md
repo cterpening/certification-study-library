@@ -1,5 +1,11 @@
 # Changelog
 
+- December 20, 2026: Clarified published drafts and dated checks on About. Added a review queue with 48 study guides and two archived exams. Clarified the AB-650 migration date and the dated CKS version.
+
+- December 20, 2026: Reconciled 104 SAP listings with the public directory count and documented 12 additional records without exam codes. Added GitLab’s authorized partner journey and two service exams. Linked featured references to their provider catalogs.
+
+- December 20, 2026: Published 518 linked catalog listings across 27 providers, including all 21 VMware paths from the public directory, 13 VMware practice scenarios, eight Atlassian certifications and five foundational certificates. Catalog entries may overlap featured credentials.
+
 - December 20, 2026: Reduced repeat catalog requests by consolidating first-week checks into monthly maintenance, pacing same-host reads and stopping on access denials or rate limits.
 
 - December 20, 2026: Added ten role-based study collections with practice scenarios and links to related credentials and partner journeys. The library now has 23 collections. Clarified access, training and evidence for the new provider references.

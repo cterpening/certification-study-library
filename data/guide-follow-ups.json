@@ -1,0 +1,352 @@
+{
+  "GH-300": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300",
+    "evidence": "docs/research/2026-11-23-refresh-14.md",
+    "checked": "The August 7 outline covers 41 tasks. The November catalog check lists GitHub Copilot as active.",
+    "remaining": "Reconcile conflicting GitHub guidance on content exclusions in Copilot CLI for each supported client and plan.",
+    "date": "2026-12-20"
+  },
+  "AI-103": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103",
+    "evidence": "docs/research/2026-12-20-azure-ai.md",
+    "checked": "The 64-task outline includes document analysis. The guide distinguishes field extraction from reasoning across documents.",
+    "remaining": "Check the preview API version and verify that the selected analyzer reads every expected page.",
+    "date": "2026-12-20"
+  },
+  "AB-100": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100",
+    "evidence": "docs/research/2026-12-20-microsoft-next.md",
+    "checked": "The November 16 weights remain in use. The exam and credential pages list 15 and 13 qualifying awards respectively.",
+    "remaining": "Recompare the January 11, 2027 outline on release and confirm whether MB-280 and PL-200 qualify.",
+    "date": "2026-12-20"
+  },
+  "PL-900": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900",
+    "evidence": "docs/research/2026-12-20-office-teams.md",
+    "checked": "The December 18 edition has 35 tasks. The guide covers migration of existing Power Apps Vibe apps.",
+    "remaining": "Verify the December 31, 2026 access cutoff and check permissions in the destination environment.",
+    "date": "2026-12-20"
+  },
+  "SC-900": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+    "evidence": "docs/research/2026-12-20-microsoft-next.md",
+    "checked": "The October 21 outline names workload identities. The guide distinguishes passkey reminders from SMS and voice delivery changes.",
+    "remaining": "Confirm tenant eligibility and provider coverage before the February and July 2027 telephony deadlines.",
+    "date": "2026-12-20"
+  },
+  "VAULT-ASSOCIATE-003": {
+    "url": "https://developer.hashicorp.com/vault/tutorials/associate-cert-003/associate-review-003",
+    "evidence": "docs/research/2026-11-23-refresh-05.md",
+    "checked": "The Vault 003 snapshot contains nine domain headings and 40 detailed objectives. The credential specifies Vault 1.19.",
+    "remaining": "Reconcile the 1.16 learning path with the 1.19 exam version and check version-sensitive examples.",
+    "date": "2026-12-20"
+  },
+  "AZ-120": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120",
+    "evidence": "docs/research/2026-12-20-microsoft-fabric-business.md",
+    "checked": "The April 17 edition remains current. The January outline changes RISE with SAP and Marketplace terminology.",
+    "remaining": "Recompare the January 12, 2027 edition and identify when secondary-node backup instructions apply to HANA replication.",
+    "date": "2026-12-20"
+  },
+  "AZ-801": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-801",
+    "evidence": "docs/research/2026-10-28-microsoft-refresh.md",
+    "checked": "AZ-801 retired September 30, 2026. The archived guide directs learners to AZ-802.",
+    "remaining": "Keep the historical outline separate and check that preparation links lead to AZ-802.",
+    "date": "2026-12-20"
+  },
+  "AZ-802": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-802",
+    "evidence": "docs/research/2026-12-20-data-dynamics.md",
+    "checked": "The consolidated Windows Server exam covers 115 tasks. The study guide and credential page disagree on practice availability.",
+    "remaining": "Verify the practice assessment entry point and obtain version-specific support guidance for SSH Direct.",
+    "date": "2026-12-20"
+  },
+  "DP-800": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800",
+    "evidence": "docs/research/2026-12-20-data-dynamics.md",
+    "checked": "The October and January outlines contain the same 73 tasks despite a retrieval change in the change log.",
+    "remaining": "Recheck retrieval wording on January 14, 2027 and confirm change event streaming destinations for the target build.",
+    "date": "2026-12-20"
+  },
+  "AI-200": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200",
+    "evidence": "docs/research/2026-12-20-azure-ai.md",
+    "checked": "The cache example distinguishes a NoCluster policy change from adding modules.",
+    "remaining": "Check active geo-replication and client compatibility before scaling beyond 25 GB.",
+    "date": "2026-12-20"
+  },
+  "AI-300": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300",
+    "evidence": "docs/research/2026-12-20-azure-ai.md",
+    "checked": "The guide distinguishes managed outbound networking from private inbound access and dependency permissions.",
+    "remaining": "Verify the supported provisioning route and test outbound restrictions separately from agent access.",
+    "date": "2026-12-20"
+  },
+  "AI-500": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-500",
+    "evidence": "docs/research/2026-12-20-azure-ai.md",
+    "checked": "The hosted A2A example distinguishes native v1.0 passthrough from Responses translation.",
+    "remaining": "Recheck preview support and whether Microsoft offers a practice assessment.",
+    "date": "2026-12-20"
+  },
+  "AB-620": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620",
+    "evidence": "docs/research/2026-12-20-microsoft-fabric-business.md",
+    "checked": "The guide’s preview migration example distinguishes copied agent settings from custom topics needing redesign.",
+    "remaining": "Check regional rollout and inspect the preview migration report in a sandbox.",
+    "date": "2026-12-20"
+  },
+  "SC-100": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100",
+    "evidence": "docs/research/2026-12-20-microsoft-next.md",
+    "checked": "The guide separates postponed stable Key Vault API deadlines from preview retirements.",
+    "remaining": "Check revised retirement notices and confirm qualifying credentials before planning the expert award.",
+    "date": "2026-12-20"
+  },
+  "SC-200": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200",
+    "evidence": "docs/research/2026-12-20-office-teams.md",
+    "checked": "The guide distinguishes scheduled detection intervals from lookback and Continuous eligibility.",
+    "remaining": "Resolve conflicting Sentinel guidance by checking the exact table and columns in the tenant rule wizard.",
+    "date": "2026-12-20"
+  },
+  "SC-300": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300",
+    "evidence": "docs/research/2026-12-20-microsoft-next.md",
+    "checked": "The official outline gives authentication and access management both 25–30% and 20–25%.",
+    "remaining": "Retain both weights until Microsoft clarifies them. Recheck the January 6 SharePoint and OneDrive file policy deadline.",
+    "date": "2026-12-20"
+  },
+  "SC-500": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500",
+    "evidence": "docs/research/2026-12-20-microsoft-next.md",
+    "checked": "The guide flags December 14 as an earlier target for removing grouped vulnerability coverage.",
+    "remaining": "Recheck Defender release notes and compare individual recommendations before changing reports.",
+    "date": "2026-12-20"
+  },
+  "AB-650": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-650",
+    "evidence": "docs/research/2026-12-20-microsoft-fabric-business.md",
+    "checked": "The restore example explains the conflict between the granular restore table and its 14-day note.",
+    "remaining": "Check available recovery points and confirm whether legacy Identity Protection risk policies have retired in the tenant.",
+    "date": "2026-12-20"
+  },
+  "MD-102": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102",
+    "evidence": "docs/research/2026-12-20-microsoft-next.md",
+    "checked": "The guide separates the 32-bit Microsoft 365 Apps cutoff on Arm from Windows hotpatch eligibility.",
+    "remaining": "Check the Intune rollout and verify backup defaults separately from restore on eligible devices.",
+    "date": "2026-12-20"
+  },
+  "MS-700": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-700",
+    "evidence": "docs/research/2026-12-20-office-teams.md",
+    "checked": "The guide separates Windows VDI support and availability dates and covers private-channel webhooks.",
+    "remaining": "Check the posting identity in a private channel and confirm media optimization on affected Windows endpoints.",
+    "date": "2026-12-20"
+  },
+  "MS-721": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-721",
+    "evidence": "docs/research/2026-12-20-office-teams.md",
+    "checked": "The guide separates device management schedules by cloud and explains SIP Gateway presence limits.",
+    "remaining": "Confirm which portal manages the target device and test queue routing when presence is unavailable.",
+    "date": "2026-12-20"
+  },
+  "PL-400": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-400",
+    "evidence": "docs/research/2026-11-20-microsoft-refresh-group-05.md",
+    "checked": "PL-400 retired October 30, 2026. The Power Platform Developer Associate credential continues through AB-400.",
+    "remaining": "Keep this guide archived and check the AB-400 objectives before reusing any PL-400 course.",
+    "date": "2026-12-20"
+  },
+  "AB-410": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410",
+    "evidence": "docs/research/2026-12-20-microsoft-next.md",
+    "checked": "The guide explains how contract dates and execution context affect credit use and flags conflicting SAP connector guidance.",
+    "remaining": "Confirm SAP prompt knowledge support in Power Automate and check capacity against the applicable contract.",
+    "date": "2026-12-20"
+  },
+  "AB-730": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730",
+    "evidence": "docs/research/2026-12-20-microsoft-next.md",
+    "checked": "The guide distinguishes indexed content from live retrieval and separates the staged January edition.",
+    "remaining": "Recheck the English outline on January 11, 2027 and verify write access for the specific connector and permissions.",
+    "date": "2026-12-20"
+  },
+  "AB-210": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210",
+    "evidence": "docs/research/2026-12-20-microsoft-fabric-business.md",
+    "checked": "The guide separates Opportunity research from Qualification handoff and documents conflicting Close Agent shutdown instructions.",
+    "remaining": "Resolve whether in-flight Close Agent records continue after shutdown using updated guidance or controlled evidence.",
+    "date": "2026-12-20"
+  },
+  "AB-250": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250",
+    "evidence": "docs/research/2026-12-20-microsoft-next.md",
+    "checked": "The guide identifies conflicting September cutoff dates for acquiring or porting phone numbers.",
+    "remaining": "Confirm eligibility with Microsoft using the tenant sign-up date, resource creation date and existing number status.",
+    "date": "2026-12-20"
+  },
+  "MB-230": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-230",
+    "evidence": "docs/research/2026-12-20-data-dynamics.md",
+    "checked": "The guide separates the six course paths from additional study paths and explains sender approval.",
+    "remaining": "Compare the configured confirmation mode with the actual sender and recorded case history in a test environment.",
+    "date": "2026-12-20"
+  },
+  "MB-500": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500",
+    "evidence": "docs/research/2026-12-20-data-dynamics.md",
+    "checked": "The December outline covers 81 tasks. The guide distinguishes sandbox and production migration steps.",
+    "remaining": "Check workload eligibility independently of the prerequisite checker and verify batch job states during migration.",
+    "date": "2026-12-20"
+  },
+  "MB-800": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800",
+    "evidence": "docs/research/2026-12-20-data-dynamics.md",
+    "checked": "The guide distinguishes credit notes from purchase invoices and describes Payables Agent mailbox access.",
+    "remaining": "Verify activation history, billing and invoice review controls before enabling Payables Agent.",
+    "date": "2026-12-20"
+  },
+  "MB-820": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-820",
+    "evidence": "docs/research/2026-12-20-office-teams.md",
+    "checked": "The November 20 Business Central outline contains 78 tasks across six domains.",
+    "remaining": "Verify the installed runtime and SaaS deployment steps, especially automation that uses the older API.",
+    "date": "2026-12-20"
+  },
+  "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL": {
+    "url": "https://www.databricks.com/learn/certification/machine-learning-professional",
+    "evidence": "docs/research/2026-11-23-refresh-07.md",
+    "checked": "The public outline weights model development and ML operations at 44% each and deployment at 12%.",
+    "remaining": "Check whether profiling includes delayed labels outside the initial 30-day backfill. The overview and API guide differ.",
+    "date": "2026-12-20"
+  },
+  "MLA-C01": {
+    "url": "https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf",
+    "evidence": "docs/research/2026-11-23-refresh-24.md",
+    "checked": "The localized MLA-C01 outlines agree on four domains. AWS lists January 13, 2027 as the final all-language cutoff.",
+    "remaining": "Resolve conflicting English cutoff dates and confirm which exam code is available for each appointment language.",
+    "date": "2026-12-20"
+  },
+  "DOP-C02": {
+    "url": "https://docs.aws.amazon.com/aws-certification/latest/devops-engineer-professional-02/devops-engineer-professional-02.html",
+    "evidence": "docs/research/2026-11-23-refresh-05.md",
+    "checked": "The six-domain outline remains in use. The December 31, 2026 delivery change applies to Korean.",
+    "remaining": "Confirm the Korean scheduling change and use an available deployment service for new labs. AWS disagrees on the App Runner closure date.",
+    "date": "2026-12-20"
+  },
+  "CKS": {
+    "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
+    "evidence": "docs/research/2026-11-23-refresh-17.md",
+    "checked": "The exam page and curriculum give Cluster Setup 15% and System Hardening 10%. The CNCF overview reverses these weights.",
+    "remaining": "Recheck the overview against the published curriculum and confirm the Kubernetes version used for practice.",
+    "date": "2026-12-20"
+  },
+  "GES-C02": {
+    "url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/",
+    "evidence": "docs/research/2026-12-20-maintenance.md",
+    "checked": "Four C02 abilities are public. Snowflake schedules C03 for January 20, 2027 and C02 retirement for February 28.",
+    "remaining": "Check the transition dates and compare the form-restricted study guide before adding detailed objectives or weights.",
+    "date": "2026-12-20"
+  },
+  "NCA-AIIO": {
+    "url": "https://www.nvidia.com/en-us/learn/certification/ai-infrastructure-operations-associate/",
+    "evidence": "docs/research/2026-11-23-refresh-23.md",
+    "checked": "The 22 topics span essential knowledge (38%), infrastructure (40%) and operations (22%).",
+    "remaining": "Reconcile the exam and learning-path prices and confirm which course links reach the current material.",
+    "date": "2026-12-20"
+  },
+  "NCP-AIO": {
+    "url": "https://www.nvidia.com/en-us/learn/certification/ai-operations-professional/",
+    "evidence": "docs/research/2026-12-20-microsoft-next.md",
+    "checked": "The exam page lists 19 topics with weights of 31%, 23%, 23% and 23%. The linked PDF uses different weights.",
+    "remaining": "Confirm whether each section must pass independently and reconcile the PDF with the exam page.",
+    "date": "2026-12-20"
+  },
+  "SPLK-5001": {
+    "url": "https://www.splunk.com/en_us/training/certification-track/splunk-certified-cybersecurity-defense-analyst.html",
+    "evidence": "docs/research/2026-11-23-refresh-14.md",
+    "checked": "The guide distinguishes six exam domains and separates career progression from renewal eligibility.",
+    "remaining": "Check the current handbook for Defense Analyst renewal routes before recommending Engineer or Architect for renewal.",
+    "date": "2026-12-20"
+  },
+  "CISM": {
+    "url": "https://www.isaca.org/credentialing/cism/cism-exam-content-outline",
+    "evidence": "docs/research/2026-11-23-refresh-03.md",
+    "checked": "The November 3 edition adds architecture to governance and program development. It lists 37 subtopics and 42 supporting tasks.",
+    "remaining": "Recheck the September worked examples against the new architecture, regulatory change and exception management tasks.",
+    "date": "2026-12-20"
+  },
+  "PCEP-30-02": {
+    "url": "https://pythoninstitute.org/pcep-30-02-exam-syllabus",
+    "evidence": "docs/research/2026-11-23-refresh-16.md",
+    "checked": "The 30-02 syllabus remains distinct from 30-03 through the November 30, 2027 sunset.",
+    "remaining": "Compare blocks 2 and 3 against the practice product and retain syllabus weights where they differ.",
+    "date": "2026-12-20"
+  },
+  "PCAP-31-03": {
+    "url": "https://pythoninstitute.org/pcap-31-03-exam-syllabus",
+    "evidence": "docs/research/2026-11-23-refresh-16.md",
+    "checked": "The guide keeps the 31-03 scope separate from 31-04 and explains exception cleanup.",
+    "remaining": "Confirm the 15-day retake rule for the delivery channel because the generic footer says seven days.",
+    "date": "2026-12-20"
+  },
+  "CLP-12-01": {
+    "url": "https://cppinstitute.org/clp",
+    "evidence": "docs/research/2026-11-23-refresh-15.md",
+    "checked": "The November comparison found a provenance header difference across the same eight syllabus blocks.",
+    "remaining": "Review the expanded task wording against all 29 objectives and keep Linux pipe extensions separate from portable C.",
+    "date": "2026-12-20"
+  },
+  "PCPP-32-101": {
+    "url": "https://pythoninstitute.org/pcpp1-32-101-exam-syllabus",
+    "evidence": "docs/research/2026-11-23-refresh-16.md",
+    "checked": "The guide distinguishes lifetime 32-101 validity from the five-year successor award.",
+    "remaining": "Confirm version-specific retake and appointment rules before the November 30, 2027 sunset.",
+    "date": "2026-12-20"
+  },
+  "PCED-30-02": {
+    "url": "https://pythoninstitute.org/pced-exam-syllabus",
+    "evidence": "ADLC_Docs/operations/2026-12-20-source-cleanup.json",
+    "checked": "The December review identified a replacement OpenEDG listing for two PCED practice tests.",
+    "remaining": "Confirm bundle launch limits and voucher validity separately from the standalone practice kit.",
+    "date": "2026-12-20"
+  },
+  "PCAD-31-02": {
+    "url": "https://pythoninstitute.org/pcad-exam-syllabus",
+    "evidence": "ADLC_Docs/operations/2026-12-20-source-cleanup.json",
+    "checked": "The replacement OpenEDG listing describes two PCAD practice tests with up to ten launches each. The Block 4 heading says seven items but the syllabus lists nine objectives.",
+    "remaining": "Confirm bundle launch limits and voucher validity separately from the standalone practice kit.",
+    "date": "2026-12-20"
+  },
+  "PCEI-30-01": {
+    "url": "https://pythoninstitute.org/pcei-exam-syllabus",
+    "evidence": "docs/research/2026-12-20-reconciliation.md",
+    "checked": "The comparison accounts for all 33 objectives. The six block counts remain unchanged.",
+    "remaining": "Recheck the title of objective 2.2 against its workflow content and verify practice access.",
+    "date": "2026-12-20"
+  },
+  "NSE-I-MSSP-SECURITY": {
+    "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_industry_mssp_security",
+    "evidence": "docs/research/2026-11-23-refresh-10.md",
+    "checked": "Fortinet’s track page still lacked exam objectives in November. The guide separates program requirements from suggested preparation.",
+    "remaining": "Look for an exam-specific outline and delivery terms before mapping technical topics to objectives.",
+    "date": "2026-12-20"
+  },
+  "MO-111": {
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-word-expert-m365-apps/",
+    "evidence": "docs/research/2026-12-20-office-teams.md",
+    "checked": "The guide labels Save as New Style Set as an optional Word exercise with limited evidence.",
+    "remaining": "Verify the exact gallery command on the target Windows build and record the menu path.",
+    "date": "2026-12-20"
+  },
+  "C1000-175": {
+    "url": "https://www.ibm.com/training/credentials/getExam/C1000-175",
+    "evidence": "docs/research/2026-11-23-refresh-18.md",
+    "checked": "The November IBM comparison matched the QRadar SIEM V7.5 objectives and found no withdrawal date.",
+    "remaining": "Recheck the IBM release notice and supported upgrade paths before using the dated UP16 example.",
+    "date": "2026-12-20"
+  }
+}

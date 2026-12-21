@@ -351,6 +351,12 @@
       "name": "Google for Education",
       "certification_url": "https://edu.google.com/learning-center/certifications/",
       "objective_adapter": null
+    },
+    {
+      "id": "meta",
+      "name": "Meta Blueprint",
+      "certification_url": "https://www.facebook.com/business/learn/certification",
+      "objective_adapter": null
     }
   ]
 }

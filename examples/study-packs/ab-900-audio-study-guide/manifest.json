@@ -13,7 +13,7 @@
   "objective_path": "data/objective-snapshots/ab-900-official-objectives.txt",
   "content_path": "data/study-content/ab-900-audio-study-guide.json",
   "input_fingerprints": {
-    "config/exams.json": "1432cbbd8ae306badf6889351b4667f3701c836d9398f91fa1d3397dfd61a3a3",
+    "config/exams.json": "171440b71fc95d519c7860e29f01237c16bc376232183ed96b7f101b8c938bb4",
     "data/objective-snapshots/ab-900-official-objectives.txt": "018108511a1adc2906066d50ff9d8a3459e702b1b61f4e973653d6d75ed591ba",
     "data/objective-snapshots/ab-900-official-status.json": "60a9791bd471ef3a8b134c72653039291e1a19a4cc3b6063deb095efc809b16d",
     "data/source-health.json": "403fe3de8a698db4fb5cd50d8e8d315fee775f2625dd45dba34fcb16e2a7a40b",

@@ -1,0 +1,3880 @@
+{
+  "aruba": {
+    "catalog": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+    "scope": "October 2026 HPE training framework. Pathway abbreviations are credential identifiers and the HPE6-A85 identifier needs confirmation during the portal transition. Planned or transitioning tracks may lack open registration.",
+    "items": [
+      {
+        "title": "Aruba Certified Associate, Campus Access",
+        "code": "HPE6-A85",
+        "group": "Associate",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Professional, Campus Access",
+        "code": "ACP-CA",
+        "group": "Professional",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Expert, Campus Access Mobility",
+        "code": "ACX-CAM",
+        "group": "Expert",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Expert, Campus Access Switching",
+        "code": "ACX-CAS",
+        "group": "Expert",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Professional, Campus Access Architect",
+        "code": "ACP-CAA",
+        "group": "Professional",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Expert, Campus Access Architect",
+        "code": "ACX-CAA",
+        "group": "Expert",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Professional, Data Center",
+        "code": "ACP-DC",
+        "group": "Professional",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Professional, Data Center Architect",
+        "code": "ACP-DCA",
+        "group": "Professional",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Associate, Network Security",
+        "code": "ACA-NS",
+        "group": "Associate",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Professional, Network Security",
+        "code": "ACP-NS",
+        "group": "Professional",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Expert, Network Security",
+        "code": "ACX-NS",
+        "group": "Expert",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Associate, Switching",
+        "code": "ACA-S",
+        "group": "Associate",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Professional, Switching",
+        "code": "ACP-S",
+        "group": "Professional",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Expert, Switching",
+        "code": "ACX-S",
+        "group": "Expert",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Aruba Certified Network Technician",
+        "code": "ACNT",
+        "group": "Technician",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Advanced Product Certified, Comware",
+        "code": null,
+        "group": "Advanced Product Certified",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Advanced Product Certified, ClearPass",
+        "code": null,
+        "group": "Advanced Product Certified",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Advanced Product Certified, CX 10000",
+        "code": null,
+        "group": "Advanced Product Certified",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Advanced Product Certified, HPE Networking Central",
+        "code": null,
+        "group": "Advanced Product Certified",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "atlassian": {
+    "catalog": "https://community.atlassian.com/learning/certifications",
+    "scope": "The expanded catalog lists three Associate and five Professional certifications. Five free Certificate Holder awards are shown separately. Multi-credential designations are combinations of existing awards. [Compare designations](https://community.atlassian.com/learning/hub/resources-and-support/atlassian-certified-designations).",
+    "items": [
+      {
+        "title": "Confluence Essentials",
+        "group": "Associate",
+        "url": "https://community.atlassian.com/learning/landing/certification-detail/confluence-essentials",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Jira Essentials",
+        "group": "Associate",
+        "url": "https://community.atlassian.com/learning/landing/certification-detail/jira-software-essentials",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Jira Service Management Agent Essentials",
+        "group": "Associate",
+        "url": "https://community.atlassian.com/learning/landing/certification-detail/jira-service-management-agent-essentials",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Atlassian Cloud Organization Admin",
+        "group": "Professional",
+        "url": "https://community.atlassian.com/learning/landing/certification-detail/atlassian-cloud-organization-admin",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Jira Administration for Cloud",
+        "group": "Professional",
+        "url": "https://community.atlassian.com/learning/landing/certification-detail/jira-administration-for-cloud",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Managing Jira Projects for Cloud",
+        "group": "Professional",
+        "url": "https://community.atlassian.com/learning/landing/certification-detail/managing-jira-projects-for-cloud",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Managing Jira Service Projects for Cloud",
+        "group": "Professional",
+        "url": "https://community.atlassian.com/learning/landing/certification-detail/managing-jira-service-projects-for-cloud",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Confluence Administration for Cloud",
+        "group": "Professional",
+        "url": "https://community.atlassian.com/learning/certifications/confluence-administrator-for-cloud",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Rovo Fundamentals",
+        "group": "Certificate Holder",
+        "url": "https://community.atlassian.com/learning/certifications/rovo-fundamentals",
+        "status": "certificate",
+        "code": null
+      },
+      {
+        "title": "Forge Fundamentals",
+        "group": "Certificate Holder",
+        "url": "https://community.atlassian.com/learning/certifications/forge-fundamentals",
+        "status": "certificate",
+        "code": null
+      },
+      {
+        "title": "Loom Fundamentals",
+        "group": "Certificate Holder",
+        "url": "https://community.atlassian.com/learning/certifications/loom-fundamentals",
+        "status": "certificate",
+        "code": null
+      },
+      {
+        "title": "Jira Service Management with AI Fundamentals",
+        "group": "Certificate Holder",
+        "url": "https://community.atlassian.com/learning/certifications/jira-service-management-with-AI-fundamentals",
+        "status": "certificate",
+        "code": null
+      },
+      {
+        "title": "Atlassian Cloud Fundamentals",
+        "group": "Certificate Holder",
+        "url": "https://community.atlassian.com/learning/certifications/atlassian-cloud-fundamentals",
+        "status": "certificate",
+        "code": null
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "citrix": {
+    "catalog": "https://www.citrix.com/training-and-certifications",
+    "scope": "Indexed Citrix exam guides for EUC and NetScaler. Gateway and traffic management are alternative AppDS associate exams. The current directory names security and expert tracks, but current individual registration was not verified in Webassessor.",
+    "items": [
+      {
+        "title": "Citrix Certified Associate – Virtualization",
+        "code": "CCA-V",
+        "group": "EUC",
+        "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Citrix Certified Associate – App Delivery and Security (Gateway)",
+        "code": "CCA-AppDS-Gateway",
+        "group": "NetScaler",
+        "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-app-delivery-and-security-cca-appds-gateway-exam-prep-guide.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Citrix Certified Associate – App Delivery and Security (Traffic Management)",
+        "code": "CCA-AppDS-Traffic Management",
+        "group": "NetScaler",
+        "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-app-delivery-and-security-cca-appds-traffic-management-exam-prep-guide_updated.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Citrix Certified Professional – App Delivery and Security",
+        "code": "CCP-AppDS",
+        "group": "NetScaler",
+        "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-professional-appds-exam-prep-guide_updated.pdf",
+        "status": "listed"
+      },
+      {
+        "title": "Citrix Certified Professional – Virtualization",
+        "code": "CCP-V",
+        "group": "EUC",
+        "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-professional-virtualization-ccp-v-exam-prep-guide_updated.pdf",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "cloudflare": {
+    "catalog": "https://learn.cloudflare.com/pages/certifications",
+    "scope": "Public credential page lists two exams. Verify event availability for in-person proctored delivery. Partner accreditations may require separate access.",
+    "items": [
+      {
+        "title": "Cloudflare Application Security Associate",
+        "url": "https://learn.cloudflare.com/pages/certifications",
+        "group": "Associate",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Cloudflare Zero Trust Associate",
+        "url": "https://learn.cloudflare.com/pages/certifications",
+        "group": "Associate",
+        "status": "beta",
+        "code": null
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "confluent": {
+    "catalog": "https://www.confluent.io/certification/",
+    "scope": "All three exam routes on the certification page. The Cloud Operator heading and exam description use different word order for CCAC. Excludes training badges.",
+    "items": [
+      {
+        "title": "Confluent Certified Developer for Apache Kafka",
+        "code": "CCDAK",
+        "group": "Apache Kafka",
+        "status": "listed",
+        "url": "https://www.confluent.io/certification/"
+      },
+      {
+        "title": "Confluent Certified Administrator for Apache Kafka",
+        "code": "CCAAK",
+        "group": "Apache Kafka",
+        "status": "listed",
+        "url": "https://www.confluent.io/certification/"
+      },
+      {
+        "title": "Confluent Cloud Certified Operator",
+        "code": "CCAC",
+        "group": "Confluent Cloud",
+        "status": "listed",
+        "url": "https://www.confluent.io/certification/"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "crowdstrike": {
+    "catalog": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+    "scope": "Public CrowdStrike University certification list. Voucher and course access vary. Training packages and courses are excluded.",
+    "items": [
+      {
+        "title": "CrowdStrike Certified Falcon Practitioner",
+        "code": "CCFP",
+        "group": "Falcon",
+        "url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+        "status": "listed"
+      },
+      {
+        "title": "CrowdStrike Certified Falcon Administrator",
+        "code": "CCFA",
+        "group": "Falcon",
+        "url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+        "status": "listed"
+      },
+      {
+        "title": "CrowdStrike Certified Falcon Responder",
+        "code": "CCFR",
+        "group": "Falcon",
+        "url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+        "status": "listed"
+      },
+      {
+        "title": "CrowdStrike Certified Falcon Hunter",
+        "code": "CCFH",
+        "group": "Falcon",
+        "url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+        "status": "listed"
+      },
+      {
+        "title": "CrowdStrike Certified SIEM Analyst",
+        "code": "CCSA",
+        "group": "SIEM",
+        "url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+        "status": "listed"
+      },
+      {
+        "title": "CrowdStrike Certified SIEM Engineer",
+        "code": "CCSE",
+        "group": "SIEM",
+        "url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+        "status": "listed"
+      },
+      {
+        "title": "CrowdStrike Certified Identity Specialist",
+        "code": "CCIS",
+        "group": "Identity",
+        "url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+        "status": "listed"
+      },
+      {
+        "title": "CrowdStrike Certified Cloud Specialist",
+        "code": "CCCS",
+        "group": "Cloud",
+        "url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "dell": {
+    "catalog": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html",
+    "scope": "Partial inventory of indexed Dell Learning exam pages. The public catalog loads dynamically. Confirm active versions before purchase. Separate achievements, retired variants and exams with ambiguous scope were excluded. The VxRail Design v2 code comes from its predecessor’s replacement notice. Confirm availability.",
+    "items": [
+      {
+        "title": "Dell PowerStore 5.x Deploy",
+        "code": "D-PSTE-DY-00",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-DY-00",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerStore Deploy",
+        "code": "D-PST-DY-01",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PST-DY-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerStore 5.x Operate",
+        "code": "D-PSTE-OE-00",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-OE-00",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerStore Design",
+        "code": "D-PST-DS-00",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PST-DS-00",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerStore Operate",
+        "code": "D-PST-OE-23",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PST-OE-23",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerProtect Solutions Design",
+        "code": "D-DP-DS-01",
+        "group": "Protection and security",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-DP-DS-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerEdge Foundations",
+        "code": "D-PE-FN-01",
+        "group": "Servers and networking",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PE-FN-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerSwitch Campus Deploy",
+        "code": "D-PCM-DY-23",
+        "group": "Servers and networking",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PCM-DY-23",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerSwitch Data Center Deploy",
+        "code": "D-PDC-DY-23",
+        "group": "Servers and networking",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PDC-DY-23",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerEdge XE Operate",
+        "code": "D-PEXE-OE-00",
+        "group": "Servers and networking",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PEXE-OE-00",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerEdge Operate",
+        "code": "D-PE-OE-01",
+        "group": "Servers and networking",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PE-OE-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerEdge MX Modular Deploy",
+        "code": "D-PEMX-DY-23",
+        "group": "Servers and networking",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PEMX-DY-23",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerMax Operate",
+        "code": "D-PVM-OE-01",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PVM-OE-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell Networking Foundations",
+        "code": "D-NWG-FN-23",
+        "group": "Servers and networking",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-NWG-FN-23",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerScale Maintenance",
+        "code": "D-PSC-MN-01",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSC-MN-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerMax Install",
+        "code": "D-PM-IN-23",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PM-IN-23",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerMax Design",
+        "code": "D-PVM-DS-01",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PVM-DS-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerScale Design",
+        "code": "D-PSC-DS-01",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSC-DS-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerScale Deploy",
+        "code": "D-PSC-DY-01",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSC-DY-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerMax Maintenance",
+        "code": "D-PM-MN-23",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PM-MN-23",
+        "status": "listed"
+      },
+      {
+        "title": "Dell Unity Deploy",
+        "code": "D-UN-DY-01",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-UN-DY-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerProtect Data Domain Deploy",
+        "code": "D-PDD-DY-01",
+        "group": "Protection and security",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PDD-DY-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerProtect Data Domain Operate",
+        "code": "D-PDD-OE-01",
+        "group": "Protection and security",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PDD-OE-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell NetWorker Deploy",
+        "code": "D-NWR-DY-02",
+        "group": "Protection and security",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-NWR-DY-02",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerProtect Data Manager Deploy",
+        "code": "D-PDM-DY-01",
+        "group": "Protection and security",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PDM-DY-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell PowerProtect Cyber Recovery Deploy",
+        "code": "D-PCR-DY-02",
+        "group": "Protection and security",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PCR-DY-02",
+        "status": "listed"
+      },
+      {
+        "title": "Dell GenAI Foundations",
+        "code": "D-GAI-F-01",
+        "group": "Foundations",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-GAI-F-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell Information Systems and Management Foundations",
+        "code": "D-ISM-FN-02",
+        "group": "Foundations",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-ISM-FN-02",
+        "status": "listed"
+      },
+      {
+        "title": "Dell Midrange Storage Solutions Design",
+        "code": "D-MSS-DS-23",
+        "group": "Storage",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-MSS-DS-23",
+        "status": "listed"
+      },
+      {
+        "title": "Dell VxRail Deploy",
+        "code": "D-VXR-DY-02",
+        "group": "Hybrid cloud",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-VXR-DY-02",
+        "status": "listed"
+      },
+      {
+        "title": "Dell VxRail Operate",
+        "code": "D-VXR-OE-02",
+        "group": "Hybrid cloud",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-VXR-OE-02",
+        "status": "listed"
+      },
+      {
+        "title": "Dell Cloud Infrastructure and Services Foundations",
+        "code": "D-CIS-FN-01",
+        "group": "Hybrid cloud",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-CIS-FN-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell Cloud Services Design",
+        "code": "D-CS-DS-23",
+        "group": "Hybrid cloud",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-CS-DS-23",
+        "status": "listed"
+      },
+      {
+        "title": "Dell Zero Trust Design",
+        "code": "D-ZT-DS-01",
+        "group": "Protection and security",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-ZT-DS-01",
+        "status": "listed"
+      },
+      {
+        "title": "Dell VxRail Design v2",
+        "code": "D-VXR-DS-01",
+        "group": "Hybrid cloud",
+        "status": "announced",
+        "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-VXR-DS-00"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "elastic": {
+    "catalog": "https://www.elastic.co/training/certification/faq",
+    "scope": "All four exams in the public Elastic certification FAQ. Exam versions and booking terms may change independently.",
+    "items": [
+      {
+        "title": "Elastic Certified Engineer",
+        "code": null,
+        "group": "Performance-based",
+        "status": "listed",
+        "url": "https://www.elastic.co/training/certification/faq"
+      },
+      {
+        "title": "Elastic Certified Observability Engineer",
+        "code": null,
+        "group": "Performance-based",
+        "status": "listed",
+        "url": "https://www.elastic.co/training/certification/faq"
+      },
+      {
+        "title": "Elastic Certified Analyst",
+        "code": null,
+        "group": "Performance-based",
+        "status": "listed",
+        "url": "https://www.elastic.co/training/certification/faq"
+      },
+      {
+        "title": "Elastic Certified SIEM Analyst",
+        "code": null,
+        "group": "Knowledge assessment",
+        "status": "listed",
+        "url": "https://www.elastic.co/training/certification/faq"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "f5": {
+    "catalog": "https://education.f5.com/certifications",
+    "scope": "Public F5 Education credential catalog. Component tests including the five BIG-IP administrator exams are grouped under the credential they support.",
+    "items": [
+      {
+        "title": "F5 Certified Technical Professional",
+        "code": null,
+        "group": "Technical Professional",
+        "url": "https://education.f5.com/certifications",
+        "status": "listed"
+      },
+      {
+        "title": "F5 Certified Administrator, BIG-IP",
+        "code": null,
+        "group": "Administrator",
+        "url": "https://education.f5.com/certifications",
+        "status": "listed"
+      },
+      {
+        "title": "F5 Certified Administrator, NGINX",
+        "code": null,
+        "group": "Administrator",
+        "url": "https://education.f5.com/certifications",
+        "status": "listed"
+      },
+      {
+        "title": "F5 Certified Technology Specialist, BIG-IP LTM",
+        "code": null,
+        "group": "Technology Specialist",
+        "url": "https://education.f5.com/certifications",
+        "status": "listed"
+      },
+      {
+        "title": "F5 Certified Technology Specialist, BIG-IP DNS",
+        "code": null,
+        "group": "Technology Specialist",
+        "url": "https://education.f5.com/certifications",
+        "status": "listed"
+      },
+      {
+        "title": "F5 Certified Technology Specialist, BIG-IP ASM",
+        "code": null,
+        "group": "Technology Specialist",
+        "url": "https://education.f5.com/certifications",
+        "status": "listed"
+      },
+      {
+        "title": "F5 Certified Technology Specialist, BIG-IP APM",
+        "code": null,
+        "group": "Technology Specialist",
+        "url": "https://education.f5.com/certifications",
+        "status": "listed"
+      },
+      {
+        "title": "F5 Certified Solution Expert, Security",
+        "code": null,
+        "group": "Solution Expert",
+        "url": "https://education.f5.com/certifications",
+        "status": "listed"
+      },
+      {
+        "title": "F5 Certified Solution Expert, Cloud",
+        "code": null,
+        "group": "Solution Expert",
+        "url": "https://education.f5.com/certifications",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "giac": {
+    "catalog": "https://www.giac.org/certifications",
+    "scope": "64 exam listings reconciled from GIAC focus areas, the certification index and pricing, plus two portfolio awards. The five legacy entries are in abeyance with renewal terms separate. GAIPT and GGRCL are presale. Portfolio credentials combine existing achievements. Verify scheduling directly. Microcredentials excluded.",
+    "items": [
+      {
+        "code": "GSOC",
+        "title": "GIAC Security Operations Certified",
+        "group": "Artificial intelligence",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "listed"
+      },
+      {
+        "code": "GISF",
+        "title": "GIAC Information Security Fundamentals",
+        "group": "Artificial intelligence",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "listed"
+      },
+      {
+        "code": "GMLE",
+        "title": "GIAC Machine Learning Engineer",
+        "group": "Artificial intelligence",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "listed"
+      },
+      {
+        "code": "GPYC",
+        "title": "GIAC Python Coder",
+        "group": "Artificial intelligence",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "listed"
+      },
+      {
+        "code": "GGRCL",
+        "title": "GIAC GRC Leader",
+        "group": "Presale",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "announced"
+      },
+      {
+        "code": "GCCC",
+        "title": "GIAC Critical Controls Certification",
+        "group": "Artificial intelligence",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "listed"
+      },
+      {
+        "code": "GASF",
+        "title": "GIAC Advanced Smartphone Forensics Certification",
+        "group": "Artificial intelligence",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "listed"
+      },
+      {
+        "code": "GPCS",
+        "title": "GIAC Public Cloud Security",
+        "group": "Artificial intelligence",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "listed"
+      },
+      {
+        "code": "GAIPS",
+        "title": "GIAC AI Platform Security",
+        "group": "Artificial intelligence",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "listed"
+      },
+      {
+        "code": "GAIPT",
+        "title": "GIAC AI Penetration Tester",
+        "group": "Presale",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "announced"
+      },
+      {
+        "code": "GASAE",
+        "title": "GIAC AI Security Automation Engineer",
+        "group": "Artificial intelligence",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "listed"
+      },
+      {
+        "code": "GOAA",
+        "title": "GIAC Offensive AI Analyst",
+        "group": "Artificial intelligence",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "listed"
+      },
+      {
+        "code": "GCIH",
+        "title": "GIAC Certified Incident Handler",
+        "group": "Artificial intelligence",
+        "url": "https://www.giac.org/focus-areas/artificial-intelligence",
+        "status": "listed"
+      },
+      {
+        "code": "GICSP",
+        "title": "Global Industrial Cyber Security Professional Certification",
+        "group": "Industrial systems",
+        "url": "https://www.giac.org/focus-areas/industrial-control-systems",
+        "status": "listed"
+      },
+      {
+        "code": "GRID",
+        "title": "GIAC Response and Industrial Defense",
+        "group": "Industrial systems",
+        "url": "https://www.giac.org/focus-areas/industrial-control-systems",
+        "status": "listed"
+      },
+      {
+        "code": "GCIP",
+        "title": "GIAC Critical Infrastructure Protection Certification",
+        "group": "Industrial systems",
+        "url": "https://www.giac.org/focus-areas/industrial-control-systems",
+        "status": "listed"
+      },
+      {
+        "code": "GCLD",
+        "title": "GIAC Cloud Security Essentials Certification",
+        "group": "Cloud security",
+        "url": "https://www.giac.org/focus-areas/cloud-security",
+        "status": "listed"
+      },
+      {
+        "code": "GWEB",
+        "title": "GIAC Certified Web Application Defender",
+        "group": "Cloud security",
+        "url": "https://www.giac.org/focus-areas/cloud-security",
+        "status": "listed"
+      },
+      {
+        "code": "GCSA",
+        "title": "GIAC Cloud Security Automation",
+        "group": "Cloud security",
+        "url": "https://www.giac.org/focus-areas/cloud-security",
+        "status": "listed"
+      },
+      {
+        "code": "GCTD",
+        "title": "GIAC Cloud Threat Detection",
+        "group": "Cloud security",
+        "url": "https://www.giac.org/focus-areas/cloud-security",
+        "status": "listed"
+      },
+      {
+        "code": "GCFR",
+        "title": "GIAC Cloud Forensics Responder",
+        "group": "Cloud security",
+        "url": "https://www.giac.org/focus-areas/cloud-security",
+        "status": "listed"
+      },
+      {
+        "code": "GCAD",
+        "title": "GIAC Cloud Security Architecture and Design",
+        "group": "Cloud security",
+        "url": "https://www.giac.org/focus-areas/cloud-security",
+        "status": "listed"
+      },
+      {
+        "code": "GCPN",
+        "title": "GIAC Cloud Penetration Tester",
+        "group": "Cloud security",
+        "url": "https://www.giac.org/focus-areas/cloud-security",
+        "status": "listed"
+      },
+      {
+        "code": "GCPM",
+        "title": "GIAC Certified Project Manager",
+        "group": "In abeyance",
+        "url": "https://www.giac.org/pricing",
+        "status": "legacy"
+      },
+      {
+        "code": "GLEG",
+        "title": "GIAC Law of Data Security & Investigations",
+        "group": "In abeyance",
+        "url": "https://www.giac.org/pricing",
+        "status": "legacy"
+      },
+      {
+        "code": "GSLC",
+        "title": "GIAC Security Leadership",
+        "group": "Leadership",
+        "url": "https://www.giac.org/focus-areas/leadership",
+        "status": "listed"
+      },
+      {
+        "code": "GSOM",
+        "title": "GIAC Security Operations Manager Certification",
+        "group": "Leadership",
+        "url": "https://www.giac.org/focus-areas/leadership",
+        "status": "listed"
+      },
+      {
+        "code": "GSTRT",
+        "title": "GIAC Strategic Planning, Policy, and Leadership",
+        "group": "Leadership",
+        "url": "https://www.giac.org/focus-areas/leadership",
+        "status": "listed"
+      },
+      {
+        "code": "GISP",
+        "title": "GIAC Information Security Professional Certification",
+        "group": "Leadership",
+        "url": "https://www.giac.org/focus-areas/leadership",
+        "status": "listed"
+      },
+      {
+        "code": "GCIL",
+        "title": "GIAC Cyber Incident Leader",
+        "group": "Leadership",
+        "url": "https://www.giac.org/focus-areas/leadership",
+        "status": "listed"
+      },
+      {
+        "code": "GOSI",
+        "title": "GIAC Open Source Intelligence Certification",
+        "group": "Cyber defense",
+        "url": "https://www.giac.org/focus-areas/cyber-defense",
+        "status": "listed"
+      },
+      {
+        "code": "GCIA",
+        "title": "GIAC Certified Intrusion Analyst",
+        "group": "Cyber defense",
+        "url": "https://www.giac.org/focus-areas/cyber-defense",
+        "status": "listed"
+      },
+      {
+        "code": "GMON",
+        "title": "GIAC Continuous Monitoring Certification",
+        "group": "Cyber defense",
+        "url": "https://www.giac.org/focus-areas/cyber-defense",
+        "status": "listed"
+      },
+      {
+        "code": "GDSA",
+        "title": "GIAC Defensible Security Architect Certification",
+        "group": "Cyber defense",
+        "url": "https://www.giac.org/focus-areas/cyber-defense",
+        "status": "listed"
+      },
+      {
+        "code": "GCDA",
+        "title": "GIAC Certified Detection Analyst",
+        "group": "Cyber defense",
+        "url": "https://www.giac.org/focus-areas/cyber-defense",
+        "status": "listed"
+      },
+      {
+        "code": "GX-IA",
+        "title": "GIAC Experienced Intrusion Analyst",
+        "group": "Applied knowledge",
+        "url": "https://www.giac.org/focus-areas/cyber-defense",
+        "status": "listed"
+      },
+      {
+        "code": "GSOA",
+        "title": "GIAC Strategic OSINT Analyst",
+        "group": "Cyber defense",
+        "url": "https://www.giac.org/focus-areas/cyber-defense",
+        "status": "listed"
+      },
+      {
+        "code": "GSEC",
+        "title": "GIAC Security Essentials",
+        "group": "Cyber defense",
+        "url": "https://www.giac.org/focus-areas/cyber-defense",
+        "status": "listed"
+      },
+      {
+        "code": "GCED",
+        "title": "GIAC Certified Enterprise Defender",
+        "group": "Cyber defense",
+        "url": "https://www.giac.org/focus-areas/cyber-defense",
+        "status": "listed"
+      },
+      {
+        "code": "GX-CS",
+        "title": "GIAC Experienced Cybersecurity Specialist",
+        "group": "Applied knowledge",
+        "url": "https://www.giac.org/focus-areas/cyber-defense",
+        "status": "listed"
+      },
+      {
+        "code": "GFACT",
+        "title": "GIAC Foundational Cybersecurity Technologies",
+        "group": "Cyber defense",
+        "url": "https://www.giac.org/focus-areas/cyber-defense",
+        "status": "listed"
+      },
+      {
+        "code": "GDAT",
+        "title": "GIAC Defending Advanced Threats",
+        "group": "Cyber defense",
+        "url": "https://www.giac.org/focus-areas/cyber-defense",
+        "status": "listed"
+      },
+      {
+        "code": "GIME",
+        "title": "GIAC iOS and macOS Examiner",
+        "group": "Digital forensics and incident response",
+        "url": "https://www.giac.org/focus-areas/digital-forensics-incident-response",
+        "status": "listed"
+      },
+      {
+        "code": "GBFA",
+        "title": "GIAC Battlefield Forensics and Acquisition",
+        "group": "Digital forensics and incident response",
+        "url": "https://www.giac.org/focus-areas/digital-forensics-incident-response",
+        "status": "listed"
+      },
+      {
+        "code": "GCFE",
+        "title": "GIAC Certified Forensic Examiner",
+        "group": "Digital forensics and incident response",
+        "url": "https://www.giac.org/focus-areas/digital-forensics-incident-response",
+        "status": "listed"
+      },
+      {
+        "code": "GX-FE",
+        "title": "GIAC Experienced Forensics Examiner",
+        "group": "Applied knowledge",
+        "url": "https://www.giac.org/focus-areas/digital-forensics-incident-response",
+        "status": "listed"
+      },
+      {
+        "code": "GEIR",
+        "title": "GIAC Enterprise Incident Response",
+        "group": "Digital forensics and incident response",
+        "url": "https://www.giac.org/focus-areas/digital-forensics-incident-response",
+        "status": "listed"
+      },
+      {
+        "code": "GCFA",
+        "title": "GIAC Certified Forensic Analyst",
+        "group": "Digital forensics and incident response",
+        "url": "https://www.giac.org/focus-areas/digital-forensics-incident-response",
+        "status": "listed"
+      },
+      {
+        "code": "GNFA",
+        "title": "GIAC Network Forensic Analyst",
+        "group": "Digital forensics and incident response",
+        "url": "https://www.giac.org/focus-areas/digital-forensics-incident-response",
+        "status": "listed"
+      },
+      {
+        "code": "GCTI",
+        "title": "GIAC Cyber Threat Intelligence",
+        "group": "Digital forensics and incident response",
+        "url": "https://www.giac.org/focus-areas/digital-forensics-incident-response",
+        "status": "listed"
+      },
+      {
+        "code": "GREM",
+        "title": "GIAC Reverse Engineering Malware Certification",
+        "group": "Digital forensics and incident response",
+        "url": "https://www.giac.org/focus-areas/digital-forensics-incident-response",
+        "status": "listed"
+      },
+      {
+        "code": "GX-FA",
+        "title": "GIAC Experienced Forensics Analyst",
+        "group": "Applied knowledge",
+        "url": "https://www.giac.org/focus-areas/digital-forensics-incident-response",
+        "status": "listed"
+      },
+      {
+        "code": "GLIR",
+        "title": "GIAC Linux Incident Responder",
+        "group": "Digital forensics and incident response",
+        "url": "https://www.giac.org/focus-areas/digital-forensics-incident-response",
+        "status": "listed"
+      },
+      {
+        "code": "GX-IH",
+        "title": "GIAC Experienced Incident Handler",
+        "group": "Applied knowledge",
+        "url": "https://www.giac.org/focus-areas/offensive-operations",
+        "status": "listed"
+      },
+      {
+        "code": "GRTP",
+        "title": "GIAC Red Team Professional",
+        "group": "Offensive operations",
+        "url": "https://www.giac.org/focus-areas/offensive-operations",
+        "status": "listed"
+      },
+      {
+        "code": "GPEN",
+        "title": "GIAC Penetration Tester Certification",
+        "group": "Offensive operations",
+        "url": "https://www.giac.org/focus-areas/offensive-operations",
+        "status": "listed"
+      },
+      {
+        "code": "GWAPT",
+        "title": "GIAC Web Application Penetration Tester",
+        "group": "Offensive operations",
+        "url": "https://www.giac.org/focus-areas/offensive-operations",
+        "status": "listed"
+      },
+      {
+        "code": "GMOB",
+        "title": "GIAC Mobile Device Security Analyst",
+        "group": "Offensive operations",
+        "url": "https://www.giac.org/focus-areas/offensive-operations",
+        "status": "listed"
+      },
+      {
+        "code": "GXPN",
+        "title": "GIAC Exploit Researcher and Advanced Penetration Tester",
+        "group": "Offensive operations",
+        "url": "https://www.giac.org/focus-areas/offensive-operations",
+        "status": "listed"
+      },
+      {
+        "code": "GAWN",
+        "title": "GIAC Assessing and Auditing Wireless Networks",
+        "group": "Offensive operations",
+        "url": "https://www.giac.org/focus-areas/offensive-operations",
+        "status": "listed"
+      },
+      {
+        "code": "GEVA",
+        "title": "GIAC Enterprise Vulnerability Assessor Certification",
+        "group": "In abeyance",
+        "url": "https://www.giac.org/pricing",
+        "status": "legacy"
+      },
+      {
+        "code": "GX-PT",
+        "title": "GIAC Experienced Penetration Tester",
+        "group": "Applied knowledge",
+        "url": "https://www.giac.org/focus-areas/offensive-operations",
+        "status": "listed"
+      },
+      {
+        "code": "GSP",
+        "title": "GIAC Security Professional",
+        "group": "Portfolio",
+        "url": "https://www.giac.org/get-certified/giac-portfolio-certifications",
+        "status": "listed"
+      },
+      {
+        "code": "GSE",
+        "title": "GIAC Security Expert",
+        "group": "Portfolio",
+        "url": "https://www.giac.org/get-certified/giac-portfolio-certifications",
+        "status": "listed"
+      },
+      {
+        "title": "GIAC Certified Windows Security Administrator",
+        "code": "GCWN",
+        "group": "In abeyance",
+        "status": "legacy",
+        "url": "https://www.giac.org/pricing"
+      },
+      {
+        "title": "GIAC Systems and Network Auditor",
+        "code": "GSNA",
+        "group": "In abeyance",
+        "status": "legacy",
+        "url": "https://www.giac.org/pricing"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "gitlab": {
+    "catalog": "https://university.gitlab.com/pages/certifications",
+    "scope": "The [GitLab University overview](https://university.gitlab.com/pages/ubs-certifications) suggests Git Associate as a starting point. Git Associate and Fundamentals appear under separate names. Confirm the current route before paying. The interactive catalog requires JavaScript, so this list combines indexed University pages and may be incomplete. The Professional Services Engineer journey is restricted to authorized partners. Its two service exams are components of the journey.",
+    "items": [
+      {
+        "title": "GitLab Certified Git Associate",
+        "url": "https://university.gitlab.com/pages/ubs-certifications",
+        "group": "Associate",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "GitLab Certified Fundamentals Associate",
+        "url": "https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate",
+        "group": "Associate",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "GitLab Certified CI/CD Associate",
+        "url": "https://university.gitlab.com/courses/gitlab-certified-cicd-associate",
+        "group": "Associate",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "GitLab Certified Security Associate",
+        "url": "https://university.gitlab.com/courses/gitlab-certified-security-associate",
+        "group": "Associate",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "GitLab Certified Agile Portfolio Management Associate",
+        "url": "https://university.gitlab.com/courses/gitlab-certified-agile-portfolio-management-associate",
+        "group": "Associate",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "GitLab Certified Duo Agent Platform Associate",
+        "url": "https://university.gitlab.com/learn/course/certified-duo-agent-platform-associate",
+        "group": "Associate",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "GitLab Certified Professional Services Engineer",
+        "url": "https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1",
+        "code": "PSE",
+        "group": "Authorized partner journey",
+        "status": "listed"
+      },
+      {
+        "title": "GitLab Certified Migration Services Certification Exam",
+        "url": "https://university.gitlab.com/courses/gitlab-certified-migration-services-specialist-certification-exam",
+        "code": null,
+        "group": "Partner service exams",
+        "status": "listed"
+      },
+      {
+        "title": "GitLab Certified Implementation Services Exam",
+        "url": "https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1",
+        "code": null,
+        "group": "Partner service exams",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "google-education": {
+    "catalog": "https://edu.google.com/learning-center/certifications/",
+    "scope": "Two Educator levels and four Gemini exam listings. Student routes share an award name and have separate age requirements. Google also lists Certified Innovator, Trainer, Coach and GEG Leader as Champion community pathways, outside this exam list.",
+    "items": [
+      {
+        "title": "Google Certified Educator Level 1",
+        "code": null,
+        "group": "Google Certified Educator",
+        "status": "listed",
+        "url": "https://edu.google.com/learning-center/certifications/"
+      },
+      {
+        "title": "Google Certified Educator Level 2",
+        "code": null,
+        "group": "Google Certified Educator",
+        "status": "listed",
+        "url": "https://edu.google.com/learning-center/certifications/"
+      },
+      {
+        "title": "Gemini Certified Educator",
+        "code": null,
+        "group": "Gemini",
+        "status": "listed",
+        "url": "https://edu.google.com/learning-center/certifications/"
+      },
+      {
+        "title": "Gemini Certified Faculty",
+        "code": null,
+        "group": "Gemini",
+        "status": "listed",
+        "url": "https://edu.google.com/learning-center/certifications/"
+      },
+      {
+        "title": "Gemini Certified Student (K–12, ages 13–17)",
+        "code": null,
+        "group": "Gemini",
+        "status": "listed",
+        "url": "https://edu.google.com/learning-center/certifications/"
+      },
+      {
+        "title": "Gemini Certified Student (university, ages 18+)",
+        "code": null,
+        "group": "Gemini",
+        "status": "listed",
+        "url": "https://edu.google.com/learning-center/certifications/"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "juniper": {
+    "catalog": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+    "scope": "October 2026 HPE framework and pathway pages. Track abbreviations identify credentials. Confirm the exam version and delivery separately. Mist AI expert is shown in planning and excluded.",
+    "items": [
+      {
+        "title": "Junos, Associate (JNCIA-Junos)",
+        "code": "JN0-106",
+        "group": "Associate",
+        "url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+        "status": "listed"
+      },
+      {
+        "title": "Enterprise Routing and Switching, Specialist (JNCIS-ENT)",
+        "code": "JNCIS-ENT",
+        "group": "Specialist",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Enterprise Routing and Switching, Professional (JNCIP-ENT)",
+        "code": "JNCIP-ENT",
+        "group": "Professional",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Enterprise Routing and Switching, Expert (JNCIE-ENT)",
+        "code": "JNCIE-ENT",
+        "group": "Expert",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Service Provider Routing and Switching, Specialist (JNCIS-SP)",
+        "code": "JNCIS-SP",
+        "group": "Specialist",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Service Provider Routing and Switching, Professional (JNCIP-SP)",
+        "code": "JNCIP-SP",
+        "group": "Professional",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Service Provider Routing and Switching, Expert (JNCIE-SP)",
+        "code": "JNCIE-SP",
+        "group": "Expert",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Data Center, Associate (JNCIA-DC)",
+        "code": "JNCIA-DC",
+        "group": "Associate",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Data Center, Specialist (JNCIS-DC)",
+        "code": "JNCIS-DC",
+        "group": "Specialist",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Data Center, Professional (JNCIP-DC)",
+        "code": "JNCIP-DC",
+        "group": "Professional",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Data Center, Expert (JNCIE-DC)",
+        "code": "JNCIE-DC",
+        "group": "Expert",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Security, Associate (JNCIA-SEC)",
+        "code": "JNCIA-SEC",
+        "group": "Associate",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Security, Specialist (JNCIS-SEC)",
+        "code": "JNCIS-SEC",
+        "group": "Specialist",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Security, Professional (JNCIP-SEC)",
+        "code": "JNCIP-SEC",
+        "group": "Professional",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Security, Expert (JNCIE-SEC)",
+        "code": "JNCIE-SEC",
+        "group": "Expert",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Automation and DevOps, Associate (JNCIA-DevOps)",
+        "code": "JNCIA-DevOps",
+        "group": "Associate",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Automation and DevOps, Specialist (JNCIS-DevOps)",
+        "code": "JNCIS-DevOps",
+        "group": "Specialist",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Mist AI, Associate (JNCIA-MistAI)",
+        "code": "JNCIA-MistAI",
+        "group": "Associate",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Cloud, Associate (JNCIA-Cloud)",
+        "code": "JNCIA-Cloud",
+        "group": "Associate",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Design, Associate (JNCIA-Design)",
+        "code": "JNCIA-Design",
+        "group": "Associate",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=13",
+        "status": "listed"
+      },
+      {
+        "title": "Mist AI Wireless, Specialist (JNCIS-MistAI-Wireless)",
+        "code": "JNCIS-MistAI-Wireless",
+        "group": "Specialist",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=21",
+        "status": "listed"
+      },
+      {
+        "title": "Mist AI Wired, Specialist (JNCIS-MistAI-Wired)",
+        "code": "JNCIS-MistAI-Wired",
+        "group": "Specialist",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=21",
+        "status": "listed"
+      },
+      {
+        "title": "Mist AI, Professional (JNCIP-MistAI)",
+        "code": "JNCIP-MistAI",
+        "group": "Professional",
+        "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=21",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "langchain": {
+    "catalog": "https://academy.langchain.com/pages/certifications-lcae",
+    "scope": "One named professional exam verified through LangChain Academy. Course completion certificates excluded. No other proctored exam was established.",
+    "items": [
+      {
+        "title": "LangChain Certified Agent Engineer (LCAE)",
+        "code": null,
+        "group": "Agent engineering",
+        "status": "listed",
+        "url": "https://academy.langchain.com/pages/certifications-lcae"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "meta": {
+    "catalog": "https://www.facebook.com/business/learn/certification",
+    "scope": "Seven public Blueprint marketing certifications. Specialist badges, including AI and Performance Marketing Specialist, and Coursera certificates are separate. No Llama developer certification established.",
+    "items": [
+      {
+        "title": "Digital Marketing Associate",
+        "code": null,
+        "group": "Role-based",
+        "status": "listed",
+        "url": "https://www.facebook.com/business/learn/certification"
+      },
+      {
+        "title": "Media Buying Professional",
+        "code": null,
+        "group": "Role-based",
+        "status": "listed",
+        "url": "https://www.facebook.com/business/learn/certification"
+      },
+      {
+        "title": "Media Planning Professional",
+        "code": null,
+        "group": "Role-based",
+        "status": "listed",
+        "url": "https://www.facebook.com/business/learn/certification"
+      },
+      {
+        "title": "Creative Strategy Professional",
+        "code": null,
+        "group": "Role-based",
+        "status": "listed",
+        "url": "https://www.facebook.com/business/learn/certification"
+      },
+      {
+        "title": "Marketing Science Professional",
+        "code": null,
+        "group": "Role-based",
+        "status": "listed",
+        "url": "https://www.facebook.com/business/learn/certification"
+      },
+      {
+        "title": "Community Management",
+        "code": null,
+        "group": "Skill-based",
+        "status": "listed",
+        "url": "https://www.facebook.com/business/learn/certification"
+      },
+      {
+        "title": "Business Marketing Strategy",
+        "code": null,
+        "group": "Skill-based",
+        "status": "listed",
+        "url": "https://www.facebook.com/business/learn/certification"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "netapp": {
+    "catalog": "https://www.netapp.com/insight/certification/",
+    "scope": "NetApp INSIGHT 2026 public exam table. Confirm live registration and regional availability through the individual credential portal. Event offers are excluded.",
+    "items": [
+      {
+        "title": "NetApp Certified Technology Solutions Professional",
+        "code": "NS0-005",
+        "group": "Professional",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Support Engineer ONTAP Specialist",
+        "code": "NS0-594",
+        "group": "Specialist",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified AI Expert",
+        "code": "NS0-901",
+        "group": "Expert",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Data Administrator, ONTAP",
+        "code": "NS0-165",
+        "group": "Professional",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Implementation Engineer SAN Specialist, ONTAP",
+        "code": "NS0-522",
+        "group": "Specialist",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Cyber Resiliency Expert",
+        "code": "NS0-950",
+        "group": "Expert",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Cloud and Storage Services Engineer Professional",
+        "code": "NS0-701",
+        "group": "Professional",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Implementation Engineer Data Protection Specialist",
+        "code": "NS0-529",
+        "group": "Specialist",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Hybrid Cloud Architect",
+        "code": "NS0-604",
+        "group": "Expert",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Hybrid Cloud Administrator",
+        "code": "NS0-305",
+        "group": "Professional",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Implementation Engineer SAN Specialist, E-Series",
+        "code": "NS0-516",
+        "group": "Specialist",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Storage Installation Engineer, ONTAP",
+        "code": "NS0-185",
+        "group": "Professional",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Implementation Engineer MetroCluster Specialist",
+        "code": "NS0-015",
+        "group": "Specialist",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Support Engineer",
+        "code": "NS0-194",
+        "group": "Professional",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Hybrid Cloud Implementation Engineer",
+        "code": "NS0-404",
+        "group": "Specialist",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified StorageGRID Administrator",
+        "code": "NS0-077",
+        "group": "Professional",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "Cisco and NetApp FlexPod Design Specialist",
+        "code": "NS0-177",
+        "group": "Specialist",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "NetApp Certified Hardware Support Engineer",
+        "code": "NS0-094",
+        "group": "Professional",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      },
+      {
+        "title": "Cisco and NetApp FlexPod Implementation and Administration Specialist",
+        "code": "NS0-176",
+        "group": "Specialist",
+        "url": "https://www.netapp.com/insight/certification/",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "nutanix": {
+    "catalog": "https://www.nutanix.com/support-services/training-certification/certifications",
+    "scope": "All 15 role and specialist paths linked by the public certification catalog. Identifiers are credential abbreviations. Confirm current exam versions and any required sequence before booking.",
+    "items": [
+      {
+        "title": "Nutanix Certified Associate",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-associate",
+        "code": "NCA",
+        "group": "Associate",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Professional - Multicloud Infrastructure",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure",
+        "code": "NCP-MCI",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Master - Multicloud Infrastructure",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-ncm-mci",
+        "code": "NCM-MCI",
+        "group": "Master",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Professional - Cloud Native",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-native",
+        "code": "NCP-CN",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Professional - Artificial Intelligence",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-artificial-intelligence",
+        "code": "NCP-AI",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Professional - Business Continuity",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-business-continuity",
+        "code": "NCP-BC",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Professional - Network & Security",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-network-security",
+        "code": "NCP-NS",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Professional - Unified Storage",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-unified-storage",
+        "code": "NCP-US",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Professional - Multicloud Automation",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-automation",
+        "code": "NCP-MCA",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Professional - Database Automation",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-database-automation",
+        "code": "NCP-DB",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Professional - Cloud Integration - AWS",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-aws",
+        "code": "NCP-CI-AWS",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Professional - Cloud Integration - Azure",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-azure",
+        "code": "NCP-CI-Azure",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Professional - End User Computing",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-ncp-euc",
+        "code": "NCP-EUC",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Certified Expert - Multicloud Infrastructure",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-expert-multicloud-infrastructure",
+        "code": "NCX-MCI",
+        "group": "Expert",
+        "status": "listed"
+      },
+      {
+        "title": "Nutanix Platform Expert",
+        "url": "https://www.nutanix.com/support-services/training-certification/certifications/nutanix-platform-expert",
+        "code": "NPX",
+        "group": "Expert",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "okta": {
+    "catalog": "https://certification.okta.com/page/core-certification-exams",
+    "scope": "Six core paths including Auth0 plus two specialty credentials. Practice tests and maintenance exams are excluded. Check current prerequisites on each path.",
+    "items": [
+      {
+        "title": "Okta Certified Professional",
+        "url": "https://certification.okta.com/page/core-certification-exams",
+        "group": "Core",
+        "status": "listed",
+        "code": "OKPRO1"
+      },
+      {
+        "title": "Okta Certified Administrator",
+        "url": "https://certification.okta.com/page/core-certification-exams",
+        "group": "Core",
+        "status": "listed",
+        "code": "OKADM1"
+      },
+      {
+        "title": "Okta Certified Developer",
+        "url": "https://certification.okta.com/page/core-certification-exams",
+        "group": "Core",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Okta Certified Consultant",
+        "url": "https://certification.okta.com/page/core-certification-exams",
+        "group": "Core",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Okta Certified Technical Architect",
+        "url": "https://certification.okta.com/page/core-certification-exams",
+        "group": "Core",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Auth0 Certified Developer",
+        "url": "https://certification.okta.com/page/core-certification-exams",
+        "group": "Core",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "Okta Certified Workflows – Specialty",
+        "url": "https://certification.okta.com/page/specialty-certification-exams",
+        "group": "Specialty",
+        "status": "listed",
+        "code": "OKWF1"
+      },
+      {
+        "title": "Okta Certified Access Gateway – Specialty",
+        "url": "https://certification.okta.com/page/specialty-certification-exams",
+        "group": "Specialty",
+        "status": "listed",
+        "code": null
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "open-group": {
+    "catalog": "https://help.opengroup.org/hc/en-us/categories/32236278835986-Knowledge-Based-Certification-Exam-Based",
+    "scope": "Knowledge-based and experience-based certification families sampled from issuer support indexes. Open Professions groups several levels per specialization. Bridge exams and secondary badges excluded. Legacy status and availability need individual review.",
+    "items": [
+      {
+        "title": "TOGAF Enterprise Architecture Foundation",
+        "code": "OGEA-101",
+        "group": "TOGAF",
+        "status": "listed",
+        "url": "https://help.opengroup.org/hc/en-us/articles/11147047948305-What-certifications-are-available-for-the-TOGAF-Standard-10th-Edition"
+      },
+      {
+        "title": "TOGAF Enterprise Architecture Practitioner",
+        "code": null,
+        "group": "TOGAF",
+        "status": "listed",
+        "url": "https://help.opengroup.org/hc/en-us/articles/11147047948305-What-certifications-are-available-for-the-TOGAF-Standard-10th-Edition"
+      },
+      {
+        "title": "TOGAF Business Architecture Foundation",
+        "code": null,
+        "group": "TOGAF",
+        "status": "listed",
+        "url": "https://help.opengroup.org/hc/en-us/articles/11147047948305-What-certifications-are-available-for-the-TOGAF-Standard-10th-Edition"
+      },
+      {
+        "title": "ArchiMate 3 Foundation",
+        "code": null,
+        "group": "ArchiMate",
+        "status": "listed",
+        "url": "https://help.opengroup.org/hc/en-us/articles/32115890396562-ArchiMate-Certification-Exam-Q-As"
+      },
+      {
+        "title": "ArchiMate 3 Practitioner",
+        "code": null,
+        "group": "ArchiMate",
+        "status": "listed",
+        "url": "https://help.opengroup.org/hc/en-us/articles/32115890396562-ArchiMate-Certification-Exam-Q-As"
+      },
+      {
+        "title": "Open FAIR 2 Foundation",
+        "code": null,
+        "group": "Knowledge-based",
+        "status": "listed",
+        "url": "https://help.opengroup.org/hc/en-us/categories/32236278835986-Knowledge-Based-Certification-Exam-Based"
+      },
+      {
+        "title": "Open Agile Architecture Practitioner",
+        "code": null,
+        "group": "Knowledge-based",
+        "status": "listed",
+        "url": "https://help.opengroup.org/hc/en-us/categories/32236278835986-Knowledge-Based-Certification-Exam-Based"
+      },
+      {
+        "title": "IT4IT 3 Foundation",
+        "code": null,
+        "group": "Knowledge-based",
+        "status": "listed",
+        "url": "https://help.opengroup.org/hc/en-us/categories/32236278835986-Knowledge-Based-Certification-Exam-Based"
+      },
+      {
+        "title": "Open Certified Architect",
+        "code": null,
+        "group": "Open Professions",
+        "status": "listed",
+        "url": "https://help.opengroup.org/hc/en-us/sections/206553327-General-Questions-Open-CA-Open-CDS-Open-CTS-Open-CTTP"
+      },
+      {
+        "title": "Open Certified Data Scientist",
+        "code": null,
+        "group": "Open Professions",
+        "status": "listed",
+        "url": "https://help.opengroup.org/hc/en-us/sections/206553327-General-Questions-Open-CA-Open-CDS-Open-CTS-Open-CTTP"
+      },
+      {
+        "title": "Open Certified Technical Specialist",
+        "code": null,
+        "group": "Open Professions",
+        "status": "listed",
+        "url": "https://help.opengroup.org/hc/en-us/sections/206553327-General-Questions-Open-CA-Open-CDS-Open-CTS-Open-CTTP"
+      },
+      {
+        "title": "Certified Trusted Technology Practitioner",
+        "code": null,
+        "group": "Open Professions",
+        "status": "listed",
+        "url": "https://help.opengroup.org/hc/en-us/sections/206553327-General-Questions-Open-CA-Open-CDS-Open-CTS-Open-CTTP"
+      },
+      {
+        "title": "DPBoK Foundation",
+        "url": "https://help.opengroup.org/hc/en-us/articles/32797728624530-Where-to-Get-Official-Practice-Tests-for-The-Open-Group-Certification-Exams",
+        "group": "Knowledge-based",
+        "status": "listed",
+        "code": null
+      },
+      {
+        "title": "TOGAF 9 Foundation",
+        "url": "https://help.opengroup.org/hc/en-us/articles/32110062987154-Where-Can-I-Find-the-Syllabus-for-TOGAF-Certifications",
+        "group": "Prior edition",
+        "status": "legacy",
+        "code": null
+      },
+      {
+        "title": "TOGAF 9 Certified",
+        "url": "https://help.opengroup.org/hc/en-us/articles/32110062987154-Where-Can-I-Find-the-Syllabus-for-TOGAF-Certifications",
+        "group": "Prior edition",
+        "status": "legacy",
+        "code": null
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "palo-alto-networks": {
+    "catalog": "https://www.paloaltonetworks.com/services/education/certification",
+    "scope": "Five Identity Security specialist roles from Palo Alto Networks. Verify legacy CyberArk transitions individually. Prior brand credentials have no assumed equivalence.",
+    "items": [
+      {
+        "title": "Identity and Access Management Engineer",
+        "code": null,
+        "group": "Identity Security",
+        "status": "listed",
+        "url": "https://www.paloaltonetworks.com/services/education/certification"
+      },
+      {
+        "title": "Endpoint Privilege Manager Engineer",
+        "code": null,
+        "group": "Identity Security",
+        "status": "listed",
+        "url": "https://www.paloaltonetworks.com/services/education/certification"
+      },
+      {
+        "title": "Privileged Access Manager SaaS Engineer",
+        "code": null,
+        "group": "Identity Security",
+        "status": "listed",
+        "url": "https://www.paloaltonetworks.com/services/education/certification"
+      },
+      {
+        "title": "Privileged Access Manager Self-Hosted Engineer",
+        "code": null,
+        "group": "Identity Security",
+        "status": "listed",
+        "url": "https://www.paloaltonetworks.com/services/education/certification"
+      },
+      {
+        "title": "Palo Alto Networks Certified Privileged Access Manager Self-Hosted Analyst (Idira, formerly CyberArk)",
+        "code": null,
+        "group": "Identity Security",
+        "status": "listed",
+        "url": "https://www.paloaltonetworks.com/services/education/certification"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "peoplecert": {
+    "catalog": "https://www.peoplecert.org/sitemap.xml",
+    "scope": "Product links in the public issuer sitemap, grouped by family with shortened labels derived from URL paths. Excludes renewals and aggregate designations. Listed links may represent transition modules, older editions or products no longer bookable. PeopleCert plans to sunset ITIL 4 modules and the Version 5 Foundation Bridge on December 31, 2027. Verify current terms in the ITIL FAQ. [ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil)",
+    "items": [
+      {
+        "title": "ECDL Advanced Word Processing",
+        "url": "https://www.peoplecert.org/browse-certifications/computer-skills/ECDL-19/advanced-word-processing-2405",
+        "code": null,
+        "group": "ECDL",
+        "status": "listed"
+      },
+      {
+        "title": "AIOps Foundation v1.1",
+        "url": "https://www.peoplecert.org/browse-certifications/devops/DevOps-13/aiops-foundation-v11-4111",
+        "code": null,
+        "group": "DevOps",
+        "status": "listed"
+      },
+      {
+        "title": "COBIT 5 Assessor",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/COBIT5-10/cobit-5-assessor-2024",
+        "code": null,
+        "group": "COBIT5",
+        "status": "listed"
+      },
+      {
+        "title": "COBIT 5 Assessor For Security",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/COBIT5-10/cobit-5-assessor-for-security-2028",
+        "code": null,
+        "group": "COBIT5",
+        "status": "listed"
+      },
+      {
+        "title": "COBIT 5 Foundation",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/COBIT5-10/cobit-5-foundation-2020",
+        "code": null,
+        "group": "COBIT5",
+        "status": "listed"
+      },
+      {
+        "title": "COBIT 5 Implementation",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/COBIT5-10/cobit-5-implementation-2022",
+        "code": null,
+        "group": "COBIT5",
+        "status": "listed"
+      },
+      {
+        "title": "Continuous Testing Foundation",
+        "url": "https://www.peoplecert.org/browse-certifications/devops/DevOps-13/continuous-testing-foundation-3786",
+        "code": null,
+        "group": "DevOps",
+        "status": "listed"
+      },
+      {
+        "title": "DevOps Foundation",
+        "url": "https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devops-foundation-2457",
+        "code": null,
+        "group": "DevOps",
+        "status": "listed"
+      },
+      {
+        "title": "DevOps Leader",
+        "url": "https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devops-leader-3774",
+        "code": null,
+        "group": "DevOps",
+        "status": "listed"
+      },
+      {
+        "title": "DevSecOps Foundation",
+        "url": "https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devsecops-foundation-3778",
+        "code": null,
+        "group": "DevOps",
+        "status": "listed"
+      },
+      {
+        "title": "DevSecOps Practitioner v1.1",
+        "url": "https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devsecops-practitioner-v11-4090",
+        "code": null,
+        "group": "DevOps",
+        "status": "listed"
+      },
+      {
+        "title": "ECDL Computer Essentials",
+        "url": "https://www.peoplecert.org/browse-certifications/computer-skills/ECDL-19/ecdl-computer-essentials-2377",
+        "code": null,
+        "group": "ECDL",
+        "status": "listed"
+      },
+      {
+        "title": "Implementing the NIST Standards Using COBIT 5",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/COBIT5-10/implementing-the-nist-standards-using-cobit-5-2026",
+        "code": null,
+        "group": "COBIT5",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Specialist – Business Relationship Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-brm-3549",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Foundation",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 – How to Implement",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-how-to-implement-3880",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Specialist – IT Asset Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-itam-3547",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Leader – Digital and IT Strategy",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-leader-digital-it-strategy-2924",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Incident Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-incident-management-3684",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Monitoring and Event Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-monitoring-and-event-management-3686",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Specialist – Monitor, Support and Fulfil",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-monitor-support-and-fulfil-batch-1-3682",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Problem Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-problem-management-3688",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Service Desk",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-service-desk-3706",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Service Request Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-service-request-management-3690",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Change Enablement",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-change-enablement-3794",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Continual Improvement",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-continual-improvement-3871",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Deployment Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-deployment-management-3796",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Information Security Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-information-security-management-3873",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner IT Asset Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-it-asset-management-3792",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Relationship Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-relationship-management-3865",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Release Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-release-management-3798",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Service Configuration Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-service-configuration-management-3800",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Service Level Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-service-level-management-3867",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Practitioner Supplier Management",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-supplier-management-3869",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Sales Professional",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-sales-professional-3882",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Specialist – Acquiring and Managing Cloud Services",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-acquiring-managing-cloud-services-cb-3260",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Specialist Collaborate Assure and Improve",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-collaborate-assure-and-improve-3875",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Specialist Create Deliver and Support",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-create-deliver-and-support-2693",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Specialist Drive Stakeholder Value",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-drive-stakeholder-value-2812",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Specialist High Velocity IT",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-high-velocity-it-2814",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Specialist Plan Implement and Control",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-plan-implement-and-control-3804",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Specialist Sustainability in Digital and IT",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-sustainability-in-digital-and-it-3262",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL 4 Strategist Direct Plan and Improve",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-strategist-direct-plan-and-improve-2695",
+        "code": null,
+        "group": "ITIL 4",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL Foundation (Version 5)",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+        "code": null,
+        "group": "ITIL (Version 5)",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL AI Governance (Version 5)",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-ai-governance-version-5-4234",
+        "code": null,
+        "group": "ITIL (Version 5)",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL Experience (Version 5)",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177",
+        "code": null,
+        "group": "ITIL (Version 5)",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL Foundation Bridge (Version 5)",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-foundation-bridge-version-5-4158",
+        "code": null,
+        "group": "ITIL (Version 5)",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL Managing Professional Transition (Version 5)",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-managing-professional-transition-version-5-4227",
+        "code": null,
+        "group": "ITIL (Version 5)",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL Product (Version 5)",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179",
+        "code": null,
+        "group": "ITIL (Version 5)",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL Service (Version 5)",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181",
+        "code": null,
+        "group": "ITIL (Version 5)",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL Strategy (Version 5)",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-strategy-version-5-4175",
+        "code": null,
+        "group": "ITIL (Version 5)",
+        "status": "listed"
+      },
+      {
+        "title": "ITIL Transformation (Version 5)",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173",
+        "code": null,
+        "group": "ITIL (Version 5)",
+        "status": "listed"
+      },
+      {
+        "title": "M_o_R 4 Practitioner",
+        "url": "https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-4-practitioner-3303",
+        "code": null,
+        "group": "M_o_R",
+        "status": "listed"
+      },
+      {
+        "title": "M_o_R Foundation (3rd edition)",
+        "url": "https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-foundation-3rd-edition-774",
+        "code": null,
+        "group": "M_o_R",
+        "status": "listed"
+      },
+      {
+        "title": "M_o_R Practitioner",
+        "url": "https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-practitioner-776",
+        "code": null,
+        "group": "M_o_R",
+        "status": "listed"
+      },
+      {
+        "title": "MoP Foundation",
+        "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-foundation-2644",
+        "code": null,
+        "group": "MoP",
+        "status": "listed"
+      },
+      {
+        "title": "MoP Practitioner",
+        "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-practitioner-2646",
+        "code": null,
+        "group": "MoP",
+        "status": "listed"
+      },
+      {
+        "title": "MSP Foundation 5th Edition",
+        "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MSP-6/msp-foundation-5th-edition-2930",
+        "code": null,
+        "group": "MSP",
+        "status": "listed"
+      },
+      {
+        "title": "MSP Practitioner 5th Edition",
+        "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MSP-6/msp-practitioner-5th-edition-2932",
+        "code": null,
+        "group": "MSP",
+        "status": "listed"
+      },
+      {
+        "title": "Observability Foundation v1.1",
+        "url": "https://www.peoplecert.org/browse-certifications/devops/DevOps-13/observability-foundation-v11-4127",
+        "code": null,
+        "group": "DevOps",
+        "status": "listed"
+      },
+      {
+        "title": "P3O Foundation",
+        "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/P3O-7/p3o-foundation-798",
+        "code": null,
+        "group": "P3O",
+        "status": "listed"
+      },
+      {
+        "title": "P3O Practitioner",
+        "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/P3O-7/p3o-practitioner-800",
+        "code": null,
+        "group": "P3O",
+        "status": "listed"
+      },
+      {
+        "title": "PeopleCert Data Science Data Analyst",
+        "url": "https://www.peoplecert.org/browse-certifications/Data-Science/PeopleCert-Data-Science-53/peoplecert-data-science-data-analyst-3568",
+        "code": null,
+        "group": "PeopleCert Data Science",
+        "status": "listed"
+      },
+      {
+        "title": "PeopleCert Data Science Foundation",
+        "url": "https://www.peoplecert.org/browse-certifications/Data-Science/PeopleCert-Data-Science-53/peoplecert-data-science-foundation-3566",
+        "code": null,
+        "group": "PeopleCert Data Science",
+        "status": "listed"
+      },
+      {
+        "title": "PeopleCert Lean IASSC Certified Lean Expert",
+        "url": "https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-47/peoplecert-lean-iassc-certified-lean-expert-3297",
+        "code": null,
+        "group": "IASSC Lean",
+        "status": "listed"
+      },
+      {
+        "title": "PeopleCert Lean IASSC Certified Lean Leader",
+        "url": "https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-47/peoplecert-lean-iassc-certified-lean-leader-3299",
+        "code": null,
+        "group": "IASSC Lean",
+        "status": "listed"
+      },
+      {
+        "title": "PeopleCert Lean IASSC Certified Lean Practitioner",
+        "url": "https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-47/peoplecert-lean-iassc-certified-lean-practitioner-3301",
+        "code": null,
+        "group": "IASSC Lean",
+        "status": "listed"
+      },
+      {
+        "title": "PeopleCert Lean Six Sigma IASSC Certified Black Belt ICBB",
+        "url": "https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-Six-Sigma-43/peoplecert-lean-six-sigma-iassc-certified-black-belt-icbb-3119",
+        "code": null,
+        "group": "IASSC Lean Six Sigma",
+        "status": "listed"
+      },
+      {
+        "title": "PeopleCert Lean Six Sigma IASSC Certified Green Belt ICGB",
+        "url": "https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-Six-Sigma-43/peoplecert-lean-six-sigma-iassc-certified-green-belt-icgb-3117",
+        "code": null,
+        "group": "IASSC Lean Six Sigma",
+        "status": "listed"
+      },
+      {
+        "title": "PeopleCert Lean Six Sigma IASSC Certified Yellow Belt ICYB",
+        "url": "https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-Six-Sigma-43/peoplecert-lean-six-sigma-iassc-certified-yellow-belt-icyb-3111",
+        "code": null,
+        "group": "IASSC Lean Six Sigma",
+        "status": "listed"
+      },
+      {
+        "title": "ECDL Presentation",
+        "url": "https://www.peoplecert.org/browse-certifications/computer-skills/ECDL-19/presentation-2385",
+        "code": null,
+        "group": "ECDL",
+        "status": "listed"
+      },
+      {
+        "title": "PRINCE2 7 Foundation",
+        "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2-7-foundation-3579",
+        "code": null,
+        "group": "PRINCE2",
+        "status": "listed"
+      },
+      {
+        "title": "PRINCE2 7 Practitioner",
+        "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2-7-practitioner-3581",
+        "code": null,
+        "group": "PRINCE2",
+        "status": "listed"
+      },
+      {
+        "title": "PRINCE2 Agile Foundation",
+        "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-Agile-28/prince2-agile-foundation-4074",
+        "code": null,
+        "group": "PRINCE2 Agile",
+        "status": "listed"
+      },
+      {
+        "title": "PRINCE2 Agile Practitioner",
+        "url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-Agile-28/prince2-agile-practitioner-4076",
+        "code": null,
+        "group": "PRINCE2 Agile",
+        "status": "listed"
+      },
+      {
+        "title": "Service Desk Analyst SDA v9 2026",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-analyst-sda-v9-2026-4150",
+        "code": null,
+        "group": "SDI",
+        "status": "listed"
+      },
+      {
+        "title": "Service Desk Analyst v8 SDA",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-analyst-v8-sda-2953",
+        "code": null,
+        "group": "SDI",
+        "status": "listed"
+      },
+      {
+        "title": "Service Desk and Support Analyst SDA",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-and-support-analyst-sda-2583",
+        "code": null,
+        "group": "SDI",
+        "status": "listed"
+      },
+      {
+        "title": "Service Desk and Support Manager SDM",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-and-support-manager-sdm-2585",
+        "code": null,
+        "group": "SDI",
+        "status": "listed"
+      },
+      {
+        "title": "Service Desk Manager SDM v9 2026",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-manager-sdm-v9-2026-4152",
+        "code": null,
+        "group": "SDI",
+        "status": "listed"
+      },
+      {
+        "title": "Service Desk Manager v8 SDM",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-manager-v8-sdm-2955",
+        "code": null,
+        "group": "SDI",
+        "status": "listed"
+      },
+      {
+        "title": "SRE Foundation",
+        "url": "https://www.peoplecert.org/browse-certifications/devops/DevOps-13/sre-foundation-3782",
+        "code": null,
+        "group": "DevOps",
+        "status": "listed"
+      },
+      {
+        "title": "SRE Practitioner",
+        "url": "https://www.peoplecert.org/browse-certifications/devops/DevOps-13/sre-practitioner-3784",
+        "code": null,
+        "group": "DevOps",
+        "status": "listed"
+      },
+      {
+        "title": "TRIM Foundation",
+        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/TRIM-11/trim-foundation-2154",
+        "code": null,
+        "group": "TRIM",
+        "status": "listed"
+      },
+      {
+        "title": "Value Stream Management (VSM) Foundation Version 2",
+        "url": "https://www.peoplecert.org/browse-certifications/devops/DevOps-13/value-stream-management-vsm-foundation-version-2-4232",
+        "code": null,
+        "group": "DevOps",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "pmi": {
+    "catalog": "https://www.pmi.org/certifications",
+    "scope": "All 12 certification cards and the separately linked Advanced Project Leader credential. APL requires a qualifying role through an accredited organization. Training and micro-credentials excluded.",
+    "items": [
+      {
+        "title": "Certified Associate in Project Management",
+        "code": "CAPM",
+        "group": "Project management",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications"
+      },
+      {
+        "title": "Project Management Professional (PMP)",
+        "code": "PMP",
+        "group": "Project management",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications"
+      },
+      {
+        "title": "Program Management Professional",
+        "code": "PgMP",
+        "group": "Project management",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications"
+      },
+      {
+        "title": "Portfolio Management Professional",
+        "code": "PfMP",
+        "group": "Project management",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications"
+      },
+      {
+        "title": "PMI Construction Professional",
+        "code": "PMI-CP",
+        "group": "Specializations",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications"
+      },
+      {
+        "title": "PMI PMO Certified Professional",
+        "code": "PMI-PMOCP",
+        "group": "Specializations",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications"
+      },
+      {
+        "title": "PMI Agile Certified Practitioner",
+        "code": "PMI-ACP",
+        "group": "Specializations",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications"
+      },
+      {
+        "title": "PMI Risk Management Professional",
+        "code": "PMI-RMP",
+        "group": "Specializations",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications"
+      },
+      {
+        "title": "PMI Professional in Business Analysis",
+        "code": "PMI-PBA",
+        "group": "Specializations",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications"
+      },
+      {
+        "title": "PMI Certified Professional in Managing AI",
+        "code": "PMI-CPMAI",
+        "group": "Specializations",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications"
+      },
+      {
+        "title": "Certified Sustainable Project Professional",
+        "code": "CSPP",
+        "group": "Specializations",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications"
+      },
+      {
+        "title": "PMI Scheduling Professional",
+        "code": "PMI-SP",
+        "group": "Specializations",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications"
+      },
+      {
+        "title": "Advanced Project Leader",
+        "code": "APL",
+        "group": "Organization-based assessment",
+        "status": "listed",
+        "url": "https://www.pmi.org/certifications/advanced-project-leader-apl"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "pure-storage": {
+    "catalog": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+    "scope": "Indexed issuer study-guide directory plus partner architecture listings. The direct guide directory requires a rendered session. Verify audience and booking through the relevant academy.",
+    "items": [
+      {
+        "title": "Everpure Certified Cyber Resilience Professional",
+        "code": "CRP",
+        "group": "Professional",
+        "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified Data Storage Associate",
+        "code": "DSA",
+        "group": "Associate",
+        "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified FlashArray Implementation Specialist",
+        "code": "FAIS",
+        "group": "Specialist",
+        "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified FlashArray Storage Professional",
+        "code": "FASP",
+        "group": "Professional",
+        "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified FlashArray Support Specialist",
+        "code": "FASS",
+        "group": "Specialist",
+        "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified FlashBlade Implementation Specialist",
+        "code": "FBIS",
+        "group": "Specialist",
+        "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified FlashBlade Storage Professional",
+        "code": "FBSP",
+        "group": "Professional",
+        "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified FlashBlade Support Specialist",
+        "code": "FBSS",
+        "group": "Specialist",
+        "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified Migration Specialist",
+        "code": "MGS",
+        "group": "Specialist",
+        "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified Platform Architect Expert",
+        "code": "PAE",
+        "group": "Expert",
+        "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified Portworx Enterprise Professional",
+        "code": "PEP",
+        "group": "Professional",
+        "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified Pure1 Professional",
+        "code": "P1P",
+        "group": "Professional",
+        "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified FlashArray Architect Professional",
+        "code": null,
+        "group": "Partner architecture",
+        "url": "https://www.everpuredata.com/partners/certifications/flasharray-architect-professional.html",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified FlashBlade Architect Professional",
+        "code": null,
+        "group": "Partner architecture",
+        "url": "https://www.everpuredata.com/partners/certifications/flashblade-architect-professional.html",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified FlashArray Architect Associate",
+        "code": null,
+        "group": "Partner architecture",
+        "url": "https://www.everpuredata.com/partners/certifications/flasharray-architect-associate.html",
+        "status": "listed"
+      },
+      {
+        "title": "Everpure Certified FlashBlade Architect Associate",
+        "code": null,
+        "group": "Partner architecture",
+        "url": "https://www.everpuredata.com/partners/certifications/flashblade-architect-associate.html",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "sap": {
+    "catalog": "https://learning.sap.com/certifications",
+    "scope": "The public directory showed 104 results. We matched 103 exam-coded records from the [SAP catalog download](https://learning.sap.com/service/catalog-download/json) with the ABAP Clean Core architect entry visible only in the directory. The totals agree, but individual listings may differ. Some SuccessFactors certifications reserve provisioning rights for registered SAP partners. SAP lists both C_HCMP and C_HRHPC for Employee Central Payroll implementation. Confirm access, version and exam attempts with SAP.",
+    "items": [
+      {
+        "title": "SAP Certified - ABAP Clean Core Extensibility Architect",
+        "code": "C_ABAPX",
+        "url": "https://learning.sap.com/certifications/sap-certified-abap-clean-core-extensibility-architect",
+        "status": "listed",
+        "group": "Business Technology Platform"
+      },
+      {
+        "title": "SAP Certified - AI-Native Enterprise Architecture Consultant - SAP LeanIX",
+        "url": "https://learning.sap.com/certifications/sap-certified-ai-native-enterprise-architecture-consultant-sap-leanix",
+        "code": "C_LIXAI",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Administrator - SAP Fieldglass Contingent Workforce Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-contingent-workforce-management",
+        "code": "C_TFG51",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Administrator - SAP Fieldglass Services Procurement",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-services-procurement",
+        "code": "C_TFG61",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Backend Developer - ABAP Cloud (Beta Version)",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud",
+        "code": "C_ABAPD",
+        "group": "Multiple product categories",
+        "status": "beta"
+      },
+      {
+        "title": "SAP Certified - Backend Developer - SAP Cloud Application Programming Model",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-backend-developer-sap-cloud-programming-model",
+        "code": "C_CPE",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Business Transformation Consultant",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant",
+        "code": "C_SIGBT",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Business User - SAP Commerce Cloud",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-business-user-sap-commerce-cloud",
+        "code": "C_C4H32",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Configuration Administrator - Concur Request Professional Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-configuration-administrator-concur-request-professional-edition",
+        "code": "C_CR125",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Configuration Consultant - Concur Expense Professional Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-expense-professional-edition",
+        "code": "C_CE325",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Configuration Consultant - Concur Invoice Professional Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition",
+        "code": "C_CI325",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Configuration Consultant - legacy Concur Travel Professional Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition",
+        "code": "C_CT325",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Data Analyst - SAP Analytics Cloud",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1",
+        "code": "C_SAC",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Data Architect - SAP Business Data Cloud",
+        "url": "https://learning.sap.com/certifications/sap-certified-data-architect-sap-business-data-cloud",
+        "code": "C_BDCDA",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Data Engineer - SAP BW/4HANA",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-reporting-modelling-and-data-acquisition-with-sap-bw-4hana",
+        "code": "C_BW4H",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Data Engineer - SAP HANA",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-data-engineer-sap-hana",
+        "code": "C_HAMOD",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Database Administrator - SAP HANA",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-database-administrator-sap-hana",
+        "code": "C_DBADM",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Developer - SAP Commerce Cloud",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-developer-sap-commerce-cloud",
+        "code": "P_C4H34",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Enterprise Architecture Consultant - SAP LeanIX",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-enterprise-architecture-consultant-sap-leanix",
+        "code": "C_LIXEA",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - End-to-End Business Processes in SAP",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-end-to-end-business-processes-in-sap",
+        "code": "C_IEE2E",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - Managed gateway for spend management and SAP Business Network",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-managed-gateway-for-spend-network",
+        "code": "C_ARCIG",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Ariba Contracts",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-contracts",
+        "code": "C_ARCON",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Ariba Procurement",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement",
+        "code": "C_ARP2P",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Ariba Sourcing",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-sourcing",
+        "code": "C_ARSOR",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Ariba Supplier Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management",
+        "code": "C_ARSUM",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Business Network Supply Chain",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-network-supply-chain-collaboration",
+        "code": "C_ARSCC",
+        "group": "Supply Chain Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Customer Data Cloud",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-cloud",
+        "code": "C_C4H62",
+        "group": "Multiple product categories",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Customer Data Platform",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-platform",
+        "code": "C_C4H63",
+        "group": "Multiple product categories",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Engagement Cloud - Emarsys Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-emarsys-edition",
+        "code": "C_C4H22",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Engagement Cloud, enterprise edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-enterprise-edition",
+        "code": "C_C4H27",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Private Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-cloud-private-edition-implementation-with-sap-activate",
+        "code": "E_S4CPE",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1",
+        "code": "C_S4CPB",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Financial Accounting",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-financial-accounting-1",
+        "code": "C_S4CFI",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Management Accounting",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-management-accounting",
+        "code": "C_S4CCO",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Professional Services",
+        "url": "https://learning.sap.com/certifications/sap-certified-implementation-consultant-sap-s-4hana-cloud-public-edition-professional-services",
+        "code": "C_INISR",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Sales",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sales-1",
+        "code": "C_S4CS",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Sourcing and Procurement",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sourcing-and-procurement-1",
+        "code": "C_S4CPR",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Sales Cloud Version 2",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-sales-cloud-version-2",
+        "code": "C_C4H47",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Service Cloud Version 2",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-service-cloud-version-2",
+        "code": "C_C4H56",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant for SAP S/4HANA Cloud Private Edition, Asset Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-asset-management",
+        "code": "C_S43",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant for SAP S/4HANA Cloud Private Edition, Sales",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales",
+        "code": "C_TS462",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementing SAP Fieldglass",
+        "url": "https://learning.sap.com/certifications/sap-certified-implementing-sap-fieldglass",
+        "code": "C_TFG20",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Integration Developer",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-integration-developer",
+        "code": "C_CPI",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Joule Studio Developer ",
+        "url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer",
+        "code": "C_JSD",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Managing SAP S/4HANA Cloud Private Edition Projects",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-managing-sap-s-4hana-cloud-private-edition-projects",
+        "code": "C_S4PM2",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Managing SAP S/4HANA Cloud Public Edition Projects",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-managing-sap-s-4hana-cloud-public-edition-projects",
+        "code": "C_S4PM",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Manufacturing Operations and Shopfloor Execution Consultant ",
+        "url": "https://learning.sap.com/certifications/sap-certified-manufacturing-operations-and-shopfloor-execution-consultant",
+        "code": "C_SCMES",
+        "group": "Supply Chain Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Organizational Change Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-organizational-change-management",
+        "code": "C_OCM",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Positioning Business Transformation Management Solutions",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-transformation-management-solutions",
+        "code": "C_BCBTM",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Positioning SAP Business AI Platform",
+        "url": "https://learning.sap.com/certifications/sap-certified-positioning-sap-business-ai-platform-1",
+        "code": "C_BCAIP",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Positioning SAP Supply Chain Management Solutions",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions",
+        "code": "C_BCSBN",
+        "group": "Multiple product categories",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Positioning SAP Sustainability Solutions as part of SAP Business Suite",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-sustainability-solutions-as-part-of-the-sap-business-suite",
+        "code": "C_BCSSS",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Positioning and Selling SAP Cloud ERP Private",
+        "url": "https://learning.sap.com/certifications/sap-certified-sap-certified-associate-selling-sap-cloud-erp-private",
+        "code": "C_BCEPR",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Positioning the Autonomous Enterprise",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite",
+        "code": "C_BCSBS",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Process Data Analyst - SAP Signavio",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-process-data-analyst-sap-signavio-1",
+        "code": "C_SIGDA",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Process Management Consultant - SAP Signavio",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-process-management-consultant-sap-signavio-1",
+        "code": "C_SIGPM",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Project Manager - SAP Activate",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1",
+        "code": "C_ACT",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Project Manager - SAP Activate for Agile Implementation Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-specialist-project-manager-sap-activate-for-agile-implementation-management-1",
+        "code": "E_ACTAI",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - RISE with SAP Methodology and Experience",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience",
+        "code": "C_RISME",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - RISE with SAP Transformation - Agent-Led Toolchain",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-transformation-agent-led-toolchain",
+        "code": "C_SIGVT",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP BW/4HANA Delta",
+        "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-bw-4hana-delta",
+        "code": "E_BW4HE",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Billing and Revenue Innovation Management - Usage to Cash",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-management-usage-to-cash",
+        "code": "C_BRU2C",
+        "group": "Multiple product categories",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Billing and Revenue Innovation Mgmt. - Subscription Order Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-mgmt-subscription-order-management",
+        "code": "C_BRSOM",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Build Developer",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build",
+        "code": "C_LCNC",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Business AI Platform Administrator",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator",
+        "code": "C_ADBTP",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Business Data Cloud",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-data-cloud",
+        "code": "C_BCBDC",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Business One",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-one",
+        "code": "C_TB120",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Enterprise Architect",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect",
+        "code": "P_SAPEA",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Field Service Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-field-service-management",
+        "code": "C_FSM",
+        "group": "Supply Chain Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Fiori Application Developer",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-application-developer-1",
+        "code": "C_FIORD",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Fiori System Administration",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-system-administration",
+        "code": "C_FIOAD",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Generative AI Developer",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-generative-ai-developer",
+        "code": "C_AIG",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP HCM Payroll for SAP S/4HANA",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-hcm-payroll-for-sap-s-4hana",
+        "code": "C_HCMP",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Incentive Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-incentive-management",
+        "code": "C_THR70",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Integrated Business Planning",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ibp-for-supply-chain",
+        "code": "C_IBP",
+        "group": "Supply Chain Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Master Data Governance",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-master-data-governance",
+        "code": "C_MDG",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Extended Warehouse Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana",
+        "code": "C_S4EWM",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Financial Accounting",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-financial-accounting",
+        "code": "C_TS4FI",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Management Accounting",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-management-accounting-associates",
+        "code": "C_TS4CO",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Production Planning and Manufacturing",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing",
+        "code": "C_TS422",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Service",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-cloud-private-edition-service",
+        "code": "C_TS470",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Sourcing and Procurement",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement",
+        "code": "C_TS452",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Transportation Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana",
+        "code": "C_S4TM",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Conversion and SAP System Upgrade",
+        "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-conversion-and-sap-system-upgrade",
+        "code": "E_S4CON",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Project Systems",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems",
+        "code": "C_TS412",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Career Development Planning",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning",
+        "code": "C_THR95",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Compensation",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-compensation",
+        "code": "C_THR86",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Employee Central Core and Position Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core",
+        "code": "C_THR81",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Employee Central Payroll",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-for-employee-central-payroll",
+        "code": "C_HRHPC",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Learning",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-learning-management",
+        "code": "C_THR88",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Onboarding",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-onboarding",
+        "code": "C_THR97",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Performance and Goals",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-performance-and-goals",
+        "code": "C_THR82",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Platform: Reporting",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-people-analytics-reporting",
+        "code": "C_THR92",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Recruiting: Candidate Experience",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-candidate-experience",
+        "code": "C_THR84",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Recruiting: Recruiter Experience",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-recruiter-experience",
+        "code": "C_THR83",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Succession Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management",
+        "code": "C_THR85",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Time and Workforce Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management",
+        "code": "C_THR94",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Variable Pay",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-variable-pay",
+        "code": "C_THR87",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Security Administrator",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-security-administrator",
+        "code": "C_SEC",
+        "group": "Multiple product categories",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SmartRecruiters for SAP SuccessFactors",
+        "url": "https://learning.sap.com/certifications/sap-certified-smartrecruiters-for-sap-successfactors",
+        "code": "C_THR104",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Solution Architect - SAP Business AI Platform",
+        "url": "https://learning.sap.com/certifications/sap-certified-solution-architect-sap-business-ai-platform",
+        "code": "C_BAIPA",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Solution Architect - SAP Customer Experience",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-solution-architect-customer-experience",
+        "code": "C_C4HCX",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Solution Transformation Consultant with SAP Cloud ALM",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-solution-transformation-consultant-with-sap-cloud-alm",
+        "code": "C_STC",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - WalkMe Digital Adoption Consultant",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-certified-associate-walkme-digital-adoption-consultant",
+        "code": "C_WME",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20",
+    "supplemental": [
+      {
+        "title": "SAP Certified Professional - SAP SuccessFactors Employee Central Payroll",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-sap-successfactors-employee-central-payroll",
+        "code": "P_HRHPC"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Career Development Planning",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-career-development-planning",
+        "code": "P_THR95"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Compensation",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-compensation",
+        "code": "P_THR86"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Employee Central",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-employee-central",
+        "code": "P_THR81"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Learning Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-learning-management",
+        "code": "P_THR88"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Onboarding",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-onboarding",
+        "code": "P_THR97"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors People Analytics Embedded Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-people-analytics-embedded-edition",
+        "code": "P_THR92"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Performance and Goals",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-performance-and-goals",
+        "code": "P_THR82"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Recruiting: Candidate Experience",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-recruiting-candidate-experience",
+        "code": "P_THR84"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Recruiting: Recruiter Experience",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-recruiting-recruiter-experience",
+        "code": "P_THR83"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Succession Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-succession-management",
+        "code": "P_THR85"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Variable Pay",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-variable-pay",
+        "code": "P_THR87"
+      }
+    ],
+    "supplemental_note": "SAP includes these 12 SuccessFactors Professional records in the download without an exam code or audience. The identifiers are catalog IDs. Check eligibility and assessment requirements with SAP. These records are separate from the 104 above."
+  },
+  "veeam": {
+    "catalog": "https://www.veeam.com/support/training/vmce-certification.html",
+    "scope": "The current certification page lists two active tracks. The training FAQ confirms the older VMCE and VMCA retirements. VMCE+ and required training precede VMCSE. Partner sales accreditations are outside this public exam list. [Training FAQ](https://www.veeam.com/support/training/vmce-training-faq.html)",
+    "items": [
+      {
+        "title": "Veeam Certified Engineer+",
+        "url": "https://www.veeam.com/support/training/vmce-certification.html",
+        "group": "Engineer",
+        "status": "listed",
+        "code": "VMCE+"
+      },
+      {
+        "title": "Veeam Certified Security Expert",
+        "url": "https://www.veeam.com/support/training/vmce-certification.html",
+        "group": "Security",
+        "status": "listed",
+        "code": "VMCSE"
+      },
+      {
+        "title": "Veeam Certified Engineer",
+        "url": "https://www.veeam.com/support/training/vmce-training-faq.html",
+        "group": "Previous program",
+        "status": "retired",
+        "code": "VMCE"
+      },
+      {
+        "title": "Veeam Certified Architect",
+        "url": "https://www.veeam.com/support/training/vmce-training-faq.html",
+        "group": "Previous program",
+        "status": "retired",
+        "code": "VMCA"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "vmware": {
+    "catalog": "https://www.broadcom.com/support/education/vmware/certification",
+    "scope": "All 21 paths on the December 20 Broadcom page, including legacy listings and the design defense. Confirm availability in CertMetrics before preparing for a legacy exam. VCDX requires a design defense. Check the prerequisites for your chosen route.",
+    "items": [
+      {
+        "title": "VMware Certified Professional - VMware Cloud Foundation Architect",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-vcf-architect",
+        "code": "2V0-13.25",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Professional - VMware Cloud Foundation Administrator",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-vcf-administrator",
+        "code": "2V0-17.25",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Professional - VMware Cloud Foundation Support",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-vcf-support",
+        "code": "2V0-15.25",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Professional - VMware vSphere Foundation Administrator",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-vvf-administrator",
+        "code": "2V0-16.25",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Professional - VMware vSphere Foundation Support",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-vvf-support",
+        "code": "2V0-18.25",
+        "group": "Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Automation",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/Automation-9.0",
+        "code": "3V0-21.25",
+        "group": "Advanced Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Operations",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/Operations9.0",
+        "code": "3V0-22.25",
+        "group": "Advanced Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Storage",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/storage-9.0",
+        "code": "3V0-23.25",
+        "group": "Advanced Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Advanced Professional - VMware Cloud Foundation VKS",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/VKS-9.0",
+        "code": "3V0-24.25",
+        "group": "Advanced Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Networking",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/networking9.0",
+        "code": "3V0-25.25",
+        "group": "Advanced Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Architect",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcap-vcf-architect9",
+        "code": "3V0-12.26",
+        "group": "Advanced Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Administrator",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcap-vcf-administrator9",
+        "code": "3V0-11.26",
+        "group": "Advanced Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Support",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcap-vcf-support9",
+        "code": "3V0-13.26",
+        "group": "Advanced Professional",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Professional - Data Center Virtualization",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-dcv",
+        "code": "2V0-21.23",
+        "group": "Legacy",
+        "status": "legacy"
+      },
+      {
+        "title": "VMware Certified Professional - Network Virtualization",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-nv-nsxt",
+        "code": "2V0-41.24",
+        "group": "Legacy",
+        "status": "legacy"
+      },
+      {
+        "title": "VMware Telco Cloud Platform Specialist Skills",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/telco-cloud-platform-specialist-skills-exam",
+        "code": "5V0-36.22",
+        "group": "Legacy",
+        "status": "legacy"
+      },
+      {
+        "title": "VMware Telco Cloud Automation Skills",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/telco-automation-skills-exam",
+        "code": "5V0-44.21",
+        "group": "Legacy",
+        "status": "legacy"
+      },
+      {
+        "title": "VMware Telco Cloud NFV Skills",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/telco-cloud-nfv-skills-exam",
+        "code": "5V0-37.22",
+        "group": "Legacy",
+        "status": "legacy"
+      },
+      {
+        "title": "VMware Certified Distinguished Expert",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcdx",
+        "code": "VCDX",
+        "group": "Distinguished Expert",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Professional - Private Cloud Security Administrator",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-pcs",
+        "code": "6V0-23.26",
+        "group": "Application Networking & Security",
+        "status": "listed"
+      },
+      {
+        "title": "VMware Certified Professional - VMware Avi Load Balancer Administrator",
+        "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-avi",
+        "code": "6V0-24.26",
+        "group": "Application Networking & Security",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20"
+  },
+  "zscaler": {
+    "catalog": "https://www.zscaler.com/zscaler-cyber-academy/zscaler-certification",
+    "scope": "Three proctored certification programs in the 2026 candidate handbook. Z-Badges and training courses are outside this set.",
+    "items": [
+      {
+        "title": "Zscaler Digital Transformation Administrator",
+        "code": "ZDTA",
+        "group": "Administrator",
+        "url": "https://www.zscaler.com/it/resources/brochures/certification-candidate-handbook-2026.pdf#page=4",
+        "status": "listed"
+      },
+      {
+        "title": "Zscaler Digital Transformation Engineer",
+        "code": "ZDTE",
+        "group": "Engineer",
+        "url": "https://www.zscaler.com/it/resources/brochures/certification-candidate-handbook-2026.pdf#page=4",
+        "status": "listed"
+      },
+      {
+        "title": "Zscaler Digital Experience Administrator",
+        "code": "ZDXA",
+        "group": "Administrator",
+        "url": "https://www.zscaler.com/it/resources/brochures/certification-candidate-handbook-2026.pdf#page=4",
+        "status": "listed"
+      }
+    ],
+    "observed": "2026-12-20"
+  }
+}

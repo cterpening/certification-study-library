@@ -4,6 +4,8 @@
 
 > **Independent AI-assisted reference** · Public evidence checked, human review pending. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
+[Browse the SAP catalog and additional Professional records](https://cterpening.github.io/certification-study-library/exams/sap/#catalog)
+
 ## Access and scope
 
 System-based assessment. Confirm SAP Universal ID and a Learning Hub subscription with available exam attempts.

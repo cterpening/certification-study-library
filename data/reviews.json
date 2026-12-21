@@ -44326,6 +44326,204 @@
         "missing_or_error": 0
       },
       "notes": "August 18 supersedes August 14. Only the date and a duplicate accounts payable bullet differ. Both occurrences map to Control procure-to-pay. Retain the 96 distinct tasks and prior mapping. Scoped review, no live testing. See docs/research/2026-12-20-data-dynamics.md."
+    },
+    {
+      "id": "pced-30-02-2026-12-20-scoped-check",
+      "exam_code": "PCED-30-02",
+      "guide_path": "guides/PCED-30-02-python-certified-entry-level-data-analyst.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/pced-30-02-official-objectives.txt",
+      "blueprint_snapshot_sha256": "27c6f07ec4b1e1063e5cbb6effd00e13406e15d8ee54a2e748c50dff86c24b90",
+      "objective_coverage": [
+        {
+          "objective_group": "Block 1: Introduction to Data and Data Analysis Concepts — 9 items, 22.5%",
+          "guide_sections": [
+            "1. Data and data-analysis concepts — 22.5%",
+            "Original executable workbook",
+            "Answers and reasoning"
+          ]
+        },
+        {
+          "objective_group": "Block 2: Python Basics for Data Analysis — 13 items, 32.5%",
+          "guide_sections": [
+            "2. Python basics for analysis — 32.5%",
+            "Original executable workbook",
+            "Answers and reasoning"
+          ]
+        },
+        {
+          "objective_group": "Block 3: Working with Data and Performing Simple Analyses — 13 items, 32.5%",
+          "guide_sections": [
+            "3. Working with data and simple analyses — 32.5%",
+            "Original executable workbook",
+            "Answers and reasoning"
+          ]
+        },
+        {
+          "objective_group": "Block 4: Communicating Insights and Reporting — 5 items, 12.5%",
+          "guide_sections": [
+            "4. Communicating insights — 12.5%",
+            "Original executable workbook",
+            "Answers and reasoning"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 41,
+        "reachable": 40,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      },
+      "notes": "Compared the accepted syllabus blocks (9/13/13/5) with the guide and reviewed replacement practice listing metadata. Retained prior coverage and blocked outcome. Link counts use registered health. No purchase, activation or complete source validation. See data/guide-follow-ups.json."
+    },
+    {
+      "id": "pcad-31-02-2026-12-20-scoped-check",
+      "exam_code": "PCAD-31-02",
+      "guide_path": "guides/PCAD-31-02-python-certified-associate-data-analyst.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/pcad-31-02-official-objectives.txt",
+      "blueprint_snapshot_sha256": "c0e03d205f2bb78e1902508ab699839dee11825423eebe0da9a68832ca657275",
+      "objective_coverage": [
+        {
+          "objective_group": "Block 1: Data Acquisition and Pre-Processing — 14 items, 29.2%",
+          "guide_sections": [
+            "1. Data acquisition and preprocessing — 29.2%",
+            "Original executable workbook",
+            "Answers and reasoning"
+          ]
+        },
+        {
+          "objective_group": "Block 2: Programming and Database Skills — 16 items, 33.3%",
+          "guide_sections": [
+            "2. Programming and database skills — 33.3%",
+            "Original executable workbook",
+            "Answers and reasoning"
+          ]
+        },
+        {
+          "objective_group": "Block 3: Statistical Analysis — 4 items, 8.3%",
+          "guide_sections": [
+            "3. Statistical analysis — 8.3%",
+            "Original executable workbook",
+            "Answers and reasoning"
+          ]
+        },
+        {
+          "objective_group": "Block 4: Data Analysis and Modeling — 9 items, 18.8%",
+          "guide_sections": [
+            "4. Data analysis and modeling — 18.8%",
+            "Original executable workbook",
+            "Answers and reasoning"
+          ]
+        },
+        {
+          "objective_group": "Block 5: Data Communication and Visualization — 5 items, 10.4%",
+          "guide_sections": [
+            "5. Communication and visualization — 10.4%",
+            "Original executable workbook",
+            "Answers and reasoning"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 49,
+        "reachable": 49,
+        "access_blocked": 0,
+        "missing_or_error": 0
+      },
+      "notes": "Compared the accepted syllabus blocks (14/16/4/9/5, preserving the Block 4 heading discrepancy) with the guide and reviewed replacement practice listing metadata. Retained prior coverage and blocked outcome. Link counts use registered health. No purchase, activation or complete source validation. See data/guide-follow-ups.json."
+    },
+    {
+      "id": "pcei-30-01-2026-12-20-scoped-check",
+      "exam_code": "PCEI-30-01",
+      "guide_path": "guides/PCEI-30-01-python-certified-entry-level-ai-specialist.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/pcei-30-01-official-objectives.txt",
+      "blueprint_snapshot_sha256": "53cd163d07a339c233106733b891c97d723dbfa463a9eab7589b0df3a97ef0ec",
+      "objective_coverage": [
+        {
+          "objective_group": "AI fundamentals — 14.0%",
+          "guide_sections": [
+            "1. AI fundamentals — 14.0%",
+            "Exact original executable workbook",
+            "Answers and reasoning"
+          ]
+        },
+        {
+          "objective_group": "Machine-learning fundamentals — 16.5%",
+          "guide_sections": [
+            "2. Machine-learning fundamentals — 16.5%",
+            "Exact original executable workbook",
+            "Answers and reasoning"
+          ]
+        },
+        {
+          "objective_group": "Data handling, analysis, and visualization — 16.5%",
+          "guide_sections": [
+            "3. Data handling, analysis, and visualization — 16.5%",
+            "Exact original executable workbook",
+            "Answers and reasoning"
+          ]
+        },
+        {
+          "objective_group": "Neural networks, deep learning, and generative AI — 22.5%",
+          "guide_sections": [
+            "4. Neural networks, deep learning, and generative AI — 22.5%",
+            "Exact original executable workbook",
+            "Answers and reasoning"
+          ]
+        },
+        {
+          "objective_group": "Responsible AI, ethics, and critical thinking — 16.5%",
+          "guide_sections": [
+            "5. Responsible AI, ethics, and critical thinking — 16.5%",
+            "Exact original executable workbook",
+            "Answers and reasoning"
+          ]
+        },
+        {
+          "objective_group": "Projects, collaboration, and communication — 14.0%",
+          "guide_sections": [
+            "6. Projects, collaboration, and communication — 14.0%",
+            "Exact original executable workbook",
+            "Answers and reasoning"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 27,
+        "reachable": 26,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      },
+      "notes": "Compared the accepted syllabus blocks (5/5/6/7/5/5, retaining the 2.2 discrepancy) with the guide and reviewed replacement practice listing metadata. Retained prior coverage and blocked outcome. Link counts use registered health. No purchase, activation or complete source validation. See data/guide-follow-ups.json."
     }
-]
+  ]
 }
