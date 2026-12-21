@@ -1,0 +1,96 @@
+{
+  "scope": "December 21 public exam PDFs and documented examples. AI-assisted draft. No live labs or exam booking.",
+  "guides": {
+    "3V0-21-25": {
+      "guide": "guides/3V0-21-25-vmware-certified-advanced-professional-vmware-cloud-foundation-automation.md",
+      "guide_sha256_lf": "bf89dbbed526a9a6049ee9d5820a86337befbaf1fe55fb73c84b7dc6a9646b3a",
+      "snapshot": "data/objective-snapshots/3v0-21-25-official-objectives.txt",
+      "objective_sha256": "55288632b045e04418f5df8e0d47da13ae6eb58cbcbcd817b214f2344bc7cafd",
+      "pdf_sha256": "10291312fc61128de074bc5727205504b869892cd0a72bbf67bb5dee17c45cda",
+      "url": "https://docs.broadcom.com/doc/VCAP-Automation-exam-guide",
+      "units": 6
+    },
+    "3V0-22-25": {
+      "guide": "guides/3V0-22-25-vmware-certified-advanced-professional-vmware-cloud-foundation-operations.md",
+      "guide_sha256_lf": "8d5173f58a774f21d4d3ddc5fa98e3662b43c1e67ce4e91cb6296e8847050747",
+      "snapshot": "data/objective-snapshots/3v0-22-25-official-objectives.txt",
+      "objective_sha256": "ac4eb7b68544712db1f0da3f5a7ee94aadbce5da3cd92e4bc73618789df6743c",
+      "pdf_sha256": "06e7fbd96e00fb286817199aa5aef76faf27ca23d11694b7602956859365867b",
+      "url": "https://docs.broadcom.com/doc/VCAP-Operation-exam-guide",
+      "units": 16
+    },
+    "3V0-23-25": {
+      "guide": "guides/3V0-23-25-vmware-certified-advanced-professional-vmware-cloud-foundation-storage.md",
+      "guide_sha256_lf": "2606fbe5d5f54c71b073bff80f8374d23015bd8d86aa0d9f6e9ea31adc862783",
+      "snapshot": "data/objective-snapshots/3v0-23-25-official-objectives.txt",
+      "objective_sha256": "f0633ce2f93faba11e89270980f00ab97dcb3de37b352dc8eed152f6c98191eb",
+      "pdf_sha256": "01ab0d761b6a35bf9a0aa8adf6501005a57da4160ec12ff0bd72f4c7c1f8da86",
+      "url": "https://docs.broadcom.com/doc/storage-guide",
+      "units": 35
+    },
+    "3V0-24-25": {
+      "guide": "guides/3V0-24-25-vmware-certified-advanced-professional-vmware-cloud-foundation-vks.md",
+      "guide_sha256_lf": "4e1e4709afa7ebeff07e5940cce099e0ea099e5d3ad14c1dfac12ff8c114cb5f",
+      "snapshot": "data/objective-snapshots/3v0-24-25-official-objectives.txt",
+      "objective_sha256": "a150e213ff2edc91e97fe23543074906a1f7f99ad941507492743ef212cdc171",
+      "pdf_sha256": "b2df9d31a1081be72219c2f9dbc79e3f102fbdaa226ad2cf5fe9216c7c65d089",
+      "url": "https://docs.broadcom.com/doc/VMware-VCAP-VKS-exam-guide",
+      "units": 33
+    },
+    "3V0-25-25": {
+      "guide": "guides/3V0-25-25-vmware-certified-advanced-professional-vmware-cloud-foundation-networking.md",
+      "guide_sha256_lf": "ad58ee810eff49e6465685316376ab0800a65a1f4d7266d79cfab1a447df58ad",
+      "snapshot": "data/objective-snapshots/3v0-25-25-official-objectives.txt",
+      "objective_sha256": "ae76cf48b1c02f00299ccb47ed5dbdbd00a5bca3875db447dc37aff65fc1299b",
+      "pdf_sha256": "1902b9e4967a5172a4bada6fdf63e0eb484ac9effba4dfef0fdf0c51e3067677",
+      "url": "https://docs.broadcom.com/doc/vcap-networking-exam-guide",
+      "units": 22
+    },
+    "3V0-12-26": {
+      "guide": "guides/3V0-12-26-vmware-certified-advanced-professional-vmware-cloud-foundation-architect.md",
+      "guide_sha256_lf": "1cd5fd9f82e6518e968afa393099707d58e8183f4fabbec8c0dae5cefc6291f9",
+      "snapshot": "data/objective-snapshots/3v0-12-26-official-objectives.txt",
+      "objective_sha256": "98e49e48d45d0c19e5171b34876798dfaaf976bf8448e17cb0fd2c5caf57f876",
+      "pdf_sha256": "df9c3c2897ec546770ef48f3696ec1f6a09fbaa1fe891cc3ac263a49a71121e7",
+      "url": "https://docs.broadcom.com/doc/vcap-architect-exam-guide",
+      "units": 20
+    },
+    "3V0-11-26": {
+      "guide": "guides/3V0-11-26-vmware-certified-advanced-professional-vmware-cloud-foundation-administrator.md",
+      "guide_sha256_lf": "19d6162259527ade847ec1a0af1407d33bdae1b5ea0c7a4f4b9389072424a1bd",
+      "snapshot": "data/objective-snapshots/3v0-11-26-official-objectives.txt",
+      "objective_sha256": "31562c94a41b90a3012ec339d07ea9cf0a4c46b03126f752a859afc6afc64a85",
+      "pdf_sha256": "5855a95c4c01635aae2fe6670416b49214fc044f119b55a8938abc3af92702b8",
+      "url": "https://docs.broadcom.com/doc/vcap-admin-exam-guide",
+      "units": 60
+    },
+    "3V0-13-26": {
+      "guide": "guides/3V0-13-26-vmware-certified-advanced-professional-vmware-cloud-foundation-support.md",
+      "guide_sha256_lf": "8ccd9dd4075fa0179567a6162b554c83c9afb96e05bf54bcbc66304743bafe92",
+      "snapshot": "data/objective-snapshots/3v0-13-26-official-objectives.txt",
+      "objective_sha256": "2bf4279c2704391694b0dbada2a1ef0fcd30bae9db5ced9fd95dac01b9c1bc8f",
+      "pdf_sha256": "a4eb96d8c0b7ddc3240eb9ba07e2d49430324c4c5bbb4b4a0f6a8e61a5e2f8d4",
+      "url": "https://docs.broadcom.com/doc/vcap-support-exam-guide",
+      "units": 30
+    },
+    "6V0-23-26": {
+      "guide": "guides/6V0-23-26-private-cloud-security-administrator.md",
+      "guide_sha256_lf": "130fb1c2ccc6fee74ad785f926c88e4a3bb58ce473d62e6b935a8540a4dcdfb6",
+      "snapshot": "data/objective-snapshots/6v0-23-26-official-objectives.txt",
+      "objective_sha256": "ba570a71736feb0c8a674795be435e8087f578c59bcf4a9c550043d8552731ce",
+      "pdf_sha256": "848706ed23187ef3975a25e1c895ef54127e38299ee45b577514f1a16daadcdf",
+      "url": "https://docs.broadcom.com/doc/vmware-vdefend-lateral-security-and-advanced-threat-prevention-9-x-administrator",
+      "units": 24
+    },
+    "6V0-24-26": {
+      "guide": "guides/6V0-24-26-vmware-avi-load-balancer-administrator.md",
+      "guide_sha256_lf": "8987fae4afc919953bd769436fbc86afaa8373e8adf750c4904c97ecfdff244b",
+      "snapshot": "data/objective-snapshots/6v0-24-26-official-objectives.txt",
+      "objective_sha256": "150fdfacc23b05669af54cc4c885ef98795fdbad7b0701ee3d262a62983e9790",
+      "pdf_sha256": "00c6d8a85eeb2503fbc709bd090c7d066fa8e26baf2a70c0f86fb09536362d7d",
+      "url": "https://docs.broadcom.com/doc/vmw-avi-load-balancer-administrator-exam-guide",
+      "units": 12
+    }
+  },
+  "review": "Same-context and fresh-context AI reviews of ten guides and 258 mapped topics. Revised scenario answers, NSX Federation, Traceflow, terminology and Avi title. No live lab or human review."
+}

@@ -24,7 +24,7 @@ REVIEW_STATES = {
     "review-required",
     "retired",
 }
-EXAM_STATUSES = {"active", "beta", "changing", "retired"}
+EXAM_STATUSES = {"active", "beta", "changing", "legacy", "retired"}
 EXAM_LEVELS = {"beginner", "intermediate", "expert"}
 UPCOMING_CHANGE_STATUSES = {
     "none-announced",

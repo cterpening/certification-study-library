@@ -273,6 +273,40 @@
         "references/gitlab",
         "references/atlassian"
       ]
+    },
+    {
+      "id": "virtual-infrastructure",
+      "title": "Private cloud and application delivery",
+      "summary": "Design capacity, deliver desktops and trace an application from client to workload.",
+      "exam_codes": [
+        "CCA-V",
+        "CCA-APPDS-GATEWAY",
+        "CCA-APPDS-TRAFFIC-MANAGEMENT",
+        "CCP-APPDS",
+        "CCP-V",
+        "2V0-13-25",
+        "VCF-ADMIN",
+        "2V0-15-25",
+        "2V0-16-25",
+        "2V0-18-25",
+        "3V0-21-25",
+        "3V0-22-25",
+        "3V0-23-25",
+        "3V0-24-25",
+        "3V0-25-25",
+        "3V0-12-26",
+        "3V0-11-26",
+        "3V0-13-26",
+        "6V0-23-26",
+        "6V0-24-26",
+        "2V0-21-23",
+        "2V0-41-24",
+        "5V0-36-22",
+        "5V0-44-21",
+        "5V0-37-22",
+        "VCDX"
+      ],
+      "exercise": "Map a failed remote launch from identity and routing through brokering to host capacity. Identify one observable check at each boundary."
     }
   ]
 }

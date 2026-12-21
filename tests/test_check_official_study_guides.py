@@ -17,6 +17,28 @@ assert SPEC.loader is not None
 SPEC.loader.exec_module(monitor)
 
 
+class ExamPdfTests(unittest.TestCase):
+    def test_scanned_blueprint_is_sensitive_to_page_changes(self):
+        a = monitor.scanned_blueprint(b"%PDF-1.7 first %%EOF")
+        b = monitor.scanned_blueprint(b"%PDF-1.7 second %%EOF")
+        self.assertNotEqual(monitor.pdf_objectives(a), monitor.pdf_objectives(b))
+        with self.assertRaises(ValueError):
+            monitor.scanned_blueprint(b"%PDF-1.7 truncated")
+
+    def test_reject_login_and_incomplete_documents(self):
+        with self.assertRaises(ValueError):
+            monitor.read_exam_pdf(b"<html>Login</html>")
+        with self.assertRaises(ValueError):
+            monitor.pdf_objectives("VMware Exam without objectives")
+
+    def test_objective_text_and_edition_changes(self):
+        text = "VMware Exam 2026 Objective 2.1 compute Objective 2.2 storage"
+        self.assertEqual(monitor.pdf_objectives(text), monitor.pdf_objectives(text.replace(" ", "  ")))
+        self.assertNotEqual(monitor.pdf_objectives(text), monitor.pdf_objectives(text.replace("compute", "network")))
+        self.assertNotEqual(monitor.pdf_status(text), monitor.pdf_status(text.replace("2026", "2027")))
+        self.assertTrue(monitor.pdf_objectives("Citrix Domains Covered by the Test Module 1: Access").startswith("Module 1 "))
+
+
 def hashicorp_review_html(heading: str, terraform: bool) -> str:
     # The current site puts the product comparison before the objective table.
     comparison = """

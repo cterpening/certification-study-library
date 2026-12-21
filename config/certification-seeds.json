@@ -273,8 +273,8 @@
       "id": "vmware-intake",
       "vendor_id": "vmware",
       "catalog_url": "https://www.broadcom.com/support/education/vmware/certification",
-      "selection": "Selected credential reference for VMware Certified Professional – VMware Cloud Foundation Administrator (2V0-17.25). Scope limited to this listing.",
-      "last_verified": "2026-12-20"
+      "selection": "Public exam paths with study guides. Verify the booked edition and current eligibility with the issuer.",
+      "last_verified": "2026-12-21"
     },
     {
       "id": "nutanix-intake",
@@ -371,8 +371,8 @@
       "id": "citrix-intake",
       "vendor_id": "citrix",
       "catalog_url": "https://www.citrix.com/training-and-certifications",
-      "selection": "Selected credential reference for Citrix Certified Associate – Virtualization. Scope limited to this listing.",
-      "last_verified": "2026-12-20"
+      "selection": "Public exam paths with study guides. Verify the booked edition and current eligibility with the issuer.",
+      "last_verified": "2026-12-21"
     },
     {
       "id": "f5-intake",
@@ -4192,6 +4192,198 @@
         ],
         "notes": "Review Google Certified Educator Levels 1 and 2 separately. Recheck the Gemini exam guide for feature and licensing changes."
       }
+    },
+    {
+      "vendor_id": "citrix",
+      "exam_code": "CCA-APPDS-GATEWAY",
+      "title": "Citrix Certified Associate – App Delivery and Security (Gateway)",
+      "official_url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-app-delivery-and-security-cca-appds-gateway-exam-prep-guide.pdf",
+      "status": "active",
+      "source_id": "citrix-intake"
+    },
+    {
+      "vendor_id": "citrix",
+      "exam_code": "CCA-APPDS-TRAFFIC-MANAGEMENT",
+      "title": "Citrix Certified Associate – App Delivery and Security (Traffic Management)",
+      "official_url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-app-delivery-and-security-cca-appds-traffic-management-exam-prep-guide_updated.pdf",
+      "status": "active",
+      "source_id": "citrix-intake"
+    },
+    {
+      "vendor_id": "citrix",
+      "exam_code": "CCP-APPDS",
+      "title": "Citrix Certified Professional – App Delivery and Security",
+      "official_url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-professional-appds-exam-prep-guide_updated.pdf",
+      "status": "active",
+      "source_id": "citrix-intake"
+    },
+    {
+      "vendor_id": "citrix",
+      "exam_code": "CCP-V",
+      "title": "Citrix Certified Professional – Virtualization",
+      "official_url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-professional-virtualization-ccp-v-exam-prep-guide_updated.pdf",
+      "status": "active",
+      "source_id": "citrix-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "2V0-13-25",
+      "title": "VMware Certified Professional - VMware Cloud Foundation Architect (2V0-13.25)",
+      "official_url": "https://docs.broadcom.com/doc/vmware-cloud-foundation-architect-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "2V0-15-25",
+      "title": "VMware Certified Professional - VMware Cloud Foundation Support (2V0-15.25)",
+      "official_url": "https://docs.broadcom.com/doc/vmware-cloud-foundation-support-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "2V0-16-25",
+      "title": "VMware Certified Professional - VMware vSphere Foundation Administrator (2V0-16.25)",
+      "official_url": "https://docs.broadcom.com/doc/vmware-vsphere-foundation-administrator-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "2V0-18-25",
+      "title": "VMware Certified Professional - VMware vSphere Foundation Support (2V0-18.25)",
+      "official_url": "https://docs.broadcom.com/doc/vmware-vsphere-foundation-support-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-21-25",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Automation (3V0-21.25)",
+      "official_url": "https://docs.broadcom.com/doc/VCAP-Automation-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-22-25",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Operations (3V0-22.25)",
+      "official_url": "https://docs.broadcom.com/doc/VCAP-Operation-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-23-25",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Storage (3V0-23.25)",
+      "official_url": "https://docs.broadcom.com/doc/storage-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-24-25",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation VKS (3V0-24.25)",
+      "official_url": "https://docs.broadcom.com/doc/VMware-VCAP-VKS-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-25-25",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Networking (3V0-25.25)",
+      "official_url": "https://docs.broadcom.com/doc/vcap-networking-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-12-26",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Architect (3V0-12.26)",
+      "official_url": "https://docs.broadcom.com/doc/vcap-architect-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-11-26",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Administrator (3V0-11.26)",
+      "official_url": "https://docs.broadcom.com/doc/vcap-admin-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-13-26",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Support (3V0-13.26)",
+      "official_url": "https://docs.broadcom.com/doc/vcap-support-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "6V0-23-26",
+      "title": "VMware Certified Professional - Private Cloud Security Administrator (6V0-23.26)",
+      "official_url": "https://docs.broadcom.com/doc/vmware-vdefend-lateral-security-and-advanced-threat-prevention-9-x-administrator",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "6V0-24-26",
+      "title": "VMware Certified Professional - Avi Load Balancer Administrator (6V0-24.26)",
+      "official_url": "https://docs.broadcom.com/doc/vmw-avi-load-balancer-administrator-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "2V0-21-23",
+      "title": "VMware Certified Professional - Data Center Virtualization (2V0-21.23)",
+      "official_url": "https://docs.broadcom.com/doc/vmw-vcp-dcv-8-exam-guide",
+      "status": "legacy",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "2V0-41-24",
+      "title": "VMware Certified Professional - Network Virtualization (2V0-41.24)",
+      "official_url": "https://docs.broadcom.com/doc/vmware-vcp-nv-exam-guide",
+      "status": "legacy",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "5V0-36-22",
+      "title": "VMware Telco Cloud Platform Specialist Skills (5V0-36.22)",
+      "official_url": "https://docs.broadcom.com/doc/vmw-telco-cloud-platform-specialist-skills",
+      "status": "legacy",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "5V0-44-21",
+      "title": "VMware Telco Cloud Automation Skills (5V0-44.21)",
+      "official_url": "https://docs.broadcom.com/doc/vmware-telco-cloud-automation-skills-exam-preparation-guide",
+      "status": "legacy",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "5V0-37-22",
+      "title": "VMware Telco Cloud NFV Skills (5V0-37.22)",
+      "official_url": "https://docs.broadcom.com/doc/vmw-telco-cloud-nfv-skills",
+      "status": "legacy",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "VCDX",
+      "title": "VMware Certified Distinguished Expert – VCF Architect (VCDX)",
+      "official_url": "https://docs.broadcom.com/doc/vcdx-architect-exam-blueprint",
+      "status": "active",
+      "source_id": "vmware-intake"
     }
   ]
 }
