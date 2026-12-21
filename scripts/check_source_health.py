@@ -14,6 +14,8 @@ import json
 from pathlib import Path
 import re
 import sys
+from threading import Lock
+import time
 from typing import Callable
 from urllib.error import HTTPError
 from urllib.parse import parse_qs, urlparse, urlunparse
@@ -27,6 +29,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CATALOG = ROOT / "data/sources.json"
 DEFAULT_SNAPSHOT = ROOT / "data/source-health.json"
 MAX_RESPONSE_BYTES = 2_000_000
+PACED_DOMAINS = ("oreilly.com", "udemy.com", "servicenow.com")
 USER_AGENT = (
     "CertificationStudyLibrarySourceMonitor/1.0 "
     "(+https://github.com/cterpening/certification-study-library)"
@@ -164,11 +167,37 @@ def comparable_signal_fields(url: str) -> tuple[str, ...]:
     return ("final_url", "page_title", "canonical_url", "duration_signals")
 
 
+class ProviderPacer:
+    """Serialize attempts for one provider, including retries and subdomains."""
+
+    def __init__(self, interval: float = 3.0) -> None:
+        self.interval = interval
+        self.lock = Lock()
+        self.next_start = 0.0
+
+    def run(self, read: Callable[[], tuple[int, str, str, bytes]]) -> tuple[int, str, str, bytes]:
+        with self.lock:
+            delay = self.next_start - time.monotonic()
+            if delay > 0:
+                time.sleep(delay)
+            self.next_start = time.monotonic() + self.interval
+            return read()
+
+
+def provider_for(url: str) -> str | None:
+    host = (urlparse(url).hostname or "").rstrip(".")
+    for domain in PACED_DOMAINS:
+        if host == domain or host.endswith("." + domain):
+            return domain
+    return None
+
+
 def fetch_source(
     source: dict[str, object],
     *,
     timeout: float,
     opener: Callable[..., object] = urlopen,
+    pacer: ProviderPacer | None = None,
 ) -> dict[str, object]:
     source_id = str(source["id"])
     url = str(source["url"])
@@ -217,7 +246,10 @@ def fetch_source(
             )
 
     try:
-        status, final_url, content_type, body = retry_transient(read_source)
+        def attempt() -> tuple[int, str, str, bytes]:
+            return pacer.run(read_source) if pacer else read_source()
+
+        status, final_url, content_type, body = retry_transient(attempt)
         redirect = urlparse(final_url)
         if "SAMLRequest" in parse_qs(redirect.query):
             # An identity-provider response is not the requested course. Do not
@@ -484,9 +516,13 @@ def main() -> int:
     )
     snapshot_by_id(previous_snapshot)
     results: list[dict[str, object]] = []
+    pacers = {domain: ProviderPacer() for domain in PACED_DOMAINS}
     with ThreadPoolExecutor(max_workers=max(1, args.max_workers)) as executor:
         futures = {
-            executor.submit(fetch_source, source, timeout=args.timeout): source
+            executor.submit(
+                fetch_source, source, timeout=args.timeout,
+                pacer=pacers.get(provider_for(str(source["url"])) or ""),
+            ): source
             for source in sources
         }
         for future in as_completed(futures):

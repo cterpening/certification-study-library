@@ -48263,12 +48263,12 @@
               "affected_exams": [
                 "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL"
               ],
-              "catalog_status": "registered",
+              "catalog_status": "not-registered",
               "confidence": "high",
               "evidence": "The supporting MLflow Optuna tutorial is blocked to automated health access, while the live credential page, blueprint, and other registered MLflow and Databricks documentation remain accessible and unchanged.",
               "recommendation": "Retain the supporting link and use the accessible official blueprint and adjacent MLflow documentation as the freshness baseline.",
               "disposition": "no-action",
-              "resolution": "The isolated supporting-page access block does not prevent verification of the exam contract, domains, or documented product boundary."
+              "resolution": "The isolated supporting-page access block does not prevent verification of the exam contract, domains, or documented product boundary. On 2026-12-20, after a reader reported that the original URL failed, the catalog entry databricks-mlp-optuna was updated to the official MLflow notebook on tracking Optuna trials with child runs. The replacement opened and returned HTTP 200."
             }
           ],
           "notes": "All raw alerts or supporting-source access limits are bounded by accessible current first-party evidence."

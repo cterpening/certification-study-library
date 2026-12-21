@@ -55225,16 +55225,16 @@
     {
       "id": "databricks-mlp-optuna",
       "title": "MLflow and Optuna hyperparameter tuning",
-      "url": "https://mlflow.org/docs/latest/ml/traditional-ml/hyperparameter-tuning/with-optuna/",
+      "url": "https://mlflow.org/docs/latest/ml/traditional-ml/tutorials/hyperparameter-tuning/notebooks/hyperparameter-tuning-with-child-runs/",
       "publisher": "MLflow",
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
         "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL"
       ],
-      "notes": "Current upstream Optuna study/trial tracking pattern; verify distributed Databricks integration and runtime support."
+      "notes": "The MLflow notebook shows how to track Optuna trials as nested runs. Verify distributed Databricks integration and runtime support separately."
     },
     {
       "id": "databricks-mlp-pyfunc",
@@ -57601,16 +57601,16 @@
     {
       "id": "google-ace-oreilly-sullivan",
       "title": "Google Cloud Certified Associate Cloud Engineer Study Guide, Second Edition",
-      "url": "https://www.oreilly.com/library/view/google-cloud-certified/9781119871446/",
+      "url": "https://learning.oreilly.com/library/view/google-cloud-certified/9781119871446/",
       "publisher": "O'Reilly / Sybex / Dan Sullivan",
       "authority_class": 3,
       "source_type": "third-party-training",
       "access_model": "paid",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-20",
       "supported_exams": [
         "GOOGLE-ASSOCIATE-CLOUD-ENGINEER"
       ],
-      "notes": "Historical record:2023 and352pages; September29 HTTP403 prevented metadata verification. No paid book text read. September 29 GOOGLE-ASSOCIATE-CLOUD-ENGINEER deep review: Historical record:2023 and352pages; September29 HTTP403 prevented metadata verification. No paid book text read. See docs/research/2026-09-29-google-associate-cloud-engineer-deep-review.md No live infrastructure execution."
+      "notes": "A member confirmed access through learning.oreilly.com on 2026-12-20 after the public URL returned Access Denied. Wiley lists the second edition as March 2023, 576 pages (ISBN 9781119871446). No paid text reviewed. Earlier access limitation recorded in docs/research/2026-09-29-google-associate-cloud-engineer-deep-review.md."
     },
     {
       "id": "google-ace-whizlabs",

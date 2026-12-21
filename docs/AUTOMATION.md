@@ -322,6 +322,12 @@ The separate weekly source-health workflow checks every approved entry in `data/
 - catalog entries whose `last_checked` date is older than the configured threshold; and
 - providers that block automated requests.
 
+For O’Reilly, Udemy and ServiceNow, allow one active source-health check per
+provider and at least three seconds between request starts, including retries.
+The checker groups subdomains by the catalog URL. Use the same pacing for
+manual batches. A reader may be able to open a link that blocks automated
+access. Keep assumptions, samples and individual confirmations distinct.
+
 A truncated response or eligible transient outage gets one bounded retry on the affected URL.
 If it still cannot be checked, the run retains other sources’ observations.
 

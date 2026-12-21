@@ -49250,17 +49250,17 @@
     },
     {
       "id": "databricks-mlp-optuna",
-      "url": "https://mlflow.org/docs/latest/ml/traditional-ml/hyperparameter-tuning/with-optuna/",
-      "checked_at": "2026-10-29T02:45:20+00:00",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": "https://mlflow.org/docs/latest/ml/traditional-ml/hyperparameter-tuning/with-optuna/",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "url": "https://mlflow.org/docs/latest/ml/traditional-ml/tutorials/hyperparameter-tuning/notebooks/hyperparameter-tuning-with-child-runs/",
+      "checked_at": "2026-12-20T23:46:38+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://mlflow.org/docs/latest/ml/traditional-ml/tutorials/hyperparameter-tuning/notebooks/hyperparameter-tuning-with-child-runs/",
+      "content_type": "text/html",
+      "page_title": "MLflow — Open Source AI Platform for Agents, LLMs & Models",
+      "canonical_url": "https://mlflow.org/docs/latest/ml/traditional-ml/tutorials/hyperparameter-tuning/notebooks/hyperparameter-tuning-with-child-runs/",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Forbidden"
+      "signal_fingerprint": "7bd239f66d6a1994e09eea7e5130123b44bfc07341b17587ed709f0d5aabf86a",
+      "error": ""
     },
     {
       "id": "databricks-mlp-oreilly-search",
@@ -56829,8 +56829,8 @@
     },
     {
       "id": "google-ace-oreilly-sullivan",
-      "url": "https://www.oreilly.com/library/view/google-cloud-certified/9781119871446/",
-      "checked_at": "2026-10-29T03:46:21+00:00",
+      "url": "https://learning.oreilly.com/library/view/google-cloud-certified/9781119871446/",
+      "checked_at": "2026-12-20T23:52:54+00:00",
       "status": "blocked",
       "http_status": 403,
       "final_url": "https://www.oreilly.com/library/view/google-cloud-certified/9781119871446/",
