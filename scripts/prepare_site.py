@@ -316,8 +316,14 @@ PUBLIC_DOCUMENTS = (
     "docs/labs/ai-103.md",
     "docs/labs/gh-300.md",
     "docs/learning-journeys/README.md",
+    "docs/learning-journeys/identity-security.md",
+    "docs/learning-journeys/data-security.md",
+    "docs/learning-journeys/sentinel.md",
+    "docs/learning-journeys/copilot-studio.md",
+    "docs/learning-journeys/foundry.md",
     "docs/learning-journeys/frontier-transformation-engineer.md",
     "docs/partner-ai/README.md",
+    "docs/references/README.md",
     "docs/PROJECT-BRIEF.md",
     "docs/PUBLISHING.md",
     "docs/ROADMAP.md",
@@ -520,10 +526,14 @@ def attach_references(vendors, certifications):
         vendor["courses"] = COURSE_PAGES.get(vendor["id"], ())
 
 
+def reference_path(ref):
+    return f"docs/{ref.get('section', 'partner-ai')}/{ref['slug']}"
+
+
 def reference_documents(vendors):
     for vendor in vendors:
         for item in vendor.get("references", []):
-            yield f"docs/partner-ai/{item['reference']['slug']}.md"
+            yield reference_path(item["reference"]) + ".md"
         for _, slug, _ in vendor.get("courses", ()):
             yield f"docs/partner-ai/{slug}.md"
 
@@ -965,8 +975,8 @@ def render_homepage(
 
 def render_reference_groups(vendor, prefix, heading_level):
     """Use the same card layout as guides without implying a blueprint review."""
-    def card(title, slug, label, access, official=None):
-        href = f"{prefix}docs/partner-ai/{slug}/"
+    def card(title, path, label, access, official=None):
+        href = f"{prefix}{path}/"
         heading = heading_level + 1
         action = "Open reference" if official else "Explore course options"
         listing = f'<a href="{escape(official)}">Official listing ↗</a>' if official else ""
@@ -989,8 +999,8 @@ def render_reference_groups(vendor, prefix, heading_level):
         ref = item["reference"]
         label = "Reference" if ref.get("library_key") else item["exam_code"]
         group = accreditations if is_accreditation(item) else references
-        group.append(card(item["title"], ref["slug"], label, ref["access"], item["official_url"]))
-    courses = [card(title, slug, "Course completion", access)
+        group.append(card(item["title"], reference_path(ref), label, ref["access"], item["official_url"]))
+    courses = [card(title, f"docs/partner-ai/{slug}", "Course completion", access)
                for title, slug, access in vendor.get("courses", ())]
     sections = []
     for title, cards in [
@@ -1046,7 +1056,7 @@ Every guide starts with the official blueprint, carries a visible review state, 
 
 Use global search when you know the concept but not the exam. Use the vendor sections below when you want to work through one certification.
 
-References summarize access and available preparation for certifications and partner accreditations. Public courses are listed separately within each provider.
+[Provider research and watchlist](../docs/references/README.md) covers certification references, partner access and programs under investigation. Public courses are listed separately within each provider.
 
 {chr(10).join(sections)}
 """
@@ -1074,7 +1084,7 @@ def render_vendor_catalog(
     )
     if only_accreditations and not groups:
         intro = "The partner program documents accreditation. Public individual exam registration remains unverified."
-    if refs:
+    if any(item["reference"].get("section", "partner-ai") == "partner-ai" for item in refs):
         intro += " [Compare access requirements](../docs/partner-ai/README.md)."
     groups += "\n\n" + render_reference_groups(vendor_record, "../../", 2)
     return f"""---
@@ -1115,7 +1125,13 @@ hide:
 
 # Study collections
 
-Collections connect certifications that teach related capabilities. They are editorial groupings created by this project, not official vendor pathways, and a guide may appear in more than one collection.
+Choose a broad topic or start with a [role-based scenario](#role-based-scenarios). Guides can appear in multiple collections. For partner program requirements, use the [journey checklists](../docs/learning-journeys/README.md).
+
+## Role-based scenarios
+
+{chr(10).join(f"- [{c['title']}]({c['id']}.md) — {c['exercise']}" for c in collections if c.get('exercise'))}
+
+## All collections
 
 <div class="collection-grid collection-grid--catalog">
 {cards}
@@ -1130,6 +1146,18 @@ def render_collection_page(
 ) -> str:
     title = str(collection["title"])
     summary = str(collection["summary"])
+    practice = ""
+    if collection.get("exercise"):
+        practice = f"**Try this scenario** — {collection['exercise']}\n\n"
+    related = []
+    for page in collection.get("related_pages", []):
+        path = ensure_public_source(ROOT, f"docs/{page}.md")
+        heading = next(line[2:] for line in path.read_text(encoding="utf-8").splitlines()
+                       if line.startswith("# "))
+        kind = "Partner journey" if page.startswith("learning-journeys/") else "Reference"
+        related.append(f"- {kind} — [{heading}](../docs/{page}.md)")
+    if related:
+        practice += "## Related credentials and journeys\n\n" + "\n".join(related) + "\n\n"
     codes = collection["exam_codes"]
     if not isinstance(codes, list):
         raise ValueError(f"Collection {collection['id']} needs an exam_codes array")
@@ -1154,7 +1182,9 @@ hide:
 
 <p class="collection-lede">{summary}</p>
 
-This collection is a learning lens, not an official sequence or vendor pathway. Guides are grouped by editorial learning level and then sorted naturally by exam code. Start with the guide that best matches your current role and knowledge; use the others to broaden or deepen the same capability area.
+This is an independent study selection, not an official sequence. Guide counts exclude related credentials and journeys.
+
+{practice}
 
 {groups}
 
@@ -1171,6 +1201,7 @@ def render_nav(
         "nav:",
         "  - Home: index.md",
         "  - Certification inventory: certifications/index.md",
+        "  - Provider research and watchlist: docs/references/README.md",
         "  - Study guides:",
         "      - Browse all: exams/index.md",
     ]
@@ -1197,6 +1228,11 @@ def render_nav(
             "  - Partner learning journeys:",
             "      - Overview: docs/learning-journeys/README.md",
             "      - Frontier Transformation Engineer: docs/learning-journeys/frontier-transformation-engineer.md",
+            "      - Identity Security – Project Ready: docs/learning-journeys/identity-security.md",
+            "      - Data Security – Project Ready: docs/learning-journeys/data-security.md",
+            "      - Microsoft Sentinel – Unified SecOps – Project Ready: docs/learning-journeys/sentinel.md",
+            "      - Agentic AI Solutions with Copilot Studio – Tech Deal Ready: docs/learning-journeys/copilot-studio.md",
+            "      - Agentic AI Solutions on Microsoft Foundry – Tech Deal Ready: docs/learning-journeys/foundry.md",
             "  - Places to learn: docs/LEARNING-RESOURCES.md",
             "  - Certification lifecycle: docs/CERTIFICATION-LIFECYCLE.md",
             "  - About:",
@@ -1303,7 +1339,7 @@ def render_certification_inventory(
                 if ref.get("library_key"):
                     code = f"{code} (library key)"
                 status += " · " + ref["access"].replace("|", "\\|")
-                link = f"[Open reference](../docs/partner-ai/{ref['slug']}.md)"
+                link = f"[Open reference](../{reference_path(ref)}.md)"
                 guide_link = f"{guide_link} · {link}" if guide else link
             lines.append(
                 f"| {code} | {title} | {status} | "

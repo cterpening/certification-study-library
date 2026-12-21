@@ -1,5 +1,19 @@
 # Changelog
 
+- December 20, 2026: Reduced repeat catalog requests by consolidating first-week checks into monthly maintenance, pacing same-host reads and stopping on access denials or rate limits.
+
+- December 20, 2026: Added ten role-based study collections with practice scenarios and links to related credentials and partner journeys. The library now has 23 collections. Clarified access, training and evidence for the new provider references.
+
+- December 20, 2026: Expanded [partner learning journeys](docs/learning-journeys/README.md) with five LevelUp checklists, eight additional listings and weekly monitoring. Updated Frontier with the GitHub exam choice and conflicting time estimates.
+
+- December 20, 2026: Added [Elastic, Confluent, PMI, The Open Group, LangChain and Google for Education](docs/references/README.md). These six credential references include official sources and practice scenarios.
+
+- December 20, 2026: Added [ten storage, networking and security references](docs/references/README.md#storage-networks-and-security), including the Everpure and Idira naming transitions.
+
+- December 20, 2026: Added [provider research and the AI watchlist](docs/references/README.md), including ten initial certification references from VMware through PeopleCert. Weekly checks now include 31 additional public sources.
+
+- December 20, 2026: Added a [monthly search for new providers](docs/AUTOMATION.md#certification-discovery-inventory). The first comparison tracks 612 distinct program links from Pearson. New sponsors go to review before any inventory changes.
+
 - December 20, 2026: Added SpaceX Super Intelligence (xAI) as the 29th provider. The [Grok Forward Deployed Engineer reference](docs/partner-ai/spacexsi-grok-fde.md) distinguishes partner accreditation from public certification exams. Weekly checks now cover SpaceXSI news, the Transformation Partner program and the launch announcement.
 
 - December 20, 2026: Integrated OpenAI and Anthropic into the provider directory and certification inventory. The [seven references](docs/partner-ai/README.md) show access restrictions and availability. Public courses appear on provider pages and remain outside the certification count.

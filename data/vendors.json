@@ -201,6 +201,156 @@
       "name": "SpaceX Super Intelligence",
       "certification_url": "https://spacexsi.com/partners/transformation",
       "objective_adapter": null
+    },
+    {
+      "id": "vmware",
+      "name": "VMware (Broadcom)",
+      "certification_url": "https://www.broadcom.com/support/education/vmware/certification",
+      "objective_adapter": null
+    },
+    {
+      "id": "nutanix",
+      "name": "Nutanix",
+      "certification_url": "https://www.nutanix.com/support-services/training-certification/certifications",
+      "objective_adapter": null
+    },
+    {
+      "id": "veeam",
+      "name": "Veeam",
+      "certification_url": "https://www.veeam.com/support/training/vmce-certification.html",
+      "objective_adapter": null
+    },
+    {
+      "id": "juniper",
+      "name": "HPE Juniper Networking",
+      "certification_url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+      "objective_adapter": null
+    },
+    {
+      "id": "okta",
+      "name": "Okta",
+      "certification_url": "https://certification.okta.com/page/core-certification-exams",
+      "objective_adapter": null
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "certification_url": "https://learn.cloudflare.com/pages/certifications",
+      "objective_adapter": null
+    },
+    {
+      "id": "sap",
+      "name": "SAP",
+      "certification_url": "https://learning.sap.com/certifications",
+      "objective_adapter": null
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "certification_url": "https://university.gitlab.com/pages/ubs-certifications",
+      "objective_adapter": null
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "certification_url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+      "objective_adapter": null
+    },
+    {
+      "id": "peoplecert",
+      "name": "PeopleCert",
+      "certification_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+      "objective_adapter": null
+    },
+    {
+      "id": "dell",
+      "name": "Dell Technologies",
+      "certification_url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html",
+      "objective_adapter": null
+    },
+    {
+      "id": "aruba",
+      "name": "HPE Aruba Networking",
+      "certification_url": "https://networking-training.hpe.com/",
+      "objective_adapter": null
+    },
+    {
+      "id": "netapp",
+      "name": "NetApp",
+      "certification_url": "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/",
+      "objective_adapter": null
+    },
+    {
+      "id": "pure-storage",
+      "name": "Everpure (Pure Storage)",
+      "certification_url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+      "objective_adapter": null
+    },
+    {
+      "id": "citrix",
+      "name": "Citrix",
+      "certification_url": "https://www.citrix.com/training-and-certifications",
+      "objective_adapter": null
+    },
+    {
+      "id": "f5",
+      "name": "F5",
+      "certification_url": "https://support.education.f5.com/hc/en-us/articles/4406742723995-Difference-between-Exams-and-Certifications",
+      "objective_adapter": null
+    },
+    {
+      "id": "zscaler",
+      "name": "Zscaler",
+      "certification_url": "https://www.zscaler.com/zscaler-cyber-academy",
+      "objective_adapter": null
+    },
+    {
+      "id": "crowdstrike",
+      "name": "CrowdStrike",
+      "certification_url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+      "objective_adapter": null
+    },
+    {
+      "id": "giac",
+      "name": "GIAC",
+      "certification_url": "https://www.giac.org/focus-areas/cyber-defense",
+      "objective_adapter": null
+    },
+    {
+      "id": "elastic",
+      "name": "Elastic",
+      "certification_url": "https://www.elastic.co/training/certification/faq",
+      "objective_adapter": null
+    },
+    {
+      "id": "confluent",
+      "name": "Confluent",
+      "certification_url": "https://www.confluent.io/certification/",
+      "objective_adapter": null
+    },
+    {
+      "id": "pmi",
+      "name": "Project Management Institute (PMI)",
+      "certification_url": "https://www.pmi.org/certifications/project-management-pmp/new-exam",
+      "objective_adapter": null
+    },
+    {
+      "id": "open-group",
+      "name": "The Open Group",
+      "certification_url": "https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview",
+      "objective_adapter": null
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "certification_url": "https://academy.langchain.com/",
+      "objective_adapter": null
+    },
+    {
+      "id": "google-education",
+      "name": "Google for Education",
+      "certification_url": "https://edu.google.com/learning-center/certifications/",
+      "objective_adapter": null
     }
   ]
 }

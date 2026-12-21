@@ -79,6 +79,200 @@
       "title": "Oracle AI Database",
       "summary": "Develop SQL and database-administration skills through executable queries, scoped security, recoverable operations, data movement, and measured tuning.",
       "exam_codes": ["1Z0-171", "1Z0-182"]
+    },
+    {
+      "id": "identity-and-privilege",
+      "title": "Identity and privileged access",
+      "summary": "Follow a sign-in from the identity provider to cloud roles, secret storage and privileged operations.",
+      "exam_codes": [
+        "SC-900",
+        "SC-300",
+        "VAULT-ASSOCIATE-003",
+        "VAULT-OPERATIONS-PROFESSIONAL",
+        "SC-100"
+      ],
+      "exercise": "Map the access of a short-term contractor. Specify who grants approval, how access expires and which records prove removal.",
+      "related_pages": [
+        "references/okta",
+        "references/cyberark",
+        "learning-journeys/identity-security"
+      ]
+    },
+    {
+      "id": "network-engineering",
+      "title": "Network engineering and secure access",
+      "summary": "Move from switching and routing into cloud connectivity, segmentation and remote access.",
+      "exam_codes": [
+        "N10-009",
+        "200-301",
+        "AZ-700",
+        "ANS-C01",
+        "PANW-NETWORK-SECURITY-PROFESSIONAL",
+        "NSE-7-SASE"
+      ],
+      "exercise": "Trace an office request to a private cloud service. Mark where names resolve, routes change and policies apply.",
+      "related_pages": [
+        "references/juniper",
+        "references/aruba",
+        "references/f5",
+        "references/zscaler",
+        "references/cloudflare"
+      ]
+    },
+    {
+      "id": "virtualization-recovery",
+      "title": "Virtualization, storage and recovery",
+      "summary": "Compare hybrid operations, desktop delivery and recovery planning across platforms.",
+      "exam_codes": [
+        "CV0-004",
+        "AZ-104",
+        "AZ-140",
+        "AZ-802",
+        "SOA-C03",
+        "AZ-305"
+      ],
+      "exercise": "Plan the restoration of a virtual desktop service after storage loss. Identify the restore order, acceptable data loss and a user acceptance check.",
+      "related_pages": [
+        "references/vmware",
+        "references/nutanix",
+        "references/veeam",
+        "references/netapp",
+        "references/dell",
+        "references/pure-storage",
+        "references/citrix"
+      ]
+    },
+    {
+      "id": "kubernetes-platform",
+      "title": "Kubernetes and platform engineering",
+      "summary": "Connect Linux operations, declarative infrastructure and secure application delivery.",
+      "exam_codes": [
+        "LFCS",
+        "TERRAFORM-ASSOCIATE-004",
+        "CKAD",
+        "CKA",
+        "CKS",
+        "EX280"
+      ],
+      "exercise": "Plan a deployment with readiness checks, resource limits and a safe rollback. Separate application owner and platform owner decisions.",
+      "related_pages": [
+        "references/gitlab"
+      ]
+    },
+    {
+      "id": "security-operations",
+      "title": "Security operations and incident response",
+      "summary": "Follow a detection from its source through triage, investigation and incident closure.",
+      "exam_codes": [
+        "SY0-701",
+        "SC-200",
+        "SPLK-5001",
+        "SPLK-5002",
+        "PANW-XDR-ANALYST",
+        "PANW-XSIAM-ANALYST"
+      ],
+      "exercise": "Use a fictional unusual login report. Build an evidence timeline, state a benign alternative and specify when to escalate.",
+      "related_pages": [
+        "references/crowdstrike",
+        "references/giac",
+        "references/elastic",
+        "learning-journeys/sentinel"
+      ]
+    },
+    {
+      "id": "data-protection",
+      "title": "Information protection and compliance",
+      "summary": "Choose information classification, retention and evidence controls for regulated workloads.",
+      "exam_codes": [
+        "SC-900",
+        "SC-401",
+        "MS-102",
+        "CCSP",
+        "CISA",
+        "CRISC"
+      ],
+      "exercise": "Draft a retention plan for customer messages. Explain how a legal hold changes the planned disposal process.",
+      "related_pages": [
+        "learning-journeys/data-security"
+      ]
+    },
+    {
+      "id": "streaming-data",
+      "title": "Streaming data and analytics engineering",
+      "summary": "Trace events from ingestion through transformation, storage and reporting across cloud data platforms.",
+      "exam_codes": [
+        "DP-900",
+        "DP-700",
+        "DP-750",
+        "DEA-C01",
+        "GOOGLE-PROFESSIONAL-DATA-ENGINEER",
+        "DATABRICKS-DATA-ENGINEER-ASSOCIATE",
+        "DP-600"
+      ],
+      "exercise": "Sketch a pipeline for retail orders. Decide what to do with duplicates, late arrivals and a change to the event schema.",
+      "related_pages": [
+        "references/confluent",
+        "references/elastic"
+      ]
+    },
+    {
+      "id": "agent-delivery",
+      "title": "Agent design and production readiness",
+      "summary": "Connect agent orchestration, evaluation and release decisions with solution architecture.",
+      "exam_codes": [
+        "AI-901",
+        "AI-103",
+        "AB-620",
+        "GH-600",
+        "AI-300",
+        "AI-500",
+        "AB-100"
+      ],
+      "exercise": "Choose a business task, write a measurable acceptance test and define when the agent must hand work to a person.",
+      "related_pages": [
+        "references/langchain",
+        "learning-journeys/copilot-studio",
+        "learning-journeys/foundry",
+        "learning-journeys/frontier-transformation-engineer"
+      ]
+    },
+    {
+      "id": "enterprise-transformation",
+      "title": "Enterprise architecture and transformation",
+      "summary": "Link business outcomes, project delivery and operating controls to architecture decisions.",
+      "exam_codes": [
+        "AB-730",
+        "AB-731",
+        "AB-100",
+        "AZ-305",
+        "GOOGLE-PROFESSIONAL-CLOUD-ARCHITECT",
+        "CISM"
+      ],
+      "exercise": "Write a decision record for a modernization project. Compare two options, identify a budget owner and define a benefit to measure after launch.",
+      "related_pages": [
+        "references/open-group",
+        "references/pmi",
+        "references/peoplecert",
+        "references/sap"
+      ]
+    },
+    {
+      "id": "developer-delivery",
+      "title": "Developer workflows and release engineering",
+      "summary": "Take a change from issue tracking to reviewed code, automated checks and release.",
+      "exam_codes": [
+        "GH-900",
+        "GH-200",
+        "GH-500",
+        "AZ-400",
+        "DOP-C02",
+        "AZ-401"
+      ],
+      "exercise": "Design a release gate for a failed integration test. Show the evidence needed to retry, approve and roll back a release.",
+      "related_pages": [
+        "references/gitlab",
+        "references/atlassian"
+      ]
     }
   ]
 }

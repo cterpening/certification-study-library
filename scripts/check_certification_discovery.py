@@ -12,6 +12,7 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import Request
@@ -39,8 +40,9 @@ def canonical(url: str) -> str:
 
 
 class CatalogParser(HTMLParser):
-    def __init__(self) -> None:
+    def __init__(self, link_class: str | None = None) -> None:
         super().__init__(convert_charrefs=True)
+        self.link_class = link_class
         self.ignored: list[str] = []
         self.captures: list[dict] = []
         self.links: list[dict] = []
@@ -82,6 +84,8 @@ class CatalogParser(HTMLParser):
             self.captures.pop(index)
             text = item.get("label") or clean(" ".join(item["text"]))
             if tag == "a":
+                if self.link_class and self.link_class not in (item["attrs"].get("class") or "").split():
+                    break
                 self.links.append({"url": item["attrs"].get("href") or "", "title": text})
             elif tag in {"td", "th"}:
                 self.cells.append(text)
@@ -143,7 +147,7 @@ def json_candidates(raw: str, mode: str) -> list[dict]:
 def extract(html: str, source: dict) -> list[dict]:
     mode = source["extract"]
     is_json = mode in {"microsoft-json", "github-json"}
-    parser = CatalogParser()
+    parser = CatalogParser(source.get("link_class"))
     if is_json:
         candidates = json_candidates(html, mode)
         visible = " ".join(row["title"] for row in candidates)
@@ -241,9 +245,11 @@ def compare(source: dict, items: list[dict], previous: dict | None) -> dict:
 
 
 def check(source: dict, previous: dict | None, fetcher=fetch) -> dict:
+    http_status = None
     try:
         return compare(source, extract(fetcher(source), source), previous)
     except HTTPError as exc:
+        http_status = exc.code
         state = "manual-review" if exc.code in {401, 403, 429} else "error"
         reason = f"HTTP {exc.code}; official catalog review required"
     except ValueError as exc:
@@ -251,7 +257,37 @@ def check(source: dict, previous: dict | None, fetcher=fetch) -> dict:
     except (URLError, TimeoutError, OSError) as exc:
         state, reason = "error", f"Fetch failed ({type(exc).__name__}); retry or review official catalog"
     return {"id": source["id"], "vendor_id": source["vendor_id"], "url": source["url"],
-            "checked_on": date.today().isoformat(), "status": state, "reason": reason}
+            "checked_on": date.today().isoformat(), "status": state, "reason": reason, "http_status": http_status}
+
+
+def check_catalogs(sources, previous, fetcher=fetch, pause=time.sleep):
+    """Check one page at a time per host. Keep the input order in the report."""
+    groups = {}
+    for source in sources:
+        host = (urlsplit(source["url"]).hostname or "").removeprefix("www.")
+        groups.setdefault(host, []).append(source)
+
+    def run_host(group):
+        rows = []
+        blocked = None
+        for source in group:
+            if blocked:
+                rows.append({"id": source["id"], "vendor_id": source["vendor_id"],
+                             "url": source["url"], "contract": contract(source),
+                             "checked_on": date.today().isoformat(), "status": "manual-review",
+                             "reason": f"Skipped after {blocked} on this host. Prior baseline retained."})
+                continue
+            if rows:
+                pause(5)
+            row = check(source, previous.get(source["id"]), fetcher)
+            rows.append(row)
+            if row.get("http_status") in {401, 403, 429}:
+                blocked = f"HTTP {row['http_status']}"
+        return rows
+
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        indexed = {r["id"]: r for rows in pool.map(run_host, groups.values()) for r in rows}
+    return [indexed[s["id"]] for s in sources]
 
 
 def merge_baseline(previous: dict, results: list[dict]) -> dict:
@@ -271,8 +307,10 @@ def inventory_index(root: Path) -> dict[str, list[str]]:
                     index.setdefault(canonical(row[field]), set()).add(row["exam_code"] if "exam_code" in row else row["code"])
     # Editorial partner pages are coverage too, but a URL match is not a claim
     # that every credential/course on that page has a published guide.
-    for path in (root / "docs/partner-ai").glob("*.md"):
-        for url in re.findall(r"\]\((https://[^)]+)\)", path.read_text(encoding="utf-8")):
+    pages = (path for folder in ("partner-ai", "references", "learning-journeys")
+             for path in (root / "docs" / folder).glob("*.md"))
+    for path in pages:
+        for url in re.findall(r"\]\(<?(https://[^)>]+)>?\)", path.read_text(encoding="utf-8")):
             index.setdefault(canonical(url), set()).add(f"editorial:{path.stem}")
     return {url: sorted(codes) for url, codes in index.items()}
 
@@ -312,7 +350,10 @@ def markdown(report: dict, config: dict) -> str:
              "URL or vendor-scoped exam-code matches indicate an existing reference; unmatched listings are candidates, not confirmed gaps.", "",
              "| Source | Result | Listings | Unmatched listings |", "|---|---|---:|---:|"]
     for row in report["sources"]:
-        lines.append(f"| {row['id']} | {row['status']} | {len(row.get('items', []))} | {sum(not item['inventory_matches'] for item in row.get('items', []))} |")
+        items = row.get("items", [])
+        unmatched = ("Directory" if row.get("vendor_id") == "provider-discovery"
+                     else sum(not item["inventory_matches"] for item in items))
+        lines.append(f"| {row['id']} | {row['status']} | {len(items)} | {unmatched} |")
     for row in report["sources"]:
         if row["status"] == "unchanged":
             continue
@@ -332,6 +373,18 @@ def markdown(report: dict, config: dict) -> str:
                 else:
                     lines.append(f"- {field.title()}: {safe(item['title'][:180])} (<{item['url']}>)")
     if report["mode"] == "monthly":
+        for row in report["sources"]:
+            if row.get("vendor_id") != "provider-discovery":
+                continue
+            lines += ["", "## New provider review", "",
+                      "Review newly listed exam sponsors against data/vendors.json and the provider watchlist. "
+                      "Check aliases and acquisitions. Open the issuer’s catalog to verify scope and access. "
+                      "Record a dated add, watch or exclude decision. Directory links are leads only.", ""]
+            if row["status"] in {"error", "manual-review", "baseline-needed"}:
+                lines.append(f"- [ ] Inspect [the program directory]({row['url']}) manually before accepting any baseline.")
+            for item in row.get("added", []):
+                lines.append(f"- [ ] {safe(item['title'])} (<{item['url']}>)")
+            lines.append("- [ ] Search beyond this directory for new vendor academies, partner programs and independent exam platforms.")
         lines += ["", "## Monthly broader review", "",
                   "The scheduled fetch covers configured public catalogs and announcement channels. Complete this broader search manually; a successful fetch does not complete it.", "",
                   "For each vendor: search official announcements for new credentials, exam codes, launch/beta/retirement dates and replacements; inspect newly linked catalogs and pagination; classify certifications versus badges/accreditations/course certificates; open canonical evidence and blueprint; record a dated decision.", ""]
@@ -364,8 +417,7 @@ def main() -> int:
         parser.error("No sources selected for this mode")
     baseline = json.loads(args.baseline.read_text(encoding="utf-8")) if args.baseline.exists() else {"sources": []}
     previous = {row["id"]: row for row in baseline["sources"]}
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        results = list(pool.map(lambda source: check(source, previous.get(source["id"])), sources))
+    results = check_catalogs(sources, previous)
     if args.write:
         args.baseline.parent.mkdir(parents=True, exist_ok=True)
         args.baseline.write_text(json.dumps(merge_baseline(baseline, results), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

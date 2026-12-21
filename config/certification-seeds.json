@@ -268,6 +268,188 @@
       "catalog_url": "https://spacexsi.com/partners/transformation",
       "selection": "Forward Deployed Engineer accreditation documented for Transformation Partners. No public individual certification exam verified.",
       "last_verified": "2026-12-20"
+    },
+    {
+      "id": "vmware-intake",
+      "vendor_id": "vmware",
+      "catalog_url": "https://www.broadcom.com/support/education/vmware/certification",
+      "selection": "Selected credential reference for VMware Certified Professional – VMware Cloud Foundation Administrator (2V0-17.25). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "nutanix-intake",
+      "vendor_id": "nutanix",
+      "catalog_url": "https://www.nutanix.com/support-services/training-certification/certifications",
+      "selection": "Selected credential reference for Nutanix Certified Professional – Multicloud Infrastructure (NCP-MCI). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "veeam-intake",
+      "vendor_id": "veeam",
+      "catalog_url": "https://www.veeam.com/support/training/vmce-certification.html",
+      "selection": "Selected credential reference for Veeam Certified Engineer+. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "juniper-intake",
+      "vendor_id": "juniper",
+      "catalog_url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+      "selection": "Selected credential reference for Junos, Associate (JNCIA-Junos). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "okta-intake",
+      "vendor_id": "okta",
+      "catalog_url": "https://certification.okta.com/page/core-certification-exams",
+      "selection": "Selected credential reference for Okta Certified Administrator. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cloudflare-intake",
+      "vendor_id": "cloudflare",
+      "catalog_url": "https://learn.cloudflare.com/pages/certifications",
+      "selection": "Selected credential reference for Cloudflare Application Security Associate. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "sap-intake",
+      "vendor_id": "sap",
+      "catalog_url": "https://learning.sap.com/certifications",
+      "selection": "Selected credential reference for SAP Certified – SAP Business AI Platform Administrator (C_ADBTP). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "gitlab-intake",
+      "vendor_id": "gitlab",
+      "catalog_url": "https://university.gitlab.com/pages/ubs-certifications",
+      "selection": "Selected credential reference for GitLab Certified Fundamentals Associate. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "atlassian-intake",
+      "vendor_id": "atlassian",
+      "catalog_url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+      "selection": "Selected credential reference for Jira Administration for Cloud. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "peoplecert-intake",
+      "vendor_id": "peoplecert",
+      "catalog_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+      "selection": "Selected credential reference for ITIL Foundation (Version 5). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "dell-intake",
+      "vendor_id": "dell",
+      "catalog_url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html",
+      "selection": "Selected credential reference for Dell PowerStore 5.x Deploy. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "aruba-intake",
+      "vendor_id": "aruba",
+      "catalog_url": "https://networking-training.hpe.com/",
+      "selection": "Selected credential reference for Aruba Certified Associate, Campus Access. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "netapp-intake",
+      "vendor_id": "netapp",
+      "catalog_url": "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/",
+      "selection": "Selected credential reference for NetApp Certified Data Administrator, ONTAP. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "pure-storage-intake",
+      "vendor_id": "pure-storage",
+      "catalog_url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+      "selection": "Selected credential reference for Everpure Certified FlashArray Implementation Specialist. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "citrix-intake",
+      "vendor_id": "citrix",
+      "catalog_url": "https://www.citrix.com/training-and-certifications",
+      "selection": "Selected credential reference for Citrix Certified Associate – Virtualization. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "f5-intake",
+      "vendor_id": "f5",
+      "catalog_url": "https://support.education.f5.com/hc/en-us/articles/4406742723995-Difference-between-Exams-and-Certifications",
+      "selection": "Selected credential reference for F5 Certified Administrator, BIG-IP (five-exam pathway). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "zscaler-intake",
+      "vendor_id": "zscaler",
+      "catalog_url": "https://www.zscaler.com/zscaler-cyber-academy",
+      "selection": "Selected credential reference for Zscaler Digital Transformation Administrator. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "crowdstrike-intake",
+      "vendor_id": "crowdstrike",
+      "catalog_url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+      "selection": "Selected credential reference for CrowdStrike Certified Falcon Administrator. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cyberark-intake",
+      "vendor_id": "palo-alto-networks",
+      "catalog_url": "https://www.paloaltonetworks.com/services/education/certification",
+      "selection": "Selected credential reference for Palo Alto Networks Certified Privileged Access Manager Self-Hosted Analyst (Idira, formerly CyberArk). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "giac-intake",
+      "vendor_id": "giac",
+      "catalog_url": "https://www.giac.org/focus-areas/cyber-defense",
+      "selection": "Selected credential reference for GIAC Security Essentials. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "elastic-intake",
+      "vendor_id": "elastic",
+      "catalog_url": "https://www.elastic.co/training/certification/faq",
+      "selection": "Selected credential reference for Elastic Certified Engineer. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "confluent-intake",
+      "vendor_id": "confluent",
+      "catalog_url": "https://www.confluent.io/certification/",
+      "selection": "Selected credential reference for Confluent Certified Developer for Apache Kafka. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "pmi-intake",
+      "vendor_id": "pmi",
+      "catalog_url": "https://www.pmi.org/certifications/project-management-pmp/new-exam",
+      "selection": "Selected credential reference for Project Management Professional (PMP). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "open-group-intake",
+      "vendor_id": "open-group",
+      "catalog_url": "https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview",
+      "selection": "Selected credential reference for TOGAF Enterprise Architecture Foundation. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "langchain-intake",
+      "vendor_id": "langchain",
+      "catalog_url": "https://academy.langchain.com/",
+      "selection": "Selected credential reference for LangChain Certified Agent Engineer (LCAE). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "google-education-intake",
+      "vendor_id": "google-education",
+      "catalog_url": "https://edu.google.com/learning-center/certifications/",
+      "selection": "Selected credential reference for Gemini Certified Educator. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
     }
   ],
   "certifications": [
@@ -3323,6 +3505,692 @@
           "https://spacexsi.com/partners/transformation"
         ],
         "notes": "The October 22 partner announcement confirms the accreditation program. SPACEXSI-FDE is a library lookup key. No public exam or individual booking route verified."
+      }
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "VCF-ADMIN",
+      "title": "VMware Certified Professional – VMware Cloud Foundation Administrator (2V0-17.25)",
+      "official_url": "https://docs.broadcom.com/doc/vmware-cloud-foundation-administrator-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake",
+      "reference": {
+        "section": "references",
+        "slug": "vmware",
+        "access": "Proctored Pearson VUE exam. Check the VCF version and credential requirements before scheduling.",
+        "source_urls": [
+          "https://docs.broadcom.com/doc/vmware-cloud-foundation-administrator-exam-guide",
+          "https://www.broadcom.com/support/education/vmware/certification",
+          "https://docs.broadcom.com/doc/vmware-cloud-foundation-architect-exam-guide"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://docs.broadcom.com/doc/vmware-cloud-foundation-administrator-exam-guide",
+          "https://www.broadcom.com/support/education/vmware/certification",
+          "https://docs.broadcom.com/doc/vmware-cloud-foundation-architect-exam-guide"
+        ],
+        "notes": "The November 2026 Architect guide lists VCF 9.0 exam 2V0-13.25. Compare its solution design responsibilities with administrator operations."
+      }
+    },
+    {
+      "vendor_id": "nutanix",
+      "exam_code": "NCP-MCI",
+      "title": "Nutanix Certified Professional – Multicloud Infrastructure (NCP-MCI)",
+      "official_url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure",
+      "status": "active",
+      "source_id": "nutanix-intake",
+      "reference": {
+        "section": "references",
+        "slug": "nutanix",
+        "access": "Register through Nutanix University. Check the exam version before choosing study materials.",
+        "source_urls": [
+          "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure",
+          "https://www.nutanix.com/support-services/training-certification/certifications",
+          "https://next.nutanix.com/education-blog-153/level-up-with-the-new-nca-7-5-and-ncp-mci-7-5-exams-45673"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure",
+          "https://www.nutanix.com/support-services/training-certification/certifications",
+          "https://next.nutanix.com/education-blog-153/level-up-with-the-new-nca-7-5-and-ncp-mci-7-5-exams-45673"
+        ],
+        "notes": "The NCA 7.5 associate exam is also available. Its preparation emphasizes navigating Prism and carrying out basic administration."
+      }
+    },
+    {
+      "vendor_id": "veeam",
+      "exam_code": "VMCE-PLUS",
+      "title": "Veeam Certified Engineer+",
+      "official_url": "https://www.veeam.com/support/training/vmce-certification.html",
+      "status": "active",
+      "source_id": "veeam-intake",
+      "reference": {
+        "section": "references",
+        "slug": "veeam",
+        "access": "Required training precedes the proctored VMCE+ exam. Sign in to Veeam to schedule through Pearson.",
+        "source_urls": [
+          "https://www.veeam.com/support/training/vmce-certification.html",
+          "https://www.veeam.com/support/training/vmce-training-faq.html"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.veeam.com/support/training/vmce-certification.html",
+          "https://www.veeam.com/support/training/vmce-training-faq.html"
+        ],
+        "notes": "Veeam lists VMCSE scheduling and requires VMCE+ certification and Enterprise Data Security training. Use the current certification page when older FAQ launch wording conflicts."
+      }
+    },
+    {
+      "vendor_id": "juniper",
+      "exam_code": "JN0-106",
+      "title": "Junos, Associate (JNCIA-Junos)",
+      "official_url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+      "status": "active",
+      "source_id": "juniper-intake",
+      "reference": {
+        "section": "references",
+        "slug": "juniper",
+        "access": "Pearson VUE written exam. No prerequisite certification listed.",
+        "source_urls": [
+          "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+          "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14355",
+          "https://www.juniper.net/us/en/training/certification/tracks/junos/jncia-junos.html"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+          "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14355",
+          "https://www.juniper.net/us/en/training/certification/tracks/junos/jncia-junos.html"
+        ],
+        "notes": "The enterprise specialist track lists JNCIS-ENT exam JN0-352 with JNCIA-Junos as the prerequisite. Check the specialist track before scheduling."
+      }
+    },
+    {
+      "vendor_id": "okta",
+      "exam_code": "OKADM1",
+      "title": "Okta Certified Administrator",
+      "official_url": "https://certification.okta.com/okadm1-okta-certified-administrator-performance-exam",
+      "status": "active",
+      "source_id": "okta-intake",
+      "reference": {
+        "section": "references",
+        "slug": "okta",
+        "access": "Active Okta Certified Professional required for registration. The performance exam includes hands-on use cases.",
+        "source_urls": [
+          "https://certification.okta.com/okadm1-okta-certified-administrator-performance-exam",
+          "https://certification.okta.com/page/core-certification-exams",
+          "https://certification.okta.com/path/okta-certified-professional-performance-exam/okpro1-okta-certified-professional-performance-exam"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://certification.okta.com/okadm1-okta-certified-administrator-performance-exam",
+          "https://certification.okta.com/page/core-certification-exams",
+          "https://certification.okta.com/path/okta-certified-professional-performance-exam/okpro1-okta-certified-professional-performance-exam"
+        ],
+        "notes": "The core catalog also lists Professional and Consultant. Review their individual requirements before planning the sequence."
+      }
+    },
+    {
+      "vendor_id": "cloudflare",
+      "exam_code": "CLOUDFLARE-APPSEC-ASSOCIATE",
+      "title": "Cloudflare Application Security Associate",
+      "official_url": "https://learn.cloudflare.com/pages/certifications",
+      "status": "active",
+      "source_id": "cloudflare-intake",
+      "reference": {
+        "section": "references",
+        "slug": "cloudflare",
+        "access": "Live proctor at selected in-person events. Confirm a session near you before planning travel.",
+        "source_urls": [
+          "https://learn.cloudflare.com/pages/certifications"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://learn.cloudflare.com/pages/certifications"
+        ],
+        "notes": "Cloudflare labels Zero Trust Associate as beta. Confirm the current status and event dates before treating it as generally available."
+      }
+    },
+    {
+      "vendor_id": "sap",
+      "exam_code": "SAP-ADBTP",
+      "title": "SAP Certified – SAP Business AI Platform Administrator (C_ADBTP)",
+      "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator",
+      "status": "active",
+      "source_id": "sap-intake",
+      "reference": {
+        "section": "references",
+        "slug": "sap",
+        "access": "System-based assessment. Confirm SAP Universal ID and a Learning Hub subscription with available exam attempts.",
+        "source_urls": [
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator",
+          "https://learning.sap.com/certifications",
+          "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator",
+          "https://learning.sap.com/certifications",
+          "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1"
+        ],
+        "notes": "SAP separately lists C_S4CPB for implementation consultants deploying SAP S/4HANA Cloud Public Edition. Check the selected specialization before registering."
+      }
+    },
+    {
+      "vendor_id": "gitlab",
+      "exam_code": "GITLAB-FUNDAMENTALS",
+      "title": "GitLab Certified Fundamentals Associate",
+      "official_url": "https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate",
+      "status": "active",
+      "source_id": "gitlab-intake",
+      "reference": {
+        "section": "references",
+        "slug": "gitlab",
+        "access": "Online and unproctored. The published exam window is 14 days from registration.",
+        "source_urls": [
+          "https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate",
+          "https://university.gitlab.com/pages/ubs-certifications"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate",
+          "https://university.gitlab.com/pages/ubs-certifications"
+        ],
+        "notes": "The direct listing offers Certified GitLab Fundamentals Associate. The general catalog recommends GitLab Certified Git Associate and omits this listing. Confirm the intended award and registration window directly before paying."
+      },
+      "aliases": [
+        "Certified GitLab Fundamentals Associate"
+      ]
+    },
+    {
+      "vendor_id": "atlassian",
+      "exam_code": "JIRA-CLOUD-ADMIN",
+      "title": "Jira Administration for Cloud",
+      "official_url": "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud",
+      "status": "active",
+      "source_id": "atlassian-intake",
+      "reference": {
+        "section": "references",
+        "slug": "atlassian",
+        "access": "Public exam listing includes scheduling. Verify which edition applies to your appointment.",
+        "source_urls": [
+          "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud",
+          "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud",
+          "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud"
+        ],
+        "notes": "Atlassian announces a new exam version for January 2027. Recheck the revised topics then. Managing Jira Service Projects for Cloud has its own certification page."
+      }
+    },
+    {
+      "vendor_id": "peoplecert",
+      "exam_code": "ITIL-FOUNDATION-V5",
+      "title": "ITIL Foundation (Version 5)",
+      "official_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+      "status": "active",
+      "source_id": "peoplecert-intake",
+      "reference": {
+        "section": "references",
+        "slug": "peoplecert",
+        "access": "Self-study permitted. Review exam purchase options directly with PeopleCert.",
+        "source_urls": [
+          "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+          "https://www.peoplecert.org/help-and-support/faq-itil"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+          "https://www.peoplecert.org/help-and-support/faq-itil"
+        ],
+        "notes": "Verify the exam edition at purchase. The Foundation Bridge route has its own eligibility rules and should be evaluated separately."
+      }
+    },
+    {
+      "vendor_id": "dell",
+      "exam_code": "D-PSTE-DY-00",
+      "title": "Dell PowerStore 5.x Deploy",
+      "official_url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-DY-00",
+      "status": "active",
+      "source_id": "dell-intake",
+      "reference": {
+        "section": "references",
+        "slug": "dell",
+        "access": "Dell lists proctored skills exams through Pearson VUE. Confirm the exact version when scheduling.",
+        "source_urls": [
+          "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-DY-00",
+          "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-DY-00",
+          "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html"
+        ],
+        "notes": "Verify the 5.x deployment exam in Dell Learning before relying on an older PowerStore study guide."
+      }
+    },
+    {
+      "vendor_id": "aruba",
+      "exam_code": "HPE6-A85",
+      "title": "Aruba Certified Associate, Campus Access",
+      "official_url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+      "status": "active",
+      "source_id": "aruba-intake",
+      "reference": {
+        "section": "references",
+        "slug": "aruba",
+        "access": "The HPE exam guide describes a proctored assessment. Check the current HPE Networking registration route.",
+        "source_urls": [
+          "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+          "https://networking-training.hpe.com/",
+          "https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A85?version=6"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+          "https://networking-training.hpe.com/",
+          "https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A85?version=6"
+        ],
+        "notes": "Confirm the current exam identifier against the combined HPE Networking catalog. The pathway uses ACA-CA for the credential."
+      }
+    },
+    {
+      "vendor_id": "netapp",
+      "exam_code": "NS0-165",
+      "title": "NetApp Certified Data Administrator, ONTAP",
+      "official_url": "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/",
+      "status": "active",
+      "source_id": "netapp-intake",
+      "reference": {
+        "section": "references",
+        "slug": "netapp",
+        "access": "NetApp links to CertMetrics registration and recommends six to twelve months of ONTAP experience.",
+        "source_urls": [
+          "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/",
+          "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/",
+          "https://www.netapp.com/insight/certification/"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/",
+          "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/",
+          "https://www.netapp.com/insight/certification/"
+        ],
+        "notes": "Validate the code in CertMetrics. NetApp lists NS0-165 in its INSIGHT 2026 exam table."
+      }
+    },
+    {
+      "vendor_id": "pure-storage",
+      "exam_code": "FAIS",
+      "title": "Everpure Certified FlashArray Implementation Specialist",
+      "official_url": "https://customeracademy.purestorage.com/student/activity/2164533-certification-fais",
+      "status": "active",
+      "source_id": "pure-storage-intake",
+      "reference": {
+        "section": "references",
+        "slug": "pure-storage",
+        "access": "The customer academy describes online proctoring with a webcam. Confirm the applicable academy account and voucher rules.",
+        "source_urls": [
+          "https://customeracademy.purestorage.com/student/activity/2164533-certification-fais",
+          "https://support.everpuredata.com/r/certifications/certification-exam-study-guides"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://customeracademy.purestorage.com/student/activity/2164533-certification-fais",
+          "https://support.everpuredata.com/r/certifications/certification-exam-study-guides"
+        ],
+        "notes": "Confirm the current study guide and account route. The academy retains a Pure Storage domain under the Everpure name."
+      }
+    },
+    {
+      "vendor_id": "citrix",
+      "exam_code": "CCA-V",
+      "title": "Citrix Certified Associate – Virtualization",
+      "official_url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf",
+      "status": "active",
+      "source_id": "citrix-intake",
+      "reference": {
+        "section": "references",
+        "slug": "citrix",
+        "access": "The guide lists no prerequisite. Citrix directs exam registration to Webassessor by Kryterion.",
+        "source_urls": [
+          "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf",
+          "https://www.citrix.com/training-and-certifications"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf",
+          "https://www.citrix.com/training-and-certifications"
+        ],
+        "notes": "Select the Virtual Apps and Desktops Administration exam. The preparation guide identifies 1Y0-204 as retired."
+      }
+    },
+    {
+      "vendor_id": "f5",
+      "exam_code": "F5-CA-BIGIP",
+      "title": "F5 Certified Administrator, BIG-IP (five-exam pathway)",
+      "official_url": "https://support.education.f5.com/hc/en-us/articles/37607208476059-What-is-the-F5-Certified-Administrator-BIG-IP-F5-CA-BIG-IP-certification",
+      "status": "active",
+      "source_id": "f5-intake",
+      "reference": {
+        "section": "references",
+        "slug": "f5",
+        "access": "F5 requires all five F5CAB exams for the administrator credential. Each component has its own exam.",
+        "source_urls": [
+          "https://support.education.f5.com/hc/en-us/articles/37607208476059-What-is-the-F5-Certified-Administrator-BIG-IP-F5-CA-BIG-IP-certification",
+          "https://support.education.f5.com/hc/en-us/articles/4406742723995-Difference-between-Exams-and-Certifications"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://support.education.f5.com/hc/en-us/articles/37607208476059-What-is-the-F5-Certified-Administrator-BIG-IP-F5-CA-BIG-IP-certification",
+          "https://support.education.f5.com/hc/en-us/articles/4406742723995-Difference-between-Exams-and-Certifications"
+        ],
+        "notes": "Track F5CAB1 through F5CAB5 separately when planning full guides. The series replaces the earlier 101 and 201 route."
+      }
+    },
+    {
+      "vendor_id": "zscaler",
+      "exam_code": "ZDTA",
+      "title": "Zscaler Digital Transformation Administrator",
+      "official_url": "https://www.zscaler.com/zscaler-cyber-academy/digital-transformation-administrator",
+      "status": "active",
+      "source_id": "zscaler-intake",
+      "reference": {
+        "section": "references",
+        "slug": "zscaler",
+        "access": "Proctored exam. Zscaler recommends EDU 200 training, a hands-on lab and practical experience.",
+        "source_urls": [
+          "https://www.zscaler.com/zscaler-cyber-academy/digital-transformation-administrator",
+          "https://www.zscaler.com/zscaler-cyber-academy",
+          "https://www.zscaler.com/resources/brochures/digital-transformation-admin-blueprint.pdf"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.zscaler.com/zscaler-cyber-academy/digital-transformation-administrator",
+          "https://www.zscaler.com/zscaler-cyber-academy",
+          "https://www.zscaler.com/resources/brochures/digital-transformation-admin-blueprint.pdf"
+        ],
+        "notes": "Confirm the current ZDTA blueprint and registration steps in Zscaler Academy before booking."
+      }
+    },
+    {
+      "vendor_id": "crowdstrike",
+      "exam_code": "CCFA",
+      "title": "CrowdStrike Certified Falcon Administrator",
+      "official_url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfa-certification-guide.pdf",
+      "status": "active",
+      "source_id": "crowdstrike-intake",
+      "reference": {
+        "section": "references",
+        "slug": "crowdstrike",
+        "access": "The exam guide requires a voucher for registration. CrowdStrike University coursework requires an active account.",
+        "source_urls": [
+          "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfa-certification-guide.pdf",
+          "https://www.crowdstrike.com/en-us/crowdstrike-university/"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfa-certification-guide.pdf",
+          "https://www.crowdstrike.com/en-us/crowdstrike-university/"
+        ],
+        "notes": "Confirm current voucher and learning access through CrowdStrike University and Pearson."
+      }
+    },
+    {
+      "vendor_id": "palo-alto-networks",
+      "exam_code": "PANW-IDIRA-PAM-SH",
+      "title": "Palo Alto Networks Certified Privileged Access Manager Self-Hosted Analyst (Idira, formerly CyberArk)",
+      "official_url": "https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-analyst",
+      "status": "active",
+      "source_id": "cyberark-intake",
+      "reference": {
+        "section": "references",
+        "slug": "cyberark",
+        "access": "The issuer links to Pearson registration and targets administrators with three to six months of Idira PAM Self-Hosted experience.",
+        "source_urls": [
+          "https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-analyst",
+          "https://www.paloaltonetworks.com/services/education/certification",
+          "https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244",
+          "https://www.pearsonvue.com/us/en/paloaltonetworks.html"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-analyst",
+          "https://www.paloaltonetworks.com/services/education/certification",
+          "https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244",
+          "https://www.pearsonvue.com/us/en/paloaltonetworks.html"
+        ],
+        "notes": "Check the current Palo Alto Networks portfolio for Idira exams. Confirm any legacy CyberArk credential mapping with the issuer before claiming equivalence."
+      }
+    },
+    {
+      "vendor_id": "giac",
+      "exam_code": "GSEC",
+      "title": "GIAC Security Essentials",
+      "official_url": "https://www.giac.org/certifications/security-essentials-gsec",
+      "status": "active",
+      "source_id": "giac-intake",
+      "reference": {
+        "section": "references",
+        "slug": "giac",
+        "access": "GIAC requires a proctored exam. Check the details for the specific attempt in your GIAC account.",
+        "source_urls": [
+          "https://www.giac.org/certifications/security-essentials-gsec",
+          "https://www.giac.org/focus-areas/cyber-defense"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.giac.org/certifications/security-essentials-gsec",
+          "https://www.giac.org/focus-areas/cyber-defense"
+        ],
+        "notes": "Recheck the exam format, proctor options and passing score attached to your attempt."
+      }
+    },
+    {
+      "vendor_id": "elastic",
+      "exam_code": "ELASTIC-CERTIFIED-ENGINEER",
+      "title": "Elastic Certified Engineer",
+      "official_url": "https://www.elastic.co/training/elastic-certified-engineer-exam",
+      "status": "active",
+      "source_id": "elastic-intake",
+      "reference": {
+        "section": "references",
+        "slug": "elastic",
+        "library_key": true,
+        "access": "Remote proctoring on a live cluster. Training attendance is optional.",
+        "source_urls": [
+          "https://www.elastic.co/training/elastic-certified-engineer-exam",
+          "https://www.elastic.co/training/certification/faq"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.elastic.co/training/elastic-certified-engineer-exam",
+          "https://www.elastic.co/training/certification/faq"
+        ],
+        "notes": "Check the exam environment and supported Elasticsearch version before practicing."
+      }
+    },
+    {
+      "vendor_id": "confluent",
+      "exam_code": "CCDAK",
+      "title": "Confluent Certified Developer for Apache Kafka",
+      "official_url": "https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r",
+      "status": "active",
+      "source_id": "confluent-intake",
+      "reference": {
+        "section": "references",
+        "slug": "confluent",
+        "access": "The training portal lists 90 minutes. Starting the exam workflow opens a 48-hour completion window.",
+        "source_urls": [
+          "https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r",
+          "https://www.confluent.io/certification/"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r",
+          "https://www.confluent.io/certification/"
+        ],
+        "notes": "Confirm identity, purchase validity and the start window before selecting Start Learning Now."
+      }
+    },
+    {
+      "vendor_id": "pmi",
+      "exam_code": "PMP",
+      "title": "Project Management Professional (PMP)",
+      "official_url": "https://www.pmi.org/certifications/project-management-pmp",
+      "status": "active",
+      "source_id": "pmi-intake",
+      "reference": {
+        "section": "references",
+        "slug": "pmi",
+        "access": "Apply through PMI. Education, project leadership experience and training eligibility depend on the application route.",
+        "source_urls": [
+          "https://www.pmi.org/certifications/project-management-pmp",
+          "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.pmi.org/certifications/project-management-pmp",
+          "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+        ],
+        "notes": "Check the December 2026 live training eligibility rules and compare CAPM if the experience threshold is a barrier."
+      }
+    },
+    {
+      "vendor_id": "open-group",
+      "exam_code": "OGEA-101",
+      "title": "TOGAF Enterprise Architecture Foundation",
+      "official_url": "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam",
+      "status": "active",
+      "source_id": "open-group-intake",
+      "reference": {
+        "section": "references",
+        "slug": "open-group",
+        "access": "The Part 1 plan lists 40 multiple-choice questions. Confirm language and delivery options with The Open Group.",
+        "source_urls": [
+          "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam",
+          "https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam",
+          "https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview"
+        ],
+        "notes": "Confirm the Foundation route and the current Part 1 exam plan before scheduling."
+      }
+    },
+    {
+      "vendor_id": "langchain",
+      "exam_code": "LANGCHAIN-AGENT-ENGINEER",
+      "title": "LangChain Certified Agent Engineer (LCAE)",
+      "official_url": "https://academy.langchain.com/pages/certifications-lcae",
+      "status": "active",
+      "source_id": "langchain-intake",
+      "reference": {
+        "section": "references",
+        "slug": "langchain",
+        "access": "Online proctored exam in English. US$99 for 120 minutes with approximately 135 minutes of seat time. The Academy lists free prerequisite courses.",
+        "source_urls": [
+          "https://academy.langchain.com/pages/certifications-lcae",
+          "https://academy.langchain.com/"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://academy.langchain.com/pages/certifications-lcae",
+          "https://academy.langchain.com/"
+        ],
+        "notes": "Check the exam guide and prerequisite completion rules before paying. Verify scheduling and renewal details."
+      }
+    },
+    {
+      "vendor_id": "google-education",
+      "exam_code": "GEMINI-CERTIFIED-EDUCATOR",
+      "title": "Gemini Certified Educator",
+      "official_url": "https://edu.google.com/learning-center/certifications/",
+      "status": "active",
+      "source_id": "google-education-intake",
+      "reference": {
+        "section": "references",
+        "slug": "google-education",
+        "access": "Google lists free registration and a three-year credential term. Confirm exam duration and account requirements at registration.",
+        "source_urls": [
+          "https://edu.google.com/learning-center/certifications/",
+          "https://services.google.com/fh/files/misc/geminieducatorexamguide.pdf"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://edu.google.com/learning-center/certifications/",
+          "https://services.google.com/fh/files/misc/geminieducatorexamguide.pdf"
+        ],
+        "notes": "Review Google Certified Educator Levels 1 and 2 separately. Recheck the Gemini exam guide for feature and licensing changes."
       }
     }
   ]

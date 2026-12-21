@@ -144,8 +144,9 @@ class SitePreparationTests(unittest.TestCase):
             for title, slug, _ in vendor["courses"]:
                 self.assertIn(title, page)
                 self.assertNotIn(f"{slug}.md", inventory)
-        expected = {p.relative_to(ROOT).as_posix() for p in (ROOT / "docs/partner-ai").glob("*.md")}
-        self.assertEqual(expected, {"docs/partner-ai/README.md", *prepare_site.reference_documents(vendors)})
+        expected = {p.relative_to(ROOT).as_posix() for folder in ("partner-ai", "references")
+                    for p in (ROOT / "docs" / folder).glob("*.md") if p.name != "README.md"}
+        self.assertEqual(expected, set(prepare_site.reference_documents(vendors)))
 
     def test_partner_accreditation_is_visible_without_claiming_a_certification(self) -> None:
         vendors = prepare_site.read_json(ROOT / "data/vendors.json")["vendors"]
@@ -170,6 +171,15 @@ class SitePreparationTests(unittest.TestCase):
         self.assertIn("1 partner accreditation", inventory)
         self.assertIn("SPACEXSI-FDE (library key)", inventory)
         self.assertIn("../docs/partner-ai/spacexsi-grok-fde.md", inventory)
+
+    def test_scenario_links_are_separate_from_full_guides(self) -> None:
+        collection = dict(self.collections[0], exercise="Plan a migration.",
+                          related_pages=["references/vmware", "learning-journeys/sentinel"])
+        page = prepare_site.render_collection_page(collection, {"GH-999": self.exams[0]})
+        self.assertIn("Plan a migration.", page)
+        self.assertIn("../docs/references/vmware.md", page)
+        self.assertIn("../docs/learning-journeys/sentinel.md", page)
+        self.assertEqual(1, page.count("Open guide"))
 
     def test_collection_cards_link_to_generated_collection_page(self) -> None:
         card = prepare_site.render_collection_card(self.collections[0])

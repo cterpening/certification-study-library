@@ -120,12 +120,21 @@ observations. It also compares listing URLs and vendor-scoped exam codes with th
 seed inventory, published guide sources, and partner reference links. Matches indicate a reference,
 not complete guide coverage; unmatched URLs need identity/alias review.
 
-The discovery workflow is configured for Wednesdays at 13:23 UTC. On the first
-of each month at 14:23 UTC it also fetches configured announcement/status pages
-and produces the broader discovery checklist. Both schedules become active when
-the workflow is on the repository's default branch and Actions is enabled.
-Reports appear in the run summary and JSON/Markdown artifacts retained 90 days.
-The workflow requires only read access and does not depend on permission to create PRs.
+The monthly pass also compares the [Pearson exam program directory](https://www.pearsonvue.com/us/en/test-takers/a-to-z-program-list.html)
+with its reviewed baseline. The report lists new sponsors for triage even
+when they have no vendor record. Check the issuer, aliases, credential type,
+eligibility and public objectives before creating any entry. This directory also
+includes non-IT programs and misses providers using other platforms. Complete
+the broader manual search and preserve dated decisions. A missing program
+or a failed extraction alone never retires a credential.
+
+The fourth-of-month maintenance run includes the monthly discovery checklist
+and announcement sources. The standalone Wednesday check at 13:23 UTC skips
+the first seven days of the month. Manual runs remain available. The two
+workflows retain their own report artifacts for 90 days. Discovery checks
+at most three hosts concurrently, waits five seconds between pages on the
+same host and skips the remaining pages there after HTTP 401, 403 or 429.
+Skipped sources retain their prior observations for review.
 
 The monthly checklist still needs a maintainer or research agent to search official
 announcements, inspect additional catalogs and pagination, verify individual
