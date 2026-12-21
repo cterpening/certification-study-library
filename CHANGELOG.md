@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Added a VCDX Architect portfolio and workshop guide plus five VMware legacy guides. Historical editions are labeled separately from current paths.
+
 - December 21, 2026: Added the eight advanced VMware Cloud Foundation guides, Private Cloud Security and Avi Load Balancer. Worked examples cover capacity, change windows, application delivery and incident diagnosis.
 
 - December 21, 2026: Added five Citrix study guides and five VMware Professional guides with mapped objectives, worked investigations, review questions and timed study resources. Added a private cloud and application delivery collection and monitoring for changes to the official exam PDFs.

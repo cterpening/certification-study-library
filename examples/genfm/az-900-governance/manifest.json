@@ -4,7 +4,7 @@
   "exam_code": "AZ-900",
   "content_status": "ai-generated-draft",
   "package_path": "examples/study-packs/az-900-governance",
-  "package_manifest_sha256": "e44ea86fd45ee4c623db7bf2c3d9be4ff97ddf3154dd218e3023cd6dddb8a644",
+  "package_manifest_sha256": "9cce937a10afbbf8765287ff87163a5cfd34c0c8377a7efc403f78df11d30921",
   "hash_normalization": "UTF-8 text; CRLF/CR normalized to LF",
   "artifacts": {
     "instructions.txt": "5ce58a2aa616318a0db9ad7af049b61c3b483c47307f526a41d54249598b534b",

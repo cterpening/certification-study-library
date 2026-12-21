@@ -18,6 +18,13 @@ SPEC.loader.exec_module(monitor)
 
 
 class ExamPdfTests(unittest.TestCase):
+    def test_scanned_blueprint_is_sensitive_to_page_changes(self):
+        a = monitor.scanned_blueprint(b"%PDF-1.7 first %%EOF")
+        b = monitor.scanned_blueprint(b"%PDF-1.7 second %%EOF")
+        self.assertNotEqual(monitor.pdf_objectives(a), monitor.pdf_objectives(b))
+        with self.assertRaises(ValueError):
+            monitor.scanned_blueprint(b"%PDF-1.7 truncated")
+
     def test_reject_login_and_incomplete_documents(self):
         with self.assertRaises(ValueError):
             monitor.read_exam_pdf(b"<html>Login</html>")

@@ -2283,15 +2283,29 @@ def read_exam_pdf(payload: bytes) -> str:
         raise ValueError("Unable to read exam guide PDF") from exc
 
 
+VCDX_BLUEPRINT = "https://docs.broadcom.com/doc/vcdx-architect-exam-blueprint"
+
+
+def scanned_blueprint(payload: bytes) -> str:
+    """The VCDX blueprint consists of scanned pages. Any byte change needs visual review."""
+    if (not payload.startswith(b"%PDF-") or b"%%EOF" not in payload[-1024:]
+            or len(payload) > 12 * 1024 * 1024):
+        raise ValueError("Invalid VCDX blueprint download")
+    return "VCDX scanned blueprint " + hashlib.sha256(payload).hexdigest()
+
+
 def fetch_exam_pdf(url: str) -> str:
     hostname = validate_public_https_url(url, label="Objective URL")
     request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/pdf"})
     with open_public_https(request, timeout=45, allowed_redirect_hosts=same_site_hosts(hostname)) as response:
-        return read_exam_pdf(response.read(12 * 1024 * 1024 + 1))
+        payload = response.read(12 * 1024 * 1024 + 1)
+        return scanned_blueprint(payload) if url == VCDX_BLUEPRINT else read_exam_pdf(payload)
 
 
 def pdf_sections(text: str) -> tuple[str, list[re.Match]]:
-    if "Domains Covered by the Test" in text and "Citrix" in text:
+    if re.fullmatch(r"VCDX scanned blueprint [a-f0-9]{64}", text):
+        label, pattern = "Document", r"^(VCDX)"
+    elif "Domains Covered by the Test" in text and "Citrix" in text:
         label, pattern = "Module", r"\bModule\s+(\d+)\s*:"
     elif "VMware" in text and "6V0-23.26" in text:
         label, pattern = "Topic", r"(?m)^0?([1-9]|1\d|2[0-4]) (?=[A-Z])"

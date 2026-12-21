@@ -13,11 +13,11 @@
   "objective_path": "data/objective-snapshots/az-900-official-objectives.txt",
   "content_path": "data/study-content/az-900-audio-study-guide.json",
   "input_fingerprints": {
-    "config/exams.json": "a1f1da0a33cb1a25323c4de916271170d657ed0adf77721663b5abfcfbe27365",
+    "config/exams.json": "763cbcbd7fb9027800da5255bba202d4c806fdfb9dfc781396d768a8b360c9c4",
     "data/objective-snapshots/az-900-official-objectives.txt": "8b4c89d325b3ce339eb881aa2dc4b251888e6d7a07d6351d81bcc2123b1c4449",
     "data/objective-snapshots/az-900-official-status.json": "0f30a5d589be04e1a7b6ed102fa537494796db50e4160607f8e49199d1c2eb0a",
-    "data/source-health.json": "7f3da57c2c3e5cefe5e3142713c9fff9d2ee1bb65ee260c33d63626199b0769c",
-    "data/sources.json": "020498f8250c806ec7e035fa173928c61f1d026f562c12af0436ccd9bda25d35",
+    "data/source-health.json": "3afe0ac5a33bcb3cf1ee43317f41549339122c8acbc8e4910f87fcda6bd5a054",
+    "data/sources.json": "b9fa4c6a032e03f36af3f276295198860f2b0874b009740878faa1755f52a8ea",
     "data/study-content/az-900-audio-study-guide.json": "2c729f7e4cae1a3c602fa3cf0b19e3c082cbcfb6d1330c161379ece86c3dc08e",
     "guides/AZ-900-microsoft-azure-fundamentals.md": "2df95e7e732eee78ae38a65f1c30a7dc8dde686792282a26258daea82066ce41"
   },

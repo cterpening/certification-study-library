@@ -685,6 +685,8 @@ def render_guide_start(exam: dict[str, object], markdown: str) -> str:
     issue_url = f"{REPOSITORY_URL}/issues/new?{issue_query}"
     review_status = "retired" if exam.get("status") == "retired" else str(exam["review_status"])
     review_label = REVIEW_LABELS.get(review_status, review_status)
+    if exam.get("status") == "legacy":
+        review_label = "Legacy · " + review_label
     review_detail = (
         f' <a href="../../review-queue/#{code.lower()}">See follow-up</a>'
         if exam["review_status"] == "review-required" else ""
@@ -821,6 +823,8 @@ def render_exam_card(
     reviewed = escape(str(exam["blueprint_last_checked"]))
     review_status = "retired" if exam.get("status") == "retired" else str(exam["review_status"])
     review_label = escape(REVIEW_LABELS.get(review_status, review_status))
+    if exam.get("status") == "legacy":
+        review_label = "Legacy · " + review_label
     review_class = escape(review_status)
     change_status = str(exam["upcoming_change_status"])
     change_label = (

@@ -1,0 +1,60 @@
+{
+  "scope": "December 21 public exam PDFs and documented examples. AI-assisted draft. No live labs or exam booking.",
+  "guides": {
+    "2V0-21-23": {
+      "guide": "guides/2V0-21-23-data-center-virtualization.md",
+      "guide_sha256_lf": "38f54cd96057712cd9bb3fc25c7f47186cd3ea8b3a408029423be66a82e17c2c",
+      "snapshot": "data/objective-snapshots/2v0-21-23-official-objectives.txt",
+      "objective_sha256": "d84ccba78c588e9d152cce2e8d02115318e3611b117755ce985ee8d50cedaf3e",
+      "pdf_sha256": "c42e7a55096ef6035de87e51dd915c0ae4b2f31f2d5c4d6ab2f4e8b78becd329",
+      "url": "https://docs.broadcom.com/doc/vmw-vcp-dcv-8-exam-guide",
+      "units": 21
+    },
+    "2V0-41-24": {
+      "guide": "guides/2V0-41-24-network-virtualization.md",
+      "guide_sha256_lf": "73bb5baf70ecdd960e1884a07290639cb9edb493cb9c870cb8e9e154ca33551d",
+      "snapshot": "data/objective-snapshots/2v0-41-24-official-objectives.txt",
+      "objective_sha256": "a7ed29013b87882f46fec76416a57f5f49caa7589f45eafb72cb0909ae790ee4",
+      "pdf_sha256": "9c630a665524e2ba099282133a33d21a5e22f1351aa335b33534bc7af6c1b340",
+      "url": "https://docs.broadcom.com/doc/vmware-vcp-nv-exam-guide",
+      "units": 12
+    },
+    "5V0-36-22": {
+      "guide": "guides/5V0-36-22-vmware-telco-cloud-platform-specialist-skills.md",
+      "guide_sha256_lf": "c72957a7d76f19c5d2fb0aa741cf87250a4e3de546b47a00fd96bc26038135d6",
+      "snapshot": "data/objective-snapshots/5v0-36-22-official-objectives.txt",
+      "objective_sha256": "cc55130c5dcce72b11d785f95438451e1317f62823cd4dd98b04aa58c7c34335",
+      "pdf_sha256": "1965bfb6f717f6af77d5f63827006023ae10f28ce2c9e24bcd97ec14577f1212",
+      "url": "https://docs.broadcom.com/doc/vmw-telco-cloud-platform-specialist-skills",
+      "units": 8
+    },
+    "5V0-44-21": {
+      "guide": "guides/5V0-44-21-vmware-telco-cloud-automation-skills.md",
+      "guide_sha256_lf": "48a121488982ba77485a3ca0b05aa10f39c827069ea3123871398c372389d18c",
+      "snapshot": "data/objective-snapshots/5v0-44-21-official-objectives.txt",
+      "objective_sha256": "f38dfa23d1d2fe156f157ae760fa62035ff82431823f87e534b786a3a39e1265",
+      "pdf_sha256": "13d9d611f7f77b3a3b31fe7f7e8975bb776cfa6175fec4c70a1b47418a633a84",
+      "url": "https://docs.broadcom.com/doc/vmware-telco-cloud-automation-skills-exam-preparation-guide",
+      "units": 14
+    },
+    "5V0-37-22": {
+      "guide": "guides/5V0-37-22-vmware-telco-cloud-nfv-skills.md",
+      "guide_sha256_lf": "0b90e73601d7859141e67d969c9cba1cf4ab727814840f98a5dff1bb560169cf",
+      "snapshot": "data/objective-snapshots/5v0-37-22-official-objectives.txt",
+      "objective_sha256": "6ab5bf8775a96574f46ac295b926212967875d1da35a4a98c92bcb23199f2c16",
+      "pdf_sha256": "22ad9be0a985fb6cee43d47206c60bc872b18bdafa96f2e24b6ae0baa08ecb68",
+      "url": "https://docs.broadcom.com/doc/vmw-telco-cloud-nfv-skills",
+      "units": 12
+    },
+    "VCDX": {
+      "guide": "guides/VCDX-vmware-certified-distinguished-expert-vcf-architect.md",
+      "guide_sha256_lf": "0bb4cb03babf9c5d6c040d55460214957c1625c5312f0ed7642db50f20581a51",
+      "snapshot": "data/objective-snapshots/vcdx-official-objectives.txt",
+      "objective_sha256": "b3a9b6aeab71ff4b74053b9262c71144b8112d76088f45410e54aadf20ec52ce",
+      "pdf_sha256": "b711665de6a28dfdccbfcd8fadbdbbc70a8086c03c99f0316bdb6d2871f1f8d5",
+      "url": "https://docs.broadcom.com/doc/vcdx-architect-exam-blueprint",
+      "units": 27
+    }
+  },
+  "review": "Same-context and fresh-context AI checks across six guides. Corrected historical gaps for Converter, NSX identity, vSphere components and vCenter credentials. Preserved the DCV award year conflict. Legacy technical examples need version-specific testing. No human review or live labs."
+}

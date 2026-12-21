@@ -4336,6 +4336,54 @@
       "official_url": "https://docs.broadcom.com/doc/vmw-avi-load-balancer-administrator-exam-guide",
       "status": "active",
       "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "2V0-21-23",
+      "title": "VMware Certified Professional - Data Center Virtualization (2V0-21.23)",
+      "official_url": "https://docs.broadcom.com/doc/vmw-vcp-dcv-8-exam-guide",
+      "status": "legacy",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "2V0-41-24",
+      "title": "VMware Certified Professional - Network Virtualization (2V0-41.24)",
+      "official_url": "https://docs.broadcom.com/doc/vmware-vcp-nv-exam-guide",
+      "status": "legacy",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "5V0-36-22",
+      "title": "VMware Telco Cloud Platform Specialist Skills (5V0-36.22)",
+      "official_url": "https://docs.broadcom.com/doc/vmw-telco-cloud-platform-specialist-skills",
+      "status": "legacy",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "5V0-44-21",
+      "title": "VMware Telco Cloud Automation Skills (5V0-44.21)",
+      "official_url": "https://docs.broadcom.com/doc/vmware-telco-cloud-automation-skills-exam-preparation-guide",
+      "status": "legacy",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "5V0-37-22",
+      "title": "VMware Telco Cloud NFV Skills (5V0-37.22)",
+      "official_url": "https://docs.broadcom.com/doc/vmw-telco-cloud-nfv-skills",
+      "status": "legacy",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "VCDX",
+      "title": "VMware Certified Distinguished Expert – VCF Architect (VCDX)",
+      "official_url": "https://docs.broadcom.com/doc/vcdx-architect-exam-blueprint",
+      "status": "active",
+      "source_id": "vmware-intake"
     }
   ]
 }

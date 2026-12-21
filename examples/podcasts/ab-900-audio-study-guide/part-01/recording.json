@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "ab-900-audio-study-guide.mp3",
   "mp3_sha256": "3388e58a1eba28863f28c2081dca167028cbe14710730a6ce3f6ccd4441cc952",
-  "package_manifest_sha256": "ee5fa6325a1b28deb9659ac1b3936e9b75bb3abcd4d01b550a9197ae89058ff9",
+  "package_manifest_sha256": "c444ce9b2b84ba706f9c6f785bb4d6e3ae0caeec0b4aa81f6494fa86212012d4",
   "script_sha256": "83a88d87deb6fbe61367ac6ca63bb2af342e9d36224742b8960bcda7b0f18fe2",
   "transcript_sha256": "bbb217fe997134001fa436e326a31a7155dbced68b462f112413f1aa511d06fe",
   "duration_seconds": 660.6415,

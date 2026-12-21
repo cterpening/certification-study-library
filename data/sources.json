@@ -83950,6 +83950,104 @@
         "6V0-23-26"
       ],
       "notes": "Cluster endpoint selection for adding a site. Verify current version."
+    },
+    {
+      "id": "vmware-vmware-certified-professional-data-center-virtualizat-0bd1ba08",
+      "title": "VMware Certified Professional - Data Center Virtualization exam guide",
+      "url": "https://docs.broadcom.com/doc/vmw-vcp-dcv-8-exam-guide",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-21-23"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "vmware-vmware-certified-professional-network-virtualization-04fcd305",
+      "title": "VMware Certified Professional - Network Virtualization exam guide",
+      "url": "https://docs.broadcom.com/doc/vmware-vcp-nv-exam-guide",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-41-24"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "vmware-vmware-telco-cloud-platform-specialist-skills-exam-gu-5a152d28",
+      "title": "VMware Telco Cloud Platform Specialist Skills exam guide",
+      "url": "https://docs.broadcom.com/doc/vmw-telco-cloud-platform-specialist-skills",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "5V0-36-22"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "vmware-vmware-telco-cloud-automation-skills-exam-guide-286f7e45",
+      "title": "VMware Telco Cloud Automation Skills exam guide",
+      "url": "https://docs.broadcom.com/doc/vmware-telco-cloud-automation-skills-exam-preparation-guide",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "5V0-44-21"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "vmware-vmware-telco-cloud-nfv-skills-exam-guide-594985d6",
+      "title": "VMware Telco Cloud NFV Skills exam guide",
+      "url": "https://docs.broadcom.com/doc/vmw-telco-cloud-nfv-skills",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "5V0-37-22"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "vmware-vmware-certified-distinguished-expert-vcf-architect-e-a9930f2e",
+      "title": "VMware Certified Distinguished Expert – VCF Architect exam guide",
+      "url": "https://docs.broadcom.com/doc/vcdx-architect-exam-blueprint",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VCDX"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "vmware-vmware-certified-distinguished-expert-vcf-architect-h-908821dc",
+      "title": "VMware Certified Distinguished Expert VCF Architect Handbook",
+      "url": "https://docs.broadcom.com/doc/vcdx-handbook",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VCDX"
+      ],
+      "notes": "Application process, formal credentials, portfolio and defense. November 2026."
     }
   ]
 }

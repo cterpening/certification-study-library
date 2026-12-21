@@ -298,7 +298,13 @@
         "3V0-11-26",
         "3V0-13-26",
         "6V0-23-26",
-        "6V0-24-26"
+        "6V0-24-26",
+        "2V0-21-23",
+        "2V0-41-24",
+        "5V0-36-22",
+        "5V0-44-21",
+        "5V0-37-22",
+        "VCDX"
       ],
       "exercise": "Map a failed remote launch from identity and routing through brokering to host capacity. Identify one observable check at each boundary."
     }
