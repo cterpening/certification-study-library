@@ -261,6 +261,13 @@
       "catalog_url": "https://openai.com/index/openai-certificate-courses/",
       "selection": "AI Foundations and the separately evidenced Applied AI Foundations pilot. Public course badges are excluded.",
       "last_verified": "2026-12-20"
+    },
+    {
+      "id": "spacexsi-partners",
+      "vendor_id": "spacexsi",
+      "catalog_url": "https://spacexsi.com/partners/transformation",
+      "selection": "Forward Deployed Engineer accreditation documented for Transformation Partners. No public individual certification exam verified.",
+      "last_verified": "2026-12-20"
     }
   ],
   "certifications": [
@@ -3286,6 +3293,36 @@
           "https://www.credly.com/embedded_badge/59e38c7b-6afa-4da2-9ddd-4537e52837db"
         ],
         "notes": "Pilot credential issued · Current enrollment unverified. The identifier is a library key."
+      }
+    },
+    {
+      "vendor_id": "spacexsi",
+      "exam_code": "SPACEXSI-FDE",
+      "title": "Grok Forward Deployed Engineer accreditation",
+      "official_url": "https://spacexsi.com/news/partnernetworkannouncement",
+      "status": "availability-unverified",
+      "source_id": "spacexsi-partners",
+      "reference": {
+        "slug": "spacexsi-grok-fde",
+        "access": "Transformation Partners · Individual enrollment unverified",
+        "library_key": true,
+        "kind": "accreditation",
+        "source_urls": [
+          "https://spacexsi.com/news/partnernetworkannouncement",
+          "https://spacexsi.com/partners/transformation",
+          "https://spacexsi.com/partners",
+          "https://docs.grok.com/overview",
+          "https://docs.grok.com/developers/tools/function-calling",
+          "https://spacexsi.com/news"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://spacexsi.com/news/partnernetworkannouncement",
+          "https://spacexsi.com/partners/transformation"
+        ],
+        "notes": "The October 22 partner announcement confirms the accreditation program. SPACEXSI-FDE is a library lookup key. No public exam or individual booking route verified."
       }
     }
   ]

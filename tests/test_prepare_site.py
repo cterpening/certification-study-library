@@ -1,4 +1,5 @@
 from pathlib import Path
+import re
 import sys
 from tempfile import TemporaryDirectory
 import unittest
@@ -145,6 +146,30 @@ class SitePreparationTests(unittest.TestCase):
                 self.assertNotIn(f"{slug}.md", inventory)
         expected = {p.relative_to(ROOT).as_posix() for p in (ROOT / "docs/partner-ai").glob("*.md")}
         self.assertEqual(expected, {"docs/partner-ai/README.md", *prepare_site.reference_documents(vendors)})
+
+    def test_partner_accreditation_is_visible_without_claiming_a_certification(self) -> None:
+        vendors = prepare_site.read_json(ROOT / "data/vendors.json")["vendors"]
+        seeds = prepare_site.read_json(ROOT / "config/certification-seeds.json")["certifications"]
+        prepare_site.attach_references(vendors, seeds)
+        vendor = next(v for v in vendors if v["id"] == "spacexsi")
+        self.assertIn('"SpaceX Super Intelligence": exams/spacexsi.md',
+                      prepare_site.render_nav([], [], vendors))
+        home = prepare_site.render_homepage("{{TRACK_CARDS}}", [], [], 1, [vendor])
+        self.assertIn('href="exams/spacexsi/"', home)
+        self.assertIn("1 partner accreditation", home)
+        self.assertNotIn("certification references", home)
+        page = prepare_site.render_vendor_catalog(vendor, [], vendors)
+        reference = vendor["references"][0]["reference"]
+        source = ROOT / "docs/partner-ai" / f"{reference['slug']}.md"
+        citations = set(re.findall(r"\]\((https://[^)]+)\)", source.read_text(encoding="utf-8")))
+        self.assertEqual(set(reference["source_urls"]), citations)
+        self.assertIn("## Partner accreditations", page)
+        self.assertIn("Transformation Partners", page)
+        self.assertNotIn("Open guide", page)
+        inventory = prepare_site.render_certification_inventory(seeds, [], vendors)
+        self.assertIn("1 partner accreditation", inventory)
+        self.assertIn("SPACEXSI-FDE (library key)", inventory)
+        self.assertIn("../docs/partner-ai/spacexsi-grok-fde.md", inventory)
 
     def test_collection_cards_link_to_generated_collection_page(self) -> None:
         card = prepare_site.render_collection_card(self.collections[0])

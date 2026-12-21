@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-20",
+  "scope": "One partner accreditation reference and access comparison. No verified exam blueprint, accepted objective snapshot or guide promotion.",
+  "sources": [
+    "https://spacexsi.com/news/partnernetworkannouncement",
+    "https://spacexsi.com/partners/transformation",
+    "https://spacexsi.com/partners",
+    "https://docs.grok.com/overview",
+    "https://docs.grok.com/developers/tools/function-calling",
+    "https://spacexsi.com/news"
+  ],
+  "lf_sha256": {
+    "docs/partner-ai/spacexsi-grok-fde.md": "08730bd03727c1ffe834a93211808753d66cfd31764fbdf15094c61f9695ac43",
+    "docs/partner-ai/README.md": "8aa4a224739577d35762e1926114aa4f67078d40c0e1c3985e636ee6151480c3"
+  },
+  "coordinator": "Reviewed official program and developer pages, confirmed public evidence for accreditation, and compared three selected text feeds against reviewed baselines. Individual enrollment, exam terms and lifecycle remain unverified.",
+  "independent_ai": "Fresh-context reviewer checked the evidence and hashes. Rechecked source registration and text monitoring limits after corrections. No material findings remain.",
+  "limits": "No human review, live API exercise, sign-in or booking test. Public text monitoring may miss link-only and partner-only changes."
+}

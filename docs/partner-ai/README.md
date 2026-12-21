@@ -1,13 +1,13 @@
 ---
-title: OpenAI and Anthropic access comparison
+title: AI credential access comparison
 description: Compare partner exams, restricted credentials and public learning routes.
 ---
 
-# OpenAI and Anthropic access comparison
+# AI credential access comparison
 
 > **Independent AI-assisted reference** · Public sources checked, human review pending. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
 
-**Access checked December 20, 2026.** Anyone with a suitable personal account can start the public Academy courses. Claude exams require an eligible partner employer. OpenAI Certified requires a workspace invitation.
+**Access checked December 20, 2026.** Anyone with a suitable personal account can start the public Academy courses. Claude exams require an eligible partner employer. OpenAI Certified requires a workspace invitation. SpaceXSI documents a partner accreditation for Grok.
 
 ## OpenAI
 
@@ -32,4 +32,12 @@ All five exams in the [partner FAQ](https://anthropic-partners.skilljar.com/page
 | [Claude Certified Architect – Foundations](anthropic-claude-certified-architect-foundations.md) | US$125 | CCAR-F · July 2026 guide and domain practice |
 | [Claude Certified Architect – Professional](anthropic-claude-certified-architect-professional.md) | US$175 | CCAR-P · July 2026 guide and domain practice |
 
-The seven certification references count toward the inventory. Full guide counts exclude these references and all course badges. Domain exercises are independent practice. No gated questions or private course materials are included.
+## SpaceX Super Intelligence (xAI)
+
+| Reference | Access | Public evidence |
+|---|---|---|
+| [Grok Forward Deployed Engineer accreditation](spacexsi-grok-fde.md) | 🟠 Transformation Partners | Partner training confirmed. Individual enrollment and exam terms unverified. |
+
+## Counting credentials
+
+The inventory tracks seven certifications and one partner accreditation from these three providers. Full guide counts exclude these references and all course badges. Domain exercises are independent practice. No gated questions or private course materials are included.

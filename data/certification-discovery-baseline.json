@@ -4216,6 +4216,42 @@
       ]
     },
     {
+      "id": "spacexsi-fde",
+      "contract": "579335772d36378427171196d02e90ea13430948f7347488a28636a82f817a6d",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "more than 130 companies participated in the program’s early-access phase. transformation partners are building capacity through our forward deployed engineer accreditation program, with engineers trained at more than 30 organizations. marke",
+          "url": "https://spacexsi.com/news/partnernetworkannouncement",
+          "title": "More than 130 companies participated in the program’s early-access phase. Transformation Partners are building capacity through our Forward Deployed Engineer accreditation program, with engineers trained at more than 30 organizations. Marke"
+        }
+      ]
+    },
+    {
+      "id": "spacexsi-news",
+      "contract": "203f23826b6b470f6e91e86689870170f391ad7deda68acf6201664a53da67d6",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "introducing the spacex super intelligence partner network",
+          "url": "https://spacexsi.com/news",
+          "title": "Introducing the SpaceX Super Intelligence Partner Network"
+        }
+      ]
+    },
+    {
+      "id": "spacexsi-transformation",
+      "contract": "ea0cae91ece15c47be0fc9a3c10063c4496fb5a79f2fcd07b881094180f44778",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "access to training, resources, tools, and spacexsi teams to accelerate your success.",
+          "url": "https://spacexsi.com/partners/transformation",
+          "title": "Access to training, resources, tools, and SpaceXSI teams to accelerate your success."
+        }
+      ]
+    },
+    {
       "id": "splunk-catalog",
       "contract": "c479214e21f6c9ed916b8d6b72ba07d79b24be7d5ae7e7dfaff2c5507a6f6d76",
       "checked_on": "2026-09-17",

@@ -1,5 +1,7 @@
 # Changelog
 
+- December 20, 2026: Added SpaceX Super Intelligence (xAI) as the 29th provider. The [Grok Forward Deployed Engineer reference](docs/partner-ai/spacexsi-grok-fde.md) distinguishes partner accreditation from public certification exams. Weekly checks now cover SpaceXSI news, the Transformation Partner program and the launch announcement.
+
 - December 20, 2026: Integrated OpenAI and Anthropic into the provider directory and certification inventory. The [seven references](docs/partner-ai/README.md) show access restrictions and availability. Public courses appear on provider pages and remain outside the certification count.
 
 - December 20, 2026: Expanded [OpenAI and Claude references](docs/partner-ai/README.md) to cover five Claude exams, four published domain outlines, OpenAI pilot and teacher credentials, and public Academy routes. Added a weekly check of Anthropic’s exam FAQ and a changelog check for study content pull requests.

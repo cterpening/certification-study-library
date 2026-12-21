@@ -22,7 +22,7 @@ hide:
 
 <section class="trust-strip" aria-label="Library summary">
   <div><strong>{{GUIDE_COUNT}}</strong><span>objective-mapped guides</span></div>
-  <div><strong>{{CERTIFICATION_COUNT}}</strong><span>certifications in the inventory</span></div>
+  <div><strong>{{CREDENTIAL_COUNT}}</strong><span>credentials in the inventory</span></div>
   <div><strong>{{SOURCE_COUNT}}</strong><span>registered public sources</span></div>
   <div><strong>{{GUIDE_COUNT}} of {{GUIDE_COUNT}}</strong><span>published guide blueprints monitored</span></div>
 </section>
