@@ -24,7 +24,7 @@ REVIEW_STATES = {
     "review-required",
     "retired",
 }
-EXAM_STATUSES = {"active", "beta", "changing", "announced", "legacy", "retired"}
+EXAM_STATUSES = {"active", "beta", "changing", "announced", "availability-unverified", "legacy", "retired"}
 EXAM_LEVELS = {"beginner", "intermediate", "expert"}
 UPCOMING_CHANGE_STATUSES = {
     "none-announced",
@@ -125,6 +125,11 @@ FIRST_PARTY_SOURCE_TYPES = {
     "program-policy",
     "release-notes",
     "security-guidance",
+}
+CANONICAL_GUIDE_SOURCE_TYPES = {
+    "exam-blueprint",
+    "official-certification-page",
+    "official-training",
 }
 GUIDE_METADATA = {
     "exam_code",
@@ -278,7 +283,7 @@ def validate_certification_seed_catalog(
             )
             continue
         if not isinstance(exam_code, str) or not re.fullmatch(
-            r"[A-Z0-9][A-Z0-9-]+", exam_code
+            r"[A-Z0-9][A-Z0-9_-]+", exam_code
         ):
             errors.append(f"Invalid certification seed exam code: {exam_code}")
             continue
@@ -1930,6 +1935,7 @@ def validate_catalogs(errors: list[str]) -> None:
     source_ids: set[str] = set()
     source_urls: set[str] = set()
     blueprint_urls: dict[str, str] = {}
+    canonical_guide_source_urls: dict[str, set[str]] = {}
     for source in sources:
         if not isinstance(source, dict):
             errors.append("Each source entry must be an object")
@@ -1967,17 +1973,25 @@ def validate_catalogs(errors: list[str]) -> None:
                 f"Source {source_id} references unknown exams: "
                 f"{', '.join(sorted(unknown))}"
             )
-        if source.get("source_type") == "exam-blueprint":
-            if authority != 1:
-                errors.append(f"Blueprint source {source_id} must be authority class 1")
+        source_type = source.get("source_type")
+        if source_type == "exam-blueprint" and authority != 1:
+            errors.append(f"Blueprint source {source_id} must be authority class 1")
+        if source_type in CANONICAL_GUIDE_SOURCE_TYPES and authority == 1:
             for code in supported:
-                if code in blueprint_urls:
-                    errors.append(f"Multiple blueprint sources registered for {code}")
-                blueprint_urls[code] = str(source.get("url"))
+                canonical_guide_source_urls.setdefault(code, set()).add(
+                    str(source.get("url"))
+                )
+                if source_type == "exam-blueprint":
+                    if code in blueprint_urls:
+                        errors.append(f"Multiple blueprint sources registered for {code}")
+                    else:
+                        blueprint_urls[code] = str(source.get("url"))
 
     for code, exam in exam_by_code.items():
-        if blueprint_urls.get(code) != exam.get("study_guide_url"):
-            errors.append(f"Missing matching canonical blueprint source for {code}")
+        if str(exam.get("study_guide_url")) not in canonical_guide_source_urls.get(
+            code, set()
+        ):
+            errors.append(f"Missing matching canonical official source for {code}")
 
     collection_ids: set[str] = set()
     collected_exam_codes: set[str] = set()

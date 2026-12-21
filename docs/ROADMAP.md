@@ -43,18 +43,28 @@ until its live catalog can be independently enumerated from an official source.
 ## Library-wide publication status
 
 As of December 21, 2026 the [inventory](CERTIFICATION-INVENTORY.md) tracks
-**306 entries across 54 providers**. There are **295 published guides** across 46
-providers, 10 study references with independent practice and one announcement awaiting a public outline.
+**409 entries across 54 providers**. There are **301 published guides** across 52
+providers, 107 credential references and one announcement awaiting a public outline.
+The separate provider-path snapshot contains **518 raw listings across 27
+providers**; after the SAP intake a local crosswalk finds 357 rows without a seed match. These include
+awards, component exams, legacy/retired listings, and uncertain identities, so
+the count is not a set of 357 confirmed missing certifications. The [provider
+path reconciliation](research/2026-12-21-provider-paths-reconciliation.md)
+records the candidate rows and evidence gates. SAP's 104 directory records are
+now all represented in the seed inventory; one has a full study guide and 103
+remain catalog records pending objective-by-objective review.
 
 The December 21 provider refresh added separate AI-assisted drafts for Atlassian Cloud Organization Admin, ACP-620, ACP-420, ACP-220, VMCSE, and GitLab's CI/CD and Security Associate listings. ACP-620/420/220 map to the captured issuer topic PDFs. GitLab exam details remain provisional because the issuer pages returned JavaScript shells; VMCSE lacks a detailed public outline and SIEM/SOAR integration evidence. The same refresh published a CCDV-P study guide from Anthropic's November 2026 public weighted outline; partner eligibility and Pearson booking remain unverified. These are published study drafts, not human-reviewed guides.
 
-### Where to study when there is no monitored guide
+The catalog-only conversion added bounded guide drafts for Cloudflare Application Security Associate and Confluent CCDAK, plus PMP, LangChain Certified Agent Engineer (LCAE), NetApp Certified Data Administrator, ONTAP, and Dell PowerStore 5.x Deploy. LCAE uses the issuer abbreviation, while `LANGCHAIN-AGENT-ENGINEER` remains a lookup alias. Cloudflare, Confluent, and Dell now show availability as unverified because current issuer evidence did not establish an active booking route. Cloudflare and Confluent lack readable detailed outlines; PMP's retained outline capture lacks the 26 task headings; NetApp's current page now provides all eight unweighted domain topic lists, but the reader and automated-access observations conflict and the page omits the exam code and full contract; Dell's four weights remain from an earlier indexed issuer outline. These evidence gaps are recorded in each guide and in the [conversion report](research/2026-12-21-catalog-only-guide-conversions.md).
+
+### Where publication still has an evidence gap
 
 | Evidence available | Study resources | What to check next |
 |---|---|---|
 | Partner, invitation or pilot programs | [OpenAI AI Foundations](partner-ai/openai-ai-foundations.md), [Applied AI pilot](partner-ai/openai-applied-ai-foundations-pilot.md), [SpaceXSI Grok](partner-ai/spacexsi-grok-fde.md) | Confirm access and look for a public assessment outline. Grok is a partner accreditation. The [CCDV-P study guide](../guides/CCDV-P-claude-certified-developer-professional.md) now uses a public outline, while booking remains unverified. |
-| Public program descriptions with limited detail | [Cloudflare](references/cloudflare.md), [GitLab](references/gitlab.md), [Confluent](references/confluent.md) | Check the current award and detailed scope. The practice themes are suggestions. |
-| Indexed issuer material with gaps in automated access | [Dell](references/dell.md), [NetApp](references/netapp.md), [PMP](references/pmi.md), [LangChain](references/langchain.md) | Compare the next readable official edition against the saved study topics before accepting a monitoring baseline. |
+| Bounded study drafts with no readable detailed outline | [Cloudflare Application Security Associate](../guides/CLOUDFLARE-APPSEC-ASSOCIATE-cloudflare-application-security-associate.md), [Confluent CCDAK](../guides/CCDAK-confluent-certified-developer-apache-kafka.md) | Treat their exercises as selected learning themes. Obtain the current issuer task list before claiming complete exam coverage. |
+| Published drafts with unresolved issuer evidence | [Dell PowerStore 5.x Deploy](../guides/D-PSTE-DY-00-dell-powerstore-5-deploy.md), [NetApp ONTAP Data Administrator](../guides/NS0-165-netapp-certified-data-administrator-ontap.md), [PMP](../guides/PMP-pmi-project-management-professional.md) | Read each guide's scope warning. Reconcile the current Dell outline, NetApp code and contract, and PMP's 26 task headings before source validation. |
 
 MO-410 is announced. Microsoft has yet to publish a usable skills outline in the materials checked. See the [guide backlog](BACKLOG.md).
 

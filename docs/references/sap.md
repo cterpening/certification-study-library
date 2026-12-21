@@ -4,7 +4,7 @@
 
 > **Independent AI-assisted reference** · Public evidence checked. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
-[Browse the SAP catalog and additional Professional records](https://cterpening.github.io/certification-study-library/exams/sap/#catalog)
+[Browse the 104-entry SAP directory inventory](https://cterpening.github.io/certification-study-library/exams/sap/#catalog)
 
 [Study guide with domain exercises and answer key](../../guides/SAP-ADBTP-sap-certified-sap-business-ai-platform-administrator-c-adbtp.md)
 
@@ -13,6 +13,12 @@
 System-based assessment. Confirm SAP Universal ID and a Learning Hub subscription with available exam attempts.
 
 The current certification title uses SAP Business AI Platform. Its scope includes administering SAP BTP environments.
+
+## Directory coverage and limits
+
+The December 20, 2026 SAP Certifications directory snapshot contained 104 entries: 103 marked listed and one marked beta. All 104 code/title/detail-page records are now represented in the seed inventory. The directory reader on December 21 did not expose the live result count, so this is a dated directory snapshot, not confirmation of current booking or a complete exam contract. `C_ADBTP` is searchable as an alias of the library key `SAP-ADBTP`.
+
+Only C_ADBTP currently has a full study guide. The other directory entries are catalog records; their individual objectives, prerequisites, delivery, and learning paths have not yet been reconciled. Some SuccessFactors certifications may require registered SAP partner provisioning. A separate download contained 12 Professional SuccessFactors records without an exam code or audience; they remain outside the 104-entry exam inventory until SAP clarifies their status.
 
 ## Practice scenario
 

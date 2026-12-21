@@ -32,7 +32,7 @@
         "required": ["vendor_id", "exam_code", "title", "official_url", "status", "source_id"],
         "properties": {
           "vendor_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
-          "exam_code": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9-]+$" },
+          "exam_code": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9_-]+$" },
           "title": { "type": "string", "minLength": 1 },
           "reference": {
             "type": "object",
@@ -94,7 +94,7 @@
           "retirement_date": { "type": "string", "format": "date" },
           "retirement_scope": { "type": "string", "minLength": 1 },
           "retirement_source_url": { "type": "string", "format": "uri" },
-          "replacement_exam_code": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9-]+$" },
+          "replacement_exam_code": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9_-]+$" },
           "replacement_official_url": { "type": "string", "format": "uri" },
           "source_id": { "type": "string", "pattern": "^[a-z0-9-]+$" }
         }

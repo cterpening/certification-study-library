@@ -236,7 +236,7 @@
       "id": "cloudflare",
       "name": "Cloudflare",
       "certification_url": "https://learn.cloudflare.com/pages/certifications",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "sap",
@@ -266,7 +266,7 @@
       "id": "dell",
       "name": "Dell Technologies",
       "certification_url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "aruba",
@@ -278,7 +278,7 @@
       "id": "netapp",
       "name": "NetApp",
       "certification_url": "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "pure-storage",
@@ -326,13 +326,13 @@
       "id": "confluent",
       "name": "Confluent",
       "certification_url": "https://www.confluent.io/certification/",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "pmi",
       "name": "Project Management Institute (PMI)",
       "certification_url": "https://www.pmi.org/certifications/project-management-pmp/new-exam",
-      "objective_adapter": null
+      "objective_adapter": "exam-guide-pdf"
     },
     {
       "id": "open-group",
@@ -344,7 +344,7 @@
       "id": "langchain",
       "name": "LangChain",
       "certification_url": "https://academy.langchain.com/",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "google-education",

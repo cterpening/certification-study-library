@@ -14,11 +14,11 @@
         "additionalProperties": false,
         "required": ["code", "vendor_id", "title", "level", "status", "study_guide_url", "guide_path", "blueprint_last_checked", "upcoming_change_status", "upcoming_change_checked", "review_status", "content_basis", "study_prerequisites"],
         "properties": {
-          "code": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9-]+$" },
+          "code": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9_-]+$" },
           "vendor_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
           "title": { "type": "string", "minLength": 1 },
           "level": { "enum": ["beginner", "intermediate", "expert"] },
-          "status": { "enum": ["active", "beta", "changing", "announced", "legacy", "retired"] },
+          "status": { "enum": ["active", "beta", "changing", "announced", "availability-unverified", "legacy", "retired"] },
           "study_guide_url": { "type": "string", "format": "uri" },
           "guide_path": { "type": "string", "pattern": "^guides/.+\\.md$" },
           "blueprint_last_checked": { "type": "string", "format": "date" },

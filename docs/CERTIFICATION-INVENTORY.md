@@ -20,6 +20,25 @@ that its sources have been reviewed. Repository validation requires every
 published guide to have a seed, while research-only seeds remain valid inventory
 entries without a full guide.
 
+## Provider-path reconciliation — December 21, 2026
+
+The current seed/query inventory has **409 rows**. The separate
+`config/provider-paths.json` discovery snapshot has **518 raw listings across
+27 providers**. After adding the 103 missing SAP directory rows, a
+code/alias/title crosswalk matches 161 path rows to 177 seed rows; 357 path
+rows still have no seed match. Those 357 are not all missing
+certifications: the path snapshot includes legacy and retired listings,
+component exams, awards, beta/announced items, and unresolved identities. Each
+needs classification before it is added to the certification query list.
+
+SAP's December 20 directory snapshot records 104 SAP listings. All 104 now have
+seed rows; only C_ADBTP currently has a full guide. The separate SAP census
+documents the source limitations and 12 additional Professional records that
+lack an exam code or audience and are outside that 104-row directory count.
+See the [provider-path reconciliation](research/2026-12-21-provider-paths-reconciliation.md)
+and [SAP catalog census](research/2026-12-21-sap-catalog-census.md). These are
+inventory counts; they do not claim current booking or full objective coverage.
+
 [November 23, 2026 library refresh and per-certification evidence](research/2026-11-23-library-refresh.md)
 
 ## Access and reference labels

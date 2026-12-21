@@ -2,7 +2,7 @@
 
 **December 21, 2026** · Independent AI-assisted review of public issuer materials. **VERIFY CURRENT** terms with the issuer.
 
-The [provider pages](https://cterpening.github.io/certification-study-library/exams/) include 518 catalog listings across 27 providers. These include exam routes, legacy items and course awards. Featured references below also appear in the catalogs.
+The [provider pages](https://cterpening.github.io/certification-study-library/exams/) include 518 catalog listings across 27 providers. These include exam routes, legacy items and course awards. This is a broader discovery snapshot than the 409-row `CERTIFICATIONS.txt` seed/query inventory; the [reconciliation](../research/2026-12-21-provider-paths-reconciliation.md) classifies the remaining unmatched paths before they are admitted as certification rows. Featured references below also appear in the catalogs.
 
 Start with a role or platform below. Each linked reference covers one representative credential, a practice scenario and the next item to verify. An active listing does not guarantee an open appointment. Programs with only course awards or unclear enrollment appear separately.
 
@@ -15,9 +15,8 @@ Start with a role or platform below. Each linked reference covers one representa
 | Veeam | [Veeam Certified Engineer+](veeam.md) | Required training precedes the proctored VMCE+ exam. Sign in to Veeam to schedule through Pearson. |
 | HPE Juniper Networking | [Junos, Associate (JNCIA-Junos)](juniper.md) | Pearson VUE written exam. No prerequisite certification listed. |
 | Okta | [Okta Certified Administrator](okta.md) | Active Okta Certified Professional required for registration. The performance exam includes hands-on use cases. |
-| Cloudflare | [Cloudflare Application Security Associate](cloudflare.md) | Live proctor at selected in-person events. Confirm a session near you before planning travel. |
 | SAP | [SAP Certified – SAP Business AI Platform Administrator](sap.md) | System-based assessment. Confirm SAP Universal ID and a Learning Hub subscription with available exam attempts. |
-| GitLab | [GitLab Certified Fundamentals Associate](gitlab.md) | Online and unproctored. The published exam window is 14 days from registration. |
+| GitLab | [GitLab certification references](gitlab.md) | Award type and current registration routes remain unverified; the issuer pages returned JavaScript shells. |
 | Atlassian | [Jira Administration for Cloud](atlassian.md) | Public exam listing includes scheduling. Verify which edition applies to your appointment. |
 | PeopleCert | [ITIL Foundation (Version 5)](peoplecert.md) | Self-study permitted. Review exam purchase options directly with PeopleCert. |
 
@@ -25,9 +24,7 @@ Start with a role or platform below. Each linked reference covers one representa
 
 | Provider | Starting point | Access |
 |---|---|---|
-| Dell Technologies | [Dell PowerStore 5.x Deploy](dell.md) | Dell lists proctored skills exams through Pearson VUE. Confirm the exact version when scheduling. |
 | HPE Aruba Networking | [Aruba Certified Associate, Campus Access](aruba.md) | The HPE exam guide describes a proctored assessment. Check the current HPE Networking registration route. |
-| NetApp | [NetApp Certified Data Administrator, ONTAP](netapp.md) | NetApp links to CertMetrics registration and recommends six to twelve months of ONTAP experience. |
 | Everpure (Pure Storage) | [Everpure Certified FlashArray Implementation Specialist](pure-storage.md) | The customer academy describes online proctoring with a webcam. Confirm the applicable academy account and voucher rules. |
 | Citrix | [Citrix Certified Associate – Virtualization](citrix.md) | The guide lists no prerequisite. Citrix directs exam registration to Webassessor by Kryterion. |
 | F5 | [F5 Certified Administrator, BIG-IP](f5.md) | F5 requires all five F5CAB exams for the administrator credential. Each component has its own exam. |
@@ -41,15 +38,12 @@ Start with a role or platform below. Each linked reference covers one representa
 | Provider | Starting point | Access |
 |---|---|---|
 | Elastic | [Elastic Certified Engineer](elastic.md) | Remote proctoring on a live cluster. Training attendance is optional. |
-| Confluent | [Confluent Certified Developer for Apache Kafka](confluent.md) | The training portal lists 90 minutes. Starting the exam workflow opens a 48-hour completion window. |
-| Project Management Institute (PMI) | [Project Management Professional (PMP)](pmi.md) | Apply through PMI. Education, project leadership experience and training eligibility depend on the application route. |
 | The Open Group | [TOGAF Enterprise Architecture Foundation](open-group.md) | The Part 1 plan lists 40 multiple-choice questions. Confirm language and delivery options with The Open Group. |
 
 ## AI engineering and education
 
 | Provider | Starting point | Access |
 |---|---|---|
-| LangChain | [LangChain Certified Agent Engineer](langchain.md) | Online proctored exam in English. US$99 for 120 minutes with approximately 135 minutes of seat time. The Academy lists free prerequisite courses. |
 | Google for Education | [Gemini Certified Educator](google-education.md) | Google lists free registration and a three-year credential term. Confirm exam duration and account requirements at registration. |
 
 ## Course awards and badges

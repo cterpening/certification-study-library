@@ -1,0 +1,22 @@
+NetApp Certified Data Administrator, ONTAP
+Official credential page: https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/
+Current credential page lists the following eight unweighted domains:
+Storage Platforms
+Core ONTAP
+ONTAP Storage
+Networking
+Storage Protocols and Connectivity
+Data Protection
+Security
+Performance
+The page recommends six to twelve months of ONTAP experience.
+The current credential page was readable in the page reader on December 21, 2026. It displays these unweighted topic bullets:
+Storage Platforms: Physical storage systems; Software-defined on-premises or cloud storage systems; Upgrading or scaling ONTAP clusters.
+Core ONTAP: ONTAP system management; High availability concepts; Storage Virtual Machine management.
+ONTAP Storage: Logical storage features; NetApp storage efficiency features.
+Networking: Network components; Troubleshoot network components.
+Storage Protocols and Connectivity: SAN solutions; Troubleshoot SAN solutions; NAS solutions; Troubleshoot NAS solutions; ONTAP S3 solutions.
+Data Protection: ONTAP data protection solutions; ONTAP business continuity concepts; Troubleshoot DP solutions.
+Security: Protocol security; Security hardening; Inflight or at rest encryption; Anti-ransomware concepts.
+Performance: ONTAP performance monitoring; Troubleshoot storage system performance.
+The credential page does not expose exam code, weights, objective version, or full exam contract. NS0-165 is attributed to the issuer's INSIGHT 2026 exam table in earlier local research; confirm it and booking in CertMetrics. The automated source-health request returned HTTP 403, so current-page access observations conflict.

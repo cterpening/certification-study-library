@@ -24869,7 +24869,8 @@
       "access_model": "public",
       "last_checked": "2026-09-28",
       "supported_exams": [
-        "AI-500"
+        "AI-500",
+        "LCAE"
       ],
       "notes": "September 28 AI-500 deep review: Requested durable-execution URL resolves to Persistence documentation. Full short current page read: checkpoint/store and in-memory lifecycle. No framework execution or exactly-once guarantee inferred. See docs/research/2026-09-28-ai-500-deep-review.md No live infrastructure execution."
     },
@@ -24883,7 +24884,8 @@
       "access_model": "public",
       "last_checked": "2026-09-28",
       "supported_exams": [
-        "AI-500"
+        "AI-500",
+        "LCAE"
       ],
       "notes": "September 28 AI-500 deep review: Resume/restart semantics, interrupt ordering, serialization and side-effect/idempotency rules reviewed. Framework code not run; original standard-library mock tested separately. See docs/research/2026-09-28-ai-500-deep-review.md No live infrastructure execution."
     },
@@ -87797,6 +87799,376 @@
         "ACP-420"
       ],
       "notes": "Only some virtual-agent standard flows are editable/configurable; feature is rolling out, with documented Greet and Offer options controls. Tenant rollout and exam-named flow controls must be verified."
+    },
+    {
+      "id": "pmp-2026-exam-content-outline",
+      "title": "PMP Certification Exam Content Outline — 2026",
+      "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/pmp/pmp-examination-content-outline.pdf?rev=b8e1618215b74dfc926f5b406567f072",
+      "publisher": "Project Management Institute",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["PMP"],
+      "notes": "Official 2026 outline. Research confirmed the three domains, weights, task count, and exam contract. The retained text capture did not preserve the 26 task headings; the guide records that mapping gap."
+    },
+    {
+      "id": "lcae-certification-outline",
+      "title": "LangChain Certified Agent Engineer certification",
+      "url": "https://academy.langchain.com/pages/certifications-lcae",
+      "publisher": "LangChain Academy",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["LCAE"],
+      "notes": "Official page identifies LCAE and four equally weighted domains. Course completion requirements and current booking terms need confirmation."
+    },
+    {
+      "id": "netapp-ontap-admin-certification-scope",
+      "title": "NetApp Certified Data Administrator, ONTAP",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/",
+      "publisher": "NetApp",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["NS0-165"],
+        "notes": "The current credential page was readable to the page reader on 2026-12-21 and publishes all eight unweighted domain/topic lists plus six-to-twelve-month experience guidance. Automated source health returned HTTP 403, so access observations conflict. The page does not show NS0-165; separate indexed INSIGHT 2026 evidence supports the provisional code. Weights, objective version and full contract are not published here."
+    },
+    {
+      "id": "dell-powerstore-5-deploy-exam-listing",
+      "title": "Dell PowerStore 5.x Deploy exam listing",
+      "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-DY-00",
+      "publisher": "Dell Technologies",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["D-PSTE-DY-00"],
+      "notes": "Canonical issuer lookup location. Direct page was inaccessible during this review. Four weights in the guide come from an earlier indexed issuer outline and are not confirmed as current."
+    },
+    {
+      "id": "cloudflare-appsec-associate-scope",
+      "title": "Cloudflare certifications",
+      "url": "https://learn.cloudflare.com/pages/certifications",
+      "publisher": "Cloudflare",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["CLOUDFLARE-APPSEC-ASSOCIATE"],
+      "notes": "Canonical issuer page returned a JavaScript shell. The saved high-level capability summary is not a detailed objective list; guide coverage remains explicitly incomplete."
+    },
+    {
+      "id": "confluent-ccdak-certification-listing",
+      "title": "Confluent Certified Developer for Apache Kafka course and exam listing",
+      "url": "https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r",
+      "publisher": "Confluent",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["CCDAK"],
+      "notes": "Official listing returned no readable syllabus. The broad capability statement is not a detailed task list; prior exam logistics remain unconfirmed."
+    },
+    {
+      "id": "cloudflare-waf-get-started",
+      "title": "Get started with Cloudflare Web Application Firewall",
+      "url": "https://developers.cloudflare.com/waf/get-started/",
+      "publisher": "Cloudflare",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["CLOUDFLARE-APPSEC-ASSOCIATE"],
+      "notes": "Public first-party WAF setup and rule context for independent practice. Product behavior and account/plan availability must be checked for the target zone."
+    },
+    {
+      "id": "confluent-kafka-get-started-hands-on",
+      "title": "Apache Kafka get-started hands-on course",
+      "url": "https://developer.confluent.io/courses/apache-kafka/get-started-hands-on/",
+      "publisher": "Confluent",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["CCDAK"],
+      "notes": "First-party introductory Kafka learning resource used for independent event-contract practice; not an exam blueprint."
+    },
+    {
+      "id": "dell-powerstore-initial-configuration-wizard",
+      "title": "PowerStore Initial Configuration Wizard",
+      "url": "https://www.dell.com/support/manuals/en-us/powerstore-500t/pwrstr-ntwkg-init-deploy/initial-configuration-wizard?guid=guid-460a7fb5-1c46-412c-9229-237c26db6eeb&lang=en-us",
+      "publisher": "Dell Technologies",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["D-PSTE-DY-00"],
+      "notes": "Model-scoped deployment instructions used for selected discovery and initialization study. The automated health request returned HTTP 403; confirm access and applicability to the target PowerStore model and release."
+    },
+    {
+      "id": "langchain-agent-docs",
+      "title": "LangChain agents",
+      "url": "https://docs.langchain.com/oss/python/langchain/agents",
+      "publisher": "LangChain",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["LCAE"],
+      "notes": "Current first-party Python agent documentation for selected building-agent practice. API behavior changes with framework releases."
+    },
+    {
+      "id": "netapp-ontap-add-volume",
+      "title": "Add a volume with ONTAP System Manager",
+      "url": "https://docs.netapp.com/us-en/ontap/task_admin_add_a_volume.html",
+      "publisher": "NetApp",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["NS0-165"],
+      "notes": "Selected ONTAP volume-administration procedure for independent storage practice. Verify procedure and release applicability before operational use."
+    },
+    {
+      "id": "pmi-kickoff-course-catalog",
+      "title": "PMI free online courses",
+      "url": "https://www.pmi.org/learning/free-online-courses/",
+      "publisher": "Project Management Institute",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["PMP"],
+      "notes": "PMI course catalog used as optional learning context. Automated source health returned HTTP 403. Do not assume a listed course counts toward PMP application education requirements."
+    },
+    {
+      "id": "pmi-pmbok-guide-overview",
+      "title": "PMBOK Guide overview",
+      "url": "https://www.pmi.org/standards/pmbok",
+      "publisher": "Project Management Institute",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["PMP"],
+      "notes": "Public overview of PMI's PMBOK Guide; automated source health returned HTTP 403. Full guide access depends on membership or purchase; not a substitute for the PMP exam outline."
+    },
+    {
+      "id": "cloudflare-waf-security-events",
+      "title": "Cloudflare Security Events",
+      "url": "https://developers.cloudflare.com/waf/analytics/security-events/",
+      "publisher": "Cloudflare",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["CLOUDFLARE-APPSEC-ASSOCIATE"],
+      "notes": "First-party WAF event analytics reference for selected event interpretation practice; sampling and plan limits must be considered."
+    },
+    {
+      "id": "confluent-kafka-consumer-exercises",
+      "title": "Exercise Kafka consumers",
+      "url": "https://developer.confluent.io/courses/apache-kafka/exercise-kafka-consumers/",
+      "publisher": "Confluent",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["CCDAK"],
+      "notes": "First-party consumer learning resource for independent rollout and progress practice; not an exam blueprint."
+    },
+    {
+      "id": "dell-powerstore-manager-overview",
+      "title": "Dell PowerStore Manager overview",
+      "url": "https://www.dell.com/en-us/infohub/articles/dell-powerstore-manager-overview-1",
+      "publisher": "Dell Technologies",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["D-PSTE-DY-00"],
+      "notes": "Public PowerStore Manager overview used as product context. Confirm current navigation and feature availability for the deployed release."
+    },
+    {
+      "id": "langchain-deployment-docs",
+      "title": "LangSmith deployments",
+      "url": "https://docs.langchain.com/langsmith/deployments",
+      "publisher": "LangChain",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["LCAE"],
+      "notes": "First-party LangSmith deployment documentation for selected release and resumption practice; feature and hosting options change."
+    },
+    {
+      "id": "netapp-ontap-svm-dashboard",
+      "title": "Manage and monitor storage VMs with System Manager",
+      "url": "https://docs.netapp.com/us-en/ontap/task-svm-admin-dashboard-sm.html",
+      "publisher": "NetApp",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["NS0-165"],
+      "notes": "ONTAP System Manager reference for selected storage VM administration and monitoring practice. The captured reference identifies this dashboard with ONTAP 9.19.1; confirm release applicability."
+    },
+    {
+      "id": "pmi-2026-new-exam-page",
+      "title": "PMP exam updates for 2026",
+      "url": "https://www.pmi.org/certifications/project-management-pmp/new-exam",
+      "publisher": "Project Management Institute",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["PMP"],
+      "notes": "Issuer reader capture supports launch timing and online/test-center delivery; automated source health returned HTTP 403. The dated exam content outline remains the objective and contract baseline."
+    },
+    {
+      "id": "cloudflare-waf-security-analytics",
+      "title": "Cloudflare Security Analytics",
+      "url": "https://developers.cloudflare.com/waf/analytics/security-analytics/",
+      "publisher": "Cloudflare",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["CLOUDFLARE-APPSEC-ASSOCIATE"],
+      "notes": "First-party Security Analytics reference for selected security-activity interpretation practice. Plan, sampling, and retention affect available data."
+    },
+    {
+      "id": "confluent-kafka-consumer-client-reference",
+      "title": "Kafka consumer client reference",
+      "url": "https://docs.confluent.io/platform/current/clients/consumer.html",
+      "publisher": "Confluent",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["CCDAK"],
+      "notes": "Current client documentation supporting selected consumer-group, offset, and redelivery practice. Verify the deployed client and platform release."
+    },
+    {
+      "id": "langchain-langsmith-essentials-course",
+      "title": "LangSmith Essentials quickstart course",
+      "url": "https://academy.langchain.com/courses/quickstart-langsmith-essentials",
+      "publisher": "LangChain Academy",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["LCAE"],
+      "notes": "First-party Academy course suggested for monitoring and tracing study. Course enrollment and model API costs may apply."
+    },
+    {
+      "id": "langchain-langsmith-observability-concepts",
+      "title": "LangSmith observability concepts",
+      "url": "https://docs.langchain.com/langsmith/observability-concepts",
+      "publisher": "LangChain",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["LCAE"],
+      "notes": "The page reader exposed the current page body on 2026-12-21. It defines runs as units of work, traces as collections of runs for an operation, and threads as collections of traces. It does not establish every trace-display or timing detail in the guide's hypothetical example; verify current UI and account features."
+    },
+    {
+      "id": "confluent-consumer-lag-monitoring",
+      "title": "Monitor consumer lag",
+      "url": "https://docs.confluent.io/platform/current/monitor/monitor-consumer-lag.html",
+      "publisher": "Confluent",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["CCDAK"],
+      "notes": "First-party consumer lag monitoring documentation for selected offset and progress practice. Monitoring behavior varies by platform and client release."
+    },
+    {
+      "id": "netapp-insight-2026-certification-table",
+      "title": "NetApp INSIGHT 2026 certification listing",
+      "url": "https://www.netapp.com/insight/certification/",
+      "publisher": "NetApp",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["NS0-165"],
+      "notes": "Earlier indexed issuer evidence lists NS0-165 in the INSIGHT 2026 exam table; automated source health returned HTTP 403. This does not confirm that the code is current at booking; verify in CertMetrics."
+    },
+    {
+      "id": "dell-powerstore-file-capabilities",
+      "title": "PowerStore File Capabilities",
+      "url": "https://www.dell.com/en-us/infohub/articles/dell-powerstore-file-capabilities-1",
+      "publisher": "Dell Technologies",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "D-PSTE-DY-00"
+      ],
+      "notes": "Supports the documented NAS-server and file-protocol context and version-dependent native file-import scope. Does not by itself establish block-host mapping, protection-policy behavior, internal migration, or hardware-generation transitions."
+    },
+    {
+      "id": "dell-powerstore-migration-technologies",
+      "title": "PowerStore Migration Technologies",
+      "url": "https://www.dell.com/en-us/infohub/articles/dell-powerstore-migration-technologies",
+      "publisher": "Dell Technologies",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "D-PSTE-DY-00"
+      ],
+      "notes": "Supports external block/file import paths, source/version requirements, host path mapping, cutover, and rollback limits. Does not establish internal cluster migration or hardware-generation transition procedures."
+    },
+    {
+      "id": "langchain-langsmith-evaluation-types",
+      "title": "LangSmith evaluation types",
+      "url": "https://docs.langchain.com/langsmith/evaluation-types",
+      "publisher": "LangChain",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "LCAE"
+      ],
+      "notes": "Documents offline evaluation over curated datasets and reference outputs, version comparison, and expected agent tool-call checks. Does not establish the guide’s retrieval-grounding criterion."
+    },
+    {
+      "id": "netapp-ontap-s3-multiprotocol",
+      "title": "ONTAP S3 multiprotocol support",
+      "url": "https://docs.netapp.com/us-en/ontap/s3-multiprotocol/index.html",
+      "publisher": "NetApp",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "NS0-165"
+      ],
+      "notes": "Supports only the documented S3 NAS-bucket mapping, shared NAS permissions/audit boundary, and stated asynchronous volume SnapMirror case. Do not generalize to all ONTAP protection, transport, or encryption behavior."
+    },
+    {
+      "id": "netapp-unified-manager-performance-inventory",
+      "title": "View performance inventory pages for storage objects in Active IQ Unified Manager",
+      "url": "https://docs.netapp.com/us-en/active-iq-unified-manager-918/performance-checker/performance-view-all.html",
+      "publisher": "NetApp",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "NS0-165"
+      ],
+      "notes": "Describes latency/throughput/capacity analysis and inventory views for volumes, SVMs, LUNs, interfaces, and ports. Treat as product-specific diagnostic context, not proof of causality or universal client-response decomposition."
     }
   ]
 }

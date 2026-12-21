@@ -29830,6 +29830,481 @@
         "open_findings": 0,
         "closed_findings": 2
       }
+    },
+    {
+      "id": "catalog-guide-batch-2026-12-21-final",
+      "title": "Six catalog-guide conversions - final full audit",
+      "rubric_version": 2,
+      "created_on": "2026-12-21",
+      "completed_on": "2026-12-21",
+      "status": "completed",
+      "audit_mode": "read-only",
+      "selection_method": "Explicit fresh-context full audit of six converted guides after evidence-boundary repairs; current hashes confirmed.",
+      "rubric_path": "docs/AI-AUDIT.md",
+      "auditor": {
+        "kind": "ai-agent",
+        "label": "Codex independent semantic auditor",
+        "independence": "fresh-context",
+        "human_review": false
+      },
+      "exam_codes": [
+        "CLOUDFLARE-APPSEC-ASSOCIATE",
+        "CCDAK",
+        "D-PSTE-DY-00",
+        "LCAE",
+        "NS0-165",
+        "PMP"
+      ],
+      "results": [
+        {
+          "exam_code": "CLOUDFLARE-APPSEC-ASSOCIATE",
+          "vendor_id": "cloudflare",
+          "guide_path": "guides/CLOUDFLARE-APPSEC-ASSOCIATE-cloudflare-application-security-associate.md",
+          "guide_content_sha256": "0d614b019a754776e25eeeb3539cfbeba41bccc193cf964cb529dd45b2d5c258",
+          "blueprint_snapshot_path": "data/objective-snapshots/cloudflare-appsec-associate-official-objectives.txt",
+          "blueprint_snapshot_sha256": "7c84f2e632534a8c0b056875b8c0d3472b30faad46a74f7017942a04bfa9b0bb",
+          "audited_on": "2026-12-21",
+          "verdict": "blocked",
+          "checks": {
+            "official_scope": {
+              "status": "blocked",
+              "notes": "The current certification page is a JavaScript shell; issuer code and complete identity are unconfirmed."
+            },
+            "objective_coverage": {
+              "status": "blocked",
+              "notes": "Broad capabilities do not establish complete current objectives, version, or weights."
+            },
+            "material_claim_support": {
+              "status": "blocked",
+              "notes": "WAF docs support selected practice, but retained bodies do not verify claims in detail; HTTP 200 is reachability only."
+            },
+            "exam_contract_integrity": {
+              "status": "passed",
+              "notes": "Unsupported exam terms are not presented as confirmed."
+            },
+            "technical_coherence": {
+              "status": "passed",
+              "notes": "Explanations and answers are internally consistent."
+            },
+            "volatility_and_lifecycle": {
+              "status": "passed",
+              "notes": "Availability and version limits are visibly bounded."
+            },
+            "lab_safety_and_feasibility": {
+              "status": "passed",
+              "notes": "Practice is scoped; no live product execution is claimed."
+            },
+            "readiness_check_quality": {
+              "status": "passed",
+              "notes": "Original checks and answers are consistent."
+            },
+            "review_evidence_accuracy": {
+              "status": "passed",
+              "notes": "Hashes, sources, dates, and health observations reconcile."
+            },
+            "duplication_and_contamination": {
+              "status": "passed",
+              "notes": "No irrelevant copied material or vendor leakage was found."
+            }
+          },
+          "findings": [
+            {
+              "id": "cloudflare-current-identity",
+              "check": "official_scope",
+              "severity": "medium",
+              "category": "scope-gap",
+              "location": "Issuer evidence gap",
+              "evidence": "The official page is a JavaScript shell and current issuer identity/code are not retained.",
+              "recommendation": "Capture readable issuer identity and verify the code.",
+              "status": "open"
+            },
+            {
+              "id": "cloudflare-full-objectives",
+              "check": "objective_coverage",
+              "severity": "medium",
+              "category": "scope-gap",
+              "location": "Available scope evidence and selected themes",
+              "evidence": "No complete current objective list, version, or weights are retained.",
+              "recommendation": "Map current issuer objective groups when readable evidence is available.",
+              "status": "open"
+            },
+            {
+              "id": "cloudflare-waf-source-body",
+              "check": "material_claim_support",
+              "severity": "medium",
+              "category": "unsupported-claim",
+              "location": "WAF analytics, events, and setup",
+              "evidence": "URLs are reachable but saved page bodies are insufficient for claim-by-claim verification.",
+              "recommendation": "Review and retain first-party passages; do not infer support from status codes.",
+              "status": "open"
+            }
+          ],
+          "notes": "Selected themes are practice, not issuer domains; review-required remains."
+        },
+        {
+          "exam_code": "CCDAK",
+          "vendor_id": "confluent",
+          "guide_path": "guides/CCDAK-confluent-certified-developer-apache-kafka.md",
+          "guide_content_sha256": "0742e9da27d44bbfb50cdad4f3d36b8d6eef9813427354471dacba8ba0c9ffd6",
+          "blueprint_snapshot_path": "data/objective-snapshots/ccdak-official-objectives.txt",
+          "blueprint_snapshot_sha256": "f8652430a1f6db763a84df977a09c83d19d6a01146c65ae9c372d62f47f98b53",
+          "audited_on": "2026-12-21",
+          "verdict": "blocked",
+          "checks": {
+            "official_scope": {
+              "status": "blocked",
+              "notes": "The official listing returned a Loading shell; current scope and terms are unreadable."
+            },
+            "objective_coverage": {
+              "status": "blocked",
+              "notes": "The snapshot provides a broad capability only, without a detailed task baseline."
+            },
+            "material_claim_support": {
+              "status": "blocked",
+              "notes": "Product docs support selected consumer/lag practice, but retained bodies do not verify all event-contract and rollout claims."
+            },
+            "exam_contract_integrity": {
+              "status": "passed",
+              "notes": "Unsupported exam terms are not presented as confirmed."
+            },
+            "technical_coherence": {
+              "status": "passed",
+              "notes": "Explanations and answers are internally consistent."
+            },
+            "volatility_and_lifecycle": {
+              "status": "passed",
+              "notes": "Availability and version limits are visibly bounded."
+            },
+            "lab_safety_and_feasibility": {
+              "status": "passed",
+              "notes": "Practice is scoped; no live product execution is claimed."
+            },
+            "readiness_check_quality": {
+              "status": "passed",
+              "notes": "Original checks and answers are consistent."
+            },
+            "review_evidence_accuracy": {
+              "status": "passed",
+              "notes": "Hashes, sources, dates, and health observations reconcile."
+            },
+            "duplication_and_contamination": {
+              "status": "passed",
+              "notes": "No irrelevant copied material or vendor leakage was found."
+            }
+          },
+          "findings": [
+            {
+              "id": "ccdak-readable-syllabus",
+              "check": "official_scope",
+              "severity": "medium",
+              "category": "scope-gap",
+              "location": "Issuer evidence gap",
+              "evidence": "The listing exposes no readable current syllabus.",
+              "recommendation": "Obtain a readable issuer syllabus and confirm identity.",
+              "status": "open"
+            },
+            {
+              "id": "ccdak-objective-coverage",
+              "check": "objective_coverage",
+              "severity": "medium",
+              "category": "scope-gap",
+              "location": "Selected themes and objective snapshot",
+              "evidence": "Three themes cannot establish full current exam coverage.",
+              "recommendation": "Map readable issuer objectives to guide sections.",
+              "status": "open"
+            },
+            {
+              "id": "ccdak-source-body-support",
+              "check": "material_claim_support",
+              "severity": "medium",
+              "category": "unsupported-claim",
+              "location": "Event-contract and consumer-progress passages",
+              "evidence": "Reachability does not preserve enough text to verify ordering, offset, lag, and rollout claims.",
+              "recommendation": "Compare current first-party passages with each claim.",
+              "status": "open"
+            }
+          ],
+          "notes": "Unconfirmed duration, validity, scheduling, and proctoring remain qualified."
+        },
+        {
+          "exam_code": "D-PSTE-DY-00",
+          "vendor_id": "dell",
+          "guide_path": "guides/D-PSTE-DY-00-dell-powerstore-5-deploy.md",
+          "guide_content_sha256": "0fd8578f265c36efbe3d15351b09df6e03cc873b8964dcacd29730dc732ef196",
+          "blueprint_snapshot_path": "data/objective-snapshots/d-pste-dy-00-official-objectives.txt",
+          "blueprint_snapshot_sha256": "6a8b0c5aeef8519e321b88f9f35b947db947de76eb4c2b7e6043c508c22bd88a",
+          "audited_on": "2026-12-21",
+          "verdict": "blocked",
+          "checks": {
+            "official_scope": {
+              "status": "blocked",
+              "notes": "The current Dell exam lookup is unreadable; code, identity, and outline remain unconfirmed."
+            },
+            "objective_coverage": {
+              "status": "blocked",
+              "notes": "Weighted groups come from earlier indexed material, not a readable current baseline."
+            },
+            "material_claim_support": {
+              "status": "blocked",
+              "notes": "Some model-scoped initialization claims lack retained source-body evidence."
+            },
+            "exam_contract_integrity": {
+              "status": "passed",
+              "notes": "Unsupported exam terms are not presented as confirmed."
+            },
+            "technical_coherence": {
+              "status": "passed",
+              "notes": "Explanations and answers are internally consistent."
+            },
+            "volatility_and_lifecycle": {
+              "status": "passed",
+              "notes": "Availability and version limits are visibly bounded."
+            },
+            "lab_safety_and_feasibility": {
+              "status": "passed",
+              "notes": "Practice is scoped; no live product execution is claimed."
+            },
+            "readiness_check_quality": {
+              "status": "passed",
+              "notes": "Original checks and answers are consistent."
+            },
+            "review_evidence_accuracy": {
+              "status": "passed",
+              "notes": "Hashes, sources, dates, and health observations reconcile."
+            },
+            "duplication_and_contamination": {
+              "status": "passed",
+              "notes": "No irrelevant copied material or vendor leakage was found."
+            }
+          },
+          "findings": [
+            {
+              "id": "dell-current-identity",
+              "check": "official_scope",
+              "severity": "medium",
+              "category": "scope-gap",
+              "location": "Objective evidence limitation",
+              "evidence": "The current lookup was inaccessible and code/outline are older indexed evidence.",
+              "recommendation": "Capture current identity and exam terms.",
+              "status": "open"
+            },
+            {
+              "id": "dell-objective-map",
+              "check": "objective_coverage",
+              "severity": "medium",
+              "category": "scope-gap",
+              "location": "Domain map and objective snapshot",
+              "evidence": "No current task-level objective baseline is retained.",
+              "recommendation": "Map current objectives when readable issuer evidence is available.",
+              "status": "open"
+            },
+            {
+              "id": "dell-source-body-support",
+              "check": "material_claim_support",
+              "severity": "medium",
+              "category": "unsupported-claim",
+              "location": "Appliance readiness and initialization",
+              "evidence": "Wizard health is 403 and Manager metadata is generic, leaving some sequences under-supported.",
+              "recommendation": "Review model/release-matched docs and retain supporting passages.",
+              "status": "open"
+            }
+          ],
+          "notes": "Availability is unverified; file-import and external-migration claims remain bounded."
+        },
+        {
+          "exam_code": "LCAE",
+          "vendor_id": "langchain",
+          "guide_path": "guides/LCAE-langchain-certified-agent-engineer.md",
+          "guide_content_sha256": "8e9d4e7f02ede2a0b06ddc5f9ec3227d7046333b15bebfc0dc7c59aff32e70c6",
+          "blueprint_snapshot_path": "data/objective-snapshots/lcae-official-objectives.txt",
+          "blueprint_snapshot_sha256": "4c9909286d8285919523c358af90408b23d3de67cd38252ebade0b6ad9b35093",
+          "audited_on": "2026-12-21",
+          "verdict": "pass",
+          "checks": {
+            "official_scope": {
+              "status": "passed",
+              "notes": "Credential identity and scope use retained issuer evidence and state limits."
+            },
+            "objective_coverage": {
+              "status": "passed",
+              "notes": "Teaching is findable and substantive to the retained objective baseline."
+            },
+            "material_claim_support": {
+              "status": "passed",
+              "notes": "Claims distinguish documented behavior from practice; health is not technical support."
+            },
+            "exam_contract_integrity": {
+              "status": "passed",
+              "notes": "Unsupported exam terms are not presented as confirmed."
+            },
+            "technical_coherence": {
+              "status": "passed",
+              "notes": "Explanations and answers are internally consistent."
+            },
+            "volatility_and_lifecycle": {
+              "status": "passed",
+              "notes": "Availability and version limits are visibly bounded."
+            },
+            "lab_safety_and_feasibility": {
+              "status": "passed",
+              "notes": "Practice is scoped; no live product execution is claimed."
+            },
+            "readiness_check_quality": {
+              "status": "passed",
+              "notes": "Original checks and answers are consistent."
+            },
+            "review_evidence_accuracy": {
+              "status": "passed",
+              "notes": "Hashes, sources, dates, and health observations reconcile."
+            },
+            "duplication_and_contamination": {
+              "status": "passed",
+              "notes": "No irrelevant copied material or vendor leakage was found."
+            }
+          },
+          "findings": [],
+          "notes": "Full audit passes at current hash. No source-validation record exists; guide remains AI-generated draft."
+        },
+        {
+          "exam_code": "NS0-165",
+          "vendor_id": "netapp",
+          "guide_path": "guides/NS0-165-netapp-certified-data-administrator-ontap.md",
+          "guide_content_sha256": "898e3a538b58d2ad33ad306c7f381d30140cd6bc6f0a0532e9e9f1cc5fe50501",
+          "blueprint_snapshot_path": "data/objective-snapshots/ns0-165-official-objectives.txt",
+          "blueprint_snapshot_sha256": "1af9aa2eb0a83d86803cbb5c6ea92af1b7724b33b9594423147e65721376098b",
+          "audited_on": "2026-12-21",
+          "verdict": "blocked",
+          "checks": {
+            "official_scope": {
+              "status": "blocked",
+              "notes": "The credential page omits NS0-165; separate earlier INSIGHT evidence with 403 health supports only provisional code identity."
+            },
+            "objective_coverage": {
+              "status": "passed",
+              "notes": "Teaching is findable and substantive to the retained objective baseline."
+            },
+            "material_claim_support": {
+              "status": "passed",
+              "notes": "Claims distinguish documented behavior from practice; health is not technical support."
+            },
+            "exam_contract_integrity": {
+              "status": "passed",
+              "notes": "Unsupported exam terms are not presented as confirmed."
+            },
+            "technical_coherence": {
+              "status": "passed",
+              "notes": "Explanations and answers are internally consistent."
+            },
+            "volatility_and_lifecycle": {
+              "status": "passed",
+              "notes": "Availability and version limits are visibly bounded."
+            },
+            "lab_safety_and_feasibility": {
+              "status": "passed",
+              "notes": "Practice is scoped; no live product execution is claimed."
+            },
+            "readiness_check_quality": {
+              "status": "passed",
+              "notes": "Original checks and answers are consistent."
+            },
+            "review_evidence_accuracy": {
+              "status": "passed",
+              "notes": "Hashes, sources, dates, and health observations reconcile."
+            },
+            "duplication_and_contamination": {
+              "status": "passed",
+              "notes": "No irrelevant copied material or vendor leakage was found."
+            }
+          },
+          "findings": [
+            {
+              "id": "netapp-current-code",
+              "check": "official_scope",
+              "severity": "medium",
+              "category": "source-mismatch",
+              "location": "Guide metadata and code boundary",
+              "evidence": "The page supports the credential and eight topics but not NS0-165; earlier INSIGHT code evidence remains provisional.",
+              "recommendation": "Confirm code and credential mapping through issuer registration.",
+              "status": "open"
+            }
+          ],
+          "notes": "All eight current topic groups are covered; code identity remains blocked."
+        },
+        {
+          "exam_code": "PMP",
+          "vendor_id": "pmi",
+          "guide_path": "guides/PMP-pmi-project-management-professional.md",
+          "guide_content_sha256": "64f968d01a4e68655a68fd5a7d7fc40ebe01d0201a1ebe8ee87593c8bfd3f514",
+          "blueprint_snapshot_path": "data/objective-snapshots/pmp-official-objectives.txt",
+          "blueprint_snapshot_sha256": "2db3431b890a55ffd7fd4ad13e3a5250f171006963d689d0f3a94fa2d5ffe2f3",
+          "audited_on": "2026-12-21",
+          "verdict": "blocked",
+          "checks": {
+            "official_scope": {
+              "status": "passed",
+              "notes": "Credential identity and scope use retained issuer evidence and state limits."
+            },
+            "objective_coverage": {
+              "status": "blocked",
+              "notes": "The outline confirms three domains, weights, and 26 tasks but omits headings, blocking task-by-task mapping."
+            },
+            "material_claim_support": {
+              "status": "passed",
+              "notes": "Claims distinguish documented behavior from practice; health is not technical support."
+            },
+            "exam_contract_integrity": {
+              "status": "passed",
+              "notes": "Unsupported exam terms are not presented as confirmed."
+            },
+            "technical_coherence": {
+              "status": "passed",
+              "notes": "Explanations and answers are internally consistent."
+            },
+            "volatility_and_lifecycle": {
+              "status": "passed",
+              "notes": "Availability and version limits are visibly bounded."
+            },
+            "lab_safety_and_feasibility": {
+              "status": "passed",
+              "notes": "Practice is scoped; no live product execution is claimed."
+            },
+            "readiness_check_quality": {
+              "status": "passed",
+              "notes": "Original checks and answers are consistent."
+            },
+            "review_evidence_accuracy": {
+              "status": "passed",
+              "notes": "Hashes, sources, dates, and health observations reconcile."
+            },
+            "duplication_and_contamination": {
+              "status": "passed",
+              "notes": "No irrelevant copied material or vendor leakage was found."
+            }
+          },
+          "findings": [
+            {
+              "id": "pmp-task-headings",
+              "check": "objective_coverage",
+              "severity": "medium",
+              "category": "scope-gap",
+              "location": "Scope record and original prompts",
+              "evidence": "The outline lacks all 26 task headings; prompts are original but cannot map per task.",
+              "recommendation": "Retain exact issuer headings and map/review prompts against each task.",
+              "status": "open"
+            }
+          ],
+          "notes": "Domain and contract baseline is supported; task-level mapping remains blocked."
+        }
+      ],
+      "summary": {
+        "guide_count": 6,
+        "pass": 1,
+        "pass_with_notes": 0,
+        "fix_required": 0,
+        "blocked": 5,
+        "open_findings": 11,
+        "closed_findings": 0
+      }
     }
 ]
 }

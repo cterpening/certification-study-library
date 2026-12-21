@@ -5702,6 +5702,82 @@ This is a curated starting point and not a complete list. Pick the resources tha
 | [Goal Seek](https://support.microsoft.com/en-us/excel/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value) and [Forecast Sheet](https://support.microsoft.com/en-us/excel/create-a-forecast-in-excel-for-windows) | Public, Windows Excel for forecast exercise | 25–45 min | Compare target solving and prediction. Include feasibility checks. |
 | [Build a dashboard](https://support.microsoft.com/en-us/excel/create-and-share-a-dashboard-with-excel-and-microsoft-groups) | Public, Excel required to build | 45–75 min | Practice interactive pivots. Group sharing depends on permissions. |
 
+### PMP — Project Management Professional (PMP)
+
+Resource details from the [PMP guide](../guides/PMP-pmi-project-management-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+The list below is a curated starting point, not a complete list or a requirement to consume every resource. Training eligibility and the current exam outline are **VERIFY CURRENT** with PMI.
+
+| Resource | Access | Estimated time |
+|---|---|---:|
+| [PMP 2026 Exam Content Outline](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/pmp/pmp-examination-content-outline.pdf?rev=b8e1618215b74dfc926f5b406567f072) | Public official PDF; use it for the task headings, weights, and contract. | 25–40 minutes for selected reading and a paper exercise (library estimate). |
+| [PMI KICKOFF](https://www.pmi.org/learning/free-online-courses/) | Free PMI course listing; sign-in may be required. Do not assume it grants PMP application hours. | 45 minutes (provider estimate). |
+| [PMBOK Guide, Eighth Edition overview](https://www.pmi.org/standards/pmbok) | Public overview; full guide access depends on purchase or membership. | 25–40 minutes for selected reading and a paper exercise (library estimate). |
+
+### LCAE — LangChain Certified Agent Engineer (LCAE)
+
+Resource details from the [LCAE guide](../guides/LCAE-langchain-certified-agent-engineer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. Current course completion rules and exam terms are **VERIFY CURRENT** with LangChain Academy.
+
+| Resource | Access | Estimated time |
+|---|---|---:|
+| [LangChain Academy certification page](https://academy.langchain.com/pages/certifications-lcae) | Public issuer page; confirms the four weighted domains and published exam terms. | 15–25 minutes for scope and contract review (library estimate). |
+| [LangSmith Essentials](https://academy.langchain.com/courses/quickstart-langsmith-essentials) | Academy lists this course as free; sign-in may be required, and model API use may incur charges. | 2 hours (provider estimate). |
+| [LangGraph durable execution](https://docs.langchain.com/oss/python/langgraph/durable-execution) | Public docs; practical work requires an authorized environment. | 25–40 minutes for selected reading and a paper exercise (library estimate). |
+| [LangGraph interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) | Public docs; check persistence and SDK setup before adapting examples. | 20–35 minutes for selected reading and a paper exercise (library estimate). |
+
+### NS0-165 — NetApp Certified Data Administrator, ONTAP
+
+Resource details from the [NS0-165 guide](../guides/NS0-165-netapp-certified-data-administrator-ontap.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. The two product links below are selected references from the earlier research packet and were not reopened during this conversion. Check their release applicability before following procedures.
+
+| Resource | Access | Estimated time |
+|---|---|---:|
+| [NetApp ONTAP Data Administrator certification page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/) | Public issuer page; current code and assessment terms remain to be confirmed. | 15–25 minutes (library estimate). |
+| [Add a volume with ONTAP System Manager](https://docs.netapp.com/us-en/ontap/task_admin_add_a_volume.html) | Public documentation; hands-on work requires an authorized environment. | 20–35 minutes for selected reading and a paper exercise (library estimate). |
+| [Manage and monitor storage VMs with System Manager](https://docs.netapp.com/us-en/ontap/task-svm-admin-dashboard-sm.html) | Public documentation; dashboard starts with ONTAP 9.19.1 in the captured reference. | 20–30 minutes for selected reading and a paper exercise (library estimate). |
+
+### D-PSTE-DY-00 — Dell PowerStore 5.x Deploy
+
+Resource details from the [D-PSTE-DY-00 guide](../guides/D-PSTE-DY-00-dell-powerstore-5-deploy.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. The two product links are selected references from earlier research and were not reopened during this conversion. Confirm the exact model and PowerStoreOS release before following steps.
+
+| Resource | Access | Estimated time |
+|---|---|---:|
+| [Dell exam listing for D-PSTE-DY-00](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-DY-00) | Official issuer listing; direct content was inaccessible in this review. | 10–20 minutes to retry and compare scope (library estimate). |
+| [PowerStore Initial Configuration Wizard](https://www.dell.com/support/manuals/en-us/powerstore-500t/pwrstr-ntwkg-init-deploy/initial-configuration-wizard?guid=guid-460a7fb5-1c46-412c-9229-237c26db6eeb&lang=en-us) | Public Dell documentation; indexed under PowerStore 500T. | 20–30 minutes for selected reading and a paper exercise (library estimate). |
+| [Dell PowerStore Manager overview](https://www.dell.com/en-us/infohub/articles/dell-powerstore-manager-overview-1) | Public overview; confirm current navigation and feature availability for the deployed release. | 30–45 minutes for selected reading and a paper exercise (library estimate). |
+
+### CLOUDFLARE-APPSEC-ASSOCIATE — Cloudflare Application Security Associate
+
+Resource details from the [CLOUDFLARE-APPSEC-ASSOCIATE guide](../guides/CLOUDFLARE-APPSEC-ASSOCIATE-cloudflare-application-security-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. The issuer outline and event availability remain **VERIFY CURRENT**.
+
+| Resource | Access | Estimated time |
+|---|---|---:|
+| [Cloudflare certifications](https://learn.cloudflare.com/pages/certifications) | Official page; JavaScript shell did not expose detailed scope during this review. | 10–20 minutes to retry and compare current assessment details (library estimate). |
+| [WAF getting started](https://developers.cloudflare.com/waf/get-started/) | Public vendor documentation; use an authorized zone for hands-on work. | 20–30 minutes for selected reading and a paper exercise (library estimate). |
+| [Security Events](https://developers.cloudflare.com/waf/analytics/security-events/) | Public vendor documentation; plan, sampling, and retention can limit visible data. | 20–30 minutes for selected reading and a paper exercise (library estimate). |
+| [Security Analytics](https://developers.cloudflare.com/waf/analytics/security-analytics/) | Public vendor documentation; check plan and sampling behavior before interpreting counts. | 20–30 minutes for selected reading and a paper exercise (library estimate). |
+
+### CCDAK — Confluent Certified Developer for Apache Kafka
+
+Resource details from the [CCDAK guide](../guides/CCDAK-confluent-certified-developer-apache-kafka.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. The current issuer scope and contract remain **VERIFY CURRENT**.
+
+| Resource | Access | Estimated time |
+|---|---|---:|
+| [CCDAK training and certification listing](https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r) | Official issuer listing; no readable syllabus was exposed in this review. | 10–20 minutes to retry and check current assessment terms (library estimate). |
+| [Send a first event to Apache Kafka](https://developer.confluent.io/courses/apache-kafka/get-started-hands-on/) | Public tutorial; practice requires Confluent Cloud access and CLI, with possible charges. | 20–35 minutes for selected reading and a paper exercise (library estimate). |
+| [Apache Kafka consumer exercise](https://developer.confluent.io/courses/apache-kafka/exercise-kafka-consumers/) | Public lesson; practice needs Python 3 and the course Kafka environment, which may incur cloud charges. | 30–45 minutes for selected reading and a paper exercise (library estimate). |
+| [Kafka consumer client reference](https://docs.confluent.io/platform/current/clients/consumer.html) | Public documentation; check the client and platform versions before adapting configuration. | 25–40 minutes for selected reading and a paper exercise (library estimate). |
+| [Monitor consumer lag](https://docs.confluent.io/platform/current/monitor/monitor-consumer-lag.html) | Public documentation; metrics and dashboards vary by platform and release. | 20–30 minutes for selected reading and a paper exercise (library estimate). |
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.

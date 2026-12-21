@@ -8,7 +8,9 @@
 
 [Issuer course and certification listing](https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate)
 
-The captured issuer page describes introductory GitLab topics. Use the issuer's current course and certification listing to confirm the award and registration route before relying on that description.
+The captured issuer page describes introductory GitLab topics. The catalog seed calls the award **GitLab Certified Fundamentals Associate**, while the saved issuer-derived summary uses **Certified GitLab Fundamentals Associate**. GitLab's broader certification catalog recommends Git Associate and does not resolve whether Fundamentals is an exam, a course-completion award, or a current certification route. The retained page output does not contain a detailed syllabus. The `gitlab-fundamentals` identifier is a library key, not an issuer exam code.
+
+This remains a provider reference rather than a certification guide until GitLab clarifies the award and exposes readable course outcomes or exam objectives. Confirm the award and registration route with the issuer before relying on the introductory-topic description.
 
 ## Certified Git Associate
 

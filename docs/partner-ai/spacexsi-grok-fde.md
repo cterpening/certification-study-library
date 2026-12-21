@@ -7,7 +7,7 @@ description: SpaceX Super Intelligence partner access, program evidence and opti
 
 **Partner accreditation** · SpaceX Super Intelligence (SpaceXSI / xAI) · Checked December 20, 2026
 
-> **Independent AI-assisted reference** · Public evidence checked, human review pending. **VERIFY CURRENT** eligibility and assessment terms with SpaceXSI. Official program terms take precedence.
+> **Independent AI-assisted reference** · Public evidence checked; the partner accreditation's curriculum and assessment terms are not public in the sources reviewed. **VERIFY CURRENT** eligibility and assessment terms with SpaceXSI. Official program terms take precedence.
 
 ## Who can pursue it?
 

@@ -115,15 +115,14 @@
         "references/juniper",
         "references/aruba",
         "references/f5",
-        "references/zscaler",
-        "references/cloudflare"
+        "references/zscaler"
       ]
     },
     {
       "id": "virtualization-recovery",
       "title": "Virtualization, storage and recovery",
       "summary": "Compare hybrid operations, desktop delivery and recovery planning across platforms.",
-      "exam_codes": ["NCP-MCI", "VMCE-PLUS",
+      "exam_codes": ["NCP-MCI", "VMCE-PLUS", "D-PSTE-DY-00", "NS0-165",
         "CV0-004",
         "AZ-104",
         "AZ-140",
@@ -136,8 +135,6 @@
         "references/vmware",
         "references/nutanix",
         "references/veeam",
-        "references/netapp",
-        "references/dell",
         "references/pure-storage",
         "references/citrix"
       ]
@@ -169,7 +166,8 @@
         "SPLK-5001",
         "SPLK-5002",
         "PANW-XDR-ANALYST",
-        "PANW-XSIAM-ANALYST"
+        "PANW-XSIAM-ANALYST",
+        "CLOUDFLARE-APPSEC-ASSOCIATE"
       ],
       "exercise": "Use a fictional unusual login report. Build an evidence timeline, state a benign alternative and specify when to escalate.",
       "related_pages": [
@@ -207,11 +205,11 @@
         "DEA-C01",
         "GOOGLE-PROFESSIONAL-DATA-ENGINEER",
         "DATABRICKS-DATA-ENGINEER-ASSOCIATE",
-        "DP-600"
+        "DP-600",
+        "CCDAK"
       ],
       "exercise": "Sketch a pipeline for retail orders. Decide what to do with duplicates, late arrivals and a change to the event schema.",
       "related_pages": [
-        "references/confluent",
         "references/elastic"
       ]
     },
@@ -226,11 +224,11 @@
         "GH-600",
         "AI-300",
         "AI-500",
-        "AB-100"
+        "AB-100",
+        "LCAE"
       ],
       "exercise": "Choose a business task, write a measurable acceptance test and define when the agent must hand work to a person.",
       "related_pages": [
-        "references/langchain",
         "learning-journeys/copilot-studio",
         "learning-journeys/foundry",
         "learning-journeys/frontier-transformation-engineer"
@@ -240,7 +238,7 @@
       "id": "enterprise-transformation",
       "title": "Enterprise architecture and transformation",
       "summary": "Link business outcomes, project delivery and operating controls to architecture decisions.",
-      "exam_codes": ["OGEA-101",
+      "exam_codes": ["OGEA-101", "PMP",
         "AB-730",
         "AB-731",
         "AB-100",
@@ -251,7 +249,6 @@
       "exercise": "Write a decision record for a modernization project. Compare two options, identify a budget owner and define a benefit to measure after launch.",
       "related_pages": [
         "references/open-group",
-        "references/pmi",
         "references/peoplecert",
         "references/sap"
       ]

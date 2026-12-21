@@ -124,6 +124,33 @@
       "reason": "The December 8 Actions runner received HTTP 403 from both Cisco exam pages. Local reads on December 20 succeeded. On this exact denial, manually compare the Cisco overview and linked blueprint. Other failures remain errors.",
       "review_route": "docs/SOURCE-FRESHNESS.md",
       "last_reviewed": "2026-12-20"
+    },
+    {
+      "codes": [
+        "D-PSTE-DY-00"
+      ],
+      "expected_error": "ValueError: Could not find a readable Dell exam outline",
+      "reason": "The official Dell Learning exam listing was inaccessible in the December 21, 2026 review. The study guide preserves four weighted domains from an earlier indexed issuer outline and does not treat the current page or link health as scope verification.",
+      "review_route": "docs/SOURCE-FRESHNESS.md",
+      "last_reviewed": "2026-12-21"
+    },
+    {
+      "codes": [
+        "CLOUDFLARE-APPSEC-ASSOCIATE"
+      ],
+      "expected_error": "ValueError: Could not find Cloudflare certification scope",
+      "reason": "The Cloudflare University page returned a JavaScript shell on December 21, 2026. The saved high-level capability summary is not a detailed objective baseline.",
+      "review_route": "docs/SOURCE-FRESHNESS.md",
+      "last_reviewed": "2026-12-21"
+    },
+    {
+      "codes": [
+        "CCDAK"
+      ],
+      "expected_error": "ValueError: Could not find Confluent certification objectives",
+      "reason": "The official course listing exposed no readable syllabus on December 21, 2026. The local broad capability statement and selected Kafka exercises do not establish complete exam scope.",
+      "review_route": "docs/SOURCE-FRESHNESS.md",
+      "last_reviewed": "2026-12-21"
     }
   ]
 }

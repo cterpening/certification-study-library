@@ -8,14 +8,14 @@ Every study guide is generated or substantially developed with AI. The project's
 
 ## What the review labels mean
 
-A guide can be live while checks are still underway. Labels describe the evidence for the current version. A second pass can find an unresolved question, so counting passes alone would be misleading.
+An **AI draft** is still being prepared and is not published in the site catalog. A guide only appears in the catalog after it is published as a draft or has passed the source and objective checks below. Labels describe the evidence for the current version. A second pass can find an unresolved question, so counting passes alone would be misleading.
 
 | Label | How to use it |
 |---|---|
-| Published draft | This AI-assisted guide is available to read. The full set of source and objective checks is incomplete. Start with the official outline. |
-| Sources + objectives checked | The dated version passed checks for coverage, citations, changing details, tracked links and exam integrity. Check the date before relying on product behavior. |
-| Review required | Something changed or a question remains open. The [review queue](https://cterpening.github.io/certification-study-library/review-queue/) shows what a follow-up checked and what still needs attention. |
-| Community reviewed | A contributor also reviewed the entire guide and recorded the result. |
+| Published draft | This AI-assisted guide is live, but the full source and objective checks are incomplete. Start with the official outline. |
+| Sources + objectives checked | The dated version completed the defined checks for objective coverage, citations, changing details, tracked links and exam integrity. This records a completed validation pass; it does not claim a human review or a fixed number of passes. Check the date before relying on product behavior. |
+| Review required | A known change or open evidence question needs follow-up. The [review queue](https://cterpening.github.io/certification-study-library/review-queue/) records the specific issue and what still needs attention. This label does not itself request a human review. |
+| Community reviewed | A contributor completed and recorded a review of the entire guide. Only guides with this explicit label have a recorded human review. |
 | Retired | The exam is closed. Use the guide for historical context and check for a replacement before studying. |
 
 A provider listing or a source link is a starting point. It carries no guide review rating. **Follow-up** on the review queue means a later comparison with recorded evidence. A working link alone cannot confirm an explanation or a lab.
