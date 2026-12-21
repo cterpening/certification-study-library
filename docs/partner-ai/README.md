@@ -5,7 +5,7 @@ description: Compare partner exams, restricted credentials and public learning r
 
 # AI credential access comparison
 
-> **Independent AI-assisted reference** · Public sources checked, human review pending. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
+> **Independent AI-assisted reference** · Public sources checked. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
 
 **Access checked December 20, 2026.** Anyone with a suitable personal account can start the public Academy courses. Claude exams require an eligible partner employer. OpenAI Certified requires a workspace invitation. SpaceXSI documents a partner accreditation for Grok.
 

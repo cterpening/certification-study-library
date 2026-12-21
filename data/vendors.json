@@ -188,7 +188,7 @@
       "id": "anthropic",
       "name": "Anthropic",
       "certification_url": "https://anthropic-partners.skilljar.com/page/faq-certifications",
-      "objective_adapter": null
+      "objective_adapter": "exam-guide-pdf"
     },
     {
       "id": "openai",

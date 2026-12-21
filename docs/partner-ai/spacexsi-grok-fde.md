@@ -52,3 +52,29 @@ and changes to selected wording prompt review. Link changes without a
 text change can go undetected. A page moving or disappearing alone does
 not establish that the program ended. Partner-only changes may be invisible
 to public checks.
+
+## Independent practice
+
+These exercises use fictional data. The issuer has not supplied a public objective map we could verify. These are learning suggestions only.
+
+### Shipment lookup contract
+
+A model can propose a function call. The application validates the arguments, authorizes the lookup and returns a result associated with that call. Expose a read-only lookup and distinguish missing input, no match and an unavailable delivery estimate.
+
+Use three fictional tool results and underline every date in each resulting response. A delayed shipment has no estimated date but a response promises tomorrow. What failed?
+
+**Check your answer** — The proposed date has no source. State the known delay, mark the estimate unavailable and offer an approved follow-up. [Supporting material](https://docs.grok.com/developers/tools/function-calling)
+
+### Tool result correlation
+
+Concurrent lookups require each result to be attached to its originating request before synthesis. Match tool call identifiers independently of result arrival order and check customer access before disclosure.
+
+Swap the completion order of two mock responses and compare identifiers. Two shipment replies arrive in reverse order. Which record belongs in the first answer?
+
+**Check your answer** — Use the result carrying the matching tool call identity and verified shipment context. Arrival order cannot establish ownership. [Supporting material](https://docs.grok.com/developers/tools/function-calling)
+
+### Suggested reading
+
+- [Grok developer overview](https://docs.grok.com/overview) — Sketch a fictional support request and label user input, application responsibilities, model output and the records needed for verification. Public first-party reading. No live calls needed for this exercise. About 15–25 minutes for reading and a paper exercise (library estimate). Optional public background only. The partner accreditation curriculum remains unverified.
+
+- [Grok function calling](https://docs.grok.com/developers/tools/function-calling) — Design a read-only shipment lookup on paper. Compare a valid tracking number, a missing value and a delayed shipment with no estimate. Reject unsupported delivery promises. Public first-party reading. No live calls needed for this exercise. About 30–40 minutes for reading and a paper exercise (library estimate). Independent practice only. No approved accreditation assessment format or individual registration is established.

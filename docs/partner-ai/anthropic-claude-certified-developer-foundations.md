@@ -5,7 +5,7 @@ description: Exam access, scheduling evidence and independent preparation for Cl
 
 # Claude Certified Developer – Foundations
 
-> **Independent AI-assisted reference** · Public sources checked, human review pending. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
+> **Independent AI-assisted reference** · Public sources checked. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
 
 🟠 **Restricted access** · Claude Partner Network · December 20, 2026
 
@@ -17,9 +17,11 @@ The FAQ lists 70 questions, including 10 unscored.
 The July 2026 guide lists 53 questions. Use the newer FAQ for scheduling and check your confirmation. The guide describes multiple-choice and multiple-response items and 12 months of validity.
 The public materials reviewed do not require a prior certification.
 
+[Study guide with domain exercises and answer key](../../guides/CCDV-F-claude-certified-developer-foundations.md)
+
 ## CCDV-F domain practice
 
-The [July 2026 exam guide](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf) linked from [Partner Academy](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) supplies the weights. The exercises are independent suggestions for each domain. Detailed task coverage remains unreviewed.
+The [July 2026 exam guide](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf) linked from [Partner Academy](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) supplies the weights. The exercises are independent suggestions for each domain. The map covers public domains.
 
 | Domain | Weight | Practice with fictional data |
 |---|---:|---|

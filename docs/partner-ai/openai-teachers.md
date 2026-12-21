@@ -5,7 +5,7 @@ description: Public K–12 course, OpenAI badge requirements and a classroom exe
 
 # ChatGPT Foundations for Teachers
 
-> **Independent AI-assisted reference** · Public sources checked, human review pending. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
+> **Independent AI-assisted reference** · Public sources checked. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
 
 🟢 **Publicly available** · 🔵 **Course completion credential** · December 20, 2026
 

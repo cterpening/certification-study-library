@@ -5,7 +5,7 @@ description: Exam access, scheduling evidence and independent preparation for Cl
 
 # Claude Certified Developer – Professional
 
-> **Independent AI-assisted reference** · Public sources checked, human review pending. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
+> **Independent AI-assisted reference** · Public sources checked. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
 
 🟠 **Restricted access** · Claude Partner Network · December 20, 2026
 
@@ -29,3 +29,31 @@ Review a code change that introduces a new tool. List the permissions it needs, 
 Start with Claude Code in action and Model Context Protocol advanced topics in the [public Claude Academy study routes](claude-academy.md).
 
 Simulate an interrupted tool call on a fictional billing service. Replay the same request, then try a different customer with the same operation ID. Show that the first replay cannot duplicate a charge and that the second cannot disclose another customer’s result.
+
+## Independent practice
+
+These exercises use fictional data. The issuer has not supplied a public objective map we could verify. These are learning suggestions only.
+
+### Tool reliability under interruption
+
+An interrupted tool response creates uncertainty about the committed outcome. A safe replay must identify the original caller, operation and payload. Separate status lookup from execution and persist a receipt before confirming a completed operation.
+
+Use two fictional tenants and a common order number. Compare retries, denied requests and a changed payload. An identical order ID appears under a second customer. Is it safe to return the first receipt?
+
+**Check your answer** — Authorize access before returning results and scope replay records to the tenant and operation. A changed request requires a new decision. [Supporting material](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+
+### Regression evidence for code changes
+
+A useful review connects the proposed change with observable behavior, including failure paths. Capture sanitized tool traces and assert effects as well as final text.
+
+Replace a successful tool result with a denied result and inspect the test assertion. The test response says success but no state changed. Why can the suite pass?
+
+**Check your answer** — The test may compare prose only. Add an assertion on the resulting state and verify the denial path cannot report success. [Supporting material](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
+
+### Suggested reading
+
+- [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol) — Compare client and server responsibilities for a read-only lookup. Define expected behavior for rejected input and unavailable resources. Public Claude Academy course. Account for progress. 1 hour (Academy estimate). Introductory Python examples. Professional exam coverage is unconfirmed.
+
+- [Claude tool use overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) — Sketch the tool request, argument checks, execution boundary and returned result. Add cases for denied permission and timeout. Public first-party reading. No live calls needed for this exercise. About 30–45 minutes for reading and a paper exercise (library estimate). The application must independently enforce authorization. Confirm current SDK details before coding.
+
+- [Anthropic engineering guide to agent evaluations](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) — Turn a failed workflow into an evaluation with synthetic inputs, an inspectable trace and a criterion that distinguishes completion from a plausible answer. Public first-party reading. No live calls needed for this exercise. About 40–60 minutes for reading and a paper exercise (library estimate). Engineering practice only. No verified Developer Professional weights follow from this article.

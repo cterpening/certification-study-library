@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Added four Claude partner exam guides, including 30 Architect Foundations task exercises. Added independent practice for Claude Developer Professional, OpenAI AI Foundations, the Applied AI pilot and SpaceXSI Grok without assuming public exam objectives.
+
 - December 21, 2026: Added legacy Splunk Enterprise Security Administrator, IT Service Intelligence Administrator and SOAR Automation Developer guides. Each links the frozen exam blueprint separately from version-specific product documentation.
 
 - December 21, 2026: Added separate guides for AWS DVA-C03, SAP-C03, three Python Institute editions, Terraform Professional 002, Security+ SY0-801 and the announced GES-C03. Older editions remain available.

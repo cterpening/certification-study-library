@@ -2328,12 +2328,12 @@ def read_exam_pdf(payload: bytes) -> str:
 VCDX_BLUEPRINT = "https://docs.broadcom.com/doc/vcdx-architect-exam-blueprint"
 
 
-def scanned_blueprint(payload: bytes) -> str:
-    """The VCDX blueprint consists of scanned pages. Any byte change needs visual review."""
+def scanned_blueprint(payload: bytes, label: str = "VCDX scanned") -> str:
+    """Track the complete edition when a section parser is unavailable. Any byte change needs visual review."""
     if (not payload.startswith(b"%PDF-") or b"%%EOF" not in payload[-1024:]
             or len(payload) > 12 * 1024 * 1024):
         raise ValueError("Invalid VCDX blueprint download")
-    return "VCDX scanned blueprint " + hashlib.sha256(payload).hexdigest()
+    return label + " blueprint " + hashlib.sha256(payload).hexdigest()
 
 
 def fetch_exam_pdf(url: str) -> str:
@@ -2341,12 +2341,16 @@ def fetch_exam_pdf(url: str) -> str:
     request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/pdf"})
     with open_public_https(request, timeout=45, allowed_redirect_hosts=same_site_hosts(hostname)) as response:
         payload = response.read(12 * 1024 * 1024 + 1)
+        if hostname == "everpath-course-content.s3-accelerate.amazonaws.com":
+            return scanned_blueprint(payload, "Claude partner")
         return scanned_blueprint(payload) if url == VCDX_BLUEPRINT else read_exam_pdf(payload)
 
 
 def pdf_sections(text: str) -> tuple[str, list[re.Match]]:
     if re.fullmatch(r"VCDX scanned blueprint [a-f0-9]{64}", text):
         label, pattern = "Document", r"^(VCDX)"
+    elif re.fullmatch(r"Claude partner blueprint [a-f0-9]{64}", text):
+        label, pattern = "Document", r"^(Claude)"
     elif "Domains Covered by the Test" in text and "Citrix" in text:
         label, pattern = "Module", r"\bModule\s+(\d+)\s*:"
     elif "VMware" in text and "6V0-23.26" in text:

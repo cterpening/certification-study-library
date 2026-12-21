@@ -1,0 +1,42 @@
+{
+  "scope": "December 21 public exam outlines and original practice examples. AI-assisted draft. No live labs or exam booking.",
+  "guides": {
+    "CCAO-F": {
+      "guide": "guides/CCAO-F-claude-certified-associate-foundations.md",
+      "guide_sha256_lf": "f50431ade7ae41e397df3ed4bb6db2c133a45e4faa6a11d4277d9480983f3573",
+      "snapshot": "data/objective-snapshots/ccao-f-official-objectives.txt",
+      "objective_sha256": "4b465d545f2d392d4e6e99ab573fa85bee7ce3aaaf970dabb6a216548b76cafa",
+      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "units": 7,
+      "blueprint_sha256": "ddb102d57f4ef82c62767b610e810d68c0320de9644f1c9f3e44a1399cdbacec"
+    },
+    "CCDV-F": {
+      "guide": "guides/CCDV-F-claude-certified-developer-foundations.md",
+      "guide_sha256_lf": "32586815dca490aa0df3d404190006c5ecfd0a5be031389f4fcd50456205858d",
+      "snapshot": "data/objective-snapshots/ccdv-f-official-objectives.txt",
+      "objective_sha256": "bbf0953402592762b6967547a554ead822d2d0e1af27906e8c92def35a6ac24d",
+      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "units": 8,
+      "blueprint_sha256": "8c52679323cb546790d7d663cbbb48ff42f76f813bbe97239dfde5c32c1c32bd"
+    },
+    "CCAR-F": {
+      "guide": "guides/CCAR-F-claude-certified-architect-foundations.md",
+      "guide_sha256_lf": "4b0927f267cc14ebab0aaa3c57ebd5983458438adac0a318bfd69c9d0f46ba58",
+      "snapshot": "data/objective-snapshots/ccar-f-official-objectives.txt",
+      "objective_sha256": "de9c3c1ae076351154c4a4ae3caa90e7b99b5a37ebc3979c22dc2f55e5f0ff9e",
+      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "units": 5,
+      "blueprint_sha256": "9bac07c3e6671e55f6cd0232205340a370e8a13a97e8247237dcb71312bccfc2"
+    },
+    "CCAR-P": {
+      "guide": "guides/CCAR-P-claude-certified-architect-professional.md",
+      "guide_sha256_lf": "f71062cadbbab447823c5153f7756887a130df02e6b4ad97bc484d577998d4bf",
+      "snapshot": "data/objective-snapshots/ccar-p-official-objectives.txt",
+      "objective_sha256": "07efad474789a1ced08bd70f3d7e34de3d18228f1a872b8a2737daa45d916806",
+      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf",
+      "units": 7,
+      "blueprint_sha256": "19a111ae61a07066ebe26f7f2b87744f8266cfc0d47093a1d5bbf61e12dd4221"
+    }
+  },
+  "review": "Fresh-context AI review confirmed the initial eight hashes, weighted scope and access limits. Coordinator revised CCDV-F cost inputs, specified the CCAR-F mechanisms in the exercises, defined technical terms and trimmed the reading-list caveat. Technical evidence supports domains, not individual task verification. No booking, human review or product lab."
+}

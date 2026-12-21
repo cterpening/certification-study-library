@@ -25,6 +25,12 @@ class ExamPdfTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             monitor.scanned_blueprint(b"%PDF-1.7 truncated")
 
+    def test_partner_guide_change_requires_scope_review(self):
+        first = monitor.scanned_blueprint(b"%PDF-1.7 first %%EOF", "Claude partner")
+        second = monitor.scanned_blueprint(b"%PDF-1.7 second %%EOF", "Claude partner")
+        self.assertNotEqual(monitor.pdf_objectives(first), monitor.pdf_objectives(second))
+        self.assertEqual(monitor.pdf_status(first)["unit"], "Document")
+
     def test_reject_login_and_incomplete_documents(self):
         with self.assertRaises(ValueError):
             monitor.read_exam_pdf(b"<html>Login</html>")

@@ -8,7 +8,7 @@ The [November 23, 2026 refresh](docs/research/2026-11-23-library-refresh.md) cov
 
 **Website:** [Browse the searchable study library](https://cterpening.github.io/certification-study-library/)
 
-**December 21, 2026** — The library now tracks 298 certification entries and one partner accreditation across 54 providers, with 266 published study guides. [Explore provider research](docs/references/README.md), [compare AI credentials](docs/partner-ai/README.md), see [recent changes](CHANGELOG.md) or review the [recurring maintenance process](docs/AUTOMATION.md#complete-recurring-maintenance-review).
+**December 21, 2026** — The library now tracks 298 certification entries and one partner accreditation across 54 providers, with 270 published study guides. [Explore provider research](docs/references/README.md), [compare AI credentials](docs/partner-ai/README.md), see [recent changes](CHANGELOG.md) or review the [recurring maintenance process](docs/AUTOMATION.md#complete-recurring-maintenance-review).
 
 > **AI disclosure:** Every study guide is generated or substantially developed with AI from registered public sources. The sources-and-objectives gate is also AI-assisted. Chris reviews guides for the certification he is studying at a given time rather than reviewing every certification in the library. A guide has complete human review only when it is explicitly labeled **Community reviewed**.
 

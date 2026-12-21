@@ -5,7 +5,7 @@ description: A partner-oriented public learning map for Anthropic's partner-gate
 
 # Anthropic Claude Certified Architect, Foundations reference
 
-> **Independent AI-assisted reference** · Public sources checked, human review pending. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
+> **Independent AI-assisted reference** · Public sources checked. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
 
 🟠 **Restricted access** · Claude Partner Network · December 20, 2026
 
@@ -13,9 +13,11 @@ The [certification FAQ](https://anthropic-partners.skilljar.com/page/faq-certifi
 
 **Planning figures** · US$125 before discounts · 120 minutes in a 135-minute appointment · scaled pass score 720 on a 100–1,000 scale.
 
+[Study guide with domain exercises and answer key](../../guides/CCAR-F-claude-certified-architect-foundations.md)
+
 ## CCAR-F domain practice
 
-The [July 2026 exam guide](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf) linked from [Partner Academy](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) supplies the weights. The exercises are independent suggestions for each domain. Detailed task coverage remains unreviewed.
+The [July 2026 exam guide](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf) linked from [Partner Academy](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) supplies the weights. The exercises are independent suggestions for each domain. See the study guide for the task map.
 
 | Domain | Weight | Practice with fictional data |
 |---|---:|---|
