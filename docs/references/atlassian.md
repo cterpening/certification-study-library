@@ -2,7 +2,7 @@
 
 **Atlassian** · Library lookup key **JIRA-CLOUD-ADMIN** · December 20, 2026
 
-> **Independent AI-assisted reference** · Public evidence checked, human review pending. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
+> **Independent AI-assisted reference** · Public evidence checked. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
 [Study guide with domain exercises and answer key](../../guides/JIRA-CLOUD-ADMIN-jira-administration-for-cloud.md)
 

@@ -2,7 +2,7 @@
 
 **GitLab** · Library lookup key **GITLAB-FUNDAMENTALS** · December 20, 2026
 
-> **Independent AI-assisted reference** · Public evidence checked, human review pending. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
+> **Independent AI-assisted reference** · Public evidence checked. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
 [Compare GitLab certifications and partner exams](https://cterpening.github.io/certification-study-library/exams/gitlab/#catalog) · [Partner journey](../learning-journeys/README.md#outside-microsoft)
 

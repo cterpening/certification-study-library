@@ -2,7 +2,7 @@
 
 **The Open Group** · Credential or exam identifier **OGEA-101** · December 20, 2026
 
-> **Independent AI-assisted reference** · Public evidence checked, human review pending. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
+> **Independent AI-assisted reference** · Public evidence checked. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
 ## Access and scope
 

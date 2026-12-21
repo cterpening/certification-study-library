@@ -1,6 +1,6 @@
 # Provider research and watchlist
 
-**December 20, 2026** · Independent AI-assisted review of public issuer materials. **VERIFY CURRENT** terms with the issuer. Human review is pending.
+**December 21, 2026** · Independent AI-assisted review of public issuer materials. **VERIFY CURRENT** terms with the issuer.
 
 The [provider pages](https://cterpening.github.io/certification-study-library/exams/) include 518 catalog listings across 27 providers. These include exam routes, legacy items and course awards. Featured references below also appear in the catalogs.
 
@@ -52,7 +52,7 @@ Start with a role or platform below. Each linked reference covers one representa
 | LangChain | [LangChain Certified Agent Engineer](langchain.md) | Online proctored exam in English. US$99 for 120 minutes with approximately 135 minutes of seat time. The Academy lists free prerequisite courses. |
 | Google for Education | [Gemini Certified Educator](google-education.md) | Google lists free registration and a three-year credential term. Confirm exam duration and account requirements at registration. |
 
-## Course awards and programs to watch
+## Course awards and badges
 
 These programs are outside the certification totals. Follow the linked provider pages for current eligibility. The suggested exercises are independent practice.
 
@@ -82,6 +82,24 @@ The completion certificate requires Unit 1, a use case assignment and the final 
 
 [Program at www.facebook.com](<https://www.facebook.com/business/learn/certification>)
 
+### DeepLearning.AI — Generative AI for Everyone
+
+**Course or badge** · Coursera lists about six hours and a shareable course certificate. Check certificate fees when enrolling.
+
+For a longer sequence, compare the [PyTorch](https://www.deeplearning.ai/specializations/pytorch-for-deep-learning-professional-certificate) and [TensorFlow Developer](https://www.deeplearning.ai/specializations/tensorflow-developer-professional-certificate) professional certificates. These are course programs. Check enrollment terms and the software version before starting.
+
+Andrew Ng covers generative AI capabilities, limitations, prompting and workplace applications.
+
+**Practice** — Rewrite a vague request as a prompt with an audience and output format. Compare each claim with the supplied source text.
+
+**Recheck** — Check the enrollment track for certificate eligibility and monitor for separate assessment programs.
+
+[Program at www.coursera.org](<https://www.coursera.org/learn/generative-ai-for-everyone>) · [Further evidence at www.coursera.org](<https://www.coursera.org/partners/deeplearning-ai>)
+
+## Programs awaiting credential details
+
+These four programs have public learning or partnership information. Individual assessment or enrollment details remain unconfirmed.
+
 ### Mistral AI — Mistral AI learning catalog
 
 **Watch only** · Public events and videos. The course catalog displayed no available courses during this review.
@@ -105,20 +123,6 @@ The public developer hub points to LLM University for enterprise AI study. The p
 **Recheck** — Look for a named partner credential, assessment requirements and a public registration route.
 
 [Program at cohere.com](<https://cohere.com/partners>) · [Further evidence at cohere.com](<https://cohere.com/developers>)
-
-### DeepLearning.AI — Generative AI for Everyone
-
-**Course or badge** · Coursera lists about six hours and a shareable course certificate. Check certificate fees when enrolling.
-
-For a longer sequence, compare the [PyTorch](https://www.deeplearning.ai/specializations/pytorch-for-deep-learning-professional-certificate) and [TensorFlow Developer](https://www.deeplearning.ai/specializations/tensorflow-developer-professional-certificate) professional certificates. These are course programs. Check enrollment terms and the software version before starting.
-
-Andrew Ng covers generative AI capabilities, limitations, prompting and workplace applications.
-
-**Practice** — Rewrite a vague request as a prompt with an audience and output format. Compare each claim with the supplied source text.
-
-**Recheck** — Check the enrollment track for certificate eligibility and monitor for separate assessment programs.
-
-[Program at www.coursera.org](<https://www.coursera.org/learn/generative-ai-for-everyone>) · [Further evidence at www.coursera.org](<https://www.coursera.org/partners/deeplearning-ai>)
 
 ### Perplexity — Computer Implementation Partners pilot
 

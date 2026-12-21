@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Added guides for ITIL Foundation Version 5, HPE campus access, FlashArray, F5 BIG-IP, Zscaler and CrowdStrike. Expanded Dell PowerStore and NetApp ONTAP references with topic exercises and access notes.
+
 - December 21, 2026: Added guides for Nutanix, Veeam, Junos, Okta, SAP and Jira Cloud. GitLab and Cloudflare now include independent exercises. The Jira guide flags the announced January revision.
 
 - December 21, 2026: Added four Claude partner exam guides, including 30 Architect Foundations task exercises. Added independent practice for Claude Developer Professional, OpenAI AI Foundations, the Applied AI pilot and SpaceXSI Grok without assuming public exam objectives.

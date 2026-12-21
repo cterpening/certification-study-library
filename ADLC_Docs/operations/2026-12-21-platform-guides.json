@@ -1,0 +1,60 @@
+{
+  "scope": "December 21 public exam outlines and original practice examples. AI-assisted draft. No live labs or exam booking.",
+  "guides": {
+    "ITIL-FOUNDATION-V5": {
+      "guide": "guides/ITIL-FOUNDATION-V5-itil-foundation-version-5.md",
+      "guide_sha256_lf": "512f8080d7cc992d43b9afcc2d10ee8368104b2c0ed7589c8ecd856c1a4eaad4",
+      "snapshot": "data/objective-snapshots/itil-foundation-v5-official-objectives.txt",
+      "objective_sha256": "0a8b9adfec1c545db2f6642f840736c6fd0e826bb32a8b46c25c52e0f2defc8a",
+      "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+      "units": 9,
+      "scope": "Nine public learning outcomes guide this plan. The issuer does not allocate question counts here."
+    },
+    "HPE6-A85": {
+      "guide": "guides/HPE6-A85-aruba-certified-associate-campus-access.md",
+      "guide_sha256_lf": "10c00a7cd98b714d4726becbd65762940a0da4e7bcc0c086b8dafbdde623f69b",
+      "snapshot": "data/objective-snapshots/hpe6-a85-official-objectives.txt",
+      "objective_sha256": "73241c256837e2353db8aa75a2b180d281a0558672380a5b3af600a13f365f3c",
+      "url": "https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A85?version=6",
+      "units": 5,
+      "scope": "The August 2026 sheet calls this the HPE Network Campus Access Associate Exam. Use the exam identifier to match older Aruba materials."
+    },
+    "FAIS": {
+      "guide": "guides/FAIS-everpure-certified-flasharray-implementation-specialist.md",
+      "guide_sha256_lf": "a11dc8ada4300bbe4a19de588387d6f0103b59a24eab80a64574ab5c52c523ad",
+      "snapshot": "data/objective-snapshots/fais-official-objectives.txt",
+      "objective_sha256": "45cac798c4120c06dfdbaf4efdfd37bdb61d3cf239e43dc7aea59455e40f29f5",
+      "url": "https://customeracademy.purestorage.com/student/activity/2164533-certification-fais",
+      "units": 4,
+      "scope": "These are four implementation stages described in the public course information. Detailed scored tasks and weights were unavailable."
+    },
+    "F5-CA-BIGIP": {
+      "guide": "guides/F5-CA-BIGIP-f5-certified-administrator-big-ip-five-exam-pathway.md",
+      "guide_sha256_lf": "ab189515ff08870c60d1e48a7f127ef211cdf8dfaf6a28bab3f3e61e18485cf3",
+      "snapshot": "data/objective-snapshots/f5-ca-bigip-official-objectives.txt",
+      "objective_sha256": "bb3331e4db8f1742f7713c9079b2d381478fe02cf654d3d7ff5c6bdcf3661ece",
+      "url": "https://support.education.f5.com/hc/en-us/articles/37607208476059-What-is-the-F5-Certified-Administrator-BIG-IP-F5-CA-BIG-IP-certification",
+      "units": 5,
+      "scope": "Plan for five separate exams. Each section represents one component, with its own booking and assessment."
+    },
+    "ZDTA": {
+      "guide": "guides/ZDTA-zscaler-digital-transformation-administrator.md",
+      "guide_sha256_lf": "26a5a8160190b7e339609983e63f6ef8135be240767cfb7d61bf22829a7745eb",
+      "snapshot": "data/objective-snapshots/zdta-official-objectives.txt",
+      "objective_sha256": "6734887d09c3093b0e5207d7f10ca39324dcb39068a856f764fd2765747de5ce",
+      "url": "https://www.zscaler.com/resources/brochures/digital-transformation-admin-blueprint.pdf",
+      "units": 6,
+      "scope": "The short blueprint describes six weighted areas. Verify the full syllabus and access through the issuer."
+    },
+    "CCFA": {
+      "guide": "guides/CCFA-crowdstrike-certified-falcon-administrator.md",
+      "guide_sha256_lf": "89b974a78fe1c55324a65c1ee243f06ea4d4fd9508355dfd7fe2d731fee8609b",
+      "snapshot": "data/objective-snapshots/ccfa-official-objectives.txt",
+      "objective_sha256": "86c5031e30724f5873b7268005330febc16224b651fa22e8aeace143e5d7fe1b",
+      "url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfa-certification-guide.pdf",
+      "units": 8,
+      "scope": "These are defensive administration exercises. Use simulated records for review. Do not change production protections."
+    }
+  },
+  "review": "Fresh-context AI review checked scope and source limitations. Coordinator confirmed 60 additional checks in the guides and 39 in the two study references. Qualified context-only links and delivery details in the Dell and NetApp references. No live lab, human review or exam booking. CCFA 3.7 separates vendor retention from local evidence holds. The current duration needs issuer confirmation."
+}
