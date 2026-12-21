@@ -260,7 +260,7 @@
       "id": "peoplecert",
       "name": "PeopleCert",
       "certification_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "dell",
@@ -272,7 +272,7 @@
       "id": "aruba",
       "name": "HPE Aruba Networking",
       "certification_url": "https://networking-training.hpe.com/",
-      "objective_adapter": null
+      "objective_adapter": "exam-guide-pdf"
     },
     {
       "id": "netapp",
@@ -284,7 +284,7 @@
       "id": "pure-storage",
       "name": "Everpure (Pure Storage)",
       "certification_url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "citrix",
@@ -296,19 +296,19 @@
       "id": "f5",
       "name": "F5",
       "certification_url": "https://support.education.f5.com/hc/en-us/articles/4406742723995-Difference-between-Exams-and-Certifications",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "zscaler",
       "name": "Zscaler",
       "certification_url": "https://www.zscaler.com/zscaler-cyber-academy",
-      "objective_adapter": null
+      "objective_adapter": "exam-guide-pdf"
     },
     {
       "id": "crowdstrike",
       "name": "CrowdStrike",
       "certification_url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
-      "objective_adapter": null
+      "objective_adapter": "exam-guide-pdf"
     },
     {
       "id": "giac",

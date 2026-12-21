@@ -2,7 +2,7 @@
 
 **SAP** · Library lookup key **SAP-ADBTP** · December 20, 2026
 
-> **Independent AI-assisted reference** · Public evidence checked, human review pending. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
+> **Independent AI-assisted reference** · Public evidence checked. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
 [Browse the SAP catalog and additional Professional records](https://cterpening.github.io/certification-study-library/exams/sap/#catalog)
 

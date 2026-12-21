@@ -85151,6 +85151,258 @@
         "JIRA-CLOUD-ADMIN"
       ],
       "notes": "Selected concepts for JIRA-CLOUD-ADMIN. Verify version and implementation details before use."
+    },
+    {
+      "id": "peoplecert-itil-foundation-version-5-official-scope-e9b889e9",
+      "title": "ITIL Foundation (Version 5) official scope",
+      "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+      "publisher": "PeopleCert",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ITIL-FOUNDATION-V5"
+      ],
+      "notes": "Issuer outline or stated preparation scope. Nine public learning outcomes guide this plan. The issuer does not allocate question counts here."
+    },
+    {
+      "id": "peoplecert-itil-version-5-explained-338ae78c",
+      "title": "ITIL Version 5 explained",
+      "url": "https://www.itil.com/Itil-News-and-Announcements/itil-version-5-explained",
+      "publisher": "PeopleCert",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ITIL-FOUNDATION-V5"
+      ],
+      "notes": "Public ITIL overview. High-level framework overview. Check formal definitions in the current Foundation material."
+    },
+    {
+      "id": "peoplecert-transitioning-from-itil-4-to-version-5-2519999c",
+      "title": "Transitioning from ITIL 4 to Version 5",
+      "url": "https://itil.com/Itil-News-and-Announcements/itil-version-5-transition-from-itil-4",
+      "publisher": "PeopleCert",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ITIL-FOUNDATION-V5"
+      ],
+      "notes": "Public ITIL article. Transition article with practitioner commentary. Prior ITIL 4 notes may omit Version 5 terminology."
+    },
+    {
+      "id": "aruba-aruba-certified-associate-campus-access-official-scope-4f29f7d5",
+      "title": "Aruba Certified Associate, Campus Access official scope",
+      "url": "https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A85?version=6",
+      "publisher": "HPE Aruba Networking",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "HPE6-A85"
+      ],
+      "notes": "Issuer outline or stated preparation scope. The August 2026 sheet calls this the HPE Network Campus Access Associate Exam. Use the exam identifier to match older Aruba materials."
+    },
+    {
+      "id": "aruba-hpe-aruba-small-campus-wired-connectivity-2cc58912",
+      "title": "HPE Aruba small campus — Wired connectivity",
+      "url": "https://arubanetworking.hpe.com/techdocs/VSG/docs/020-campus-deploy/campus-small-deploy-330-wired-connectivity/",
+      "publisher": "HPE Aruba Networking",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "HPE6-A85"
+      ],
+      "notes": "Public documentation. Hands-on work requires an authorized environment. The design assumes a particular campus topology and management model. Verify hardware and software compatibility."
+    },
+    {
+      "id": "aruba-hpe-aruba-small-campus-wireless-connectivity-e3411e79",
+      "title": "HPE Aruba small campus — Wireless connectivity",
+      "url": "https://arubanetworking.hpe.com/techdocs/VSG/docs/020-campus-deploy/campus-small-deploy-340-wireless-connectivity/",
+      "publisher": "HPE Aruba Networking",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "HPE6-A85"
+      ],
+      "notes": "Public documentation. Hands-on work requires an authorized environment. The example uses AOS-10 and Aruba Central. Verify the environment before applying configuration details."
+    },
+    {
+      "id": "pure-storage-everpure-certified-flasharray-implementation-sp-2f1160e9",
+      "title": "Everpure Certified FlashArray Implementation Specialist official scope",
+      "url": "https://customeracademy.purestorage.com/student/activity/2164533-certification-fais",
+      "publisher": "Everpure (Pure Storage)",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "FAIS"
+      ],
+      "notes": "Issuer outline or stated preparation scope. These are four implementation stages described in the public course information. Detailed scored tasks and weights were unavailable."
+    },
+    {
+      "id": "pure-storage-everpure-flasharray-block-services-460e15d4",
+      "title": "Everpure FlashArray block services",
+      "url": "https://support.everpuredata.com/r/flasharray-block-services/flasharray-block-services",
+      "publisher": "Everpure (Pure Storage)",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "FAIS"
+      ],
+      "notes": "Public documentation. Hands-on work requires an authorized environment. Architecture overview. Hardware installation and cabling vary by array model."
+    },
+    {
+      "id": "pure-storage-flasharray-and-vmware-native-multipathing-2824e28e",
+      "title": "FlashArray and VMware native multipathing",
+      "url": "https://support.everpuredata.com/r/user-guides-for-vmware-solutions/vmware-native-multipathing-plugin-nmp-configuration?tocId=3BWq151ib_c7Ect_fd~v1A",
+      "publisher": "Everpure (Pure Storage)",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "FAIS"
+      ],
+      "notes": "Public documentation. Hands-on work requires an authorized environment. VMware-specific settings. Confirm host version, supported path policy and storage protocol before applying changes."
+    },
+    {
+      "id": "f5-f5-certified-administrator-big-ip-five-exam-pathway-offic-0af85408",
+      "title": "F5 Certified Administrator, BIG-IP (five-exam pathway) official scope",
+      "url": "https://support.education.f5.com/hc/en-us/articles/37607208476059-What-is-the-F5-Certified-Administrator-BIG-IP-F5-CA-BIG-IP-certification",
+      "publisher": "F5",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "F5-CA-BIGIP"
+      ],
+      "notes": "Issuer outline or stated preparation scope. Plan for five separate exams. Each section represents one component, with its own booking and assessment."
+    },
+    {
+      "id": "f5-big-ip-lab-networking-pools-and-virtual-servers-c8b75f3a",
+      "title": "BIG-IP lab — Networking, pools and virtual servers",
+      "url": "https://clouddocs.f5.com/training/community/adc/html/class7/modules/module01.html",
+      "publisher": "F5",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "F5-CA-BIGIP"
+      ],
+      "notes": "Public documentation. Hands-on work requires an authorized environment. Community lab instructions assume a prepared topology. Confirm release and environment access."
+    },
+    {
+      "id": "f5-big-ip-lab-configure-virtual-servers-and-pools-a6add237",
+      "title": "BIG-IP lab — Configure virtual servers and pools",
+      "url": "https://clouddocs.f5.com/training/community/adc/html/class1/module1/lab1.html",
+      "publisher": "F5",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "F5-CA-BIGIP"
+      ],
+      "notes": "Public documentation. Hands-on work requires an authorized environment. Historical lab references an instructor-provided environment. It does not establish current access or full coverage of all five exams."
+    },
+    {
+      "id": "zscaler-zscaler-digital-transformation-administrator-officia-b8fe32b3",
+      "title": "Zscaler Digital Transformation Administrator official scope",
+      "url": "https://www.zscaler.com/resources/brochures/digital-transformation-admin-blueprint.pdf",
+      "publisher": "Zscaler",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ZDTA"
+      ],
+      "notes": "Issuer outline or stated preparation scope. The short blueprint describes six weighted areas. Verify the full syllabus and access through the issuer."
+    },
+    {
+      "id": "zscaler-zscaler-internet-access-traffic-forwarding-d607c1ad",
+      "title": "Zscaler Internet Access traffic forwarding",
+      "url": "https://help.zscaler.com/downloads/zia/reference-architecture/traffic-forwarding-zscaler-internet-access/traffic-forwarding-in-zscaler-internet-access.pdf",
+      "publisher": "Zscaler",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ZDTA"
+      ],
+      "notes": "Public Zscaler PDF. Reference architecture. Match the method to current platform support and organizational requirements."
+    },
+    {
+      "id": "zscaler-zscaler-private-access-user-to-app-segmentation-35805d7a",
+      "title": "Zscaler Private Access — User-to-app segmentation",
+      "url": "https://www.zscaler.com/resources/reference-architectures/zero-trust-user-to-app-segmentation-zpa.pdf",
+      "publisher": "Zscaler",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ZDTA"
+      ],
+      "notes": "Public Zscaler PDF. Design guidance only. Validate tenant configuration and available features separately."
+    },
+    {
+      "id": "crowdstrike-crowdstrike-certified-falcon-administrator-offic-cdb5de26",
+      "title": "CrowdStrike Certified Falcon Administrator official scope",
+      "url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfa-certification-guide.pdf",
+      "publisher": "CrowdStrike",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCFA"
+      ],
+      "notes": "Issuer outline or stated preparation scope. These are defensive administration exercises. Use simulated records for review. Do not change production protections."
+    },
+    {
+      "id": "crowdstrike-falcon-200-falcon-platform-for-administrators-40e1a776",
+      "title": "FALCON 200 — Falcon Platform for Administrators",
+      "url": "https://www.crowdstrike.com/wp-content/uploads/2023/12/csu-falcon-200-course-syllabus.pdf",
+      "publisher": "CrowdStrike",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCFA"
+      ],
+      "notes": "Public course outline. CrowdStrike University enrollment required for the class. The linked syllabus is historical. Confirm course identifier, duration, prerequisites and training credits before enrollment."
+    },
+    {
+      "id": "crowdstrike-falcon-administrator-learning-path-73c20b82",
+      "title": "Falcon Administrator learning path",
+      "url": "https://www.crowdstrike.com/en-us/resources/infographics/falcon-administrator-learning-path/",
+      "publisher": "CrowdStrike",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCFA"
+      ],
+      "notes": "Public CrowdStrike overview. Full training access may require sign-in. Overview only. Confirm the current learning sequence in CrowdStrike University."
     }
   ]
 }

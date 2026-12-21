@@ -5,7 +5,7 @@
   "notes": "Reviewed zone and region boundaries, the end-to-end booking path, and the shortfall of 20 bookings per minute. Rechecked the episode-specific opening and spoken diagram.",
   "reviewed_at": "2026-11-25T02:01:42.557133+00:00",
   "script_sha256": "59d65cfeb7e9ef7cbba5193ebb0ccdc70a1e25b3562e4f7886d04e66510d93e0",
-  "package_manifest_sha256": "e6426deb893139108b43d6f5a9768c5437851106f7883cc1463ad70497fba423",
+  "package_manifest_sha256": "d177c8f385dac3ad4f1f165efcbcbfceadebc7ea9ea1d9302072b4d7cb332033",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation",
   "package_rebind": {
     "previous_manifest_sha256": "0128dce7ca20366139a6bf667c7f5dfde2bf3091537f23a903e3de8625a42791",

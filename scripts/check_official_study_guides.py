@@ -2332,7 +2332,7 @@ def scanned_blueprint(payload: bytes, label: str = "VCDX scanned") -> str:
     """Track the complete edition when a section parser is unavailable. Any byte change needs visual review."""
     if (not payload.startswith(b"%PDF-") or b"%%EOF" not in payload[-1024:]
             or len(payload) > 12 * 1024 * 1024):
-        raise ValueError("Invalid VCDX blueprint download")
+        raise ValueError("Invalid blueprint download")
     return label + " blueprint " + hashlib.sha256(payload).hexdigest()
 
 
@@ -2343,6 +2343,8 @@ def fetch_exam_pdf(url: str) -> str:
         payload = response.read(12 * 1024 * 1024 + 1)
         if hostname == "everpath-course-content.s3-accelerate.amazonaws.com":
             return scanned_blueprint(payload, "Claude partner")
+        if hostname in {"certification-learning.hpe.com", "www.crowdstrike.com", "www.zscaler.com"}:
+            return scanned_blueprint(payload, "Provider exam")
         return scanned_blueprint(payload) if url == VCDX_BLUEPRINT else read_exam_pdf(payload)
 
 
@@ -2351,6 +2353,8 @@ def pdf_sections(text: str) -> tuple[str, list[re.Match]]:
         label, pattern = "Document", r"^(VCDX)"
     elif re.fullmatch(r"Claude partner blueprint [a-f0-9]{64}", text):
         label, pattern = "Document", r"^(Claude)"
+    elif re.fullmatch(r"Provider exam blueprint [a-f0-9]{64}", text):
+        label, pattern = "Document", r"^(Provider)"
     elif "Domains Covered by the Test" in text and "Citrix" in text:
         label, pattern = "Module", r"\bModule\s+(\d+)\s*:"
     elif "VMware" in text and "6V0-23.26" in text:
@@ -2401,6 +2405,9 @@ def provider_outline(page_html: str) -> list[str]:
         return [data["objId"], *lines[:lines.index("Roles, products and skills")],
                 digest(json.dumps(data["learningJourneys"], sort_keys=True))]
     for start, stop in (
+        ("What will you learn?", "Available languages for the ITIL Foundation"),
+        ("The certification requires passing five exams:", "Was this article helpful?"),
+        ("Exam description", "Prepare for your exam"),
         ("Knowledge Objectives", "Related Courses"),
         ("Exam objectives", "Register for"),
         ("Exam audience", "Refer to these curated resources"),

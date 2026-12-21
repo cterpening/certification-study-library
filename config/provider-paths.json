@@ -8,7 +8,8 @@
         "code": "HPE6-A85",
         "group": "Associate",
         "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "HPE6-A85"
       },
       {
         "title": "Aruba Certified Professional, Campus Access",
@@ -350,7 +351,8 @@
         "code": "CCFA",
         "group": "Falcon",
         "url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "CCFA"
       },
       {
         "title": "CrowdStrike Certified Falcon Responder",
@@ -700,7 +702,8 @@
         "code": null,
         "group": "Administrator",
         "url": "https://education.f5.com/certifications",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "F5-CA-BIGIP"
       },
       {
         "title": "F5 Certified Administrator, NGINX",
@@ -2362,7 +2365,8 @@
         "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
         "code": null,
         "group": "ITIL (Version 5)",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "ITIL-FOUNDATION-V5"
       },
       {
         "title": "ITIL AI Governance (Version 5)",
@@ -2775,7 +2779,8 @@
         "code": "FAIS",
         "group": "Specialist",
         "url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "FAIS"
       },
       {
         "title": "Everpure Certified FlashArray Storage Professional",
@@ -3890,7 +3895,8 @@
         "code": "ZDTA",
         "group": "Administrator",
         "url": "https://www.zscaler.com/it/resources/brochures/certification-candidate-handbook-2026.pdf#page=4",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "ZDTA"
       },
       {
         "title": "Zscaler Digital Transformation Engineer",

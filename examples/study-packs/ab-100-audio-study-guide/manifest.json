@@ -13,11 +13,11 @@
   "objective_path": "data/objective-snapshots/ab-100-official-objectives.txt",
   "content_path": "data/study-content/ab-100-audio-study-guide.json",
   "input_fingerprints": {
-    "config/exams.json": "2baacea92834cd60ea4834d6f08a622f0d12b94da25aedcbdd59bee309a18a74",
+    "config/exams.json": "4666817e99b859aa11b5023712200e1d7d79186c00b274b21126f34d7cba86bc",
     "data/objective-snapshots/ab-100-official-objectives.txt": "cbe7ecb510ab59d0da6f89dbc8f22e7ded45b008d0750c13ee07388ca3717526",
     "data/objective-snapshots/ab-100-official-status.json": "40ae3ced35731157ec8b2d4c5746ebfc960324cad59833e8be7d9c52c95d2d23",
-    "data/source-health.json": "27a1323547690cd1e9eaf3a05aee7e5d7f9e49eee0b9900f061b2ec3df6f65ed",
-    "data/sources.json": "790f6b21ef060a77974945048a96905bb240c6f87c93aa6e56045fe2222a8038",
+    "data/source-health.json": "ad1ad4490588e7df1d4f6b01f60c27fb7fa1b1ddc6319acc9d9c7998e37eac51",
+    "data/sources.json": "a134f2ec096d21b6911c2b5d200d08a1b0bfe1520774bb540e1c56c1291a53f9",
     "data/study-content/ab-100-audio-study-guide.json": "03e347b942d6e8a10a5560f82ee62330109d8a6c10334c602b1d907ad2d864d8",
     "guides/AB-100-agentic-ai-business-solutions-architect.md": "274d851fa38a6448643f7c31d0fb8b933aac03067035dcb9a9e693b8451a375b"
   },

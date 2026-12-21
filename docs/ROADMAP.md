@@ -43,8 +43,8 @@ until its live catalog can be independently enumerated from an official source.
 ## Library-wide publication status
 
 As of December 21, 2026 the [inventory](CERTIFICATION-INVENTORY.md) tracks
-**299 entries across 54 providers**. There are **276 published guides** across 35
-providers and 23 entries without full guides. The [provider references](references/README.md)
+**299 entries across 54 providers**. There are **282 published guides** across 41
+providers and 17 entries without full guides. The [provider references](references/README.md)
 and [partner AI pages](partner-ai/README.md) include shorter resources.
 Only MO-410 lacks both a full guide and a reference while we await public objectives. Four Claude guides map the published domains. CCAR-F also maps all 30 numbered tasks.
 
