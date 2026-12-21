@@ -3,7 +3,6 @@ name: Check certification discovery
 on:
   schedule:
     - cron: "23 13 * * 3" # Weekly catalog comparison, Wednesday UTC
-    - cron: "23 14 1 * *" # Monthly catalogs, announcements, and broader review checklist
   workflow_dispatch:
     inputs:
       mode:
@@ -16,7 +15,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: certification-discovery-${{ github.event.schedule || inputs.mode || 'weekly' }}
+  group: certification-discovery
   cancel-in-progress: false
 
 jobs:
@@ -37,8 +36,12 @@ jobs:
 
       - name: Compare official catalogs
         env:
-          DISCOVERY_MODE: ${{ github.event.schedule == '23 14 1 * *' && 'monthly' || inputs.mode || 'weekly' }}
+          DISCOVERY_MODE: ${{ inputs.mode || 'weekly' }}
         run: |
+          if [[ "$GITHUB_EVENT_NAME" == "schedule" && "$(date -u +%d)" < "08" ]]; then
+            echo 'First week covered by monthly maintenance on the fourth. No duplicate requests sent.' > certification-discovery-report.md
+            exit 0
+          fi
           python3 scripts/check_certification_discovery.py \
             --mode "$DISCOVERY_MODE" \
             --report certification-discovery-report.json \

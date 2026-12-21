@@ -5,7 +5,7 @@ import unittest
 from urllib.error import HTTPError
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from check_certification_discovery import inventory_index, annotate_inventory, canonical, check, compare, extract, merge_baseline, markdown
+from check_certification_discovery import check_catalogs, inventory_index, annotate_inventory, canonical, check, compare, extract, merge_baseline, markdown
 
 
 SOURCE = {"id": "example", "vendor_id": "example", "url": "https://example.com/catalog",
@@ -14,6 +14,28 @@ SOURCE = {"id": "example", "vendor_id": "example", "url": "https://example.com/c
 
 
 class CertificationDiscoveryTests(unittest.TestCase):
+    def test_pacing_and_blocked_hosts_use_no_live_requests(self):
+        sources = [dict(SOURCE, id="one"),
+                   dict(SOURCE, id="other", url="https://elsewhere.example/catalog"),
+                   dict(SOURCE, id="two", url="https://www.example.com/b"),
+                   dict(SOURCE, id="three", url="https://example.com/c")]
+        for status in (401, 403, 429):
+            calls, delays = [], []
+
+            def fetcher(source):
+                calls.append(source["id"])
+                if source["id"] == "two":
+                    raise HTTPError(source["url"], status, "stop", {}, None)
+                return 'Credentials <a href="/certs/one">One</a>'
+
+            rows = check_catalogs(sources, {}, fetcher, delays.append)
+            self.assertEqual([5], delays)
+            self.assertCountEqual(["one", "two", "other"], calls)
+            self.assertEqual([s["id"] for s in sources], [r["id"] for r in rows])
+            self.assertEqual("manual-review", rows[-1]["status"])
+            self.assertIn(f"Skipped after HTTP {status}", rows[-1]["reason"])
+            self.assertEqual("baseline-needed", rows[1]["status"])
+
     def test_inventory_matches_watchlist_evidence_and_journey_checklists(self):
         urls = inventory_index(Path(__file__).resolve().parents[1])
         self.assertIn("editorial:README", urls["https://cohere.com/developers"])

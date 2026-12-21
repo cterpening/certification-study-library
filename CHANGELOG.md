@@ -1,5 +1,7 @@
 # Changelog
 
+- December 20, 2026: Reduced repeat catalog requests by consolidating first-week checks into monthly maintenance, pacing same-host reads and stopping on access denials or rate limits.
+
 - December 20, 2026: Added ten role-based study collections with practice scenarios and links to related credentials and partner journeys. The library now has 23 collections. Clarified access, training and evidence for the new provider references.
 
 - December 20, 2026: Expanded [partner learning journeys](docs/learning-journeys/README.md) with five LevelUp checklists, eight additional listings and weekly monitoring. Updated Frontier with the GitHub exam choice and conflicting time estimates.

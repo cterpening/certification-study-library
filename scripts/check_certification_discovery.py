@@ -12,6 +12,7 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import Request
@@ -244,9 +245,11 @@ def compare(source: dict, items: list[dict], previous: dict | None) -> dict:
 
 
 def check(source: dict, previous: dict | None, fetcher=fetch) -> dict:
+    http_status = None
     try:
         return compare(source, extract(fetcher(source), source), previous)
     except HTTPError as exc:
+        http_status = exc.code
         state = "manual-review" if exc.code in {401, 403, 429} else "error"
         reason = f"HTTP {exc.code}; official catalog review required"
     except ValueError as exc:
@@ -254,7 +257,37 @@ def check(source: dict, previous: dict | None, fetcher=fetch) -> dict:
     except (URLError, TimeoutError, OSError) as exc:
         state, reason = "error", f"Fetch failed ({type(exc).__name__}); retry or review official catalog"
     return {"id": source["id"], "vendor_id": source["vendor_id"], "url": source["url"],
-            "checked_on": date.today().isoformat(), "status": state, "reason": reason}
+            "checked_on": date.today().isoformat(), "status": state, "reason": reason, "http_status": http_status}
+
+
+def check_catalogs(sources, previous, fetcher=fetch, pause=time.sleep):
+    """Check one page at a time per host. Keep the input order in the report."""
+    groups = {}
+    for source in sources:
+        host = (urlsplit(source["url"]).hostname or "").removeprefix("www.")
+        groups.setdefault(host, []).append(source)
+
+    def run_host(group):
+        rows = []
+        blocked = None
+        for source in group:
+            if blocked:
+                rows.append({"id": source["id"], "vendor_id": source["vendor_id"],
+                             "url": source["url"], "contract": contract(source),
+                             "checked_on": date.today().isoformat(), "status": "manual-review",
+                             "reason": f"Skipped after {blocked} on this host. Prior baseline retained."})
+                continue
+            if rows:
+                pause(5)
+            row = check(source, previous.get(source["id"]), fetcher)
+            rows.append(row)
+            if row.get("http_status") in {401, 403, 429}:
+                blocked = f"HTTP {row['http_status']}"
+        return rows
+
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        indexed = {r["id"]: r for rows in pool.map(run_host, groups.values()) for r in rows}
+    return [indexed[s["id"]] for s in sources]
 
 
 def merge_baseline(previous: dict, results: list[dict]) -> dict:
@@ -384,8 +417,7 @@ def main() -> int:
         parser.error("No sources selected for this mode")
     baseline = json.loads(args.baseline.read_text(encoding="utf-8")) if args.baseline.exists() else {"sources": []}
     previous = {row["id"]: row for row in baseline["sources"]}
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        results = list(pool.map(lambda source: check(source, previous.get(source["id"])), sources))
+    results = check_catalogs(sources, previous)
     if args.write:
         args.baseline.parent.mkdir(parents=True, exist_ok=True)
         args.baseline.write_text(json.dumps(merge_baseline(baseline, results), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
