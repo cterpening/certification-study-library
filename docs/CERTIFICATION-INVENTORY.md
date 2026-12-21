@@ -11,8 +11,8 @@ a complete guide is published.
 - [Certification lifecycle and name history](CERTIFICATION-LIFECYCLE.md) shows
   recorded update/release dates, retirements, replacements and aliases.
 - `config/exams.json` contains credentials with complete study guides and the
-  metadata needed to publish and monitor those guides. The site's study guide
-  catalog is limited to these entries.
+  metadata needed to publish and monitor those guides. The guide count includes only these entries.
+  Provider pages can also link to certification references and public courses.
 
 An entry in the seed catalog means “research or enrich this credential.” Its
 inventory row is visible on the site, but that does not mean a guide exists or
@@ -21,6 +21,20 @@ published guide to have a seed, while research-only seeds remain valid inventory
 entries without a full guide.
 
 [November 23, 2026 library refresh and per-certification evidence](research/2026-11-23-library-refresh.md)
+
+## Access and reference labels
+
+Certification references appear under the same providers as full guides. They
+summarize the known requirements and available preparation. **Availability
+unverified** means current enrollment or booking could not be confirmed.
+Access restrictions are shown alongside each reference. Courses and completion
+badges stay outside the certification inventory.
+
+The [OpenAI and Anthropic comparison](partner-ai/README.md) covers seven
+inventory entries. OPENAI-AI-FOUNDATIONS, OPENAI-APPLIED-AI-FOUNDATIONS-PILOT
+and CLAUDE-DEVELOPER-PROFESSIONAL are local lookup keys. The other four
+entries use published exam codes. Vendors without published guides can set
+`objective_adapter` to `null` until their first guide requires monitoring.
 
 ## Current coverage baseline
 

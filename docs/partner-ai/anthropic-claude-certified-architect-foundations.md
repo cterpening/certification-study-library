@@ -404,6 +404,6 @@ architect/developer/seller certifications; Partner Academy metadata changes;
 public Claude Academy course, duration, or badge changes; platform availability
 changes; and material API, agent, evaluation, security, or data-control changes.
 
-Keep the page outside `config/exams.json` and `CERTIFICATIONS.txt` until the
+The inventory lists CCAR-F. Keep the page outside `config/exams.json` until the
 public July 2026 blueprint has a dated official snapshot, objective adapter,
 complete guide mapping, and the repository's required content checks. The domain table covers the high-level scope only.

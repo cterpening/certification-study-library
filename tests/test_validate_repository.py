@@ -74,6 +74,22 @@ class RepositoryValidationTests(unittest.TestCase):
         self.assertEqual([], errors)
         self.assertEqual(expected, set(catalogs))
 
+    def test_published_guide_vendor_still_requires_an_objective_adapter(self) -> None:
+        original_load = validator.load_json
+
+        def load(path, errors):
+            value = original_load(path, errors)
+            if path == validator.ROOT / "data/vendors.json":
+                for vendor in value["vendors"]:
+                    if vendor["id"] == "github":
+                        vendor["objective_adapter"] = None
+            return value
+
+        errors = []
+        with patch.object(validator, "load_json", side_effect=load):
+            validator.validate_catalogs(errors)
+        self.assertIn("Vendor github needs an objective_adapter", errors)
+
     def test_every_catalog_rejects_bad_shape_before_semantic_validation(self) -> None:
         original_load = validator.load_json
         for catalog_path in validator.CATALOG_SCHEMAS:

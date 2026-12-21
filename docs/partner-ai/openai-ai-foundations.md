@@ -26,7 +26,7 @@ the source of truth and treat this page as preparation and technical context.
 | AI Foundations certification | Announced and in limited rollout | OpenAI says completion can earn a job-ready-skills certification and contribute toward a broader OpenAI Certification. |
 | Current access | Invite-only for eligible ChatGPT Enterprise and Edu workspaces | Contact the OpenAI account representative; a workspace admin must enable OpenAI Certified before an eligible learner connects it. |
 | Delivery and credential services | OpenAI Certified in ChatGPT, powered by Coursera; eligible credentials distributed through Credly | A Coursera account is required for the certification experience and a Credly account is required to receive the credential. |
-| Stable exam or assessment code | Not found | Do not invent a code for catalogs, scripts, or résumés. |
+| Stable exam or assessment code | Not found | OPENAI-AI-FOUNDATIONS is a library lookup key only. Use the issuer’s title on résumés. |
 | Published objective list and weights | Not found | The learning areas below are editorial, not official domains. |
 | Candidate profile or prerequisites | Broad workforce skills are described; no stable formal candidate profile was found | Authorized program instructions override this page. |
 | Assessment mechanics | The app supports assessments and OpenAI's help page refers to a final assessment, but no AI Foundations-specific public format or scoring contract was found | Do not infer item types, question count, score, or retake policy from general app examples. |
@@ -388,6 +388,5 @@ Check this page weekly for the following changes:
 - renamed or deprecated core APIs and agent/evaluation guidance; and
 - data-control, safety, or production guidance that changes the learning map.
 
-Until the first four contract items appear, keep this page outside the generated
-exam catalog and `CERTIFICATIONS.txt`. That machine-readable boundary prevents a
-downstream script from treating an announced course as a fully specified exam.
+The inventory tracks this credential with a library key. Keep it outside
+`config/exams.json` until an official assessment contract supports a full guide.

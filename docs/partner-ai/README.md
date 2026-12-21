@@ -1,9 +1,9 @@
 ---
-title: Partner AI certification references
+title: OpenAI and Anthropic access comparison
 description: Compare partner exams, restricted credentials and public learning routes.
 ---
 
-# Partner AI certification references
+# OpenAI and Anthropic access comparison
 
 > **Independent AI-assisted reference** · Public sources checked, human review pending. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
 
@@ -32,4 +32,4 @@ All five exams in the [partner FAQ](https://anthropic-partners.skilljar.com/page
 | [Claude Certified Architect – Foundations](anthropic-claude-certified-architect-foundations.md) | US$125 | CCAR-F · July 2026 guide and domain practice |
 | [Claude Certified Architect – Professional](anthropic-claude-certified-architect-professional.md) | US$175 | CCAR-P · July 2026 guide and domain practice |
 
-These references sit outside the guide count. Domain exercises are independent practice. No gated questions or private course materials are included.
+The seven certification references count toward the inventory. Full guide counts exclude these references and all course badges. Domain exercises are independent practice. No gated questions or private course materials are included.

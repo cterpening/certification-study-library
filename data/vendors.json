@@ -183,6 +183,18 @@
       "credential_platform": "Oracle University",
       "certification_url": "https://education.oracle.com/midtier/html/OUCollectionsProducts/pillar.html",
       "objective_adapter": "oracle-learning-path"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "certification_url": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+      "objective_adapter": null
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "certification_url": "https://help.openai.com/en/articles/20001151-openai-certified-app",
+      "objective_adapter": null
     }
   ]
 }

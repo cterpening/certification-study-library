@@ -84,15 +84,7 @@ class SitePreparationTests(unittest.TestCase):
             "Frontier Transformation Engineer: docs/learning-journeys/frontier-transformation-engineer.md",
             nav,
         )
-        self.assertIn("Partner AI references:", nav)
-        self.assertIn(
-            "OpenAI AI Foundations: docs/partner-ai/openai-ai-foundations.md",
-            nav,
-        )
-        self.assertIn(
-            "Claude Certified Architect, Foundations: docs/partner-ai/anthropic-claude-certified-architect-foundations.md",
-            nav,
-        )
+        self.assertNotIn("Partner AI references:", nav)
 
     def test_navigation_and_homepage_use_registered_vendors(self) -> None:
         terraform_exam = dict(
@@ -107,7 +99,7 @@ class SitePreparationTests(unittest.TestCase):
         self.assertIn('"HashiCorp": exams/hashicorp.md', nav)
         self.assertNotIn("exams/microsoft.md", nav)
         homepage = prepare_site.render_homepage(
-            "{{TRACK_CARDS}} {{REFERENCE_CARDS}} {{GUIDE_COUNT}} {{SOURCE_COUNT}} "
+            "{{TRACK_CARDS}} {{GUIDE_COUNT}} {{SOURCE_COUNT}} "
             "{{COLLECTION_CARDS}} {{GENERATED_DATE}}",
             [terraform_exam],
             [],
@@ -117,25 +109,42 @@ class SitePreparationTests(unittest.TestCase):
         self.assertIn("track-card--hashicorp", homepage)
         self.assertIn("TERRAFORM-ASSOCIATE-004", homepage)
         self.assertNotIn("track-card--microsoft", homepage)
-        self.assertIn("OpenAI — AI Foundations", homepage)
-        self.assertIn("🟠 Restricted access", homepage)
-        self.assertIn("🟢 Publicly available", homepage)
-        self.assertIn("🔵 Course completion", homepage)
-        self.assertIn("Anthropic — Claude Certified Architect, Foundations", homepage)
+        self.assertNotIn("track-card--openai", homepage)
 
-    def test_partner_navigation_covers_all_published_references(self) -> None:
-        expected = {path.stem for path in (prepare_site.ROOT / "docs/partner-ai").glob("*.md")}
-        self.assertEqual(expected, {slug for _, slug in prepare_site.PARTNER_PAGES})
-        for slug in expected:
-            self.assertIn(f"docs/partner-ai/{slug}.md", prepare_site.PUBLIC_DOCUMENTS)
-
-    def test_catalog_keeps_partner_references_separate_from_guides(self) -> None:
-        catalog = prepare_site.render_catalog(self.exams, self.vendors)
-
-        self.assertIn("## Certification references", catalog)
-        self.assertIn("OpenAI — AI Foundations", catalog)
-        self.assertIn("Anthropic — Claude Certified Architect, Foundations", catalog)
-        self.assertIn("../docs/partner-ai/", catalog)
+    def test_references_share_vendor_routes_and_preserve_guide_counts(self) -> None:
+        vendors = prepare_site.read_json(ROOT / "data/vendors.json")["vendors"]
+        seeds = prepare_site.read_json(ROOT / "config/certification-seeds.json")["certifications"]
+        prepare_site.attach_references(vendors, seeds)
+        nav = prepare_site.render_nav(self.exams, [], vendors)
+        homepage = prepare_site.render_homepage(
+            "{{GUIDE_COUNT}} guides {{TRACK_CARDS}}", self.exams, [], 1, vendors
+        )
+        self.assertTrue(homepage.startswith("1 guides "))
+        catalog = prepare_site.render_catalog(self.exams, vendors)
+        inventory = prepare_site.render_certification_inventory(seeds, self.exams, vendors)
+        for vendor_id, name, count in [("anthropic", "Anthropic", 5), ("openai", "OpenAI", 2)]:
+            vendor = next(v for v in vendors if v["id"] == vendor_id)
+            self.assertEqual(count, len(vendor["references"]))
+            self.assertIn(f'"{name}": exams/{vendor_id}.md', nav)
+            self.assertEqual(1, homepage.count(f'href="exams/{vendor_id}/"'))
+            self.assertIn(f"## {name} {{#{vendor_id}}}", catalog)
+            page = prepare_site.render_vendor_catalog(vendor, self.exams, vendors)
+            self.assertNotIn("Open guide", page)
+            for item in vendor["references"]:
+                ref = item["reference"]
+                path = f"docs/partner-ai/{ref['slug']}"
+                self.assertIn(f'href="../../{path}/"', page)
+                self.assertIn(f'href="../{path}/"', catalog)
+                self.assertIn(f"[Open reference](../{path}.md)", inventory)
+                self.assertIn(ref["access"], page)
+                self.assertIn(ref["access"], inventory)
+                if ref.get("library_key"):
+                    self.assertIn(item["exam_code"] + " (library key)", inventory)
+            for title, slug, _ in vendor["courses"]:
+                self.assertIn(title, page)
+                self.assertNotIn(f"{slug}.md", inventory)
+        expected = {p.relative_to(ROOT).as_posix() for p in (ROOT / "docs/partner-ai").glob("*.md")}
+        self.assertEqual(expected, {"docs/partner-ai/README.md", *prepare_site.reference_documents(vendors)})
 
     def test_collection_cards_link_to_generated_collection_page(self) -> None:
         card = prepare_site.render_collection_card(self.collections[0])

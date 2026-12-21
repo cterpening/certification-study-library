@@ -152,6 +152,7 @@ CERTIFICATION_SEED_STATUSES = {
     "beta",
     "legacy",
     "announced",
+    "availability-unverified",
     "retirement-announced",
     "retired",
 }
@@ -1751,6 +1752,8 @@ def validate_catalogs(errors: list[str]) -> None:
         errors.append("config/collections.json must contain a non-empty collections array")
         return
 
+    guide_vendors = {exam.get("vendor_id") for exam in exams
+                     if isinstance(exam, dict) and isinstance(exam.get("vendor_id"), str)}
     vendor_ids: set[str] = set()
     for vendor in vendors:
         if not isinstance(vendor, dict):
@@ -1766,6 +1769,10 @@ def validate_catalogs(errors: list[str]) -> None:
         if not valid_public_url(vendor.get("certification_url")):
             errors.append(f"Invalid certification URL for vendor: {vendor_id}")
         adapter = vendor.get("objective_adapter")
+        # Inventory-only vendors have no guide objectives to fetch.
+        if (adapter is None and "objective_adapter" in vendor
+                and isinstance(vendor_id, str) and vendor_id not in guide_vendors):
+            continue
         if not isinstance(adapter, str) or not adapter:
             errors.append(f"Vendor {vendor_id} needs an objective_adapter")
         elif adapter not in OBJECTIVE_ADAPTER_NAMES:
