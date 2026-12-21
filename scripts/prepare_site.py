@@ -946,7 +946,7 @@ def render_homepage(
         if references:
             accreditation_count = sum(map(is_accreditation, references))
             cert_count = len(references) - accreditation_count
-            if cert_count:
+            if cert_count and not vendor_record.get("paths"):
                 summary.append(f"{cert_count} certification reference" + ("s" if cert_count != 1 else ""))
             if accreditation_count:
                 summary.append(f"{accreditation_count} partner accreditation" + ("s" if accreditation_count != 1 else ""))
@@ -1082,7 +1082,13 @@ def public_review_text(markdown):
     markdown = markdown.replace(" and pending human review", "")
     markdown = markdown.replace(" is awaiting human review", " is a draft")
     markdown = markdown.replace("Same-context AI review leaves human review pending.", "The same AI context performed this review.")
-    pending = r"(?:independent )?human review (?:(?:is|remains) )?pending"
+    markdown = markdown.replace("paid interiors andhuman review remain pending", "paid interiors remain pending")
+    markdown = markdown.replace("Full technical and human review remain pending", "Full technical review remains pending")
+    markdown = re.sub(r"; independent\s+and\s+human reviews? remain pending", "", markdown, flags=re.I)
+    markdown = re.sub(r" (?:and|plus) (?:independent )?human review (remain|are) pending",
+                      r" \1 pending", markdown, flags=re.I)
+    markdown = markdown.replace("AI review retains human review as pending", "AI review covers this scope only")
+    pending = r"(?:independent )?human review (?:(?:is still|is|remains|still) )?pending"
     markdown = re.sub(r"(?:[ \t][—·] |; *|,? (?:with|and) |, )" + pending, "", markdown, flags=re.I)
     return re.sub(pending + r"\. ?", "", markdown, flags=re.I)
 
@@ -1513,6 +1519,19 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, destination)
         published_sources.append(relative_path)
+
+    # Let readers who land directly on a single reference find the broader catalog.
+    for vendor in vendors:
+        if not (catalog := vendor.get("paths")):
+            continue
+        for item in vendor.get("references", []):
+            page = docs_dir / (reference_path(item["reference"]) + ".md")
+            body = page.read_text(encoding="utf-8")
+            target = f"exams/{vendor['id']}/#catalog"
+            if target not in body:
+                heading, rest = body.split("\n", 1)
+                link = f"[Browse {len(catalog['items'])} listings for {vendor['name']}](../../exams/{vendor['id']}.md#catalog)"
+                page.write_text(f"{heading}\n\n{link}\n{rest}", encoding="utf-8")
 
     website_dir = root / "website"
     homepage_template = (website_dir / "home.md.template").read_text(encoding="utf-8")

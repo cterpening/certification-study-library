@@ -110,6 +110,8 @@ The public developer hub points to LLM University for enterprise AI study. The p
 
 **Course or badge** · Coursera lists about six hours and a shareable course certificate. Check certificate fees when enrolling.
 
+For a longer sequence, compare the [PyTorch](https://www.deeplearning.ai/specializations/pytorch-for-deep-learning-professional-certificate) and [TensorFlow Developer](https://www.deeplearning.ai/specializations/tensorflow-developer-professional-certificate) professional certificates. These are course programs. Check enrollment terms and the software version before starting.
+
 Andrew Ng covers generative AI capabilities, limitations, prompting and workplace applications.
 
 **Practice** — Rewrite a vague request as a prompt with an audience and output format. Compare each claim with the supplied source text.
