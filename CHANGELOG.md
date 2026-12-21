@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Added separate guides for AWS DVA-C03, SAP-C03, three Python Institute editions, Terraform Professional 002, Security+ SY0-801 and the announced GES-C03. Older editions remain available.
+
 - December 21, 2026: Added a VCDX Architect portfolio and workshop guide plus five VMware legacy guides. Historical editions are labeled separately from current paths.
 
 - December 21, 2026: Added the eight advanced VMware Cloud Foundation guides, Private Cloud Security and Avi Load Balancer. Worked examples cover capacity, change windows, application delivery and incident diagnosis.

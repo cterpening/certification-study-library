@@ -15,6 +15,10 @@ skills baseline, beta status, and retirement or replacement announcements. A
 checked item means its guide has been published and registered; it does not, by
 itself, mean the guide has completed human practitioner review.
 
+## December 21, 2026 update
+
+MO-410 remains on watch. The issuer lists it as coming soon without a public skills outline. Recheck when Microsoft publishes the assessment details.
+
 ## December 20, 2026 update
 
 - [x] [AB-400 — Extending Microsoft Power Platform Solutions with Code and AI](../guides/AB-400-extending-microsoft-power-platform-solutions-with-code-and-ai.md) covers the successor to PL-400.

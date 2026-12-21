@@ -368,10 +368,25 @@ def hashicorp_associate_study_page(
     return prefix, version, section
 
 
+def terraform_professional_outline(lines: list[str]):
+    title = "Terraform Infrastructure Engineer Professional (002)"
+    if title not in lines or "Exam Objectives" not in lines:
+        return None
+    start = lines.index("Exam Objectives")
+    end = lines.index("Renew Your Certification", start)
+    version = lines[lines.index("Version tested") + 1:start]
+    objectives = lines[start:end]
+    if not version or not any(re.match(r"^7[a-z] ", line) for line in objectives):
+        raise ValueError("Incomplete Terraform Professional objectives")
+    return [title, version[0], *objectives]
+
+
 def extract_hashicorp_objectives(page_html: str) -> str:
     """Extract a supported HashiCorp certification objective table."""
 
     lines = normalize_lines(visible_text(page_html))
+    if professional := terraform_professional_outline(lines):
+        return "\n".join(professional) + "\n"
     study_page = hashicorp_associate_study_page(page_html, lines)
     if study_page is not None:
         objective_lines, _, _ = study_page
@@ -421,6 +436,8 @@ def extract_hashicorp_status(page_html: str) -> dict[str, list[str]]:
     """Capture a HashiCorp baseline and explicit future announcements."""
 
     lines = normalize_lines(visible_text(page_html))
+    if professional := terraform_professional_outline(lines):
+        return {"skills_versions": professional[:2], "upcoming_announcements": [line for line in lines if "will retire" in line.lower()]}
     title = find_first(lines, (HASHICORP_ASSOCIATE_TITLE,))
     study_page = hashicorp_associate_study_page(page_html, lines)
     if study_page is not None:
@@ -1817,10 +1834,33 @@ def extract_isaca_status(page_html: str) -> dict[str, list[str]]:
     }
 
 
+def python_section_syllabus(lines: list[str]):
+    """New Python Institute layout has numbered sections and no PDF download footer."""
+    if "Syllabus contents" not in lines or "Exam code" not in lines:
+        return None
+    exam = lines[lines.index("Exam code") - 1]
+    version = next((line for line in lines if line.startswith("Blueprint version ")), "")
+    start = lines.index("Syllabus contents")
+    end = lines.index("Passing requirement", start)
+    sections = lines[start:end]
+    count = re.search(r"(\d+) objectives", version)
+    if (not re.fullmatch(r"PC[A-Z0-9]+-\d+-\d+", exam) or not count
+            or sum(line.startswith("Objective ") for line in sections) != int(count[1])):
+        raise ValueError("Incomplete Python Institute section syllabus")
+    # Retain identifiers and fingerprints of the descriptions and subordinate skills.
+    result = []
+    for line in sections:
+        if re.match(r"^(Objective \d|Section \d)", line):
+            result.append(" ".join(line.split()[:2]))
+    return [exam, version], [*result, "Syllabus SHA256 " + digest("\n".join(sections))]
+
+
 def extract_python_institute_objectives(page_html: str) -> str:
     """Capture a Python Institute exam syllabus without page chrome."""
 
     lines = normalize_lines(visible_text(page_html))
+    if modern := python_section_syllabus(lines):
+        return "\n".join(modern[1]) + "\n"
     start = next(
         (
             index
@@ -1865,6 +1905,8 @@ def extract_python_institute_status(page_html: str) -> dict[str, list[str]]:
     """Capture the exam code, active state, alignment date, and transitions."""
 
     lines = normalize_lines(visible_text(page_html))
+    if modern := python_section_syllabus(lines):
+        return {"skills_versions": modern[0], "upcoming_announcements": [line for line in lines if "scheduled for retirement" in line.lower()]}
     details = [
         line
         for line in lines

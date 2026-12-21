@@ -30789,17 +30789,20 @@
     },
     {
       "id": "comptia-security-v8-announcement",
-      "title": "Security+ V8 (SY0-801) planned launch and objectives",
+      "title": "CompTIA Security+ (SY0-801) official scope",
       "url": "https://www.comptia.org/en-us/certifications/security/v8/",
       "publisher": "CompTIA",
       "authority_class": 1,
-      "source_type": "lifecycle-announcement",
+      "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-09-27",
+      "last_checked": "2026-12-21",
       "supported_exams": [
-        "SY0-701"
+        "SY0-801"
       ],
-      "notes": "Official evidence reviewed September 27, 2026; bounded lifecycle or future-scope supplement. Historical full-guide review date is preserved."
+      "notes": "Official evidence reviewed September 27, 2026; bounded lifecycle or future-scope supplement. Historical full-guide review date is preserved. Current SY0-801 blueprint verified on 2026-12-21. Earlier references to this URL may describe the prior edition. Preserve the earlier version-specific exam guide.",
+      "historical_exams": [
+        "SY0-701"
+      ]
     },
     {
       "id": "gh-900-blueprint",
@@ -62846,17 +62849,20 @@
     },
     {
       "id": "pcap-31-03-syllabus",
-      "title": "PCAP-31-03 Exam Syllabus",
+      "title": "PCAP – Certified Associate Python Programmer (PCAP-31-04) official scope",
       "url": "https://pythoninstitute.org/pcap-exam-syllabus",
       "publisher": "OpenEDG Python Institute",
       "authority_class": 1,
-      "source_type": "official-reference",
+      "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-10-29",
+      "last_checked": "2026-12-21",
       "supported_exams": [
-        "PCAP-31-03"
+        "PCAP-31-04"
       ],
-      "notes": "Canonical five-section 12/14/18/34/22 syllabus, detailed objectives and March 7, 2022 baseline for the current PCAP-31-03 exam. September 29 PCAP-31-03 deep review: Direct request and objective monitor failed; web open also failed, but indexed public English syllabus content was returned completely and read. Active 31-03, March 7 2022 baseline, all 21 numbered objectives in 5/2/3/6/5 groups. Weights 12/14/18/34/22 and items 6/5/8/12/9 manually compared with retained snapshot. HTML per-item maximum wording differs from PDF cover section raw totals; no inferred equal scoring or successful automated hash comparison. See docs/research/2026-09-29-pcap-31-03-deep-review.md No live infrastructure execution. October 29, 2026 manual issuer page/trail review recorded for Group 15; objective, status, access or learning metadata only as stated in the dated refresh report. November 23: the family URL now serves the successor syllabus. The registered version-specific syllabus is the current blueprint for this older guide."
+      "notes": "Canonical five-section 12/14/18/34/22 syllabus, detailed objectives and March 7, 2022 baseline for the current PCAP-31-03 exam. September 29 PCAP-31-03 deep review: Direct request and objective monitor failed; web open also failed, but indexed public English syllabus content was returned completely and read. Active 31-03, March 7 2022 baseline, all 21 numbered objectives in 5/2/3/6/5 groups. Weights 12/14/18/34/22 and items 6/5/8/12/9 manually compared with retained snapshot. HTML per-item maximum wording differs from PDF cover section raw totals; no inferred equal scoring or successful automated hash comparison. See docs/research/2026-09-29-pcap-31-03-deep-review.md No live infrastructure execution. October 29, 2026 manual issuer page/trail review recorded for Group 15; objective, status, access or learning metadata only as stated in the dated refresh report. November 23: the family URL now serves the successor syllabus. The registered version-specific syllabus is the current blueprint for this older guide. Current PCAP-31-04 blueprint verified on 2026-12-21. Earlier references to this URL may describe the prior edition. Preserve the earlier version-specific exam guide.",
+      "historical_exams": [
+        "PCAP-31-03"
+      ]
     },
     {
       "id": "pcap-certification-page",
@@ -63871,17 +63877,20 @@
     },
     {
       "id": "pcpp-32-101-syllabus",
-      "title": "PCPP-32-101 Exam Syllabus",
+      "title": "PCPP1 – Certified Professional Python Programmer: Software Development (PCPP1-32-102) official scope",
       "url": "https://pythoninstitute.org/pcpp1-exam-syllabus",
       "publisher": "OpenEDG Python Institute",
       "authority_class": 1,
-      "source_type": "official-reference",
+      "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-10-29",
+      "last_checked": "2026-12-21",
       "supported_exams": [
-        "PCPP-32-101"
+        "PCPP1-32-102"
       ],
-      "notes": "Canonical active five-section 35/12/20/18/15 syllabus with 45 objectives/items and March 11, 2022 baseline. September 29 PCPP-32-101 deep review: Complete indexed canonical primary body read, including all 24 numbered objectives and MQC: 12/3/3/4/2 groups, March 11 2022 baseline, active 101, five weights totaling 100% and 45 section items. Intro lists broader coding/scenario/interactive formats than exam page, up to four points per item and normalized score. Direct requests and automated monitor failed with timeout; manual comparison retained the snapshot, not a successful automated hash observation. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. October 29, 2026 manual issuer page/trail review recorded for Group 15; objective, status, access or learning metadata only as stated in the dated refresh report. November 23: the family URL now serves the successor syllabus. The registered version-specific syllabus is the current blueprint for this older guide."
+      "notes": "Canonical active five-section 35/12/20/18/15 syllabus with 45 objectives/items and March 11, 2022 baseline. September 29 PCPP-32-101 deep review: Complete indexed canonical primary body read, including all 24 numbered objectives and MQC: 12/3/3/4/2 groups, March 11 2022 baseline, active 101, five weights totaling 100% and 45 section items. Intro lists broader coding/scenario/interactive formats than exam page, up to four points per item and normalized score. Direct requests and automated monitor failed with timeout; manual comparison retained the snapshot, not a successful automated hash observation. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. October 29, 2026 manual issuer page/trail review recorded for Group 15; objective, status, access or learning metadata only as stated in the dated refresh report. November 23: the family URL now serves the successor syllabus. The registered version-specific syllabus is the current blueprint for this older guide. Current PCPP1-32-102 blueprint verified on 2026-12-21. Earlier references to this URL may describe the prior edition. Preserve the earlier version-specific exam guide.",
+      "historical_exams": [
+        "PCPP-32-101"
+      ]
     },
     {
       "id": "pcpp1-certification-page",
@@ -79651,17 +79660,20 @@
     },
     {
       "id": "aws-dva-c03-exam-guide-transition",
-      "title": "AWS Certified Developer - Associate (DVA-C03) exam guide",
+      "title": "AWS Certified Developer - Associate (DVA-C03) official scope",
       "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html",
       "publisher": "AWS",
       "authority_class": 1,
-      "source_type": "official-reference",
+      "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-21",
       "supported_exams": [
-        "DVA-C02"
+        "DVA-C03"
       ],
-      "notes": "New successor scope for transition context only; do not use as DVA-C02 objective authority. Guide adds AI-assisted development and AI-service integration, and explicitly excludes prompt engineering, RAG design, model selection, and AI governance framework design. Its lifecycle paragraph conflicts with the October 27 AWS announcement."
+      "notes": "New successor scope for transition context only; do not use as DVA-C02 objective authority. Guide adds AI-assisted development and AI-service integration, and explicitly excludes prompt engineering, RAG design, model selection, and AI governance framework design. Its lifecycle paragraph conflicts with the October 27 AWS announcement. Current DVA-C03 blueprint verified on 2026-12-21. Earlier references to this URL may describe the prior edition. Preserve the earlier version-specific exam guide.",
+      "historical_exams": [
+        "DVA-C02"
+      ]
     },
     {
       "id": "aws-dva-c03-c02-comparison",
@@ -84048,6 +84060,188 @@
         "VCDX"
       ],
       "notes": "Application process, formal credentials, portfolio and defense. November 2026."
+    },
+    {
+      "id": "aws-dva-c03-development-with-aws-services-a04e6b64",
+      "title": "DVA-C03 Development with AWS Services",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03-domain1.html",
+      "publisher": "AWS",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "DVA-C03"
+      ],
+      "notes": "Issuer task and skill details for this domain."
+    },
+    {
+      "id": "aws-dva-c03-security-e04f16a8",
+      "title": "DVA-C03 Security",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03-domain2.html",
+      "publisher": "AWS",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "DVA-C03"
+      ],
+      "notes": "Issuer task and skill details for this domain."
+    },
+    {
+      "id": "aws-dva-c03-testing-and-deployment-a059beae",
+      "title": "DVA-C03 Testing and Deployment",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03-domain3.html",
+      "publisher": "AWS",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "DVA-C03"
+      ],
+      "notes": "Issuer task and skill details for this domain."
+    },
+    {
+      "id": "aws-dva-c03-troubleshooting-and-optimization-109489d4",
+      "title": "DVA-C03 Troubleshooting and Optimization",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03-domain4.html",
+      "publisher": "AWS",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "DVA-C03"
+      ],
+      "notes": "Issuer task and skill details for this domain."
+    },
+    {
+      "id": "aws-sap-c03-aws-certified-solutions-architect-professional-5ab06997",
+      "title": "SAP-C03 AWS Certified Solutions Architect - Professional",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.html",
+      "publisher": "AWS",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-C03"
+      ],
+      "notes": "Issuer scope and assessment. Use product documentation separately for behavior."
+    },
+    {
+      "id": "aws-sap-c03-architecture-design-and-implementation-built-for-7e4a0bd3",
+      "title": "SAP-C03 Architecture Design and Implementation Built for the Cloud",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03-domain1.html",
+      "publisher": "AWS",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-C03"
+      ],
+      "notes": "Issuer task and skill details for this domain."
+    },
+    {
+      "id": "aws-sap-c03-security-compliance-and-governance-12f1e92f",
+      "title": "SAP-C03 Security, Compliance, and Governance",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03-domain2.html",
+      "publisher": "AWS",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-C03"
+      ],
+      "notes": "Issuer task and skill details for this domain."
+    },
+    {
+      "id": "aws-sap-c03-cost-optimized-architecture-design-455e38e4",
+      "title": "SAP-C03 Cost-Optimized Architecture Design",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03-domain3.html",
+      "publisher": "AWS",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-C03"
+      ],
+      "notes": "Issuer task and skill details for this domain."
+    },
+    {
+      "id": "aws-sap-c03-resilience-migration-and-business-continuity-136603be",
+      "title": "SAP-C03 Resilience, Migration, and Business Continuity",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03-domain4.html",
+      "publisher": "AWS",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-C03"
+      ],
+      "notes": "Issuer task and skill details for this domain."
+    },
+    {
+      "id": "aws-sap-c03-operational-excellence-and-automation-e84136c7",
+      "title": "SAP-C03 Operational Excellence and Automation",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03-domain5.html",
+      "publisher": "AWS",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-C03"
+      ],
+      "notes": "Issuer task and skill details for this domain."
+    },
+    {
+      "id": "python-institute-pcep-30-03-pcep-certified-entry-level-pytho-d20e632d",
+      "title": "PCEP-30-03 PCEP – Certified Entry-Level Python Programmer",
+      "url": "https://pythoninstitute.org/pcep-exam-syllabus",
+      "publisher": "Python Institute",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "PCEP-30-03"
+      ],
+      "notes": "Issuer scope and assessment. Use product documentation separately for behavior."
+    },
+    {
+      "id": "hashicorp-terraform-infrastructure-engineer-professional-002-82e057a4",
+      "title": "TERRAFORM-INFRASTRUCTURE-ENGINEER-PROFESSIONAL-002 HashiCorp Certified: Terraform Infrastructure Engineer Professional (002)",
+      "url": "https://developer.hashicorp.com/certifications/terraform-infrastructure-engineer-professional",
+      "publisher": "HashiCorp",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "TERRAFORM-INFRASTRUCTURE-ENGINEER-PROFESSIONAL-002"
+      ],
+      "notes": "Issuer scope and assessment. Use product documentation separately for behavior."
+    },
+    {
+      "id": "snowflake-ges-c03-snowpro-specialty-gen-ai-a085856f",
+      "title": "GES-C03 SnowPro Specialty: Gen AI",
+      "url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C03/?pdf_name=SnowProGenAIStudyGuideC03.pdf",
+      "publisher": "Snowflake",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GES-C03"
+      ],
+      "notes": "Issuer scope and assessment. Use product documentation separately for behavior."
     }
   ]
 }
