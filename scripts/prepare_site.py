@@ -49,6 +49,7 @@ PUBLIC_DOCUMENTS = (
     "docs/research/2026-12-21-catalog-only-guide-conversions.md",
     "docs/research/2026-12-21-provider-paths-reconciliation.md",
     "docs/research/2026-12-21-sap-catalog-census.md",
+    "docs/research/2026-12-21-sap-objective-readiness.md",
     "examples/visual-exercises/README.md",
     "examples/visual-exercises/az-900-governance-scope/README.md",
     "examples/visual-exercises/az-900-governance-scope/brief.md",
@@ -834,11 +835,12 @@ def render_exam_card(
         review_label = "Legacy · " + review_label
     review_class = escape(review_status)
     change_status = str(exam["upcoming_change_status"])
-    change_label = (
-        "No change announced"
-        if change_status == "none-announced"
-        else change_status.replace("-", " ").title()
-    )
+    change_label = {
+        "none-announced": "No change announced",
+        "unverified": "Change status unverified",
+        "scheduled": "Change scheduled",
+        "retirement-announced": "Retirement announced",
+    }.get(change_status, change_status.replace("-", " ").title())
 
     return f"""<article class="exam-card">
   <div class="exam-card__topline">

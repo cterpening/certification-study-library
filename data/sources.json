@@ -88169,6 +88169,834 @@
         "NS0-165"
       ],
       "notes": "Describes latency/throughput/capacity analysis and inventory views for volumes, SVMs, LUNs, interfaces, and ports. Treat as product-specific diagnostic context, not proof of causality or universal client-response decomposition."
+    },
+    {
+      "id": "sap-cpe-official-scope",
+      "title": "SAP C_CPE official certification scope and assessment contract",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-backend-developer-sap-cloud-programming-model",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CPE"
+      ],
+      "notes": "Public page lists Data Modeling and Data Initialization (41-50%) and Service Exposure and Deployment (41-50%), plus a 3-hour English system-based assessment and 100% pass score. No objective revision date is displayed; booking detail is login-gated. Preserve the unusual score verbatim and recheck before booking."
+    },
+    {
+      "id": "sap-cpe-cap-cds",
+      "title": "SAP CAP Core Data Services",
+      "url": "https://cap.cloud.sap/docs/cds/",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CPE"
+      ],
+      "notes": "Current rolling CAP documentation for declarative data models, service definitions, queries, and expressions; it supports product concepts but does not reveal an exam task."
+    },
+    {
+      "id": "sap-cpe-cap-node-sdk",
+      "title": "CAP Service SDK for Node.js",
+      "url": "https://cap.cloud.sap/docs/node.js/",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CPE"
+      ],
+      "notes": "Current rolling CAP SDK reference for Node.js service/event-handler runtime. Verify APIs against the current page; no application was executed."
+    },
+    {
+      "id": "sap-cpe-cap-java-sdk",
+      "title": "CAP Service SDK for Java",
+      "url": "https://cap.cloud.sap/docs/java/index",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CPE"
+      ],
+      "notes": "Current rolling Java CAP SDK reference for services, models, and query APIs. Verify current API details before implementation."
+    },
+    {
+      "id": "sap-cpe-cap-authorization",
+      "title": "CAP-level Authorization",
+      "url": "https://cap.cloud.sap/docs/guides/security/authorization",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CPE"
+      ],
+      "notes": "Current rolling CAP authorization guide describing role and instance restrictions. Product evidence only; validate current behavior in an authorized environment."
+    },
+    {
+      "id": "sap-cpe-cap-deploy-cloud-foundry",
+      "title": "Deploy to Cloud Foundry with CAP",
+      "url": "https://cap.cloud.sap/docs/guides/deploy/to-cf",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CPE"
+      ],
+      "notes": "Current rolling deployment guidance for CAP on SAP BTP Cloud Foundry, including production, database, remote-service, and authorization considerations. No deployment was performed."
+    },
+    {
+      "id": "sap-cpe-cap-official-course",
+      "title": "Develop extensions with SAP Cloud Application Programming Model",
+      "url": "https://learning.sap.com/courses/develop-extensions-with-sap-cloud-application-programming-model",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CPE"
+      ],
+      "notes": "Public SAP Learning course in a free Learning Journey; provider lists 7 hr 40 min, eight units, and prerequisites Managing Clean Core for S/4HANA Cloud and Getting Started with CAP. This is preparation, not proof of full exam coverage or system entitlement."
+    },
+    {
+      "id": "sap-c4h32-official-scope",
+      "title": "SAP C_C4H32 official certification scope and assessment contract",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-business-user-sap-commerce-cloud",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-C4H32"
+      ],
+      "notes": "Public page lists six weighted topic groups, 3-hour English system-based assessment and 60% pass score. Title says Business User while About text says Business Analyst. No objective revision date is shown; booking detail is login-gated."
+    },
+    {
+      "id": "sap-c4h32-commerce-learning-journey",
+      "title": "Configuring SAP Commerce Cloud",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-commerce-cloud",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-C4H32"
+      ],
+      "notes": "Product and role preparation covering content/catalogs, B2B fundamentals, Backoffice, search, promotions, and coupons. No total duration or access-to-system requirement was published on the opened journey page; not a complete exam blueprint."
+    },
+    {
+      "id": "sap-c4h32-backoffice-pcm-2211",
+      "title": "Backoffice Product Content Management User Guide (Commerce Cloud 2211)",
+      "url": "https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/4f0890f9dbc242dfbd2c5a352d572027/index.html?locale=en-US",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-C4H32"
+      ],
+      "notes": "Commerce Cloud 2211 product-content concepts including hierarchy and data-quality context. Version predates the local C_C4H32_2611 feed label; do not present its UI as current without a newer source."
+    },
+    {
+      "id": "sap-c4h32-search-browse-2211",
+      "title": "Products Search and Browse View (Commerce Cloud 2211)",
+      "url": "https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/9b5366ff6eb34df5be29881ff55f97d2/2ade2158c7154f29a744fd93c971956b.html?version=v2211",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-C4H32"
+      ],
+      "notes": "Version 2211 support for catalog selection, product search/edit/preview, facets, bulk tasks, and synchronization. Treat UI steps as historical until matched to current product documentation."
+    },
+    {
+      "id": "sap-c4h32-synchronization-2211",
+      "title": "Synchronization in Backoffice Product Cockpit (Commerce Cloud 2211)",
+      "url": "https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/9b5366ff6eb34df5be29881ff55f97d2/78aab43ba72a4e64bcfd753bdf57f934.html?q=widgetDefinitionId",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-C4H32"
+      ],
+      "notes": "Version 2211 description of transfer between Staged and Online catalog versions. Do not imply current UI or universal workflow."
+    },
+    {
+      "id": "sap-c4h32-cockpit-deprecation-2211",
+      "title": "Deprecated Cockpit Extensions — Deletion in SAP Commerce Cloud 2211",
+      "url": "https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/9b5366ff6eb34df5be29881ff55f97d2/eed83e2b3de8482d9c2c7d283778691a.html",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-C4H32"
+      ],
+      "notes": "Version 2211 notice says older cockpit extensions were deprecated and planned for deletion in Q3 2025, pointing toward Backoffice/SmartEdit. This is a reason to verify the current UI, not a 2611 workflow source."
+    },
+    {
+      "id": "sap-abapx-credential-page-access-gap",
+      "title": "SAP C_ABAPX credential page (reader access gap recorded)",
+      "url": "https://learning.sap.com/certifications/sap-certified-abap-clean-core-extensibility-architect",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ABAPX"
+      ],
+      "notes": "The direct credential page was attempted once and was inaccessible in the page reader. It does not support the guide's provisional technical claims; the local directory snapshot supplies only code/title identity."
+    },
+    {
+      "id": "sap-abapx-clean-core-learning-course",
+      "title": "Practicing Clean Core Extensibility for SAP S/4HANA Cloud",
+      "url": "https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud?source=text-Global-Sapcommunity-prdteng-BTP",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ABAPX"
+      ],
+      "notes": "Strong product-course match but not exam evidence. Opened page showed 7 hr 58 min/5 units while SAP search index showed 4 hr 53 min/6 units; prerequisite Managing Clean Core for SAP S/4HANA Cloud. Resolve duration in learner view."
+    },
+    {
+      "id": "sap-abap-cloud-development-model",
+      "title": "ABAP Cloud Development Model",
+      "url": "https://help.sap.com/docs/ABAP_Cloud/49f2f38ba2bd4f1cb8e0fd76d5a5f0d7/96b5eb63ee9d4bd18bbd4ba496e45e7f.html?locale=en-US&state=PRODUCTION&version=latest",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ABAPX",
+        "SAP-ABAPD"
+      ],
+      "notes": "Official product documentation for ABAP Cloud, released APIs, extension points, and cloud-optimized development. It does not establish either exam's task-level scope."
+    },
+    {
+      "id": "sap-abap-btp-developers-guide",
+      "title": "Develop with ABAP Cloud in the SAP BTP Developer's Guide",
+      "url": "https://help.sap.com/docs/btp/btp-developers-guide/develop-abap?locale=en-US",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ABAPX"
+      ],
+      "notes": "Distinguishes key-user/developer extensibility on stack from side-by-side SAP BTP extensions and notes extension points are opt-in. Product evidence only."
+    },
+    {
+      "id": "sap-abap-rap-model",
+      "title": "ABAP RESTful Application Programming Model",
+      "url": "https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?version=sap_btp",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ABAPX",
+        "SAP-ABAPD"
+      ],
+      "notes": "SAP BTP RAP documentation for CDS entities, behavior, runtime implementation, transactional apps, and OData service exposure. No ABAP system was executed."
+    },
+    {
+      "id": "sap-abapd-official-scope",
+      "title": "SAP C_ABAPD beta official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ABAPD"
+      ],
+      "notes": "Official beta credential page with three weighted topic groups and stated system-based contract. No beta end/booking date or objective revision date is visible."
+    },
+    {
+      "id": "sap-lixai-official-scope",
+      "title": "SAP C_LIXAI official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-ai-native-enterprise-architecture-consultant-sap-leanix",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LIXAI"
+      ],
+      "notes": "Supports credential identity, broad About scope and stated assessment contract. No weighted objective list or revision date is displayed; booking detail is login-gated."
+    },
+    {
+      "id": "sap-lixai-learning-journey",
+      "title": "Mastering AI-Native Enterprise Architecture with SAP LeanIX",
+      "url": "https://learning.sap.com/learning-journeys/mastering-ai-native-enterprise-architecture-with-sap-leanix",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LIXAI"
+      ],
+      "notes": "Product/role preparation for LeanIX AI, EA Assistant, MCP, governance, and AI landscape. Prerequisites include LeanIX foundation training and APM working knowledge. Not an exam blueprint."
+    },
+    {
+      "id": "sap-leanix-ai-features",
+      "title": "AI Features in SAP LeanIX",
+      "url": "https://help.sap.com/docs/LEANIX/72d375467c1e4dcb872dfa2998b6328d/ai-features-overview?locale=en-US&state=PRODUCTION&version=CLOUD",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LIXAI"
+      ],
+      "notes": "LeanIX CLOUD product page for AI feature families. Availability/licensing depends on subscription and workspace."
+    },
+    {
+      "id": "sap-leanix-ai-overview",
+      "title": "AI in SAP LeanIX",
+      "url": "https://help.sap.com/docs/LEANIX/72d375467c1e4dcb872dfa2998b6328d/275883ff7a441014a68cc7ad6ac0f3b4.html?locale=en-US&q=ai+ethics&state=PRODUCTION&version=CLOUD",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LIXAI"
+      ],
+      "notes": "LeanIX CLOUD AI overview including availability, terms, permissions, and the noted Joule Early Adopter Care limitation. Verify current workspace access."
+    },
+    {
+      "id": "sap-leanix-mcp-server",
+      "title": "MCP Server",
+      "url": "https://help.sap.com/docs/leanix/ea/mcp-server?ai=true&locale=en-US",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LIXAI"
+      ],
+      "notes": "Current LeanIX guide for selected API tools and predefined toolsets exposed through the MCP Server."
+    },
+    {
+      "id": "sap-leanix-mcp-connection",
+      "title": "Connecting to the MCP Server",
+      "url": "https://help.sap.com/docs/leanix/ea/connecting-to-mcp-server?lang=en&locale=en-US",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LIXAI"
+      ],
+      "notes": "Current LeanIX guide for server enablement, authentication setup, and administrator disablement control."
+    },
+    {
+      "id": "sap-leanix-mcp-permissions",
+      "title": "MCP Server Permissions",
+      "url": "https://help.sap.com/docs/LEANIX/72d375467c1e4dcb872dfa2998b6328d/bbad8c66a1814f7185482a62a3bd11c3.html?locale=en-US&q=mcp&state=PRODUCTION&version=CLOUD",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LIXAI"
+      ],
+      "notes": "LeanIX CLOUD workspace, role, and tool permission layers; MCP access does not expand actions a role cannot already perform in the UI."
+    },
+    {
+      "id": "sap-leanix-ai-governance-extension",
+      "title": "AI Governance Extension",
+      "url": "https://help.sap.com/docs/LEANIX/72d375467c1e4dcb872dfa2998b6328d/013fa5f3de564dbd921c922813bbe43d.html?locale=en-US&q=ai+ethics&state=PRODUCTION&version=CLOUD",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LIXAI"
+      ],
+      "notes": "Current LeanIX CLOUD extension combines prior AI Governance and Adoption and AI Agent extensions and adds entities."
+    },
+    {
+      "id": "sap-leanix-ai-agent-legacy",
+      "title": "AI Agent Extension (Legacy)",
+      "url": "https://help.sap.com/docs/LEANIX/72d375467c1e4dcb872dfa2998b6328d/ai-agent-extension-to-meta-model?locale=en-US&state=PRODUCTION&version=CLOUD",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LIXAI"
+      ],
+      "notes": "Legacy page says the extension has not been available for activation since 2026-05-11 and directs older workspaces to AI Governance Extension."
+    },
+    {
+      "id": "sap-tfg51-official-scope",
+      "title": "SAP C_TFG51 official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-contingent-workforce-management",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-TFG51"
+      ],
+      "notes": "Public identity, broad contingent-workforce role description, and assessment contract; no weighted objective list or revision date. Booking detail login-gated."
+    },
+    {
+      "id": "sap-tfg51-learning-journey",
+      "title": "Discovering SAP Fieldglass Contingent Workforce Management",
+      "url": "https://learning.sap.com/learning-journeys/discovering-sap-fieldglass-contingent-workforce-management-1",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-TFG51"
+      ],
+      "notes": "Exact product-area preparation for job postings, hiring, workforce management, analytics, and evaluation. Lists SAP Support Accreditation; total duration not published."
+    },
+    {
+      "id": "sap-fieldglass-job-postings",
+      "title": "Job Postings",
+      "url": "https://help.sap.com/docs/SAP_Fieldglass/597f445a80eb41c7a86d2518a85ff2cb/cbccc7f8e87a4a6daaade5cd581a090f.html",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-TFG51"
+      ],
+      "notes": "Fieldglass Cloud job-posting and supplier flow for contingent worker sourcing; product documentation does not establish a universal customer workflow."
+    },
+    {
+      "id": "sap-fieldglass-hiring-temp-workers",
+      "title": "Hiring Temp Workers",
+      "url": "https://help.sap.com/docs/SAP_Fieldglass/3b75472dc6104b0e8224345605250b54/637f74bc63c14321a1ee942982a8709a.html",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-TFG51"
+      ],
+      "notes": "Fieldglass Cloud contingent workflow from posting and candidate selection through work-order acceptance, activation, and worker registration; SAP notes company variation."
+    },
+    {
+      "id": "sap-fieldglass-contingent-company-config",
+      "title": "Company Configuration: Job Posting",
+      "url": "https://help.sap.com/docs/SAP_Fieldglass/0d7117f41b3644bab4e1684ed5de9927/07eefbb0822d44b6a138042293137680.html",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-TFG51"
+      ],
+      "notes": "Documents the Contingent option required for temporary-worker hiring. Product configuration evidence, not a full objective list."
+    },
+    {
+      "id": "sap-tfg61-official-scope",
+      "title": "SAP C_TFG61 official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-services-procurement",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-TFG61"
+      ],
+      "notes": "Public identity, broad Services Procurement role description, and assessment contract; no weighted objective list or revision date. Booking detail login-gated."
+    },
+    {
+      "id": "sap-tfg61-learning-journey",
+      "title": "Discovering SAP Fieldglass Services Procurement",
+      "url": "https://learning.sap.com/learning-journeys/discovering-sap-fieldglass-services-procurement-1",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-TFG61"
+      ],
+      "notes": "Exact services procurement learning path covering SOWs and SOW workers. Lists SAP Support Accreditation; total duration not published."
+    },
+    {
+      "id": "sap-fieldglass-statements-of-work",
+      "title": "Statements of Work",
+      "url": "https://help.sap.com/docs/SAP_Fieldglass/83ee364ad6f849fc82ad6e5dd1bef38a/28598019c7e644a2aa0bd1e04166ab81.html",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-TFG61"
+      ],
+      "notes": "Fieldglass Cloud distinction between SOWs and contingent job postings; payment can use timesheets or events/milestones."
+    },
+    {
+      "id": "sap-fieldglass-services-admin-guide",
+      "title": "Services Administration",
+      "url": "https://help.sap.com/doc/55b32d6558c84a758cb6e6ec21c79a75/Cloud/en-US/SAP_FG_Services_Administration.pdf#page=17",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-TFG61"
+      ],
+      "notes": "Fieldglass Services guide says SOW types/templates are required; other objects may be optional and role permissions also need setup."
+    },
+    {
+      "id": "sap-fieldglass-supplier-setup",
+      "title": "Supplier Setup",
+      "url": "https://help.sap.com/docs/SAP_Fieldglass/0f195fe2466b492198877c424b615c18/9dca3f2c23934799944798c97fa2ad9f.html",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-TFG61"
+      ],
+      "notes": "Services supplier enablement/classification and SOW worker-role setup reference."
+    },
+    {
+      "id": "sap-abapd-core-skills-journey",
+      "title": "Acquiring Core ABAP Skills",
+      "url": "https://learning.sap.com/learning-journeys/acquiring-core-abap-skills?listPosition=1&searchId=6206bac9-1825-4086-8b45-d5eb8fb4d4af",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ABAPD"
+      ],
+      "notes": "Preparation journey for core ABAP, RAP, Clean Core, and Joule orientation. Does not define the beta exam tasks or booking access."
+    },
+    {
+      "id": "sap-abapd-rap-transactional-course",
+      "title": "Building Transactional Apps with the ABAP RESTful Application Programming Model",
+      "url": "https://learning.sap.com/courses/building-transactional-apps-with-the-abap-restful-application-programming-model",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ABAPD"
+      ],
+      "notes": "Provider lists 20 hr 22 min and prerequisites in object-oriented ABAP, modern syntax, and CDS/data modeling. Course is not proof of complete beta coverage."
+    },
+    {
+      "id": "sap-sigbt-official-scope",
+      "title": "SAP C_SIGBT official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-SIGBT"
+      ],
+      "notes": "Public broad description names Signavio, LeanIX, Cloud ALM, and Tricentis; no weighted task list or revision date. Booking details login-gated."
+    },
+    {
+      "id": "sap-sigbt-transformation-learning-journey",
+      "title": "Exploring Business and Solution Transformation Tools and Methodology",
+      "url": "https://learning.sap.com/learning-journeys/exploring-business-and-solution-transformation-tools-and-methodology?trk=public_profile_certification-title",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-SIGBT"
+      ],
+      "notes": "Broad transformation-methodology learning path spanning Cloud ALM, Signavio, LeanIX, and Tricentis. Not deep product preparation or a task-level blueprint."
+    },
+    {
+      "id": "sap-sigbt-transformation-course",
+      "title": "Exploring Business Transformation Tools and Methodology",
+      "url": "https://learning.sap.com/courses/exploring-business-transformation-tools-and-methodology",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-SIGBT"
+      ],
+      "notes": "SAP Learning course overview, provider runtime 2 hr 59 min. Broad transformation-methodology orientation rather than deep Tricentis, LeanIX, or Cloud ALM preparation."
+    },
+    {
+      "id": "sap-signavio-user-guide",
+      "title": "SAP Signavio Process Manager User Guide",
+      "url": "https://help.sap.com/docs/signavio-process-manager/user-guide/intro",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-SIGBT"
+      ],
+      "notes": "Current Signavio guide for process modeling, analysis, collaboration, and related features."
+    },
+    {
+      "id": "sap-signavio-cloud-alm-integration",
+      "title": "SAP Signavio and SAP Cloud ALM Integration",
+      "url": "https://help.sap.com/docs/erp-transformation-with-itc/btm/sap-signavio-and-sap-cloud-alm-integration",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-SIGBT"
+      ],
+      "notes": "Describes process design in Signavio and implementation/task/test use in Cloud ALM; explicitly says Signavio tasks do not synchronize to Cloud ALM activities."
+    },
+    {
+      "id": "sap-cloud-alm-implementation-scope",
+      "title": "SAP Cloud ALM Implementation Feature Scope",
+      "url": "https://help.sap.com/docs/cloud-alm/feature-scope-description/implementation",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-SIGBT"
+      ],
+      "notes": "Current Cloud ALM implementation scope for project/roadmap, tasks, processes, risks, and requirements. Does not substantiate detailed Tricentis claims."
+    },
+    {
+      "id": "sap-cr125-official-scope",
+      "title": "SAP C_CR125 official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-configuration-administrator-concur-request-professional-edition",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CR125"
+      ],
+      "notes": "Public identity, broad configuration scope, and scenario-based assessment contract; no objective list or revision date. Partner authorization and post-certification permissions are separately stated."
+    },
+    {
+      "id": "sap-cr125-request-configuration-journey",
+      "title": "Becoming a Certified Configuration Administrator in Concur Request Professional Edition",
+      "url": "https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-administrator-in-concur-request-professional-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CR125"
+      ],
+      "notes": "Product-role journey; lists Support Accreditation. Does not establish task-level exam scope or customer tenant access."
+    },
+    {
+      "id": "sap-cr125-request-admin-course",
+      "title": "Getting Started with Concur Request for Administrators, Professional Edition",
+      "url": "https://learning.sap.com/courses/getting-started-with-concur-request-professional-for-administrators",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CR125"
+      ],
+      "notes": "Provider lists 4 hr 53 min/14 units and CR0000 prerequisite. Course is preparation, not proof of full exam coverage or unrestricted site permissions."
+    },
+    {
+      "id": "sap-concur-request-config-steps",
+      "title": "Configuration Steps",
+      "url": "https://help.sap.com/docs/concur-request/concur-request-professional-edition-administration-guides/configuration-steps-3241f1596f341014879cefa2448390e3",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CR125"
+      ],
+      "notes": "Concur Request Professional Edition Administration Guides version 2026_09; describes approval statuses, workflow copy/edit, and policy assignment."
+    },
+    {
+      "id": "sap-concur-request-authorized-approval",
+      "title": "Step 2: Activate the Authorized Approval Feature",
+      "url": "https://help.sap.com/docs/CONCUR_REQUEST/a98100c3e5e044c4918c6bcbde8bc424/a84a13e38c444b5c88e20324e829146a.html",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CR125"
+      ],
+      "notes": "Concur Request Professional Edition guide version 2026_12 supports an optional authorized-approver feature example; not evidence that the feature is universal or required exam scope."
+    },
+    {
+      "id": "sap-ce325-official-scope",
+      "title": "SAP C_CE325 official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-expense-professional-edition",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CE325"
+      ],
+      "notes": "Public identity, broad Expense configuration scope, and scenario-based assessment contract; no task-level objectives or revision date. Partner delivery authorization and post-certification permissions are distinct."
+    },
+    {
+      "id": "sap-ce325-expense-configuration-journey",
+      "title": "Becoming a Certified Configuration Consultant in Concur Expense Professional Edition",
+      "url": "https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-consultant-in-concur-expense-professional-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CE325"
+      ],
+      "notes": "Expense configuration learning path lists CE0001 and Support Accreditation. Course and tenant access are separate."
+    },
+    {
+      "id": "sap-ce325-primary-config-course",
+      "title": "Working with Primary Configuration in Concur Expense, Professional Edition",
+      "url": "https://learning.sap.com/courses/working-with-primary-configuration-in-concur-expense-professional-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CE325"
+      ],
+      "notes": "Provider lists 3 hr 30 min/9 units and CE0001 prerequisite. Product training, not a complete exam blueprint."
+    },
+    {
+      "id": "sap-ce325-secondary-config-course",
+      "title": "Working with Secondary Configuration and Administrative Tools in Concur Expense, Professional Edition",
+      "url": "https://learning.sap.com/courses/working-with-secondary-configuration-and-administrative-tools-in-concur-expense-professional-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CE325"
+      ],
+      "notes": "Provider lists 11 hr 6 min/20 units and CE3502 primary-configuration prerequisite. Product training, not a complete exam blueprint."
+    },
+    {
+      "id": "sap-concur-expense-basic-config-flow",
+      "title": "Basic Configuration Flow",
+      "url": "https://help.sap.com/docs/CONCUR_EXPENSE/bb83754b1c5541808d50c09901e11475/578cd66f494940099400d71a0bb823cb.html",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CE325"
+      ],
+      "notes": "Concur Expense Professional Edition Administration Guides version 2026_12; allocation forms, fields, access rights, and possible Request allocation copy-down when both products are used."
+    },
+    {
+      "id": "sap-concur-expense-config-overview",
+      "title": "Configuration — Overview and Procedures",
+      "url": "https://help.sap.com/docs/CONCUR_EXPENSE/bb83754b1c5541808d50c09901e11475/187de0d16f09101496a3b54392865f30.html",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-CE325"
+      ],
+      "notes": "Concur Expense Professional Edition Administration Guides version 2026_10; states listed procedures require the Concur Expense Configuration Administrator role."
+    },
+    {
+      "id": "sap-sigbt-tricentis-integrations",
+      "title": "Manage integrations",
+      "url": "https://docs.tricentis.com/sap-ect-cloud/en-us/content/admin_guide/manage_integrations.htm",
+      "publisher": "Tricentis",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-SIGBT"
+      ],
+      "notes": "SAP Enterprise Continuous Testing Cloud admin guide. Documents integrations with SAP Cloud ALM, qTest, and Tosca; scripts/API automation are largely admin-only. Product evidence for preparation, not confirmation of C_SIGBT exam tasks. Current docs showed ©2026; no numbered product release was displayed."
+    },
+    {
+      "id": "sap-sigbt-tricentis-cloud-alm-integration",
+      "title": "SAP Cloud ALM process integration",
+      "url": "https://docs.tricentis.com/sap-ect-cloud/en-us/content/admin_guide/sap_cloud_alm_integration.htm",
+      "publisher": "Tricentis",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-SIGBT"
+      ],
+      "notes": "SAP Enterprise Continuous Testing Cloud admin guide. Describes importing SAP Cloud ALM process models, bulk test-case design/synchronization, and running tests in Tricentis or Cloud ALM. Setup needs Tricentis administration, SAP Business Process API scopes, and service credentials; incomplete starting URLs return no cases. Product evidence for preparation, not confirmation of C_SIGBT exam tasks; current docs showed ©2026 and no numbered product release."
     }
   ]
 }

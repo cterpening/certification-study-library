@@ -6,7 +6,9 @@
 
 [Browse the 104-entry SAP directory inventory](https://cterpening.github.io/certification-study-library/exams/sap/#catalog)
 
-[Study guide with domain exercises and answer key](../../guides/SAP-ADBTP-sap-certified-sap-business-ai-platform-administrator-c-adbtp.md)
+[SAP Business AI Platform Administrator guide](../../guides/SAP-ADBTP-sap-certified-sap-business-ai-platform-administrator-c-adbtp.md) · [SAP C_CPE CAP guide](../../guides/SAP-CPE-sap-cloud-application-programming-model.md) · [SAP C_C4H32 Commerce Cloud guide](../../guides/SAP-C4H32-sap-commerce-cloud-business-user.md)
+
+Other drafts in the reviewed packet: [C_ABAPX](../../guides/SAP-ABAPX-sap-abap-clean-core-extensibility-architect.md), [beta C_ABAPD](../../guides/SAP-ABAPD-sap-backend-developer-abap-cloud-beta.md), [C_LIXAI](../../guides/SAP-LIXAI-sap-leanix-ai-native-enterprise-architecture.md), [C_TFG51](../../guides/SAP-TFG51-sap-fieldglass-contingent-workforce-management.md), [C_TFG61](../../guides/SAP-TFG61-sap-fieldglass-services-procurement.md), [C_SIGBT](../../guides/SAP-SIGBT-sap-business-transformation-consultant.md), [C_CR125](../../guides/SAP-CR125-concur-request-configuration-administrator.md), and [C_CE325](../../guides/SAP-CE325-concur-expense-configuration-consultant.md).
 
 ## Access and scope
 
@@ -18,7 +20,7 @@ The current certification title uses SAP Business AI Platform. Its scope include
 
 The December 20, 2026 SAP Certifications directory snapshot contained 104 entries: 103 marked listed and one marked beta. All 104 code/title/detail-page records are now represented in the seed inventory. The directory reader on December 21 did not expose the live result count, so this is a dated directory snapshot, not confirmation of current booking or a complete exam contract. `C_ADBTP` is searchable as an alias of the library key `SAP-ADBTP`.
 
-Only C_ADBTP currently has a full study guide. The other directory entries are catalog records; their individual objectives, prerequisites, delivery, and learning paths have not yet been reconciled. Some SuccessFactors certifications may require registered SAP partner provisioning. A separate download contained 12 Professional SuccessFactors records without an exam code or audience; they remain outside the 104-entry exam inventory until SAP clarifies their status.
+Eleven of the 104 directory entries now have bounded study-guide drafts: C_ADBTP plus the ten candidates in the [December 21 objective-readiness packet](../research/2026-12-21-sap-objective-readiness.md). Eight of those ten pages expose only broad About descriptions rather than task-level weighted outlines, so their guides state that limit and separate exam evidence from product preparation. C_ABAPD remains a beta with registration/booking and Joule-detail gaps. C_ABAPX remains blocked on a readable official credential page and objective contract. The other 93 directory entries remain catalog records for later evidence-led passes. Some SuccessFactors certifications may require registered SAP partner provisioning. A separate download contained 12 Professional SuccessFactors records without an exam code or audience; they remain outside the 104-entry exam inventory until SAP clarifies their status.
 
 ## Practice scenario
 

@@ -28,6 +28,7 @@ EXAM_STATUSES = {"active", "beta", "changing", "announced", "availability-unveri
 EXAM_LEVELS = {"beginner", "intermediate", "expert"}
 UPCOMING_CHANGE_STATUSES = {
     "none-announced",
+    "unverified",
     "scheduled",
     "retirement-announced",
 }

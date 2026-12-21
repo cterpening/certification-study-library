@@ -1,0 +1,89 @@
+---
+exam_code: SAP-SIGBT
+vendor_id: sap
+official_blueprint: https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant
+content_basis: public-sources-only
+generation_method: AI-assisted synthesis
+authority: unofficial
+review_status: review-required
+last_verified: 2026-12-21
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-21
+---
+
+# SAP-SIGBT SAP Certified – Business Transformation Consultant (C_SIGBT) Study Guide
+
+> **Independent AI-assisted resource — Published draft.** SAP's credential page describes transformation work across Signavio, LeanIX, Cloud ALM, and Tricentis, but does not expose a weighted task list or objective revision date. This guide teaches documented product boundaries and leaves Tricentis implementation details and full exam coverage open.
+
+> **About related items:** Supporting concepts provide context for the stated role or published topics. They do not add objectives to an official outline.
+
+
+**VERIFY CURRENT — assessment contract.** SAP lists one scenario-based assessment activity, two hours, and a 50% pass score; language options vary by format. The exam page describes a Learning Hub subscription and SAP Universal ID. The login-gated route did not expose current booking availability. [Official C_SIGBT page](https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant)
+
+## Public scope map
+
+The About text references Signavio business process management/analysis, fundamental SAP LeanIX enterprise architecture, advanced SAP Cloud ALM and Tricentis knowledge, and how the tools interact in business and solution transformation. SAP publishes no weight or task-level map on the page.
+
+| Product area | Supported study focus |
+|---|---|
+| Signavio | Process models, analysis, repositories, and process collaboration. |
+| LeanIX | Enterprise architecture context and application landscape. |
+| SAP Cloud ALM | Implementation tasks, requirements, risks, and testing. |
+| Tricentis | SAP Enterprise Continuous Testing documentation describes integrations with SAP Cloud ALM, qTest, and Tosca; these are product-preparation examples, not confirmed exam tasks. |
+
+## Process design and implementation boundary
+
+Signavio documents process modeling and analysis. SAP Cloud ALM supports implementation/project work. The official integration guide says BPMN process synchronization maps to Cloud ALM solution processes/flows, while process design remains in Signavio and Cloud ALM is used for tasks, requirements, and testing. It explicitly states that Signavio tasks do not currently synchronize to Cloud ALM activities. [SAP Signavio Process Manager User Guide](https://help.sap.com/docs/signavio-process-manager/user-guide/intro) · [Signavio and SAP Cloud ALM Integration](https://help.sap.com/docs/erp-transformation-with-itc/btm/sap-signavio-and-sap-cloud-alm-integration)
+
+Use an architecture/process map to show the handoff: process design and governance in Signavio, architecture context in LeanIX, and implementation/task/test tracking in Cloud ALM. Do not treat the products as interchangeable or imply that every artifact syncs.
+
+## LeanIX and transformation context
+
+The credential page says LeanIX knowledge is fundamental and that the tools support business and solution transformation. Keep LeanIX at the architecture-context level until a detailed current course or objective establishes more. Likewise, the opened Cloud ALM integration material supports a process-to-implementation connection but not every deployment method.
+
+## Tricentis preparation
+
+The current SAP Enterprise Continuous Testing documentation describes integration with SAP Cloud ALM. A process model can be imported from Cloud ALM, test cases can be designed in bulk and synchronized, and tests can run in Tricentis or Cloud ALM. Setup requires Tricentis administration, SAP Business Process API scopes, and service credentials; an incomplete starting URL returns no cases. The integration guide documents these product behaviors, but SAP's public credential page does not confirm them as exam tasks. Use this as a bounded product example and verify current access and setup before practice. [Tricentis integrations](https://docs.tricentis.com/sap-ect-cloud/en-us/content/admin_guide/manage_integrations.htm) · [SAP Cloud ALM process integration](https://docs.tricentis.com/sap-ect-cloud/en-us/content/admin_guide/sap_cloud_alm_integration.htm)
+
+## Practice scenario
+
+A fictional company redesigns an order-fulfillment process. Record the modeled process, architecture applications involved, implementation requirements, test evidence, and owner at each handoff. Identify what is represented in Signavio and Cloud ALM and where no direct task synchronization exists. As a separate product-preparation check, identify the documented Cloud ALM-to-Tricentis test-case handoff and the administrative prerequisites; do not infer that it is a confirmed exam task.
+
+## Knowledge checks and readiness
+
+1. Which tool is used for process design in the documented Signavio/Cloud ALM relationship? — Signavio.
+2. What Cloud ALM activities can relate to the process? — Requirements, tasks, testing, and implementation management; Signavio task objects do not sync to Cloud ALM activities per the current guide.
+3. Does SAP's broad description provide exam weights? — No.
+4. What Cloud ALM and Tricentis behaviors are documented, and what does the evidence not establish? — The Tricentis guide describes importing the Cloud ALM process model and designing/synchronizing test cases; it does not establish exam weighting or a confirmed exam task.
+5. Why keep architecture context separate from process design? — They answer different questions and belong to different product responsibilities.
+
+- [ ] I can map a process from design through implementation requirements and tests.
+- [ ] I can state the documented no-sync limit between Signavio tasks and Cloud ALM activities.
+- [ ] I can describe the documented Cloud ALM and Tricentis integration while keeping its exam mapping unconfirmed.
+
+## Key terms and phrases
+
+| Term | Meaning |
+|---|---|
+| [SAP Signavio](#process-design-and-implementation-boundary) | SAP process-modeling and analysis product family. |
+| [SAP LeanIX](#leanix-and-transformation-context) | Enterprise architecture context named in the credential's broad scope. |
+| [SAP Cloud ALM](#process-design-and-implementation-boundary) | SAP implementation/project management, requirements, task, and testing context. |
+| [BPMN](#process-design-and-implementation-boundary) | Business Process Model and Notation, used for process flows. |
+| [Solution process](#process-design-and-implementation-boundary) | A Cloud ALM representation associated with a synchronized Signavio process flow. |
+| [Requirement](#process-design-and-implementation-boundary) | A Cloud ALM implementation item used to track expected solution behavior. |
+| [Process task](#process-design-and-implementation-boundary) | A Signavio task; current documentation says it does not sync to Cloud ALM activities. |
+| [Tricentis](#tricentis-preparation) | SAP Enterprise Continuous Testing product family; a documented Cloud ALM integration example is included without claiming exam mapping. |
+| [Transformation toolchain](#public-scope-map) | Connected product responsibilities spanning process, architecture, implementation, and testing. |
+
+## Places to learn
+
+This curated starting point is not a complete list. The broad SAP scope description and learning resources do not establish full exam coverage.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_SIGBT page](https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant) | Public broad role description and assessment contract; no weighted objective list. | About 20–40 minutes (library estimate). |
+| [Exploring Business and Solution Transformation Tools and Methodology](https://learning.sap.com/learning-journeys/exploring-business-and-solution-transformation-tools-and-methodology?trk=public_profile_certification-title) | Broad SAP Cloud ALM, Signavio, LeanIX, and Tricentis orientation; not deep product training. | About 3–4 hours (library estimate to review the journey and take notes; journey total not listed). |
+| [Exploring Business Transformation Tools and Methodology](https://learning.sap.com/courses/exploring-business-transformation-tools-and-methodology) | SAP course overview of transformation-methodology and product interplay; not deep Tricentis, LeanIX, or Cloud ALM product training. | 2 hr 59 min (provider). |
+| [Signavio and Cloud ALM Integration](https://help.sap.com/docs/erp-transformation-with-itc/btm/sap-signavio-and-sap-cloud-alm-integration) | Current product responsibility and sync-boundary reference. | About 30–60 minutes (library estimate for a handoff diagram). |
+| [SAP Cloud ALM Implementation Feature Scope](https://help.sap.com/docs/cloud-alm/feature-scope-description/implementation) | Official scope for Cloud ALM implementation capabilities. | About 1–2 hours (library estimate for selected process/task sections). |
+

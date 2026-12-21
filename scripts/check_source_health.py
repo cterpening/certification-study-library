@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CATALOG = ROOT / "data/sources.json"
 DEFAULT_SNAPSHOT = ROOT / "data/source-health.json"
 MAX_RESPONSE_BYTES = 2_000_000
-PACED_DOMAINS = ("oreilly.com", "udemy.com", "servicenow.com")
+PACED_DOMAINS = ("oreilly.com", "sap.com", "udemy.com", "servicenow.com", "tricentis.com")
 USER_AGENT = (
     "CertificationStudyLibrarySourceMonitor/1.0 "
     "(+https://github.com/cterpening/certification-study-library)"

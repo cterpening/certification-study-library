@@ -297,6 +297,28 @@
         "VCDX"
       ],
       "exercise": "Map a failed remote launch from identity and routing through brokering to host capacity. Identify one observable check at each boundary."
+    },
+    {
+      "id": "sap-enterprise-applications-and-platform",
+      "title": "SAP enterprise applications and platform",
+      "summary": "Compare SAP platform development, enterprise architecture, transformation, commerce, services, and Concur administration while preserving each credential's distinct scope.",
+      "exam_codes": [
+        "SAP-ADBTP",
+        "SAP-ABAPX",
+        "SAP-ABAPD",
+        "SAP-LIXAI",
+        "SAP-TFG51",
+        "SAP-TFG61",
+        "SAP-CPE",
+        "SAP-C4H32",
+        "SAP-SIGBT",
+        "SAP-CR125",
+        "SAP-CE325"
+      ],
+      "exercise": "Choose one SAP role and trace a decision from business need through product boundary, user permission, evidence of success, and current official source. Record which details are published exam topics and which come from learning resources.",
+      "related_pages": [
+        "references/sap"
+      ]
     }
   ]
 }

@@ -22,7 +22,7 @@
           "study_guide_url": { "type": "string", "format": "uri" },
           "guide_path": { "type": "string", "pattern": "^guides/.+\\.md$" },
           "blueprint_last_checked": { "type": "string", "format": "date" },
-          "upcoming_change_status": { "enum": ["none-announced", "scheduled", "retirement-announced"] },
+          "upcoming_change_status": { "enum": ["none-announced", "unverified", "scheduled", "retirement-announced"] },
           "upcoming_change_checked": { "type": "string", "format": "date" },
           "review_status": { "enum": ["ai-generated-draft", "source-validated", "community-reviewed", "review-required", "retired"] },
           "content_basis": { "enum": ["public-sources-only"] },

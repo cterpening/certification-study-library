@@ -3391,13 +3391,13 @@
         "access": "Partner Network access; current eligibility and Pearson booking remain unverified"
       },
       "lifecycle": {
-      "checked_on": "2026-12-21",
+        "checked_on": "2026-12-21",
         "source_urls": [
-        "https://anthropic-partners.skilljar.com/page/faq-certifications",
-        "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification",
-        "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf"
+          "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification",
+          "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf"
         ],
-      "notes": "The public version 1.0 exam guide confirms exam code CCDV-P and weighted objectives. Partner eligibility and current Pearson appointment availability remain unverified; a Register action previously led to Partner Academy sign-in."
+        "notes": "The public version 1.0 exam guide confirms exam code CCDV-P and weighted objectives. Partner eligibility and current Pearson appointment availability remain unverified; a Register action previously led to Partner Academy sign-in."
       }
     },
     {
@@ -3666,7 +3666,9 @@
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator",
       "status": "active",
       "source_id": "sap-intake",
-      "aliases": ["C_ADBTP"],
+      "aliases": [
+        "C_ADBTP"
+      ],
       "reference": {
         "section": "references",
         "slug": "sap",
@@ -3690,7 +3692,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_ABAPD",
+      "exam_code": "SAP-ABAPD",
       "title": "SAP Certified - Backend Developer - ABAP Cloud (Beta Version)",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud",
       "status": "beta",
@@ -3702,7 +3704,8 @@
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
         "checked_on": "2026-12-20",
@@ -3710,31 +3713,38 @@
           "https://learning.sap.com/certifications"
         ],
         "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: beta; product group: Multiple product categories. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+      },
+      "aliases": [
+        "C_ABAPD"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_ABAPX",
+      "exam_code": "SAP-ABAPX",
       "title": "SAP Certified - ABAP Clean Core Extensibility Architect",
       "official_url": "https://learning.sap.com/certifications/sap-certified-abap-clean-core-extensibility-architect",
-      "status": "active",
+      "status": "availability-unverified",
       "source_id": "sap-intake",
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Directory snapshot lists C_ABAPX, but its credential page was inaccessible in the December 21 check. Current booking and exam details remain unverified.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-abap-clean-core-extensibility-architect",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
           "https://learning.sap.com/certifications"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed. The direct credential page was inaccessible on 2026-12-21, so individual booking, assessment contract, prerequisites, objectives, and current availability remain unverified."
+      },
+      "aliases": [
+        "C_ABAPX"
+      ]
     },
     {
       "vendor_id": "sap",
@@ -4266,7 +4276,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_C4H32",
+      "exam_code": "SAP-C4H32",
       "title": "SAP Certified - Business User - SAP Commerce Cloud",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-business-user-sap-commerce-cloud",
       "status": "active",
@@ -4278,7 +4288,8 @@
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-business-user-sap-commerce-cloud",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
         "checked_on": "2026-12-20",
@@ -4286,7 +4297,10 @@
           "https://learning.sap.com/certifications"
         ],
         "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: CRM and Customer Experience. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+      },
+      "aliases": [
+        "C_C4H32"
+      ]
     },
     {
       "vendor_id": "sap",
@@ -4410,7 +4424,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_CE325",
+      "exam_code": "SAP-CE325",
       "title": "SAP Certified - Configuration Consultant - Concur Expense Professional Edition",
       "official_url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-expense-professional-edition",
       "status": "active",
@@ -4422,7 +4436,8 @@
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-expense-professional-edition",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
         "checked_on": "2026-12-20",
@@ -4430,7 +4445,10 @@
           "https://learning.sap.com/certifications"
         ],
         "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Intelligent Spend Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+      },
+      "aliases": [
+        "C_CE325"
+      ]
     },
     {
       "vendor_id": "sap",
@@ -4458,7 +4476,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_CPE",
+      "exam_code": "SAP-CPE",
       "title": "SAP Certified - Backend Developer - SAP Cloud Application Programming Model",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-backend-developer-sap-cloud-programming-model",
       "status": "active",
@@ -4470,7 +4488,8 @@
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-backend-developer-sap-cloud-programming-model",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
         "checked_on": "2026-12-20",
@@ -4478,7 +4497,10 @@
           "https://learning.sap.com/certifications"
         ],
         "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+      },
+      "aliases": [
+        "C_CPE"
+      ]
     },
     {
       "vendor_id": "sap",
@@ -4506,7 +4528,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_CR125",
+      "exam_code": "SAP-CR125",
       "title": "SAP Certified - Configuration Administrator - Concur Request Professional Edition",
       "official_url": "https://learning.sap.com/certifications/sap-certified-configuration-administrator-concur-request-professional-edition",
       "status": "active",
@@ -4518,7 +4540,8 @@
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-configuration-administrator-concur-request-professional-edition",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
         "checked_on": "2026-12-20",
@@ -4526,7 +4549,10 @@
           "https://learning.sap.com/certifications"
         ],
         "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Intelligent Spend Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+      },
+      "aliases": [
+        "C_CR125"
+      ]
     },
     {
       "vendor_id": "sap",
@@ -4842,7 +4868,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_LIXAI",
+      "exam_code": "SAP-LIXAI",
       "title": "SAP Certified - AI-Native Enterprise Architecture Consultant - SAP LeanIX",
       "official_url": "https://learning.sap.com/certifications/sap-certified-ai-native-enterprise-architecture-consultant-sap-leanix",
       "status": "active",
@@ -4854,7 +4880,8 @@
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-ai-native-enterprise-architecture-consultant-sap-leanix",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
         "checked_on": "2026-12-20",
@@ -4862,7 +4889,10 @@
           "https://learning.sap.com/certifications"
         ],
         "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+      },
+      "aliases": [
+        "C_LIXAI"
+      ]
     },
     {
       "vendor_id": "sap",
@@ -5274,7 +5304,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_SIGBT",
+      "exam_code": "SAP-SIGBT",
       "title": "SAP Certified - Business Transformation Consultant",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant",
       "status": "active",
@@ -5286,7 +5316,8 @@
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
         "checked_on": "2026-12-20",
@@ -5294,7 +5325,10 @@
           "https://learning.sap.com/certifications"
         ],
         "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+      },
+      "aliases": [
+        "C_SIGBT"
+      ]
     },
     {
       "vendor_id": "sap",
@@ -5442,7 +5476,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_TFG51",
+      "exam_code": "SAP-TFG51",
       "title": "SAP Certified - Administrator - SAP Fieldglass Contingent Workforce Management",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-contingent-workforce-management",
       "status": "active",
@@ -5454,7 +5488,8 @@
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-contingent-workforce-management",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
         "checked_on": "2026-12-20",
@@ -5462,11 +5497,14 @@
           "https://learning.sap.com/certifications"
         ],
         "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Other SAP certifications. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+      },
+      "aliases": [
+        "C_TFG51"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_TFG61",
+      "exam_code": "SAP-TFG61",
       "title": "SAP Certified - Administrator - SAP Fieldglass Services Procurement",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-services-procurement",
       "status": "active",
@@ -5478,7 +5516,8 @@
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-services-procurement",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
         "checked_on": "2026-12-20",
@@ -5486,7 +5525,10 @@
           "https://learning.sap.com/certifications"
         ],
         "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Intelligent Spend Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+      },
+      "aliases": [
+        "C_TFG61"
+      ]
     },
     {
       "vendor_id": "sap",
