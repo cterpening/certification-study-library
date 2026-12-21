@@ -53615,7 +53615,7 @@
       "id": "anthropic-academy-platform-101", "title": "Claude Platform 101", "url": "https://academy.claude.com/courses/claude-platform-101", "publisher": "Claude Academy", "authority_class": 1, "source_type": "official-training", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": [], "notes": "Public 13-lesson, 1.5-hour TypeScript-oriented course with runnable demos, one quiz and a completion badge; requires Claude Console/API access and small prepaid usage credit."
     },
     {
-      "id": "anthropic-academy-building-api", "title": "Building with the Claude API", "url": "https://academy.claude.com/courses/building-with-the-claude-api", "publisher": "Claude Academy", "authority_class": 1, "source_type": "official-training", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": [], "notes": "Public 67-lesson, nine-hour Python course with eight quizzes and a completion badge covering API access, prompting/evaluation, tools, RAG, MCP, agents and production patterns."
+      "id": "anthropic-academy-building-api", "title": "Building with the Claude API", "url": "https://academy.claude.com/courses/building-with-the-claude-api", "publisher": "Claude Academy", "authority_class": 1, "source_type": "official-training", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["CCDV-P"], "notes": "Public 67-lesson, nine-hour Python course with eight quizzes and a completion badge covering API access, prompting/evaluation, tools, RAG, MCP, agents and production patterns. Its course page and runtime were not reopened in the December 21, 2026 CCDV-P research pass; verify current details."
     },
     {
       "id": "anthropic-academy-mcp-introduction", "title": "Introduction to Model Context Protocol", "url": "https://academy.claude.com/courses/introduction-to-model-context-protocol", "publisher": "Claude Academy", "authority_class": 1, "source_type": "official-training", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": [], "notes": "Public ten-lesson, one-hour Python course with one quiz, a hands-on server/client project and a completion badge."
@@ -53627,7 +53627,7 @@
       "id": "anthropic-academy-vertex-ai", "title": "Claude with Google Cloud's Vertex AI", "url": "https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai", "publisher": "Claude Academy", "authority_class": 1, "source_type": "official-training", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": [], "notes": "Public 66-lesson, 8.5-hour Google Cloud implementation course with nine quizzes and a completion badge; requires appropriate Google Cloud and Vertex AI access."
     },
     {
-      "id": "anthropic-api-overview", "title": "Claude API overview", "url": "https://platform.claude.com/docs/en/api/overview", "publisher": "Anthropic", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": [], "notes": "Current first-party overview of endpoints, authentication, SDKs, direct and cloud access, request IDs, regions, rate and spend limits."
+      "id": "anthropic-api-overview", "title": "Claude API overview", "url": "https://platform.claude.com/docs/en/api/overview", "publisher": "Anthropic", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["CCDV-P"], "notes": "First-party overview of endpoints, authentication, SDKs, direct and cloud access, request IDs, regions, rate and spend limits. Existing catalog record reused for CCDV-P background; not reopened in this research pass."
     },
     {
       "id": "anthropic-prompting-best-practices", "title": "Prompting best practices", "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompt-templates-and-variables", "publisher": "Anthropic", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": [], "notes": "Current first-party prompting guidance; model-specific recommendations are volatile and should be rechecked."
@@ -53636,16 +53636,16 @@
       "id": "anthropic-tool-use-overview", "title": "Tool use with Claude", "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview", "publisher": "Anthropic", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": [], "notes": "Current first-party tool definition, tool-call/result loop, strict use and server/client tool entry point."
     },
     {
-      "id": "anthropic-prompt-caching", "title": "Prompt caching", "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching", "publisher": "Anthropic", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": [], "notes": "Current context-prefix caching behavior and economics; exact models, limits and pricing are volatile."
+      "id": "anthropic-prompt-caching", "title": "Prompt caching", "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching", "publisher": "Anthropic", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["CCDV-P"], "notes": "Context-prefix caching behavior and economics; exact models, limits and pricing are volatile. Existing catalog record reused for CCDV-P background; not reopened in this research pass."
     },
     {
-      "id": "anthropic-develop-tests", "title": "Define success criteria and build evaluations", "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests", "publisher": "Anthropic", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": [], "notes": "First-party success-criteria, evaluation-case and grading foundation for the independent architecture learning map."
+      "id": "anthropic-develop-tests", "title": "Define success criteria and build evaluations", "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests", "publisher": "Anthropic", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["CCDV-P"], "notes": "First-party success-criteria, evaluation-case and grading foundation. Existing catalog record reused for CCDV-P; not reopened in this research pass."
     },
     {
-      "id": "anthropic-building-effective-agents", "title": "Building effective agents", "url": "https://www.anthropic.com/research/building-effective-agents", "publisher": "Anthropic", "authority_class": 2, "source_type": "expert-resource", "access_model": "public", "last_checked": "2026-09-06", "supported_exams": ["AB-100"], "notes": "First-party Anthropic architecture guidance distinguishing workflows and agents and documenting composable orchestration patterns; supplementary for AB-100, not Microsoft product or exam authority."
+      "id": "anthropic-building-effective-agents", "title": "Building effective agents", "url": "https://www.anthropic.com/research/building-effective-agents", "publisher": "Anthropic", "authority_class": 2, "source_type": "expert-resource", "access_model": "public", "last_checked": "2026-09-06", "supported_exams": ["AB-100", "CCDV-P"], "notes": "First-party Anthropic architecture guidance distinguishing workflows and agents and documenting composable orchestration patterns; supplementary practice context, not product or exam-scope authority."
     },
     {
-      "id": "anthropic-demystifying-agent-evals", "title": "Demystifying evals for AI agents", "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents", "publisher": "Anthropic", "authority_class": 2, "source_type": "expert-resource", "access_model": "public", "last_checked": "2026-09-06", "supported_exams": ["AB-100"], "notes": "First-party Anthropic engineering guidance on evaluation suites, outcomes and trajectories; supplementary for AB-100, not Microsoft product or exam authority."
+      "id": "anthropic-demystifying-agent-evals", "title": "Demystifying evals for AI agents", "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents", "publisher": "Anthropic", "authority_class": 2, "source_type": "expert-resource", "access_model": "public", "last_checked": "2026-09-06", "supported_exams": ["AB-100", "CCDV-P"], "notes": "First-party Anthropic engineering guidance on evaluation suites, outcomes and trajectories; supplementary practice context, not product or exam-scope authority."
     },
     {
       "id": "anthropic-trust-center", "title": "Anthropic security and compliance", "url": "https://trust.anthropic.com/", "publisher": "Anthropic", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": [], "notes": "Public trust overview; some evidence may require a request or sign-in and exact product/platform applicability must be verified."
@@ -84411,6 +84411,328 @@
         "CCAR-P"
       ],
       "notes": "Issuer exam PDF. Reconcile delivery with current partner FAQ."
+    },
+    {
+      "id": "anthropic-ccdv-p-exam-guide-v1-2026",
+      "title": "CCDV-P Claude Certified Developer – Professional Exam Guide v1.0",
+      "url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf",
+      "publisher": "Anthropic",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Public version 1.0 guide effective November 2026 confirms credential name/code, eight weighted domains, exam contract and no formal exam prerequisite. Domain descriptions are paraphrased in the dated objective capture; sample questions are not reproduced."
+    },
+    {
+      "id": "anthropic-ccdv-p-certification-page-2026",
+      "title": "Claude Certified Developer – Professional certification page",
+      "url": "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification",
+      "publisher": "Anthropic Partner Academy",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "partner-restricted",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "The public page and prior user-browser observation identify the exam registration route; the Register action led to Partner Academy sign-in. Current eligibility, Pearson appointment inventory and successful booking remain unverified."
+    },
+    {
+      "id": "anthropic-ccdv-p-partner-faq-2026",
+      "title": "Certification FAQ",
+      "url": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+      "publisher": "Anthropic Partner Academy",
+      "authority_class": 1,
+      "source_type": "program-policy",
+      "access_model": "partner-restricted",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Existing December 20 reference records general partner eligibility and renewal information. The current public web reader returned an internal access error on December 21; recheck current eligibility, regional access and scheduling terms."
+    },
+    {
+      "id": "anthropic-ccdv-p-api-errors-2026",
+      "title": "Errors",
+      "url": "https://platform.claude.com/docs/en/api/errors",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "API error categories, request IDs and streaming error behavior for integration and incident diagnosis; SDK retry behavior varies."
+    },
+    {
+      "id": "anthropic-ccdv-p-rate-limits-2026",
+      "title": "Rate limits",
+      "url": "https://platform.claude.com/docs/en/api/rate-limits",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Distinguishes rate limits from spend caps and documents volatile tier/provider behavior; omit fixed numeric limits from durable guidance."
+    },
+    {
+      "id": "anthropic-ccdv-p-token-counting-2026",
+      "title": "Token counting",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Preflight input-token estimate for supported Messages API inputs; actual response usage is authoritative and model/tokenizer behavior changes."
+    },
+    {
+      "id": "anthropic-ccdv-p-context-editing-2026",
+      "title": "Context editing",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Beta context-management feature; not a replacement for application-owned durable state."
+    },
+    {
+      "id": "anthropic-ccdv-p-compaction-2026",
+      "title": "Compaction",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/compaction",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Beta conversation-context summary mechanisms; a summary is not durable business state or proof of external action completion."
+    },
+    {
+      "id": "anthropic-ccdv-p-batch-processing-2026",
+      "title": "Message Batches API",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Asynchronous request path for workloads that do not need immediate results; do not present it as a synchronous latency remedy. Pricing/availability is volatile."
+    },
+    {
+      "id": "anthropic-ccdv-p-search-results-2026",
+      "title": "Search results and citations",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/search-results",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Search result citation blocks and response-format limits; citations do not prove retrieval completeness or source correctness."
+    },
+    {
+      "id": "anthropic-ccdv-p-messages-mcp-connector-2026",
+      "title": "MCP connector for the Messages API",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Beta Messages API integration with platform/transport and data-handling limits; verify current headers, availability and tool-list behavior."
+    },
+    {
+      "id": "anthropic-ccdv-p-managed-mcp-connector-2026",
+      "title": "MCP connector for Managed Agents",
+      "url": "https://platform.claude.com/docs/en/managed-agents/mcp-connector",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Managed Agents beta MCP configuration and credential flow; product-specific and not interchangeable with Messages API or self-hosted MCP clients."
+    },
+    {
+      "id": "anthropic-ccdv-p-opentelemetry-2026",
+      "title": "OpenTelemetry",
+      "url": "https://platform.claude.com/docs/en/manage-claude/opentelemetry",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Tracing integration for request/tool/session diagnosis and usage; prompt/tool content, retention, access and privacy require explicit review."
+    },
+    {
+      "id": "anthropic-ccdv-p-session-observability-2026",
+      "title": "Managed Agents session observability",
+      "url": "https://platform.claude.com/docs/en/managed-agents/session-observability",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Beta session-viewer information and role/platform boundaries; not equivalent to observability for every Messages API deployment."
+    },
+    {
+      "id": "anthropic-ccdv-p-mitigate-jailbreaks-2026",
+      "title": "Mitigate jailbreaks and prompt injection",
+      "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "First-party layered mitigation guidance for direct/indirect injection and untrusted tool content; model resistance is not an authorization boundary."
+    },
+    {
+      "id": "anthropic-ccdv-p-managed-agent-security-2026",
+      "title": "Secure deployment for Managed Agents",
+      "url": "https://platform.claude.com/docs/en/managed-agents/secure-deployment",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Managed Agents beta tool-policy and deployment guidance; product policy does not replace application-owned authorization."
+    },
+    {
+      "id": "anthropic-ccdv-p-managed-agents-overview-2026",
+      "title": "Managed Agents overview",
+      "url": "https://platform.claude.com/docs/en/managed-agents/overview",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Distinguishes a managed harness from an application-owned Messages API loop; Managed Agents is beta and platform behavior can differ."
+    },
+    {
+      "id": "anthropic-ccdv-p-managed-agent-setup-2026",
+      "title": "Set up an agent in Managed Agents",
+      "url": "https://platform.claude.com/docs/en/managed-agents/agent-setup",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Versioned reusable Managed Agents configuration; configuration versioning alone does not establish a safe fleet rollout."
+    },
+    {
+      "id": "anthropic-ccdv-p-scheduled-deployments-2026",
+      "title": "Scheduled deployments for Managed Agents",
+      "url": "https://platform.claude.com/docs/en/managed-agents/scheduled-deployments",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Beta scheduled execution with pinned agent configuration versions; not a general fleet CI/CD, canary or automatic rollback guarantee."
+    },
+    {
+      "id": "anthropic-ccdv-p-agent-sdk-cookbook-2026",
+      "title": "Building Powerful Agents with the Claude Agent SDK",
+      "url": "https://github.com/anthropics/claude-cookbooks/blob/main/claude_agent_sdk/README.md",
+      "publisher": "Anthropic",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Public cookbook index for subagents, durable work, observability and scheduled/code-review examples. README and license were opened; notebooks were not inspected or run. Main branch moves; pin a commit for reproducibility."
+    },
+    {
+      "id": "owasp-ccdv-p-genai-llm-top-10-2026",
+      "title": "OWASP GenAI LLM Top 10 2026",
+      "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+      "publisher": "OWASP GenAI Security Project",
+      "authority_class": 4,
+      "source_type": "security-guidance",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "Current community risk taxonomy for LLM applications, released in 2026. Supplementary threat-modeling guidance, not a vendor control guarantee or exam blueprint."
+    },
+    {
+      "id": "nist-ccdv-p-genai-profile-600-1",
+      "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+      "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "publisher": "NIST",
+      "authority_class": 2,
+      "source_type": "official-guidance",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "NIST AI 600-1, a cross-sector profile and companion to AI RMF 1.0 for generative AI lifecycle risk management. Framework guidance, not Anthropic product behavior or exam scope."
+    },
+    {
+      "id": "microsoft-ccdv-p-hybrid-search-2026",
+      "title": "Create a hybrid query in Foundry IQ (Azure AI Search)",
+      "url": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-how-to-query",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-P"
+      ],
+      "notes": "A product-specific example of parallel keyword/vector retrieval, result fusion and optional semantic ranking. Used only to illustrate a retrieval pattern; Azure behavior, preview status and tuning values are not Anthropic features or general defaults. Reader displayed an authorization notice while article text was available during this check."
     },
     {
       "id": "nutanix-nutanix-certified-professional-multicloud-infrastruc-bdac51af",

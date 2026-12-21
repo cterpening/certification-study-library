@@ -43,16 +43,16 @@ until its live catalog can be independently enumerated from an official source.
 ## Library-wide publication status
 
 As of December 21, 2026 the [inventory](CERTIFICATION-INVENTORY.md) tracks
-**306 entries across 54 providers**. There are **294 published guides** across 46
-providers, 11 study references with independent practice and one announcement awaiting a public outline.
+**306 entries across 54 providers**. There are **295 published guides** across 46
+providers, 10 study references with independent practice and one announcement awaiting a public outline.
 
-The December 21 provider refresh added separate AI-assisted drafts for Atlassian Cloud Organization Admin, ACP-620, ACP-420, ACP-220, VMCSE, and GitLab's CI/CD and Security Associate listings. ACP-620/420/220 map to the captured issuer topic PDFs. GitLab exam details remain provisional because the issuer pages returned JavaScript shells; VMCSE lacks a detailed public outline and SIEM/SOAR integration evidence. These are published study drafts, not human-reviewed guides.
+The December 21 provider refresh added separate AI-assisted drafts for Atlassian Cloud Organization Admin, ACP-620, ACP-420, ACP-220, VMCSE, and GitLab's CI/CD and Security Associate listings. ACP-620/420/220 map to the captured issuer topic PDFs. GitLab exam details remain provisional because the issuer pages returned JavaScript shells; VMCSE lacks a detailed public outline and SIEM/SOAR integration evidence. The same refresh published a CCDV-P study guide from Anthropic's November 2026 public weighted outline; partner eligibility and Pearson booking remain unverified. These are published study drafts, not human-reviewed guides.
 
 ### Where to study when there is no monitored guide
 
 | Evidence available | Study resources | What to check next |
 |---|---|---|
-| Partner, invitation or pilot programs | [Claude Developer Professional](partner-ai/anthropic-claude-certified-developer-professional.md), [OpenAI AI Foundations](partner-ai/openai-ai-foundations.md), [Applied AI pilot](partner-ai/openai-applied-ai-foundations-pilot.md), [SpaceXSI Grok](partner-ai/spacexsi-grok-fde.md) | Confirm access and look for a public assessment outline. Grok is a partner accreditation. |
+| Partner, invitation or pilot programs | [OpenAI AI Foundations](partner-ai/openai-ai-foundations.md), [Applied AI pilot](partner-ai/openai-applied-ai-foundations-pilot.md), [SpaceXSI Grok](partner-ai/spacexsi-grok-fde.md) | Confirm access and look for a public assessment outline. Grok is a partner accreditation. The [CCDV-P study guide](../guides/CCDV-P-claude-certified-developer-professional.md) now uses a public outline, while booking remains unverified. |
 | Public program descriptions with limited detail | [Cloudflare](references/cloudflare.md), [GitLab](references/gitlab.md), [Confluent](references/confluent.md) | Check the current award and detailed scope. The practice themes are suggestions. |
 | Indexed issuer material with gaps in automated access | [Dell](references/dell.md), [NetApp](references/netapp.md), [PMP](references/pmi.md), [LangChain](references/langchain.md) | Compare the next readable official edition against the saved study topics before accepting a monitoring baseline. |
 

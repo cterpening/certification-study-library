@@ -4023,6 +4023,21 @@
       "study_prerequisites": "18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply. No mandatory training or prior credential"
     },
     {
+      "code": "CCDV-P",
+      "vendor_id": "anthropic",
+      "title": "Claude Certified Developer – Professional",
+      "level": "expert",
+      "status": "active",
+      "study_guide_url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf",
+      "guide_path": "guides/CCDV-P-claude-certified-developer-professional.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "ai-generated-draft",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "No formal exam prerequisite. Claude Certified Developer – Foundations is recommended preparation, not required. Partner eligibility, regional access and current booking availability must be confirmed through Partner Academy and Pearson."
+    },
+    {
       "code": "CCAR-F",
       "vendor_id": "anthropic",
       "title": "Claude Certified Architect – Foundations",

@@ -3381,22 +3381,23 @@
     },
     {
       "vendor_id": "anthropic",
-      "exam_code": "CLAUDE-DEVELOPER-PROFESSIONAL",
+      "exam_code": "CCDV-P",
       "title": "Claude Certified Developer – Professional",
       "official_url": "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification",
       "status": "availability-unverified",
       "source_id": "anthropic-certifications",
       "reference": {
         "slug": "anthropic-claude-certified-developer-professional",
-        "access": "Partner Network membership required · Booking unverified",
-        "library_key": true
+        "access": "Partner Network access; current eligibility and Pearson booking remain unverified"
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+      "checked_on": "2026-12-21",
         "source_urls": [
-          "https://anthropic-partners.skilljar.com/page/faq-certifications"
+        "https://anthropic-partners.skilljar.com/page/faq-certifications",
+        "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification",
+        "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf"
         ],
-        "notes": "Partner Network membership required · Booking unverified. The identifier is a library key."
+      "notes": "The public version 1.0 exam guide confirms exam code CCDV-P and weighted objectives. Partner eligibility and current Pearson appointment availability remain unverified; a Register action previously led to Partner Academy sign-in."
       }
     },
     {

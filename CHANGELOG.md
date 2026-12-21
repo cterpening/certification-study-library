@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Added the public CCDV-P weighted outline and a full professional developer study guide. Replaced the library placeholder with the verified exam code, distinguished the no-prerequisite exam policy from partner access, and documented that current eligibility and Pearson booking remain unverified.
+
 - December 21, 2026: Added seven AI-assisted study drafts for Atlassian Cloud Organization Admin, ACP-620, ACP-420, ACP-220, VMCSE, and GitLab CI/CD and Security Associate. Mapped the three detailed Atlassian outlines, recorded ACP-620 retirement and source-weight discrepancies, and documented GitLab and VMCSE scope limits. Preserved readable dated objective captures, added technical source citations, corrected provisional outline and award-name labels, split vendor references by credential, and refreshed the generated certification inventory.
 
 - December 21, 2026: Published five guides covering Idira self-hosted PAM, GSEC, Elastic Engineer, TOGAF Foundation and Gemini Educator. Added topic-by-topic practice for PMP, Confluent and LangChain.

@@ -175,7 +175,7 @@ AZ-801, and MS-102 retirements and their known transitions are already covered.
   using the publicly verified name and solution-architect audience.
 
 - [x] **December 20, 2026** — Published [all five Claude exam references and OpenAI learning routes](partner-ai/README.md), including the pilot and teacher credentials. Added weekly FAQ discovery alongside the partner catalog.
-- [ ] Recheck Developer Professional for a public guide and booking confirmation. Complete task-level mapping and review before promoting any reference into the guide inventory.
+- [x] **December 21, 2026** — Confirmed the public November 2026 CCDV-P guide, recorded its actual exam code and eight weighted domains, and published an objective-mapped [independent study guide](../guides/CCDV-P-claude-certified-developer-professional.md). The public reference and registration action still lead to partner sign-in; Pearson booking and current candidate eligibility remain unverified and are documented in the [access reference](partner-ai/anthropic-claude-certified-developer-professional.md).
 
 ## Databricks backlog
 

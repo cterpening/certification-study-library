@@ -36,9 +36,9 @@ partner accreditation](partner-ai/spacexsi-grok-fde.md) in library queries.
 We could not verify an issuer exam code. Its six public sources are registered
 under `reference.source_urls` in the seed catalog. This keeps the evidence with
 the accreditation until a published guide qualifies for the exam source catalog.
-For the seven certification entries, OPENAI-AI-FOUNDATIONS, OPENAI-APPLIED-AI-FOUNDATIONS-PILOT
-and CLAUDE-DEVELOPER-PROFESSIONAL are local lookup keys. The other four
-entries use published exam codes. Vendors without published guides can set
+For the seven certification entries, OPENAI-AI-FOUNDATIONS and
+OPENAI-APPLIED-AI-FOUNDATIONS-PILOT are local lookup keys. The other five
+entries use published exam codes, including Anthropic's CCDV-P. Vendors without published guides can set
 `objective_adapter` to `null` until their first guide requires monitoring.
 
 ## December provider intake

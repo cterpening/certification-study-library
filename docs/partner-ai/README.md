@@ -28,7 +28,7 @@ All five exams in the [partner FAQ](https://anthropic-partners.skilljar.com/page
 |---|---:|---|
 | [Claude Certified Associate – Foundations](anthropic-claude-certified-associate-foundations.md) | US$99 | CCAO-F · July 2026 guide and domain practice |
 | [Claude Certified Developer – Foundations](anthropic-claude-certified-developer-foundations.md) | US$125 | CCDV-F · July 2026 guide and domain practice |
-| [Claude Certified Developer – Professional](anthropic-claude-certified-developer-professional.md) | US$175 | FAQ and registration page only, booking unverified |
+| [Claude Certified Developer – Professional](anthropic-claude-certified-developer-professional.md) | US$175 | CCDV-P · November 2026 public weighted guide and independent study guide; partner eligibility and live booking unverified |
 | [Claude Certified Architect – Foundations](anthropic-claude-certified-architect-foundations.md) | US$125 | CCAR-F · July 2026 guide and domain practice |
 | [Claude Certified Architect – Professional](anthropic-claude-certified-architect-professional.md) | US$175 | CCAR-P · July 2026 guide and domain practice |
 

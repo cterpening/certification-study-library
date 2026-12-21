@@ -1,0 +1,36 @@
+# Captured public source evidence
+# Source URL: https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf
+# Captured: 2026-12-21
+# Source version: 1.0, effective November 2026
+# Extraction: Exam identity and domain titles/weights transcribed from the 15-page public PDF. Skill descriptions below are paraphrases. Sample questions, answers and scenario content are omitted.
+
+Credential: Claude Certified Developer – Professional
+Exam code: CCDV-P
+Formal exam prerequisite: none stated
+Recommended preparation: Claude Certified Developer – Foundations (not required)
+
+1. Advanced Agent Architecture and Orchestration — 17%
+Paraphrased skills: multi-agent supervisor/worker and parallel-subagent patterns; delegation, context isolation, communication and human approval; durable execution, session persistence, checkpointing, resumability and memory; architecture/harness selection for quality, reliability and cost; context compaction/editing, cache-safe instruction changes and tool-catalog context management.
+
+2. Production Integration, Reliability, and Knowledge Grounding — 20%
+Paraphrased skills: retries, backoff, circuit breakers, graceful degradation and cross-model/region/platform fallback; distinguish rate limits, refusals and context-window stops; queues, backpressure, batching, multi-tenant quotas/isolation and capacity; production MCP deployment, tool/schema/prompt versioning, migration tests, parity, progressive rollout and rollback; RAG/search choice, chunking/embeddings, hybrid retrieval/reranking, citations, uncertainty/confidence and stage-level diagnosis.
+
+3. Observability and Production Monitoring — 12%
+Paraphrased skills: traces, metrics and logs across agent/tool loops; token, cost and cache measures; grounding/reasoning traceability and privacy/ZDR; SLIs/SLOs, dashboards and alerts; drift, regressions and anomalies including after model updates; sampling, aggregation and failure-cohort trace analysis.
+
+4. Advanced Debugging and Incident Response — 10%
+Paraphrased skills: isolate nondeterministic, multi-turn and multi-agent failures across model, harness, tools and data; diagnose refusals and retrieval/grounding failures; triage, mitigate, rollback and communicate incidents; convert findings into evaluations, monitoring and postmortems.
+
+5. Evaluation Engineering and Quality Assurance — 12%
+Paraphrased skills: offline golden/regression/behavioral tests and CI gates; retrieval precision, groundedness and release criteria; identify contamination, saturation and coverage gaps; calibrate LLM judges against human labels and assess rubric quality, bias, position effects, agreement and drift; sample online quality, design A/B tests and choose task-appropriate feedback metrics.
+
+6. Cost and Latency Optimization at Scale — 8%
+Paraphrased skills: model/fleet cost forecasts; routing, cascades, caching and diagnostics; batch/real-time tradeoffs and per-tenant budgets; separate time-to-first-token from total latency; streaming, parallel tool work, cache checkpoints and effort tuning against latency goals.
+
+7. Runtime Guardrails and Production Security — 11%
+Paraphrased skills: layered input/output filters and PII controls; hooks, destructive-action prevention, sandboxing, approvals, refusal/fallback handling and deterministic enforcement; balance false positives/negatives; threat-model prompt injection, memory/tool poisoning, exfiltration and unsafe autonomy; defense in depth, red teaming, secure MCP and mapping to OWASP/NIST AI RMF GenAI Profile guidance; workload identity/federation, secrets, least privilege and audit.
+
+8. Agent Fleet Operations for Software Delivery — 10%
+Paraphrased skills: parallel agents, isolated worktrees, task decomposition, merge/conflict handling and telemetry; AI code review in shadow mode calibrated against human review before merge gates; unattended goal/scheduled/event-driven work with checkpoints, notification and escalation; organization-wide coding-agent settings, policies, MCP allowlists, telemetry, gateways and governance of shared prompts, Skills and MCP servers.
+
+Evidence boundary: This file preserves the public domain map in compact paraphrase. It is not a verbatim exam guide transcript, does not supply additional objective IDs, and does not imply that Anthropic product documentation defines exam scope.
