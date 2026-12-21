@@ -43,10 +43,11 @@ until its live catalog can be independently enumerated from an official source.
 ## Library-wide publication status
 
 As of December 20, 2026 the [inventory](CERTIFICATION-INVENTORY.md) tracks
-**248 entries across 28 providers**. There are **229 full guides** across 26
-providers and 19 entries without full guides. Seven of those 19 have
+**249 entries across 29 providers**. There are **229 full guides** across 26
+providers and 20 entries without full guides. Seven of those 20 have
 [certification references](partner-ai/README.md) covering five Anthropic exams
-and two OpenAI credentials. Four Claude exams have public domain outlines.
+and two OpenAI credentials. One more tracks the [Grok partner accreditation](partner-ai/spacexsi-grok-fde.md).
+Four Claude exams have public domain outlines.
 Full guide publication requires task-level coverage and objective monitoring.
 
 ### Historical 223-guide milestone

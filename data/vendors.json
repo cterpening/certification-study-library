@@ -195,6 +195,12 @@
       "name": "OpenAI",
       "certification_url": "https://help.openai.com/en/articles/20001151-openai-certified-app",
       "objective_adapter": null
+    },
+    {
+      "id": "spacexsi",
+      "name": "SpaceX Super Intelligence",
+      "certification_url": "https://spacexsi.com/partners/transformation",
+      "objective_adapter": null
     }
   ]
 }

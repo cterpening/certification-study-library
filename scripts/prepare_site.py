@@ -506,6 +506,10 @@ LEVEL_ORDER = {level: index for index, (level, _, _) in enumerate(LEVEL_GROUPS)}
 
 REPOSITORY_URL = "https://github.com/cterpening/certification-study-library"
 
+def is_accreditation(item):
+    return item.get("reference", {}).get("kind") == "accreditation"
+
+
 def attach_references(vendors, certifications):
     """Use the inventory for titles, access rules and official credential links."""
     by_id = {vendor["id"]: vendor for vendor in vendors}
@@ -904,7 +908,7 @@ def render_homepage(
     collections: list[dict[str, object]],
     source_count: int,
     vendors: list[dict[str, object]] | None = None,
-    certification_count: int = 0,
+    credential_count: int = 0,
 ) -> str:
     grouped: dict[str, list[dict[str, object]]] = defaultdict(list)
     for exam in exams:
@@ -924,7 +928,14 @@ def render_homepage(
             summary.append(f"{len(vendor_exams)} guides · {codes}")
         references = vendor_record.get("references", [])
         if references:
-            summary.append(f"{len(references)} certification references")
+            accreditation_count = sum(map(is_accreditation, references))
+            cert_count = len(references) - accreditation_count
+            if cert_count:
+                summary.append(f"{cert_count} certification reference" + ("s" if cert_count != 1 else ""))
+            if accreditation_count:
+                summary.append(f"{accreditation_count} partner accreditation" + ("s" if accreditation_count != 1 else ""))
+                summary.extend(escape(item["title"].removesuffix(" accreditation"))
+                               for item in references if is_accreditation(item))
             summary.extend(escape(item["exam_code"]) for item in references
                            if not item["reference"].get("library_key"))
         if vendor_record.get("courses"):
@@ -944,7 +955,7 @@ def render_homepage(
     )
     return (
         template.replace("{{GUIDE_COUNT}}", str(len(exams)))
-        .replace("{{CERTIFICATION_COUNT}}", str(certification_count))
+        .replace("{{CREDENTIAL_COUNT}}", str(credential_count))
         .replace("{{SOURCE_COUNT}}", str(source_count))
         .replace("{{TRACK_CARDS}}", "\n".join(track_cards))
         .replace("{{COLLECTION_CARDS}}", collection_cards)
@@ -973,14 +984,20 @@ def render_reference_groups(vendor, prefix, heading_level):
 </article>"""
 
     references = []
+    accreditations = []
     for item in vendor.get("references", []):
         ref = item["reference"]
         label = "Reference" if ref.get("library_key") else item["exam_code"]
-        references.append(card(item["title"], ref["slug"], label, ref["access"], item["official_url"]))
+        group = accreditations if is_accreditation(item) else references
+        group.append(card(item["title"], ref["slug"], label, ref["access"], item["official_url"]))
     courses = [card(title, slug, "Course completion", access)
                for title, slug, access in vendor.get("courses", ())]
     sections = []
-    for title, cards in [("Certification references", references), ("Public courses", courses)]:
+    for title, cards in [
+        ("Certification references", references),
+        ("Partner accreditations", accreditations),
+        ("Public courses", courses),
+    ]:
         if cards:
             sections.append(f"""{'#' * heading_level} {title}
 
@@ -1029,7 +1046,7 @@ Every guide starts with the official blueprint, carries a visible review state, 
 
 Use global search when you know the concept but not the exam. Use the vendor sections below when you want to work through one certification.
 
-Certification references summarize access and available preparation while full guide coverage is pending. Public courses are listed separately within each provider.
+References summarize access and available preparation for certifications and partner accreditations. Public courses are listed separately within each provider.
 
 {chr(10).join(sections)}
 """
@@ -1048,12 +1065,16 @@ def render_vendor_catalog(
         heading_level=2,
         vendors=vendors,
     )
-    title = f"{vendor} study guides" if groups else f"{vendor} certifications"
+    refs = vendor_record.get("references", [])
+    only_accreditations = refs and all(map(is_accreditation, refs))
+    title = f"{vendor} study guides" if groups else f"{vendor} credentials"
     intro = (
         "Guides are grouped by editorial learning level, then sorted by exam code."
         if groups else "These references cover eligibility and preparation. Full study guides are pending."
     )
-    if vendor_record.get("references"):
+    if only_accreditations and not groups:
+        intro = "The partner program documents accreditation. Public individual exam registration remains unverified."
+    if refs:
         intro += " [Compare access requirements](../docs/partner-ai/README.md)."
     groups += "\n\n" + render_reference_groups(vendor_record, "../../", 2)
     return f"""---
@@ -1215,6 +1236,7 @@ def render_certification_inventory(
             vendor_name(vendor_id, vendors).casefold(),
         ),
     )
+    accreditation_count = sum(map(is_accreditation, certifications))
     status_labels = {
         "announced": "Announced",
         "availability-unverified": "Availability unverified",
@@ -1229,8 +1251,11 @@ def render_certification_inventory(
         "",
         (
             f"This catalog lists all **{len(certifications)} entries** in the "
-            "repository certification inventory, including credentials without "
-            "a complete study guide. References provide preparation and access details. Library keys are local identifiers."
+            "repository inventory. "
+            + (f"It includes {len(certifications) - accreditation_count} certification entries and "
+               f"{accreditation_count} partner accreditation" + ("s. " if accreditation_count != 1 else ". ")
+               if accreditation_count else "")
+            + "References provide preparation and access details. Library keys are local identifiers."
         ),
         "",
         (
@@ -1257,7 +1282,7 @@ def render_certification_inventory(
             [
                 f"## {vendor_name(vendor_id, vendors)}",
                 "",
-                "| Code | Certification | Status | Official listing | Study guide |",
+                "| Code | Credential | Status | Official listing | Study resource |",
                 "| --- | --- | --- | --- | --- |",
             ]
         )
@@ -1372,7 +1397,7 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
     homepage_template = (website_dir / "home.md.template").read_text(encoding="utf-8")
     homepage = render_homepage(
         homepage_template, exams, collections, len(raw_sources), vendors,
-        certification_count=len(certifications),
+        credential_count=len(certifications),
     )
     (docs_dir / "index.md").write_text(homepage, encoding="utf-8")
 
@@ -1424,10 +1449,13 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
     )
     (build_dir / "mkdocs.yml").write_text(config, encoding="utf-8")
 
+    accreditation_count = sum(map(is_accreditation, certifications))
     manifest = {
         "generated_on": date.today().isoformat(),
         "guide_count": len(exams),
-        "certification_count": len(certifications),
+        "credential_count": len(certifications),
+        "certification_count": len(certifications) - accreditation_count,
+        "accreditation_count": accreditation_count,
         "collection_count": len(collections),
         "source_count": len(raw_sources),
         "published_sources": sorted(published_sources),
@@ -1442,7 +1470,7 @@ def main() -> int:
     manifest = prepare_site()
     print(
         f"Prepared {manifest['guide_count']} guides across "
-        f"{manifest['certification_count']} certification entries and "
+        f"{manifest['credential_count']} credential entries and "
         f"{manifest['source_count']} registered sources in .site-build"
     )
     return 0

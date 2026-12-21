@@ -32,7 +32,7 @@ def main() -> int:
         render_certification_list(certifications), encoding="utf-8"
     )
     print(
-        f"Wrote {len(certifications)} certifications to "
+        f"Wrote {len(certifications)} credential entries to "
         f"{CERTIFICATION_LIST_PATH.relative_to(ROOT)}."
     )
     return 0

@@ -30,8 +30,13 @@ unverified** means current enrollment or booking could not be confirmed.
 Access restrictions are shown alongside each reference. Courses and completion
 badges stay outside the certification inventory.
 
-The [OpenAI and Anthropic comparison](partner-ai/README.md) covers seven
-inventory entries. OPENAI-AI-FOUNDATIONS, OPENAI-APPLIED-AI-FOUNDATIONS-PILOT
+The [AI credential comparison](partner-ai/README.md) covers seven certification
+entries and one partner accreditation. SPACEXSI-FDE identifies the [Grok
+partner accreditation](partner-ai/spacexsi-grok-fde.md) in library queries.
+We could not verify an issuer exam code. Its six public sources are registered
+under `reference.source_urls` in the seed catalog. This keeps the evidence with
+the accreditation until a published guide qualifies for the exam source catalog.
+For the seven certification entries, OPENAI-AI-FOUNDATIONS, OPENAI-APPLIED-AI-FOUNDATIONS-PILOT
 and CLAUDE-DEVELOPER-PROFESSIONAL are local lookup keys. The other four
 entries use published exam codes. Vendors without published guides can set
 `objective_adapter` to `null` until their first guide requires monitoring.

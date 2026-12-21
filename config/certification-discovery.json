@@ -499,6 +499,39 @@
       "expected_text": "Security",
       "minimum_items": 2,
       "scope": "Security+ version selector, including announced V8 alongside active V7. A linked version is not proof of delivered availability; review each version page."
+    },
+    {
+      "id": "spacexsi-news",
+      "vendor_id": "spacexsi",
+      "url": "https://spacexsi.com/news",
+      "cadence": "weekly",
+      "extract": "text",
+      "include": "partner network|certification|certified (engineer|developer|architect|professional)|accredit|credential|academy|training|badge",
+      "expected_text": "Latest updates",
+      "minimum_items": 1,
+      "scope": "Watch public news for Grok credentials and partner program announcements. A headline leaving the feed does not establish retirement."
+    },
+    {
+      "id": "spacexsi-transformation",
+      "vendor_id": "spacexsi",
+      "url": "https://spacexsi.com/partners/transformation",
+      "cadence": "weekly",
+      "extract": "text",
+      "include": "access to training|certification|certified (engineer|developer|architect|professional)|accredit|credential|academy|badge|exam|enroll",
+      "expected_text": "Transformation Partner",
+      "minimum_items": 1,
+      "scope": "Check partner training and enrollment wording for newly published requirements or qualifications."
+    },
+    {
+      "id": "spacexsi-fde",
+      "vendor_id": "spacexsi",
+      "url": "https://spacexsi.com/news/partnernetworkannouncement",
+      "cadence": "weekly",
+      "extract": "text",
+      "include": "accredit|certification|certified (engineer|developer|architect|professional)|credential",
+      "expected_text": "Partner Network",
+      "minimum_items": 1,
+      "scope": "Watch the dated launch announcement for changes to Forward Deployed Engineer accreditation evidence."
     }
   ]
 }
