@@ -4,6 +4,8 @@
 
 > **Independent AI-assisted reference** · Public evidence checked, human review pending. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
+[Study guide with domain exercises and answer key](../../guides/VMCE-PLUS-veeam-certified-engineer.md)
+
 ## Access and scope
 
 Required training precedes the proctored VMCE+ exam. Sign in to Veeam to schedule through Pearson.

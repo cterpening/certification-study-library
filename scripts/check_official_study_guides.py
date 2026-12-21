@@ -2383,7 +2383,52 @@ def pdf_status(text: str) -> dict:
     return {"unit": label, "count": len(sections), "document_sha256": digest(" ".join(text.split()))}
 
 
+def provider_outline(page_html: str) -> list[str]:
+    """Select the issuer's public outline or preparation scope, excluding global navigation."""
+    lines = normalize_lines(visible_text(page_html))
+    if not lines:
+        raise ValueError("Empty provider page")
+    if "Jira Administration for Cloud" in lines[0]:
+        raw = page_html.replace('\\"', '"')
+        topics, _ = json.JSONDecoder().raw_decode(raw.split('"examTopics":', 1)[-1])
+        if not isinstance(topics, list) or not topics or not all(isinstance(t, str) and "%" in t for t in topics):
+            raise ValueError("Missing Jira topic ranges")
+        return [lines[0], *lines[lines.index("Exam details"):lines.index("Open full exam details")], *topics]
+    if "SAP Business AI Platform Administrator" in lines[0]:
+        data, _ = json.JSONDecoder().raw_decode(page_html.split('"certification":', 1)[-1])
+        if data.get("objId") != "C_ADBTP" or not data.get("learningJourneys"):
+            raise ValueError("Missing SAP learning journey")
+        return [data["objId"], *lines[:lines.index("Roles, products and skills")],
+                digest(json.dumps(data["learningJourneys"], sort_keys=True))]
+    for start, stop in (
+        ("Knowledge Objectives", "Related Courses"),
+        ("Exam objectives", "Register for"),
+        ("Exam audience", "Refer to these curated resources"),
+        ("The VMCE+ certification demonstrates", "VMCA and VMCE certified professionals"),
+    ):
+        begin = next((i for i, line in enumerate(lines) if line.startswith(start)), None)
+        if begin is not None:
+            end = next((i for i, line in enumerate(lines) if i > begin and line.startswith(stop)), None)
+            if end is None or end - begin < 5:
+                raise ValueError(f"Incomplete public scope starting at {start}")
+            return [lines[0], *lines[begin:end]]
+    raise ValueError("Unsupported public outline")
+
+
+def provider_objectives(page_html: str) -> str:
+    """Flag changes without republishing provider text."""
+    return "Public scope SHA256 " + digest("\n".join(provider_outline(page_html))) + "\n"
+
+
+def provider_status(page_html: str) -> dict:
+    scope = provider_outline(page_html)
+    return {"skills_versions": [scope[0]], "upcoming_announcements": [
+        line for line in scope if any(term in line.lower() for term in ("new version", "will retire", "last day"))
+    ]}
+
+
 OBJECTIVE_ADAPTERS = checked_implementations({
+    "provider-outline": (provider_objectives, provider_status),
     "exam-guide-pdf": (pdf_objectives, pdf_status),
     "microsoft-learn": (extract_skills_section, extract_exam_status),
     "microsoft-office-specialist": (

@@ -212,25 +212,25 @@
       "id": "nutanix",
       "name": "Nutanix",
       "certification_url": "https://www.nutanix.com/support-services/training-certification/certifications",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "veeam",
       "name": "Veeam",
       "certification_url": "https://www.veeam.com/support/training/vmce-certification.html",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "juniper",
       "name": "HPE Juniper Networking",
       "certification_url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "okta",
       "name": "Okta",
       "certification_url": "https://certification.okta.com/page/core-certification-exams",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "cloudflare",
@@ -242,7 +242,7 @@
       "id": "sap",
       "name": "SAP",
       "certification_url": "https://learning.sap.com/certifications",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "gitlab",
@@ -254,7 +254,7 @@
       "id": "atlassian",
       "name": "Atlassian",
       "certification_url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "peoplecert",

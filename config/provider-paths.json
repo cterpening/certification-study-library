@@ -176,7 +176,8 @@
         "group": "Professional",
         "url": "https://community.atlassian.com/learning/landing/certification-detail/jira-administration-for-cloud",
         "status": "listed",
-        "code": null
+        "code": null,
+        "guide_code": "JIRA-CLOUD-ADMIN"
       },
       {
         "title": "Managing Jira Projects for Cloud",
@@ -1350,7 +1351,8 @@
         "code": "JN0-106",
         "group": "Associate",
         "url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "JN0-106"
       },
       {
         "title": "Enterprise Routing and Switching, Specialist (JNCIS-ENT)",
@@ -1735,7 +1737,8 @@
         "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure",
         "code": "NCP-MCI",
         "group": "Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "NCP-MCI"
       },
       {
         "title": "Nutanix Certified Master - Multicloud Infrastructure",
@@ -1847,7 +1850,8 @@
         "url": "https://certification.okta.com/page/core-certification-exams",
         "group": "Core",
         "status": "listed",
-        "code": "OKADM1"
+        "code": "OKADM1",
+        "guide_code": "OKADM1"
       },
       {
         "title": "Okta Certified Developer",
@@ -3324,7 +3328,8 @@
         "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator",
         "code": "C_ADBTP",
         "group": "Business Technology Platform",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "SAP-ADBTP"
       },
       {
         "title": "SAP Certified - SAP Business Data Cloud",
@@ -3674,7 +3679,8 @@
         "url": "https://www.veeam.com/support/training/vmce-certification.html",
         "group": "Engineer",
         "status": "listed",
-        "code": "VMCE+"
+        "code": "VMCE+",
+        "guide_code": "VMCE-PLUS"
       },
       {
         "title": "Veeam Certified Security Expert",

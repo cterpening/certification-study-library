@@ -84563,6 +84563,594 @@
         "CCAR-P"
       ],
       "notes": "Issuer exam PDF. Reconcile delivery with current partner FAQ."
+    },
+    {
+      "id": "nutanix-nutanix-certified-professional-multicloud-infrastruc-bdac51af",
+      "title": "Nutanix Certified Professional – Multicloud Infrastructure (NCP-MCI) official scope",
+      "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure",
+      "publisher": "Nutanix",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "NCP-MCI"
+      ],
+      "notes": "Issuer outline or stated preparation scope. The issuer lists four knowledge areas. Use the version 7.5 exam material for this edition."
+    },
+    {
+      "id": "nutanix-nutanix-enterprise-cloud-administration-123fd33d",
+      "title": "Nutanix Enterprise Cloud Administration",
+      "url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-enterprise-cloud-administration",
+      "publisher": "Nutanix",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "NCP-MCI"
+      ],
+      "notes": "Public course outline. Online registration or instructor-led enrollment required. Confirm pricing. Check the release against NCP-MCI 7.5. Online material uses lab demonstrations. Instructor-led delivery includes hands-on labs."
+    },
+    {
+      "id": "nutanix-getting-started-with-ahv-in-the-nutanix-training-rou-2794cd0a",
+      "title": "Getting Started with AHV in the Nutanix training roundup",
+      "url": "https://next.nutanix.com/education-blog-153/nutanix-ahv-training-resources-39896",
+      "publisher": "Nutanix",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "NCP-MCI"
+      ],
+      "notes": "Public Nutanix Community overview. Confirm training access separately. Historical community post. The linked course was described as free. Availability, duration and current version remain unverified."
+    },
+    {
+      "id": "nutanix-nutanix-guidance-on-cluster-services-and-placement-e03b92b8",
+      "title": "The Nutanix Bible — AHV",
+      "url": "https://www.nutanixbible.com/pdf/5b-book-of-ahv-how-it-works.pdf#page=1",
+      "publisher": "The Nutanix Bible",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "NCP-MCI"
+      ],
+      "notes": "Selected concepts for NCP-MCI. Verify version and implementation details before use."
+    },
+    {
+      "id": "nutanix-nutanix-guidance-on-workload-conversion-and-storage-7b74179e",
+      "title": "The Nutanix Cloud Bible",
+      "url": "https://www.nutanixbible.com/4g-book-of-aos-data-io-path.html",
+      "publisher": "The Nutanix Bible",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "NCP-MCI"
+      ],
+      "notes": "Selected concepts for NCP-MCI. Verify version and implementation details before use."
+    },
+    {
+      "id": "nutanix-nutanix-guidance-on-protecting-management-and-applic-29da7ca4",
+      "title": "The Nutanix Cloud Bible",
+      "url": "https://www.nutanixbible.com/3e-book-of-prism-pc-backup.html",
+      "publisher": "The Nutanix Bible",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "NCP-MCI"
+      ],
+      "notes": "Selected concepts for NCP-MCI. Verify version and implementation details before use."
+    },
+    {
+      "id": "veeam-veeam-certified-engineer-official-scope-41890918",
+      "title": "Veeam Certified Engineer+ official scope",
+      "url": "https://www.veeam.com/support/training/vmce-certification.html",
+      "publisher": "Veeam",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VMCE-PLUS"
+      ],
+      "notes": "Issuer outline or stated preparation scope. The four sections group the required training for study. Veeam does not give scored weights on this page. The three courses total 55 hours on demand. Allow extra time for practice."
+    },
+    {
+      "id": "veeam-veeam-university-pro-training-for-vmce-0a0a1642",
+      "title": "Veeam University PRO training for VMCE+",
+      "url": "https://www.veeam.com/support/training/veeam-university-pro.html",
+      "publisher": "Veeam",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VMCE-PLUS"
+      ],
+      "notes": "Public outline. Veeam lists an eLearning subscription for the certification path. The provider also lists four instructor-led days as an alternative for the first course. Verify subscription requirements and completion credit."
+    },
+    {
+      "id": "veeam-veeam-backup-replication-13-how-surebackup-works-4f314047",
+      "title": "Veeam Backup & Replication 13 — How SureBackup works",
+      "url": "https://helpcenter.veeam.com/docs/vbr/userguide/surebackup_hiw_hv.html?ver=13",
+      "publisher": "Veeam",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VMCE-PLUS"
+      ],
+      "notes": "Public vendor documentation. Use an authorized sandbox for hands-on work. Hyper-V example. Confirm workload support and job settings. This reading does not satisfy training requirements."
+    },
+    {
+      "id": "veeam-veeam-guidance-on-protection-design-489658f3",
+      "title": "Repository Design",
+      "url": "https://bp.veeam.com/vbr/2_Design_Structures/D_Veeam_Components/D_backup_repositories",
+      "publisher": "Veeam",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VMCE-PLUS"
+      ],
+      "notes": "Selected concepts for VMCE-PLUS. Verify version and implementation details before use."
+    },
+    {
+      "id": "veeam-veeam-guidance-on-monitoring-and-verification-326877f2",
+      "title": "Using SureBackup - Veeam Backup & Replication User Guide",
+      "url": "https://helpcenter.veeam.com/docs/vbr/userguide/recovery_verification_surebackup_job.html?ver=13",
+      "publisher": "Veeam",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VMCE-PLUS"
+      ],
+      "notes": "Selected concepts for VMCE-PLUS. Verify version and implementation details before use."
+    },
+    {
+      "id": "veeam-veeam-guidance-on-controlled-automation-cd0e4e80",
+      "title": "Running Plan Readiness Check - Veeam Recovery Orchestrator User Guide",
+      "url": "https://helpcenter.veeam.com/docs/vro/userguide/running_readiness_check.html",
+      "publisher": "Veeam",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VMCE-PLUS"
+      ],
+      "notes": "Selected concepts for VMCE-PLUS. Verify version and implementation details before use."
+    },
+    {
+      "id": "juniper-junos-associate-jncia-junos-official-scope-b6da7936",
+      "title": "Junos, Associate (JNCIA-Junos) official scope",
+      "url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+      "publisher": "HPE Juniper Networking",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JN0-106"
+      ],
+      "notes": "Issuer outline or stated preparation scope. These are the seven issuer objective groups. Check the operating system version before using a lab."
+    },
+    {
+      "id": "juniper-junos-os-cli-quick-tour-697c5d11",
+      "title": "Junos OS CLI quick tour",
+      "url": "https://www.juniper.net/documentation/us/en/software/junos/cli/topics/topic-map/getting-started.html",
+      "publisher": "HPE Juniper Networking",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JN0-106"
+      ],
+      "notes": "Public vendor documentation. Use an authorized sandbox for hands-on work. Commands and permissions vary by platform. Avoid changes to shared network equipment."
+    },
+    {
+      "id": "juniper-junos-os-route-preferences-overview-f46de4c4",
+      "title": "Junos OS route preferences overview",
+      "url": "https://www.juniper.net/documentation/us/en/software/junos/routing-overview/topics/concept/routing-protocols-route-preferences-overview.html",
+      "publisher": "HPE Juniper Networking",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JN0-106"
+      ],
+      "notes": "Public vendor documentation. Use an authorized sandbox for hands-on work. Confirm protocol-specific selection rules and configured policy before assuming a default."
+    },
+    {
+      "id": "juniper-hpe-juniper-networking-guidance-on-addressing-and-fo-3283799c",
+      "title": "Junos OS Architecture Overview",
+      "url": "https://www.juniper.net/documentation/us/en/software/junos/junos-overview/topics/concept/junos-software-architecture.html",
+      "publisher": "HPE Juniper Networking",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JN0-106"
+      ],
+      "notes": "Selected concepts for JN0-106. Verify version and implementation details before use."
+    },
+    {
+      "id": "juniper-hpe-juniper-networking-guidance-on-configuration-int-29f9f54a",
+      "title": "CLI Overview",
+      "url": "https://www.juniper.net/documentation/us/en/software/junos/cli/topics/topic-map/cli-overview.html",
+      "publisher": "HPE Juniper Networking",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JN0-106"
+      ],
+      "notes": "Selected concepts for JN0-106. Verify version and implementation details before use."
+    },
+    {
+      "id": "juniper-hpe-juniper-networking-guidance-on-policy-and-packet-99e99d3b",
+      "title": "Understanding Routing Policies",
+      "url": "https://www.juniper.net/documentation/us/en/software/junos/routing-policy/topics/concept/policy-routing-policies-overview.html",
+      "publisher": "HPE Juniper Networking",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JN0-106"
+      ],
+      "notes": "Selected concepts for JN0-106. Verify version and implementation details before use."
+    },
+    {
+      "id": "okta-okta-certified-administrator-official-scope-1f98d075",
+      "title": "Okta Certified Administrator official scope",
+      "url": "https://certification.okta.com/okadm1-okta-certified-administrator-performance-exam",
+      "publisher": "Okta",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "OKADM1"
+      ],
+      "notes": "Issuer outline or stated preparation scope. These nine skills describe recommended expertise. Use the Okta study guide and your booked version to confirm detailed assessment requirements."
+    },
+    {
+      "id": "okta-okta-identity-engine-assign-a-single-app-to-groups-b63d6194",
+      "title": "Okta Identity Engine — Assign a single app to groups",
+      "url": "https://help.okta.com/oie/en-us/content/Topics/users-groups-profiles/usgp-assign-app-group.htm",
+      "publisher": "Okta",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "OKADM1"
+      ],
+      "notes": "Public vendor documentation. Use an authorized sandbox for hands-on work. Application integration and provisioning settings can affect downstream behavior."
+    },
+    {
+      "id": "okta-okta-app-assignments-and-group-push-eee11df7",
+      "title": "Okta app assignments and Group Push",
+      "url": "https://help.okta.com/oie/en-us/content/Topics/users-groups-profiles/app-assignments-group-push.htm",
+      "publisher": "Okta",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "OKADM1"
+      ],
+      "notes": "Public vendor documentation. Use an authorized sandbox for hands-on work. Check the connector’s provisioning support. Assignment alone cannot establish that a downstream group exists."
+    },
+    {
+      "id": "okta-okta-guidance-on-membership-and-assignments-bbc43398",
+      "title": "Provision cloud applications",
+      "url": "https://help.okta.com/en-us/content/topics/provisioning/lcm/lcm-user-provision.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "OKADM1"
+      ],
+      "notes": "Selected concepts for OKADM1. Verify version and implementation details before use."
+    },
+    {
+      "id": "okta-okta-guidance-on-directory-authority-1c46d7c6",
+      "title": "Make Active Directory the Profile Source",
+      "url": "https://help.okta.com/en-us/content/topics/directory/directory_ad_enable_profile_source.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "OKADM1"
+      ],
+      "notes": "Selected concepts for OKADM1. Verify version and implementation details before use."
+    },
+    {
+      "id": "okta-okta-guidance-on-sso-configuration-3cff5b70",
+      "title": "Get started with app integrations",
+      "url": "https://help.okta.com/en-us/Content/Topics/Apps/apps-overview-get-started.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "OKADM1"
+      ],
+      "notes": "Selected concepts for OKADM1. Verify version and implementation details before use."
+    },
+    {
+      "id": "okta-okta-guidance-on-authentication-requirements-9e221252",
+      "title": "Add an app sign-in policy rule",
+      "url": "https://help.okta.com/oie/en-us/content/topics/identity-engine/policies/add-app-sign-on-policy-rule.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "OKADM1"
+      ],
+      "notes": "Selected concepts for OKADM1. Verify version and implementation details before use."
+    },
+    {
+      "id": "okta-okta-guidance-on-system-log-evidence-ac827d95",
+      "title": "System Log",
+      "url": "https://help.okta.com/oie/en-us/Content/topics/reports/reports_syslog.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "OKADM1"
+      ],
+      "notes": "Selected concepts for OKADM1. Verify version and implementation details before use."
+    },
+    {
+      "id": "okta-okta-guidance-on-workflow-outcomes-543756f8",
+      "title": "View flow execution history",
+      "url": "https://help.okta.com/wf/en-us/content/Topics/Workflows/execute/execution-history-view.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "OKADM1"
+      ],
+      "notes": "Selected concepts for OKADM1. Verify version and implementation details before use."
+    },
+    {
+      "id": "sap-sap-certified-sap-business-ai-platform-administrator-c-a-519b56a9",
+      "title": "SAP Certified – SAP Business AI Platform Administrator (C_ADBTP) official scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ADBTP"
+      ],
+      "notes": "Issuer outline or stated preparation scope. The ten sections follow the recommended learning journey. SAP does not disclose the actual system task here."
+    },
+    {
+      "id": "sap-sap-learning-administering-global-accounts-directories-a-40956cdd",
+      "title": "SAP Learning — Administering global accounts, directories and subaccounts",
+      "url": "https://learning.sap.com/courses/sap-btp-fundamentals-level-2-administration-security-extensibility-data-to-value/administering-global-accounts-directories-and-subaccounts",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ADBTP"
+      ],
+      "notes": "Public SAP Learning lesson. Hands-on administration requires a suitable environment. Check the account model and available identity providers before applying the example."
+    },
+    {
+      "id": "sap-sap-learning-governing-services-21dfcbc7",
+      "title": "SAP Learning — Governing services",
+      "url": "https://learning.sap.com/courses/operating-sap-business-ai-platform/governing-services_d7e39988-ebf8-4d7e-8fef-a8ec3e01d79d",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ADBTP"
+      ],
+      "notes": "Public SAP Learning lesson. Practical access depends on entitlements. A lesson does not confer access to the assessment environment. Verify service-specific capabilities."
+    },
+    {
+      "id": "sap-sap-guidance-on-account-structure-and-service-allocation-8dd679cb",
+      "title": "Get Started with the Terraform Provider for BTP",
+      "url": "https://developers.sap.com/tutorials/btp-terraform-get-started",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ADBTP"
+      ],
+      "notes": "Selected concepts for SAP-ADBTP. Verify version and implementation details before use."
+    },
+    {
+      "id": "sap-sap-guidance-on-scoped-role-collections-463385f9",
+      "title": "Managing SAP BTP Accounts",
+      "url": "https://learning.sap.com/courses/architecting-security-for-sap-business-technology-platform/managing-the-btp-accounts",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ADBTP"
+      ],
+      "notes": "Selected concepts for SAP-ADBTP. Verify version and implementation details before use."
+    },
+    {
+      "id": "sap-sap-guidance-on-cloud-connector-request-tracing-54fdf636",
+      "title": "Monitoring Cloud Connector",
+      "url": "https://learning.sap.com/courses/connecting-sap-btp-with-on-premise-via-cloud-connector/monitoring-cloud-connector_a84a0698-ac74-40a5-b084-064b102a722c",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ADBTP"
+      ],
+      "notes": "Selected concepts for SAP-ADBTP. Verify version and implementation details before use."
+    },
+    {
+      "id": "sap-sap-guidance-on-service-health-and-application-logs-6da637a9",
+      "title": "Introducing SAP BTP Services for DevOps",
+      "url": "https://learning.sap.com/courses/exploring-devops-with-sap-btp/introducing-sap-btp-services-for-devops_b6cd91b9-4ae7-43d8-8b56-793fd08fa488",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ADBTP"
+      ],
+      "notes": "Selected concepts for SAP-ADBTP. Verify version and implementation details before use."
+    },
+    {
+      "id": "sap-sap-guidance-on-command-line-context-17d12ab2",
+      "title": "Get Started with the SAP BTP Command Line Interface (btp CLI)",
+      "url": "https://developers.sap.com/tutorials/cp-sapcp-getstarted",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ADBTP"
+      ],
+      "notes": "Selected concepts for SAP-ADBTP. Verify version and implementation details before use."
+    },
+    {
+      "id": "atlassian-jira-administration-for-cloud-official-scope-fd72ad35",
+      "title": "Jira Administration for Cloud official scope",
+      "url": "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud",
+      "publisher": "Atlassian",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JIRA-CLOUD-ADMIN"
+      ],
+      "notes": "Issuer outline or stated preparation scope. The issuer gives percentage ranges for the current version. Recheck before a January 2027 appointment."
+    },
+    {
+      "id": "atlassian-jira-cloud-configure-workflow-schemes-f1b045a0",
+      "title": "Jira Cloud — Configure workflow schemes",
+      "url": "https://support.atlassian.com/jira-cloud-administration/docs/configure-workflow-schemes/",
+      "publisher": "Atlassian",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JIRA-CLOUD-ADMIN"
+      ],
+      "notes": "Public vendor documentation. Use an authorized sandbox for hands-on work. Atlassian uses spaces and work types in current guidance. Confirm terminology and project type for your site."
+    },
+    {
+      "id": "atlassian-jira-cloud-permission-schemes-fb870454",
+      "title": "Jira Cloud — Permission schemes",
+      "url": "https://support.atlassian.com/jira-cloud-administration/docs/what-are-permission-schemes-in-jira/",
+      "publisher": "Atlassian",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JIRA-CLOUD-ADMIN"
+      ],
+      "notes": "Public vendor documentation. Use an authorized sandbox for hands-on work. Verify plan limits and administrative permissions. Team-managed settings can differ."
+    },
+    {
+      "id": "atlassian-atlassian-guidance-on-permission-boundaries-fc1ce63d",
+      "title": "How permissions interact with each other",
+      "url": "https://support.atlassian.com/jira-cloud-administration/docs/how-does-jira-field-editability-work/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JIRA-CLOUD-ADMIN"
+      ],
+      "notes": "Selected concepts for JIRA-CLOUD-ADMIN. Verify version and implementation details before use."
+    },
+    {
+      "id": "atlassian-atlassian-guidance-on-field-visibility-d8062031",
+      "title": "Fields not visible or missing on Jira Cloud work items",
+      "url": "https://support.atlassian.com/jira/kb/fields-not-visible-or-missing-on-issue-types/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JIRA-CLOUD-ADMIN"
+      ],
+      "notes": "Selected concepts for JIRA-CLOUD-ADMIN. Verify version and implementation details before use."
+    },
+    {
+      "id": "atlassian-atlassian-guidance-on-event-notifications-32c442ea",
+      "title": "Configure notification schemes",
+      "url": "https://support.atlassian.com/jira-cloud-administration/docs/configure-notification-schemes/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JIRA-CLOUD-ADMIN"
+      ],
+      "notes": "Selected concepts for JIRA-CLOUD-ADMIN. Verify version and implementation details before use."
+    },
+    {
+      "id": "atlassian-atlassian-guidance-on-shared-searches-ffa21fa6",
+      "title": "Manage filters",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/manage-filters/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "JIRA-CLOUD-ADMIN"
+      ],
+      "notes": "Selected concepts for JIRA-CLOUD-ADMIN. Verify version and implementation details before use."
     }
   ]
 }

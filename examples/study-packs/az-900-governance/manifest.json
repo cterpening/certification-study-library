@@ -13,11 +13,11 @@
   "objective_path": "data/objective-snapshots/az-900-official-objectives.txt",
   "content_path": "data/study-content/az-900-governance.json",
   "input_fingerprints": {
-    "config/exams.json": "068ff769c4c6eb558706d23d0e8831d10b660d87f8488ec99479a6673e8f2c7c",
+    "config/exams.json": "2baacea92834cd60ea4834d6f08a622f0d12b94da25aedcbdd59bee309a18a74",
     "data/objective-snapshots/az-900-official-objectives.txt": "8b4c89d325b3ce339eb881aa2dc4b251888e6d7a07d6351d81bcc2123b1c4449",
     "data/objective-snapshots/az-900-official-status.json": "0f30a5d589be04e1a7b6ed102fa537494796db50e4160607f8e49199d1c2eb0a",
-    "data/source-health.json": "c32080d51a7f07af26cab4c8900efe3d1ca444a484cbca5009b48229c4b85904",
-    "data/sources.json": "3d7ce579745fbbdbb36e4c1f59934be4f571d225c1778cf7b3e3db69812693be",
+    "data/source-health.json": "27a1323547690cd1e9eaf3a05aee7e5d7f9e49eee0b9900f061b2ec3df6f65ed",
+    "data/sources.json": "790f6b21ef060a77974945048a96905bb240c6f87c93aa6e56045fe2222a8038",
     "data/study-content/az-900-governance.json": "b24c70e3032ec2a59ea63cbd168368ba72283f9f193919bb6bc5ea0d4dfabd23",
     "guides/AZ-900-microsoft-azure-fundamentals.md": "2df95e7e732eee78ae38a65f1c30a7dc8dde686792282a26258daea82066ce41"
   },

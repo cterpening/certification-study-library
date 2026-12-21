@@ -13,11 +13,11 @@
   "objective_path": "data/objective-snapshots/dp-900-official-objectives.txt",
   "content_path": "data/study-content/dp-900-data-in-motion.json",
   "input_fingerprints": {
-    "config/exams.json": "068ff769c4c6eb558706d23d0e8831d10b660d87f8488ec99479a6673e8f2c7c",
+    "config/exams.json": "2baacea92834cd60ea4834d6f08a622f0d12b94da25aedcbdd59bee309a18a74",
     "data/objective-snapshots/dp-900-official-objectives.txt": "7cef780d1a9e8e88b587fba89acb994985c4aedbd491710e814686ce5dc6559f",
     "data/objective-snapshots/dp-900-official-status.json": "ef35a98bc74c2cf998b4c131ec8c9936b80c4b42997b9bd708c48ad0bb9e38e5",
-    "data/source-health.json": "c32080d51a7f07af26cab4c8900efe3d1ca444a484cbca5009b48229c4b85904",
-    "data/sources.json": "3d7ce579745fbbdbb36e4c1f59934be4f571d225c1778cf7b3e3db69812693be",
+    "data/source-health.json": "27a1323547690cd1e9eaf3a05aee7e5d7f9e49eee0b9900f061b2ec3df6f65ed",
+    "data/sources.json": "790f6b21ef060a77974945048a96905bb240c6f87c93aa6e56045fe2222a8038",
     "data/study-content/dp-900-data-in-motion.json": "264214901c2d105ee437b0c9a3add24071d51d3bfc5317663f16dfd0275ee38e",
     "guides/DP-900-microsoft-azure-data-fundamentals.md": "ca5657fe951aa8fab5417b9850f77ba15cddc45fb85bd439fd412275e640eb4f"
   },
