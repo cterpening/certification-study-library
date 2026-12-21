@@ -338,6 +338,76 @@
       "catalog_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
       "selection": "Selected credential reference for ITIL Foundation (Version 5). Scope limited to this listing.",
       "last_verified": "2026-12-20"
+    },
+    {
+      "id": "dell-intake",
+      "vendor_id": "dell",
+      "catalog_url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html",
+      "selection": "Selected credential reference for Dell PowerStore 5.x Deploy. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "aruba-intake",
+      "vendor_id": "aruba",
+      "catalog_url": "https://networking-training.hpe.com/",
+      "selection": "Selected credential reference for Aruba Certified Associate, Campus Access. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "netapp-intake",
+      "vendor_id": "netapp",
+      "catalog_url": "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/",
+      "selection": "Selected credential reference for NetApp Certified Data Administrator, ONTAP. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "pure-storage-intake",
+      "vendor_id": "pure-storage",
+      "catalog_url": "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+      "selection": "Selected credential reference for Everpure Certified FlashArray Implementation Specialist. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "citrix-intake",
+      "vendor_id": "citrix",
+      "catalog_url": "https://www.citrix.com/training-and-certifications",
+      "selection": "Selected credential reference for Citrix Certified Associate – Virtualization. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "f5-intake",
+      "vendor_id": "f5",
+      "catalog_url": "https://support.education.f5.com/hc/en-us/articles/4406742723995-Difference-between-Exams-and-Certifications",
+      "selection": "Selected credential reference for F5 Certified Administrator, BIG-IP (five-exam pathway). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "zscaler-intake",
+      "vendor_id": "zscaler",
+      "catalog_url": "https://www.zscaler.com/zscaler-cyber-academy",
+      "selection": "Selected credential reference for Zscaler Digital Transformation Administrator. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "crowdstrike-intake",
+      "vendor_id": "crowdstrike",
+      "catalog_url": "https://www.crowdstrike.com/en-us/crowdstrike-university/",
+      "selection": "Selected credential reference for CrowdStrike Certified Falcon Administrator. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "cyberark-intake",
+      "vendor_id": "palo-alto-networks",
+      "catalog_url": "https://www.paloaltonetworks.com/services/education/certification",
+      "selection": "Selected credential reference for Palo Alto Networks Certified Privileged Access Manager Self-Hosted Analyst (Idira, formerly CyberArk). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "giac-intake",
+      "vendor_id": "giac",
+      "catalog_url": "https://www.giac.org/focus-areas/cyber-defense",
+      "selection": "Selected credential reference for GIAC Security Essentials. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
     }
   ],
   "certifications": [
@@ -3646,6 +3716,253 @@
           "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154"
         ],
         "notes": "Verify the exam edition at purchase. The Foundation Bridge route has its own eligibility rules and should be evaluated separately."
+      }
+    },
+    {
+      "vendor_id": "dell",
+      "exam_code": "D-PSTE-DY-00",
+      "title": "Dell PowerStore 5.x Deploy",
+      "official_url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-DY-00",
+      "status": "active",
+      "source_id": "dell-intake",
+      "reference": {
+        "section": "references",
+        "slug": "dell",
+        "access": "Dell lists proctored skills exams through Pearson VUE. Confirm the exact version when scheduling.",
+        "source_urls": [
+          "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-DY-00",
+          "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-DY-00"
+        ],
+        "notes": "Verify the 5.x deployment exam in Dell Learning before relying on an older PowerStore study guide."
+      }
+    },
+    {
+      "vendor_id": "aruba",
+      "exam_code": "HPE6-A85",
+      "title": "Aruba Certified Associate, Campus Access",
+      "official_url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+      "status": "active",
+      "source_id": "aruba-intake",
+      "reference": {
+        "section": "references",
+        "slug": "aruba",
+        "access": "The HPE exam guide describes a proctored assessment. Check the current HPE Networking registration route.",
+        "source_urls": [
+          "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+          "https://networking-training.hpe.com/",
+          "https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A85?version=6"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf"
+        ],
+        "notes": "Confirm the current exam identifier against the combined HPE Networking catalog. The pathway uses ACA-CA for the credential."
+      }
+    },
+    {
+      "vendor_id": "netapp",
+      "exam_code": "NS0-165",
+      "title": "NetApp Certified Data Administrator, ONTAP",
+      "official_url": "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/",
+      "status": "active",
+      "source_id": "netapp-intake",
+      "reference": {
+        "section": "references",
+        "slug": "netapp",
+        "access": "NetApp links to CertMetrics registration and recommends six to twelve months of ONTAP experience.",
+        "source_urls": [
+          "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/",
+          "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/",
+          "https://www.netapp.com/insight/certification/"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/"
+        ],
+        "notes": "Validate the code in CertMetrics. NetApp lists NS0-165 in its INSIGHT 2026 exam table."
+      }
+    },
+    {
+      "vendor_id": "pure-storage",
+      "exam_code": "FAIS",
+      "title": "Everpure Certified FlashArray Implementation Specialist",
+      "official_url": "https://customeracademy.purestorage.com/student/activity/2164533-certification-fais",
+      "status": "active",
+      "source_id": "pure-storage-intake",
+      "reference": {
+        "section": "references",
+        "slug": "pure-storage",
+        "access": "The customer academy describes online proctoring with a webcam. Confirm the applicable academy account and voucher rules.",
+        "source_urls": [
+          "https://customeracademy.purestorage.com/student/activity/2164533-certification-fais",
+          "https://support.everpuredata.com/r/certifications/certification-exam-study-guides"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://customeracademy.purestorage.com/student/activity/2164533-certification-fais"
+        ],
+        "notes": "Confirm the current study guide and account route. The academy retains a Pure Storage domain under the Everpure name."
+      }
+    },
+    {
+      "vendor_id": "citrix",
+      "exam_code": "CCA-V",
+      "title": "Citrix Certified Associate – Virtualization",
+      "official_url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf",
+      "status": "active",
+      "source_id": "citrix-intake",
+      "reference": {
+        "section": "references",
+        "slug": "citrix",
+        "access": "The guide lists no prerequisite. Citrix directs exam registration to Webassessor by Kryterion.",
+        "source_urls": [
+          "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf",
+          "https://www.citrix.com/training-and-certifications"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf"
+        ],
+        "notes": "Select the Virtual Apps and Desktops Administration exam. The preparation guide identifies 1Y0-204 as retired."
+      }
+    },
+    {
+      "vendor_id": "f5",
+      "exam_code": "F5-CA-BIGIP",
+      "title": "F5 Certified Administrator, BIG-IP (five-exam pathway)",
+      "official_url": "https://support.education.f5.com/hc/en-us/articles/37607208476059-What-is-the-F5-Certified-Administrator-BIG-IP-F5-CA-BIG-IP-certification",
+      "status": "active",
+      "source_id": "f5-intake",
+      "reference": {
+        "section": "references",
+        "slug": "f5",
+        "access": "F5 requires all five F5CAB exams for the administrator credential. Each component has its own exam.",
+        "source_urls": [
+          "https://support.education.f5.com/hc/en-us/articles/37607208476059-What-is-the-F5-Certified-Administrator-BIG-IP-F5-CA-BIG-IP-certification",
+          "https://support.education.f5.com/hc/en-us/articles/4406742723995-Difference-between-Exams-and-Certifications"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://support.education.f5.com/hc/en-us/articles/37607208476059-What-is-the-F5-Certified-Administrator-BIG-IP-F5-CA-BIG-IP-certification"
+        ],
+        "notes": "Track F5CAB1 through F5CAB5 separately when planning full guides. The series replaces the earlier 101 and 201 route."
+      }
+    },
+    {
+      "vendor_id": "zscaler",
+      "exam_code": "ZDTA",
+      "title": "Zscaler Digital Transformation Administrator",
+      "official_url": "https://www.zscaler.com/zscaler-cyber-academy/digital-transformation-administrator",
+      "status": "active",
+      "source_id": "zscaler-intake",
+      "reference": {
+        "section": "references",
+        "slug": "zscaler",
+        "access": "Proctored exam. Zscaler recommends EDU 200 training and a lab or equivalent practical experience.",
+        "source_urls": [
+          "https://www.zscaler.com/zscaler-cyber-academy/digital-transformation-administrator",
+          "https://www.zscaler.com/zscaler-cyber-academy",
+          "https://www.zscaler.com/resources/brochures/digital-transformation-admin-blueprint.pdf"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.zscaler.com/zscaler-cyber-academy/digital-transformation-administrator"
+        ],
+        "notes": "Confirm the current ZDTA blueprint and registration steps in Zscaler Academy before booking."
+      }
+    },
+    {
+      "vendor_id": "crowdstrike",
+      "exam_code": "CCFA",
+      "title": "CrowdStrike Certified Falcon Administrator",
+      "official_url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfa-certification-guide.pdf",
+      "status": "active",
+      "source_id": "crowdstrike-intake",
+      "reference": {
+        "section": "references",
+        "slug": "crowdstrike",
+        "access": "The exam guide requires a voucher for registration. CrowdStrike University coursework requires an active account.",
+        "source_urls": [
+          "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfa-certification-guide.pdf",
+          "https://www.crowdstrike.com/en-us/crowdstrike-university/"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfa-certification-guide.pdf"
+        ],
+        "notes": "Confirm current voucher and learning access through CrowdStrike University and Pearson."
+      }
+    },
+    {
+      "vendor_id": "palo-alto-networks",
+      "exam_code": "PANW-IDIRA-PAM-SH",
+      "title": "Palo Alto Networks Certified Privileged Access Manager Self-Hosted Analyst (Idira, formerly CyberArk)",
+      "official_url": "https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-analyst",
+      "status": "active",
+      "source_id": "cyberark-intake",
+      "reference": {
+        "section": "references",
+        "slug": "cyberark",
+        "access": "The issuer links to Pearson registration and targets administrators with three to six months of Idira PAM Self-Hosted experience.",
+        "source_urls": [
+          "https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-analyst",
+          "https://www.paloaltonetworks.com/services/education/certification",
+          "https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244",
+          "https://www.pearsonvue.com/us/en/paloaltonetworks.html"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-analyst"
+        ],
+        "notes": "Check the current Palo Alto Networks portfolio for Idira exams. Confirm any legacy CyberArk credential mapping with the issuer before claiming equivalence."
+      }
+    },
+    {
+      "vendor_id": "giac",
+      "exam_code": "GSEC",
+      "title": "GIAC Security Essentials",
+      "official_url": "https://www.giac.org/certifications/security-essentials-gsec",
+      "status": "active",
+      "source_id": "giac-intake",
+      "reference": {
+        "section": "references",
+        "slug": "giac",
+        "access": "GIAC requires a proctored exam. Check the details for the specific attempt in your GIAC account.",
+        "source_urls": [
+          "https://www.giac.org/certifications/security-essentials-gsec",
+          "https://www.giac.org/focus-areas/cyber-defense"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.giac.org/certifications/security-essentials-gsec"
+        ],
+        "notes": "Recheck the exam format, proctor options and passing score attached to your attempt."
       }
     }
   ]

@@ -19,6 +19,21 @@ Start with a role or platform below. Each linked reference covers one representa
 | Atlassian | [Jira Administration for Cloud](atlassian.md) | Public exam listing includes scheduling. Verify which edition applies to your appointment. |
 | PeopleCert | [ITIL Foundation (Version 5)](peoplecert.md) | Self-study permitted. Review exam purchase options directly with PeopleCert. |
 
+## Storage, networks and security
+
+| Provider | Starting point | Access |
+|---|---|---|
+| Dell Technologies | [Dell PowerStore 5.x Deploy](dell.md) | Dell lists proctored skills exams through Pearson VUE. Confirm the exact version when scheduling. |
+| HPE Aruba Networking | [Aruba Certified Associate, Campus Access](aruba.md) | The HPE exam guide describes a proctored assessment. Check the current HPE Networking registration route. |
+| NetApp | [NetApp Certified Data Administrator, ONTAP](netapp.md) | NetApp links to CertMetrics registration and recommends six to twelve months of ONTAP experience. |
+| Everpure (Pure Storage) | [Everpure Certified FlashArray Implementation Specialist](pure-storage.md) | The customer academy describes online proctoring with a webcam. Confirm the applicable academy account and voucher rules. |
+| Citrix | [Citrix Certified Associate – Virtualization](citrix.md) | The guide lists no prerequisite. Citrix directs exam registration to Webassessor by Kryterion. |
+| F5 | [F5 Certified Administrator, BIG-IP](f5.md) | F5 requires all five F5CAB exams for the administrator credential. Each component has its own exam. |
+| Zscaler | [Zscaler Digital Transformation Administrator](zscaler.md) | Proctored exam. Zscaler recommends EDU 200 training and a lab or equivalent practical experience. |
+| CrowdStrike | [CrowdStrike Certified Falcon Administrator](crowdstrike.md) | The exam guide requires a voucher for registration. CrowdStrike University coursework requires an active account. |
+| Palo Alto Networks Idira (CyberArk) | [Palo Alto Networks Certified Privileged Access Manager Self-Hosted Analyst](cyberark.md) | The issuer links to Pearson registration and targets administrators with three to six months of Idira PAM Self-Hosted experience. |
+| GIAC | [GIAC Security Essentials](giac.md) | GIAC requires a proctored exam. Check the details for the specific attempt in your GIAC account. |
+
 ## Course awards and programs to watch
 
 These programs are outside the certification totals. Follow the linked provider pages for current eligibility. The suggested exercises are independent practice.

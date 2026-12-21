@@ -1,5 +1,7 @@
 # Changelog
 
+- December 20, 2026: Added [ten storage, networking and security references](docs/references/README.md#storage-networks-and-security), including the Everpure and Idira naming transitions.
+
 - December 20, 2026: Added [provider research and the AI watchlist](docs/references/README.md), including ten initial certification references from VMware through PeopleCert. Weekly checks now include 31 additional public sources.
 
 - December 20, 2026: Added a [monthly search for new providers](docs/AUTOMATION.md#certification-discovery-inventory). The first comparison tracks 612 distinct program links from Pearson. New sponsors go to review before any inventory changes.
