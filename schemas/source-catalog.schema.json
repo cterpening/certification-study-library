@@ -38,6 +38,7 @@
           "access_model": { "enum": ["public", "free-account", "partner-restricted", "paid"] },
           "last_checked": { "type": "string", "format": "date" },
           "supported_exams": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+          "historical_exams": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
           "notes": { "type": "string" }
         }
       }

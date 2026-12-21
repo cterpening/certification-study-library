@@ -1,0 +1,70 @@
+{
+  "scope": "December 21 public exam outlines and original practice examples. AI-assisted draft. No live labs or exam booking.",
+  "guides": {
+    "DVA-C03": {
+      "guide": "guides/DVA-C03-aws-certified-developer-associate.md",
+      "guide_sha256_lf": "f07eddb9b229f4fabf5208eabc77f612470add404a62d23c6a3504a339c2b2fa",
+      "snapshot": "data/objective-snapshots/dva-c03-official-objectives.txt",
+      "objective_sha256": "276173368b3c6effc6dc6018c6f23f6ea2c8576146887924ea7f49dc5b6f1480",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html",
+      "units": 12
+    },
+    "SAP-C03": {
+      "guide": "guides/SAP-C03-aws-certified-solutions-architect-professional.md",
+      "guide_sha256_lf": "79f0c14105c0ada8ad8f0e04efe2fd13f8234fa91a6eedd68beae5b7b3098189",
+      "snapshot": "data/objective-snapshots/sap-c03-official-objectives.txt",
+      "objective_sha256": "5f4d89a391a30e924ee96cc55e00429e3c9984e59c7781e73dba41618c2f3e36",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.html",
+      "units": 21
+    },
+    "PCEP-30-03": {
+      "guide": "guides/PCEP-30-03-pcep-certified-entry-level-python-programmer.md",
+      "guide_sha256_lf": "7eb9302d83ad08272ade54a5dd19eb99f8e2eec81951558cdcb9c064b2e6d8a9",
+      "snapshot": "data/objective-snapshots/pcep-30-03-official-objectives.txt",
+      "objective_sha256": "12285843b432c8d339d0d798f0d2f8bbc89a21b25be654a55479aa16ebc7c8bb",
+      "url": "https://pythoninstitute.org/pcep-exam-syllabus",
+      "units": 35
+    },
+    "PCAP-31-04": {
+      "guide": "guides/PCAP-31-04-pcap-certified-associate-python-programmer.md",
+      "guide_sha256_lf": "120c3593119feb46c86812e9138412b762844cdcf31384a2050c64ed6a79796f",
+      "snapshot": "data/objective-snapshots/pcap-31-04-official-objectives.txt",
+      "objective_sha256": "7e8cce53a46b7ee5e1cd0f77c8fb019573531759ae148f94aabfae21a618a432",
+      "url": "https://pythoninstitute.org/pcap-exam-syllabus",
+      "units": 42
+    },
+    "PCPP1-32-102": {
+      "guide": "guides/PCPP1-32-102-pcpp1-certified-professional-python-programmer-software-deve.md",
+      "guide_sha256_lf": "5e9c89430eea9a6885cf97f8a1ca55ccb302f0f834543503146d44768bb7540c",
+      "snapshot": "data/objective-snapshots/pcpp1-32-102-official-objectives.txt",
+      "objective_sha256": "dfcee7c304773072b850ad8bd62a98280474c3653596dbe8ac49a827b0291099",
+      "url": "https://pythoninstitute.org/pcpp1-exam-syllabus",
+      "units": 33
+    },
+    "SY0-801": {
+      "guide": "guides/SY0-801-comptia-security.md",
+      "guide_sha256_lf": "59c7bedb9c025b0ef1ce2e3c924569123aa797a9709347d00cd0ae02eb59f9fe",
+      "snapshot": "data/objective-snapshots/sy0-801-official-objectives.txt",
+      "objective_sha256": "1bad41bf9f50659bd325685ae8319bd99cba161126a57d85f8e41b24932c398a",
+      "url": "https://www.comptia.org/en-us/certifications/security/v8/",
+      "units": 26
+    },
+    "TERRAFORM-INFRASTRUCTURE-ENGINEER-PROFESSIONAL-002": {
+      "guide": "guides/TERRAFORM-INFRASTRUCTURE-ENGINEER-PROFESSIONAL-002-hashicorp-certified-terraform-infrastructure-engineer-profes.md",
+      "guide_sha256_lf": "41e1a5ff797384ef513ad9ecb46bf2a03b235ade16b067216cb4ae00a643088a",
+      "snapshot": "data/objective-snapshots/terraform-infrastructure-engineer-professional-002-official-objectives.txt",
+      "objective_sha256": "87a73208900c6a4a9b59d3fb5d82e1c58f9291e5486952d49f5b887c04885452",
+      "url": "https://developer.hashicorp.com/certifications/terraform-infrastructure-engineer-professional",
+      "units": 40
+    },
+    "GES-C03": {
+      "guide": "guides/GES-C03-snowpro-specialty-gen-ai.md",
+      "guide_sha256_lf": "e327f9186db454fb7a10481f03274820476b60b06db1698f5f70304097406349",
+      "snapshot": "data/objective-snapshots/ges-c03-official-objectives.txt",
+      "objective_sha256": "5e3b85e65de40cd40dc6d546005c26203489b3996f7f640112bc4d13fccfb0b9",
+      "url": "https://learn.snowflake.com/en/certifications/snowpro-GenAI-C03/?pdf_name=SnowProGenAIStudyGuideC03.pdf",
+      "units": 4
+    }
+  },
+  "review": "Fresh-context AI reviewer verified the initial guide and objective hashes and 213 practice sections. Coordinator resolved ambiguous questions and linked examples, labeled four Python implementation checks, cited AWS transition dates and archived DVA-C02. Final hashes reflect corrections. GES-C03 covers only the four public summary topics. No human review or live provider lab."
+}

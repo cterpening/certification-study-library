@@ -18,7 +18,7 @@
           "vendor_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
           "title": { "type": "string", "minLength": 1 },
           "level": { "enum": ["beginner", "intermediate", "expert"] },
-          "status": { "enum": ["active", "beta", "changing", "legacy", "retired"] },
+          "status": { "enum": ["active", "beta", "changing", "announced", "legacy", "retired"] },
           "study_guide_url": { "type": "string", "format": "uri" },
           "guide_path": { "type": "string", "pattern": "^guides/.+\\.md$" },
           "blueprint_last_checked": { "type": "string", "format": "date" },

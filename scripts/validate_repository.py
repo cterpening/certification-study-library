@@ -24,7 +24,7 @@ REVIEW_STATES = {
     "review-required",
     "retired",
 }
-EXAM_STATUSES = {"active", "beta", "changing", "legacy", "retired"}
+EXAM_STATUSES = {"active", "beta", "changing", "announced", "legacy", "retired"}
 EXAM_LEVELS = {"beginner", "intermediate", "expert"}
 UPCOMING_CHANGE_STATUSES = {
     "none-announced",
@@ -1627,7 +1627,7 @@ def validate_source_freshness(
                             supported = source.get("supported_exams", [])
                             if not isinstance(supported, list) or not set(
                                 affected
-                            ).issubset(set(supported)):
+                            ).issubset(set(supported).union(source.get("historical_exams", []))):
                                 errors.append(
                                     f"{finding_label} affected exams do not match "
                                     "its source"
@@ -1957,7 +1957,11 @@ def validate_catalogs(errors: list[str]) -> None:
         if not isinstance(supported, list):
             errors.append(f"Source {source_id} needs a supported_exams array")
             continue
-        unknown = set(supported).difference(exam_codes)
+        historical = source.get("historical_exams", [])
+        if not isinstance(historical, list) or not all(isinstance(item, str) for item in historical):
+            errors.append(f"Invalid historical exams for {source_id}")
+            continue
+        unknown = set(supported).union(historical).difference(exam_codes)
         if unknown:
             errors.append(
                 f"Source {source_id} references unknown exams: "

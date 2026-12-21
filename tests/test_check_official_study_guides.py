@@ -710,6 +710,23 @@ class ObjectiveExtractionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "product version"):
             monitor.extract_hashicorp_status(body.replace("Tests on Terraform version 1.12", "Old version 1.12"))
 
+    def test_terraform_professional_version_and_final_domain(self) -> None:
+        lines = ["Terraform Infrastructure Engineer Professional (002)", "Version tested",
+                 "1.14", "Exam Objectives", "7a Example", "Renew Your Certification"]
+        self.assertEqual(monitor.terraform_professional_outline(lines), [lines[0], *lines[2:-1]])
+        with self.assertRaises(ValueError):
+            monitor.terraform_professional_outline(lines[:-2] + lines[-1:])
+
+    def test_section_syllabus_detects_subskill_changes_and_missing_objectives(self) -> None:
+        lines = ["PCAP-31-04", "Exam code", "Blueprint version 1, 2 objectives",
+                 "Syllabus contents", "Section 1", "Objective 1.1", "Example",
+                 "Objective 1.2", "Passing requirement"]
+        before = monitor.python_section_syllabus(lines)
+        lines[6] = "Changed"
+        self.assertNotEqual(before, monitor.python_section_syllabus(lines))
+        with self.assertRaises(ValueError):
+            monitor.python_section_syllabus(lines[:-2] + lines[-1:])
+
     def test_extracts_hashicorp_terraform_associate_objectives(self) -> None:
         rows = "".join(
             f"<tr><td>{number}</td><td>Objective {number}</td></tr>"

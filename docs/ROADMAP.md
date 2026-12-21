@@ -43,10 +43,10 @@ until its live catalog can be independently enumerated from an official source.
 ## Library-wide publication status
 
 As of December 21, 2026 the [inventory](CERTIFICATION-INVENTORY.md) tracks
-**299 entries across 54 providers**. There are **255 published guides** across 28
-providers and 44 entries without full guides. The [provider references](references/README.md)
+**299 entries across 54 providers**. There are **263 published guides** across 28
+providers and 36 entries without full guides. The [provider references](references/README.md)
 and [partner AI pages](partner-ai/README.md) include shorter resources.
-Twelve entries have
+Four entries have
 neither a full guide nor a reference. Four Claude exams have public domain outlines.
 Full guide publication requires task-level coverage and objective monitoring.
 
