@@ -1,22 +1,33 @@
----
-title: Partner learning journeys
-description: Official partner pathways that combine multiple certifications, courses, assessments, and applied milestones.
----
-
 # Partner learning journeys
 
-Learning journeys connect multiple certifications and applied-learning requirements into a larger program or badge. They are kept separate from the certification catalog because completing one journey may involve several exams, gated courses, assessments, account-linking steps, and organization-specific eligibility.
+> **Independent AI-assisted reference** · December 20, 2026 · Human review pending. **VERIFY CURRENT** requirements in the enrolled journey. No private course content or learner records are included.
 
-These pages use only publicly visible program information. They link to the library's existing certification guides and explain where authorized partner access is required; they do not reproduce gated course material or assessment questions.
+Choose a Microsoft LevelUp route by the work you need to demonstrate. The [public catalog](https://skillupwithlevelup.com/journeys) lists the programs. [Registration](https://skillupwithlevelup.com/register), assessments and badge validation depend on partner eligibility. Confirm access with your organization.
 
-## Available journeys
+| Journey | Certification preparation | What to plan for |
+|---|---|---|
+| [Frontier Transformation Engineer](frontier-transformation-engineer.md) | GH-300 or GH-600 (confirm), AI-103, AB-100 | Five Project Ready assessments and Hypervelocity Engineering. The checklist and FAQ differ. |
+| [Identity Security – Project Ready](identity-security.md) | SC-300 | Entra identity management and Defender threat protection |
+| [Data Security – Project Ready](data-security.md) | SC-401 | Purview, enterprise information protection, governance and Security Copilot |
+| [Microsoft Sentinel – Unified SecOps – Project Ready](sentinel.md) | SC-200 | SOC modernization, incident response, migration and Security Copilot |
+| [Agentic AI Solutions with Copilot Studio – Tech Deal Ready](copilot-studio.md) | PL-900 | Copilot Studio design, governance and customer opportunity planning |
+| [Agentic AI Solutions on Microsoft Foundry – Tech Deal Ready](foundry.md) | AI-901 | Foundry application delivery and customer readiness |
 
-### [Frontier Transformation Engineer](frontier-transformation-engineer.md)
+## Other public LevelUp listings
 
-A Microsoft-sponsored LevelUp journey for eligible partner technical professionals. Its certification milestone requires **GH-300**, **AI-103**, and **AB-100**, followed by project-readiness assessments and the required Hypervelocity Engineering Framework assessment.
+These eight listings appeared in the December catalog. Their detailed requirements still need verification. Check the linked checklist for your role, prerequisites and assessment options.
 
-**Public baseline:** 11 courses, approximately 86 hours, and three milestones as displayed September 1, 2026. LevelUp enrollment and learning content require an eligible Microsoft partner work account.
+- [Threat Protection — Tech Deal Ready](https://skillupwithlevelup.com/journeys/47)
+- [Data Security — Tech Deal Ready](https://skillupwithlevelup.com/journeys/46)
+- [Microsoft 365 Copilot & Agents — Tech Deal Ready](https://skillupwithlevelup.com/journeys/41)
+- [Secure AI & Agents with Agent 365 and Microsoft 365 E7 — Sales Ready](https://skillupwithlevelup.com/journeys/50)
+- [M365 Copilot and Agents — Sales Ready](https://skillupwithlevelup.com/journeys/16)
+- [Azure migration and modernization — Sales Ready](https://skillupwithlevelup.com/journeys/15)
+- [Business Central AI — Sales Ready](https://skillupwithlevelup.com/journeys/14)
+- [Threat Protection — Sales Ready](https://skillupwithlevelup.com/journeys/13)
 
-## Counting rule
+## Outside Microsoft
 
-A journey page does not add another certification guide or inflate the published-guide total. Each required certification remains one guide; the journey is a navigational and planning layer over those guides.
+[Google Cloud partner learning](https://partners.cloud.google.com/learn) describes organizational programs. We could not establish an equivalent individual sequence from that page. Confirm the applicable tier and learning plan with the partner administrator.
+
+Journey badges and their component courses add no extra certifications to the inventory. Weekly monitoring checks the public LevelUp directory and selected Frontier text. Verify milestone details separately.

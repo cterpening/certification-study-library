@@ -885,6 +885,28 @@
       "expected_text": "certifi|accredit|credential|badge|Grok Build|Cursor Learn",
       "minimum_items": 1,
       "scope": "Cursor public program signals. Verify access, assessment and lifecycle with the issuer."
+    },
+    {
+      "id": "levelup-journeys",
+      "vendor_id": "microsoft",
+      "url": "https://skillupwithlevelup.com/journeys",
+      "cadence": "weekly",
+      "extract": "links",
+      "include": "^/journeys/[0-9]+/?$",
+      "expected_text": "Learning Journeys",
+      "minimum_items": 8,
+      "scope": "Publicly listed partner learning journeys. Inspect enrolled milestones separately from certification counts."
+    },
+    {
+      "id": "levelup-frontier",
+      "vendor_id": "microsoft",
+      "url": "https://skillupwithlevelup.com/frontier",
+      "cadence": "weekly",
+      "extract": "text",
+      "include": "GH-300|GH-600|AI-10[23]|AB-100|Hypervelocity|Work IQ|Accelerate Agentic AI",
+      "expected_text": "Frontier Transformation Engineer",
+      "minimum_items": 5,
+      "scope": "Compare checklist and FAQ language for Frontier eligibility and milestone changes."
     }
   ]
 }
