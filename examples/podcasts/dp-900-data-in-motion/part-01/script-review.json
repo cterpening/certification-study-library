@@ -5,7 +5,7 @@
   "notes": "Reviewed event time versus arrival time, three messages versus two distinct admissions, the late-event rule and genuine reentry. Rechecked the episode-specific opening and spoken counts.",
   "reviewed_at": "2026-11-25T02:01:43.140510+00:00",
   "script_sha256": "485438c2b0d1514507cdb22c3894993521ebd25a3757daa0571595d55a7127d3",
-  "package_manifest_sha256": "75acb0230002ad1a3b4751a2f66531687f8fe89d9175020f4e9643e2a80fe5ef",
+  "package_manifest_sha256": "a1c509a3ee02f1dec7997e6fc3e99414c8849f21946b710c69c6a510ed3f104e",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation",
   "package_reconciliation": {
     "date": "2026-12-20",

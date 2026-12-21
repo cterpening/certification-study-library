@@ -288,7 +288,17 @@
         "VCF-ADMIN",
         "2V0-15-25",
         "2V0-16-25",
-        "2V0-18-25"
+        "2V0-18-25",
+        "3V0-21-25",
+        "3V0-22-25",
+        "3V0-23-25",
+        "3V0-24-25",
+        "3V0-25-25",
+        "3V0-12-26",
+        "3V0-11-26",
+        "3V0-13-26",
+        "6V0-23-26",
+        "6V0-24-26"
       ],
       "exercise": "Map a failed remote launch from identity and routing through brokering to host capacity. Identify one observable check at each boundary."
     }

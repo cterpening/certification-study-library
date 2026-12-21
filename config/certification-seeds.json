@@ -4256,6 +4256,86 @@
       "official_url": "https://docs.broadcom.com/doc/vmware-vsphere-foundation-support-exam-guide",
       "status": "active",
       "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-21-25",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Automation (3V0-21.25)",
+      "official_url": "https://docs.broadcom.com/doc/VCAP-Automation-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-22-25",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Operations (3V0-22.25)",
+      "official_url": "https://docs.broadcom.com/doc/VCAP-Operation-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-23-25",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Storage (3V0-23.25)",
+      "official_url": "https://docs.broadcom.com/doc/storage-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-24-25",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation VKS (3V0-24.25)",
+      "official_url": "https://docs.broadcom.com/doc/VMware-VCAP-VKS-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-25-25",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Networking (3V0-25.25)",
+      "official_url": "https://docs.broadcom.com/doc/vcap-networking-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-12-26",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Architect (3V0-12.26)",
+      "official_url": "https://docs.broadcom.com/doc/vcap-architect-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-11-26",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Administrator (3V0-11.26)",
+      "official_url": "https://docs.broadcom.com/doc/vcap-admin-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "3V0-13-26",
+      "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Support (3V0-13.26)",
+      "official_url": "https://docs.broadcom.com/doc/vcap-support-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "6V0-23-26",
+      "title": "VMware Certified Professional - Private Cloud Security Administrator (6V0-23.26)",
+      "official_url": "https://docs.broadcom.com/doc/vmware-vdefend-lateral-security-and-advanced-threat-prevention-9-x-administrator",
+      "status": "active",
+      "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "vmware",
+      "exam_code": "6V0-24-26",
+      "title": "VMware Certified Professional - Avi Load Balancer Administrator (6V0-24.26)",
+      "official_url": "https://docs.broadcom.com/doc/vmw-avi-load-balancer-administrator-exam-guide",
+      "status": "active",
+      "source_id": "vmware-intake"
     }
   ]
 }

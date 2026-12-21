@@ -3749,56 +3749,64 @@
         "url": "https://www.broadcom.com/support/education/vmware/certification/Automation-9.0",
         "code": "3V0-21.25",
         "group": "Advanced Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "3V0-21-25"
       },
       {
         "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Operations",
         "url": "https://www.broadcom.com/support/education/vmware/certification/Operations9.0",
         "code": "3V0-22.25",
         "group": "Advanced Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "3V0-22-25"
       },
       {
         "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Storage",
         "url": "https://www.broadcom.com/support/education/vmware/certification/storage-9.0",
         "code": "3V0-23.25",
         "group": "Advanced Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "3V0-23-25"
       },
       {
         "title": "VMware Certified Advanced Professional - VMware Cloud Foundation VKS",
         "url": "https://www.broadcom.com/support/education/vmware/certification/VKS-9.0",
         "code": "3V0-24.25",
         "group": "Advanced Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "3V0-24-25"
       },
       {
         "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Networking",
         "url": "https://www.broadcom.com/support/education/vmware/certification/networking9.0",
         "code": "3V0-25.25",
         "group": "Advanced Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "3V0-25-25"
       },
       {
         "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Architect",
         "url": "https://www.broadcom.com/support/education/vmware/certification/vcap-vcf-architect9",
         "code": "3V0-12.26",
         "group": "Advanced Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "3V0-12-26"
       },
       {
         "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Administrator",
         "url": "https://www.broadcom.com/support/education/vmware/certification/vcap-vcf-administrator9",
         "code": "3V0-11.26",
         "group": "Advanced Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "3V0-11-26"
       },
       {
         "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Support",
         "url": "https://www.broadcom.com/support/education/vmware/certification/vcap-vcf-support9",
         "code": "3V0-13.26",
         "group": "Advanced Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "3V0-13-26"
       },
       {
         "title": "VMware Certified Professional - Data Center Virtualization",
@@ -3847,14 +3855,16 @@
         "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-pcs",
         "code": "6V0-23.26",
         "group": "Application Networking & Security",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "6V0-23-26"
       },
       {
-        "title": "VMware Certified Professional - VMware Avi Load Balancer Administrator",
+        "title": "VMware Certified Professional - Avi Load Balancer Administrator",
         "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-avi",
         "code": "6V0-24.26",
         "group": "Application Networking & Security",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "6V0-24-26"
       }
     ],
     "observed": "2026-12-20"
