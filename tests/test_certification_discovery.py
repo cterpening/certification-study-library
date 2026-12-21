@@ -14,6 +14,18 @@ SOURCE = {"id": "example", "vendor_id": "example", "url": "https://example.com/c
 
 
 class CertificationDiscoveryTests(unittest.TestCase):
+    def test_monthly_program_directory_ignores_navigation_and_flags_new_sponsors(self):
+        source = dict(SOURCE, vendor_id="provider-discovery", link_class="entry", include="/us/en/")
+        old = 'Credentials <a class="entry" href="/us/en/foo.html">Foo</a>'
+        new = old + '<a href="/us/en/help.html">Help</a><a class="entry link" href="/us/en/team/bar.html">Bar</a>'
+        baseline = compare(source, extract(old, source), None)
+        result = compare(source, extract(new, source), baseline)
+        self.assertEqual(["Bar"], [item["title"] for item in result["added"]])
+        report = {"mode": "monthly", "checked_on": "2026-12-20", "sources": [result]}
+        self.assertIn("- [ ] Bar", markdown(report, {"sources": [source]}))
+        with self.assertRaises(ValueError):
+            extract(old.replace("entry", "other"), source)
+
     def test_priced_exams_keep_prices_and_reject_partial_faq(self):
         source = dict(SOURCE, extract="priced-exams", include="^Claude Certified ", minimum_items=2)
         html = "Credentials: Claude Certified A ($99), Claude Certified <b>B</b> ($125)."

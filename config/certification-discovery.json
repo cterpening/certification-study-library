@@ -532,6 +532,18 @@
       "expected_text": "Partner Network",
       "minimum_items": 1,
       "scope": "Watch the dated launch announcement for changes to Forward Deployed Engineer accreditation evidence."
+    },
+    {
+      "id": "pearson-program-directory",
+      "vendor_id": "provider-discovery",
+      "url": "https://www.pearsonvue.com/us/en/test-takers/a-to-z-program-list.html",
+      "cadence": "monthly",
+      "extract": "links",
+      "include": "^/us/en/.+\\.html$",
+      "expected_text": "Find your exam program",
+      "minimum_items": 500,
+      "scope": "Cross-provider discovery. Compare public program links and verify potential IT additions on the issuing organization’s site. Disappearance does not establish retirement.",
+      "link_class": "search-results-filtering__link"
     }
   ]
 }

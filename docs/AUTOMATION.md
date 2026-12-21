@@ -120,6 +120,14 @@ observations. It also compares listing URLs and vendor-scoped exam codes with th
 seed inventory, published guide sources, and partner reference links. Matches indicate a reference,
 not complete guide coverage; unmatched URLs need identity/alias review.
 
+The monthly pass also compares the [Pearson exam program directory](https://www.pearsonvue.com/us/en/test-takers/a-to-z-program-list.html)
+with its reviewed baseline. The report lists new sponsors for triage even
+when they have no vendor record. Check the issuer, aliases, credential type,
+eligibility and public objectives before creating any entry. This directory also
+includes non-IT programs and misses providers using other platforms. Complete
+the broader manual search and preserve dated decisions. A missing program
+or a failed extraction alone never retires a credential.
+
 The discovery workflow is configured for Wednesdays at 13:23 UTC. On the first
 of each month at 14:23 UTC it also fetches configured announcement/status pages
 and produces the broader discovery checklist. Both schedules become active when

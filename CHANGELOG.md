@@ -1,5 +1,7 @@
 # Changelog
 
+- December 20, 2026: Added a [monthly search for new providers](docs/AUTOMATION.md#certification-discovery-inventory). The first comparison tracks 612 distinct program links from Pearson. New sponsors go to review before any inventory changes.
+
 - December 20, 2026: Added SpaceX Super Intelligence (xAI) as the 29th provider. The [Grok Forward Deployed Engineer reference](docs/partner-ai/spacexsi-grok-fde.md) distinguishes partner accreditation from public certification exams. Weekly checks now cover SpaceXSI news, the Transformation Partner program and the launch announcement.
 
 - December 20, 2026: Integrated OpenAI and Anthropic into the provider directory and certification inventory. The [seven references](docs/partner-ai/README.md) show access restrictions and availability. Public courses appear on provider pages and remain outside the certification count.

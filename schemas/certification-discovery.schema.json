@@ -22,6 +22,7 @@
           "exclude": {"type": "string", "minLength": 1},
           "expected_text": {"type": "string", "minLength": 1},
           "minimum_items": {"type": "integer", "minimum": 1},
+          "link_class": {"type": "string", "minLength": 1},
           "column": {"type": "integer", "minimum": 0},
           "allowed_hosts": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[a-z0-9.-]+$"}},
           "scope": {"type": "string", "minLength": 1}

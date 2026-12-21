@@ -39,8 +39,9 @@ def canonical(url: str) -> str:
 
 
 class CatalogParser(HTMLParser):
-    def __init__(self) -> None:
+    def __init__(self, link_class: str | None = None) -> None:
         super().__init__(convert_charrefs=True)
+        self.link_class = link_class
         self.ignored: list[str] = []
         self.captures: list[dict] = []
         self.links: list[dict] = []
@@ -82,6 +83,8 @@ class CatalogParser(HTMLParser):
             self.captures.pop(index)
             text = item.get("label") or clean(" ".join(item["text"]))
             if tag == "a":
+                if self.link_class and self.link_class not in (item["attrs"].get("class") or "").split():
+                    break
                 self.links.append({"url": item["attrs"].get("href") or "", "title": text})
             elif tag in {"td", "th"}:
                 self.cells.append(text)
@@ -143,7 +146,7 @@ def json_candidates(raw: str, mode: str) -> list[dict]:
 def extract(html: str, source: dict) -> list[dict]:
     mode = source["extract"]
     is_json = mode in {"microsoft-json", "github-json"}
-    parser = CatalogParser()
+    parser = CatalogParser(source.get("link_class"))
     if is_json:
         candidates = json_candidates(html, mode)
         visible = " ".join(row["title"] for row in candidates)
@@ -312,7 +315,10 @@ def markdown(report: dict, config: dict) -> str:
              "URL or vendor-scoped exam-code matches indicate an existing reference; unmatched listings are candidates, not confirmed gaps.", "",
              "| Source | Result | Listings | Unmatched listings |", "|---|---|---:|---:|"]
     for row in report["sources"]:
-        lines.append(f"| {row['id']} | {row['status']} | {len(row.get('items', []))} | {sum(not item['inventory_matches'] for item in row.get('items', []))} |")
+        items = row.get("items", [])
+        unmatched = ("Directory" if row.get("vendor_id") == "provider-discovery"
+                     else sum(not item["inventory_matches"] for item in items))
+        lines.append(f"| {row['id']} | {row['status']} | {len(items)} | {unmatched} |")
     for row in report["sources"]:
         if row["status"] == "unchanged":
             continue
@@ -332,6 +338,18 @@ def markdown(report: dict, config: dict) -> str:
                 else:
                     lines.append(f"- {field.title()}: {safe(item['title'][:180])} (<{item['url']}>)")
     if report["mode"] == "monthly":
+        for row in report["sources"]:
+            if row.get("vendor_id") != "provider-discovery":
+                continue
+            lines += ["", "## New provider review", "",
+                      "Review newly listed exam sponsors against data/vendors.json and the provider watchlist. "
+                      "Check aliases and acquisitions. Open the issuer’s catalog to verify scope and access. "
+                      "Record a dated add, watch or exclude decision. Directory links are leads only.", ""]
+            if row["status"] in {"error", "manual-review", "baseline-needed"}:
+                lines.append(f"- [ ] Inspect [the program directory]({row['url']}) manually before accepting any baseline.")
+            for item in row.get("added", []):
+                lines.append(f"- [ ] {safe(item['title'])} (<{item['url']}>)")
+            lines.append("- [ ] Search beyond this directory for new vendor academies, partner programs and independent exam platforms.")
         lines += ["", "## Monthly broader review", "",
                   "The scheduled fetch covers configured public catalogs and announcement channels. Complete this broader search manually; a successful fetch does not complete it.", "",
                   "For each vendor: search official announcements for new credentials, exam codes, launch/beta/retirement dates and replacements; inspect newly linked catalogs and pagination; classify certifications versus badges/accreditations/course certificates; open canonical evidence and blueprint; record a dated decision.", ""]
