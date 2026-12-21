@@ -9,6 +9,7 @@ from typing import TypeVar
 
 
 ADAPTER_DESCRIPTIONS = {
+    "provider-outline": "Public exam or training scope fingerprints. Inspect changes and verify delivery separately.",
     "exam-guide-pdf": "Citrix modules and VMware objectives with normalized text fingerprints. Whole-document hashes for Claude partner PDFs and the VCDX scan. Review changed editions and booking status separately.",
     "aws-exam-guide": "AWS exam identity, capability summary, weighted domains, and lifecycle signals.",
     "cisco-certification": "Cisco exam topics, domain weights, version identifiers, and lifecycle signals.",

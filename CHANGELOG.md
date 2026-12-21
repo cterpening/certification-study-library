@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Added guides for Nutanix, Veeam, Junos, Okta, SAP and Jira Cloud. GitLab and Cloudflare now include independent exercises. The Jira guide flags the announced January revision.
+
 - December 21, 2026: Added four Claude partner exam guides, including 30 Architect Foundations task exercises. Added independent practice for Claude Developer Professional, OpenAI AI Foundations, the Applied AI pilot and SpaceXSI Grok without assuming public exam objectives.
 
 - December 21, 2026: Added legacy Splunk Enterprise Security Administrator, IT Service Intelligence Administrator and SOAR Automation Developer guides. Each links the frozen exam blueprint separately from version-specific product documentation.

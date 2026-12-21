@@ -29,6 +29,7 @@ and requires this generated view to remain current.
 | `nvidia-certification` | NVIDIA | NVIDIA exam topics, weights, certification metadata, and lifecycle signals. |
 | `oracle-learning-path` | Oracle | Oracle learning-path objectives, exam references, product scope, and lifecycle signals. |
 | `palo-alto-networks-certification` | Palo Alto Networks | Palo Alto Networks blueprint domains, weights, versions, and lifecycle signals. |
+| `provider-outline` | Atlassian, HPE Juniper Networking, Nutanix, Okta, SAP, Veeam | Public exam or training scope fingerprints. Inspect changes and verify delivery separately. |
 | `python-institute-certification` | Python Institute | Python Institute syllabus sections, exam metadata, and lifecycle signals. |
 | `red-hat-exam` | Red Hat | Red Hat performance tasks, tested product versions, and lifecycle signals. |
 | `salesforce-certification` | Salesforce | Salesforce exam-guide topics, weights, credential metadata, and lifecycle signals. |

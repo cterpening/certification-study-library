@@ -4,6 +4,8 @@
 
 > **Independent AI-assisted reference** · Public evidence checked, human review pending. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
+[Study guide with domain exercises and answer key](../../guides/JN0-106-junos-associate-jncia-junos.md)
+
 ## Access and scope
 
 Pearson VUE written exam. No prerequisite certification listed.

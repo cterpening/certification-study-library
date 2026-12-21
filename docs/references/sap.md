@@ -6,6 +6,8 @@
 
 [Browse the SAP catalog and additional Professional records](https://cterpening.github.io/certification-study-library/exams/sap/#catalog)
 
+[Study guide with domain exercises and answer key](../../guides/SAP-ADBTP-sap-certified-sap-business-ai-platform-administrator-c-adbtp.md)
+
 ## Access and scope
 
 System-based assessment. Confirm SAP Universal ID and a Learning Hub subscription with available exam attempts.

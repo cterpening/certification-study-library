@@ -4,6 +4,8 @@
 
 > **Independent AI-assisted reference** · Public evidence checked, human review pending. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
+[Study guide with domain exercises and answer key](../../guides/OKADM1-okta-certified-administrator.md)
+
 ## Access and scope
 
 Active Okta Certified Professional required for registration. The performance exam includes hands-on use cases.

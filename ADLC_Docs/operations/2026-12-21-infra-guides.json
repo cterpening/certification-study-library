@@ -1,0 +1,60 @@
+{
+  "scope": "December 21 public exam outlines and original practice examples. AI-assisted draft. No live labs or exam booking.",
+  "guides": {
+    "NCP-MCI": {
+      "guide": "guides/NCP-MCI-nutanix-certified-professional-multicloud-infrastructure-ncp.md",
+      "guide_sha256_lf": "3e29b76b0eb793765ffffbcb0c240ba6ab3963485b213271aaa3697ed3075c3e",
+      "snapshot": "data/objective-snapshots/ncp-mci-official-objectives.txt",
+      "objective_sha256": "f9552bc3da99ef5cd495dc452252a090110da0840531e4c61cf210283e378d57",
+      "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure",
+      "units": 4,
+      "scope": "The issuer lists four knowledge areas. Use the version 7.5 exam material for this edition."
+    },
+    "VMCE-PLUS": {
+      "guide": "guides/VMCE-PLUS-veeam-certified-engineer.md",
+      "guide_sha256_lf": "4790ef1acdfcca1b35512b49d8a7a2134b78a420c9d8bd720466aab145d7af48",
+      "snapshot": "data/objective-snapshots/vmce-plus-official-objectives.txt",
+      "objective_sha256": "35045d4475cb29cc394246407609f900f907804b4366e1b96c1975eed708b37c",
+      "url": "https://www.veeam.com/support/training/vmce-certification.html",
+      "units": 4,
+      "scope": "The four sections group the required training for study. Veeam does not give scored weights on this page. The three courses total 55 hours on demand. Allow extra time for practice."
+    },
+    "JN0-106": {
+      "guide": "guides/JN0-106-junos-associate-jncia-junos.md",
+      "guide_sha256_lf": "a49d9757df24487533658d359aaeecf1e2d9c5a22e67a690d0102b17c5ea9daa",
+      "snapshot": "data/objective-snapshots/jn0-106-official-objectives.txt",
+      "objective_sha256": "7e106f06dbc99c3307a207dadbf4fe01e4fa0669dcc9faece5a7ade7c0b6210f",
+      "url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+      "units": 7,
+      "scope": "These are the seven issuer objective groups. Check the operating system version before using a lab."
+    },
+    "OKADM1": {
+      "guide": "guides/OKADM1-okta-certified-administrator.md",
+      "guide_sha256_lf": "b5739fc994b6b764da6c85588519dc1a6918360c20006123d74e90634f8ebc3d",
+      "snapshot": "data/objective-snapshots/okadm1-official-objectives.txt",
+      "objective_sha256": "f17c251b0e15cb74350ac04599183d0e9bc018b79b5d76ec20633ee0e60d7ab4",
+      "url": "https://certification.okta.com/okadm1-okta-certified-administrator-performance-exam",
+      "units": 9,
+      "scope": "These nine skills describe recommended expertise. Use the Okta study guide and your booked version to confirm detailed assessment requirements."
+    },
+    "SAP-ADBTP": {
+      "guide": "guides/SAP-ADBTP-sap-certified-sap-business-ai-platform-administrator-c-adbtp.md",
+      "guide_sha256_lf": "f73ad8eee6fd6a2496d97f4d700f077295f3a344e3559ecff9012355161f907a",
+      "snapshot": "data/objective-snapshots/sap-adbtp-official-objectives.txt",
+      "objective_sha256": "96825060ede01c88d032b270ed0719c71f2a7039805eabda5a0383318958ff8c",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator",
+      "units": 10,
+      "scope": "The ten sections follow the recommended learning journey. SAP does not disclose the actual system task here."
+    },
+    "JIRA-CLOUD-ADMIN": {
+      "guide": "guides/JIRA-CLOUD-ADMIN-jira-administration-for-cloud.md",
+      "guide_sha256_lf": "837686cf0d3767a90824ba7794b816b9ac790625e93b1f90742933dcfc21b702",
+      "snapshot": "data/objective-snapshots/jira-cloud-admin-official-objectives.txt",
+      "objective_sha256": "de79a74155fa4d8c5a53f9f716e82c347c48784e8c2687b9ca2b77a972a5124f",
+      "url": "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud",
+      "units": 7,
+      "scope": "The issuer gives percentage ranges for the current version. Recheck before a January 2027 appointment."
+    }
+  },
+  "review": "Fresh-context AI review confirmed the twelve initial guide and objective hashes. Coordinator added 66 detailed practice checks, clarified Veeam recovery timestamps, corrected source titles and documented applicability limits. No human review, live labs or booking."
+}

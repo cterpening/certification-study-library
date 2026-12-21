@@ -17,6 +17,30 @@ assert SPEC.loader is not None
 SPEC.loader.exec_module(monitor)
 
 
+class ProviderOutlineTests(unittest.TestCase):
+    def test_public_scope_ignores_footer_but_requires_end_marker(self):
+        html = "<title>Infrastructure</title><p>Knowledge Objectives</p>" + "".join(
+            f"<p>Area {i}</p>" for i in range(4)
+        ) + "<p>Related Courses</p>"
+        original = monitor.provider_objectives(html)
+        self.assertEqual(original, monitor.provider_objectives(html + "<p>Footer</p>"))
+        self.assertNotEqual(original, monitor.provider_objectives(html.replace("Area 2", "New")))
+        with self.assertRaises(ValueError):
+            monitor.provider_objectives(html.replace("Related Courses", "Changed"))
+        with self.assertRaises(ValueError):
+            monitor.provider_objectives("<title>University</title><p>Cookie Settings</p>")
+
+    def test_jira_embedded_weights_and_notice(self):
+        html = ('<title>Jira Administration for Cloud</title><p>Exam details</p>'
+                '<p>A new version is coming</p><p>Open full exam details</p>'
+                '<script>{"examTopics":["Permissions 25%-30%"]}</script>')
+        self.assertTrue(monitor.provider_status(html)["upcoming_announcements"])
+        self.assertNotEqual(monitor.provider_objectives(html),
+                            monitor.provider_objectives(html.replace("25%", "24%")))
+        with self.assertRaises(ValueError):
+            monitor.provider_objectives(html.replace("examTopics", "absent"))
+
+
 class ExamPdfTests(unittest.TestCase):
     def test_scanned_blueprint_is_sensitive_to_page_changes(self):
         a = monitor.scanned_blueprint(b"%PDF-1.7 first %%EOF")
