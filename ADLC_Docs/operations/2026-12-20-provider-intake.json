@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-20",
+  "scope": "33 program assessments in three certification packets of 10, 10 and 6 plus course and watch entries. Six partner journeys in a separate packet. No accepted objective snapshots or full guide reviews changed.",
+  "coordinator": "Reconciled public issuer evidence, existing vendors, aliases and current discovery signals. Checked coverage and guide counts independently of courses and journey badges.",
+  "fresh_context_ai": [
+    "Packet one reviewed and rechecked. Resolved the GitLab catalog discrepancy, rendered Cloudflare evidence, Veeam prerequisites and lifecycle citations.",
+    "Packet two reviewed and rechecked. Corrected the Zscaler recommendations and confirmed source links.",
+    "Packet three and watchlist reviewed. Registered all cited URLs here and linked Cursor to the separate Grok partner reference.",
+    "Journey checklists reviewed and rechecked. Recorded Frontier CoE, timing and GitHub conflicts."
+  ],
+  "limits": "No enrollment, gated portal inspection, exam scheduling, live labs or human review. Public catalog extraction may be incomplete. Confluent and Dell evidence includes indexed issuer text. Do not infer launch, retirement or access from an automated result.",
+  "manual_check_sources": [
+    "https://www.broadcom.com/support/education/vmware/certification",
+    "https://learn.cloudflare.com/pages/certifications",
+    "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/",
+    "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+    "https://www.pmi.org/certifications/project-management-pmp/new-exam",
+    "https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview",
+    "https://www.perplexity.ai/en-GB/hub/computer-partners"
+  ],
+  "pages": {
+    "docs/learning-journeys/README.md": {
+      "sha256_lf": "dd64c2b0ac7fe0ba5f85ad82af44697a070473c29db1456716e3b8cb71794d0d",
+      "sources": [
+        "https://skillupwithlevelup.com/journeys",
+        "https://skillupwithlevelup.com/register",
+        "https://skillupwithlevelup.com/journeys/47",
+        "https://skillupwithlevelup.com/journeys/46",
+        "https://skillupwithlevelup.com/journeys/41",
+        "https://skillupwithlevelup.com/journeys/50",
+        "https://skillupwithlevelup.com/journeys/16",
+        "https://skillupwithlevelup.com/journeys/15",
+        "https://skillupwithlevelup.com/journeys/14",
+        "https://skillupwithlevelup.com/journeys/13",
+        "https://partners.cloud.google.com/learn"
+      ]
+    },
+    "docs/learning-journeys/copilot-studio.md": {
+      "sha256_lf": "2f68b4325e07389f6fc010769c8b28a0b3dfe7fb25486c5e667289bad58af141",
+      "sources": [
+        "https://skillupwithlevelup.com/journeys/40",
+        "https://skillupwithlevelup.com/login",
+        "https://skillupwithlevelup.com/register"
+      ]
+    },
+    "docs/learning-journeys/data-security.md": {
+      "sha256_lf": "61a37ebb19de1275e225c5325499ffafe262f5ca9012562e87223d6f3543f674",
+      "sources": [
+        "https://skillupwithlevelup.com/journeys/49",
+        "https://skillupwithlevelup.com/login",
+        "https://skillupwithlevelup.com/register"
+      ]
+    },
+    "docs/learning-journeys/foundry.md": {
+      "sha256_lf": "de656c827a338be04fe302d2bae85444fd17d0cb251f85c366af5e376e72793d",
+      "sources": [
+        "https://skillupwithlevelup.com/journeys/36",
+        "https://skillupwithlevelup.com/login",
+        "https://skillupwithlevelup.com/register"
+      ]
+    },
+    "docs/learning-journeys/frontier-transformation-engineer.md": {
+      "sha256_lf": "b73b9b898a43ebf0a7e95316cd6e45388e34ba2e1ee69b97993e2942c4278655",
+      "sources": [
+        "https://skillupwithlevelup.com/frontier",
+        "https://skilling-hub.com/"
+      ]
+    },
+    "docs/learning-journeys/identity-security.md": {
+      "sha256_lf": "84b593f0d895e601f367f15fc93e8a784eb66aa87e39dd2ee98bc4e4d1ac39fe",
+      "sources": [
+        "https://skillupwithlevelup.com/journeys/52",
+        "https://skillupwithlevelup.com/login",
+        "https://skillupwithlevelup.com/register"
+      ]
+    },
+    "docs/learning-journeys/sentinel.md": {
+      "sha256_lf": "399f0273f48528ea1393789bb9e4682fbfec7c35513eb7afdbdf35114ea6908f",
+      "sources": [
+        "https://skillupwithlevelup.com/journeys/48",
+        "https://skillupwithlevelup.com/login",
+        "https://skillupwithlevelup.com/register"
+      ]
+    },
+    "docs/references/README.md": {
+      "sha256_lf": "52cdf8d6093a9abcd61377d7ccb113e5ea884872c20ef18c72ff383350550c97",
+      "sources": [
+        "https://huggingface.co/learn/agents-course/unit0/introduction",
+        "https://huggingface.co/learn",
+        "https://www.facebook.com/business/learn/certification",
+        "https://learn.mistral.ai/",
+        "https://learn.mistral.ai/public/courses",
+        "https://cohere.com/partners",
+        "https://cohere.com/developers",
+        "https://www.coursera.org/learn/generative-ai-for-everyone",
+        "https://www.coursera.org/partners/deeplearning-ai",
+        "https://www.perplexity.ai/en-GB/hub/computer-partners",
+        "https://www.perplexity.ai/en-GB/hub/academy",
+        "https://docs.grok.com/build/agents-window/learn",
+        "https://cursor.com/learn",
+        "https://www.broadcom.com/support/education/vmware/certification",
+        "https://learn.cloudflare.com/pages/certifications",
+        "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/",
+        "https://support.everpuredata.com/r/certifications/certification-exam-study-guides",
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam",
+        "https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview"
+      ]
+    },
+    "docs/references/aruba.md": {
+      "sha256_lf": "046cfc623dd9fc87e88d88522e1eebb42a5ed78ffc7c54c6ec16dcad7f8ad60e",
+      "sources": [
+        "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+        "https://networking-training.hpe.com/",
+        "https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A85?version=6"
+      ]
+    },
+    "docs/references/atlassian.md": {
+      "sha256_lf": "674c12efca8ad294d06dd204dc1ad5bffd01e014be8ee505e5649b219f78dc26",
+      "sources": [
+        "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud",
+        "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+        "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud"
+      ]
+    },
+    "docs/references/citrix.md": {
+      "sha256_lf": "8c43ea2c7a610d63c53df1d309aab7becafd7f62ad54d0ed1cf8dea300a4a789",
+      "sources": [
+        "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf",
+        "https://www.citrix.com/training-and-certifications"
+      ]
+    },
+    "docs/references/cloudflare.md": {
+      "sha256_lf": "34ee33f138817ec88cb805b6bf9d22c30131468432ddc21ed18b509e5dd17015",
+      "sources": [
+        "https://learn.cloudflare.com/pages/certifications"
+      ]
+    },
+    "docs/references/confluent.md": {
+      "sha256_lf": "cba36192735a33cb257772d81dd0e29930c8d5427ed45f1193fc5c2b0ee5d33b",
+      "sources": [
+        "https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r",
+        "https://www.confluent.io/certification/"
+      ]
+    },
+    "docs/references/crowdstrike.md": {
+      "sha256_lf": "1bad06d5e582d49f5c64ed99280afe15d5ca29a8f819ee0197f651f6b62232f3",
+      "sources": [
+        "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfa-certification-guide.pdf",
+        "https://www.crowdstrike.com/en-us/crowdstrike-university/"
+      ]
+    },
+    "docs/references/cyberark.md": {
+      "sha256_lf": "93b3b63c9e0dac7b4750fe42df2d5788c17371245697a114ec7b0152f6c01192",
+      "sources": [
+        "https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-analyst",
+        "https://www.paloaltonetworks.com/services/education/certification",
+        "https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244",
+        "https://www.pearsonvue.com/us/en/paloaltonetworks.html"
+      ]
+    },
+    "docs/references/dell.md": {
+      "sha256_lf": "0e68108a23c3b7a88f0ad35e814e9bf6f1530585b0eba147a0005e5de77545e9",
+      "sources": [
+        "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-DY-00",
+        "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html"
+      ]
+    },
+    "docs/references/elastic.md": {
+      "sha256_lf": "60df7d21ed81882a77633430ce8a4e54d134ee5cc743ec32ef96bf843ba860a1",
+      "sources": [
+        "https://www.elastic.co/training/elastic-certified-engineer-exam",
+        "https://www.elastic.co/training/certification/faq"
+      ]
+    },
+    "docs/references/f5.md": {
+      "sha256_lf": "915f0c90e3cf04aa2b963e0a6c887ed44812bcf2e6e2b9630a8d106d2e000119",
+      "sources": [
+        "https://support.education.f5.com/hc/en-us/articles/37607208476059-What-is-the-F5-Certified-Administrator-BIG-IP-F5-CA-BIG-IP-certification",
+        "https://support.education.f5.com/hc/en-us/articles/4406742723995-Difference-between-Exams-and-Certifications"
+      ]
+    },
+    "docs/references/giac.md": {
+      "sha256_lf": "99700d4d07b7b94938e063963272ab3e76bb737dc3acb9a951a846c5af24a79c",
+      "sources": [
+        "https://www.giac.org/certifications/security-essentials-gsec",
+        "https://www.giac.org/focus-areas/cyber-defense"
+      ]
+    },
+    "docs/references/gitlab.md": {
+      "sha256_lf": "914a74e33dd6556f3b6eca09452b18bff4de163f298939f3e201cfc164968102",
+      "sources": [
+        "https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate",
+        "https://university.gitlab.com/pages/ubs-certifications"
+      ]
+    },
+    "docs/references/google-education.md": {
+      "sha256_lf": "426da39c9f5d5829841a078b41092976389cbc672264ede57b23c51654521fc9",
+      "sources": [
+        "https://edu.google.com/learning-center/certifications/",
+        "https://services.google.com/fh/files/misc/geminieducatorexamguide.pdf"
+      ]
+    },
+    "docs/references/juniper.md": {
+      "sha256_lf": "4f6d2a87fabdb050a73866ba07b5f10efcfacdaa395212b4e3c96a02464a855a",
+      "sources": [
+        "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+        "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14355",
+        "https://www.juniper.net/us/en/training/certification/tracks/junos/jncia-junos.html"
+      ]
+    },
+    "docs/references/langchain.md": {
+      "sha256_lf": "f46b5c0590527065d74820e4555c347a9e9f901770a81ccfc053a0c04cea2ef0",
+      "sources": [
+        "https://academy.langchain.com/pages/certifications-lcae",
+        "https://academy.langchain.com/"
+      ]
+    },
+    "docs/references/netapp.md": {
+      "sha256_lf": "528128d63f9071a40ff2e87e10888da92f72c0c78252a65ef0c97479c4abe40a",
+      "sources": [
+        "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/",
+        "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/",
+        "https://www.netapp.com/insight/certification/"
+      ]
+    },
+    "docs/references/nutanix.md": {
+      "sha256_lf": "4078a3e9322468bc93a6440746ffcb6ea9c190932d63ff45cabd4fb5c2bee79d",
+      "sources": [
+        "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure",
+        "https://www.nutanix.com/support-services/training-certification/certifications",
+        "https://next.nutanix.com/education-blog-153/level-up-with-the-new-nca-7-5-and-ncp-mci-7-5-exams-45673"
+      ]
+    },
+    "docs/references/okta.md": {
+      "sha256_lf": "72cefd8e6cbec3da808cffc4321a81212925c5e1dbcd5b2650e7a6da2c35acd6",
+      "sources": [
+        "https://certification.okta.com/okadm1-okta-certified-administrator-performance-exam",
+        "https://certification.okta.com/page/core-certification-exams",
+        "https://certification.okta.com/path/okta-certified-professional-performance-exam/okpro1-okta-certified-professional-performance-exam"
+      ]
+    },
+    "docs/references/open-group.md": {
+      "sha256_lf": "ea7dd5dd0680825cdec8a4b0dd5abcdca87707a8184782e41ecd1796f6a903ae",
+      "sources": [
+        "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam",
+        "https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview"
+      ]
+    },
+    "docs/references/peoplecert.md": {
+      "sha256_lf": "28436d7235f407d28d438828b0060aa539b07a2e02ce67f061b1dc0fce96345c",
+      "sources": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+        "https://www.peoplecert.org/help-and-support/faq-itil"
+      ]
+    },
+    "docs/references/pmi.md": {
+      "sha256_lf": "6f6d004cf1673f44c878df00c18bfea1ee8ff8e641e0103f46536e0d71593bb3",
+      "sources": [
+        "https://www.pmi.org/certifications/project-management-pmp",
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    "docs/references/pure-storage.md": {
+      "sha256_lf": "88072c675b642449b59432916bef8b8756e699087b8992b2656b127ce867db8b",
+      "sources": [
+        "https://customeracademy.purestorage.com/student/activity/2164533-certification-fais",
+        "https://support.everpuredata.com/r/certifications/certification-exam-study-guides"
+      ]
+    },
+    "docs/references/sap.md": {
+      "sha256_lf": "81d7118546090e6d1a4e1538f06119ab7c557f3630aa5942b9faa955ec6c3b96",
+      "sources": [
+        "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator",
+        "https://learning.sap.com/certifications",
+        "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1"
+      ]
+    },
+    "docs/references/veeam.md": {
+      "sha256_lf": "c8dddc204c4c81c2f9235a51b11417921efe4044b9b19fe72751c4220f302d05",
+      "sources": [
+        "https://www.veeam.com/support/training/vmce-certification.html",
+        "https://www.veeam.com/support/training/vmce-training-faq.html"
+      ]
+    },
+    "docs/references/vmware.md": {
+      "sha256_lf": "2baac8e8565ba28f2b869cffc2e8f32d81f19c61a1d84588a8570d0386b00157",
+      "sources": [
+        "https://docs.broadcom.com/doc/vmware-cloud-foundation-administrator-exam-guide",
+        "https://www.broadcom.com/support/education/vmware/certification",
+        "https://docs.broadcom.com/doc/vmware-cloud-foundation-architect-exam-guide"
+      ]
+    },
+    "docs/references/zscaler.md": {
+      "sha256_lf": "9efbe8188af1e00d923f41eccbea3f723a01de080bd2aa7f29a4b118bc2e1993",
+      "sources": [
+        "https://www.zscaler.com/zscaler-cyber-academy/digital-transformation-administrator",
+        "https://www.zscaler.com/zscaler-cyber-academy",
+        "https://www.zscaler.com/resources/brochures/digital-transformation-admin-blueprint.pdf"
+      ]
+    }
+  }
+}

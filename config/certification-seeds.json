@@ -3528,7 +3528,9 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://docs.broadcom.com/doc/vmware-cloud-foundation-administrator-exam-guide"
+          "https://docs.broadcom.com/doc/vmware-cloud-foundation-administrator-exam-guide",
+          "https://www.broadcom.com/support/education/vmware/certification",
+          "https://docs.broadcom.com/doc/vmware-cloud-foundation-architect-exam-guide"
         ],
         "notes": "The November 2026 Architect guide lists VCF 9.0 exam 2V0-13.25. Compare its solution design responsibilities with administrator operations."
       }
@@ -3554,7 +3556,9 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure"
+          "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure",
+          "https://www.nutanix.com/support-services/training-certification/certifications",
+          "https://next.nutanix.com/education-blog-153/level-up-with-the-new-nca-7-5-and-ncp-mci-7-5-exams-45673"
         ],
         "notes": "The NCA 7.5 associate exam is also available. Its preparation emphasizes navigating Prism and carrying out basic administration."
       }
@@ -3579,9 +3583,10 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://www.veeam.com/support/training/vmce-certification.html"
+          "https://www.veeam.com/support/training/vmce-certification.html",
+          "https://www.veeam.com/support/training/vmce-training-faq.html"
         ],
-        "notes": "Veeam lists VMCSE scheduling and requires both VMCE+ and Enterprise Data Security training. Use the current certification page when older FAQ launch wording conflicts."
+        "notes": "Veeam lists VMCSE scheduling and requires VMCE+ certification and Enterprise Data Security training. Use the current certification page when older FAQ launch wording conflicts."
       }
     },
     {
@@ -3604,7 +3609,9 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354"
+          "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+          "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14355",
+          "https://www.juniper.net/us/en/training/certification/tracks/junos/jncia-junos.html"
         ],
         "notes": "The enterprise specialist track lists JNCIS-ENT exam JN0-352 with JNCIA-Junos as the prerequisite. Check the specialist track before scheduling."
       }
@@ -3629,7 +3636,9 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://certification.okta.com/okadm1-okta-certified-administrator-performance-exam"
+          "https://certification.okta.com/okadm1-okta-certified-administrator-performance-exam",
+          "https://certification.okta.com/page/core-certification-exams",
+          "https://certification.okta.com/path/okta-certified-professional-performance-exam/okpro1-okta-certified-professional-performance-exam"
         ],
         "notes": "The core catalog also lists Professional and Consultant. Review their individual requirements before planning the sequence."
       }
@@ -3679,7 +3688,9 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator"
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator",
+          "https://learning.sap.com/certifications",
+          "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1"
         ],
         "notes": "SAP separately lists C_S4CPB for implementation consultants deploying SAP S/4HANA Cloud Public Edition. Check the selected specialization before registering."
       }
@@ -3704,10 +3715,14 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate"
+          "https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate",
+          "https://university.gitlab.com/pages/ubs-certifications"
         ],
-        "notes": "Check the current GitLab University listing for attempt limits and registration terms before purchasing."
-      }
+        "notes": "The direct listing offers Certified GitLab Fundamentals Associate. The general catalog recommends GitLab Certified Git Associate and omits this listing. Confirm the intended award and registration window directly before paying."
+      },
+      "aliases": [
+        "Certified GitLab Fundamentals Associate"
+      ]
     },
     {
       "vendor_id": "atlassian",
@@ -3730,7 +3745,9 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud"
+          "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud",
+          "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud"
         ],
         "notes": "Atlassian announces a new exam version for January 2027. Recheck the revised topics then. Managing Jira Service Projects for Cloud has its own certification page."
       }
@@ -3755,7 +3772,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154"
+          "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+          "https://www.peoplecert.org/help-and-support/faq-itil"
         ],
         "notes": "Verify the exam edition at purchase. The Foundation Bridge route has its own eligibility rules and should be evaluated separately."
       }
@@ -3779,7 +3797,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-DY-00"
+          "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PSTE-DY-00",
+          "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html"
         ],
         "notes": "Verify the 5.x deployment exam in Dell Learning before relying on an older PowerStore study guide."
       }
@@ -3804,7 +3823,9 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf"
+          "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+          "https://networking-training.hpe.com/",
+          "https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A85?version=6"
         ],
         "notes": "Confirm the current exam identifier against the combined HPE Networking catalog. The pathway uses ACA-CA for the credential."
       }
@@ -3829,7 +3850,9 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/"
+          "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/",
+          "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/",
+          "https://www.netapp.com/insight/certification/"
         ],
         "notes": "Validate the code in CertMetrics. NetApp lists NS0-165 in its INSIGHT 2026 exam table."
       }
@@ -3853,7 +3876,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://customeracademy.purestorage.com/student/activity/2164533-certification-fais"
+          "https://customeracademy.purestorage.com/student/activity/2164533-certification-fais",
+          "https://support.everpuredata.com/r/certifications/certification-exam-study-guides"
         ],
         "notes": "Confirm the current study guide and account route. The academy retains a Pure Storage domain under the Everpure name."
       }
@@ -3877,7 +3901,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf"
+          "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf",
+          "https://www.citrix.com/training-and-certifications"
         ],
         "notes": "Select the Virtual Apps and Desktops Administration exam. The preparation guide identifies 1Y0-204 as retired."
       }
@@ -3902,7 +3927,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://support.education.f5.com/hc/en-us/articles/37607208476059-What-is-the-F5-Certified-Administrator-BIG-IP-F5-CA-BIG-IP-certification"
+          "https://support.education.f5.com/hc/en-us/articles/37607208476059-What-is-the-F5-Certified-Administrator-BIG-IP-F5-CA-BIG-IP-certification",
+          "https://support.education.f5.com/hc/en-us/articles/4406742723995-Difference-between-Exams-and-Certifications"
         ],
         "notes": "Track F5CAB1 through F5CAB5 separately when planning full guides. The series replaces the earlier 101 and 201 route."
       }
@@ -3917,7 +3943,7 @@
       "reference": {
         "section": "references",
         "slug": "zscaler",
-        "access": "Proctored exam. Zscaler recommends EDU 200 training and a lab or equivalent practical experience.",
+        "access": "Proctored exam. Zscaler recommends EDU 200 training, a hands-on lab and practical experience.",
         "source_urls": [
           "https://www.zscaler.com/zscaler-cyber-academy/digital-transformation-administrator",
           "https://www.zscaler.com/zscaler-cyber-academy",
@@ -3927,7 +3953,9 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://www.zscaler.com/zscaler-cyber-academy/digital-transformation-administrator"
+          "https://www.zscaler.com/zscaler-cyber-academy/digital-transformation-administrator",
+          "https://www.zscaler.com/zscaler-cyber-academy",
+          "https://www.zscaler.com/resources/brochures/digital-transformation-admin-blueprint.pdf"
         ],
         "notes": "Confirm the current ZDTA blueprint and registration steps in Zscaler Academy before booking."
       }
@@ -3951,7 +3979,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfa-certification-guide.pdf"
+          "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfa-certification-guide.pdf",
+          "https://www.crowdstrike.com/en-us/crowdstrike-university/"
         ],
         "notes": "Confirm current voucher and learning access through CrowdStrike University and Pearson."
       }
@@ -3978,7 +4007,10 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-analyst"
+          "https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-analyst",
+          "https://www.paloaltonetworks.com/services/education/certification",
+          "https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244",
+          "https://www.pearsonvue.com/us/en/paloaltonetworks.html"
         ],
         "notes": "Check the current Palo Alto Networks portfolio for Idira exams. Confirm any legacy CyberArk credential mapping with the issuer before claiming equivalence."
       }
@@ -4002,7 +4034,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://www.giac.org/certifications/security-essentials-gsec"
+          "https://www.giac.org/certifications/security-essentials-gsec",
+          "https://www.giac.org/focus-areas/cyber-defense"
         ],
         "notes": "Recheck the exam format, proctor options and passing score attached to your attempt."
       }
@@ -4027,7 +4060,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://www.elastic.co/training/elastic-certified-engineer-exam"
+          "https://www.elastic.co/training/elastic-certified-engineer-exam",
+          "https://www.elastic.co/training/certification/faq"
         ],
         "notes": "Check the exam environment and supported Elasticsearch version before practicing."
       }
@@ -4051,7 +4085,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r"
+          "https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r",
+          "https://www.confluent.io/certification/"
         ],
         "notes": "Confirm identity, purchase validity and the start window before selecting Start Learning Now."
       }
@@ -4075,7 +4110,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://www.pmi.org/certifications/project-management-pmp"
+          "https://www.pmi.org/certifications/project-management-pmp",
+          "https://www.pmi.org/certifications/project-management-pmp/new-exam"
         ],
         "notes": "Check the December 2026 live training eligibility rules and compare CAPM if the experience threshold is a barrier."
       }
@@ -4099,7 +4135,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam"
+          "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam",
+          "https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview"
         ],
         "notes": "Confirm the Foundation route and the current Part 1 exam plan before scheduling."
       }
@@ -4124,7 +4161,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://academy.langchain.com/pages/certifications-lcae"
+          "https://academy.langchain.com/pages/certifications-lcae",
+          "https://academy.langchain.com/"
         ],
         "notes": "Check the exam guide and prerequisite completion rules before paying. Verify scheduling and renewal details."
       }
@@ -4149,7 +4187,8 @@
       "lifecycle": {
         "checked_on": "2026-12-20",
         "source_urls": [
-          "https://edu.google.com/learning-center/certifications/"
+          "https://edu.google.com/learning-center/certifications/",
+          "https://services.google.com/fh/files/misc/geminieducatorexamguide.pdf"
         ],
         "notes": "Review Google Certified Educator Levels 1 and 2 separately. Recheck the Gemini exam guide for feature and licensing changes."
       }

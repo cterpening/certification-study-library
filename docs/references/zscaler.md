@@ -6,7 +6,7 @@
 
 ## Access and scope
 
-Proctored exam. Zscaler recommends EDU 200 training and a lab or equivalent practical experience.
+Proctored exam. Zscaler recommends EDU 200 training, a hands-on lab and practical experience.
 
 Deploy and administer the Zscaler Zero Trust Exchange for users.
 

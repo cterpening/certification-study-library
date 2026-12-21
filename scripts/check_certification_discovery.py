@@ -274,9 +274,10 @@ def inventory_index(root: Path) -> dict[str, list[str]]:
                     index.setdefault(canonical(row[field]), set()).add(row["exam_code"] if "exam_code" in row else row["code"])
     # Editorial partner pages are coverage too, but a URL match is not a claim
     # that every credential/course on that page has a published guide.
-    pages = [*(root / "docs/partner-ai").glob("*.md"), *(root / "docs/references").glob("*.md")]
+    pages = (path for folder in ("partner-ai", "references", "learning-journeys")
+             for path in (root / "docs" / folder).glob("*.md"))
     for path in pages:
-        for url in re.findall(r"\]\((https://[^)]+)\)", path.read_text(encoding="utf-8")):
+        for url in re.findall(r"\]\(<?(https://[^)>]+)>?\)", path.read_text(encoding="utf-8")):
             index.setdefault(canonical(url), set()).add(f"editorial:{path.stem}")
     return {url: sorted(codes) for url, codes in index.items()}
 

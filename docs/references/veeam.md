@@ -18,7 +18,7 @@ Related study for comparison — [AZ-104 · Microsoft Azure Administrator](../..
 
 ## What to recheck
 
-Veeam lists VMCSE scheduling and requires both VMCE+ and Enterprise Data Security training. Use the current certification page when older FAQ launch wording conflicts.
+Veeam lists VMCSE scheduling and requires VMCE+ certification and Enterprise Data Security training. Use the current certification page when older FAQ launch wording conflicts.
 
 **Evidence confidence** · High for public scope and published route. Booking untested. This reference covers selected topics only. No enrollment or lab was performed.
 

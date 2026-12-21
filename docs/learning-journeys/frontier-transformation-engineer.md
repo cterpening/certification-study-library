@@ -60,11 +60,11 @@ The names above are a public program index, not an independent reconstruction of
 
 ## Milestone 3 — Frontier CoE and Hypervelocity Engineering
 
-The page currently shows one required completion in this milestone:
+The itemized checklist marks one assessment as required in this milestone:
 
 - **Hypervelocity Engineering Framework** — 1.5 hours of listed preparation and a required assessment with an 80% minimum.
 
-It also lists **Create AI Center of Excellence** (2 hours) and **Industry Expertise for building AI agents** (1 hour) as optional. These broaden organizational operating-model and industry context but do not replace the required Hypervelocity assessment on the December 20 checklist.
+It also lists **Create AI Center of Excellence** (2 hours) and **Industry Expertise for building AI agents** (1 hour) as optional. The overview also instructs learners to complete Frontier CoE and Hypervelocity Engineering courses. Confirm whether the CoE course is required in your enrolled checklist before skipping it.
 
 > **Related item:** Certifications establish individual knowledge. Project-readiness assessments exercise delivery context. A CoE and engineering framework address repeatability across teams. The badge combines all three evidence types.
 

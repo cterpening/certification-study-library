@@ -18,9 +18,9 @@ Related study for comparison — [GH-200 · GitHub Actions](../../guides/GH-200-
 
 ## What to recheck
 
-Check the current GitLab University listing for attempt limits and registration terms before purchasing.
+The direct listing offers Certified GitLab Fundamentals Associate. The general catalog recommends GitLab Certified Git Associate and omits this listing. Confirm the intended award and registration window directly before paying.
 
-**Evidence confidence** · High for the indexed official exam description. Direct automated reads may return a page shell. This reference covers selected topics only. No enrollment or lab was performed.
+**Evidence confidence** · High for the rendered official exam description. Direct automated reads may return a page shell. This reference covers selected topics only. No enrollment or lab was performed.
 
 ## Official sources
 

@@ -20,7 +20,7 @@ Related study for comparison — [AZ-700 · Designing and Implementing Microsoft
 
 Cloudflare labels Zero Trust Associate as beta. Confirm the current status and event dates before treating it as generally available.
 
-**Evidence confidence** · High for the indexed official listing. The live page relies on JavaScript and local session availability remains unverified. This reference covers selected topics only. No enrollment or lab was performed.
+**Evidence confidence** · High for the rendered official listing. The live page relies on JavaScript and local session availability remains unverified. This reference covers selected topics only. No enrollment or lab was performed.
 
 ## Official sources
 

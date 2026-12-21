@@ -1,5 +1,7 @@
 # Changelog
 
+- December 20, 2026: Added ten role-based study collections with practice scenarios and links to related credentials and partner journeys. The library now has 23 collections. Clarified access, training and evidence for the new provider references.
+
 - December 20, 2026: Expanded [partner learning journeys](docs/learning-journeys/README.md) with five LevelUp checklists, eight additional listings and weekly monitoring. Updated Frontier with the GitHub exam choice and conflicting time estimates.
 
 - December 20, 2026: Added [Elastic, Confluent, PMI, The Open Group, LangChain and Google for Education](docs/references/README.md). These six credential references include official sources and practice scenarios.

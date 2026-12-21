@@ -5,7 +5,7 @@ import unittest
 from urllib.error import HTTPError
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from check_certification_discovery import annotate_inventory, canonical, check, compare, extract, merge_baseline, markdown
+from check_certification_discovery import inventory_index, annotate_inventory, canonical, check, compare, extract, merge_baseline, markdown
 
 
 SOURCE = {"id": "example", "vendor_id": "example", "url": "https://example.com/catalog",
@@ -14,6 +14,11 @@ SOURCE = {"id": "example", "vendor_id": "example", "url": "https://example.com/c
 
 
 class CertificationDiscoveryTests(unittest.TestCase):
+    def test_inventory_matches_watchlist_evidence_and_journey_checklists(self):
+        urls = inventory_index(Path(__file__).resolve().parents[1])
+        self.assertIn("editorial:README", urls["https://cohere.com/developers"])
+        self.assertIn("editorial:foundry", urls["https://skillupwithlevelup.com/journeys/36"])
+
     def test_monthly_program_directory_ignores_navigation_and_flags_new_sponsors(self):
         source = dict(SOURCE, vendor_id="provider-discovery", link_class="entry", include="/us/en/")
         old = 'Credentials <a class="entry" href="/us/en/foo.html">Foo</a>'

@@ -29,7 +29,7 @@ Start with a role or platform below. Each linked reference covers one representa
 | Everpure (Pure Storage) | [Everpure Certified FlashArray Implementation Specialist](pure-storage.md) | The customer academy describes online proctoring with a webcam. Confirm the applicable academy account and voucher rules. |
 | Citrix | [Citrix Certified Associate – Virtualization](citrix.md) | The guide lists no prerequisite. Citrix directs exam registration to Webassessor by Kryterion. |
 | F5 | [F5 Certified Administrator, BIG-IP](f5.md) | F5 requires all five F5CAB exams for the administrator credential. Each component has its own exam. |
-| Zscaler | [Zscaler Digital Transformation Administrator](zscaler.md) | Proctored exam. Zscaler recommends EDU 200 training and a lab or equivalent practical experience. |
+| Zscaler | [Zscaler Digital Transformation Administrator](zscaler.md) | Proctored exam. Zscaler recommends EDU 200 training, a hands-on lab and practical experience. |
 | CrowdStrike | [CrowdStrike Certified Falcon Administrator](crowdstrike.md) | The exam guide requires a voucher for registration. CrowdStrike University coursework requires an active account. |
 | Palo Alto Networks Idira (CyberArk) | [Palo Alto Networks Certified Privileged Access Manager Self-Hosted Analyst](cyberark.md) | The issuer links to Pearson registration and targets administrators with three to six months of Idira PAM Self-Hosted experience. |
 | GIAC | [GIAC Security Essentials](giac.md) | GIAC requires a proctored exam. Check the details for the specific attempt in your GIAC account. |
@@ -130,7 +130,7 @@ The separate partner pilot describes certification training for Computer workflo
 
 **Watch only** · The former Cursor Learn route redirects to public SpaceXSI documentation. No individual credential or duration verified.
 
-The lessons cover working with coding agents in Grok Build. The separate SpaceXSI partner accreditation has its own terms.
+The lessons cover working with coding agents in Grok Build. The [SpaceXSI partner accreditation](../partner-ai/spacexsi-grok-fde.md) has its own terms.
 
 **Practice** — Write a small change request for a disposable project. Specify the files in scope, tests to run and the evidence required for review.
 

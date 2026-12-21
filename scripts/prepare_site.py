@@ -1125,7 +1125,13 @@ hide:
 
 # Study collections
 
-Collections connect certifications that teach related capabilities. They are editorial groupings created by this project, not official vendor pathways, and a guide may appear in more than one collection.
+Choose a broad topic or start with a [role-based scenario](#role-based-scenarios). Guides can appear in multiple collections. For partner program requirements, use the [journey checklists](../docs/learning-journeys/README.md).
+
+## Role-based scenarios
+
+{chr(10).join(f"- [{c['title']}]({c['id']}.md) — {c['exercise']}" for c in collections if c.get('exercise'))}
+
+## All collections
 
 <div class="collection-grid collection-grid--catalog">
 {cards}
@@ -1140,6 +1146,18 @@ def render_collection_page(
 ) -> str:
     title = str(collection["title"])
     summary = str(collection["summary"])
+    practice = ""
+    if collection.get("exercise"):
+        practice = f"**Try this scenario** — {collection['exercise']}\n\n"
+    related = []
+    for page in collection.get("related_pages", []):
+        path = ensure_public_source(ROOT, f"docs/{page}.md")
+        heading = next(line[2:] for line in path.read_text(encoding="utf-8").splitlines()
+                       if line.startswith("# "))
+        kind = "Partner journey" if page.startswith("learning-journeys/") else "Reference"
+        related.append(f"- {kind} — [{heading}](../docs/{page}.md)")
+    if related:
+        practice += "## Related credentials and journeys\n\n" + "\n".join(related) + "\n\n"
     codes = collection["exam_codes"]
     if not isinstance(codes, list):
         raise ValueError(f"Collection {collection['id']} needs an exam_codes array")
@@ -1164,7 +1182,9 @@ hide:
 
 <p class="collection-lede">{summary}</p>
 
-This collection is a learning lens, not an official sequence or vendor pathway. Guides are grouped by editorial learning level and then sorted naturally by exam code. Start with the guide that best matches your current role and knowledge; use the others to broaden or deepen the same capability area.
+This is an independent study selection, not an official sequence. Guide counts exclude related credentials and journeys.
+
+{practice}
 
 {groups}
 

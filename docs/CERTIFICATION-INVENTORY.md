@@ -41,6 +41,17 @@ and CLAUDE-DEVELOPER-PROFESSIONAL are local lookup keys. The other four
 entries use published exam codes. Vendors without published guides can set
 `objective_adapter` to `null` until their first guide requires monitoring.
 
+## December provider intake
+
+The [provider research directory](references/README.md) records 33 program
+assessments. It adds 26 credential references, with the Idira credential
+tracked under Palo Alto Networks, and separates three learning awards
+and four watch items. The inventory counts program tracks independently,
+including HPE Aruba and HPE Juniper. The F5 administrator pathway is one
+credential entry requiring five exams. Check the issuer before using a
+credential abbreviation as a booking code. Only credentials with full guides
+are included in the published objective monitor.
+
 ## Current coverage baseline
 
 The November intake adds guides for Microsoft's AB-330 and GitHub's GH-700,

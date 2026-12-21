@@ -172,6 +172,15 @@ class SitePreparationTests(unittest.TestCase):
         self.assertIn("SPACEXSI-FDE (library key)", inventory)
         self.assertIn("../docs/partner-ai/spacexsi-grok-fde.md", inventory)
 
+    def test_scenario_links_are_separate_from_full_guides(self) -> None:
+        collection = dict(self.collections[0], exercise="Plan a migration.",
+                          related_pages=["references/vmware", "learning-journeys/sentinel"])
+        page = prepare_site.render_collection_page(collection, {"GH-999": self.exams[0]})
+        self.assertIn("Plan a migration.", page)
+        self.assertIn("../docs/references/vmware.md", page)
+        self.assertIn("../docs/learning-journeys/sentinel.md", page)
+        self.assertEqual(1, page.count("Open guide"))
+
     def test_collection_cards_link_to_generated_collection_page(self) -> None:
         card = prepare_site.render_collection_card(self.collections[0])
         self.assertIn('href="collections/examples/"', card)
