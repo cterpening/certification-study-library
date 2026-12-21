@@ -28,6 +28,10 @@ These eight listings appeared in the December catalog. Their detailed requiremen
 
 ## Outside Microsoft
 
+[GitLab Certified Professional Services Engineer](https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1) is for authorized GitLab partners. GitLab estimates 24–40 hours. Plan for Fundamentals, Agile Portfolio Management and CI/CD Associate, followed by the Migration Services and Implementation Services exams. Confirm the order, fees and any credit for prior passes in the enrolled path.
+
+For practice, plan a customer migration. Identify which data needs a separate transfer, assign a check for each omission and explain when you would stop the cutover.
+
 [Google Cloud partner learning](https://partners.cloud.google.com/learn) describes organizational programs. We could not establish an equivalent individual sequence from that page. Confirm the applicable tier and learning plan with the partner administrator.
 
 Journey badges and their component courses add no extra certifications to the inventory. Weekly monitoring checks the public LevelUp directory and selected Frontier text. Verify milestone details separately.

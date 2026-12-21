@@ -32,6 +32,11 @@ class SitePreparationTests(unittest.TestCase):
                     self.assertIn(item["status"], {"listed", "legacy", "announced", "retired", "beta", "certificate"})
                     self.assertIn(item["status"].title(), page)
         self.assertEqual(5, sum(x["status"] == "certificate" for x in paths["atlassian"]["items"]))
+        sap = paths["sap"]
+        self.assertEqual(104, len(sap["items"]))
+        self.assertEqual(116, len({row["url"] for row in sap["items"] + sap["supplemental"]}))
+        self.assertIn("P_THR81", prepare_site.render_paths(sap))
+        self.assertIn("authorized partners", prepare_site.render_paths(paths["gitlab"]))
         self.assertIn("6V0-24.26", prepare_site.render_paths(paths["vmware"]))
 
     def test_public_review_text_preserves_scope_and_historical_records(self):

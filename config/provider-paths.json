@@ -1218,8 +1218,8 @@
     "observed": "2026-12-20"
   },
   "gitlab": {
-    "catalog": "https://university.gitlab.com/pages/ubs-certifications",
-    "scope": "The public catalog recommends Git Associate. Other university pages and GitLab professional services also list Fundamentals, CI/CD, Security, Agile Portfolio Management and Duo Agent Platform. Verify the exact award and availability before purchase.",
+    "catalog": "https://university.gitlab.com/pages/certifications",
+    "scope": "The [GitLab University overview](https://university.gitlab.com/pages/ubs-certifications) suggests Git Associate as a starting point. Git Associate and Fundamentals appear under separate names. Confirm the current route before paying. The interactive catalog requires JavaScript, so this list combines indexed University pages and may be incomplete. The Professional Services Engineer journey is restricted to authorized partners. Its two service exams are components of the journey.",
     "items": [
       {
         "title": "GitLab Certified Git Associate",
@@ -1262,6 +1262,27 @@
         "group": "Associate",
         "status": "listed",
         "code": null
+      },
+      {
+        "title": "GitLab Certified Professional Services Engineer",
+        "url": "https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1",
+        "code": "PSE",
+        "group": "Authorized partner journey",
+        "status": "listed"
+      },
+      {
+        "title": "GitLab Certified Migration Services Certification Exam",
+        "url": "https://university.gitlab.com/courses/gitlab-certified-migration-services-specialist-certification-exam",
+        "code": null,
+        "group": "Partner service exams",
+        "status": "listed"
+      },
+      {
+        "title": "GitLab Certified Implementation Services Exam",
+        "url": "https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1",
+        "code": null,
+        "group": "Partner service exams",
+        "status": "listed"
       }
     ],
     "observed": "2026-12-20"
@@ -2843,528 +2864,801 @@
   },
   "sap": {
     "catalog": "https://learning.sap.com/certifications",
-    "scope": "Partial coverage of indexed English SAP Learning certification pages. The interactive catalog did not expose its full list to automated reads. Verify the current title, code, assessment format, exam access and any retirement notice with SAP before scheduling.",
+    "scope": "The public directory showed 104 results. We matched 103 exam-coded records from the [SAP catalog download](https://learning.sap.com/service/catalog-download/json) with the ABAP Clean Core architect entry visible only in the directory. The totals agree, but individual listings may differ. Some SuccessFactors certifications reserve provisioning rights for registered SAP partners. SAP lists both C_HCMP and C_HRHPC for Employee Central Payroll implementation. Confirm access, version and exam attempts with SAP.",
     "items": [
       {
-        "title": "SAP Certified - Positioning SAP Business AI Platform",
-        "url": "https://learning.sap.com/certifications/sap-certified-positioning-sap-business-ai-platform-1",
-        "group": "Platform and development",
+        "title": "SAP Certified - ABAP Clean Core Extensibility Architect",
+        "code": "C_ABAPX",
+        "url": "https://learning.sap.com/certifications/sap-certified-abap-clean-core-extensibility-architect",
         "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Solution Architect - SAP Business AI Platform",
-        "url": "https://learning.sap.com/certifications/sap-certified-solution-architect-sap-business-ai-platform",
-        "group": "Platform and development",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP Business AI Platform Administrator",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator",
-        "group": "Platform and development",
-        "status": "listed",
-        "code": "C_ADBTP"
-      },
-      {
-        "title": "SAP Certified - SAP Generative AI Developer",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-generative-ai-developer",
-        "group": "Platform and development",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Positioning the Autonomous Enterprise",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
+        "group": "Business Technology Platform"
       },
       {
         "title": "SAP Certified - AI-Native Enterprise Architecture Consultant - SAP LeanIX",
         "url": "https://learning.sap.com/certifications/sap-certified-ai-native-enterprise-architecture-consultant-sap-leanix",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Positioning SAP Supply Chain Management Solutions",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Positioning and Selling SAP Cloud ERP Private",
-        "url": "https://learning.sap.com/certifications/sap-certified-sap-certified-associate-selling-sap-cloud-erp-private",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Business Transformation Consultant",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP Business One",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-one",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Positioning Business Transformation Management Solutions",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-transformation-management-solutions",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Backend Developer - SAP Cloud Application Programming Model",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-backend-developer-sap-cloud-programming-model",
-        "group": "Platform and development",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP Build Developer",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build",
-        "group": "Platform and development",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant - End-to-End Business Processes in SAP",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-end-to-end-business-processes-in-sap",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Database Administrator - SAP HANA",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-database-administrator-sap-hana",
-        "group": "Data and analytics",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP Business Data Cloud",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-data-cloud",
-        "group": "Data and analytics",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1",
-        "group": "Cloud ERP public edition",
-        "status": "listed",
-        "code": "C_S4CPB"
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Professional Services",
-        "url": "https://learning.sap.com/certifications/sap-certified-implementation-consultant-sap-s-4hana-cloud-public-edition-professional-services",
-        "group": "Cloud ERP public edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Managing SAP S/4HANA Cloud Public Edition Projects",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-managing-sap-s-4hana-cloud-public-edition-projects",
-        "group": "Cloud ERP public edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Sales",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sales-1",
-        "group": "Cloud ERP public edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Sourcing and Procurement",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sourcing-and-procurement-1",
-        "group": "Cloud ERP public edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Management Accounting",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-management-accounting",
-        "group": "Cloud ERP public edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Financial Accounting",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-financial-accounting-1",
-        "group": "Cloud ERP public edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Service",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-cloud-private-edition-service",
-        "group": "Cloud ERP private edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant for SAP S/4HANA Cloud Private Edition, Sales",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales",
-        "group": "Cloud ERP private edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP SuccessFactors Employee Central Core and Position Management",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core",
-        "group": "Human capital management",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP SuccessFactors Time and Workforce Management",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management",
-        "group": "Human capital management",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP SuccessFactors Succession Management",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management",
-        "group": "Human capital management",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP SuccessFactors Career Development Planning",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning",
-        "group": "Human capital management",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP SuccessFactors Onboarding",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-onboarding",
-        "group": "Human capital management",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP SuccessFactors Recruiting: Candidate Experience",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-candidate-experience",
-        "group": "Human capital management",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP Incentive Management",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-incentive-management",
-        "group": "Human capital management",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant - SAP Ariba Supplier Management",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management",
-        "group": "Spend management",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant - SAP Ariba Procurement",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement",
-        "group": "Spend management",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant - Managed gateway for spend management and SAP Business Network",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-managed-gateway-for-spend-network",
-        "group": "Spend management",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP Fiori Application Developer",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-application-developer-1",
-        "group": "Platform and development",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Configuration Consultant - Concur Expense Professional Edition",
-        "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-expense-professional-edition",
-        "group": "Spend management",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Configuration Administrator - Concur Request Professional Edition",
-        "url": "https://learning.sap.com/certifications/sap-certified-configuration-administrator-concur-request-professional-edition",
-        "group": "Spend management",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - RISE with SAP Methodology and Experience",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementing SAP Fieldglass",
-        "url": "https://learning.sap.com/certifications/sap-certified-implementing-sap-fieldglass",
-        "group": "Spend management",
-        "status": "listed",
-        "code": null
+        "code": "C_LIXAI",
+        "group": "Business Technology Platform",
+        "status": "listed"
       },
       {
         "title": "SAP Certified - Administrator - SAP Fieldglass Contingent Workforce Management",
         "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-contingent-workforce-management",
-        "group": "Spend management",
-        "status": "listed",
-        "code": null
+        "code": "C_TFG51",
+        "group": "Other SAP certifications",
+        "status": "listed"
       },
       {
-        "title": "SAP Certified - SAP Enterprise Architect",
-        "url": "https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Integration Developer",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-integration-developer",
-        "group": "Platform and development",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Data Analyst - SAP Analytics Cloud",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1",
-        "group": "Data and analytics",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Solution Transformation Consultant with SAP Cloud ALM",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-solution-transformation-consultant-with-sap-cloud-alm",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - RISE with SAP Transformation - Agent-Led Toolchain",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-transformation-agent-led-toolchain",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP Integrated Business Planning",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ibp-for-supply-chain",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant - SAP Customer Data Cloud",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-cloud",
-        "group": "Customer experience",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Data Engineer - SAP HANA",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-data-engineer-sap-hana",
-        "group": "Data and analytics",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Financial Accounting",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-financial-accounting",
-        "group": "Cloud ERP private edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Management Accounting",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-management-accounting-associates",
-        "group": "Cloud ERP private edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Sourcing and Procurement",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement",
-        "group": "Cloud ERP private edition",
-        "status": "listed",
-        "code": null
+        "title": "SAP Certified - Administrator - SAP Fieldglass Services Procurement",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-services-procurement",
+        "code": "C_TFG61",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
       },
       {
         "title": "SAP Certified - Backend Developer - ABAP Cloud (Beta Version)",
         "url": "https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud",
-        "group": "Platform and development",
-        "status": "beta",
-        "code": null
+        "code": "C_ABAPD",
+        "group": "Multiple product categories",
+        "status": "beta"
       },
       {
-        "title": "SAP Certified - Process Management Consultant - SAP Signavio",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-process-management-consultant-sap-signavio-1",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
+        "title": "SAP Certified - Backend Developer - SAP Cloud Application Programming Model",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-backend-developer-sap-cloud-programming-model",
+        "code": "C_CPE",
+        "group": "Business Technology Platform",
+        "status": "listed"
       },
       {
-        "title": "SAP Certified - Process Data Analyst - SAP Signavio",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-process-data-analyst-sap-signavio-1",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Data Architect - SAP Business Data Cloud",
-        "url": "https://learning.sap.com/certifications/sap-certified-data-architect-sap-business-data-cloud",
-        "group": "Data and analytics",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant for SAP S/4HANA Cloud Private Edition, Asset Management",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-asset-management",
-        "group": "Cloud ERP private edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Production Planning and Manufacturing",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing",
-        "group": "Cloud ERP private edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Transportation Management",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana",
-        "group": "Cloud ERP private edition",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Manufacturing Operations and Shopfloor Execution Consultant",
-        "url": "https://learning.sap.com/certifications/sap-certified-manufacturing-operations-and-shopfloor-execution-consultant",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
+        "title": "SAP Certified - Business Transformation Consultant",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant",
+        "code": "C_SIGBT",
+        "group": "Business Technology Platform",
+        "status": "listed"
       },
       {
         "title": "SAP Certified - Business User - SAP Commerce Cloud",
         "url": "https://learning.sap.com/certifications/sap-certified-associate-business-user-sap-commerce-cloud",
-        "group": "Customer experience",
-        "status": "listed",
-        "code": null
+        "code": "C_C4H32",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
       },
       {
-        "title": "SAP Certified - Implementation Consultant - SAP Engagement Cloud - Emarsys Edition",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-emarsys-edition",
-        "group": "Customer experience",
-        "status": "listed",
-        "code": null
+        "title": "SAP Certified - Configuration Administrator - Concur Request Professional Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-configuration-administrator-concur-request-professional-edition",
+        "code": "C_CR125",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
       },
       {
-        "title": "SAP Certified - Developer - SAP Commerce Cloud",
-        "url": "https://learning.sap.com/certifications/sap-certified-professional-developer-sap-commerce-cloud",
-        "group": "Customer experience",
-        "status": "listed",
-        "code": null
+        "title": "SAP Certified - Configuration Consultant - Concur Expense Professional Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-expense-professional-edition",
+        "code": "C_CE325",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
       },
       {
-        "title": "SAP Certified - SAP BW/4HANA Delta",
-        "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-bw-4hana-delta",
-        "group": "Data and analytics",
-        "status": "listed",
-        "code": null
+        "title": "SAP Certified - Configuration Consultant - Concur Invoice Professional Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition",
+        "code": "C_CI325",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Configuration Consultant - legacy Concur Travel Professional Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition",
+        "code": "C_CT325",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Data Analyst - SAP Analytics Cloud",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1",
+        "code": "C_SAC",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Data Architect - SAP Business Data Cloud",
+        "url": "https://learning.sap.com/certifications/sap-certified-data-architect-sap-business-data-cloud",
+        "code": "C_BDCDA",
+        "group": "Business Technology Platform",
+        "status": "listed"
       },
       {
         "title": "SAP Certified - Data Engineer - SAP BW/4HANA",
         "url": "https://learning.sap.com/certifications/sap-certified-associate-reporting-modelling-and-data-acquisition-with-sap-bw-4hana",
-        "group": "Data and analytics",
-        "status": "listed",
-        "code": null
+        "code": "C_BW4H",
+        "group": "Business Technology Platform",
+        "status": "listed"
       },
       {
-        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Extended Warehouse Management",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana",
-        "group": "Cloud ERP private edition",
-        "status": "listed",
-        "code": null
+        "title": "SAP Certified - Data Engineer - SAP HANA",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-data-engineer-sap-hana",
+        "code": "C_HAMOD",
+        "group": "Business Technology Platform",
+        "status": "listed"
       },
       {
-        "title": "SAP Certified - Project Manager - SAP Activate",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
+        "title": "SAP Certified - Database Administrator - SAP HANA",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-database-administrator-sap-hana",
+        "code": "C_DBADM",
+        "group": "Business Technology Platform",
+        "status": "listed"
       },
       {
-        "title": "SAP Certified - Organizational Change Management",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-organizational-change-management",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
-      },
-      {
-        "title": "SAP Certified - Implementation Consultant - SAP Engagement Cloud, enterprise edition",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-enterprise-edition",
-        "group": "Customer experience",
-        "status": "listed",
-        "code": null
+        "title": "SAP Certified - Developer - SAP Commerce Cloud",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-developer-sap-commerce-cloud",
+        "code": "P_C4H34",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
       },
       {
         "title": "SAP Certified - Enterprise Architecture Consultant - SAP LeanIX",
         "url": "https://learning.sap.com/certifications/sap-certified-associate-enterprise-architecture-consultant-sap-leanix",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
+        "code": "C_LIXEA",
+        "group": "Business Technology Platform",
+        "status": "listed"
       },
       {
-        "title": "SAP Certified - Joule Studio Developer",
+        "title": "SAP Certified - Implementation Consultant - End-to-End Business Processes in SAP",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-end-to-end-business-processes-in-sap",
+        "code": "C_IEE2E",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - Managed gateway for spend management and SAP Business Network",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-managed-gateway-for-spend-network",
+        "code": "C_ARCIG",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Ariba Contracts",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-contracts",
+        "code": "C_ARCON",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Ariba Procurement",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement",
+        "code": "C_ARP2P",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Ariba Sourcing",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-sourcing",
+        "code": "C_ARSOR",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Ariba Supplier Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management",
+        "code": "C_ARSUM",
+        "group": "Intelligent Spend Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Business Network Supply Chain",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-network-supply-chain-collaboration",
+        "code": "C_ARSCC",
+        "group": "Supply Chain Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Customer Data Cloud",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-cloud",
+        "code": "C_C4H62",
+        "group": "Multiple product categories",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Customer Data Platform",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-platform",
+        "code": "C_C4H63",
+        "group": "Multiple product categories",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Engagement Cloud - Emarsys Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-emarsys-edition",
+        "code": "C_C4H22",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Engagement Cloud, enterprise edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-enterprise-edition",
+        "code": "C_C4H27",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Private Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-cloud-private-edition-implementation-with-sap-activate",
+        "code": "E_S4CPE",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1",
+        "code": "C_S4CPB",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Financial Accounting",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-financial-accounting-1",
+        "code": "C_S4CFI",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Management Accounting",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-management-accounting",
+        "code": "C_S4CCO",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Professional Services",
+        "url": "https://learning.sap.com/certifications/sap-certified-implementation-consultant-sap-s-4hana-cloud-public-edition-professional-services",
+        "code": "C_INISR",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Sales",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sales-1",
+        "code": "C_S4CS",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Sourcing and Procurement",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sourcing-and-procurement-1",
+        "code": "C_S4CPR",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Sales Cloud Version 2",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-sales-cloud-version-2",
+        "code": "C_C4H47",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant - SAP Service Cloud Version 2",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-service-cloud-version-2",
+        "code": "C_C4H56",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant for SAP S/4HANA Cloud Private Edition, Asset Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-asset-management",
+        "code": "C_S43",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementation Consultant for SAP S/4HANA Cloud Private Edition, Sales",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales",
+        "code": "C_TS462",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Implementing SAP Fieldglass",
+        "url": "https://learning.sap.com/certifications/sap-certified-implementing-sap-fieldglass",
+        "code": "C_TFG20",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Integration Developer",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-integration-developer",
+        "code": "C_CPI",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Joule Studio Developer ",
         "url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer",
-        "group": "Platform and development",
-        "status": "listed",
-        "code": null
+        "code": "C_JSD",
+        "group": "Business Technology Platform",
+        "status": "listed"
       },
       {
-        "title": "SAP Certified - SAP HCM Payroll for SAP S/4HANA",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-hcm-payroll-for-sap-s-4hana",
-        "group": "Human capital management",
-        "status": "listed",
-        "code": null
+        "title": "SAP Certified - Managing SAP S/4HANA Cloud Private Edition Projects",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-managing-sap-s-4hana-cloud-private-edition-projects",
+        "code": "C_S4PM2",
+        "group": "Enterprise Management",
+        "status": "listed"
       },
       {
-        "title": "SAP Certified - SAP Billing and Revenue Innovation Mgmt. - Subscription Order Management",
-        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-mgmt-subscription-order-management",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
+        "title": "SAP Certified - Managing SAP S/4HANA Cloud Public Edition Projects",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-managing-sap-s-4hana-cloud-public-edition-projects",
+        "code": "C_S4PM",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Manufacturing Operations and Shopfloor Execution Consultant ",
+        "url": "https://learning.sap.com/certifications/sap-certified-manufacturing-operations-and-shopfloor-execution-consultant",
+        "code": "C_SCMES",
+        "group": "Supply Chain Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Organizational Change Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-organizational-change-management",
+        "code": "C_OCM",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Positioning Business Transformation Management Solutions",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-transformation-management-solutions",
+        "code": "C_BCBTM",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Positioning SAP Business AI Platform",
+        "url": "https://learning.sap.com/certifications/sap-certified-positioning-sap-business-ai-platform-1",
+        "code": "C_BCAIP",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Positioning SAP Supply Chain Management Solutions",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions",
+        "code": "C_BCSBN",
+        "group": "Multiple product categories",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Positioning SAP Sustainability Solutions as part of SAP Business Suite",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-sustainability-solutions-as-part-of-the-sap-business-suite",
+        "code": "C_BCSSS",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Positioning and Selling SAP Cloud ERP Private",
+        "url": "https://learning.sap.com/certifications/sap-certified-sap-certified-associate-selling-sap-cloud-erp-private",
+        "code": "C_BCEPR",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Positioning the Autonomous Enterprise",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite",
+        "code": "C_BCSBS",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Process Data Analyst - SAP Signavio",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-process-data-analyst-sap-signavio-1",
+        "code": "C_SIGDA",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Process Management Consultant - SAP Signavio",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-process-management-consultant-sap-signavio-1",
+        "code": "C_SIGPM",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Project Manager - SAP Activate",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1",
+        "code": "C_ACT",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Project Manager - SAP Activate for Agile Implementation Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-specialist-project-manager-sap-activate-for-agile-implementation-management-1",
+        "code": "E_ACTAI",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - RISE with SAP Methodology and Experience",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience",
+        "code": "C_RISME",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - RISE with SAP Transformation - Agent-Led Toolchain",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-transformation-agent-led-toolchain",
+        "code": "C_SIGVT",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP BW/4HANA Delta",
+        "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-bw-4hana-delta",
+        "code": "E_BW4HE",
+        "group": "Other SAP certifications",
+        "status": "listed"
       },
       {
         "title": "SAP Certified - SAP Billing and Revenue Innovation Management - Usage to Cash",
         "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-management-usage-to-cash",
-        "group": "Enterprise applications and transformation",
-        "status": "listed",
-        "code": null
+        "code": "C_BRU2C",
+        "group": "Multiple product categories",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Billing and Revenue Innovation Mgmt. - Subscription Order Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-mgmt-subscription-order-management",
+        "code": "C_BRSOM",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Build Developer",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build",
+        "code": "C_LCNC",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Business AI Platform Administrator",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator",
+        "code": "C_ADBTP",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Business Data Cloud",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-data-cloud",
+        "code": "C_BCBDC",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Business One",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-one",
+        "code": "C_TB120",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Enterprise Architect",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect",
+        "code": "P_SAPEA",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Field Service Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-field-service-management",
+        "code": "C_FSM",
+        "group": "Supply Chain Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Fiori Application Developer",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-application-developer-1",
+        "code": "C_FIORD",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Fiori System Administration",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-system-administration",
+        "code": "C_FIOAD",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Generative AI Developer",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-generative-ai-developer",
+        "code": "C_AIG",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP HCM Payroll for SAP S/4HANA",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-hcm-payroll-for-sap-s-4hana",
+        "code": "C_HCMP",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Incentive Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-incentive-management",
+        "code": "C_THR70",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Integrated Business Planning",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ibp-for-supply-chain",
+        "code": "C_IBP",
+        "group": "Supply Chain Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP Master Data Governance",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-master-data-governance",
+        "code": "C_MDG",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Extended Warehouse Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana",
+        "code": "C_S4EWM",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Financial Accounting",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-financial-accounting",
+        "code": "C_TS4FI",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Management Accounting",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-management-accounting-associates",
+        "code": "C_TS4CO",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Production Planning and Manufacturing",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing",
+        "code": "C_TS422",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Service",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-cloud-private-edition-service",
+        "code": "C_TS470",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Sourcing and Procurement",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement",
+        "code": "C_TS452",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Transportation Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana",
+        "code": "C_S4TM",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Conversion and SAP System Upgrade",
+        "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-conversion-and-sap-system-upgrade",
+        "code": "E_S4CON",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP S/4HANA Project Systems",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems",
+        "code": "C_TS412",
+        "group": "Enterprise Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Career Development Planning",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning",
+        "code": "C_THR95",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Compensation",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-compensation",
+        "code": "C_THR86",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Employee Central Core and Position Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core",
+        "code": "C_THR81",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Employee Central Payroll",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-for-employee-central-payroll",
+        "code": "C_HRHPC",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Learning",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-learning-management",
+        "code": "C_THR88",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Onboarding",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-onboarding",
+        "code": "C_THR97",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Performance and Goals",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-performance-and-goals",
+        "code": "C_THR82",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Platform: Reporting",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-people-analytics-reporting",
+        "code": "C_THR92",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Recruiting: Candidate Experience",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-candidate-experience",
+        "code": "C_THR84",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Recruiting: Recruiter Experience",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-recruiter-experience",
+        "code": "C_THR83",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Succession Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management",
+        "code": "C_THR85",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Time and Workforce Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management",
+        "code": "C_THR94",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SAP SuccessFactors Variable Pay",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-variable-pay",
+        "code": "C_THR87",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Security Administrator",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-security-administrator",
+        "code": "C_SEC",
+        "group": "Multiple product categories",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - SmartRecruiters for SAP SuccessFactors",
+        "url": "https://learning.sap.com/certifications/sap-certified-smartrecruiters-for-sap-successfactors",
+        "code": "C_THR104",
+        "group": "Human Capital Management",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Solution Architect - SAP Business AI Platform",
+        "url": "https://learning.sap.com/certifications/sap-certified-solution-architect-sap-business-ai-platform",
+        "code": "C_BAIPA",
+        "group": "Business Technology Platform",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Solution Architect - SAP Customer Experience",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-solution-architect-customer-experience",
+        "code": "C_C4HCX",
+        "group": "CRM and Customer Experience",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - Solution Transformation Consultant with SAP Cloud ALM",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-solution-transformation-consultant-with-sap-cloud-alm",
+        "code": "C_STC",
+        "group": "Other SAP certifications",
+        "status": "listed"
+      },
+      {
+        "title": "SAP Certified - WalkMe Digital Adoption Consultant",
+        "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-certified-associate-walkme-digital-adoption-consultant",
+        "code": "C_WME",
+        "group": "Business Technology Platform",
+        "status": "listed"
       }
     ],
-    "observed": "2026-12-20"
+    "observed": "2026-12-20",
+    "supplemental": [
+      {
+        "title": "SAP Certified Professional - SAP SuccessFactors Employee Central Payroll",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-sap-successfactors-employee-central-payroll",
+        "code": "P_HRHPC"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Career Development Planning",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-career-development-planning",
+        "code": "P_THR95"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Compensation",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-compensation",
+        "code": "P_THR86"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Employee Central",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-employee-central",
+        "code": "P_THR81"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Learning Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-learning-management",
+        "code": "P_THR88"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Onboarding",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-onboarding",
+        "code": "P_THR97"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors People Analytics Embedded Edition",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-people-analytics-embedded-edition",
+        "code": "P_THR92"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Performance and Goals",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-performance-and-goals",
+        "code": "P_THR82"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Recruiting: Candidate Experience",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-recruiting-candidate-experience",
+        "code": "P_THR84"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Recruiting: Recruiter Experience",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-recruiting-recruiter-experience",
+        "code": "P_THR83"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Succession Management",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-succession-management",
+        "code": "P_THR85"
+      },
+      {
+        "title": "SAP Certified Professional for SAP SuccessFactors Variable Pay",
+        "url": "https://learning.sap.com/certifications/sap-certified-professional-for-sap-successfactors-variable-pay",
+        "code": "P_THR87"
+      }
+    ],
+    "supplemental_note": "SAP includes these 12 SuccessFactors Professional records in the download without an exam code or audience. The identifiers are catalog IDs. Check eligibility and assessment requirements with SAP. These records are separate from the 104 above."
   },
   "veeam": {
     "catalog": "https://www.veeam.com/support/training/vmce-certification.html",

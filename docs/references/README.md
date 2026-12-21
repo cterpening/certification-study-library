@@ -2,7 +2,7 @@
 
 **December 20, 2026** · Independent AI-assisted review of public issuer materials. **VERIFY CURRENT** terms with the issuer. Human review is pending.
 
-The [provider pages](https://cterpening.github.io/certification-study-library/exams/) include 485 catalog listings across 27 providers. These include exam routes, legacy items and course awards. Featured references below also appear in the catalogs.
+The [provider pages](https://cterpening.github.io/certification-study-library/exams/) include 518 catalog listings across 27 providers. These include exam routes, legacy items and course awards. Featured references below also appear in the catalogs.
 
 Start with a role or platform below. Each linked reference covers one representative credential, a practice scenario and the next item to verify. An active listing does not guarantee an open appointment. Programs with only course awards or unclear enrollment appear separately.
 

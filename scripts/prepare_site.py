@@ -1129,6 +1129,10 @@ def render_paths(paths):
         for row in rows:
             lines.append(f"| [{row['title']}]({row['url']}) | {row['code'] or '—'} | {row['status'].title()} |")
         lines.append("")
+    if extras := paths.get("supplemental"):
+        lines.extend(["### Additional catalog records", "", paths["supplemental_note"], ""])
+        lines.extend(f"- [{row['title']}]({row['url']}) · {row['code']}" for row in extras)
+        lines.append("")
     return "\n".join(lines)
 
 
