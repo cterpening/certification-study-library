@@ -408,6 +408,48 @@
       "catalog_url": "https://www.giac.org/focus-areas/cyber-defense",
       "selection": "Selected credential reference for GIAC Security Essentials. Scope limited to this listing.",
       "last_verified": "2026-12-20"
+    },
+    {
+      "id": "elastic-intake",
+      "vendor_id": "elastic",
+      "catalog_url": "https://www.elastic.co/training/certification/faq",
+      "selection": "Selected credential reference for Elastic Certified Engineer. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "confluent-intake",
+      "vendor_id": "confluent",
+      "catalog_url": "https://www.confluent.io/certification/",
+      "selection": "Selected credential reference for Confluent Certified Developer for Apache Kafka. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "pmi-intake",
+      "vendor_id": "pmi",
+      "catalog_url": "https://www.pmi.org/certifications/project-management-pmp/new-exam",
+      "selection": "Selected credential reference for Project Management Professional (PMP). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "open-group-intake",
+      "vendor_id": "open-group",
+      "catalog_url": "https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview",
+      "selection": "Selected credential reference for TOGAF Enterprise Architecture Foundation. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "langchain-intake",
+      "vendor_id": "langchain",
+      "catalog_url": "https://academy.langchain.com/",
+      "selection": "Selected credential reference for LangChain Certified Agent Engineer (LCAE). Scope limited to this listing.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "google-education-intake",
+      "vendor_id": "google-education",
+      "catalog_url": "https://edu.google.com/learning-center/certifications/",
+      "selection": "Selected credential reference for Gemini Certified Educator. Scope limited to this listing.",
+      "last_verified": "2026-12-20"
     }
   ],
   "certifications": [
@@ -3963,6 +4005,153 @@
           "https://www.giac.org/certifications/security-essentials-gsec"
         ],
         "notes": "Recheck the exam format, proctor options and passing score attached to your attempt."
+      }
+    },
+    {
+      "vendor_id": "elastic",
+      "exam_code": "ELASTIC-CERTIFIED-ENGINEER",
+      "title": "Elastic Certified Engineer",
+      "official_url": "https://www.elastic.co/training/elastic-certified-engineer-exam",
+      "status": "active",
+      "source_id": "elastic-intake",
+      "reference": {
+        "section": "references",
+        "slug": "elastic",
+        "library_key": true,
+        "access": "Remote proctoring on a live cluster. Training attendance is optional.",
+        "source_urls": [
+          "https://www.elastic.co/training/elastic-certified-engineer-exam",
+          "https://www.elastic.co/training/certification/faq"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.elastic.co/training/elastic-certified-engineer-exam"
+        ],
+        "notes": "Check the exam environment and supported Elasticsearch version before practicing."
+      }
+    },
+    {
+      "vendor_id": "confluent",
+      "exam_code": "CCDAK",
+      "title": "Confluent Certified Developer for Apache Kafka",
+      "official_url": "https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r",
+      "status": "active",
+      "source_id": "confluent-intake",
+      "reference": {
+        "section": "references",
+        "slug": "confluent",
+        "access": "The training portal lists 90 minutes. Starting the exam workflow opens a 48-hour completion window.",
+        "source_urls": [
+          "https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r",
+          "https://www.confluent.io/certification/"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r"
+        ],
+        "notes": "Confirm identity, purchase validity and the start window before selecting Start Learning Now."
+      }
+    },
+    {
+      "vendor_id": "pmi",
+      "exam_code": "PMP",
+      "title": "Project Management Professional (PMP)",
+      "official_url": "https://www.pmi.org/certifications/project-management-pmp",
+      "status": "active",
+      "source_id": "pmi-intake",
+      "reference": {
+        "section": "references",
+        "slug": "pmi",
+        "access": "Apply through PMI. Education, project leadership experience and training eligibility depend on the application route.",
+        "source_urls": [
+          "https://www.pmi.org/certifications/project-management-pmp",
+          "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.pmi.org/certifications/project-management-pmp"
+        ],
+        "notes": "Check the December 2026 live training eligibility rules and compare CAPM if the experience threshold is a barrier."
+      }
+    },
+    {
+      "vendor_id": "open-group",
+      "exam_code": "OGEA-101",
+      "title": "TOGAF Enterprise Architecture Foundation",
+      "official_url": "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam",
+      "status": "active",
+      "source_id": "open-group-intake",
+      "reference": {
+        "section": "references",
+        "slug": "open-group",
+        "access": "The Part 1 plan lists 40 multiple-choice questions. Confirm language and delivery options with The Open Group.",
+        "source_urls": [
+          "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam",
+          "https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam"
+        ],
+        "notes": "Confirm the Foundation route and the current Part 1 exam plan before scheduling."
+      }
+    },
+    {
+      "vendor_id": "langchain",
+      "exam_code": "LANGCHAIN-AGENT-ENGINEER",
+      "title": "LangChain Certified Agent Engineer (LCAE)",
+      "official_url": "https://academy.langchain.com/pages/certifications-lcae",
+      "status": "active",
+      "source_id": "langchain-intake",
+      "reference": {
+        "section": "references",
+        "slug": "langchain",
+        "access": "Online proctored exam in English. US$99 for 120 minutes with approximately 135 minutes of seat time. The Academy lists free prerequisite courses.",
+        "source_urls": [
+          "https://academy.langchain.com/pages/certifications-lcae",
+          "https://academy.langchain.com/"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://academy.langchain.com/pages/certifications-lcae"
+        ],
+        "notes": "Check the exam guide and prerequisite completion rules before paying. Verify scheduling and renewal details."
+      }
+    },
+    {
+      "vendor_id": "google-education",
+      "exam_code": "GEMINI-CERTIFIED-EDUCATOR",
+      "title": "Gemini Certified Educator",
+      "official_url": "https://edu.google.com/learning-center/certifications/",
+      "status": "active",
+      "source_id": "google-education-intake",
+      "reference": {
+        "section": "references",
+        "slug": "google-education",
+        "access": "Google lists free registration and a three-year credential term. Confirm exam duration and account requirements at registration.",
+        "source_urls": [
+          "https://edu.google.com/learning-center/certifications/",
+          "https://services.google.com/fh/files/misc/geminieducatorexamguide.pdf"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://edu.google.com/learning-center/certifications/"
+        ],
+        "notes": "Review Google Certified Educator Levels 1 and 2 separately. Recheck the Gemini exam guide for feature and licensing changes."
       }
     }
   ]

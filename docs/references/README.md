@@ -34,6 +34,22 @@ Start with a role or platform below. Each linked reference covers one representa
 | Palo Alto Networks Idira (CyberArk) | [Palo Alto Networks Certified Privileged Access Manager Self-Hosted Analyst](cyberark.md) | The issuer links to Pearson registration and targets administrators with three to six months of Idira PAM Self-Hosted experience. |
 | GIAC | [GIAC Security Essentials](giac.md) | GIAC requires a proctored exam. Check the details for the specific attempt in your GIAC account. |
 
+## Search, streaming and organizational leadership
+
+| Provider | Starting point | Access |
+|---|---|---|
+| Elastic | [Elastic Certified Engineer](elastic.md) | Remote proctoring on a live cluster. Training attendance is optional. |
+| Confluent | [Confluent Certified Developer for Apache Kafka](confluent.md) | The training portal lists 90 minutes. Starting the exam workflow opens a 48-hour completion window. |
+| Project Management Institute (PMI) | [Project Management Professional (PMP)](pmi.md) | Apply through PMI. Education, project leadership experience and training eligibility depend on the application route. |
+| The Open Group | [TOGAF Enterprise Architecture Foundation](open-group.md) | The Part 1 plan lists 40 multiple-choice questions. Confirm language and delivery options with The Open Group. |
+
+## AI engineering and education
+
+| Provider | Starting point | Access |
+|---|---|---|
+| LangChain | [LangChain Certified Agent Engineer](langchain.md) | Online proctored exam in English. US$99 for 120 minutes with approximately 135 minutes of seat time. The Academy lists free prerequisite courses. |
+| Google for Education | [Gemini Certified Educator](google-education.md) | Google lists free registration and a three-year credential term. Confirm exam duration and account requirements at registration. |
+
 ## Course awards and programs to watch
 
 These programs are outside the certification totals. Follow the linked provider pages for current eligibility. The suggested exercises are independent practice.

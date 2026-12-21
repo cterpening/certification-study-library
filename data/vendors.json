@@ -315,6 +315,42 @@
       "name": "GIAC",
       "certification_url": "https://www.giac.org/focus-areas/cyber-defense",
       "objective_adapter": null
+    },
+    {
+      "id": "elastic",
+      "name": "Elastic",
+      "certification_url": "https://www.elastic.co/training/certification/faq",
+      "objective_adapter": null
+    },
+    {
+      "id": "confluent",
+      "name": "Confluent",
+      "certification_url": "https://www.confluent.io/certification/",
+      "objective_adapter": null
+    },
+    {
+      "id": "pmi",
+      "name": "Project Management Institute (PMI)",
+      "certification_url": "https://www.pmi.org/certifications/project-management-pmp/new-exam",
+      "objective_adapter": null
+    },
+    {
+      "id": "open-group",
+      "name": "The Open Group",
+      "certification_url": "https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview",
+      "objective_adapter": null
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "certification_url": "https://academy.langchain.com/",
+      "objective_adapter": null
+    },
+    {
+      "id": "google-education",
+      "name": "Google for Education",
+      "certification_url": "https://edu.google.com/learning-center/certifications/",
+      "objective_adapter": null
     }
   ]
 }

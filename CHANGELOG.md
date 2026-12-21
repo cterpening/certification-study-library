@@ -1,5 +1,7 @@
 # Changelog
 
+- December 20, 2026: Added [Elastic, Confluent, PMI, The Open Group, LangChain and Google for Education](docs/references/README.md). These six credential references include official sources and practice scenarios.
+
 - December 20, 2026: Added [ten storage, networking and security references](docs/references/README.md#storage-networks-and-security), including the Everpure and Idira naming transitions.
 
 - December 20, 2026: Added [provider research and the AI watchlist](docs/references/README.md), including ten initial certification references from VMware through PeopleCert. Weekly checks now include 31 additional public sources.
