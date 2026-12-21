@@ -90,7 +90,7 @@ class SitePreparationTests(unittest.TestCase):
             nav,
         )
         self.assertIn(
-            "Anthropic Claude Certified Architect: docs/partner-ai/anthropic-claude-certified-architect-foundations.md",
+            "Claude Certified Architect, Foundations: docs/partner-ai/anthropic-claude-certified-architect-foundations.md",
             nav,
         )
 
@@ -118,10 +118,16 @@ class SitePreparationTests(unittest.TestCase):
         self.assertIn("TERRAFORM-ASSOCIATE-004", homepage)
         self.assertNotIn("track-card--microsoft", homepage)
         self.assertIn("OpenAI — AI Foundations", homepage)
-        self.assertIn("Invite-only certification reference", homepage)
-        self.assertIn("public Academy course is preparation, not the certification", homepage)
+        self.assertIn("🟠 Restricted access", homepage)
+        self.assertIn("🟢 Publicly available", homepage)
+        self.assertIn("🔵 Course completion", homepage)
         self.assertIn("Anthropic — Claude Certified Architect, Foundations", homepage)
-        self.assertIn("public Claude Academy courses provide a timed technical preparation path", homepage)
+
+    def test_partner_navigation_covers_all_published_references(self) -> None:
+        expected = {path.stem for path in (prepare_site.ROOT / "docs/partner-ai").glob("*.md")}
+        self.assertEqual(expected, {slug for _, slug in prepare_site.PARTNER_PAGES})
+        for slug in expected:
+            self.assertIn(f"docs/partner-ai/{slug}.md", prepare_site.PUBLIC_DOCUMENTS)
 
     def test_catalog_keeps_partner_references_separate_from_guides(self) -> None:
         catalog = prepare_site.render_catalog(self.exams, self.vendors)
@@ -129,7 +135,7 @@ class SitePreparationTests(unittest.TestCase):
         self.assertIn("## Certification references", catalog)
         self.assertIn("OpenAI — AI Foundations", catalog)
         self.assertIn("Anthropic — Claude Certified Architect, Foundations", catalog)
-        self.assertIn("references—not objective-mapped guides", catalog)
+        self.assertIn("../docs/partner-ai/", catalog)
 
     def test_collection_cards_link_to_generated_collection_page(self) -> None:
         card = prepare_site.render_collection_card(self.collections[0])

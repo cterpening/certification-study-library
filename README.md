@@ -8,7 +8,7 @@ The [November 23, 2026 refresh](docs/research/2026-11-23-library-refresh.md) cov
 
 **Website:** [Browse the searchable study library](https://cterpening.github.io/certification-study-library/)
 
-**Latest maintenance:** The [September 27, 2026 repository review](docs/research/2026-09-27-repository-maintenance.md) covers all 223 guides, October exam changes, Security+ V8, and source-access limits. The [recurring maintenance process](docs/AUTOMATION.md#complete-recurring-maintenance-review) produces a weekly review task and per-guide evidence.
+**December 20, 2026** — [Compare OpenAI and Claude credentials](docs/partner-ai/README.md), see [recent changes](CHANGELOG.md) or review the [recurring maintenance process](docs/AUTOMATION.md#complete-recurring-maintenance-review).
 
 > **AI disclosure:** Every study guide is generated or substantially developed with AI from registered public sources. The sources-and-objectives gate is also AI-assisted. Chris reviews guides for the certification he is studying at a given time rather than reviewing every certification in the library. A guide has complete human review only when it is explicitly labeled **Community reviewed**.
 

@@ -51,6 +51,43 @@
       ]
     },
     {
+      "id": "anthropic-certification-faq",
+      "contract": "09c9c69cf58444bf19f96e2d85d46fdb91c1b7b3e87b21609429aaec46edaa94",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "claude certified architect – foundations",
+          "url": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "title": "Claude Certified Architect – Foundations",
+          "detail": "$125"
+        },
+        {
+          "key": "claude certified architect – professional",
+          "url": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "title": "Claude Certified Architect – Professional",
+          "detail": "$175"
+        },
+        {
+          "key": "claude certified associate",
+          "url": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "title": "Claude Certified Associate",
+          "detail": "$99"
+        },
+        {
+          "key": "claude certified developer – foundations",
+          "url": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "title": "Claude Certified Developer – Foundations",
+          "detail": "$125"
+        },
+        {
+          "key": "claude certified developer – professional",
+          "url": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "title": "Claude Certified Developer – Professional",
+          "detail": "$175"
+        }
+      ]
+    },
+    {
       "id": "aws-announcements",
       "contract": "a0839ce457801105c506efbdde1e3909665ae0c012c7b80095c09283c361376b",
       "checked_on": "2026-09-17",

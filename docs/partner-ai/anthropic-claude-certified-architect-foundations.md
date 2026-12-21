@@ -5,10 +5,31 @@ description: A partner-oriented public learning map for Anthropic's partner-gate
 
 # Anthropic Claude Certified Architect, Foundations reference
 
-> **Status:** Partner certification reference; public contract rechecked
-> September 17, 2026. Public exam guides now exist. The independent learning map
-> below has not yet been mapped and audited against that blueprint; it remains
-> editorial preparation. Exam enrollment still requires partner eligibility.
+> **Independent AI-assisted reference** · Public sources checked, human review pending. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
+
+🟠 **Restricted access** · Claude Partner Network · December 20, 2026
+
+The [certification FAQ](https://anthropic-partners.skilljar.com/page/faq-certifications) requires age 18 or older, a supported location and a recognized work email at a partner organization. Start in Partner Academy and use single sign-on to Pearson. Confirm the fee and appointment there.
+
+**Planning figures** · US$125 before discounts · 120 minutes in a 135-minute appointment · scaled pass score 720 on a 100–1,000 scale.
+
+## CCAR-F domain practice
+
+The [July 2026 exam guide](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf) linked from [Partner Academy](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) supplies the weights. The exercises are independent suggestions for each domain. Detailed task coverage remains unreviewed.
+
+| Domain | Weight | Practice with fictional data |
+|---|---:|---|
+| Agentic Architecture & Orchestration | 27% | Sketch a dispatch loop and mark the stop condition when a tool fails twice. |
+| Tool Design & MCP Integration | 18% | Define a read-only lookup tool. Reject an unknown account before calling it. |
+| Claude Code Configuration & Workflows | 20% | Scope a project permission rule and test which commands still need approval. |
+| Prompt Engineering & Structured Output | 20% | Specify a response schema and verify factual claims separately. |
+| Context Management & Reliability | 15% | Restore a paused session using a summary and check that unresolved actions survive. |
+
+## Self-check
+
+Start with Claude Platform 101 and Claude Code in action in the [public Claude Academy study routes](claude-academy.md).
+
+When a lookup returns no evidence, what should the agent do? Stop or request clarification. A valid output schema alone cannot justify a factual answer.
 
 Anthropic describes **Claude Certified Architect, Foundations** as its first
 technical certification for solution architects building production
@@ -21,19 +42,11 @@ Anthropic reported on June 3, 2026 that more than 10,000 consultants had earned
 a Claude certification. That dated adoption figure confirms an active program;
 it is not a pass-rate statistic and does not reveal the Architect exam's scope.
 
-The [current partner certification catalog](https://anthropic-partners.skilljar.com/page/partner-certifications)
-lists Associate Foundations (CCAO-F), Developer Foundations (CCDV-F), Architect
-Foundations (CCAR-F), and Architect Professional (CCAR-P). Their publicly linked
-exam guides identify version 1.0, effective July 2026. These are newly discovered
-library gaps, not evidence of a September launch. The catalog audit downloaded
-all four public guides without signing in; enrollment remains restricted.
-
-This supersedes the September 1 finding that public weighted objectives were
-unavailable. A conventional guide can now be scoped against the public contract.
+See [all five Claude exams](README.md) for other roles. This access and domain update leaves the original technical review date unchanged.
 
 ## Public certification contract
 
-| Contract element | Public status on September 17, 2026 | How to use it |
+| Contract element | Public status on December 20, 2026 | How to use it |
 |---|---|---|
 | Credential name | Claude Certified Architect – Foundations; CCAR-F | Use the code in the current public exam guide. |
 | Candidate role | Solution architects building production applications with Claude | Use this as the public learning audience, not a detailed domain list. |
@@ -61,7 +74,7 @@ Anthropic now has two learning surfaces with different evidence boundaries:
 
 | Surface | Access | Evidence and purpose |
 |---|---|---|
-| **Anthropic Partner Academy** | Claude Partner Network login | Hosts the Claude Certified Architect training and exam. Follow its current authorized instructions as the certification source of truth. |
+| **Anthropic Partner Academy** | Claude Partner Network login | Provides training and access to Pearson scheduling. Follow its current authorized instructions as the certification source of truth. |
 | **Claude Academy** | Public catalog; sign-in may be needed to save progress | Offers public courses, quizzes, and course-completion badges for AI fluency and Claude products. These are excellent preparation, but a public course badge should not be presented as Claude Certified Architect without an official equivalence statement. |
 
 If your firm is not yet enrolled, use Anthropic's public Partner Network page to
@@ -180,7 +193,7 @@ and no-answer behavior from the use case. Evaluate retrieval recall/precision
 separately from final answer correctness so a plausible answer does not hide a
 failed retriever.
 
-Tool use is an application loop: define an understandable tool and input schema,
+[Client tools](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) run in your application. Server tools execute on the provider side. For a client tool, define an understandable tool and input schema,
 send it with the request, inspect Claude's tool-use block and stop reason,
 authorize and validate inputs, execute trusted code, return a matching tool
 result, and continue. The application owns the side effect. Use strict tool use
@@ -393,6 +406,4 @@ changes; and material API, agent, evaluation, security, or data-control changes.
 
 Keep the page outside `config/exams.json` and `CERTIFICATIONS.txt` until the
 public July 2026 blueprint has a dated official snapshot, objective adapter,
-complete guide mapping, and the repository's required content checks. The
-September 17 discovery establishes public scope; it does not claim those
-production and review steps are complete.
+complete guide mapping, and the repository's required content checks. The domain table covers the high-level scope only.

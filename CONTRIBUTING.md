@@ -6,6 +6,10 @@ This is a best-effort library based on public information. Publish useful, suppo
 
 When a credential is renamed, preserve its former name in the inventory's `aliases` list under the same vendor and exam code. The LMS lookup export uses both current and former names; an alias alone does not establish that older course content covers the current blueprint.
 
+## Keep the site changelog current
+
+When a pull request changes guides, partner references, learning journeys, published examples, website templates or the site builder, add a dated bullet near the top of `CHANGELOG.md`. Use the existing month, day and year format and explain what changed for learners. Pull request validation checks for an added or updated dated bullet. The website publishes this file directly.
+
 ## Guide changes
 
 Every substantive guide change should:
