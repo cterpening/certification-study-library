@@ -3796,7 +3796,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_ARCIG",
+      "exam_code": "SAP-ARCIG",
       "title": "SAP Certified - Implementation Consultant - Managed gateway for spend management and SAP Business Network",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-managed-gateway-for-spend-network",
       "status": "active",
@@ -3804,23 +3804,28 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Listed in the December 20 SAP directory snapshot. The public credential page was checked December 21, 2026; current enrollment, attempt availability, and booking were not checked.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-managed-gateway-for-spend-network",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
+          "https://learning.sap.com/certifications/sap-certified-associate-managed-gateway-for-spend-network",
           "https://learning.sap.com/certifications"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Public credential page checked December 21, 2026: one two-hour scenario-based assessment; task-level objectives and weights are not published. The December 20 directory snapshot lists the credential as active. Current booking and eligibility were not checked."
+      },
+      "aliases": [
+        "C_ARCIG"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_ARCON",
+      "exam_code": "SAP-ARCON",
       "title": "SAP Certified - Implementation Consultant - SAP Ariba Contracts",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-contracts",
       "status": "active",
@@ -3828,23 +3833,28 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Listed in the December 20 SAP directory snapshot. The public credential page was checked December 21, 2026; current enrollment, attempt availability, and booking were not checked.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-contracts",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-contracts",
           "https://learning.sap.com/certifications"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Intelligent Spend Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Public credential page checked December 21, 2026: one two-hour scenario-based assessment; task-level objectives and weights are not published. The December 20 directory snapshot lists the credential as active. Current booking and eligibility were not checked."
+      },
+      "aliases": [
+        "C_ARCON"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_ARP2P",
+      "exam_code": "SAP-ARP2P",
       "title": "SAP Certified - Implementation Consultant - SAP Ariba Procurement",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement",
       "status": "active",
@@ -3852,23 +3862,28 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Listed in the December 20 SAP directory snapshot. The public credential page was checked December 21, 2026; current enrollment, attempt availability, and booking were not checked.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement",
           "https://learning.sap.com/certifications"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Intelligent Spend Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Public credential page checked December 21, 2026: one two-hour scenario-based assessment; task-level objectives and weights are not published. The December 20 directory snapshot lists the credential as active. Current booking and eligibility were not checked."
+      },
+      "aliases": [
+        "C_ARP2P"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_ARSCC",
+      "exam_code": "SAP-ARSCC",
       "title": "SAP Certified - Implementation Consultant - SAP Business Network Supply Chain",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-network-supply-chain-collaboration",
       "status": "active",
@@ -3876,23 +3891,28 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Listed in the December 20 SAP directory snapshot. The public credential page was checked December 21, 2026; current enrollment, attempt availability, and booking were not checked.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-business-network-supply-chain-collaboration",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-business-network-supply-chain-collaboration",
           "https://learning.sap.com/certifications"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Supply Chain Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Public credential page checked December 21, 2026: one two-hour scenario-based assessment; task-level objectives and weights are not published. The December 20 directory snapshot lists the credential as active. Current booking and eligibility were not checked."
+      },
+      "aliases": [
+        "C_ARSCC"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_ARSOR",
+      "exam_code": "SAP-ARSOR",
       "title": "SAP Certified - Implementation Consultant - SAP Ariba Sourcing",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-sourcing",
       "status": "active",
@@ -3900,23 +3920,28 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Listed in the December 20 SAP directory snapshot. The public credential page was checked December 21, 2026; current enrollment, attempt availability, and booking were not checked.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-sourcing",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-sourcing",
           "https://learning.sap.com/certifications"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Intelligent Spend Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Public credential page checked December 21, 2026: one two-hour scenario-based assessment; task-level objectives and weights are not published. The December 20 directory snapshot lists the credential as active. Current booking and eligibility were not checked."
+      },
+      "aliases": [
+        "C_ARSOR"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_ARSUM",
+      "exam_code": "SAP-ARSUM",
       "title": "SAP Certified - Implementation Consultant - SAP Ariba Supplier Management",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management",
       "status": "active",
@@ -3924,19 +3949,24 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Listed in the December 20 SAP directory snapshot. The public credential page was checked December 21, 2026; current enrollment, attempt availability, and booking were not checked.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management",
           "https://learning.sap.com/certifications"
-        ]
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management",
           "https://learning.sap.com/certifications"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Intelligent Spend Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Public credential page checked December 21, 2026: one two-hour scenario-based assessment; task-level objectives and weights are not published. The December 20 directory snapshot lists the credential as active. Current booking and eligibility were not checked."
+      },
+      "aliases": [
+        "C_ARSUM"
+      ]
     },
     {
       "vendor_id": "sap",

@@ -79,10 +79,33 @@ The exact URL/source entries and individual last-checked dates are in `data/sour
 
 Provider durations, prerequisites, product-version labels, and limitations are recorded next to each source or in the corresponding guide. Learning-path completion does not prove exam readiness or access to a practice tenant.
 
-## Next pass
+## First-packet follow-up
 
 1. Revisit the C_ABAPX credential route when SAP exposes readable official details; resolve the course duration conflict using a learner-visible page if available.
 2. Recheck C_ABAPD beta registration and current booking availability before treating it as schedulable. Obtain current official Joule-for-Developers product documentation before expanding that section.
 3. Obtain a task-level SAP objective list for LIXAI, Fieldglass, SIGBT, and Concur credentials where one exists behind the public page or in logged-in SAP Learning. Keep the public broad-description boundary if no outline is published.
 4. Obtain current Commerce Cloud product docs matching the credential's active product line before adding UI instructions.
 5. Continue the remaining SAP directory entries in research packets of no more than ten; prioritize direct public outline availability and distinct product/role coverage. Do not revisit the SAP directory or download endpoint in every packet.
+
+## Second pass: Ariba and Business Network
+
+On December 21, six additional exact SAP credential pages were opened once each, sequentially, followed by one recommended SAP Learning Journey per credential. The SAP directory was not revisited, booking/login pages were not opened, and no search snippets were used as evidence. A one-worker source-health check then captured all 12 registered page URLs as `ok`/200; this is reachability only.
+
+| Code | Public assessment contract | Public journey topics | Limit |
+|---|---|---|---|
+| `C_ARCIG` | One scenario activity, 2 hours, 60%; languages vary by format | Managed-gateway configuration and transaction-document setup; the journey lists prerequisites in procurement, finance, ABAP, Ariba, and Business Network | Public About text mentions integrating Ariba apps and other systems; no task list/weights. Journey prerequisites are not exam eligibility. |
+| `C_ARCON` | One scenario activity, 2 hours, 65%; languages vary by format | Contract workspaces, task approval, authoring, system setup | Public role description calls it entry-level; no task list/weights. |
+| `C_ARP2P` | One scenario activity, 2 hours, 60%; languages vary by format | Components/architecture, configuration, implementation, integration, governance, catalogs, workflows, deployment | No task list/weights; journey unit outline was not visible. |
+| `C_ARSCC` | One scenario activity, 2 hours, 60%; languages vary by format | Configuration and administration of Business Network Supply Chain base modules | No task list/weights or formal exam prerequisite was visible. |
+| `C_ARSOR` | One scenario activity, 2 hours, 60%; languages vary by format | Events/projects, pricing strategies/formats, analysis, reporting, awards | No task list/weights; “Prerequisites: None” applies to the journey. |
+| `C_ARSUM` | One scenario activity, 2 hours, 60%; languages vary by format | Supplier information/lifecycle, performance, risk, reporting, setup, administration | No task list/weights; “Prerequisites: None” applies to the journey. |
+
+These six catalog-only entries now have bounded guide drafts because their public learning journeys provide usable preparation data. None is represented as fully mapped to an official exam objective list. All six are `review-required` until task-level objectives or stronger accessible scope evidence is available. The collection `SAP Ariba and Business Network` groups the six related implementation roles; the wider SAP collection now includes all 17 guide keys. The other 87 of 104 dated directory entries remain catalog-only for later evidence-led passes.
+
+The 12 credential/journey source records and observations are in `data/sources.json` and `data/source-health.json`; exact URLs are linked in the six guides. The journey pages' public unit outlines and provider runtimes were not visible in this pass, so each estimate covers the public summary and a study-map exercise rather than a provider course duration. A separate read-only learning-resource QA matched all six titles, URLs, public scope summaries, access labels, and estimate qualifiers. It prompted the C_ARCIG correction that its listed prerequisites apply to the learning journey, not exam eligibility; the guide, exam row, and source note now preserve that distinction.
+
+## Next pass
+
+1. Retry the ten candidate Help pages for C_ABAPD, C_LIXAI, Fieldglass, and C_C4H32 only when a public reader can expose their article bodies; do not add product claims from search snippets.
+2. Revisit the C_ABAPX credential page and C_ABAPD beta booking route when public evidence changes; do not infer availability from the dated directory.
+3. Continue through the remaining 87 SAP directory entries in coherent packets of no more than ten, preferring credentials with accessible learning and task-level data.

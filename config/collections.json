@@ -313,9 +313,32 @@
         "SAP-C4H32",
         "SAP-SIGBT",
         "SAP-CR125",
-        "SAP-CE325"
+        "SAP-CE325",
+        "SAP-ARCIG",
+        "SAP-ARCON",
+        "SAP-ARP2P",
+        "SAP-ARSCC",
+        "SAP-ARSOR",
+        "SAP-ARSUM"
       ],
       "exercise": "Choose one SAP role and trace a decision from business need through product boundary, user permission, evidence of success, and current official source. Record which details are published exam topics and which come from learning resources.",
+      "related_pages": [
+        "references/sap"
+      ]
+    },
+    {
+      "id": "sap-ariba-and-business-network",
+      "title": "SAP Ariba and Business Network",
+      "summary": "Study SAP Ariba and Business Network implementation roles across managed-gateway integration, contracts, procurement, sourcing, supplier management, and supply-chain collaboration.",
+      "exam_codes": [
+        "SAP-ARCIG",
+        "SAP-ARCON",
+        "SAP-ARP2P",
+        "SAP-ARSCC",
+        "SAP-ARSOR",
+        "SAP-ARSUM"
+      ],
+      "exercise": "Choose a fictional purchasing or supplier scenario. Record its business goal, participating roles, information handoffs, approval or decision evidence, and the product behavior that still needs a current SAP source. Separate public learning-journey topics from undisclosed exam tasks.",
       "related_pages": [
         "references/sap"
       ]

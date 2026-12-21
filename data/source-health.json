@@ -100805,6 +100805,192 @@
       ],
       "signal_fingerprint": "4870ac016557516535df7c8f5e90f9ff2390b04863b89afdea9dfd7f572f086e",
       "error": ""
+    },
+    {
+      "id": "sap-arcig-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/administering-sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network-1",
+      "checked_at": "2026-12-21T23:05:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/administering-sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Administering SAP Integration Suite, managed gateway for spend ma",
+      "canonical_url": "https://learning.sap.com/learning-journeys/administering-sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network-1",
+      "duration_signals": [],
+      "signal_fingerprint": "f0bc471b8659a37b30e6e14b2d77a35e7f9a8f50484c069a4b3cdee3f59005a7",
+      "error": ""
+    },
+    {
+      "id": "sap-arcig-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-managed-gateway-for-spend-network",
+      "checked_at": "2026-12-21T23:05:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-managed-gateway-for-spend-network",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - Managed gateway for s",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-managed-gateway-for-spend-network",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "a905fc7c9db0441d679584ca44b04f61a2ae48db5bc65190fff7f983e7cde702",
+      "error": ""
+    },
+    {
+      "id": "sap-arcon-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-contracts",
+      "checked_at": "2026-12-21T23:05:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-contracts",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing SAP Ariba Contracts",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-contracts",
+      "duration_signals": [],
+      "signal_fingerprint": "392279dbd444fdb30188eb85da5d767329b64da24c458e3f085c30d3861e5c80",
+      "error": ""
+    },
+    {
+      "id": "sap-arcon-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-contracts",
+      "checked_at": "2026-12-21T23:05:03+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-contracts",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP Ariba Contracts",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-contracts",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "f4a1d5c2b95edd356e12e9d32fb1c19ed80033bfb9362648fb7c4f39e6a3ab98",
+      "error": ""
+    },
+    {
+      "id": "sap-arp2p-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-procurement",
+      "checked_at": "2026-12-21T23:05:12+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-procurement",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing SAP Ariba Procurement",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-procurement",
+      "duration_signals": [],
+      "signal_fingerprint": "abf4384a3b985757f66f98e7154bbfcf88f8ed910e5a1d46ddb2a1e1fabccbce",
+      "error": ""
+    },
+    {
+      "id": "sap-arp2p-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement",
+      "checked_at": "2026-12-21T23:05:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP Ariba Procurement",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "d245ee3d0fac59a9fc7e77efe99f474f18358fce6f15d81583a09d2372f14402",
+      "error": ""
+    },
+    {
+      "id": "sap-arscc-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-business-network-supply-chain-collaboration",
+      "checked_at": "2026-12-21T23:05:18+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/configuring-sap-business-network-supply-chain-collaboration",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Configuring SAP Business Network Supply Chain Collaboration",
+      "canonical_url": "https://learning.sap.com/learning-journeys/configuring-sap-business-network-supply-chain-collaboration",
+      "duration_signals": [],
+      "signal_fingerprint": "e0df132a20830179a19e3340780b5e851954c5210d9832dee50a0ea7b6b52ea7",
+      "error": ""
+    },
+    {
+      "id": "sap-arscc-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-network-supply-chain-collaboration",
+      "checked_at": "2026-12-21T23:05:15+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-network-supply-chain-collaboration",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP Business Network",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-network-supply-chain-collaboration",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "fea135ba161cb7b01415f1834b0f5843482fa8feef917b1dc7fbd2a6ee4f55fe",
+      "error": ""
+    },
+    {
+      "id": "sap-arsor-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-sourcing",
+      "checked_at": "2026-12-21T23:05:24+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-sourcing",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing SAP Ariba Sourcing",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-sourcing",
+      "duration_signals": [],
+      "signal_fingerprint": "80d0fc3ab7674f6aecd6a9c853cf1e217f01f293304d522a0efcf871fdd2a5ff",
+      "error": ""
+    },
+    {
+      "id": "sap-arsor-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-sourcing",
+      "checked_at": "2026-12-21T23:05:21+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-sourcing",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP Ariba Sourcing",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-sourcing",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "9181d639bd878f75b97259abd7a656f8c14d43f873d1516ddcc477376144e5d6",
+      "error": ""
+    },
+    {
+      "id": "sap-arsum-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-supplier-management",
+      "checked_at": "2026-12-21T23:05:30+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-supplier-management",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing SAP Ariba Supplier Management",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-supplier-management",
+      "duration_signals": [],
+      "signal_fingerprint": "0b21afe6af7009c957cece170bb99b3ef6acd8e66b423bf9efa2f7e6e7ef6558",
+      "error": ""
+    },
+    {
+      "id": "sap-arsum-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management",
+      "checked_at": "2026-12-21T23:05:27+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP Ariba Supplier Ma",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "754eb4d4d82dd09d962272b115e844d7b725e343daee6e8f4d24fedd69c595b5",
+      "error": ""
     }
   ]
 }

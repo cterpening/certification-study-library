@@ -88997,6 +88997,174 @@
         "SAP-SIGBT"
       ],
       "notes": "SAP Enterprise Continuous Testing Cloud admin guide. Describes importing SAP Cloud ALM process models, bulk test-case design/synchronization, and running tests in Tricentis or Cloud ALM. Setup needs Tricentis administration, SAP Business Process API scopes, and service credentials; incomplete starting URLs return no cases. Product evidence for preparation, not confirmation of C_SIGBT exam tasks; current docs showed ©2026 and no numbered product release."
+    },
+    {
+      "id": "sap-arcig-official-scope",
+      "title": "SAP C_ARCIG official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-managed-gateway-for-spend-network",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ARCIG"
+      ],
+      "notes": "Public page lists one scenario-based assessment activity, two hours, and a 60% pass score; language availability varies by format. About text describes integration of Ariba applications with one another and other systems. No weighted objective groups or task-level items are published. Previous project experience is not necessarily a prerequisite; booking was not checked."
+    },
+    {
+      "id": "sap-arcig-learning-journey",
+      "title": "Administering SAP Integration Suite, managed gateway for spend management and SAP Business Network",
+      "url": "https://learning.sap.com/learning-journeys/administering-sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network-1",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ARCIG"
+      ],
+      "notes": "Public journey describes configuration activities and end-to-end transaction-document configuration. Its listed SAP ERP procurement, Materials Management, Finance and ABAP concepts, plus Ariba/Business Network knowledge, are prerequisites for the learning journey; the credential page does not establish them as exam eligibility. Public unit outline and provider runtime were not visible."
+    },
+    {
+      "id": "sap-arcon-official-scope",
+      "title": "SAP C_ARCON official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-contracts",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ARCON"
+      ],
+      "notes": "Public page lists one scenario-based assessment activity, two hours, and a 65% pass score; language availability varies by format. About text positions the credential as an entry-level qualification for Contracts design and implementation. No weighted objective groups or task-level items are published; booking was not checked."
+    },
+    {
+      "id": "sap-arcon-learning-journey",
+      "title": "Implementing SAP Ariba Contracts",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-contracts",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ARCON"
+      ],
+      "notes": "Public journey covers contract workspaces, task approval, contract-document authoring, and system setup. Public unit outline and provider runtime were not visible; learning topics are not an exam blueprint."
+    },
+    {
+      "id": "sap-arp2p-official-scope",
+      "title": "SAP C_ARP2P official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ARP2P"
+      ],
+      "notes": "Public page lists one scenario-based assessment activity, two hours, and a 60% pass score; language availability varies by format. About text describes core procurement implementation skills and mentored project work. No weighted objective groups or task-level items are published; booking was not checked."
+    },
+    {
+      "id": "sap-arp2p-learning-journey",
+      "title": "Implementing SAP Ariba Procurement",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-procurement",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ARP2P"
+      ],
+      "notes": "Public journey covers components and architecture, configuration and implementation, integration, governance, catalogs, workflows, deployment, and scenario-based preparation. Public unit outline and provider runtime were not visible; learning topics are not a complete exam blueprint."
+    },
+    {
+      "id": "sap-arscc-official-scope",
+      "title": "SAP C_ARSCC official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-network-supply-chain-collaboration",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ARSCC"
+      ],
+      "notes": "Public page lists one scenario-based assessment activity, two hours, and a 60% pass score; language availability varies by format. About text describes the Business Network Supply Chain implementation role. No weighted objective groups, task-level items, or formal prerequisites are published; booking was not checked."
+    },
+    {
+      "id": "sap-arscc-learning-journey",
+      "title": "Configuring SAP Business Network Supply Chain Collaboration",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-business-network-supply-chain-collaboration",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ARSCC"
+      ],
+      "notes": "Public journey covers configuration and administration of base modules for consultants, technical leads, and deployment/administration roles. Public unit outline and provider runtime were not visible; learning topics are not an exam blueprint."
+    },
+    {
+      "id": "sap-arsor-official-scope",
+      "title": "SAP C_ARSOR official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-sourcing",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ARSOR"
+      ],
+      "notes": "Public page lists one scenario-based assessment activity, two hours, and a 60% pass score; language availability varies by format. About text describes core Sourcing Consultant skills and mentored project work. No weighted objective groups or task-level items are published; booking was not checked."
+    },
+    {
+      "id": "sap-arsor-learning-journey",
+      "title": "Implementing SAP Ariba Sourcing",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-sourcing",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ARSOR"
+      ],
+      "notes": "Public journey covers sourcing events/projects, pricing strategies and formats, result analysis, data reports, and award scenarios. It states no prerequisites for the journey; that does not establish exam eligibility. Public unit outline and provider runtime were not visible."
+    },
+    {
+      "id": "sap-arsum-official-scope",
+      "title": "SAP C_ARSUM official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ARSUM"
+      ],
+      "notes": "Public page lists one scenario-based assessment activity, two hours, and a 60% pass score; language availability varies by format. About text positions the credential for Supplier Management design and implementation and calls it entry-level. No weighted objective groups or task-level items are published; booking was not checked."
+    },
+    {
+      "id": "sap-arsum-learning-journey",
+      "title": "Implementing SAP Ariba Supplier Management",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-ariba-supplier-management",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ARSUM"
+      ],
+      "notes": "Public journey covers supplier information, lifecycle processes, performance, risk, reporting, setup, and administration. It states no prerequisites for the journey; that does not establish exam eligibility. Public unit outline and provider runtime were not visible."
     }
   ]
 }
