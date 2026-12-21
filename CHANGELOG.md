@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Published five guides covering Idira self-hosted PAM, GSEC, Elastic Engineer, TOGAF Foundation and Gemini Educator. Added topic-by-topic practice for PMP, Confluent and LangChain.
+
 - December 21, 2026: Added guides for ITIL Foundation Version 5, HPE campus access, FlashArray, F5 BIG-IP, Zscaler and CrowdStrike. Expanded Dell PowerStore and NetApp ONTAP references with topic exercises and access notes.
 
 - December 21, 2026: Added guides for Nutanix, Veeam, Junos, Okta, SAP and Jira Cloud. GitLab and Cloudflare now include independent exercises. The Jira guide flags the announced January revision.

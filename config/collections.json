@@ -12,7 +12,7 @@
       "id": "ai-and-agents",
       "title": "AI and agents",
       "summary": "Move from AI concepts into Copilot, application development, agent design, administration, and solution architecture.",
-      "exam_codes": ["C3000-006", "PCEI-30-01", "AI-901", "AIF-C01", "CCAO-F", "CCDV-F", "CCAR-F", "CCAR-P", "GOOGLE-CLOUD-DIGITAL-LEADER", "GOOGLE-GENERATIVE-AI-LEADER", "GOOGLE-PROFESSIONAL-AGENTIC-ARCHITECT", "GOOGLE-PROFESSIONAL-MACHINE-LEARNING-ENGINEER", "NCA-GENL", "SOL-C01", "GES-C02", "GES-C03", "AIB-C01", "MLA-C01", "MLA-C02", "AIP-C01", "EX267", "GH-300", "GH-600", "AI-103", "AI-200", "AI-300", "AI-500", "SC-500", "DP-800", "AB-210", "AB-250", "MB-230", "AB-730", "AB-731", "AB-900", "AB-100", "AB-620", "AB-650", "DATABRICKS-DATA-ANALYST-ASSOCIATE", "DATABRICKS-GENERATIVE-AI-ENGINEER-ASSOCIATE", "DATABRICKS-MACHINE-LEARNING-ASSOCIATE", "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL", "SALESFORCE-PLATFORM-DEVELOPER", "SALESFORCE-AGENTFORCE-SPECIALIST", "AZ-401", "AB-330", "GH-700"]
+      "exam_codes": ["GEMINI-CERTIFIED-EDUCATOR", "C3000-006", "PCEI-30-01", "AI-901", "AIF-C01", "CCAO-F", "CCDV-F", "CCAR-F", "CCAR-P", "GOOGLE-CLOUD-DIGITAL-LEADER", "GOOGLE-GENERATIVE-AI-LEADER", "GOOGLE-PROFESSIONAL-AGENTIC-ARCHITECT", "GOOGLE-PROFESSIONAL-MACHINE-LEARNING-ENGINEER", "NCA-GENL", "SOL-C01", "GES-C02", "GES-C03", "AIB-C01", "MLA-C01", "MLA-C02", "AIP-C01", "EX267", "GH-300", "GH-600", "AI-103", "AI-200", "AI-300", "AI-500", "SC-500", "DP-800", "AB-210", "AB-250", "MB-230", "AB-730", "AB-731", "AB-900", "AB-100", "AB-620", "AB-650", "DATABRICKS-DATA-ANALYST-ASSOCIATE", "DATABRICKS-GENERATIVE-AI-ENGINEER-ASSOCIATE", "DATABRICKS-MACHINE-LEARNING-ASSOCIATE", "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL", "SALESFORCE-PLATFORM-DEVELOPER", "SALESFORCE-AGENTFORCE-SPECIALIST", "AZ-401", "AB-330", "GH-700"]
     },
     {
       "id": "automation-and-delivery",
@@ -24,7 +24,7 @@
       "id": "data-and-analytics",
       "title": "Data and analytics",
       "summary": "Move from data concepts into operational databases, engineering, semantic modeling, business intelligence, governance, real-time analytics, and AI-ready data.",
-      "exam_codes": ["PCED-30-02", "PCEI-30-01", "PCAD-31-02", "DP-900", "GOOGLE-CLOUD-DIGITAL-LEADER", "GOOGLE-PROFESSIONAL-DATA-ENGINEER", "SOL-C01", "DEA-C02", "GES-C02", "GES-C03", "PL-900", "PL-300", "EX267", "AB-210", "AB-410", "DP-300", "DP-420", "DP-600", "DP-700", "DP-750", "DP-800", "AI-200", "AI-300", "DEA-C01", "MLA-C01", "MLA-C02", "AIP-C01", "DATABRICKS-ASSOCIATE-DEVELOPER-APACHE-SPARK", "DATABRICKS-DATA-ANALYST-ASSOCIATE", "DATABRICKS-DATA-ENGINEER-ASSOCIATE", "DATABRICKS-DATA-ENGINEER-PROFESSIONAL", "DATABRICKS-MACHINE-LEARNING-ASSOCIATE", "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL", "SALESFORCE-PLATFORM-APP-BUILDER", "SALESFORCE-AGENTFORCE-SPECIALIST", "MONGODB-ASSOCIATE-DEVELOPER", "MONGODB-ASSOCIATE-DATA-MODELER", "MONGODB-ASSOCIATE-ATLAS-ADMINISTRATOR"]
+      "exam_codes": ["ELASTIC-CERTIFIED-ENGINEER", "PCED-30-02", "PCEI-30-01", "PCAD-31-02", "DP-900", "GOOGLE-CLOUD-DIGITAL-LEADER", "GOOGLE-PROFESSIONAL-DATA-ENGINEER", "SOL-C01", "DEA-C02", "GES-C02", "GES-C03", "PL-900", "PL-300", "EX267", "AB-210", "AB-410", "DP-300", "DP-420", "DP-600", "DP-700", "DP-750", "DP-800", "AI-200", "AI-300", "DEA-C01", "MLA-C01", "MLA-C02", "AIP-C01", "DATABRICKS-ASSOCIATE-DEVELOPER-APACHE-SPARK", "DATABRICKS-DATA-ANALYST-ASSOCIATE", "DATABRICKS-DATA-ENGINEER-ASSOCIATE", "DATABRICKS-DATA-ENGINEER-PROFESSIONAL", "DATABRICKS-MACHINE-LEARNING-ASSOCIATE", "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL", "SALESFORCE-PLATFORM-APP-BUILDER", "SALESFORCE-AGENTFORCE-SPECIALIST", "MONGODB-ASSOCIATE-DEVELOPER", "MONGODB-ASSOCIATE-DATA-MODELER", "MONGODB-ASSOCIATE-ATLAS-ADMINISTRATOR"]
     },
     {
       "id": "security-and-governance",
@@ -84,7 +84,7 @@
       "id": "identity-and-privilege",
       "title": "Identity and privileged access",
       "summary": "Follow a sign-in from the identity provider to cloud roles, secret storage and privileged operations.",
-      "exam_codes": ["OKADM1",
+      "exam_codes": ["PANW-IDIRA-PAM-SH", "OKADM1",
         "SC-900",
         "SC-300",
         "VAULT-ASSOCIATE-003",
@@ -163,7 +163,7 @@
       "id": "security-operations",
       "title": "Security operations and incident response",
       "summary": "Follow a detection from its source through triage, investigation and incident closure.",
-      "exam_codes": ["ZDTA", "CCFA",
+      "exam_codes": ["GSEC", "ZDTA", "CCFA",
         "SY0-701", "SY0-801",
         "SC-200",
         "SPLK-5001",
@@ -240,7 +240,7 @@
       "id": "enterprise-transformation",
       "title": "Enterprise architecture and transformation",
       "summary": "Link business outcomes, project delivery and operating controls to architecture decisions.",
-      "exam_codes": [
+      "exam_codes": ["OGEA-101",
         "AB-730",
         "AB-731",
         "AB-100",

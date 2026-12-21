@@ -1,0 +1,51 @@
+{
+  "scope": "December 21 public exam outlines and original practice examples. AI-assisted draft. No live labs or exam booking.",
+  "guides": {
+    "PANW-IDIRA-PAM-SH": {
+      "guide": "guides/PANW-IDIRA-PAM-SH-palo-alto-networks-certified-privileged-access-manager-self.md",
+      "guide_sha256_lf": "37057097049b4845d6ef4af8c1b4a3edff728a62a58d2a74cc8c115636ead21c",
+      "snapshot": "data/objective-snapshots/panw-idira-pam-sh-official-objectives.txt",
+      "objective_sha256": "3b28fa2b8c66b586d3824020e9f783d151bf3ad07d24b75e23d5b0ecf3490d4e",
+      "url": "https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-analyst",
+      "units": 2,
+      "scope": "Two study sections organize the public description. The linked datasheet remains the authority on detailed coverage. Check the current Idira name and the self-hosted track."
+    },
+    "GSEC": {
+      "guide": "guides/GSEC-giac-security-essentials.md",
+      "guide_sha256_lf": "8cb4a1a64b29923e0c381217351cb0885f48e58176c5ad3d3ec190c0aa35c881",
+      "snapshot": "data/objective-snapshots/gsec-official-objectives.txt",
+      "objective_sha256": "ffe8fffcaa13b51133006a21761296f1df53bedd32363578659d32280f0e622a",
+      "url": "https://www.giac.org/certifications/security-essentials-gsec",
+      "units": 26,
+      "scope": "This map follows the 26 outcome headings and focuses on defensive controls, governance and incident review. Practical exam tasks are outside these paper exercises."
+    },
+    "ELASTIC-CERTIFIED-ENGINEER": {
+      "guide": "guides/ELASTIC-CERTIFIED-ENGINEER-elastic-certified-engineer.md",
+      "guide_sha256_lf": "02220fae3c4e65e9043103890ababb9ac5d021a676c35d8c5b344af2180d6102",
+      "snapshot": "data/objective-snapshots/elastic-certified-engineer-official-objectives.txt",
+      "objective_sha256": "ae0e2574e5797b9a93e1c87dce55b8ce6d6d049a90640fc7bcf64e9d8ab33b9f",
+      "url": "https://www.elastic.co/training/elastic-certified-engineer-exam",
+      "units": 6,
+      "scope": "Six areas and 23 task checks follow the exam page. Verify the release and try each exercise in a disposable training cluster."
+    },
+    "OGEA-101": {
+      "guide": "guides/OGEA-101-togaf-enterprise-architecture-foundation.md",
+      "guide_sha256_lf": "3f093b84e94cff1960f9a1b8a170deebd1450e790d3a135e2dbb27d068ed45ba",
+      "snapshot": "data/objective-snapshots/ogea-101-official-objectives.txt",
+      "objective_sha256": "c5c454582e0c997afb94cd41d1715b386bacababebe6a76f4288cc3b953c35f8",
+      "url": "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam",
+      "units": 6,
+      "scope": "The percentages are calculated from the published question counts, in order 8, 14, 6, 4, 3 and 5 out of 40. Use the issuer page to confirm delivery and any updates."
+    },
+    "GEMINI-CERTIFIED-EDUCATOR": {
+      "guide": "guides/GEMINI-CERTIFIED-EDUCATOR-gemini-certified-educator.md",
+      "guide_sha256_lf": "ace954ddaecf8c554202be61554f1b738acf1236934a5ef8634fe7e432279c58",
+      "snapshot": "data/objective-snapshots/gemini-certified-educator-official-objectives.txt",
+      "objective_sha256": "ffad88906ed4727e215220572c5d4f2ad2d23abef525afd21e0d94c808d657c6",
+      "url": "https://services.google.com/fh/files/misc/geminieducatorexamguide.pdf",
+      "units": 3,
+      "scope": "Use the three sections and 36 numbered checks to plan study. Confirm licensing first and use fictional student records only."
+    }
+  },
+  "review": "Independent AI reviewer verified ten initial hashes and public evidence limits. Coordinator corrected terminology and exercise labels, distinguished calculated weights from published counts, numbered the practice checks and clarified source limits. No live lab, booking or human review."
+}

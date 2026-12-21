@@ -4,6 +4,8 @@
 
 > **Independent AI-assisted reference** · Public evidence checked. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
+[Study guide with domain exercises and answer key](../../guides/ELASTIC-CERTIFIED-ENGINEER-elastic-certified-engineer.md)
+
 ## Access and scope
 
 Remote proctoring on a live cluster. Training attendance is optional.

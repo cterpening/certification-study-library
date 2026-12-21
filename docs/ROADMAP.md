@@ -43,10 +43,20 @@ until its live catalog can be independently enumerated from an official source.
 ## Library-wide publication status
 
 As of December 21, 2026 the [inventory](CERTIFICATION-INVENTORY.md) tracks
-**299 entries across 54 providers**. There are **282 published guides** across 41
-providers and 17 entries without full guides. The [provider references](references/README.md)
-and [partner AI pages](partner-ai/README.md) include shorter resources.
-Only MO-410 lacks both a full guide and a reference while we await public objectives. Four Claude guides map the published domains. CCAR-F also maps all 30 numbered tasks.
+**299 entries across 54 providers**. There are **287 published guides** across 45
+providers, 11 study references with independent practice and one announcement awaiting a public outline.
+
+### Where to study when there is no monitored guide
+
+| Evidence available | Study resources | What to check next |
+|---|---|---|
+| Partner, invitation or pilot programs | [Claude Developer Professional](partner-ai/anthropic-claude-certified-developer-professional.md), [OpenAI AI Foundations](partner-ai/openai-ai-foundations.md), [Applied AI pilot](partner-ai/openai-applied-ai-foundations-pilot.md), [SpaceXSI Grok](partner-ai/spacexsi-grok-fde.md) | Confirm access and look for a public assessment outline. Grok is a partner accreditation. |
+| Public program descriptions with limited detail | [Cloudflare](references/cloudflare.md), [GitLab](references/gitlab.md), [Confluent](references/confluent.md) | Check the current award and detailed scope. The practice themes are suggestions. |
+| Indexed issuer material with gaps in automated access | [Dell](references/dell.md), [NetApp](references/netapp.md), [PMP](references/pmi.md), [LangChain](references/langchain.md) | Compare the next readable official edition against the saved study topics before accepting a monitoring baseline. |
+
+MO-410 is announced. Microsoft has yet to publish a usable skills outline in the materials checked. See the [guide backlog](BACKLOG.md).
+
+The [provider catalogs](https://cterpening.github.io/certification-study-library/exams/) also include alternate routes, retired editions and course awards. Those listings can overlap this inventory. The [watchlist](references/README.md#programs-awaiting-credential-details) separates unconfirmed credentials from course awards.
 
 ### Historical 223-guide milestone
 

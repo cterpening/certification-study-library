@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "ab-100-audio-study-guide.mp3",
   "mp3_sha256": "df7333a9f1d56df020fcd6429116741c290ccb8214ad2f773d6fc5fbedf9955c",
-  "package_manifest_sha256": "5653b39cd44dc2977c3f0e78ef48210cbc7193043f6cb24812a23aaa7a314496",
+  "package_manifest_sha256": "54b8980cdbeb1b1307bb1b8660179518fda1611fa27ce715139c1bfc680bdf5a",
   "script_sha256": "168828da99049c895882814b112f341893f391c840bcd2912c49a02a85974cfd",
   "transcript_sha256": "f37ad8dec487f02f0bea1727792f20715676a57367e3b7a77f529994804c3787",
   "duration_seconds": 2533.0541,

@@ -30,6 +30,22 @@ class ProviderOutlineTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             monitor.provider_objectives("<title>University</title><p>Cookie Settings</p>")
 
+    def test_panw_navigation_does_not_mask_objectives_or_audience(self):
+        body = ("<p>Level:</p><p>Specialist</p><p>Format:</p><p>Certification</p>"
+                "<p>Objectives</p><p>Target Audience</p><p>Recommended Prerequisites</p>"
+                "<p>Objectives</p><p>Administer access</p><p>Target Audience</p><p>Operators</p>")
+        self.assertIn("Administer access", monitor.extract_palo_alto_networks_objectives(body))
+        self.assertIn("Target Audience: Operators",
+                      monitor.extract_palo_alto_networks_status(body)["skills_versions"])
+
+    def test_elastic_topics_change_and_missing_payload(self):
+        body = ('<title>Elastic Certified Engineer Exam</title>'
+                '<script>{"topics":"<p>Data Management</p><p>Mapping</p>"}</script>')
+        self.assertNotEqual(monitor.provider_objectives(body),
+                            monitor.provider_objectives(body.replace("Mapping", "Indexing")))
+        with self.assertRaises(ValueError):
+            monitor.provider_objectives(body.replace("topics", "other"))
+
     def test_jira_embedded_weights_and_notice(self):
         html = ('<title>Jira Administration for Cloud</title><p>Exam details</p>'
                 '<p>A new version is coming</p><p>Open full exam details</p>'

@@ -4,6 +4,8 @@
 
 > **Independent AI-assisted reference** · Public evidence checked. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
+[Study guide with domain exercises and answer key](../../guides/GSEC-giac-security-essentials.md)
+
 ## Access and scope
 
 GIAC requires a proctored exam. Check the details for the specific attempt in your GIAC account.
