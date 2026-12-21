@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-20",
+  "scope": "Provider navigation and certification inventory integration. No new guide reviews or accepted objective changes.",
+  "evidence": "ADLC_Docs/operations/2026-12-20-partner-ai.json",
+  "reference_lf_sha256": {
+    "docs/partner-ai/anthropic-claude-certified-architect-foundations.md": "aafdbeb8e499696b7ca1782fa5bc58859d66adbe6a26651024d7e70d6b32a528",
+    "docs/partner-ai/anthropic-claude-certified-architect-professional.md": "ce2e0337c2c788a8435c787da844c8133433b46cfbd0fdc7b8be8d0c9641d3c6",
+    "docs/partner-ai/anthropic-claude-certified-associate-foundations.md": "1ac428c22e63a2713738c8551dd4b524e1946c49e538a86f996bc6ff0306b788",
+    "docs/partner-ai/anthropic-claude-certified-developer-foundations.md": "c91ac43d652f92f00b14b5c877b7b8cd758cd82c2d29839a1999c05c2a6624a4",
+    "docs/partner-ai/anthropic-claude-certified-developer-professional.md": "cf9f272f3ef91bcf0f4c769978539651cee37d629084c7c27e8a840541ee0204",
+    "docs/partner-ai/claude-academy.md": "c5b2f9a4ddaee65db0528d4c022ad5daded75deb58b9dfea64b6c676379058e9",
+    "docs/partner-ai/openai-academy.md": "dc2a471e1be5c89a8f6430bc0630d9f568d1f891110a7c3624a6001584fa9f4f",
+    "docs/partner-ai/openai-ai-foundations.md": "ec203371b196feb6cd7744bdfcd4de60906f9cd9a4d523f2d15e89c74dc52118",
+    "docs/partner-ai/openai-applied-ai-foundations-pilot.md": "37d1e956595d303e7102201782d15f9e44af0d045c7d5877631a25077cf2e2da",
+    "docs/partner-ai/openai-teachers.md": "430c2f78341d5fa17e2a19d1b4f0e55d93c66cd3d806d19b89f9bf7b8dc7767a",
+    "docs/partner-ai/README.md": "7dbe155c3ffada0a8c2e1f0721199f44c1c1d5c9290bd95f3e98773e94096c01"
+  },
+  "coordinator": "Verified seven reference entries, public courses outside the inventory, provider cards, links and full guide counts.",
+  "fresh_context_ai": "Confirmed hashes, totals and generated provider HTML. Identified a stale roadmap milestone, now labeled historical with a separate current count.",
+  "limitations": "No human review, live labs, exam scheduling or enrollment."
+}

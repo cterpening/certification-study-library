@@ -34,6 +34,16 @@
           "vendor_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
           "exam_code": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9-]+$" },
           "title": { "type": "string", "minLength": 1 },
+          "reference": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["slug", "access"],
+            "properties": {
+              "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+              "access": { "type": "string", "minLength": 1 },
+              "library_key": { "type": "boolean" }
+            }
+          },
           "aliases": {
             "type": "array",
             "uniqueItems": true,
@@ -74,7 +84,7 @@
             }
           },
           "official_url": { "type": "string", "format": "uri" },
-          "status": { "enum": ["announced", "active", "beta", "legacy", "retirement-announced", "retired"] },
+          "status": { "enum": ["announced", "availability-unverified", "active", "beta", "legacy", "retirement-announced", "retired"] },
           "retirement_date": { "type": "string", "format": "date" },
           "retirement_scope": { "type": "string", "minLength": 1 },
           "retirement_source_url": { "type": "string", "format": "uri" },

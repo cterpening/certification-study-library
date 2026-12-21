@@ -9,20 +9,22 @@ each exam gets its own guide and counts separately. For example, the retiring
 Windows Server Hybrid Administrator credential has separate AZ-800 and AZ-801
 guides. CompTIA A+ will need a similar component-exam decision during inventory.
 
-The first wave is deliberately smaller than several vendors' complete catalogs.
+## Historical first-wave commitments
+
+The first wave was deliberately smaller than several vendors' complete catalogs.
 It gives the library meaningful cross-vendor coverage without promising dozens
 of thin pages before the source adapters and human-review process have been
 tested.
 
-| Vendor | Published now | First-wave guide target | Remaining in first wave | Scope note |
+| Vendor | Published in first wave | First-wave guide target | Remaining in first wave | Scope note |
 |---|---:|---:|---:|---|
 | GitHub | 5 | 5 | 0 | Complete current public certification family. |
 | Microsoft | 50 | 50 | 0 | Selected queue and September 1 live-catalog/lifecycle reconciliation complete. Excludes Microsoft Office Specialist and Microsoft Certified Educator. |
 | HashiCorp | 4 | 4 | 0 | Complete current Terraform and Vault certification catalog. |
 | Databricks | 7 | 7 | 0 | Complete current catalog: Data Analyst, both Data Engineer and Machine Learning levels, Generative AI Engineer, and Spark Developer. |
 | AWS | 14 | 14 | 0 | Complete September 1 indexed exam/version set. ANS-C01 retires December 31 with no replacement announced; MLA-C02 is an English beta scheduled as ME1-C02 beginning September 29. Microcredentials are out of scope. |
-| OpenAI | 0 guides / 1 limited-access reference | 1 conditional | 1 conditional | OpenAI Certified is documented but invite-only for eligible Enterprise/Edu workspaces. The dated AI Foundations map remains outside guide counts until OpenAI exposes a stable public blueprint and fuller assessment/lifecycle contract. The separate public Academy completion course is not the certification. |
-| Anthropic | 0 guides / 1 partner-gated reference | 0 public / 1 partner | 0 public | Claude Certified Architect, Foundations is publicly named and a dated partner reference is published, but its blueprint remains in Partner Academy. Public Claude Academy courses are mapped as preparation, not certification scope. Do not reconstruct gated objectives. |
+| OpenAI | 0 guides / 1 reference | 1 conditional | 1 conditional | The first wave covered AI Foundations. |
+| Anthropic | 0 guides / 1 reference | 0 public / 1 partner | 0 public | The first wave covered Claude Certified Architect, Foundations. |
 | Red Hat | 5 | 5 | 0 | Complete selected set: EX200, EX267, EX280, EX294, and EX378. |
 | CompTIA | 7 | 7 | 0 | Complete selected set: Tech+, both A+ V15 components, Network+, Security+, Linux+, and Cloud+. |
 | Linux Foundation | 5 | 5 | 0 | Selected first wave complete: LFCA, LFCS, CKA, CKAD, and CKS. The public catalog is much larger, so complete-catalog coverage is intentionally not a first-wave promise. |
@@ -40,13 +42,19 @@ until its live catalog can be independently enumerated from an official source.
 
 ## Library-wide publication status
 
-The first-wave table above preserves the original delivery commitment. The
-library has since expanded to **223 published guides across 26 vendors**, with
-only **three seed-only records** outside the published catalog. All three are
-legacy Splunk tracks retained for lifecycle history rather than assumed current
-study demand; no active seed remains unpublished.
+As of December 20, 2026 the [inventory](CERTIFICATION-INVENTORY.md) tracks
+**248 entries across 28 providers**. There are **229 full guides** across 26
+providers and 19 entries without full guides. Seven of those 19 have
+[certification references](partner-ai/README.md) covering five Anthropic exams
+and two OpenAI credentials. Four Claude exams have public domain outlines.
+Full guide publication requires task-level coverage and objective monitoring.
 
-| Vendor | Published guides | Seed-only records | Current roadmap state |
+### Historical 223-guide milestone
+
+The following table records the earlier milestone before the November and
+December additions.
+
+| Vendor | Published guides | Seed-only records | State at that milestone |
 |---|---:|---:|---|
 | AWS | 14 | 0 | Selected catalog complete |
 | Cisco | 4 | 0 | Selected catalog complete |
@@ -74,7 +82,7 @@ study demand; no active seed remains unpublished.
 | ServiceNow | 2 | 0 | Selected administrator/developer set complete |
 | Snowflake | 4 | 0 | Selected current/retired transition set complete |
 | Splunk | 11 | 3 legacy | All current tracks complete; legacy rows remain inventory-only |
-| **Total** | **223** | **3 legacy** | No active seed-only record remains; OpenAI and Anthropic remain separately documented conditional/gated references |
+| **Total** | **223** | **3 legacy** | Three legacy records remained outside the guide count |
 
 ## Current production order
 

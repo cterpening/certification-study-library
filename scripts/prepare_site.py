@@ -19,19 +19,16 @@ from study_material import exam_context
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_BUILD_DIR = ROOT / ".site-build"
 
-PARTNER_PAGES = (
-    ("Overview", "README"),
-    ("OpenAI AI Foundations", "openai-ai-foundations"),
-    ("Applied AI Foundations (Pilot)", "openai-applied-ai-foundations-pilot"),
-    ("ChatGPT Foundations for Teachers", "openai-teachers"),
-    ("OpenAI Academy pathways", "openai-academy"),
-    ("Claude Certified Associate, Foundations", "anthropic-claude-certified-associate-foundations"),
-    ("Claude Certified Developer, Foundations", "anthropic-claude-certified-developer-foundations"),
-    ("Claude Certified Developer, Professional", "anthropic-claude-certified-developer-professional"),
-    ("Claude Certified Architect, Foundations", "anthropic-claude-certified-architect-foundations"),
-    ("Claude Certified Architect, Professional", "anthropic-claude-certified-architect-professional"),
-    ("Claude Academy", "claude-academy"),
-)
+# Course resources appear alongside a provider's credentials, outside inventory counts.
+COURSE_PAGES = {
+    "openai": (
+        ("OpenAI Academy pathways", "openai-academy", "Public · ChatGPT account required"),
+        ("ChatGPT Foundations for Teachers", "openai-teachers", "Public · Coursera enrollment required"),
+    ),
+    "anthropic": (
+        ("Claude Academy", "claude-academy", "Public · Sign in to track progress"),
+    ),
+}
 
 PUBLIC_DOCUMENTS = (
     "docs/research/2026-11-24-key-terms.md",
@@ -320,7 +317,7 @@ PUBLIC_DOCUMENTS = (
     "docs/labs/gh-300.md",
     "docs/learning-journeys/README.md",
     "docs/learning-journeys/frontier-transformation-engineer.md",
-    *(f"docs/partner-ai/{slug}.md" for _, slug in PARTNER_PAGES),
+    "docs/partner-ai/README.md",
     "docs/PROJECT-BRIEF.md",
     "docs/PUBLISHING.md",
     "docs/ROADMAP.md",
@@ -509,36 +506,22 @@ LEVEL_ORDER = {level: index for index, (level, _, _) in enumerate(LEVEL_GROUPS)}
 
 REPOSITORY_URL = "https://github.com/cterpening/certification-study-library"
 
-PARTNER_REFERENCES = (
-    {
-        "provider": "OpenAI",
-        "title": "AI Foundations",
-        "path": "docs/partner-ai/openai-ai-foundations/",
-        "state": "🟠 Restricted access",
-        "summary": "Check Enterprise or Edu invitation requirements and compare the Applied AI Foundations pilot.",
-    },
-    {
-        "provider": "Anthropic",
-        "title": "Claude Certified Architect, Foundations",
-        "path": "docs/partner-ai/anthropic-claude-certified-architect-foundations/",
-        "state": "🟠 Restricted access",
-        "summary": "Practice the five published domains and check partner eligibility before scheduling.",
-    },
-    {
-        "provider": "OpenAI",
-        "title": "Academy pathways",
-        "path": "docs/partner-ai/openai-academy/",
-        "state": "🟢 Publicly available · 🔵 Course completion",
-        "summary": "Compare study times and exercises for Foundations, Codex and API courses.",
-    },
-    {
-        "provider": "Anthropic",
-        "title": "Claude Academy",
-        "path": "docs/partner-ai/claude-academy/",
-        "state": "🟢 Publicly available · 🔵 Course completion",
-        "summary": "Choose a public course for everyday use, API integration or production reviews.",
-    },
-)
+def attach_references(vendors, certifications):
+    """Use the inventory for titles, access rules and official credential links."""
+    by_id = {vendor["id"]: vendor for vendor in vendors}
+    for item in certifications:
+        if "reference" in item:
+            by_id[item["vendor_id"]].setdefault("references", []).append(item)
+    for vendor in vendors:
+        vendor["courses"] = COURSE_PAGES.get(vendor["id"], ())
+
+
+def reference_documents(vendors):
+    for vendor in vendors:
+        for item in vendor.get("references", []):
+            yield f"docs/partner-ai/{item['reference']['slug']}.md"
+        for _, slug, _ in vendor.get("courses", ()):
+            yield f"docs/partner-ai/{slug}.md"
 
 
 def read_json(path: Path) -> dict[str, object]:
@@ -582,13 +565,13 @@ def visible_vendors(
     exams: list[dict[str, object]],
     vendors: list[dict[str, object]] | None = None,
 ) -> list[dict[str, object]]:
-    """Return catalog-ordered providers that currently have published guides."""
+    """Return catalog-ordered providers that have published guides or references."""
 
     used_ids = {str(exam["vendor_id"]) for exam in exams}
     if vendors is None:
         ordered_ids = list(dict.fromkeys(str(exam["vendor_id"]) for exam in exams))
         return [{"id": item, "name": vendor_name(item)} for item in ordered_ids]
-    return [vendor for vendor in vendors if str(vendor.get("id")) in used_ids]
+    return [vendor for vendor in vendors if str(vendor.get("id")) in used_ids or vendor.get("references") or vendor.get("courses")]
 
 
 def yaml_string(value: str) -> str:
@@ -936,11 +919,21 @@ def render_homepage(
             escape(str(exam["code"]))
             for exam in sorted(vendor_exams, key=exam_sort_key)
         )
+        summary = []
+        if vendor_exams:
+            summary.append(f"{len(vendor_exams)} guides · {codes}")
+        references = vendor_record.get("references", [])
+        if references:
+            summary.append(f"{len(references)} certification references")
+            summary.extend(escape(item["exam_code"]) for item in references
+                           if not item["reference"].get("library_key"))
+        if vendor_record.get("courses"):
+            summary.append("Public courses")
         track_cards.append(
             f"""<a class="track-card track-card--{vendor_id}" href="exams/{vendor_id}/">
   <span class="track-card__eyebrow">Browse by provider</span>
   <strong>{escape(label)}</strong>
-  <span>{len(vendor_exams)} guides · {codes}</span>
+  <span>{" · ".join(summary)}</span>
 </a>"""
         )
 
@@ -949,33 +942,52 @@ def render_homepage(
         render_collection_card(collection, exams_by_code=exams_by_code)
         for collection in collections
     )
-    reference_cards = render_partner_reference_cards()
     return (
         template.replace("{{GUIDE_COUNT}}", str(len(exams)))
         .replace("{{CERTIFICATION_COUNT}}", str(certification_count))
         .replace("{{SOURCE_COUNT}}", str(source_count))
         .replace("{{TRACK_CARDS}}", "\n".join(track_cards))
-        .replace("{{REFERENCE_CARDS}}", reference_cards)
         .replace("{{COLLECTION_CARDS}}", collection_cards)
         .replace("{{GENERATED_DATE}}", date.today().isoformat())
     )
 
 
-def render_partner_reference_cards(page_prefix: str = "") -> str:
-    """Render visible, state-labeled cards for non-blueprint partner references."""
+def render_reference_groups(vendor, prefix, heading_level):
+    """Use the same card layout as guides without implying a blueprint review."""
+    def card(title, slug, label, access, official=None):
+        href = f"{prefix}docs/partner-ai/{slug}/"
+        heading = heading_level + 1
+        action = "Open reference" if official else "Explore course options"
+        listing = f'<a href="{escape(official)}">Official listing ↗</a>' if official else ""
+        return f"""<article class="exam-card">
+  <div class="exam-card__topline">
+    <span class="exam-code">{escape(label)}</span>
+    <span class="vendor-tag vendor-tag--{escape(vendor['id'])}">{escape(vendor['name'])}</span>
+  </div>
+  <h{heading} class="exam-card__title"><a href="{href}">{escape(title)}</a></h{heading}>
+  <div class="exam-card__meta"><span>{escape(access)}</span></div>
+  <div class="exam-card__actions">
+    <a class="exam-card__primary" href="{href}">{action}</a>
+    {listing}
+  </div>
+</article>"""
 
-    cards = []
-    for reference in PARTNER_REFERENCES:
-        provider = str(reference["provider"])
-        provider_id = provider.casefold().replace(" ", "-")
-        cards.append(
-            f"""<a class="track-card track-card--{escape(provider_id)}" href="{escape(page_prefix + str(reference['path']), quote=True)}">
-  <span class="track-card__eyebrow">{escape(str(reference['state']))}</span>
-  <strong>{escape(provider)} — {escape(str(reference['title']))}</strong>
-  <span>{escape(str(reference['summary']))}</span>
-</a>"""
-        )
-    return "\n".join(cards)
+    references = []
+    for item in vendor.get("references", []):
+        ref = item["reference"]
+        label = "Reference" if ref.get("library_key") else item["exam_code"]
+        references.append(card(item["title"], ref["slug"], label, ref["access"], item["official_url"]))
+    courses = [card(title, slug, "Course completion", access)
+               for title, slug, access in vendor.get("courses", ())]
+    sections = []
+    for title, cards in [("Certification references", references), ("Public courses", courses)]:
+        if cards:
+            sections.append(f"""{'#' * heading_level} {title}
+
+<div class="exam-grid">
+{chr(10).join(cards)}
+</div>""")
+    return "\n\n".join(sections)
 
 
 def render_catalog(
@@ -996,6 +1008,7 @@ def render_catalog(
             heading_level=3,
             vendors=vendors,
         )
+        groups += "\n\n" + render_reference_groups(vendor_record, "../", 3)
         sections.append(
             f"""## {vendor} {{#{vendor_id}}}
 
@@ -1016,13 +1029,7 @@ Every guide starts with the official blueprint, carries a visible review state, 
 
 Use global search when you know the concept but not the exam. Use the vendor sections below when you want to work through one certification.
 
-## Certification references
-
-[Compare all OpenAI and Claude credentials](../docs/partner-ai/README.md). These references cover public courses, invitation requirements and five partner exams. They are separate from the guide count.
-
-<div class="track-grid">
-{render_partner_reference_cards(page_prefix="../")}
-</div>
+Certification references summarize access and available preparation while full guide coverage is pending. Public courses are listed separately within each provider.
 
 {chr(10).join(sections)}
 """
@@ -1041,17 +1048,25 @@ def render_vendor_catalog(
         heading_level=2,
         vendors=vendors,
     )
+    title = f"{vendor} study guides" if groups else f"{vendor} certifications"
+    intro = (
+        "Guides are grouped by editorial learning level, then sorted by exam code."
+        if groups else "These references cover eligibility and preparation. Full study guides are pending."
+    )
+    if vendor_record.get("references"):
+        intro += " [Compare access requirements](../docs/partner-ai/README.md)."
+    groups += "\n\n" + render_reference_groups(vendor_record, "../../", 2)
     return f"""---
-title: {vendor} study guides
-description: Browse the independent {vendor} certification study guides in the library.
+title: {title}
+description: Browse independent certification study resources for {vendor}.
 hide:
   - toc
   - edit
 ---
 
-# {vendor} study guides
+# {title}
 
-Guides are grouped by editorial learning level, then sorted naturally by exam code. These levels are wayfinding aids, not vendor-issued designations. The collections section offers a second, overlapping view based on what you want to learn.
+{intro}
 
 {groups}
 """
@@ -1161,8 +1176,6 @@ def render_nav(
             "  - Partner learning journeys:",
             "      - Overview: docs/learning-journeys/README.md",
             "      - Frontier Transformation Engineer: docs/learning-journeys/frontier-transformation-engineer.md",
-            "  - Partner AI references:",
-            *(f"      - {label}: docs/partner-ai/{slug}.md" for label, slug in PARTNER_PAGES),
             "  - Places to learn: docs/LEARNING-RESOURCES.md",
             "  - Certification lifecycle: docs/CERTIFICATION-LIFECYCLE.md",
             "  - About:",
@@ -1204,6 +1217,7 @@ def render_certification_inventory(
     )
     status_labels = {
         "announced": "Announced",
+        "availability-unverified": "Availability unverified",
         "active": "Active",
         "beta": "Beta",
         "legacy": "Legacy",
@@ -1216,7 +1230,7 @@ def render_certification_inventory(
         (
             f"This catalog lists all **{len(certifications)} entries** in the "
             "repository certification inventory, including credentials without "
-            "a complete study guide."
+            "a complete study guide. References provide preparation and access details. Library keys are local identifiers."
         ),
         "",
         (
@@ -1259,8 +1273,15 @@ def render_certification_inventory(
                 if guide
                 else "Not published"
             )
+            code = item["exam_code"]
+            if ref := item.get("reference"):
+                if ref.get("library_key"):
+                    code = f"{code} (library key)"
+                status += " · " + ref["access"].replace("|", "\\|")
+                link = f"[Open reference](../docs/partner-ai/{ref['slug']}.md)"
+                guide_link = f"{guide_link} · {link}" if guide else link
             lines.append(
-                f"| {item['exam_code']} | {title} | {status} | "
+                f"| {code} | {title} | {status} | "
                 f"[Official listing](<{official_url}>) | {guide_link} |"
             )
         lines.append("")
@@ -1337,7 +1358,8 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
         published_sources.append(relative_path)
         published_sources.extend(stage_guide_diagrams(root, docs_dir, exam, guide_markdown))
 
-    for relative_path in PUBLIC_DOCUMENTS:
+    attach_references(vendors, certifications)
+    for relative_path in (*PUBLIC_DOCUMENTS, *reference_documents(vendors)):
         if relative_path in published_sources:
             continue
         source = ensure_public_source(root, relative_path)

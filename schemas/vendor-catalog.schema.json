@@ -17,7 +17,7 @@
           "name": { "type": "string", "minLength": 1 },
           "credential_platform": { "type": "string" },
           "certification_url": { "type": "string", "format": "uri" },
-          "objective_adapter": { "type": "string", "pattern": "^[a-z0-9-]+$" }
+          "objective_adapter": { "type": ["string", "null"], "pattern": "^[a-z0-9-]+$" }
         }
       }
     }

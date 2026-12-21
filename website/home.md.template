@@ -46,16 +46,6 @@ hide:
 {{TRACK_CARDS}}
 </div>
 
-<div class="section-heading section-heading--compact">
-  <p class="section-heading__eyebrow">OpenAI and Anthropic</p>
-  <h2>Which AI credentials can you earn?</h2>
-  <p><a href="docs/partner-ai/">Compare all five Claude exams, OpenAI credentials and public courses</a> to see what you can start today and where you need an invitation or a partner account.</p>
-</div>
-
-<div class="track-grid">
-{{REFERENCE_CARDS}}
-</div>
-
 <div class="section-heading">
   <p class="section-heading__eyebrow">A transparent study method</p>
   <h2>Depth you can inspect</h2>

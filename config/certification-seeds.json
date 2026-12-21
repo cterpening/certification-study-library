@@ -247,6 +247,20 @@
       "catalog_url": "https://learn.microsoft.com/en-us/credentials/certifications/microsoft-office-specialist-expert-m365-apps/",
       "selection": "Named upcoming exams on Microsoft Office Specialist credential requirements, cross-checked with the Certiport delivery portfolio.",
       "last_verified": "2026-11-20"
+    },
+    {
+      "id": "anthropic-certifications",
+      "vendor_id": "anthropic",
+      "catalog_url": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+      "selection": "Five partner exams listed in the FAQ. Booking for Developer Professional remains unverified.",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "id": "openai-certifications",
+      "vendor_id": "openai",
+      "catalog_url": "https://openai.com/index/openai-certificate-courses/",
+      "selection": "AI Foundations and the separately evidenced Applied AI Foundations pilot. Public course badges are excluded.",
+      "last_verified": "2026-12-20"
     }
   ],
   "certifications": [
@@ -3136,6 +3150,142 @@
           "https://publish-p93462-e887935.adobeaemcloud.com/content/dam/GenAIGES-C03FAQS.pdf"
         ],
         "notes": "Snowflake schedules GES-C03 for January 20, 2027. Check delivery and objectives before using the new exam code."
+      }
+    },
+    {
+      "vendor_id": "anthropic",
+      "exam_code": "CCAO-F",
+      "title": "Claude Certified Associate – Foundations",
+      "official_url": "https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification",
+      "status": "active",
+      "source_id": "anthropic-certifications",
+      "reference": {
+        "slug": "anthropic-claude-certified-associate-foundations",
+        "access": "Partner Network membership required"
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://anthropic-partners.skilljar.com/page/faq-certifications"
+        ],
+        "notes": "Partner Network membership required."
+      }
+    },
+    {
+      "vendor_id": "anthropic",
+      "exam_code": "CCDV-F",
+      "title": "Claude Certified Developer – Foundations",
+      "official_url": "https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification",
+      "status": "active",
+      "source_id": "anthropic-certifications",
+      "reference": {
+        "slug": "anthropic-claude-certified-developer-foundations",
+        "access": "Partner Network membership required"
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://anthropic-partners.skilljar.com/page/faq-certifications"
+        ],
+        "notes": "Partner Network membership required."
+      }
+    },
+    {
+      "vendor_id": "anthropic",
+      "exam_code": "CLAUDE-DEVELOPER-PROFESSIONAL",
+      "title": "Claude Certified Developer – Professional",
+      "official_url": "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification",
+      "status": "availability-unverified",
+      "source_id": "anthropic-certifications",
+      "reference": {
+        "slug": "anthropic-claude-certified-developer-professional",
+        "access": "Partner Network membership required · Booking unverified",
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://anthropic-partners.skilljar.com/page/faq-certifications"
+        ],
+        "notes": "Partner Network membership required · Booking unverified. The identifier is a library key."
+      }
+    },
+    {
+      "vendor_id": "anthropic",
+      "exam_code": "CCAR-F",
+      "title": "Claude Certified Architect – Foundations",
+      "official_url": "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
+      "status": "active",
+      "source_id": "anthropic-certifications",
+      "reference": {
+        "slug": "anthropic-claude-certified-architect-foundations",
+        "access": "Partner Network membership required"
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://anthropic-partners.skilljar.com/page/faq-certifications"
+        ],
+        "notes": "Partner Network membership required."
+      }
+    },
+    {
+      "vendor_id": "anthropic",
+      "exam_code": "CCAR-P",
+      "title": "Claude Certified Architect – Professional",
+      "official_url": "https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification",
+      "status": "active",
+      "source_id": "anthropic-certifications",
+      "reference": {
+        "slug": "anthropic-claude-certified-architect-professional",
+        "access": "Partner Network membership required"
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://anthropic-partners.skilljar.com/page/faq-certifications"
+        ],
+        "notes": "Partner Network membership required."
+      }
+    },
+    {
+      "vendor_id": "openai",
+      "exam_code": "OPENAI-AI-FOUNDATIONS",
+      "title": "AI Foundations",
+      "official_url": "https://openai.com/index/openai-certificate-courses/",
+      "status": "availability-unverified",
+      "source_id": "openai-certifications",
+      "reference": {
+        "slug": "openai-ai-foundations",
+        "access": "OpenAI Certified requires a workspace invitation · Confirm credential availability",
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://help.openai.com/en/articles/20001151-openai-certified-app"
+        ],
+        "notes": "OpenAI Certified requires a workspace invitation · Confirm credential availability. The identifier is a library key."
+      }
+    },
+    {
+      "vendor_id": "openai",
+      "exam_code": "OPENAI-APPLIED-AI-FOUNDATIONS-PILOT",
+      "title": "Applied AI Foundations (Pilot) Certification",
+      "official_url": "https://www.credly.com/embedded_badge/59e38c7b-6afa-4da2-9ddd-4537e52837db",
+      "status": "availability-unverified",
+      "source_id": "openai-certifications",
+      "reference": {
+        "slug": "openai-applied-ai-foundations-pilot",
+        "access": "Pilot credential issued · Current enrollment unverified",
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-20",
+        "source_urls": [
+          "https://www.credly.com/embedded_badge/59e38c7b-6afa-4da2-9ddd-4537e52837db"
+        ],
+        "notes": "Pilot credential issued · Current enrollment unverified. The identifier is a library key."
       }
     }
   ]
