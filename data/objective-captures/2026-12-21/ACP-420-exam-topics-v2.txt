@@ -1,0 +1,243 @@
+# Captured public source text
+# Source URL: https://assets.ctfassets.net/xkfunaz6zr9g/4hdJr7OSlHjFPefoR6LWvz/fc2dfb84f7e68bbc4f1648ad440a64a6/acp-420-managing-service-projects-for-cloud.pdf
+# Captured: 2026-12-21
+# Extraction: Text extraction preserves wording, order, and line breaks; trailing horizontal whitespace is removed.
+
+Exam Topics: ACP-420 Managing Service Projects for Cloud
+V2 | April 2025
+1. Distinguish among users, project roles, and permissions ~ 16% of
+the exam
+01.01 Define users, project roles, and permissions
+Define external users and roles (customer, stakeholder, reporter,
+organization, request participant).
+Define internal users and roles (agent, assignee, collaborator, watcher,
+project admin, Jira admin, org admin).
+Distinguish among the types of JSM Cloud permissions (product access,
+global permissions, permission scheme, customer permissions,
+knowledge base permissions).
+01.02 Manage customers and organizations
+Describe permissions regarding customer sign-up.
+Describe global settings (customer access w/o login, etc.).
+Set Customer permissions regarding channel access and customer
+sharing of requests.
+Manage customer and organization detail fields.
+01.03 Manage team members
+Add and remove agents and collaborators to a project using the “Service
+Desk Team” project role.
+Add a collaborator to facilitate internal discussion on tickets.
+Manage project permissions using project role assignment.
+Set the project lead and default assignee.
+Sections and Objectives
+
+Manage how assignees are set on requests (manually, project default
+assignee, component lead, preset value for assignee on request form,
+automation).
+Use project roles in issue-level security to restrict ticket access.
+Troubleshoot access issues with product, project, permission, issue-level
+access.
+2. Configure agent facing features ~ 19% of the exam
+02.01 Recommend and troubleshoot queue configuration
+Translate team and customer requirements into queue configurations to
+manage incoming requests.
+Create, configure, and reorder queues.
+Group queues by Priority groups and “Other.”
+Create JQL statements for queue filters, using SLA functions.
+Troubleshoot queue configurations.
+02.02 Configure SLAs
+Describe the purpose of SLAs.
+Translate team and customer requirements into SLA configurations.
+Configure SLAs with conditions, goals, and calendars.
+Troubleshoot SLA configurations.
+02.03 Enable and Disable Features
+Toggle features on and off from the Feature tab.
+Enable the board and calendar to enhance visibility of work.
+Describe when to enable service requests, incidents, problems, changes,
+and post-incident reviews.
+Manage alert notifications through on-call rotations, scheduling features,
+and alert escalations.
+Coordinate incident response with chat tools.
+Assign alert priorities to incident priorities.
+
+Test new features in the Feature lab.
+02.04 Configure on-call functionality
+Build and manage on-call schedules.
+Define rotations and set routing rules.
+Set escalation policies.
+Set alert policies.
+3. Utilize specialized capabilities for adding context to tickets ~ 9% of
+the exam
+03.01 Utilize Assets to track company assets and configuration
+items
+Utilize, but not configure, object schemas, object types, objects, and
+attributes.
+Reference Assets-related custom fields in request types, forms, queues,
+etc.
+03.02 Manage Services using JSM
+Enable Services within the Features tab.
+Add and remove services to incidents and changes.
+Utilize Service and Service Affected fields on request types.
+Configure Services (Service relationship, tier, service owners, change
+approvers, responders, and stakeholders).
+Use service tiers as triggers in automation and alerts.
+
+03.03 Manage Products and Entitlements using JSM
+Enable Products and Entitlements within the Features tab.
+Add Entitlements to customers and organizations.
+Add Entitlement field to request types to show entitlement and product
+details on tickets.
+Make the Entitlement field a required field to restrict requests to only
+customers and organizations with the correct product entitlements.
+4. Configure customer facing features ~ 21% of the exam
+04.01 Configure request types
+Describe how issue types are associated with request types.
+Create and delete request types.
+Add request types to portal groups.
+Remove portal groups from a request type to hide it from the portal.
+Manage request type name, description, icon, and work category.
+Add, remove, and reorder fields.
+Set field display name and description.
+Define the required fields in field configuration versus in request type.
+Set default values and hide from portal.
+Define fields to be included in the screen scheme for a request type.
+Distinguish field layout for customers versus agents.
+Customize workflow status name shown to customer.
+Restrict specific request types to a subset of individuals or groups who
+are customers within a project.
+04.02 Configure forms
+Create a form using a blank form or template (structure the form with
+bullets, tables, quotes, and layouts).
+Organize forms using sections and conditional logic.
+
+Configure form fields behavior, including default response and linked Jira
+fields.
+Add translations to forms.
+Attach forms to request types (manually or via automation).
+Create shareable links.
+Manage the form preferences that affect how a form behaves.
+Keep this form open for edits.
+Save a PDF version of this form each time it's resubmitted.
+Lock this form once it's submitted so only admins can edit.
+Show this form as recommended when selecting from a list of existing
+forms.
+04.03 Configure and manage email requests
+Add custom email accounts.
+Manage the request type used for email submissions.
+Manage domains using allowlist and blocklist.
+Disable email requests.
+04.04 Manage workflows
+View the workflow used by a request type.
+Explain the benefits of approval steps and transitions visible in the
+customer portal.
+Set up a pre-set list of approvers.
+Allow customers to choose approvers.
+5. Configure the customer portal and notifications ~ 12% of the exam
+05.01 Configure and manage the customer portal
+Configure and brand the customer portal.
+Add announcements to portal.
+Enable agents to add announcements to the portal.
+Configure widget settings.
+
+Manage portal groups.
+Configure help content links to external resources.
+Manage default and additional languages for agents and customers.
+Manage translations (portal, request types, customer notifications, and
+email templates).
+05.02 Configure Virtual Agent
+Set the virtual agent default request type.
+Create Intents to represent a specific problem, question, or request that
+the virtual agent can help resolve.
+Modify text for Standard flows (Greet, Escalate, Resolve, Match intent,
+and Auto-close).
+Enable Atlassian Intelligence answers to utilize knowledge base articles
+to generate virtual agent responses.
+Analyze the virtual agent's previous conversations.
+05.03 Configure and troubleshoot notifications and canned
+responses
+Identify the events that can be configured to trigger a customer
+notification.
+Enable and disable customer notifications per event.
+Modify customer notification subject lines and content.
+Distinguish between customer and internal notification types.
+Create shared canned responses.
+ 6. Manage the knowledge base ~ 5% of the exam
+06.01 Configure and troubleshoot knowledge base connections and
+permissions
+Link and unlink Confluence spaces to a service project.
+Manage knowledge base viewing and editing permissions in JSM
+configuration.
+
+06.02 Evaluate methods to create, organize, and share knowledge
+base content
+Set up article suggestions per request type.
+Restrict articles shown in request type to specific labels.
+7. Configure reporting ~ 7% of the exam
+07.01 Create and optimize JQL queries to filter, sort, and automate
+ticket management
+Create JQL queries with JSM-specific functions (such as approved,
+breached, entitlement product).
+Save JQL queries as filters and share with users.
+Utilize Atlassian Intelligence to assist with creating JQL queries.
+07.02 Design, manage, and enhance custom reports and
+dashboards
+Configure JSM custom series.
+Design and manage dashboards, including utilizing JSM gadgets.
+Manage customer satisfaction configuration.
+Analyze SLA performance, customer satisfaction, and knowledge base
+reports to make the appropriate modifications to the project settings.
+8. Manage automation rules ~ 11% of the exam
+08.01 Recommend automation rules to meet business
+requirements
+Determine utilizing automation rules for repetitive tasks such as
+updating fields, assigning tasks, and sending notifications.
+Determine utilizing automation rules to alert agents about SLA breaches
+or pending breaches.
+Determine when to use automation rules in place of internal and
+customer notifications for more relevant communication.
+
+Determine utilizing automation rules to update an Asset status attribute
+when a Jira ticket goes to a certain status.
+08.02 Configure automation rules
+Create and configure custom and template-based automation rules.
+Configure automation rules to auto-resolve and auto-close tickets.
+Configure automation rules to send notifications for status updates,
+email reminders, and alerts.
+Configure rule execution components (triggers, conditions, actions,
+branch rule).
+Implement JSM-specific triggers, conditions, and actions.
+Triggers:
+Approval completed
+Approval required
+Object (created, updated, deleted)
+SLA threshold breached
+Forms submitted
+Conditions:
+Affected services condition
+Forms attached
+AQL condition 
+Actions:
+Assets action
+Add service project customer
+Create incident
+Edit request type
+Approve/decline request
+Create issue with a request type
+Create object
+Lookup objects
+
+Edit object
+Attach forms
+Copy forms
+Use smart values to manipulate lists, strings, dates, numbers, and
+variables.
+Enable and disable rules.
+Organize rules with labels.
+Use Atlassian Intelligence to generate automation rules.
+08.03 Analyze and troubleshoot automation rules
+Recognize implications of configuring an automation rule for a single
+project versus multiple projects.
+Troubleshoot errors using the audit log (including the use of the log
+action function) and the automation service status page.
+Transfer ownership of automation rules to receive updates on errors that
+occur during rule execution.
+Analyze Performance Insights to evaluate scalability, service limit risks,
+and overall performance of automation rules.

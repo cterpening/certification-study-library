@@ -287,8 +287,8 @@
       "id": "veeam-intake",
       "vendor_id": "veeam",
       "catalog_url": "https://www.veeam.com/support/training/vmce-certification.html",
-      "selection": "Selected credential reference for Veeam Certified Engineer+. Scope limited to this listing.",
-      "last_verified": "2026-12-20"
+      "selection": "Selected public listing reviewed December 21, 2026 for Veeam Certified Security Expert. Scope, access and page visibility limits are recorded in the dated operations packet.",
+      "last_verified": "2026-12-21"
     },
     {
       "id": "juniper-intake",
@@ -322,15 +322,15 @@
       "id": "gitlab-intake",
       "vendor_id": "gitlab",
       "catalog_url": "https://university.gitlab.com/pages/ubs-certifications",
-      "selection": "Selected credential reference for GitLab Certified Fundamentals Associate. Scope limited to this listing.",
-      "last_verified": "2026-12-20"
+      "selection": "Selected public listing reviewed December 21, 2026 for GitLab Certified CI/CD Associate, GitLab Certified Security Associate. Scope, access and page visibility limits are recorded in the dated operations packet.",
+      "last_verified": "2026-12-21"
     },
     {
       "id": "atlassian-intake",
       "vendor_id": "atlassian",
       "catalog_url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
-      "selection": "Selected credential reference for Jira Administration for Cloud. Scope limited to this listing.",
-      "last_verified": "2026-12-20"
+      "selection": "Selected public listing reviewed December 21, 2026 for Atlassian Cloud Organization Admin, Managing Jira Projects for Cloud, Managing Jira Service Projects for Cloud, Confluence Administration for Cloud. Scope, access and page visibility limits are recorded in the dated operations packet.",
+      "last_verified": "2026-12-21"
     },
     {
       "id": "peoplecert-intake",
@@ -3743,13 +3743,12 @@
         "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud",
-          "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
-          "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud"
+          "https://community.atlassian.com/learning/certifications/managing-jira-projects-for-cloud-certification",
+          "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud"
         ],
-        "notes": "Atlassian announces a new exam version for January 2027. Recheck the revised topics then. Managing Jira Service Projects for Cloud has its own certification page."
+        "notes": "ACP-620 is scheduled for retirement in January 2027. Atlassian says selected content moves into a revised Jira Administration for Cloud exam. Confirm the appointment code and current version."
       }
     },
     {
@@ -4384,6 +4383,185 @@
       "official_url": "https://docs.broadcom.com/doc/vcdx-architect-exam-blueprint",
       "status": "active",
       "source_id": "vmware-intake"
+    },
+    {
+      "vendor_id": "atlassian",
+      "exam_code": "ATLAS-ORG-ADMIN",
+      "title": "Atlassian Cloud Organization Admin",
+      "official_url": "https://community.atlassian.com/learning/certifications/atlassian-cloud-organization-admin",
+      "status": "active",
+      "source_id": "atlassian-intake",
+      "reference": {
+        "section": "references",
+        "slug": "atlassian",
+        "access": "Public exam listing includes scheduling. Verify which edition applies to your appointment.",
+        "source_urls": [
+          "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud",
+          "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-21",
+        "source_urls": [
+          "https://community.atlassian.com/learning/certifications/atlassian-cloud-organization-admin"
+        ],
+        "notes": "No announcement observed in selected evidence."
+      }
+    },
+    {
+      "vendor_id": "atlassian",
+      "exam_code": "ACP-620",
+      "title": "Managing Jira Projects for Cloud",
+      "official_url": "https://community.atlassian.com/learning/certifications/managing-jira-projects-for-cloud-certification",
+      "status": "active",
+      "source_id": "atlassian-intake",
+      "reference": {
+        "section": "references",
+        "slug": "atlassian",
+        "access": "Public exam listing includes scheduling. Verify which edition applies to your appointment.",
+        "source_urls": [
+          "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud",
+          "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-21",
+        "source_urls": [
+          "https://community.atlassian.com/learning/certifications/managing-jira-projects-for-cloud-certification"
+        ],
+        "notes": "Retires January 2027. Selected content moves to the updated Jira Administration for Cloud exam then. No specific day established."
+      }
+    },
+    {
+      "vendor_id": "atlassian",
+      "exam_code": "ACP-420",
+      "title": "Managing Jira Service Projects for Cloud",
+      "official_url": "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud",
+      "status": "active",
+      "source_id": "atlassian-intake",
+      "reference": {
+        "section": "references",
+        "slug": "atlassian",
+        "access": "Public exam listing includes scheduling. Verify which edition applies to your appointment.",
+        "source_urls": [
+          "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud",
+          "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-21",
+        "source_urls": [
+          "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud"
+        ],
+        "notes": "No announcement observed in selected evidence."
+      }
+    },
+    {
+      "vendor_id": "atlassian",
+      "exam_code": "ACP-220",
+      "title": "Confluence Administration for Cloud",
+      "official_url": "https://community.atlassian.com/learning/certifications/confluence-admin-certification",
+      "status": "active",
+      "source_id": "atlassian-intake",
+      "reference": {
+        "section": "references",
+        "slug": "atlassian",
+        "access": "Public exam listing includes scheduling. Verify which edition applies to your appointment.",
+        "source_urls": [
+          "https://community.atlassian.com/learning/certifications/jira-administration-for-cloud",
+          "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-21",
+        "source_urls": [
+          "https://community.atlassian.com/learning/certifications/confluence-admin-certification"
+        ],
+        "notes": "No announcement observed in selected evidence."
+      }
+    },
+    {
+      "vendor_id": "veeam",
+      "exam_code": "VMCSE",
+      "title": "Veeam Certified Security Expert",
+      "official_url": "https://www.veeam.com/support/training/vmce-certification.html",
+      "status": "active",
+      "source_id": "veeam-intake",
+      "reference": {
+        "section": "references",
+        "slug": "veeam",
+        "access": "Required training precedes the proctored VMCE+ exam. Sign in to Veeam to schedule through Pearson.",
+        "source_urls": [
+          "https://www.veeam.com/support/training/vmce-certification.html",
+          "https://www.veeam.com/support/training/vmce-training-faq.html"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-21",
+        "source_urls": [
+          "https://www.veeam.com/support/training/vmce-certification.html"
+        ],
+        "notes": "No announcement observed in selected evidence."
+      }
+    },
+    {
+      "vendor_id": "gitlab",
+      "exam_code": "GITLAB-CICD-ASSOCIATE",
+      "title": "GitLab Certified CI/CD Associate",
+      "official_url": "https://university.gitlab.com/courses/gitlab-certified-cicd-associate",
+      "status": "active",
+      "source_id": "gitlab-intake",
+      "reference": {
+        "section": "references",
+        "slug": "gitlab",
+        "access": "Online and unproctored. The published exam window is 14 days from registration.",
+        "source_urls": [
+          "https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate",
+          "https://university.gitlab.com/pages/ubs-certifications"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-21",
+        "source_urls": [
+          "https://university.gitlab.com/courses/gitlab-certified-cicd-associate"
+        ],
+        "notes": "Legacy transition described generally. No explicit Git to Fundamentals equivalence or retirement verified."
+      }
+    },
+    {
+      "vendor_id": "gitlab",
+      "exam_code": "GITLAB-SECURITY-ASSOCIATE",
+      "title": "GitLab Certified Security Associate",
+      "official_url": "https://university.gitlab.com/courses/gitlab-certified-security-associate",
+      "status": "active",
+      "source_id": "gitlab-intake",
+      "reference": {
+        "section": "references",
+        "slug": "gitlab",
+        "access": "Online and unproctored. The published exam window is 14 days from registration.",
+        "source_urls": [
+          "https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate",
+          "https://university.gitlab.com/pages/ubs-certifications"
+        ],
+        "library_key": true
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-21",
+        "source_urls": [
+          "https://university.gitlab.com/courses/gitlab-certified-security-associate"
+        ],
+        "notes": "Legacy transition described generally. No explicit Git to Fundamentals equivalence or retirement verified."
+      }
     }
   ]
 }

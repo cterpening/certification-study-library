@@ -1,31 +1,39 @@
-# Jira Administration for Cloud
+# Atlassian Cloud certification study guides
 
-**Atlassian** · Library lookup key **JIRA-CLOUD-ADMIN** · December 20, 2026
+**Atlassian** · Public evidence checked December 21, 2026
 
-> **Independent AI-assisted reference** · Public evidence checked. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
+> **Independent AI-assisted references.** Each linked guide targets its own credential and published domain outline. The issuer controls eligibility, delivery, scoring, and current assessment content. **VERIFY CURRENT** appointment edition and plan-sensitive product behavior with Atlassian.
 
-[Study guide with domain exercises and answer key](../../guides/JIRA-CLOUD-ADMIN-jira-administration-for-cloud.md)
+## Jira Administration for Cloud
 
-## Access and scope
+[Official certification listing](https://community.atlassian.com/learning/certifications/jira-administration-for-cloud) · [Study guide with domain exercises and answer key](../../guides/JIRA-CLOUD-ADMIN-jira-administration-for-cloud.md)
 
-Public exam listing includes scheduling. Verify which edition applies to your appointment.
+This guide covers Jira Cloud administration. Atlassian announced a revised exam for January 2027. Recheck the edition and topic outline for your appointment.
 
-Configure and manage Jira Cloud as a Jira administrator.
+## Atlassian Cloud Organization Admin
 
-## Practice scenario
+[Official certification listing](https://community.atlassian.com/learning/certifications/atlassian-cloud-organization-admin) · [Organization Admin study guide](../../guides/ATLAS-ORG-ADMIN-atlassian-cloud-organization-admin.md)
 
-Model two projects that share a workflow. Identify which settings can change for one team without affecting the other and propose a verification plan.
+This is a separate organization, site, app, user-access, and Atlassian Guard credential. The public listing gives four domains and weights. Detailed subobjective IDs, formal prerequisites, and assessment code were not confirmed in the captured issuer page.
 
-Related study for comparison — [SERVICENOW-CSA · ServiceNow Certified System Administrator](../../guides/SERVICENOW-CSA-servicenow-certified-system-administrator.md). This is optional background. The practice scenario is independent of the issuer’s assessment.
+## Managing Jira Projects for Cloud · ACP-620
 
-## What to recheck
+[Official certification listing and detailed topic outline](https://community.atlassian.com/learning/certifications/managing-jira-projects-for-cloud-certification) · [ACP-620 study guide](../../guides/ACP-620-managing-jira-projects-for-cloud.md)
 
-Atlassian announces a new exam version for January 2027. Recheck the revised topics then. Managing Jira Service Projects for Cloud has its own certification page.
+Atlassian states this exam will retire in January 2027 and selected content will move into the revised Jira Administration for Cloud exam. No exact retirement day was found. Its certification listing publishes fixed domain percentages, while the August 2026 ACP-620 V3 PDF gives percentage ranges that differ. Both records are preserved in the guide as an unresolved issuer-source discrepancy.
 
-**Evidence confidence** · High for public scope and published route. Booking untested. This reference covers selected topics only. No enrollment or lab was performed.
+## Managing Jira Service Projects for Cloud · ACP-420
 
-## Official sources
+[Official certification listing and detailed topic outline](https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud) · [ACP-420 study guide](../../guides/ACP-420-managing-jira-service-projects-for-cloud.md)
 
-- [Credential listing or guide · community.atlassian.com](<https://community.atlassian.com/learning/certifications/jira-administration-for-cloud>)
-- [Program and registration information · community.atlassian.com](<https://community.atlassian.com/learning/hub/prepare-for-a-certification>)
-- [Additional issuer evidence · community.atlassian.com](<https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud>)
+The captured outline covers service-project roles and permissions, agent features, Assets and Services, customer-facing intake, portal and notifications, knowledge base, reporting, and automation. Product availability can change with plan and rollout.
+
+## Confluence Administration for Cloud · ACP-220
+
+[Official certification listing and detailed topic outline](https://community.atlassian.com/learning/certifications/confluence-admin-certification) · [ACP-220 study guide](../../guides/ACP-220-confluence-administration-for-cloud.md)
+
+The outline covers permissions, site configuration, security and data management, look and feel, space setup, content administration, automation, and site performance. The issuer's displayed domain weights total 99%; they are preserved without normalization.
+
+## Evidence and limits
+
+Formal prerequisites were not verified for these credentials unless the linked guide says otherwise. The site lists selected study entry points, not a complete course catalog. Booking, paid training, account access, and live product changes were not tested.

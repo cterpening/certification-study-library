@@ -18,6 +18,30 @@ SPEC.loader.exec_module(monitor)
 
 
 class ProviderOutlineTests(unittest.TestCase):
+    def test_atlassian_escaped_exam_topics_and_lifecycle_are_fingerprinted(self):
+        body = ('<title>Earn exam certification | Learning - Atlassian Community</title>'
+                '<p>Exam details</p><p>This exam will be retired in January 2027.</p>'
+                '<script>{\\"examTopics\\":[\\"Access - 25%\\",\\"Policies - 75%\\"]}</script>')
+        outline = monitor.provider_outline(body)
+        self.assertIn("Access - 25%", outline)
+        self.assertIn("This exam will be retired in January 2027.", outline)
+        self.assertTrue(monitor.provider_status(body)["upcoming_announcements"])
+        self.assertNotEqual(monitor.provider_objectives(body),
+                            monitor.provider_objectives(body.replace("25%", "26%")))
+        with self.assertRaises(ValueError):
+            monitor.provider_objectives(body.replace("examTopics", "other"))
+
+    def test_veeam_security_page_tracks_prerequisite_and_title(self):
+        body = ("<title>Get Veeam Certified Now!</title>"
+                "<p>Veeam Certified Security Expert</p>"
+                "<p>The VMCSE certification demonstrates advanced security skills.</p>"
+                "<p>Step 1. Hold the VMCE+ certification and attend the Enterprise Data Security training</p>"
+                "<p>Step 2. Schedule your exam</p>")
+        self.assertTrue(any("Enterprise Data Security" in line
+                            for line in monitor.provider_outline(body)))
+        self.assertNotEqual(monitor.provider_objectives(body),
+                            monitor.provider_objectives(body.replace("VMCE+", "VMCA")))
+
     def test_public_scope_ignores_footer_but_requires_end_marker(self):
         html = "<title>Infrastructure</title><p>Knowledge Objectives</p>" + "".join(
             f"<p>Area {i}</p>" for i in range(4)

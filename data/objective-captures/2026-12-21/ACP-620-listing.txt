@@ -1,0 +1,591 @@
+# Captured public source text
+# Source URL: https://community.atlassian.com/learning/certifications/managing-jira-projects-for-cloud-certification
+# Captured: 2026-12-21
+# Extraction: Visible issuer listing fields, with escaped line breaks restored.
+
+Managing Jira Projects for Cloud
+__The Managing Jira Projects for Cloud certification will be retired in January 2027. The exam is now available at half price. Select content will be added to the Jira Administration for Cloud certification, and that updated exam will be available in January 2027.__
+
+The Managing Jira Projects for Cloud certification exam is for Jira project admins who want to prove their expertise in managing and streamlining Jira scrum and kanban projects for their teams.
+Proctored online, 180 minutes, 63 questions, 38 correct to pass. Valid 24 months.
+Project creation – 13%
+Board configuration – 29%
+Managing projects – 25%
+Automation – 14%
+Reporting – 19%
+ACP-620 Exam Topics
+V3 | August 2026
+Preparing for the Exam
+The Managing Jira Projects course establishes the foundation of knowledge you will need to
+pass the exam, but it does not cover everything you will need to know.
+You should prepare for every exam topic by practice with the product; explore all the related Jira
+functionality and settings.
+Content marked with an asterisk was not covered in the course, either at all or not in depth,
+but is tested on the certification exam. We’ve provided some links to additional resources to
+help you prepare.
+The sample questions that accompany the course are designed to teach you some of the
+additional material. Try all the sample questions and read all the explanations for every
+response option.
+620.1
+Project Creation (10-15% of
+exam)
+Jira Cloud project
+administrators are responsible
+for the creation of team-
+managed projects and may be
+called upon to help users
+decide the best project type for
+new projects. They are also
+responsible for managing
+project settings and working
+with Jira administrators on
+company-managed project
+configurations.
+620.1.1
+Given a scenario, recommend a
+project implementation
+(company-managed, team-
+managed, project templates,
+shared configuration)
+ID
+Exam Topic
+Resources
+What are team-managed and
+company-managed projects?
+Exported from a436116f-02ce-4520-8fbb-7301462a1674 by 712020:75a5741c-9dba-4c8b-ad4f-29e5c0d5b605 on 2026-10-14 22:18:05
+exported_from_atlassian_cloud
+This topic includes:
+Understand use cases for
+each project type
+Know feature differences
+between company-managed
+and team-managed projects
+620.1.
+2
+Create and configure team-
+managed projects
+This topic includes:
+Understand how to create
+team-managed projects
+Understand team-managed
+project access and
+permissions
+Understand how to add users
+to team-managed projects
+620.1.
+3
+Given business requirements,
+recommend an issue type
+configuration for a company-
+managed project
+This topic includes:
+Understand the features
+associated with epics,
+base(standard) and sub-task
+issue types
+Get started with team-
+managed projects
+Manage and administer team-
+managed projects
+Team-managed project
+permissions
+Team-managed space
+permissions
+Manage how people access
+your team-managed project
+Add people to team-managed
+spaces
+What are work types?
+Configure sub-tasks
+Exported from a436116f-02ce-4520-8fbb-7301462a1674 by 712020:75a5741c-9dba-4c8b-ad4f-29e5c0d5b605 on 2026-10-14 22:18:05
+exported_from_atlassian_cloud
+620.1.
+4
+Describe how to manage
+general project configurations
+(project details, project sidebar)
+This topic includes:
+Know how to update project
+details and configure the
+project sidebar
+Understand each feature of
+project details
+Understand the impacts of
+modifying project details
+Understand how to create
+and use project categories
+Know how to move a project
+to trash
+620.2
+Board Configuration (25-35%
+of exam)
+Jira Cloud project
+administrators are responsible
+for creating and managing
+scrum and Kanban boards for
+teams. This includes creating
+filters and configuring boards
+to accommodate each project’s
+data and workflows.
+620.2.
+1
+Given a scenario, recommend
+an appropriate board type
+(Scrum, Kanban, Kanban with
+backlog)
+This topic includes:
+Understand board types and
+features for each - scrum,
+Kanban and Kanban with
+backlog
+Edit a space's details
+Add, assign and delete space
+categories
+Trash for Jira cloud spaces
+What is a board in software
+spaces?
+Create a scrum board based on
+spaces
+Exported from a436116f-02ce-4520-8fbb-7301462a1674 by 712020:75a5741c-9dba-4c8b-ad4f-29e5c0d5b605 on 2026-10-14 22:18:05
+exported_from_atlassian_cloud
+620.2.
+2
+Given business requirements,
+configure boards across
+multiple teams and projects
+This topic includes:
+Know how to create cross-
+project boards
+Understand the implications
+of cross-project boards
+Understand which board
+configurations support cross-
+project boards
+620.2.
+3
+Configure board columns to
+match a workflow process
+This topic includes:
+Understand the relationship
+between board columns and
+workflow statuses
+Know how to add and remove
+columns
+Understand the implications
+of adding and removing
+columns
+620.2.
+4
+Translate requirements into
+board filters, sub-filters, and
+quick filters
+This topic includes:
+Know how to create a board
+from a filter and add a sub-
+filter
+Understand the impact of
+updating the board filter
+Know how to create quick
+filters
+Create a scrum board based on
+spaces
+Change the location of a board
+Configure columns
+Create a scrum board based on
+spaces
+What are board filters?
+Configure quick filters
+Exported from a436116f-02ce-4520-8fbb-7301462a1674 by 712020:75a5741c-9dba-4c8b-ad4f-29e5c0d5b605 on 2026-10-14 22:18:05
+exported_from_atlassian_cloud
+Understand how quick filters
+integrate with board filters
+620.2.
+5
+Determine the effects of
+estimation and time tracking on
+Scrum boards
+This topic includes:
+Know how to modify the
+estimation selection on scrum
+boards
+Understand the relationship
+between estimation metric
+and board reports
+620.2.
+6
+Configure board swimlanes,
+card colors, card layout, working
+days, and issue detail view
+This topic includes:
+Know how to apply each
+board configuration - card
+colors, card layout, working
+days, and issue detail view
+Understand the use cases for
+each board configuration item
+Understand the relationship
+between working days
+settings and board reports
+620.2.
+7
+Troubleshoot board and filter
+configurations
+This topic includes:
+Understand the relationship
+between the board filter and
+board columns
+Understand the use of RANK
+in board filters
+Configure how your board
+estimates and tracks work
+Configure boards
+Configure a company-
+managed board
+Configure swimlanes
+Customize cards
+Configure the work item details
+Configure working days
+What are board filters?
+Configure quick filters
+Exported from a436116f-02ce-4520-8fbb-7301462a1674 by 712020:75a5741c-9dba-4c8b-ad4f-29e5c0d5b605 on 2026-10-14 22:18:05
+exported_from_atlassian_cloud
+Understand the impact of
+filter permissions on board
+access
+Understand the behavior of
+stacked quick filters
+620.3
+Managing Projects (25-35% of
+exam)
+Jira Cloud project
+administrators are responsible
+for managing project
+configurations, including
+permissions, project roles,
+versions, components and
+fields. Some of these
+configurations, such as global
+permissions, time tracking,
+issue linking and custom fields
+are managed by Jira Cloud
+administrators, but project
+administrators need to
+understand these features in
+order to collaborate with Jira
+administrators.
+620.3.
+1
+Determine appropriate
+permissions for project team
+members (project, global)
+This topic includes:
+Understand how global
+permissions impact use of
+features in Jira Software
+Understand the functionality
+of each project permission
+Understand how some
+features in Jira software
+require multiple project
+permissions
+Understand space permissions
+and roles
+What are global permissions
+and what do they control?
+What are permission schemes
+in Jira?
+Understand space permissions
+and roles
+Exported from a436116f-02ce-4520-8fbb-7301462a1674 by 712020:75a5741c-9dba-4c8b-ad4f-29e5c0d5b605 on 2026-10-14 22:18:05
+exported_from_atlassian_cloud
+Understand the relationship
+between project permissions
+and project roles
+Understand the use of the
+Administer Projects
+permission
+620.3.
+2
+Assign team members to project
+roles
+This topic includes:
+Know how to add users to a
+project role
+Understand the relationship
+between project permissions
+and project roles
+Understand the use of the
+Administer Projects
+permission
+620.3.
+3
+Implement versioning, manage
+releases and roadmaps, and
+predict the impact of scope
+changes
+This topic includes:
+Know how to create and
+modify versions
+Understand the features of
+the release hub
+Understand how to use the
+project roadmap
+Understand how scope is
+reflected on board reports
+620.3.
+4
+Recommend a method to sub-
+categorize issues (components,
+labels, custom fields)
+Understanding space
+permissions and roles
+Grant space permissions using
+permission schemes
+Understand space permissions
+and roles
+Manage versions
+Generate a report
+Use the release page to check
+the progress of a version
+What does the space timeline
+show?
+What are Jira components?
+Field types you can create as a
+Jira admin
+Exported from a436116f-02ce-4520-8fbb-7301462a1674 by 712020:75a5741c-9dba-4c8b-ad4f-29e5c0d5b605 on 2026-10-14 22:18:05
+exported_from_atlassian_cloud
+This topic includes:
+Understand use cases for
+components, labels and
+custom fields
+Know what custom field types
+are available
+620.3.
+5
+Configure and troubleshoot
+automatic issue assignment
+(project default, components)
+This topic includes:
+Understand how components,
+project default and
+automation rules can be used
+to auto-assign issues
+Understand auto-assignment
+behavior when there are
+multiple components
+620.3.
+6
+Configure issue field layout
+This topic includes:
+Understand configuration
+options for the issue view
+Understand the relationship
+between fields and project
+permissions
+620.3.
+7
+Evaluate ways to enrich issues
+(attachments, links, time
+tracking, developer information)
+This topic includes:
+Know how to add time
+tracking fields to issue layout
+Understand how issue links
+are used to relate issues
+What are Jira components?
+Edit a space's details
+Automatically assign work
+items to people
+Jira automation actions
+Configure field layout in the
+work item
+Update a work item’s details
+Configure field layout in the
+work item
+Update a work item’s details
+Configure time tracking
+Configure work item linking
+Create and configure your
+work items
+Exported from a436116f-02ce-4520-8fbb-7301462a1674 by 712020:75a5741c-9dba-4c8b-ad4f-29e5c0d5b605 on 2026-10-14 22:18:05
+exported_from_atlassian_cloud
+Understand how links are
+used to reference web and
+Confluence pages
+Know how to at-mention and
+watch issues
+Understand how attachments
+can be added to Jira issues to
+include additional information
+Understand how Jira can be
+integrated with Bitbucket to
+allow developers to reference
+Jira issues in Bitbucket
+actions
+620.4
+Automation (15-20% of exam)
+Jira Cloud Software includes
+multiple methods to
+automatically update data and
+issue statuses. Project
+administrators need to
+understand how each functions
+and the applicable use cases
+for these features. Some
+features such as workflow post
+functions will require
+collaboration with a Jira
+administrator.
+620.4.
+1
+Identify ways to automate Jira
+(bulk change, workflow,
+automation, apps)
+This topic includes:
+Understanding how
+Automation for Jira can be
+used to update issues
+Understanding how filter
+subscriptions can be used to
+What is Jira Automation? Co
+mmon Use Cases
+Watch, share, and comment on
+a Jira work item
+Add files, images, and other
+content to describe a work item
+Use Jira Cloud with Bitbucket
+Create automation flows in Jira
+Edit work item fields with Jira
+automation
+Save your search as a filter
+Edit multiple issues at the same
+time
+Exported from a436116f-02ce-4520-8fbb-7301462a1674 by 712020:75a5741c-9dba-4c8b-ad4f-29e5c0d5b605 on 2026-10-14 22:18:05
+exported_from_atlassian_cloud
+notify users based on specific
+criteria
+Understand the available
+options for bulk update
+Understand how workflow
+post functions can be used to
+update issues
+620.4.
+2
+Create an automation rule based
+on business requirements
+This topic includes:
+Understand the functionality
+of each part of an automation
+rule
+Understand how branches in
+automation rules can be used
+to update related issues
+Understand smart values
+What is Jira Automation? Co
+mmon Use Cases
+620.4.
+3
+Troubleshoot Jira automation
+This topic includes:
+Understand the relationship
+between project permissions
+and automation rules
+Understand the typical root
+causes for rule failure
+620.5
+Reporting (15-20% of exam)
+In order to assist teams to
+make data-driven decisions,
+Jira Cloud Project
+Administrators can utilize Jira
+reporting features including
+advanced searching,
+dashboards and the agile board
+Configure advanced work item
+workflows
+Create automation flows in Jira
+Edit work item fields with Jira
+automation
+Jira automation branches
+Jira automation triggers
+Jira automation conditions
+Jira automation actions
+Smart values in Atlassian
+Automation
+Understand space permissions
+and roles
+What are permission schemes
+in Jira?
+Create automation flows in Jira
+Exported from a436116f-02ce-4520-8fbb-7301462a1674 by 712020:75a5741c-9dba-4c8b-ad4f-29e5c0d5b605 on 2026-10-14 22:18:05
+exported_from_atlassian_cloud
+reports. They may also be
+called upon to provide input on
+Atlassian tools to enable scaled
+agile including Advanced
+Roadmaps and Jira Align.,
+620.5.
+1
+Translate business requirements
+into appropriate JQL queries
+This topic includes:
+Understand how advanced
+searching can be used to
+create filters for complex
+criteria
+Understand each part of
+advanced searching - fields,
+functions, keywords and
+operators
+620.5.
+2
+Determine an appropriate
+gadget and dashboard
+configuration
+This topic includes:
+Know how to create and
+configure a dashboard
+Understand the features and
+use cases for dashboard
+gadgets
+620.5.
+3
+Analyze information from agile
+reports and issue analysis
+reports
+This topic includes:
+Understand the use cases for
+each Agile report in both
+scrum and Kanban boards
+What is advanced search in
+Jira Cloud
+JQL fields
+JQL functions
+JQL keywords
+JQL operators
+What is a Jira dashboard
+Create and edit dashboards
+Configure custom dashboards
+Dashboard gadgets
+Generate a report
+View and understand the epic
+report
+View and understand the epic
+burndown report
+View and understand the
+control chart
+Exported from a436116f-02ce-4520-8fbb-7301462a1674 by 712020:75a5741c-9dba-4c8b-ad4f-29e5c0d5b605 on 2026-10-14 22:18:05
+exported_from_atlassian_cloud
+Understand how to interpret
+data provided on the Agile
+reports
+View and understand the
+cumulative flow diagram
+View and understand the sprint
+report
+View and understand the
+Burnup chart or report
+View and understand the
+burndown chart
+Exported from a436116f-02ce-4520-8fbb-7301462a1674 by 712020:75a5741c-9dba-4c8b-ad4f-29e5c0d5b605 on 2026-10-14 22:18:05
+exported_from_atlassian_cloud

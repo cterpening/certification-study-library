@@ -13686,10 +13686,11 @@
         "CC",
         "SSCP",
         "CCSP",
-        "CISSP"
+        "CISSP",
+        "VMCSE"
       ],
       "last_checked": "2026-10-28",
-      "notes": "September 29 SY0-701 deep review: Targeted section 3 policy-engine, policy-administrator and enforcement-point roles read; no full publication audit or deployed zero-trust test. See docs/research/2026-09-29-sy0-701-deep-review.md No live infrastructure execution. September 29 CC deep review: Actual59-pagePDF fetched with receipt; abstract and selected section2.1tenets/resource access read. No implicit location/ownership trust,per-resource/session policy. Not entire deployment catalog or implemented architecture. See docs/research/2026-09-29-cc-deep-review.md No live infrastructure execution. September 29 SSCP deep review: Actual59-page PDF; abstract and selected section2.1 tenets/resource access read. No implicit location/ownership trust. Not all deployment models or implemented architecture. See docs/research/2026-09-29-sscp-deep-review.md No live infrastructure execution. September 29 CCSP deep review: Actual59pagePDF; abstract and selectedsection2.1tenets read in same session. No implicit location/ownershiptrust;not full deploymentmodels orimplementedarchitecture. See docs/research/2026-09-29-ccsp-deep-review.md No live infrastructure execution. September 29 CISSP deep review: Actual59page PDF receipt. Abstract andselected2.1tenets read same-session;noimplicitlocation/ownershiptrust. Notfullstandard oractualnetworkenforcement. See docs/research/2026-09-29-cissp-deep-review.md No live infrastructure execution."
+      "notes": "September 29 SY0-701 deep review: Targeted section 3 policy-engine, policy-administrator and enforcement-point roles read; no full publication audit or deployed zero-trust test. See docs/research/2026-09-29-sy0-701-deep-review.md No live infrastructure execution. September 29 CC deep review: Actual59-pagePDF fetched with receipt; abstract and selected section2.1tenets/resource access read. No implicit location/ownership trust,per-resource/session policy. Not entire deployment catalog or implemented architecture. See docs/research/2026-09-29-cc-deep-review.md No live infrastructure execution. September 29 SSCP deep review: Actual59-page PDF; abstract and selected section2.1 tenets/resource access read. No implicit location/ownership trust. Not all deployment models or implemented architecture. See docs/research/2026-09-29-sscp-deep-review.md No live infrastructure execution. September 29 CCSP deep review: Actual59pagePDF; abstract and selectedsection2.1tenets read in same session. No implicit location/ownershiptrust;not full deploymentmodels orimplementedarchitecture. See docs/research/2026-09-29-ccsp-deep-review.md No live infrastructure execution. September 29 CISSP deep review: Actual59page PDF receipt. Abstract andselected2.1tenets read same-session;noimplicitlocation/ownershiptrust. Notfullstandard oractualnetworkenforcement. See docs/research/2026-09-29-cissp-deep-review.md No live infrastructure execution. 2026-12-21: Used by VMCSE guide for general zero-trust architecture context only; it does not establish Veeam product behavior, SIEM/SOAR integrations, or VMCSE scope."
     },
     {
       "id": "first-cvss4-implementation",
@@ -35890,7 +35891,7 @@
       ],
       "notes": "Storage workload names and feature comparisons are volatile. September 28 DP-900 deep review: Contextual source fetched for availability. Full page, linked units/media and procedures not exhaustively reread; specific applied boundaries are recorded separately. See docs/research/2026-09-28-dp-900-deep-review.md No live infrastructure execution."
     },
-        {
+    {
       "id": "microsoft-azure-databricks-documentation-dp900",
       "title": "Azure Databricks documentation",
       "url": "https://learn.microsoft.com/en-us/azure/databricks/",
@@ -41142,8 +41143,7 @@
         "AZ-801"
       ],
       "notes": "Authoritative October 6, 2025 objective scope and retirement announcement."
-    }
-    ,
+    },
     {
       "id": "az-801-exam-page",
       "title": "Exam AZ-801: Configuring Windows Server Hybrid Advanced Services",
@@ -41157,8 +41157,7 @@
         "AZ-801"
       ],
       "notes": "Official exam, preparation, scheduling, and retirement page; displayed weights differed from the canonical study guide at validation time."
-    }
-    ,
+    },
     {
       "id": "az-801-doc-01-osconfig-how-to-configure-security-baselines",
       "title": "Configure Windows Server 2025 security baselines with OSConfig",
@@ -41172,8 +41171,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-02-laps-concepts-overview",
       "title": "Windows LAPS architecture and concepts",
@@ -41187,8 +41185,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-03-architecture",
       "title": "Microsoft Defender for Identity architecture",
@@ -41201,8 +41198,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-04-azure-monitor-agent-migration",
       "title": "Migrate from Log Analytics agent to Azure Monitor Agent",
@@ -41217,8 +41213,7 @@
         "AZ-802"
       ],
       "notes": "Records the August 31, 2024 MMA/OMS retirement and current AMA/DCR migration path."
-    }
-    ,
+    },
     {
       "id": "az-801-doc-05-plan-defender-for-servers-select-plan",
       "title": "Select a Microsoft Defender for Servers plan",
@@ -41234,8 +41229,7 @@
         "SC-500"
       ],
       "notes": "September 28 SC-500 deep review: Availability fetched; no full-page semantic review claimed unless a reading boundary is explicitly recorded below. See docs/research/2026-09-28-sc-500-deep-review.md No live infrastructure execution."
-    }
-    ,
+    },
     {
       "id": "az-801-doc-06-disk-encryption-windows",
       "title": "Azure Disk Encryption scenarios on Windows VMs",
@@ -41250,8 +41244,7 @@
         "AZ-802"
       ],
       "notes": "Current documentation includes the September 15, 2028 Azure Disk Encryption retirement and replacement direction."
-    }
-    ,
+    },
     {
       "id": "az-801-doc-07-disk-encryption-migrate",
       "title": "Migrate Azure Disk Encryption to encryption at host",
@@ -41265,8 +41258,7 @@
         "AZ-801"
       ],
       "notes": "Current documentation includes the September 15, 2028 Azure Disk Encryption retirement and replacement direction."
-    }
-    ,
+    },
     {
       "id": "az-801-doc-08-restore-azure-encrypted-virtual-machines",
       "title": "Restore encrypted Azure virtual machines",
@@ -41279,8 +41271,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-10-app-control-for-business",
       "title": "App Control for Business documentation",
@@ -41294,8 +41285,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-11-credential-guard",
       "title": "Credential Guard overview",
@@ -41309,8 +41299,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-12-concept-password-ban-bad-on-premises",
       "title": "Microsoft Entra Password Protection for AD DS",
@@ -41326,8 +41315,7 @@
         "MS-102"
       ],
       "notes": "September 28 MS-102 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-28-ms-102-deep-review.md No live infrastructure execution."
-    }
-    ,
+    },
     {
       "id": "az-801-doc-13-windows-firewall",
       "title": "Windows Defender Firewall documentation",
@@ -41341,8 +41329,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-14-windows-security-events-via-ama",
       "title": "Microsoft Sentinel Windows security events via AMA",
@@ -41355,8 +41342,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-15-disk-encryption-overview",
       "title": "Azure managed disk encryption overview",
@@ -41371,8 +41357,7 @@
         "SC-500"
       ],
       "notes": "Current documentation includes the September 15, 2028 Azure Disk Encryption retirement and replacement direction. September 28 SC-500 deep review: Main encryption-type and September15,2028 retirement sections plus initial table inspected. Migration includesADEbackups; full supportedVM matrix not audited. See docs/research/2026-09-28-sc-500-deep-review.md No live infrastructure execution."
-    }
-    ,
+    },
     {
       "id": "az-801-doc-16-failover-clustering-overview",
       "title": "Failover Clustering overview",
@@ -41385,8 +41370,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-17-what-is-quorum-witness",
       "title": "Failover cluster quorum witness overview",
@@ -41399,8 +41383,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-18-manage-network-atc",
       "title": "Manage Network ATC",
@@ -41413,8 +41396,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-19-deploy-storage-spaces-direct",
       "title": "Deploy Storage Spaces Direct",
@@ -41428,8 +41410,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-20-cluster-aware-updating",
       "title": "Cluster-Aware Updating overview",
@@ -41442,8 +41423,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-22-deploy-quorum-witness",
       "title": "Deploy a quorum witness",
@@ -41456,8 +41436,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-23-quorum",
       "title": "Cluster and pool quorum",
@@ -41470,8 +41449,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-24-clustering-requirements",
       "title": "Failover clustering hardware and storage requirements",
@@ -41484,8 +41462,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-25-sofs-overview",
       "title": "Scale-Out File Server overview",
@@ -41498,8 +41475,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-26-manage-failover-clusters",
       "title": "Manage failover clusters with Windows Admin Center",
@@ -41512,8 +41488,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-27-backup-support-matrix",
       "title": "Azure Backup support matrix",
@@ -41526,8 +41501,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-28-backup-support-matrix-mars-agent",
       "title": "MARS agent support matrix",
@@ -41540,8 +41514,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-29-backup-azure-microsoft-azure-backup",
       "title": "Install and upgrade Microsoft Azure Backup Server",
@@ -41554,8 +41527,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-30-backup-instant-restore-capability",
       "title": "Azure Backup Instant Restore capability",
@@ -41568,8 +41540,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-31-backup-azure-arm-restore-vms",
       "title": "Restore Azure VMs with Azure Backup",
@@ -41582,8 +41553,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-32-azure-to-azure-architecture",
       "title": "Azure-to-Azure Site Recovery architecture",
@@ -41596,8 +41566,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-33-azure-to-azure-tutorial-enable-replication",
       "title": "Enable Azure VM replication with Site Recovery",
@@ -41611,8 +41580,7 @@
         "AZ-801",
         "AZ-104"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-34-configure-replication-single-host",
       "title": "Configure Hyper-V Replica on a single host",
@@ -41626,8 +41594,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-35-azure-backup",
       "title": "Azure Backup documentation",
@@ -41640,8 +41607,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-36-back-up-file-data",
       "title": "Back up file data with Microsoft Azure Backup Server",
@@ -41654,8 +41620,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-37-site-recovery",
       "title": "Azure Site Recovery documentation",
@@ -41668,8 +41633,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-38-recovery-plan-overview",
       "title": "Azure Site Recovery recovery plans",
@@ -41682,8 +41646,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-39-set-up-hyper-v-replica",
       "title": "Set up Hyper-V Replica",
@@ -41696,8 +41659,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-40-storage-migration-service-overview",
       "title": "Storage Migration Service overview",
@@ -41710,8 +41672,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-41-migrate-data",
       "title": "Migrate a server with Storage Migration Service",
@@ -41724,8 +41685,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-42-server-migrate-overview",
       "title": "Azure Migrate agentless and agent-based migration methods",
@@ -41738,8 +41698,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-43-tutorial-migrate-physical-virtual-machines",
       "title": "Migrate physical servers with Azure Migrate",
@@ -41752,8 +41711,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-44-upgrade-overview",
       "title": "Windows Server in-place upgrade overview",
@@ -41766,8 +41724,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-45-appcat-overview",
       "title": "Azure Migrate application and code assessment",
@@ -41780,8 +41737,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-46-app-service-asp-net-migration",
       "title": "Migrate .NET apps to Azure App Service",
@@ -41794,8 +41750,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-47-support-policy-and-known-issues-for-admt",
       "title": "ADMT support policy and known issues",
@@ -41809,8 +41764,7 @@
         "AZ-801"
       ],
       "notes": "States that ADMT 3.2 is deprecated, unsupported on modern Windows Server releases, and supported only best effort."
-    }
-    ,
+    },
     {
       "id": "az-801-doc-48-azure-migrate",
       "title": "Azure Migrate documentation",
@@ -41823,8 +41777,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-49-migrate-appliance",
       "title": "Azure Migrate appliance",
@@ -41837,8 +41790,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-51-cutover",
       "title": "Storage Migration Service cutover",
@@ -41851,8 +41803,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-52-service-overview",
       "title": "Azure Storage Mover overview",
@@ -41867,8 +41818,7 @@
         "AZ-800"
       ],
       "notes": "September 27 AZ-800 deep review: Current primary documentation reviewed; support scope and unresolved contradictions are recorded in the guide. See docs/research/2026-09-27-az-800-deep-review.md No live infrastructure execution."
-    }
-    ,
+    },
     {
       "id": "az-801-doc-53-active-directory-functional-levels",
       "title": "AD DS functional levels",
@@ -41881,8 +41831,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-54-troubleshoot-issues-performance-monitor",
       "title": "Troubleshoot with Performance Monitor",
@@ -41896,8 +41845,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-55-system-insights-overview",
       "title": "System Insights overview",
@@ -41911,8 +41859,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-56-azure-monitor-agent-overview",
       "title": "Azure Monitor Agent overview",
@@ -41928,8 +41875,7 @@
         "AZ-104"
       ],
       "notes": "September 28 AZ-104 deep review: Selected installation/data-collection/DCR overview read; full OS/feature matrix not audited. See docs/research/2026-09-28-az-104-deep-review.md No live infrastructure execution."
-    }
-    ,
+    },
     {
       "id": "az-801-doc-57-data-collection-rule-overview",
       "title": "Azure Monitor data collection rule overview",
@@ -41943,8 +41889,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-58-vminsights-overview",
       "title": "VM Insights overview",
@@ -41958,8 +41903,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-59-ad-forest-recovery-procedures",
       "title": "Active Directory forest recovery procedures",
@@ -41973,8 +41917,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-60-manage-windows-server",
       "title": "Windows Server management documentation",
@@ -41987,8 +41930,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-61-manage-servers",
       "title": "Manage servers with Windows Admin Center",
@@ -42002,8 +41944,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-62-alerts-overview",
       "title": "Azure Monitor alerts overview",
@@ -42017,8 +41958,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-63-welcome-virtual-machines-windows",
       "title": "Troubleshoot Azure Windows virtual machines",
@@ -42032,8 +41972,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-64-windows-time-service-tools-and-settings",
       "title": "Windows Time Service tools and settings",
@@ -42047,8 +41986,7 @@
         "AZ-801",
         "AZ-802"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-doc-65-ad-forest-recovery-determine-how-to-recover",
       "title": "Determine how to recover an Active Directory forest",
@@ -42061,8 +41999,7 @@
       "supported_exams": [
         "AZ-801"
       ]
-    }
-    ,
+    },
     {
       "id": "az-801-official-labs",
       "title": "MicrosoftLearning AZ-801 lab instructions",
@@ -42076,8 +42013,7 @@
         "AZ-801"
       ],
       "notes": "Seven public course labs; infrastructure costs may apply."
-    }
-    ,
+    },
     {
       "id": "az-801-official-course",
       "title": "Course AZ-801T00-A: Configure Windows Server Hybrid Advanced Services",
@@ -42092,8 +42028,7 @@
         "AZ-802"
       ],
       "notes": "Official self-directed paths and four-day instructor-led course. October 28 group05 initial health and coordinator reopen: old course URL redirects to the general training browser. Earlier outline/module/runtime observations are historical; no current exact course availability or scope established. AZ802 recommendations label this redirect and point to the current documentation route."
-    }
-    ,
+    },
     {
       "id": "az-801-exam-readiness-zone",
       "title": "Microsoft Exam Readiness Zone AZ-801 search",
@@ -42107,8 +42042,7 @@
         "AZ-801"
       ],
       "notes": "Review recordings may target an older blueprint."
-    }
-    ,
+    },
     {
       "id": "az-801-pluralsight-path",
       "title": "Administering Windows Server Hybrid Advanced Services AZ-801",
@@ -42123,8 +42057,7 @@
         "AZ-802"
       ],
       "notes": "Page displayed six courses, one lab, 18 hours, and a practice exam."
-    }
-    ,
+    },
     {
       "id": "az-801-oreilly-packt-book",
       "title": "Configuring Windows Server Hybrid Advanced Services Exam Ref AZ-801",
@@ -42138,8 +42071,7 @@
         "AZ-801"
       ],
       "notes": "Chris Gill, April 2023, 602 pages; O'Reilly displayed 13h31m."
-    }
-    ,
+    },
     {
       "id": "az-801-oreilly-exam-ref",
       "title": "Exam Ref AZ-801 Configuring Windows Server Hybrid Advanced Services",
@@ -42154,8 +42086,7 @@
         "AZ-802"
       ],
       "notes": "Orin Thomas, October 2022, 288 pages; O'Reilly displayed 8h16m."
-    }
-    ,
+    },
     {
       "id": "az-801-oreilly-tim-warner-live",
       "title": "Exam AZ-801 Crash Course with Tim Warner",
@@ -42169,8 +42100,7 @@
         "AZ-801"
       ],
       "notes": "Published six-hour agenda; verify current schedule or recording availability."
-    }
-    ,
+    },
     {
       "id": "az-801-udemy-john-christopher",
       "title": "AZ-801 Configuring Windows Server Hybrid Advanced Services",
@@ -42184,8 +42114,7 @@
         "AZ-801"
       ],
       "notes": "John Christopher; page displayed August 2026 update, 15h29m, and 133 lectures."
-    }
-    ,
+    },
     {
       "id": "az-801-whizlabs",
       "title": "AZ-801 training and practice tests",
@@ -42200,8 +42129,7 @@
         "AZ-802"
       ],
       "notes": "Page displayed three quizzes and 110 questions; reconcile stale credential wording."
-    }
-    ,
+    },
     {
       "id": "az-801-measureup-practice",
       "title": "Microsoft Practice Test AZ-801",
@@ -42216,8 +42144,7 @@
         "AZ-802"
       ],
       "notes": "Page displayed 120 questions and an older objective baseline; reconcile with October 2025."
-    }
-    ,
+    },
     {
       "id": "az-801-microsoft-windows-server-youtube",
       "title": "Microsoft Windows Server YouTube channel",
@@ -42232,8 +42159,7 @@
         "AZ-802"
       ],
       "notes": "Supplemental product demonstrations; verify video date and release."
-    }
-    ,
+    },
     {
       "id": "az-802-official-lab-repo",
       "title": "AZ-802 Windows Server Administrator Associate lab repository",
@@ -42245,8 +42171,7 @@
       "last_checked": "2026-08-31",
       "supported_exams": ["AZ-802"],
       "notes": "Public official-course lab source repository; repository states the MIT license."
-    }
-    ,
+    },
     {
       "id": "az-802-doc-automation-runbook-types",
       "title": "Azure Automation runbook types",
@@ -42257,8 +42182,7 @@
       "access_model": "public",
       "last_checked": "2026-08-31",
       "supported_exams": ["AZ-802", "DP-300"]
-    }
-    ,
+    },
     {
       "id": "az-802-doc-azure-files",
       "title": "Azure Files documentation",
@@ -42269,8 +42193,7 @@
       "access_model": "public",
       "last_checked": "2026-08-31",
       "supported_exams": ["AZ-802"]
-    }
-    ,
+    },
     {
       "id": "az-802-legacy-course-az-800",
       "title": "Course AZ-800T00: Administer Windows Server Hybrid Core Infrastructure",
@@ -42284,8 +42207,7 @@
         "AZ-802"
       ],
       "notes": "Selective legacy training only; AZ-800 retires September 30, 2026 and does not equal the AZ-802 blueprint. October 28 group05 initial health and coordinator reopen: old course URL redirects to the general training browser. Earlier outline/module/runtime observations are historical; no current exact course availability or scope established. AZ802 recommendations label this redirect and point to the current documentation route."
-    }
-    ,
+    },
     {
       "id": "az-802-official-course",
       "title": "Course AZ-802T00: Administer Windows Server",
@@ -42301,8 +42223,7 @@
         "AZ-801"
       ],
       "notes": "Current official five-day course page; the credential page still showed no training at validation time. October 28 refresh: Current official route through common server infrastructure and advanced administration areas after the older courseware retirement. Limits: The successor course is not evidence that old exams have identical scope. Individual lessons/labs not reviewed. Currentness: Course retirement catalog lists AZ-800T00 and AZ-801T00 courseware retirement 09/30/2026 with this replacement. Exact current page lists Windows Admin Center, PowerShell, Azure Arc, Azure Monitor, Azure Update Manager and Defender for Cloud. Access: Public outline; a provider class and lab environment may incur cost. Time basis: Exact opened course page"
-    }
-    ,
+    },
     {
       "id": "az-802-doc-rodc-prp",
       "title": "AD DS Configuration Wizard and RODC options",
@@ -42313,8 +42234,7 @@
       "access_model": "public",
       "last_checked": "2026-08-31",
       "supported_exams": ["AZ-802"]
-    }
-    ,
+    },
     {
       "id": "az-802-doc-group-policy",
       "title": "Group Policy overview for Windows Server",
@@ -42325,8 +42245,7 @@
       "access_model": "public",
       "last_checked": "2026-08-31",
       "supported_exams": ["AZ-802"]
-    }
-    ,
+    },
     {
       "id": "az-802-doc-wac-manage-vms",
       "title": "Manage Hyper-V virtual machines with Windows Admin Center",
@@ -42337,8 +42256,7 @@
       "access_model": "public",
       "last_checked": "2026-08-31",
       "supported_exams": ["AZ-802"]
-    }
-    ,
+    },
     {
       "id": "az-802-doc-dns-policies",
       "title": "DNS Policies overview",
@@ -42349,8 +42267,7 @@
       "access_model": "public",
       "last_checked": "2026-08-31",
       "supported_exams": ["AZ-802"]
-    }
-    ,
+    },
     {
       "id": "az-802-doc-dnssec",
       "title": "DNSSEC overview for Windows Server",
@@ -42361,8 +42278,7 @@
       "access_model": "public",
       "last_checked": "2026-08-31",
       "supported_exams": ["AZ-802"]
-    }
-    ,
+    },
     {
       "id": "az-802-doc-kerberos",
       "title": "Kerberos authentication overview in Windows Server",
@@ -42373,8 +42289,7 @@
       "access_model": "public",
       "last_checked": "2026-08-31",
       "supported_exams": ["AZ-802"]
-    }
-    ,
+    },
     {
       "id": "az-802-doc-dfs-namespaces",
       "title": "DFS Namespaces overview in Windows Server",
@@ -42385,8 +42300,7 @@
       "access_model": "public",
       "last_checked": "2026-08-31",
       "supported_exams": ["AZ-802"]
-    }
-    ,
+    },
     {
       "id": "az-802-doc-hyper-v",
       "title": "Hyper-V documentation",
@@ -42397,8 +42311,7 @@
       "access_model": "public",
       "last_checked": "2026-08-31",
       "supported_exams": ["AZ-802"]
-    }
-    ,
+    },
     {
       "id": "az-802-doc-gpu-partitioning",
       "title": "Partition and share GPUs with Hyper-V virtual machines",
@@ -42412,8 +42325,7 @@
         "AZ-802"
       ],
       "notes": " October 28 group-05 selected technical review: Current guidance allows multiple GPU partitions per VM, requires supported CPU/IOMMU/driver/guest and homogeneous configuration, distinguishes planned standalone migration from Datacenter clustered unplanned downtime, and uses TCP/IP compression. Guide already preserves these limits. Scope: Overview; requirements; limitations, including multiple partitions and migration transport. Limits: No physical GPU, partition allocation, failover or live migration tested. Hardware list not copied into guide."
-    }
-    ,
+    },
     {
       "id": "az-802-doc-bitlocker",
       "title": "BitLocker overview",
@@ -42428,8 +42340,7 @@
         "220-1202"
       ],
       "notes": "September 28 220-1202 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-28-220-1202-deep-review.md No live infrastructure execution."
-    }
-    ,
+    },
     {
       "id": "az-802-official-labs",
       "title": "AZ-802 official rendered lab instructions",
@@ -42443,8 +42354,7 @@
         "AZ-802"
       ],
       "notes": " October 28, 2026 group-05 learning review: Setup plus eight labs; monitoring publishes 40 minutes. Index summary is less specific than child Lab 0 warning; training authority is tier 3. Read scope: complete public lab index and listed durations. No product execution, paid content or embedded video reviewed. No reliable publication/update date displayed in the inspected public scope."
-    }
-    ,
+    },
     {
       "id": "az-802-udemy-practice",
       "title": "AZ-802 Windows Server Administrator Practice Tests",
@@ -42456,8 +42366,7 @@
       "last_checked": "2026-08-31",
       "supported_exams": ["AZ-802"],
       "notes": "Page displayed an August 2026 update and four 25-question practice tests; verify beta alignment and use diagnostically."
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-01",
       "title": "Azure Arc-enabled data-services planning",
@@ -42470,8 +42379,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-02",
       "title": "Bicep overview",
@@ -42484,8 +42392,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-03",
       "title": "ARM deployment operations",
@@ -42498,8 +42405,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-04",
       "title": "database watcher overview",
@@ -42512,8 +42418,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-05",
       "title": "Active geo-replication",
@@ -42526,8 +42431,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-06",
       "title": "SQL Database auditing",
@@ -42540,8 +42444,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-07",
       "title": "Microsoft Entra service principals with Azure SQL",
@@ -42554,8 +42457,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-08",
       "title": "automated backups",
@@ -42568,8 +42470,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-09",
       "title": "Automatic tuning for Azure SQL Database",
@@ -42582,8 +42483,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-10",
       "title": "Business continuity with Azure SQL Database",
@@ -42596,8 +42496,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-11",
       "title": "elastic jobs guidance",
@@ -42610,8 +42509,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-12",
       "title": "configuration tutorial",
@@ -42624,8 +42522,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-13",
       "title": "Failover groups overview",
@@ -42640,8 +42537,7 @@
         "AZ-305"
       ],
       "notes": "September 28 AZ-305 deep review: Selected overview, listener, application recovery and customer/Microsoft-managed policy sections read; complete failover procedure not audited. See docs/research/2026-09-28-az-305-deep-review.md No live infrastructure execution."
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-14",
       "title": "Azure SQL Database firewall rules",
@@ -42654,8 +42550,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-15",
       "title": "LTR",
@@ -42668,8 +42563,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-16",
       "title": "Azure SQL monitoring and tuning",
@@ -42682,8 +42576,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-17",
       "title": "Monitor performance with DMVs",
@@ -42697,8 +42590,7 @@
         "DP-300",
         "DP-800"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-18",
       "title": "Private Link for Azure SQL Database",
@@ -42711,8 +42603,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-19",
       "title": "Restore Azure SQL Database from backup",
@@ -42725,8 +42616,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-20",
       "title": "Secure Azure SQL Database",
@@ -42739,8 +42629,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-21",
       "title": "Transparent data encryption",
@@ -42753,8 +42642,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-22",
       "title": "copy or move a Managed Instance database",
@@ -42767,8 +42655,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-23",
       "title": "Azure SQL Managed Instance overview",
@@ -42781,8 +42668,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-24",
       "title": "Migrate to Azure SQL",
@@ -42795,8 +42681,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-25",
       "title": "Always On availability groups on Azure VMs",
@@ -42809,8 +42694,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-26",
       "title": "Failover cluster instances on Azure VMs",
@@ -42823,8 +42707,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-27",
       "title": "Azure Database Migration Service",
@@ -42837,8 +42720,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-credential",
       "title": "Azure Database Administrator Associate",
@@ -42851,8 +42733,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-practice-assessment",
       "title": "Microsoft free DP-300 Practice Assessment",
@@ -42866,8 +42747,7 @@
         "DP-300"
       ],
       "notes": "Free official readiness assessment linked from the credential and study-guide pages; use diagnostically."
-    }
-    ,
+    },
     {
       "id": "dp-300-blueprint",
       "title": "official DP-300 study guide",
@@ -42880,8 +42760,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-28",
       "title": "SQL Server to Azure SQL Database migration overview",
@@ -42894,8 +42773,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-29",
       "title": "SQL database in Fabric overview",
@@ -42909,8 +42787,7 @@
         "DP-300",
         "DP-800"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-data-exposed",
       "title": "Data Exposed",
@@ -42924,8 +42801,7 @@
         "DP-300"
       ],
       "notes": "Microsoft product-team data show used selectively for current Azure SQL and SQL Server explanations."
-    }
-    ,
+    },
     {
       "id": "dp-300-exam-readiness-zone",
       "title": "Exam Readiness Zone DP-300 search",
@@ -42939,8 +42815,7 @@
         "DP-300"
       ],
       "notes": "Official objective-review video search; verify recording dates against the April 2026 blueprint."
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-30",
       "title": "Log shipping",
@@ -42953,8 +42828,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-31",
       "title": "SQL Server backup and restore",
@@ -42967,8 +42841,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-32",
       "title": "Data compression",
@@ -42981,8 +42854,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-33",
       "title": "Extended Events overview",
@@ -42995,8 +42867,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-34",
       "title": "Table and index partitioning",
@@ -43010,8 +42881,7 @@
         "DP-300",
         "DP-800"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-35",
       "title": "Execution plans",
@@ -43024,8 +42894,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-36",
       "title": "Intelligent Query Processing",
@@ -43038,8 +42907,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-37",
       "title": "Query Store usage scenarios",
@@ -43052,8 +42920,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-38",
       "title": "Resource Governor",
@@ -43066,8 +42933,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-39",
       "title": "Always Encrypted overview",
@@ -43081,8 +42947,7 @@
         "DP-300",
         "DP-800"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-40",
       "title": "secure-enclave guidance",
@@ -43095,8 +42960,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-41",
       "title": "Ledger overview",
@@ -43110,8 +42974,7 @@
         "DP-300",
         "DP-800"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-42",
       "title": "Row-level security",
@@ -43125,8 +42988,7 @@
         "DP-300",
         "DP-800"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-43",
       "title": "SQL Server documentation",
@@ -43139,8 +43001,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-44",
       "title": "SQL Server Agent",
@@ -43153,8 +43014,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-45",
       "title": "Microsoft's retirement guidance",
@@ -43167,8 +43027,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-doc-46",
       "title": "SSMS migration component",
@@ -43181,8 +43040,7 @@
       "supported_exams": [
         "DP-300"
       ]
-    }
-    ,
+    },
     {
       "id": "dp-300-official-course",
       "title": "Course DP-300T00-A: Implement scalable database solutions using Azure SQL",
@@ -43196,8 +43054,7 @@
         "DP-300"
       ],
       "notes": " October 28, 2026 learning-resource review: Current exact course name is Implement scalable database solutions using Azure SQL; four published instructor-led days. Course landing page only; current module runtimes, class delivery and lab entitlements are separate checks. Public resource text/outline only; no lessons/videos/notebooks or cloud execution."
-    }
-    ,
+    },
     {
       "id": "dp-300-measureup",
       "title": "MeasureUp DP-300 practice test",
@@ -43211,8 +43068,7 @@
         "DP-300"
       ],
       "notes": "Public listing: 160 questions (34+34+38+23+31), December 2022 last update. Current April/October coverage not established; no questions or paid access reviewed. September 27 DP-300 deep review: Public product count, domain allocation and December 2022 update inspected; no paid questions reviewed. See docs/research/2026-09-27-dp-300-deep-review.md No live infrastructure execution."
-    }
-    ,
+    },
     {
       "id": "dp-300-oreilly-study-companion",
       "title": "O'Reilly/Apress DP-300 study companion",
@@ -43226,8 +43082,7 @@
         "DP-300"
       ],
       "notes": "Geoff Hiten, September 2025; page displayed 388 pages and 9h44m. Reconcile with the April 2026 blueprint and current tooling."
-    }
-    ,
+    },
     {
       "id": "dp-300-oreilly-video",
       "title": "O'Reilly Administering Microsoft Azure SQL video",
@@ -43241,8 +43096,7 @@
         "DP-300"
       ],
       "notes": "Mikey Bronowski, September 2024; page displayed 1h44m. Compact older overview, not complete April 2026 coverage."
-    }
-    ,
+    },
     {
       "id": "dp-300-pluralsight-path",
       "title": "Azure Database Administrator Associate (DP-300)",
@@ -43256,8 +43110,7 @@
         "DP-300"
       ],
       "notes": "Public listing: five courses (9h11) and 30-minute lab; ten path hours rounded. HA/DR added September 14 2026. No dedicated planning/deployment course title displayed; paid contents not reviewed. September 27 DP-300 deep review: Public path metadata inspected and runtime summed; no paid course content or lab executed. See docs/research/2026-09-27-dp-300-deep-review.md No live infrastructure execution. October 28, 2026 learning-resource review: 5 courses; 9h11m from listed courses plus a 30-minute lab; header rounds to 10 hours. Course dates October 2025–September 2026. No dedicated planning/deployment course title is shown. Landing-page scope, author/date and runtime only. Paid lessons and practice exam unreviewed; no current-blueprint completeness claim. Public resource text/outline only; no lessons/videos/notebooks or cloud execution."
-    }
-    ,
+    },
     {
       "id": "dp-300-udemy-phillip-burton",
       "title": "Udemy DP-300 course by Phillip Burton",
@@ -43271,8 +43124,7 @@
         "DP-300"
       ],
       "notes": "Page displayed 173 lectures, 17h40m and explicit April 24, 2026 objective alignment."
-    }
-    ,
+    },
     {
       "id": "dp-300-whizlabs",
       "title": "Whizlabs DP-300",
@@ -43286,8 +43138,7 @@
         "DP-300"
       ],
       "notes": "Commercial training/practice/lab page; verify current duration, counts and April 2026 alignment before purchase."
-    }
-    ,
+    },
     {
       "id": "dp-300-azure-sql-youtube",
       "title": "Azure SQL YouTube channel",
@@ -43301,8 +43152,7 @@
         "DP-300"
       ],
       "notes": "Microsoft Azure SQL product channel; select current videos by objective."
-    }
-    ,
+    },
     {
       "id": "dp-300-john-savill-youtube",
       "title": "John Savill Azure SQL YouTube search",
@@ -43316,9 +43166,8 @@
         "DP-300"
       ],
       "notes": "Supplemental Azure SQL architecture search, not an end-to-end DP-300 course."
-    }
-,
-        {
+    },
+    {
       "id": "dp-420-exam-sandbox",
       "title": "Microsoft certification exam sandbox",
       "url": "https://aka.ms/examdemo",
@@ -57785,7 +57634,7 @@
     {
       "id":"google-pmle-ai-docs","title":"Google Cloud AI and ML documentation","url":"https://cloud.google.com/docs/ai-ml","publisher":"Google Cloud","authority_class":1,"source_type":"product-documentation","access_model":"public","last_checked":"2026-09-02","supported_exams":["GOOGLE-PROFESSIONAL-MACHINE-LEARNING-ENGINEER"],"notes":"First-party current entry point for AI/ML products, MLOps, gen AI and responsible-AI documentation."
     },
-        {
+    {
       "id": "google-paa-certification",
       "title": "Professional Agentic Architect beta certification",
       "url": "https://cloud.google.com/learn/certification/agentic-architect/",
@@ -57799,7 +57648,7 @@
       ],
       "notes": "Complete current public text read: beta open through September30; 3h/$120/~80/English/one-year, two-part assessment. Snapshot difference only adds FAQ pointer; explicit comparison retained before acceptance. September 29 GOOGLE-PROFESSIONAL-AGENTIC-ARCHITECT deep review: Complete current public text read: beta open through September30; 3h/$120/~80/English/one-year, two-part assessment. Snapshot difference only adds FAQ pointer; explicit comparison retained before acceptance. See docs/research/2026-09-29-google-professional-agentic-architect-deep-review.md No live infrastructure execution. Oct 29, 2026: current public issuer page/PDF opened; five domains and 28-entry tool list reconfirmed without a map change."
     },
-        {
+    {
       "id": "google-paa-exam-guide",
       "title": "Professional Agentic Architect certification exam guide",
       "url": "https://services.google.com/fh/files/misc/professional_agentic_architect_exam_guide_english.pdf",
@@ -65510,9 +65359,10 @@
         "PANW-CYBERSECURITY-PRACTITIONER",
         "NSE-2-CYBERSECURITY",
         "PANW-SECURITY-OPERATIONS-ARCHITECT",
-        "PANW-CYBERSECURITY-APPRENTICE"
+        "PANW-CYBERSECURITY-APPRENTICE",
+        "VMCSE"
       ],
-      "notes": "Public product, training, standards, cloud-provider or expert reference used for objective-aligned explanation and practice. September 29 PANW-CYBERSECURITY-APPRENTICE deep review: Complete NIST SP800-207 publication landing/abstract/date read, not full linked PDF. August 2020 final; location/ownership not automatic trust, subject/device authentication and authorization distinguished. Existing source ID reused by exact URL; no fabricated new source identity. See docs/research/2026-09-29-panw-cybersecurity-apprentice-deep-review.md No live infrastructure execution."
+      "notes": "Public product, training, standards, cloud-provider or expert reference used for objective-aligned explanation and practice. September 29 PANW-CYBERSECURITY-APPRENTICE deep review: Complete NIST SP800-207 publication landing/abstract/date read, not full linked PDF. August 2020 final; location/ownership not automatic trust, subject/device authentication and authorization distinguished. Existing source ID reused by exact URL; no fabricated new source identity. 2026-12-21 VMCSE use: general zero-trust architecture context only; does not establish Veeam product behavior, integrations or exam scope. See docs/research/2026-09-29-panw-cybersecurity-apprentice-deep-review.md No live infrastructure execution."
     },
     {
       "id":"panw-cybersecurity-practitioner-source-3","title":"Palo Alto Networks All Products A–Z","url":"https://docs.paloaltonetworks.com/resources/all-products-a-z","publisher":"Palo Alto Networks","authority_class":1,"source_type":"product-documentation","access_model":"public","last_checked":"2026-10-28","supported_exams":["PANW-CYBERSECURITY-PRACTITIONER","PANW-CLOUD-SECURITY-PROFESSIONAL"],"notes":"Current official product index exposing Cortex Cloud and related documentation after the former direct Cortex Cloud path returned 404."
@@ -77906,8 +77756,7 @@
         "PANW-NETWORK-SECURITY-ANALYST"
       ],
       "notes": "Current official decryption-profile configuration; verify against the target PAN-OS release and platform."
-    }
-,
+    },
     {
       "id": "c1000-175-qradar-up16-tech-note",
       "title": "QRadar 7.5.0 Update Package 16 technical note",
@@ -78424,8 +78273,7 @@
         "C1000-175"
       ],
       "notes": "Defines Basic, Enriched, and Advanced inspection levels; configuration-specific details are not implied as exam tasks."
-    }
-  ,
+    },
     {
       "id": "panw-edu-services",
       "title": "Education Services",
@@ -79103,8 +78951,7 @@
         "C1000-156"
       ],
       "notes": "IBM-owned product-news index; its current rendering lists UP14 while the software index lists UP16. Preserve the discrepancy and consult exact installed-version release notes."
-    }
-  ,
+    },
     {
       "id": "c1000-156-credential-page",
       "title": "IBM Certified Administrator - Security QRadar SIEM V7.5 credential page",
@@ -79830,9 +79677,8 @@
         "EX378"
       ],
       "notes": "Current upstream release/status index lists 3.40 as latest LTS and 3.33 LTS maintenance through March 2027; EX378 remains explicitly based on Red Hat Build of Quarkus 3.8."
-    }
-  ,
-  {
+    },
+    {
     "id": "cisco-ccst-recertification-policy",
     "title": "Cisco CCST certification maintenance policy",
     "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/support-technician/index.html",
@@ -79846,7 +79692,7 @@
     ],
     "notes": "Official CCST recertification options, including rule effective July 15, 2025."
   },
-  {
+    {
     "id": "isc2-ai-exam-guidance-sep-2026",
     "title": "ISC2 AI exam guidance update",
     "url": "https://www.isc2.org/insights/2026/09/updated-isc2-ai-guidance-published",
@@ -79860,7 +79706,7 @@
     ],
     "notes": "Official explanation of AI coverage in current ISC2 exam outlines."
   },
-  {
+    {
     "id": "linux-foundation-care-cks-cka-jun-2026",
     "title": "CKS passing now extends CKA under CARE",
     "url": "https://training.linuxfoundation.org/blog/expanding-care-passing-cks-can-now-extend-your-cka-certification/",
@@ -79875,7 +79721,7 @@
     ],
     "notes": "Official June 18, 2026 credential maintenance update; does not change CKS prerequisite."
   },
-  {
+    {
     "id": "snowflake-coco-file-loading-2026-10",
     "title": "Continuous and bulk file loading with CoCo (October 2026)",
     "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-10-27-file-loading-coco-ga",
@@ -79890,7 +79736,7 @@
     ],
     "notes": "Snowpipe continuous ingestion and bulk COPY INTO workflows announced GA October 27, 2026; current product example only, not blueprint change."
   },
-  {
+    {
     "id": "snowflake-elastic-channels-2026-09",
     "title": "Elastic Channels for Snowpipe Streaming",
     "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-09-15-snowpipe-streaming-elastic-channels-ga",
@@ -79904,7 +79750,7 @@
     ],
     "notes": "GA on September 15, 2026; requires SDK 1.8.0+ for documented GA API; named channels remain needed for ordered exactly-once/source-offset use cases."
   },
-  {
+    {
     "id": "snowflake-dynamic-table-failover-2026-09",
     "title": "Dynamic tables continue incrementally refreshing after failover",
     "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-09-30-dynamic-tables-incremental-refresh-after-failover",
@@ -79918,7 +79764,7 @@
     ],
     "notes": "GA on September 30, 2026; incremental/adaptive refresh can continue after failover promotion, with dynamic Iceberg tables and Iceberg base tables excluded."
   },
-  {
+    {
     "id": "snowflake-ai-summarize-multimodal-2026-09",
     "title": "Multimodal AI_SUMMARIZE for automatic theme summarization",
     "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-09-14-ai-summarize-multimodal-preview",
@@ -80952,7 +80798,7 @@
       ],
       "notes": "GKE architecture and managed-cluster boundaries; no cluster execution claimed."
     },
-        {
+    {
       "id": "microsoft-az-401-exam",
       "title": "Exam AZ-401: Designing and Implementing Microsoft Agentic DevOps Solutions",
       "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-401/",
@@ -80966,7 +80812,7 @@
       ],
       "notes": "Dedicated AZ-401 beta exam page: scope/status/logistics. October 29, 2026 check; unrelated related-certification prose is not exam scope."
     },
-        {
+    {
       "id": "microsoft-az-401-study-guide",
       "title": "Study guide for Exam AZ-401",
       "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401",
@@ -81330,7 +81176,7 @@
       ],
       "notes": "HTTP 200 and matching MicrosoftLearning repo 597966da928e89bde44913790dacf8409767f93f. Durations unchanged, public text, access and Azure/Copilot costs vary. High confidence, no live lab. Previous URL: https://microsoftlearning.github.io/mslearn-devops/Instructions/agentic/06-transition-traditional-ops-using-agent-automation.html"
     },
-{
+    {
   "id": "microsoft-az401-artifacts-views",
   "title": "What are feed views?",
   "url": "https://learn.microsoft.com/en-us/azure/devops/artifacts/concepts/views?view=azure-devops",
@@ -81344,7 +81190,7 @@
   ],
   "notes": "Added for the October 29, 2026 AZ-401 objective-depth review; no product execution."
 },
-{
+    {
   "id": "microsoft-az401-pipeline-coverage",
   "title": "Review and configure code coverage results in Azure Pipelines",
   "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/codecoverage-for-pullrequests",
@@ -81358,7 +81204,7 @@
   ],
   "notes": "Added for the October 29, 2026 AZ-401 objective-depth review; no product execution."
 },
-{
+    {
   "id": "microsoft-az401-github-integration",
   "title": "GitHub integration overview",
   "url": "https://learn.microsoft.com/en-us/azure/devops/cross-service/github-integration?view=azure-devops",
@@ -81372,7 +81218,7 @@
   ],
   "notes": "Added for the October 29, 2026 AZ-401 objective-depth review; no product execution."
 },
-{
+    {
   "id": "microsoft-az401-github-pipelines",
   "title": "Build GitHub repositories",
   "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops",
@@ -81386,7 +81232,7 @@
   ],
   "notes": "Added for the October 29, 2026 AZ-401 objective-depth review; no product execution."
 },
-{
+    {
   "id": "microsoft-az401-agent-demands",
   "title": "pool.demands definition",
   "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/demands?tabs=yaml&view=azure-devops",
@@ -81400,7 +81246,7 @@
   ],
   "notes": "Added for the October 29, 2026 AZ-401 objective-depth review; no product execution."
 },
-{
+    {
   "id": "github-az401-app-auth",
   "title": "About authentication with a GitHub App",
   "url": "https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/about-authentication-with-a-github-app",
@@ -81414,7 +81260,7 @@
   ],
   "notes": "Added for the October 29, 2026 AZ-401 objective-depth review; no product execution."
 },
-{
+    {
   "id": "github-az401-token-auth",
   "title": "Automatic token authentication",
   "url": "https://docs.github.com/en/actions/security-for-github-actions/security-guides/automatic-token-authentication",
@@ -81428,7 +81274,7 @@
   ],
   "notes": "Added for the October 29, 2026 AZ-401 objective-depth review; no product execution."
 },
-{
+    {
   "id": "microsoft-az401-service-connections",
   "title": "Service connections",
   "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/library/service-endpoints?view=azure-devops",
@@ -81442,7 +81288,7 @@
   ],
   "notes": "Added for the October 29, 2026 AZ-401 objective-depth review; no product execution."
 },
-{
+    {
   "id": "github-az401-copilot-review",
   "title": "Configuring code review by GitHub Copilot",
   "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review",
@@ -81456,7 +81302,7 @@
   ],
   "notes": "Added for the October 29, 2026 AZ-401 objective-depth review; no product execution."
 },
-{
+    {
   "id": "github-az401-repository-graphs",
   "title": "About repository graphs",
   "url": "https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/about-repository-graphs",
@@ -81470,7 +81316,7 @@
   ],
   "notes": "Added for the October 29, 2026 AZ-401 objective-depth review; no product execution."
 },
-{
+    {
   "id": "github-az401-repository-traffic",
   "title": "Viewing traffic to a repository",
   "url": "https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-traffic-to-a-repository",
@@ -81484,7 +81330,7 @@
   ],
   "notes": "Added for the October 29, 2026 AZ-401 objective-depth review; no product execution."
 },
-{
+    {
   "id": "github-az401-agent-sessions",
   "title": "Managing agent sessions",
   "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/manage-and-track-agents",
@@ -81498,7 +81344,7 @@
   ],
   "notes": "Added for the October 29, 2026 AZ-401 objective-depth review; no product execution."
 },
-{
+    {
   "id": "github-az401-copilot-logs",
   "title": "Viewing logs for GitHub Copilot in your environment",
   "url": "https://docs.github.com/en/copilot/how-tos/troubleshoot-copilot/view-logs",
@@ -82399,7 +82245,7 @@
       ],
       "notes": "Listed for this exact exam in Microsoft Learn’s official practice assessment directory. Sign-in is required; signed-in launch and assessment content were not checked."
     },
-      {
+    {
         "id": "microsoft-navigator-ab-100-practice-assessment",
         "title": "AB-100 Practice Assessment on Microsoft AI Skills Navigator",
         "url": "https://aiskillsnavigator.microsoft.com/credentials/cert-c8cd10e21263eb422163f34e3672bc61b015f187af7467ca6355b4c3f02cd88a",
@@ -82413,7 +82259,7 @@
         ],
         "notes": "Microsoft Learn links to this exam-specific destination. Public landing page checked; sign-in is required and the assessment was not launched."
       },
-      {
+    {
         "id": "ab100-mslearn-january-change-log",
         "title": "AB-100 January 2027 change log",
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100#change-log",
@@ -82427,7 +82273,7 @@
         ],
         "notes": "Microsoft’s January objective change table, cross-checked against the retained November baseline."
       },
-      {
+    {
         "id": "ab100-mslearn-ab400-route",
         "title": "AB-400 exam and Power Platform Developer Associate route",
         "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-400/",
@@ -82441,7 +82287,7 @@
         ],
         "notes": "First-party certification route for the prerequisite award; not AB-100 exam scope."
       },
-      {
+    {
         "id": "ab100-mslearn-sales-agent",
         "title": "Overview of Sales agent in Microsoft 365 Copilot",
         "url": "https://learn.microsoft.com/en-us/microsoft-sales-copilot/sales-chat-overview",
@@ -82455,7 +82301,7 @@
         ],
         "notes": "First-party product documentation for the Sales agent host and supported business scenarios."
       },
-      {
+    {
         "id": "ab100-mslearn-service-agent",
         "title": "Overview of Service Agent",
         "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/service-agent-overview",
@@ -84652,7 +84498,7 @@
     },
     {
       "id": "veeam-veeam-certified-engineer-official-scope-41890918",
-      "title": "Veeam Certified Engineer+ official scope",
+      "title": "Veeam certification and VMCSE scope",
       "url": "https://www.veeam.com/support/training/vmce-certification.html",
       "publisher": "Veeam",
       "authority_class": 1,
@@ -84660,9 +84506,10 @@
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
-        "VMCE-PLUS"
+        "VMCE-PLUS",
+        "VMCSE"
       ],
-      "notes": "Issuer outline or stated preparation scope. The four sections group the required training for study. Veeam does not give scored weights on this page. The three courses total 55 hours on demand. Allow extra time for practice."
+      "notes": "Issuer outline or stated preparation scope. The four sections group the required training for study. Veeam does not give scored weights on this page. The three courses total 55 hours on demand. Allow extra time for practice. Public summary only. No weighted blueprint, timing or passing score confirmed. Scheduling supersedes older launch wording."
     },
     {
       "id": "veeam-veeam-university-pro-training-for-vmce-0a0a1642",
@@ -85080,7 +84927,8 @@
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
-        "JIRA-CLOUD-ADMIN"
+        "JIRA-CLOUD-ADMIN",
+        "ACP-620"
       ],
       "notes": "Public vendor documentation. Use an authorized sandbox for hands-on work. Atlassian uses spaces and work types in current guidance. Confirm terminology and project type for your site."
     },
@@ -85094,7 +84942,8 @@
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
-        "JIRA-CLOUD-ADMIN"
+        "JIRA-CLOUD-ADMIN",
+        "ACP-620"
       ],
       "notes": "Public vendor documentation. Use an authorized sandbox for hands-on work. Verify plan limits and administrative permissions. Team-managed settings can differ."
     },
@@ -85713,6 +85562,1919 @@
         "GEMINI-CERTIFIED-EDUCATOR"
       ],
       "notes": "Public resource collection. Individual tools may require account access. Resources span several Google tools. Confirm licensing, school policy and feature availability for the intended learners."
+    },
+    {
+      "id": "atlassian-atlassian-cloud-organization-admin-official-assess-d363c66f",
+      "title": "Atlassian Cloud Organization Admin official assessment scope",
+      "url": "https://community.atlassian.com/learning/certifications/atlassian-cloud-organization-admin",
+      "publisher": "Atlassian",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ATLAS-ORG-ADMIN"
+      ],
+      "notes": "Formal prerequisites not verified. Detailed IDs and assessment code unconfirmed."
+    },
+    {
+      "id": "atlassian-what-are-the-different-types-of-admin-roles-atlass-ffd0547e",
+      "title": "What are the different types of admin roles? | Atlassian Support",
+      "url": "https://support.atlassian.com/user-management/docs/what-are-the-different-types-of-admin-roles/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ATLAS-ORG-ADMIN"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "atlassian-verify-a-domain-to-manage-accounts-atlassian-suppo-86e28059",
+      "title": "Verify a domain to manage accounts | Atlassian Support",
+      "url": "https://support.atlassian.com/user-management/docs/verify-a-domain-to-manage-accounts/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ATLAS-ORG-ADMIN"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "atlassian-organization-admin-abilities-for-cloud-apps-b6c005b0",
+      "title": "Organization admin abilities for cloud apps",
+      "url": "https://support.atlassian.com/organization-administration/docs/organization-admin-abilities-for-cloud-products/",
+      "publisher": "Atlassian",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ATLAS-ORG-ADMIN"
+      ],
+      "notes": "Compare an organization administrator with a Jira administrator for a proposed change. Record which permissions apply across the organization and which belong to one app. Scope depends on the app and the roles assigned to the account."
+    },
+    {
+      "id": "atlassian-managing-jira-projects-for-cloud-official-assessme-c5e92836",
+      "title": "Managing Jira Projects for Cloud official assessment scope",
+      "url": "https://community.atlassian.com/learning/certifications/managing-jira-projects-for-cloud-certification",
+      "publisher": "Atlassian",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Formal prerequisites not verified."
+    },
+    {
+      "id": "atlassian-what-are-team-managed-and-company-managed-spaces-j-80f8ce29",
+      "title": "What are team-managed and company-managed spaces? | Jira Cloud | Atlassian Support",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/what-are-team-managed-and-company-managed-spaces/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "atlassian-team-managed-space-permissions-jira-cloud-atlassia-0b6621b6",
+      "title": "Team-managed space permissions | Jira Cloud | Atlassian Support",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/next-gen-permissions/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "atlassian-managing-jira-service-projects-for-cloud-official-c1129fbb",
+      "title": "Managing Jira Service Projects for Cloud official assessment scope",
+      "url": "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud",
+      "publisher": "Atlassian",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Formal prerequisites not verified."
+    },
+    {
+      "id": "atlassian-make-queues-for-your-team-jira-service-management-31fbafa4",
+      "title": "Make queues for your team | Jira Service Management Cloud | Atlassian Support",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/make-queues-for-your-team/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "atlassian-what-s-the-difference-between-request-types-and-wo-08cfcc60",
+      "title": "What's the difference between request types and work types? | Jira Service Management Cloud | Atlassian Support",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/whats-the-difference-between-request-types-and-issue-types",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "atlassian-set-up-sla-conditions-jira-service-management-clou-5be5e996",
+      "title": "Set up SLA conditions | Jira Service Management Cloud | Atlassian Support",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/set-up-sla-conditions/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "atlassian-jira-service-management-cloud-create-a-new-queue-6f0dd798",
+      "title": "Jira Service Management Cloud — Create a new queue",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-a-new-queue/",
+      "publisher": "Atlassian",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Design a queue for unresolved requests in one service category. Test its criteria on paper against a resolved request and one from another category. A queue organizes agent work. Review access permissions separately."
+    },
+    {
+      "id": "atlassian-confluence-administration-for-cloud-official-asses-eda1804e",
+      "title": "Confluence Administration for Cloud official assessment scope",
+      "url": "https://community.atlassian.com/learning/certifications/confluence-admin-certification",
+      "publisher": "Atlassian",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Formal prerequisites not verified. Published weights total 99%."
+    },
+    {
+      "id": "atlassian-confluence-permissions-structure-confluence-cloud-ca5b4266",
+      "title": "Confluence permissions structure | Confluence Cloud | Atlassian Support",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/what-are-confluence-cloud-permissions-and-restrictions",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "atlassian-manage-permissions-at-the-content-level-confluence-cd487345",
+      "title": "Manage permissions at the content level | Confluence Cloud | Atlassian Support",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/manage-permissions-on-the-page-level",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "atlassian-confluence-cloud-global-permissions-15b46289",
+      "title": "Confluence Cloud global permissions",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/manage-global-permissions/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Atlassian product documentation for site-wide Confluence permissions. Check current plan and administration model."
+    },
+    {
+      "id": "veeam-how-immutability-works-veeam-backup-replication-user-g-aa0f7812",
+      "title": "How Immutability Works - Veeam Backup & Replication User Guide",
+      "url": "https://helpcenter.veeam.com/docs/vbr/userguide/hardened_repository_immutability.html?ver=13",
+      "publisher": "Veeam",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VMCSE"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "veeam-security-compliance-analyzer-veeam-backup-replication-321ea9de",
+      "title": "Security & Compliance Analyzer - Veeam Backup & Replication User Guide",
+      "url": "https://helpcenter.veeam.com/docs/vbr/userguide/best_practices_analyzer.html",
+      "publisher": "Veeam",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VMCSE"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "veeam-secure-restore-veeam-backup-replication-user-guide-5c0dc0d3",
+      "title": "Secure Restore - Veeam Backup & Replication User Guide",
+      "url": "https://helpcenter.veeam.com/docs/vbr/userguide/av_scan_about.html",
+      "publisher": "Veeam",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VMCSE"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "veeam-veeam-backup-replication-13-security-compliance-analyz-5f235f76",
+      "title": "Veeam Backup & Replication 13 Security & Compliance Analyzer",
+      "url": "https://helpcenter.veeam.com/docs/vbr/userguide/best_practices_analyzer.html?ver=13",
+      "publisher": "Veeam",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VMCSE"
+      ],
+      "notes": "Classify a configuration finding and specify how to document remediation. Configuration checks alone cannot demonstrate recovery readiness."
+    },
+    {
+      "id": "veeam-veeam-backup-replication-13-role-configuration-39d22f48",
+      "title": "Veeam Backup & Replication 13 role configuration",
+      "url": "https://helpcenter.veeam.com/docs/vbr/userguide/configure_roles.html?ver=13",
+      "publisher": "Veeam",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VMCSE"
+      ],
+      "notes": "Compare administrator and operator duties against least privilege. Check deployed version and role scope."
+    },
+    {
+      "id": "gitlab-gitlab-certified-ci-cd-associate-official-assessment-e6da9c2c",
+      "title": "GitLab Certified CI/CD Associate official assessment scope",
+      "url": "https://university.gitlab.com/courses/gitlab-certified-cicd-associate",
+      "publisher": "GitLab",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-CICD-ASSOCIATE"
+      ],
+      "notes": "Direct pages require JavaScript. No weights. Legacy overview says 80% on each component, support FAQ says 75% and legacy transition January 31 2026. Verify current exam terms. Saved issuer response exposed only a JavaScript shell. The topic list follows the dated indexed issuer listing, without a direct baseline match."
+    },
+    {
+      "id": "gitlab-pipeline-architecture-gitlab-docs-eb0834b9",
+      "title": "Pipeline architecture | GitLab Docs",
+      "url": "https://docs.gitlab.com/ci/pipelines/pipeline_architectures/",
+      "publisher": "GitLab",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-CICD-ASSOCIATE"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "gitlab-specify-when-jobs-run-with-rules-gitlab-docs-75a8bdfc",
+      "title": "Specify when jobs run with rules | GitLab Docs",
+      "url": "https://docs.gitlab.com/ci/jobs/job_rules/",
+      "publisher": "GitLab",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-CICD-ASSOCIATE"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "gitlab-create-a-complex-pipeline-2a45d3f9",
+      "title": "Create a complex pipeline",
+      "url": "https://docs.gitlab.com/ci/quick_start/tutorial/",
+      "publisher": "GitLab",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-CICD-ASSOCIATE"
+      ],
+      "notes": "Diagram job dependencies and predict which jobs can run together. Check runner access and compute quotas."
+    },
+    {
+      "id": "gitlab-gitlab-tutorial-create-and-run-your-first-ci-cd-pipel-df1b022c",
+      "title": "GitLab tutorial — Create and run your first CI/CD pipeline",
+      "url": "https://docs.gitlab.com/ci/quick_start/",
+      "publisher": "GitLab",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-CICD-ASSOCIATE"
+      ],
+      "notes": "Trace a pipeline definition through jobs, stages and runner assignment. Compare a job waiting for a runner with a job that started and failed. Check runner availability and compute quotas before running examples."
+    },
+    {
+      "id": "gitlab-gitlab-certified-security-associate-official-assessme-2e961af6",
+      "title": "GitLab Certified Security Associate official assessment scope",
+      "url": "https://university.gitlab.com/courses/gitlab-certified-security-associate",
+      "publisher": "GitLab",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-SECURITY-ASSOCIATE"
+      ],
+      "notes": "Direct pages require JavaScript. No weights. Legacy overview says 80% on each component, support FAQ says 75% and legacy transition January 31 2026. Verify current exam terms. Body also uses Security Essentials Associate. Confirm award wording. Saved issuer response exposed only a JavaScript shell. The topic list follows the dated indexed issuer listing, without a direct baseline match."
+    },
+    {
+      "id": "gitlab-application-security-testing-gitlab-docs-d5e2cdd0",
+      "title": "Application security testing | GitLab Docs",
+      "url": "https://docs.gitlab.com/user/application_security/",
+      "publisher": "GitLab",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-SECURITY-ASSOCIATE"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "gitlab-vulnerability-report-gitlab-docs-64133310",
+      "title": "Vulnerability report | GitLab Docs",
+      "url": "https://docs.gitlab.com/user/application_security/vulnerability_report/",
+      "publisher": "GitLab",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-SECURITY-ASSOCIATE"
+      ],
+      "notes": "Selected technical documentation for related concepts. Check product plan and release."
+    },
+    {
+      "id": "gitlab-gitlab-vulnerability-triage-3f273ef6",
+      "title": "GitLab vulnerability triage",
+      "url": "https://docs.gitlab.com/user/application_security/triage/",
+      "publisher": "GitLab",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-SECURITY-ASSOCIATE"
+      ],
+      "notes": "Assign a review owner and document evidence for a status decision on a fictional finding. Review permissions and Ultimate availability."
+    },
+    {
+      "id": "atlassian-acp-620-exam-topics-v3-august-2026-4ae39342",
+      "title": "ACP-620 Exam Topics V3 · August 2026",
+      "url": "https://assets.ctfassets.net/xkfunaz6zr9g/7qWj3LA3OyYvw4UUapVHxw/515ee3535e2f039c6d94256adea20aff/ACP-620_Exam_Topics_V3.pdf",
+      "publisher": "Atlassian",
+      "authority_class": 1,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Issuer PDF provides detailed subobjectives. Its domain percentage ranges differ from the fixed percentages in the certification listing."
+    },
+    {
+      "id": "atlassian-acp-420-managing-service-projects-3c8b9644",
+      "title": "ACP-420 Managing Service Projects for Cloud Exam Topics V2",
+      "url": "https://assets.ctfassets.net/xkfunaz6zr9g/4hdJr7OSlHjFPefoR6LWvz/fc2dfb84f7e68bbc4f1648ad440a64a6/acp-420-managing-service-projects-for-cloud.pdf",
+      "publisher": "Atlassian",
+      "authority_class": 1,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Issuer PDF provides detailed domain subobjectives."
+    },
+    {
+      "id": "atlassian-acp-220-confluence-administration-3ac4fcb4",
+      "title": "ACP-220 Confluence Administration for Cloud Exam Topics V1",
+      "url": "https://assets.ctfassets.net/xkfunaz6zr9g/2Cli2MYrFDSsLDNG5VsZi0/c81e75cd5951f2c895745ce2a4103676/CandL-ACP-220_Confluence_Administration_for_Cloud_Exam_Topics-030625-165125.pdf",
+      "publisher": "Atlassian",
+      "authority_class": 1,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Issuer PDF provides detailed domain subobjectives. Published rounded weights total 99%."
+    },
+    {
+      "id": "atlassian-configure-swimlanes-jira-cloud-atl-b3ca64bc",
+      "title": "Configure swimlanes | Jira Cloud | Atlassian Support",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/configure-swimlanes/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Current product details for board swimlane methods and permissions. Verify other board settings in the live edition."
+    },
+    {
+      "id": "atlassian-get-to-know-the-main-jira-service-2a2beb3e",
+      "title": "Get to know the main Jira Service Management features",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/get-to-know-the-main-jira-service-management-features/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Feature overview covers channels, customers, knowledge base, forms, workflows, automation, SLAs, reports, and current plan limits."
+    },
+    {
+      "id": "atlassian-assets-in-jira-vs-assets-in-jira-s-3ebf6698",
+      "title": "Assets in Jira vs Assets in Jira Service Management",
+      "url": "https://support.atlassian.com/assets/docs/assets-in-jira-vs-assets-in-jira-service-management",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Current product comparison for Assets data model and feature availability. Verify current plan and service collection changes."
+    },
+    {
+      "id": "atlassian-configure-services-settings-permis-33e5b06c",
+      "title": "Configure Services: settings, permissions, and references",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/configure-services-settings-permissions-and-references/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Current Services documentation; permissions are governed by Assets schema/object-type settings. Verify rollout and plan."
+    },
+    {
+      "id": "atlassian-delete-restore-or-purge-a-content-3157586f",
+      "title": "Delete, restore, or purge a content item | Confluence Cloud",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/delete-restore-or-purge-a-page/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Current documentation for trash, restore behavior, inherited permissions, page location, links, and purge."
+    },
+    {
+      "id": "atlassian-confluence-automation-8779ace6",
+      "title": "Confluence automation",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/what-is-confluence-automation/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Current overview of Confluence automation flow components, actors, and scope."
+    },
+    {
+      "id": "atlassian-view-the-audit-log-confluence-clou-72897b04",
+      "title": "View the audit log | Confluence Cloud",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/view-the-audit-log/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Current audit-log event, retention, and filtering documentation. Plan availability is version-sensitive."
+    },
+    {
+      "id": "gitlab-ci-cd-yaml-syntax-reference-1debedf5",
+      "title": "CI/CD YAML syntax reference",
+      "url": "https://docs.gitlab.com/ci/yaml/",
+      "publisher": "GitLab",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-CICD-ASSOCIATE"
+      ],
+      "notes": "Current reference for pipeline YAML, jobs, variables, artifacts, and caches. Check the history and deployment version for volatile syntax."
+    },
+    {
+      "id": "gitlab-runners-gitlab-docs-d46681e3",
+      "title": "Runners | GitLab Docs",
+      "url": "https://docs.gitlab.com/ci/runners/",
+      "publisher": "GitLab",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-CICD-ASSOCIATE"
+      ],
+      "notes": "Current overview of runner matching, scheduling, and runner categories."
+    },
+    {
+      "id": "gitlab-gitlab-container-registry-91debb99",
+      "title": "GitLab container registry",
+      "url": "https://docs.gitlab.com/user/packages/container_registry/",
+      "publisher": "GitLab",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-CICD-ASSOCIATE"
+      ],
+      "notes": "Current container registry guide. Check tier, authentication, and deployment details."
+    },
+    {
+      "id": "gitlab-ci-cd-artifacts-reports-types-53682a91",
+      "title": "CI/CD artifacts reports types",
+      "url": "https://docs.gitlab.com/ci/yaml/artifacts_reports/",
+      "publisher": "GitLab",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-CICD-ASSOCIATE",
+        "GITLAB-SECURITY-ASSOCIATE"
+      ],
+      "notes": "Current report types and ingestion behavior; a failed producer job can leave security findings un-ingested."
+    },
+    {
+      "id": "gitlab-policies-gitlab-docs-3305aca0",
+      "title": "Policies | GitLab Docs",
+      "url": "https://docs.gitlab.com/user/application_security/policies/",
+      "publisher": "GitLab",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-SECURITY-ASSOCIATE"
+      ],
+      "notes": "Current security policy types and scope. Plan and feature availability can change."
+    },
+    {
+      "id": "gitlab-dependency-scanning-gitlab-docs-5104589d",
+      "title": "Dependency scanning | GitLab Docs",
+      "url": "https://docs.gitlab.com/user/application_security/dependency_scanning/",
+      "publisher": "GitLab",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GITLAB-SECURITY-ASSOCIATE"
+      ],
+      "notes": "Current dependency scanning methods and availability. Verify product tier, version, and workflow."
+    },
+    {
+      "id": "atlassian-jira-automation-actions-2026",
+      "title": "Jira automation actions",
+      "url": "https://support.atlassian.com/cloud-automation/docs/jira-automation-actions/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620",
+        "ACP-420"
+      ],
+      "notes": "Current Atlassian documentation for Jira automation actions and their behavior."
+    },
+    {
+      "id": "atlassian-jira-automation-audit-log-2026",
+      "title": "What is an automation audit log?",
+      "url": "https://support.atlassian.com/cloud-automation/docs/what-is-the-automation-audit-log/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620",
+        "ACP-420"
+      ],
+      "notes": "Current Atlassian documentation for inspecting automation execution status and steps."
+    },
+    {
+      "id": "atlassian-jira-dashboard-widgets-gadgets-2026",
+      "title": "Add, edit, and manage widgets and gadgets",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/add-edit-and-manage-widgets-and-gadgets/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Current dashboard widget and classic gadget behavior; verify rollout and dashboard type."
+    },
+    {
+      "id": "atlassian-jira-generate-report-2026",
+      "title": "Generate a report",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/generate-a-report/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Current Jira report types and board-versus-space data scope."
+    },
+    {
+      "id": "atlassian-confluence-global-templates-2026",
+      "title": "Manage Confluence content templates",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/administer-global-templates/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Distinguishes global templates and blueprints and documents administrator controls."
+    },
+    {
+      "id": "atlassian-confluence-user-settings-2026",
+      "title": "Edit your user settings",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/edit-your-user-settings/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "User-specific display language, time zone, and notification preferences."
+    },
+    {
+      "id": "atlassian-confluence-configuration-index-2026",
+      "title": "Configuration settings in Confluence Cloud",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/configure-confluence-cloud/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Index of Confluence site configuration topics. Follow feature-specific documentation before applying settings."
+    },
+    {
+      "id": "atlassian-confluence-default-language-2026",
+      "title": "Choose a default language",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/choose-a-default-language/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Documents the site default language and user/browser preference interaction."
+    },
+    {
+      "id": "atlassian-confluence-date-time-formats-2026",
+      "title": "Configure time and date formats",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/configure-time-and-date-formats/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Documents site time, date, and date-time display format settings."
+    },
+    {
+      "id": "atlassian-confluence-email-domain-2026",
+      "title": "Customize the email domain sending Confluence emails",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/customize-the-email-domain-sending-confluence-emails/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Documents configuration and limits for Confluence notification sender domains."
+    },
+    {
+      "id": "atlassian-confluence-upload-file-2026",
+      "title": "Upload a file",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/upload-a-file/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Documents upload permissions and attachment size constraints; check current site limits."
+    },
+    {
+      "id": "atlassian-confluence-site-backup-2026",
+      "title": "Export a data backup file of your instance",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/create-a-site-backup",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Documents current backup contents and exclusions; explicitly distinguishes recovery backup from rollback."
+    },
+    {
+      "id": "atlassian-confluence-export-content-2026",
+      "title": "Export a space's content as Word, PDF, or data files",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/export-content-to-word-pdf-html-and-xml",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Documents available space export formats and content visibility limits."
+    },
+    {
+      "id": "atlassian-confluence-look-and-feel-2026",
+      "title": "Look and feel settings in Confluence Cloud",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/change-the-look-and-feel-of-confluence-cloud/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Documents global appearance inheritance and space-level overrides."
+    },
+    {
+      "id": "atlassian-confluence-create-space-2026",
+      "title": "Create a space",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/create-a-space/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Documents space name, icon, key, owner, and permission choices."
+    },
+    {
+      "id": "atlassian-confluence-space-homepage-2026",
+      "title": "Customize your space's overview",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/set-up-your-space-homepage/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Documents setting a space overview/home page and its navigation effects."
+    },
+    {
+      "id": "atlassian-confluence-content-manager-2026",
+      "title": "Clean up a space with the content manager",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/manage-your-content-tree/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Documents content-manager actions, plan availability, and safety limits for nested content."
+    },
+    {
+      "id": "atlassian-assets-get-started-jira-service-management-2026",
+      "title": "Get started with Assets",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/get-started-with-assets-in-jira-service-management/index.html",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Current Assets documentation linked for object, schema, and attribute context; exam outline remains the scope source."
+    },
+    {
+      "id": "gitlab-certified-fundamentals-associate-listing-2026",
+      "title": "GitLab Certified Fundamentals Associate listing",
+      "url": "https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate",
+      "publisher": "GitLab",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [],
+      "notes": "This URL is recorded for the inventory-only GITLAB-FUNDAMENTALS seed; it is not a selected exam in config/exams.json. The issuer page and general catalog use different award wording. Confirm the current name and registration route before relying on it."
+    },
+    {
+      "id": "atlassian-confluence-create-from-template-macro-2026",
+      "title": "Insert the create from template macro",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/insert-the-create-from-template-macro/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-220"
+      ],
+      "notes": "Current Confluence documentation for the macro, eligible template/blueprint, content type, title, and destination-space parameters."
+    },
+    {
+      "id": "atlassian-jira-configure-columns-2026",
+      "title": "Configure columns",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/configure-columns/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Current Jira board documentation for column order, status mapping, completion, and missing work caused by unmapped statuses."
+    },
+    {
+      "id": "atlassian-jira-configure-custom-filters-2026",
+      "title": "Configure custom filters",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/configure-quick-filters/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Current Jira documentation for board custom/quick filters and their JQL behavior."
+    },
+    {
+      "id": "atlassian-jira-create-board-from-filter-2026",
+      "title": "Create a board based on filters",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/create-a-board-based-on-filters/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Current documentation for boards based on saved filters spanning multiple projects and filter access."
+    },
+    {
+      "id": "atlassian-jira-configure-estimation-tracking-2026",
+      "title": "Configure how your board estimates and tracks work",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/configure-estimation-and-tracking",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Current Scrum estimation-statistic and time-tracking configuration by board type."
+    },
+    {
+      "id": "atlassian-jira-configure-working-days-2026",
+      "title": "Configure working days",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/configure-working-days/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Current board working-day, holiday, and timezone configuration and report effects."
+    },
+    {
+      "id": "atlassian-cloud-app-links-migration-2026",
+      "title": "Integrate your Atlassian cloud apps after the migration",
+      "url": "https://support.atlassian.com/migration/docs/integrate-your-atlassian-products-after-the-migration/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-220"],
+      "notes": "Explains same-site Jira and Confluence app links and manually configured links between different sites. Supports general link-context claims only."
+    },
+    {
+      "id": "atlassian-jira-applinks-2026",
+      "title": "Use AppLinks to link to Atlassian apps",
+      "url": "https://support.atlassian.com/jira-cloud-administration/docs/use-applinks-to-link-to-atlassian-products/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-220"],
+      "notes": "Documents app-link setup and supported authentication models; check current product boundary and UI."
+    },
+    {
+      "id": "atlassian-confluence-configure-homepage-navigator-2026",
+      "title": "Change the landing page",
+      "url": "https://support.atlassian.com/confluence-cloud/docs/configure-the-site-homepage/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-220"],
+      "notes": "Documents the Confluence landing page and application navigator link for default home."
+    },
+    {
+      "id": "atlassian-jira-customize-cards-2026",
+      "title": "Customize cards",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/customize-cards/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-620"],
+      "notes": "Company-managed board card colors, card fields, and new-view configuration boundary."
+    },
+    {
+      "id": "atlassian-jira-configure-issue-detail-view-2026",
+      "title": "Configure the work item details",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/configure-the-issue-detail-view/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-620"],
+      "notes": "Documents issue detail field visibility and order, including space-admin requirements."
+    },
+    {
+      "id": "atlassian-jsm-configure-conditional-forms-2026",
+      "title": "Create or edit a form",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-or-edit-a-form/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Documents request forms, conditional sections, permissions, and preview behavior."
+    },
+    {
+      "id": "atlassian-jsm-email-request-processing-2026",
+      "title": "How Jira Service Management processes email requests",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/how-does-jira-service-management-process-email-requests/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Documents email puller, processor, and database-cleaner stages. Verify current channel behavior and limits."
+    },
+    {
+      "id": "atlassian-jsm-virtual-agent-portal-2026",
+      "title": "Use the virtual service agent in your portal",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/use-the-virtual-agent-in-your-portal/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Documents portal use of active intents and AI answers; verify plan and rollout."
+    },
+    {
+      "id": "atlassian-jsm-customer-internal-notifications-2026",
+      "title": "What notifications do my customers and team receive?",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-notifications-do-my-customers-and-service-desk-team-receive/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Distinguishes customer and internal request notifications and their role/event conditions."
+    },
+    {
+      "id": "atlassian-jsm-knowledge-base-permissions-2026",
+      "title": "Manage permissions for your knowledge base",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/manage-permissions-for-your-knowledge-base/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Documents permissions for linked Confluence knowledge-base spaces and the division between JSM and Confluence controls."
+    },
+    {
+      "id": "atlassian-jsm-article-suggestions-2026",
+      "title": "Set up article suggestions in request forms",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/set-up-article-suggestions-in-request-forms/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Documents per-request-form article suggestions, label filtering, and cross-site limitations."
+    },
+    {
+      "id": "atlassian-jsm-create-custom-report-company-2026",
+      "title": "Create a new custom report",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-a-new-custom-report/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Company-managed custom report series and filters, including JQL."
+    },
+    {
+      "id": "atlassian-jsm-create-custom-report-team-2026",
+      "title": "Create a custom report in team-managed service spaces",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-a-custom-report-in-team-managed-service-project/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Team-managed custom report creation and filters, including JQL."
+    }
+,
+    {
+      "id": "atlassian-jira-work-item-context-2026",
+      "title": "Add files, images, and other content to describe a work item",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/add-files-images-and-other-content-to-describe-an-issue",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-620"],
+      "notes": "Attachments, work-item relationship links, and web/Confluence links for adding context. Jira Cloud UI and rollout details can vary."
+    },
+    {
+      "id": "atlassian-jira-work-item-watch-mentions-2026",
+      "title": "Watch, share and comment on a Jira work item",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/watch-share-and-comment-on-a-work-item/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-620"],
+      "notes": "Documents watchers, work-item sharing, comments, mentions, notification behavior, and watcher permission boundaries."
+    },
+    {
+      "id": "atlassian-jira-time-tracking-work-item-2026",
+      "title": "Log time on a work item",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/log-time-on-an-issue/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-620"],
+      "notes": "Documents estimates, logged time, remaining time, field visibility, and work-log permissions. Verify current site configuration."
+    },
+    {
+      "id": "atlassian-jira-development-panel-2026",
+      "title": "View development information for a work item",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/view-development-information-for-an-issue/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-620"],
+      "notes": "Documents development panel data, connected app and permission requirements, and linked development activity."
+    },
+    {
+      "id": "atlassian-jira-development-key-references-2026",
+      "title": "Reference issues in your development work",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/reference-issues-in-your-development-work/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-620"],
+      "notes": "Documents how Jira work-item keys associate branches, commits, pull requests, builds, and deployments; connected app behavior can change."
+    },
+    {
+      "id": "atlassian-jsm-oncall-schedules-2026",
+      "title": "How do on-call schedules work in operations?",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/how-do-on-call-schedules-work-in-operations/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Documents schedule layers, rotations, participants, timing, preview, and team/site-level boundaries. Verify current plan and admin access."
+    },
+    {
+      "id": "atlassian-jsm-routing-rules-2026",
+      "title": "What are routing rules?",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-routing-rules",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Documents ordered routing conditions, schedule/escalation destinations, and plan-dependent custom rule limits."
+    },
+    {
+      "id": "atlassian-jsm-escalation-policies-2026",
+      "title": "What are escalation policies?",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-escalation-policies/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Documents ordered responder steps, alert-state conditions, schedule responders, repeat behavior, and plan/admin boundaries."
+    },
+    {
+      "id": "atlassian-jsm-alert-policies-2026",
+      "title": "What are alert policies?",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-alert-policies/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Documents alert matching and changes to content/responders, plus global and team policy ordering. Verify current plan availability."
+    }
+,
+    {
+      "id": "atlassian-jsm-work-categories-2026",
+      "title": "Using work categories in IT service management projects",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/how-categories-work-in-it-service-management-projects/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Work categories, feature enablement, incident and change capabilities, and the effects of unassigning request types when categories are removed."
+    },
+    {
+      "id": "atlassian-jsm-project-feature-settings-2026",
+      "title": "Get to know the project settings sidebar",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/get-to-know-the-project-settings-sidebar/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Documents the Features page and Feature lab as places to enable project capabilities and examine feature ideas."
+    },
+    {
+      "id": "atlassian-jsm-incident-chat-coordination-2026",
+      "title": "Use chat and video tools to resolve incidents as a team",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/use-chat-and-video-tools-to-resolve-incidents-as-a-team/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Documents incident collaboration through Slack, Microsoft Teams, and Zoom, including integration and plan boundaries."
+    },
+    {
+      "id": "atlassian-jsm-alert-incident-priority-mapping-2026",
+      "title": "What are alert priorities?",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-alert-priorities/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["ACP-420"],
+      "notes": "Documents alert and incident priority differences, default mapping, and global configuration effects."
+    }
+,
+    {
+      "id": "atlassian-jira-versions-releases-2026",
+      "title": "Versions and releases in Jira Software Cloud",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/release-your-teams-work-in-versions/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Version and release planning entry point; includes linked guidance on releases and roadmap terminology."
+    },
+    {
+      "id": "atlassian-jira-version-release-progress-2026",
+      "title": "Check the progress of a version",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/use-the-release-page-to-check-the-progress-of-a-version/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Release page progress and unresolved work decisions; availability depends on project configuration and permissions."
+    },
+    {
+      "id": "atlassian-jira-roadmap-timeline-2026",
+      "title": "Roadmaps in Jira Software Cloud",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/what-is-the-roadmap/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Roadmap/timeline concepts, scheduling and dependencies; interface terminology varies."
+    },
+    {
+      "id": "atlassian-jira-release-burndown-2026",
+      "title": "Release Burndown report",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/what-is-the-release-burndown-report/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-620"
+      ],
+      "notes": "Company-managed Scrum report scope and interpretation; depends on estimates, board filter and mapped statuses."
+    },
+    {
+      "id": "atlassian-jsm-automation-triggers-2026",
+      "title": "Jira automation triggers",
+      "url": "https://support.atlassian.com/cloud-automation/docs/jira-automation-triggers/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Automation trigger reference, including SLA and work-item events; available options can vary by product context."
+    },
+    {
+      "id": "atlassian-jsm-automation-rule-details-2026",
+      "title": "Rule details in Atlassian Automation",
+      "url": "https://support.atlassian.com/cloud-automation/docs/what-are-rule-details-in-atlassian-automation/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Rule scope, ownership, actor and related details."
+    },
+    {
+      "id": "atlassian-jsm-automation-service-limits-2026",
+      "title": "Automation service limits",
+      "url": "https://support.atlassian.com/cloud-automation/docs/automation-service-limits",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Automation scale and service limits; values and plan availability can change."
+    },
+    {
+      "id": "atlassian-jsm-automation-performance-insights-2026",
+      "title": "Performance insights for automation rules",
+      "url": "https://support.atlassian.com/cloud-automation/docs/view-performance-insights-for-automation-rules/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Rule execution counts, duration and outcomes, with run-level diagnostics."
+    },
+    {
+      "id": "atlassian-jsm-status-2026",
+      "title": "Jira Service Management status",
+      "url": "https://jira-service-management.status.atlassian.com/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Platform component availability; does not report the state of an individual automation rule."
+    },
+    {
+      "id": "atlassian-jsm-request-types-company-managed-2026",
+      "title": "Create request types in company-managed projects",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-request-types-in-company-managed-projects/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Request type configuration in company-managed service projects; do not assume every step applies to team-managed projects."
+    },
+    {
+      "id": "atlassian-jsm-form-settings-2026",
+      "title": "Form settings in Jira Service Management",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/about-form-settings/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Form sharing and preferences including save-PDF, lock, recommend and keep-open settings."
+    },
+    {
+      "id": "atlassian-jsm-form-translation-2026",
+      "title": "Add translations to a form",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/add-translations-to-a-form/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Form translation behavior and limitations for linked Jira fields and data connections."
+    },
+    {
+      "id": "atlassian-jsm-form-request-type-2026",
+      "title": "Add a form to a request type",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/add-a-form-to-the-portal-form-for-a-request-type/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Attach and present forms through customer request types."
+    },
+    {
+      "id": "atlassian-jsm-approvals-2026",
+      "title": "Set up approvals",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/set-up-approvals/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Approval steps and approver configuration; scope depends on workflow and project type."
+    },
+    {
+      "id": "atlassian-jsm-email-multiple-addresses-2026",
+      "title": "Connect multiple email addresses to a service project",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/connect-multiple-email-addresses-to-your-service-project/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Email channel address configuration and request type mappings."
+    },
+    {
+      "id": "atlassian-jsm-email-allowlist-2026",
+      "title": "Manage the allowlist",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/manage-your-allowlist/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Email sender allowlist controls."
+    },
+    {
+      "id": "atlassian-jsm-email-blocklist-2026",
+      "title": "Manage the blocklist",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/manage-your-blocklist/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Email sender blocklist controls."
+    },
+    {
+      "id": "atlassian-jsm-email-disable-channel-2026",
+      "title": "Disable email requests",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/disable-all-email-request-to-the-email-channel/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Disable inbound email requests to the service project."
+    },
+    {
+      "id": "atlassian-jsm-virtual-agent-2026",
+      "title": "About the virtual agent",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/about-the-virtual-agent/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Virtual agent capabilities and configuration boundaries; availability varies by plan and government cloud."
+    },
+    {
+      "id": "atlassian-jsm-virtual-agent-standard-flows-2026",
+      "title": "Standard virtual agent flows",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/about-standard-flows/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Greet, match intent, escalate, resolve and auto-close flow concepts."
+    },
+    {
+      "id": "atlassian-jsm-virtual-agent-default-request-type-2026",
+      "title": "Set the virtual agent default request type",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/set-or-change-the-virtual-agent-default-request-type/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Default request type used by virtual agent flows."
+    },
+    {
+      "id": "atlassian-jsm-virtual-agent-ai-answers-2026",
+      "title": "Activate or deactivate AI answers",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/activate-or-deactivate-ai-answers-in-the-virtual-agent/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "AI answers configuration and knowledge-base dependency."
+    },
+    {
+      "id": "atlassian-jsm-virtual-agent-conversation-data-2026",
+      "title": "Use conversation data to improve virtual agent performance",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/use-conversation-data-to-improve-your-virtual-agents-performance",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Conversation filters and outcomes; documented conversation channels are limited and should be checked for the tenant."
+    }
+,
+    {
+      "id": "atlassian-acp420-certification-prep-2026",
+      "title": "Managing Jira Service Projects for Cloud certification prep resources",
+      "url": "https://community.atlassian.com/learning/course/managing-jira-service-projects-for-cloud-certification-prep-resources",
+      "publisher": "Atlassian",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "First-party certification preparation course landing page; lists eight 15-minute domain lessons and two hours total. Enrollment may require an Atlassian account; the public outline does not establish full objective coverage."
+    },
+    {
+      "id": "atlassian-jsm-portal-branding-2026",
+      "title": "Customize your portal",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/brand-your-portal/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Portal name, introduction, logo and related portal branding settings; distinguish portal branding from help-center and widget settings."
+    },
+    {
+      "id": "atlassian-jsm-portal-widget-2026",
+      "title": "Embed a widget onto a web page",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/embed-a-widget-onto-a-web-page/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Widget request type, behavior, appearance, messages and embed setup. Requires an open portal; request-type field compatibility and knowledge visibility affect behavior."
+    },
+    {
+      "id": "atlassian-jsm-portal-announcements-2026",
+      "title": "Add announcements to your portal or help center",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/add-announcements-to-your-portal-or-help-center/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Legacy portal/help-center announcements and admin controls for allowing agents to add portal announcements. Modern help centers do not support announcements."
+    },
+    {
+      "id": "atlassian-jsm-modern-help-center-2026",
+      "title": "What’s different in the Modern help center",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/whats-different-in-the-modern-help-center/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Modern help-center administration, portal groups/resources, announcement availability and plan-specific portal customization boundaries."
+    },
+    {
+      "id": "atlassian-jsm-external-portal-links-2026",
+      "title": "Add links to external resources in your service space",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/add-links-to-external-resources-in-your-portal/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Add, order and remove external resource links and understand where they appear in Legacy and Modern help centers."
+    },
+    {
+      "id": "atlassian-jsm-portal-request-groups-2026",
+      "title": "Organize request types into portal groups",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/organize-request-types-into-portal-groups/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Organize request types in customer-facing portal groups and understand when groups appear and what happens when a request type is ungrouped."
+    },
+    {
+      "id": "atlassian-jsm-language-support-2026",
+      "title": "What is language support?",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-is-language-support/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Language support across portal content, request types, customer notifications, email templates and help-center content; details vary by content and project mode."
+    },
+    {
+      "id": "atlassian-jsm-add-portal-languages-2026",
+      "title": "Add languages to your service space",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/why-change-the-customer-portal-default-language-to-match-the-customers/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Default and additional customer portal language setup; added languages require review and enabling before customers can use them."
+    },
+    {
+      "id": "atlassian-jsm-custom-content-translations-2026",
+      "title": "Review or update translations for custom content",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/review-or-update-translations-for-custom-content/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Custom portal/request-type/customer-notification and help-center content translations, with Legacy/Modern and plan-specific limitations."
+    },
+    {
+      "id": "atlassian-jsm-customer-notification-content-2026",
+      "title": "Edit the content of your customer notifications",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/edit-the-content-of-your-customer-notifications/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Customer notification event configuration, recipients, subject/body content and editing constraints; role and plan availability can limit changes."
+    },
+    {
+      "id": "atlassian-jsm-team-internal-notifications-2026",
+      "title": "Customize internal notifications in team-managed projects",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/customize-internal-notifications-in-team-managed-projects/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Team-managed internal notification event and recipient settings. Do not apply these instructions to company-managed notification schemes."
+    },
+    {
+      "id": "atlassian-jsm-canned-responses-2026",
+      "title": "Create a canned response",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-a-canned-response/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Create personal or shared canned responses; selecting shared availability is an admin action, with response variables and space-level limits."
+    },
+    {
+      "id": "atlassian-jsm-notification-troubleshooting-2026",
+      "title": "Customer Notifications won’t trigger in Jira Service Management Cloud",
+      "url": "https://support.atlassian.com/jira/kb/customer-notifications-wont-trigger-in-jira-service-management-cloud/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Troubleshooting checklist for event-triggered customer notifications and recipient/request conditions; examples may depend on project type."
+    },
+    {
+      "id": "atlassian-jsm-auto-close-resolved-requests-2026",
+      "title": "Auto-close resolved service requests",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/auto-close-resolved-service-requests/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Legacy automation template transitions already-resolved requests to Closed after the Time to close after resolution SLA breaches; this is not automatic resolution."
+    },
+    {
+      "id": "atlassian-jsm-personal-language-2026",
+      "title": "Manage your Jira personal settings",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/manage-your-jira-personal-settings/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Documents individual Jira application-language preference separately from project-level service-content translations; it describes users generally and does not map the setting specifically to the exam's agent-language wording."
+    },
+    {
+      "id": "atlassian-jsm-team-customer-notification-events-2026",
+      "title": "Edit a customer notification in team-managed projects",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/edit-a-customer-notification-in-next-gen/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Team-managed customer event can be enabled or disabled and its recipients/content edited; template editing has stated plan/offer restrictions."
+    },
+    {
+      "id": "atlassian-jsm-company-notification-style-2026",
+      "title": "Change the look and feel of customer notifications",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/change-the-look-and-feel-of-customer-notifications/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Company-managed customer notification subject/style template controls; retain the work-item key for email threading."
+    },
+    {
+      "id": "atlassian-jsm-team-notification-style-2026",
+      "title": "Customize the style of team-managed customer notifications",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/customize-customer-notifications-in-next-gen-service-desks/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Team-managed customer notification subject/style template controls, separate from per-event enablement."
+    },
+    {
+      "id": "atlassian-jsm-virtual-agent-flow-editing-2026",
+      "title": "Edit a standard flow",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/edit-a-standard-flow/",
+      "publisher": "Atlassian",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ACP-420"
+      ],
+      "notes": "Only some virtual-agent standard flows are editable/configurable; feature is rolling out, with documented Greet and Offer options controls. Tenant rollout and exam-named flow controls must be verified."
     }
   ]
 }

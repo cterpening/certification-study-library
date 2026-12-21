@@ -1,0 +1,294 @@
+{
+  "scope": "Seven provider guides and three vendor reference pages were refreshed December 21, 2026. Atlassian ACP-620/420/220 use the captured issuer PDF topic outlines. Atlassian organization-admin and VMCSE have broad public topics only. GitLab course pages returned JavaScript shells; indexed outline and assessment details remain provisional. The Git Associate current identity/booking route remains unconfirmed. The VMCSE SIEM/SOAR integration details remain a documented public-source gap.",
+  "guides": {
+    "ATLAS-ORG-ADMIN": {
+      "guide": "guides/ATLAS-ORG-ADMIN-atlassian-cloud-organization-admin.md",
+      "guide_sha256_lf": "5c00a54e370d4b8d5923854b4f3c263a3399ff323344b4307feb471405b16d1d",
+      "url": "https://community.atlassian.com/learning/certifications/atlassian-cloud-organization-admin",
+      "topics": 4,
+      "snapshot": "data/objective-snapshots/atlas-org-admin-official-objectives.txt",
+      "objective_sha256": "061d1e7abe880467286b6b4788fb450b8966f95eb30fae540fc3d899f3091c65",
+      "sources_opened": [
+        "https://community.atlassian.com/learning/certifications/atlassian-cloud-organization-admin",
+        "https://support.atlassian.com/user-management/docs/what-are-the-different-types-of-admin-roles/",
+        "https://support.atlassian.com/user-management/docs/verify-a-domain-to-manage-accounts/",
+        "https://support.atlassian.com/organization-administration/docs/organization-admin-abilities-for-cloud-products/"
+      ],
+      "guide_state": "ai-generated-draft",
+      "captured_source_text": [
+        "data/objective-captures/2026-12-21/ATLAS-ORG-ADMIN-listing.txt"
+      ]
+    },
+    "ACP-620": {
+      "guide": "guides/ACP-620-managing-jira-projects-for-cloud.md",
+      "guide_sha256_lf": "148efd4a5b57436dba67cc887cb0d030d25b73d4f69fafc17a1ec70ec61d0d2b",
+      "url": "https://community.atlassian.com/learning/certifications/managing-jira-projects-for-cloud-certification",
+      "topics": 5,
+      "snapshot": "data/objective-snapshots/acp-620-official-objectives.txt",
+      "objective_sha256": "4f9e13d1870c908a81c64de560110a9cc03ae8d94a6b278bee88e7bad4b9fff1",
+      "sources_opened": [
+        "https://community.atlassian.com/learning/certifications/managing-jira-projects-for-cloud-certification",
+        "https://assets.ctfassets.net/xkfunaz6zr9g/7qWj3LA3OyYvw4UUapVHxw/515ee3535e2f039c6d94256adea20aff/ACP-620_Exam_Topics_V3.pdf",
+        "https://support.atlassian.com/jira-software-cloud/docs/configure-swimlanes/",
+        "https://support.atlassian.com/cloud-automation/docs/jira-automation-actions/",
+        "https://support.atlassian.com/cloud-automation/docs/what-is-the-automation-audit-log/",
+        "https://support.atlassian.com/jira-software-cloud/docs/generate-a-report/",
+        "https://support.atlassian.com/jira-software-cloud/docs/add-edit-and-manage-widgets-and-gadgets/",
+        "https://support.atlassian.com/jira-software-cloud/docs/configure-columns/",
+        "https://support.atlassian.com/jira-software-cloud/docs/configure-quick-filters/",
+        "https://support.atlassian.com/jira-software-cloud/docs/create-a-board-based-on-filters/",
+        "https://support.atlassian.com/jira-software-cloud/docs/configure-estimation-and-tracking",
+        "https://support.atlassian.com/jira-software-cloud/docs/configure-working-days/",
+        "https://support.atlassian.com/jira-software-cloud/docs/customize-cards/",
+        "https://support.atlassian.com/jira-software-cloud/docs/configure-the-issue-detail-view/",
+        "https://support.atlassian.com/jira-software-cloud/docs/what-are-team-managed-and-company-managed-spaces/",
+        "https://support.atlassian.com/jira-cloud-administration/docs/what-are-permission-schemes-in-jira/",
+        "https://support.atlassian.com/jira-cloud-administration/docs/configure-workflow-schemes/",
+        "https://support.atlassian.com/jira-software-cloud/docs/add-files-images-and-other-content-to-describe-an-issue",
+        "https://support.atlassian.com/jira-software-cloud/docs/watch-share-and-comment-on-a-work-item/",
+        "https://support.atlassian.com/jira-software-cloud/docs/log-time-on-an-issue/",
+        "https://support.atlassian.com/jira-software-cloud/docs/view-development-information-for-an-issue/",
+        "https://support.atlassian.com/jira-software-cloud/docs/reference-issues-in-your-development-work/",
+        "https://support.atlassian.com/jira-software-cloud/docs/release-your-teams-work-in-versions/",
+        "https://support.atlassian.com/jira-software-cloud/docs/use-the-release-page-to-check-the-progress-of-a-version/",
+        "https://support.atlassian.com/jira-software-cloud/docs/what-is-the-roadmap/",
+        "https://support.atlassian.com/jira-software-cloud/docs/what-is-the-release-burndown-report/"
+      ],
+      "guide_state": "ai-generated-draft",
+      "captured_source_text": [
+        "data/objective-captures/2026-12-21/ACP-620-listing.txt",
+        "data/objective-captures/2026-12-21/ACP-620-exam-topics-v3.txt"
+      ]
+    },
+    "ACP-420": {
+      "guide": "guides/ACP-420-managing-jira-service-projects-for-cloud.md",
+      "guide_sha256_lf": "896e64b15a2eb4be2f85fe357b009c637cdbcbd38a0ca486c06d6ac437e5c27b",
+      "url": "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud",
+      "topics": 8,
+      "snapshot": "data/objective-snapshots/acp-420-official-objectives.txt",
+      "objective_sha256": "235ec31ab3a2680e2533c3f33544d37825bc7d0cfa15512dec95f0609b687313",
+      "sources_opened": [
+        "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud",
+        "https://assets.ctfassets.net/xkfunaz6zr9g/4hdJr7OSlHjFPefoR6LWvz/fc2dfb84f7e68bbc4f1648ad440a64a6/acp-420-managing-service-projects-for-cloud.pdf",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/get-to-know-the-main-jira-service-management-features/",
+        "https://support.atlassian.com/assets/docs/assets-in-jira-vs-assets-in-jira-service-management",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/configure-services-settings-permissions-and-references/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/get-started-with-assets-in-jira-service-management/index.html",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/create-or-edit-a-form/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/how-does-jira-service-management-process-email-requests/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/use-the-virtual-agent-in-your-portal/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/what-notifications-do-my-customers-and-service-desk-team-receive/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/manage-permissions-for-your-knowledge-base/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/set-up-article-suggestions-in-request-forms/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/create-a-new-custom-report/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/create-a-custom-report-in-team-managed-service-project/",
+        "https://support.atlassian.com/cloud-automation/docs/jira-automation-actions/",
+        "https://support.atlassian.com/cloud-automation/docs/what-is-the-automation-audit-log/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/whats-the-difference-between-request-types-and-issue-types",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/create-a-new-queue/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/how-do-on-call-schedules-work-in-operations/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-routing-rules",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-escalation-policies/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-alert-policies/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/how-categories-work-in-it-service-management-projects/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/get-to-know-the-project-settings-sidebar/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/use-chat-and-video-tools-to-resolve-incidents-as-a-team/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-alert-priorities/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/create-request-types-in-company-managed-projects/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/about-form-settings/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/add-translations-to-a-form/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/add-a-form-to-the-portal-form-for-a-request-type/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/connect-multiple-email-addresses-to-your-service-project/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/manage-your-allowlist/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/manage-your-blocklist/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/disable-all-email-request-to-the-email-channel/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/set-up-approvals/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/about-the-virtual-agent/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/about-standard-flows/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/edit-a-standard-flow/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/set-or-change-the-virtual-agent-default-request-type/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/activate-or-deactivate-ai-answers-in-the-virtual-agent/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/use-conversation-data-to-improve-your-virtual-agents-performance",
+        "https://support.atlassian.com/cloud-automation/docs/jira-automation-triggers/",
+        "https://support.atlassian.com/cloud-automation/docs/what-are-rule-details-in-atlassian-automation/",
+        "https://support.atlassian.com/cloud-automation/docs/automation-service-limits",
+        "https://support.atlassian.com/cloud-automation/docs/view-performance-insights-for-automation-rules/",
+        "https://jira-service-management.status.atlassian.com/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/brand-your-portal/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/embed-a-widget-onto-a-web-page/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/add-announcements-to-your-portal-or-help-center/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/whats-different-in-the-modern-help-center/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/add-links-to-external-resources-in-your-portal/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/organize-request-types-into-portal-groups/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/what-is-language-support/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/why-change-the-customer-portal-default-language-to-match-the-customers/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/review-or-update-translations-for-custom-content/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/manage-your-jira-personal-settings/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/edit-the-content-of-your-customer-notifications/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/edit-a-customer-notification-in-next-gen/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/change-the-look-and-feel-of-customer-notifications/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/customize-customer-notifications-in-next-gen-service-desks/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/customize-internal-notifications-in-team-managed-projects/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/create-a-canned-response/",
+        "https://support.atlassian.com/jira/kb/customer-notifications-wont-trigger-in-jira-service-management-cloud/",
+        "https://support.atlassian.com/jira-service-management-cloud/docs/auto-close-resolved-service-requests/",
+        "https://community.atlassian.com/learning/course/managing-jira-service-projects-for-cloud-certification-prep-resources"
+      ],
+      "guide_state": "ai-generated-draft",
+      "captured_source_text": [
+        "data/objective-captures/2026-12-21/ACP-420-listing.txt",
+        "data/objective-captures/2026-12-21/ACP-420-exam-topics-v2.txt"
+      ]
+    },
+    "ACP-220": {
+      "guide": "guides/ACP-220-confluence-administration-for-cloud.md",
+      "guide_sha256_lf": "ba693da5f935eea6dbb2541cba5a4c2487952891d413f29603ef1558dbe5cc30",
+      "url": "https://community.atlassian.com/learning/certifications/confluence-admin-certification",
+      "topics": 8,
+      "snapshot": "data/objective-snapshots/acp-220-official-objectives.txt",
+      "objective_sha256": "f095a17d5b348aebd27f6113785193c8b5c3576101a404349578872d1649088b",
+      "sources_opened": [
+        "https://community.atlassian.com/learning/certifications/confluence-admin-certification",
+        "https://assets.ctfassets.net/xkfunaz6zr9g/2Cli2MYrFDSsLDNG5VsZi0/c81e75cd5951f2c895745ce2a4103676/CandL-ACP-220_Confluence_Administration_for_Cloud_Exam_Topics-030625-165125.pdf",
+        "https://support.atlassian.com/confluence-cloud/docs/what-are-confluence-cloud-permissions-and-restrictions",
+        "https://support.atlassian.com/confluence-cloud/docs/delete-restore-or-purge-a-page/",
+        "https://support.atlassian.com/confluence-cloud/docs/what-is-confluence-automation/",
+        "https://support.atlassian.com/confluence-cloud/docs/view-the-audit-log/",
+        "https://support.atlassian.com/confluence-cloud/docs/administer-global-templates/",
+        "https://support.atlassian.com/confluence-cloud/docs/edit-your-user-settings/",
+        "https://support.atlassian.com/confluence-cloud/docs/configure-confluence-cloud/",
+        "https://support.atlassian.com/confluence-cloud/docs/choose-a-default-language/",
+        "https://support.atlassian.com/confluence-cloud/docs/configure-time-and-date-formats/",
+        "https://support.atlassian.com/confluence-cloud/docs/customize-the-email-domain-sending-confluence-emails/",
+        "https://support.atlassian.com/confluence-cloud/docs/upload-a-file/",
+        "https://support.atlassian.com/confluence-cloud/docs/create-a-site-backup",
+        "https://support.atlassian.com/confluence-cloud/docs/export-content-to-word-pdf-html-and-xml",
+        "https://support.atlassian.com/confluence-cloud/docs/change-the-look-and-feel-of-confluence-cloud/",
+        "https://support.atlassian.com/confluence-cloud/docs/create-a-space/",
+        "https://support.atlassian.com/confluence-cloud/docs/set-up-your-space-homepage/",
+        "https://support.atlassian.com/confluence-cloud/docs/manage-your-content-tree/",
+        "https://support.atlassian.com/confluence-cloud/docs/insert-the-create-from-template-macro/",
+        "https://support.atlassian.com/migration/docs/integrate-your-atlassian-products-after-the-migration/",
+        "https://support.atlassian.com/jira-cloud-administration/docs/use-applinks-to-link-to-atlassian-products/",
+        "https://support.atlassian.com/confluence-cloud/docs/configure-the-site-homepage/",
+        "https://support.atlassian.com/confluence-cloud/docs/manage-global-permissions/"
+      ],
+      "guide_state": "ai-generated-draft",
+      "captured_source_text": [
+        "data/objective-captures/2026-12-21/ACP-220-listing.txt",
+        "data/objective-captures/2026-12-21/ACP-220-exam-topics-v1.txt"
+      ]
+    },
+    "VMCSE": {
+      "guide": "guides/VMCSE-veeam-certified-security-expert.md",
+      "guide_sha256_lf": "5709f1c1ba693aa37f1246dbee606ddc37ac9fca6804c28045846df80cc9b1b1",
+      "url": "https://www.veeam.com/support/training/vmce-certification.html",
+      "topics": 3,
+      "snapshot": "data/objective-snapshots/vmcse-official-objectives.txt",
+      "objective_sha256": "592d0849d5d5aedcd26440958a719f43bca0c0166487f081057edc7763a40447",
+      "sources_opened": [
+        "https://www.veeam.com/support/training/vmce-certification.html",
+        "https://helpcenter.veeam.com/docs/vbr/userguide/best_practices_analyzer.html?ver=13",
+        "https://helpcenter.veeam.com/docs/vbr/userguide/hardened_repository_immutability.html?ver=13",
+        "https://helpcenter.veeam.com/docs/vbr/userguide/av_scan_about.html",
+        "https://csrc.nist.gov/pubs/sp/800/207/final",
+        "https://helpcenter.veeam.com/docs/vbr/userguide/configure_roles.html?ver=13"
+      ],
+      "guide_state": "ai-generated-draft",
+      "captured_source_text": [
+        "data/objective-captures/2026-12-21/VMCSE-issuer-page.txt"
+      ]
+    },
+    "GITLAB-CICD-ASSOCIATE": {
+      "guide": "guides/GITLAB-CICD-ASSOCIATE-gitlab-certified-ci-cd-associate.md",
+      "guide_sha256_lf": "a899ea751695e69a6baf4e2ce9248c89452a5e8aa4f2458e273ad2cef929ed74",
+      "url": "https://university.gitlab.com/courses/gitlab-certified-cicd-associate",
+      "topics": 5,
+      "snapshot": "data/objective-snapshots/gitlab-cicd-associate-official-objectives.txt",
+      "objective_sha256": "2cd8e0b3524679cb8b1247ebf9df07ca28bfd88fbaf9868c43640b2e1291e5e7",
+      "sources_opened": [
+        "https://university.gitlab.com/courses/gitlab-certified-cicd-associate",
+        "https://docs.gitlab.com/ci/yaml/",
+        "https://docs.gitlab.com/ci/runners/",
+        "https://docs.gitlab.com/user/packages/container_registry/",
+        "https://docs.gitlab.com/ci/yaml/artifacts_reports/",
+        "https://docs.gitlab.com/ci/pipelines/pipeline_architectures/",
+        "https://docs.gitlab.com/ci/jobs/job_rules/"
+      ],
+      "guide_state": "ai-generated-draft"
+    },
+    "GITLAB-SECURITY-ASSOCIATE": {
+      "guide": "guides/GITLAB-SECURITY-ASSOCIATE-gitlab-certified-security-associate.md",
+      "guide_sha256_lf": "71e74f21493e72cc70283e0a28224425de61c163f4c16cbdcf0337046d7b15f5",
+      "url": "https://university.gitlab.com/courses/gitlab-certified-security-associate",
+      "topics": 5,
+      "snapshot": "data/objective-snapshots/gitlab-security-associate-official-objectives.txt",
+      "objective_sha256": "300f10b57ac14f0a778f73a38a6db229a6bcd89471d972528ff7ede7d2be918c",
+      "sources_opened": [
+        "https://university.gitlab.com/courses/gitlab-certified-security-associate",
+        "https://docs.gitlab.com/user/application_security/",
+        "https://docs.gitlab.com/user/application_security/policies/",
+        "https://docs.gitlab.com/user/application_security/dependency_scanning/",
+        "https://docs.gitlab.com/user/application_security/triage/",
+        "https://docs.gitlab.com/user/application_security/vulnerability_report/"
+      ],
+      "guide_state": "ai-generated-draft"
+    }
+  },
+  "review": {
+    "status": "pending final fresh-context read-only review after resolved material findings",
+    "initial_review": "six material findings; no critical findings; recorded in .maintenance/review/2026-12-21-provider-guide-review-2.md",
+    "human_review": false,
+    "live_product_execution": false
+  },
+  "captured_source_text": [
+    {
+      "path": "data/objective-captures/2026-12-21/ATLAS-ORG-ADMIN-listing.txt",
+      "source_url": "https://community.atlassian.com/learning/certifications/atlassian-cloud-organization-admin",
+      "capture_date": "2026-12-21",
+      "sha256_lf": "f6e581a5f1e6af9b3dda4cb6af5a959442efdb24f2447ccd84dee32593efeb6c"
+    },
+    {
+      "path": "data/objective-captures/2026-12-21/ACP-620-listing.txt",
+      "source_url": "https://community.atlassian.com/learning/certifications/managing-jira-projects-for-cloud-certification",
+      "capture_date": "2026-12-21",
+      "sha256_lf": "abeb3a2275d41ff507d3e19530528a458e1be10b0ed64f669c3a52b166adfc03"
+    },
+    {
+      "path": "data/objective-captures/2026-12-21/ACP-620-exam-topics-v3.txt",
+      "source_url": "https://assets.ctfassets.net/xkfunaz6zr9g/7qWj3LA3OyYvw4UUapVHxw/515ee3535e2f039c6d94256adea20aff/ACP-620_Exam_Topics_V3.pdf",
+      "capture_date": "2026-12-21",
+      "sha256_lf": "3151ba8518105f03ed321b1b8c5227df2c6bbfa273add34fbaa412001897d0fc"
+    },
+    {
+      "path": "data/objective-captures/2026-12-21/ACP-420-listing.txt",
+      "source_url": "https://community.atlassian.com/learning/certifications/managing-jira-service-projects-for-cloud",
+      "capture_date": "2026-12-21",
+      "sha256_lf": "4a64b40994266c95e9149c30ebdd08766017a560a63a0229725a86df0f362472"
+    },
+    {
+      "path": "data/objective-captures/2026-12-21/ACP-420-exam-topics-v2.txt",
+      "source_url": "https://assets.ctfassets.net/xkfunaz6zr9g/4hdJr7OSlHjFPefoR6LWvz/fc2dfb84f7e68bbc4f1648ad440a64a6/acp-420-managing-service-projects-for-cloud.pdf",
+      "capture_date": "2026-12-21",
+      "sha256_lf": "c47d19848b1dd53a22302485429a76e164a3dc8627e8dc6b5211dafcce818717"
+    },
+    {
+      "path": "data/objective-captures/2026-12-21/ACP-220-listing.txt",
+      "source_url": "https://community.atlassian.com/learning/certifications/confluence-admin-certification",
+      "capture_date": "2026-12-21",
+      "sha256_lf": "d41e210b7a07db64932fe49deeffdcc355b15c0e78f0200c30c83f4a1568d060"
+    },
+    {
+      "path": "data/objective-captures/2026-12-21/ACP-220-exam-topics-v1.txt",
+      "source_url": "https://assets.ctfassets.net/xkfunaz6zr9g/2Cli2MYrFDSsLDNG5VsZi0/c81e75cd5951f2c895745ce2a4103676/CandL-ACP-220_Confluence_Administration_for_Cloud_Exam_Topics-030625-165125.pdf",
+      "capture_date": "2026-12-21",
+      "sha256_lf": "36b37ab6d5b5393cbb269ad290355a771e3a71b1c3587e3d465253eb903be49b"
+    },
+    {
+      "path": "data/objective-captures/2026-12-21/VMCSE-issuer-page.txt",
+      "source_url": "https://www.veeam.com/support/training/vmce-certification.html",
+      "capture_date": "2026-12-21",
+      "sha256_lf": "dcc3ab23c7ea3b23a6955f09f21080c3741585a41e5244d8241ad0f72b5555e0"
+    }
+  ]
+}

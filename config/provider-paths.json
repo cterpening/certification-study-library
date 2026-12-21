@@ -170,7 +170,8 @@
         "group": "Professional",
         "url": "https://community.atlassian.com/learning/landing/certification-detail/atlassian-cloud-organization-admin",
         "status": "listed",
-        "code": null
+        "code": null,
+        "guide_code": "ATLAS-ORG-ADMIN"
       },
       {
         "title": "Jira Administration for Cloud",
@@ -185,21 +186,24 @@
         "group": "Professional",
         "url": "https://community.atlassian.com/learning/landing/certification-detail/managing-jira-projects-for-cloud",
         "status": "listed",
-        "code": null
+        "code": null,
+        "guide_code": "ACP-620"
       },
       {
         "title": "Managing Jira Service Projects for Cloud",
         "group": "Professional",
         "url": "https://community.atlassian.com/learning/landing/certification-detail/managing-jira-service-projects-for-cloud",
         "status": "listed",
-        "code": null
+        "code": null,
+        "guide_code": "ACP-420"
       },
       {
         "title": "Confluence Administration for Cloud",
         "group": "Professional",
         "url": "https://community.atlassian.com/learning/certifications/confluence-administrator-for-cloud",
         "status": "listed",
-        "code": null
+        "code": null,
+        "guide_code": "ACP-220"
       },
       {
         "title": "Rovo Fundamentals",
@@ -1251,14 +1255,16 @@
         "url": "https://university.gitlab.com/courses/gitlab-certified-cicd-associate",
         "group": "Associate",
         "status": "listed",
-        "code": null
+        "code": null,
+        "guide_code": "GITLAB-CICD-ASSOCIATE"
       },
       {
         "title": "GitLab Certified Security Associate",
         "url": "https://university.gitlab.com/courses/gitlab-certified-security-associate",
         "group": "Associate",
         "status": "listed",
-        "code": null
+        "code": null,
+        "guide_code": "GITLAB-SECURITY-ASSOCIATE"
       },
       {
         "title": "GitLab Certified Agile Portfolio Management Associate",
@@ -3697,7 +3703,8 @@
         "url": "https://www.veeam.com/support/training/vmce-certification.html",
         "group": "Security",
         "status": "listed",
-        "code": "VMCSE"
+        "code": "VMCSE",
+        "guide_code": "VMCSE"
       },
       {
         "title": "Veeam Certified Engineer",

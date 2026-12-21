@@ -19,6 +19,16 @@ itself, mean the guide has completed human practitioner review.
 
 MO-410 remains on watch. The issuer lists it as coming soon without a public skills outline. Recheck when Microsoft publishes the assessment details.
 
+The following seven provider guides are now registered in the certification catalog and generated site. All are AI-assisted drafts; public access and detailed scope limits are recorded in each guide and the dated provider research note.
+
+- [x] [Atlassian Cloud Organization Admin](../guides/ATLAS-ORG-ADMIN-atlassian-cloud-organization-admin.md) — the issuer exposes four weighted domains but no detailed objective IDs.
+- [x] [ACP-620 — Managing Jira Projects for Cloud](../guides/ACP-620-managing-jira-projects-for-cloud.md) — maps the listing and August 2026 topic PDF while preserving their different weights; the listing gives a January 2027 retirement month without a day.
+- [x] [ACP-420 — Managing Jira Service Projects for Cloud](../guides/ACP-420-managing-jira-service-projects-for-cloud.md) — maps eight published domains and detailed objectives.
+- [x] [ACP-220 — Confluence Administration for Cloud](../guides/ACP-220-confluence-administration-for-cloud.md) — maps eight domains and the V1 topic PDF; the published rounded domain weights total 99%.
+- [x] [VMCSE — Veeam Certified Security Expert](../guides/VMCSE-veeam-certified-security-expert.md) — public topics remain broad; detailed objectives, exam format and SIEM/SOAR implementation evidence are not available in the captured sources.
+- [x] [GitLab Certified CI/CD Associate](../guides/GITLAB-CICD-ASSOCIATE-gitlab-certified-ci-cd-associate.md) — the issuer course page returned a JavaScript shell; guide scope and logistics are marked provisional.
+- [x] [GitLab Certified Security Associate](../guides/GITLAB-SECURITY-ASSOCIATE-gitlab-certified-security-associate.md) — issuer title and indexed “Security Essentials Associate” wording conflict; the award name and logistics remain provisional.
+
 ## December 20, 2026 update
 
 - [x] [AB-400 — Extending Microsoft Power Platform Solutions with Code and AI](../guides/AB-400-extending-microsoft-power-platform-solutions-with-code-and-ai.md) covers the successor to PL-400.

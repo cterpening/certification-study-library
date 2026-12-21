@@ -2392,6 +2392,40 @@ def provider_outline(page_html: str) -> list[str]:
     lines = normalize_lines(visible_text(page_html))
     if not lines:
         raise ValueError("Empty provider page")
+    if lines[0].startswith("Earn ") and "Learning - Atlassian Community" in lines[0]:
+        # Atlassian's interactive certification pages carry their current exam topics
+        # as an escaped JSON property inside the saved page HTML.
+        raw = page_html.replace('\\"', '"')
+        property_at = raw.find('"examTopics"')
+        if property_at < 0:
+            raise ValueError("Missing Atlassian exam topics")
+        array_at = raw.find("[", property_at)
+        topics, _ = json.JSONDecoder().raw_decode(raw[array_at:])
+        if not isinstance(topics, list) or not topics or not all(
+            isinstance(topic, str) and topic.strip() for topic in topics
+        ):
+            raise ValueError("Invalid Atlassian exam topics")
+        title = lines[0].split(" |", 1)[0]
+        details = [
+            line for line in lines
+            if line in {"Exam details", "Proctored", "Online proctored", "Online"}
+            or re.search(r"\b\d+\s+(?:questions|minutes)\b", line, re.I)
+            or "retired in" in line.lower()
+            or "new version" in line.lower()
+        ]
+        return [title, *details, *topics]
+    if "Get Veeam Certified Now!" in lines[0] and "Veeam Certified Security Expert" in lines:
+        detail = next((i for i, line in enumerate(lines)
+                       if line.startswith("The VMCSE certification demonstrates")), None)
+        if detail is None:
+            raise ValueError("Missing VMCSE certification summary")
+        start = lines.index("Veeam Certified Security Expert")
+        end = next((i for i in range(detail + 1, len(lines))
+                    if lines[i].startswith("Step 2.")), min(len(lines), detail + 10))
+        section = lines[start:end]
+        if not any("Enterprise Data Security" in line for line in section):
+            raise ValueError("Missing VMCSE training prerequisite")
+        return section
     if "Elastic Certified Engineer Exam" in lines[0]:
         topics, _ = json.JSONDecoder().raw_decode(page_html.split('"topics":', 1)[-1])
         if not isinstance(topics, str) or "Data Management" not in topics:
@@ -2437,7 +2471,9 @@ def provider_objectives(page_html: str) -> str:
 def provider_status(page_html: str) -> dict:
     scope = provider_outline(page_html)
     return {"skills_versions": [scope[0]], "upcoming_announcements": [
-        line for line in scope if any(term in line.lower() for term in ("new version", "will retire", "last day"))
+        line for line in scope if any(term in line.lower() for term in (
+            "new version", "will retire", "will be retired", "retired in", "last day"
+        ))
     ]}
 
 

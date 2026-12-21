@@ -1,30 +1,23 @@
-# Veeam Certified Engineer+
+# Veeam certification study guides
 
-**Veeam** · Library lookup key **VMCE-PLUS** · December 20, 2026
+**Veeam** · Public evidence checked December 21, 2026
 
-> **Independent AI-assisted reference** · Public evidence checked. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
+> **Independent AI-assisted references.** VMCE+ and VMCSE are separate credentials with different prerequisites and scopes. Veeam controls eligibility, assessment details, and current exam availability. **VERIFY CURRENT** in the issuer portal before scheduling.
 
-[Study guide with domain exercises and answer key](../../guides/VMCE-PLUS-veeam-certified-engineer.md)
+## Veeam Certified Engineer+ · VMCE+
 
-## Access and scope
+[Official certification and training information](https://www.veeam.com/support/training/vmce-certification.html) · [VMCE+ study guide with domain exercises](../../guides/VMCE-PLUS-veeam-certified-engineer.md)
 
-Required training precedes the proctored VMCE+ exam. Sign in to Veeam to schedule through Pearson.
+The VMCE+ guide covers planning, operating, and validating Veeam data-protection work. Training and assessment requirements are defined by Veeam; check the current issuer route and edition.
 
-Plan, monitor and orchestrate protection for enterprise workloads using Veeam Data Platform.
+## Veeam Certified Security Expert · VMCSE
 
-## Practice scenario
+[Official certification information](https://www.veeam.com/support/training/vmce-certification.html) · [VMCSE study guide](../../guides/VMCSE-veeam-certified-security-expert.md)
 
-For two fictional applications, compare recovery targets with the proposed backup schedule and specify a restore test that could expose a gap.
+The issuer's current page lists VMCSE and states that VMCE+ certification and Enterprise Data Security training are required. The public evidence captured for this update names advanced security configuration, zero trust principles, and cybersecurity frameworks with SIEM/SOAR integration. It did not provide a detailed objective map, domain weights, exam format, or full registration evidence. The study guide identifies those gaps rather than treating a broad topic label as a complete blueprint.
 
-Related study for comparison — [AZ-104 · Microsoft Azure Administrator](../../guides/AZ-104-microsoft-azure-administrator.md). This is optional background. The practice scenario is independent of the issuer’s assessment.
+VMCSE learning notes use Veeam Backup & Replication 13 documentation as product examples. **VERIFY CURRENT** version, plan, integration support, and security behavior for the environment being studied. The examples are not claims that VMCSE tests a specific interface or command.
 
-## What to recheck
+## Evidence and limits
 
-Veeam lists VMCSE scheduling and requires VMCE+ certification and Enterprise Data Security training. Use the current certification page when older FAQ launch wording conflicts.
-
-**Evidence confidence** · High for public scope and published route. Booking untested. This reference covers selected topics only. No enrollment or lab was performed.
-
-## Official sources
-
-- [Credential listing or guide · www.veeam.com](<https://www.veeam.com/support/training/vmce-certification.html>)
-- [Additional issuer evidence · www.veeam.com](<https://www.veeam.com/support/training/vmce-training-faq.html>)
+Veeam's certification page also contains historical VMCE and VMCA material. This reference preserves separate VMCSE and VMCE+ scopes and does not infer that one guide covers the other. No paid training, authenticated portal, exam booking, or live recovery/security lab was tested.

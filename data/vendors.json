@@ -248,7 +248,7 @@
       "id": "gitlab",
       "name": "GitLab",
       "certification_url": "https://university.gitlab.com/pages/ubs-certifications",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "atlassian",

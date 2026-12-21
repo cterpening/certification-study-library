@@ -43,8 +43,10 @@ until its live catalog can be independently enumerated from an official source.
 ## Library-wide publication status
 
 As of December 21, 2026 the [inventory](CERTIFICATION-INVENTORY.md) tracks
-**299 entries across 54 providers**. There are **287 published guides** across 45
+**306 entries across 54 providers**. There are **294 published guides** across 46
 providers, 11 study references with independent practice and one announcement awaiting a public outline.
+
+The December 21 provider refresh added separate AI-assisted drafts for Atlassian Cloud Organization Admin, ACP-620, ACP-420, ACP-220, VMCSE, and GitLab's CI/CD and Security Associate listings. ACP-620/420/220 map to the captured issuer topic PDFs. GitLab exam details remain provisional because the issuer pages returned JavaScript shells; VMCSE lacks a detailed public outline and SIEM/SOAR integration evidence. These are published study drafts, not human-reviewed guides.
 
 ### Where to study when there is no monitored guide
 
