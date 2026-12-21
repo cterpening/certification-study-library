@@ -34,7 +34,7 @@ The subsequent [catalog audit](research/2026-09-17-catalog-audit.md) expands thi
 to all 26 registered vendors plus Google Education, OpenAI, and Anthropic. Its
 priority research queue includes Databricks Context Engineer Associate; CompTIA
 SecAI+/AutoOps+; ISACA's AI credentials; Linux Foundation MCPA/PTCA; Oracle Agentic
-AI Foundations; and Anthropic's four publicly documented partner exams. Watch
+AI Foundations; and the four Anthropic partner exams documented in September. Watch
 items, existing credentials, course badges, and unresolved catalogs are recorded
 separately. Discovery does not mark these guides as produced or source-validated.
 
@@ -160,9 +160,8 @@ AZ-801, and MS-102 retirements and their known transitions are already covered.
   [partner-gated certification reference](partner-ai/anthropic-claude-certified-architect-foundations.md)
   using the publicly verified name and solution-architect audience.
 
-These two items may produce constrained reference pages rather than ordinary
-exam-blueprint guides. That is preferable to implying that a private or
-incomplete blueprint has been independently verified.
+- [x] **December 20, 2026** — Published [all five Claude exam references and OpenAI learning routes](partner-ai/README.md), including the pilot and teacher credentials. Added weekly FAQ discovery alongside the partner catalog.
+- [ ] Recheck Developer Professional for a public guide and booking confirmation. Complete task-level mapping and review before promoting any reference into the guide inventory.
 
 ## Databricks backlog
 

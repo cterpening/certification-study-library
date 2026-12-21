@@ -158,6 +158,15 @@ def extract(html: str, source: dict) -> list[dict]:
         candidates = parser.headings
     elif mode == "text":
         candidates = [{"title": clean(text)} for text in parser.text]
+    elif mode == "priced-exams":
+        # The partner FAQ lists multiple exams in one paragraph, sometimes
+        # across inline tags. Keep price changes separate from identity.
+        candidates = [
+            {"title": name.strip(), "detail": price}
+            for name, price in re.findall(
+                r"(Claude Certified [^(),.]{1,100}?)\s*\((\$[\d,.]+)\)", clean(visible)
+            )
+        ]
     elif mode == "table":
         column = source.get("column", 0)
         candidates = [{"title": row[column], "detail": clean(" | ".join(row))[:500]}
@@ -275,14 +284,22 @@ def annotate_inventory(results: list[dict], urls: dict, seeds: list[dict]) -> No
     for row in results:
         codes = by_vendor.get(row["vendor_id"], [])
         for item in row.get("items", []):
+            # A shared FAQ citation cannot identify an individual exam.
             direct = urls.get(item["url"], [])
+            basis = "url"
+            if row.get("id") == "anthropic-certification-faq":
+                slug = re.sub(r"[^a-z0-9]+", "-", item["title"].casefold()).strip("-")
+                if slug == "claude-certified-associate":
+                    slug += "-foundations"
+                direct = [ref for ref in direct if ref == f"editorial:anthropic-{slug}"]
+                basis = "faq-url-and-title"
             # Exam-code matches are vendor-scoped: Snowflake and AWS both use
             # MLA-C01. Do not collapse those into one credential.
             text = item["title"] + " " + item["url"] + " " + item.get("detail", "")
             matched = [code for code in codes if re.search(
                 r"(?<![a-z0-9])" + re.escape(code) + r"(?![a-z0-9])", text, re.I)]
             item["inventory_matches"] = sorted(set(direct + matched))
-            item["match_basis"] = "url" if direct else "exam-code" if matched else "unmatched"
+            item["match_basis"] = basis if direct else "exam-code" if matched else "unmatched"
 
 
 def safe(text: str) -> str:

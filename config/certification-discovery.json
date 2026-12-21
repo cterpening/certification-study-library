@@ -388,6 +388,17 @@
       "scope": "Formal certification access and program status; headings are change signals, not complete contract monitoring."
     },
     {
+      "id": "anthropic-certification-faq",
+      "vendor_id": "anthropic",
+      "url": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+      "cadence": "weekly",
+      "extract": "priced-exams",
+      "include": "^Claude Certified ",
+      "expected_text": "Claude Certified",
+      "minimum_items": 5,
+      "scope": "Exam names and list prices in the partner FAQ. Investigate differences from the catalog before changing coverage."
+    },
+    {
       "id": "anthropic-certification-catalog",
       "vendor_id": "anthropic",
       "url": "https://anthropic-partners.skilljar.com/page/partner-certifications",

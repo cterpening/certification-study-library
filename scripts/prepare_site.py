@@ -19,6 +19,20 @@ from study_material import exam_context
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_BUILD_DIR = ROOT / ".site-build"
 
+PARTNER_PAGES = (
+    ("Overview", "README"),
+    ("OpenAI AI Foundations", "openai-ai-foundations"),
+    ("Applied AI Foundations (Pilot)", "openai-applied-ai-foundations-pilot"),
+    ("ChatGPT Foundations for Teachers", "openai-teachers"),
+    ("OpenAI Academy pathways", "openai-academy"),
+    ("Claude Certified Associate, Foundations", "anthropic-claude-certified-associate-foundations"),
+    ("Claude Certified Developer, Foundations", "anthropic-claude-certified-developer-foundations"),
+    ("Claude Certified Developer, Professional", "anthropic-claude-certified-developer-professional"),
+    ("Claude Certified Architect, Foundations", "anthropic-claude-certified-architect-foundations"),
+    ("Claude Certified Architect, Professional", "anthropic-claude-certified-architect-professional"),
+    ("Claude Academy", "claude-academy"),
+)
+
 PUBLIC_DOCUMENTS = (
     "docs/research/2026-11-24-key-terms.md",
     "docs/research/2026-11-24-key-terms-evidence.json",
@@ -306,9 +320,7 @@ PUBLIC_DOCUMENTS = (
     "docs/labs/gh-300.md",
     "docs/learning-journeys/README.md",
     "docs/learning-journeys/frontier-transformation-engineer.md",
-    "docs/partner-ai/README.md",
-    "docs/partner-ai/anthropic-claude-certified-architect-foundations.md",
-    "docs/partner-ai/openai-ai-foundations.md",
+    *(f"docs/partner-ai/{slug}.md" for _, slug in PARTNER_PAGES),
     "docs/PROJECT-BRIEF.md",
     "docs/PUBLISHING.md",
     "docs/ROADMAP.md",
@@ -502,15 +514,29 @@ PARTNER_REFERENCES = (
         "provider": "OpenAI",
         "title": "AI Foundations",
         "path": "docs/partner-ai/openai-ai-foundations/",
-        "state": "Invite-only certification reference",
-        "summary": "Formal access is limited to invited Enterprise/Edu workspaces; the public Academy course is preparation, not the certification.",
+        "state": "🟠 Restricted access",
+        "summary": "Check Enterprise or Edu invitation requirements and compare the Applied AI Foundations pilot.",
     },
     {
         "provider": "Anthropic",
         "title": "Claude Certified Architect, Foundations",
         "path": "docs/partner-ai/anthropic-claude-certified-architect-foundations/",
-        "state": "Partner-gated certification reference",
-        "summary": "The exam remains in Partner Academy; public Claude Academy courses provide a timed technical preparation path.",
+        "state": "🟠 Restricted access",
+        "summary": "Practice the five published domains and check partner eligibility before scheduling.",
+    },
+    {
+        "provider": "OpenAI",
+        "title": "Academy pathways",
+        "path": "docs/partner-ai/openai-academy/",
+        "state": "🟢 Publicly available · 🔵 Course completion",
+        "summary": "Compare study times and exercises for Foundations, Codex and API courses.",
+    },
+    {
+        "provider": "Anthropic",
+        "title": "Claude Academy",
+        "path": "docs/partner-ai/claude-academy/",
+        "state": "🟢 Publicly available · 🔵 Course completion",
+        "summary": "Choose a public course for everyday use, API integration or production reviews.",
     },
 )
 
@@ -992,7 +1018,7 @@ Use global search when you know the concept but not the exam. Use the vendor sec
 
 ## Certification references
 
-OpenAI and Anthropic are visible here because their credentials matter to partner audiences. They remain references—not objective-mapped guides—until enough of each assessment contract is public to validate scope without reconstructing gated material.
+[Compare all OpenAI and Claude credentials](../docs/partner-ai/README.md). These references cover public courses, invitation requirements and five partner exams. They are separate from the guide count.
 
 <div class="track-grid">
 {render_partner_reference_cards(page_prefix="../")}
@@ -1136,9 +1162,7 @@ def render_nav(
             "      - Overview: docs/learning-journeys/README.md",
             "      - Frontier Transformation Engineer: docs/learning-journeys/frontier-transformation-engineer.md",
             "  - Partner AI references:",
-            "      - Overview: docs/partner-ai/README.md",
-            "      - OpenAI AI Foundations: docs/partner-ai/openai-ai-foundations.md",
-            "      - Anthropic Claude Certified Architect: docs/partner-ai/anthropic-claude-certified-architect-foundations.md",
+            *(f"      - {label}: docs/partner-ai/{slug}.md" for label, slug in PARTNER_PAGES),
             "  - Places to learn: docs/LEARNING-RESOURCES.md",
             "  - Certification lifecycle: docs/CERTIFICATION-LIFECYCLE.md",
             "  - About:",

@@ -14,6 +14,20 @@ SOURCE = {"id": "example", "vendor_id": "example", "url": "https://example.com/c
 
 
 class CertificationDiscoveryTests(unittest.TestCase):
+    def test_priced_exams_keep_prices_and_reject_partial_faq(self):
+        source = dict(SOURCE, extract="priced-exams", include="^Claude Certified ", minimum_items=2)
+        html = "Credentials: Claude Certified A ($99), Claude Certified <b>B</b> ($125)."
+        items = extract(html + "<script>Claude Certified C ($50)</script>", source)
+        self.assertEqual([(row["title"], row["detail"]) for row in items],
+                         [("Claude Certified A", "$99"), ("Claude Certified B", "$125")])
+        row = {"id": "anthropic-certification-faq", "vendor_id": "anthropic", "items": items}
+        refs = ["editorial:unrelated", "editorial:anthropic-claude-certified-b"]
+        annotate_inventory([row], {source["url"]: refs}, [])
+        self.assertEqual(items[1]["inventory_matches"], [refs[1]])
+        self.assertEqual(items[0]["inventory_matches"], [])
+        with self.assertRaises(ValueError):
+            extract(html.replace("($99)", ""), source)
+
     def test_microsoft_feed_requires_complete_unique_results(self):
         source = dict(SOURCE, url="https://learn.microsoft.com/api/contentbrowser/search/credentials",
                       extract="microsoft-json", expected_text="Microsoft", include=r"/credentials/certifications/[^/]+/?$")

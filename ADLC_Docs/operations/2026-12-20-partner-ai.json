@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-20",
+  "scope": "Partner AI access and domain references only. No full-guide review or accepted objective baselines changed.",
+  "research": "Three read-only AI research passes covering exam contracts, Claude technical learning and OpenAI credential evidence.",
+  "sources": {
+    "claude": [
+      {
+        "name": "Claude Certified Architect – Foundations",
+        "code": "CCAR-F",
+        "url": "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
+        "guide": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf",
+        "guide_sha256": "9bac07c3e6671e55f6cd0232205340a370e8a13a97e8247237dcb71312bccfc2",
+        "domains": {
+          "Agentic Architecture & Orchestration": "27%",
+          "Tool Design & MCP Integration": "18%",
+          "Claude Code Configuration & Workflows": "20%",
+          "Prompt Engineering & Structured Output": "20%",
+          "Context Management & Reliability": "15%"
+        },
+        "terms": {
+          "usd": 125,
+          "minutes": 120,
+          "seat_minutes": 135,
+          "questions": 60,
+          "scored": null,
+          "unscored": null,
+          "pass_scaled": "720 (100–1000)",
+          "access": "18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply.",
+          "prerequisites": "No exam-specific requirement confirmed",
+          "guide_items": 60,
+          "guide_validity_months": 12,
+          "guide_format": "Multiple-choice and multiple-response"
+        },
+        "notes": [
+          "Exam booking not tested.",
+          "Four scenarios from six per guide."
+        ],
+        "sources": [
+          "https://anthropic-partners.skilljar.com/page/partner-certifications",
+          "https://anthropic-partners.skilljar.com/page/faq-certifications"
+        ],
+        "confidence": "High for FAQ and guide. Recheck item count on booking.",
+        "checked": "2026-12-20"
+      },
+      {
+        "name": "Claude Certified Architect – Professional",
+        "code": "CCAR-P",
+        "url": "https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification",
+        "guide": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf",
+        "guide_sha256": "19a111ae61a07066ebe26f7f2b87744f8266cfc0d47093a1d5bbf61e12dd4221",
+        "domains": {
+          "Solution Design & Architecture": "17%",
+          "Claude Models, Prompting & Context Engineering": "13%",
+          "Integration": "19%",
+          "Evaluation, Testing & Optimization": "16%",
+          "Governance, Safety & Risk Management": "14%",
+          "Stakeholder Communication & Lifecycle Management": "14%",
+          "Developer Productivity & Operational Enablement": "7%"
+        },
+        "terms": {
+          "usd": 175,
+          "minutes": 120,
+          "seat_minutes": 135,
+          "questions": 70,
+          "scored": 60,
+          "unscored": 10,
+          "pass_scaled": "720 (100–1000)",
+          "access": "18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply.",
+          "prerequisites": "No mandatory training or prior credential",
+          "guide_items": 63,
+          "guide_validity_months": 12,
+          "guide_format": "Multiple-choice and multiple-response"
+        },
+        "notes": [
+          "Exam booking not tested.",
+          "July 2026 guide lists 63 items. Use current FAQ for scheduling.",
+          "FAQ explicitly allows taking Architect Professional without Foundations."
+        ],
+        "sources": [
+          "https://anthropic-partners.skilljar.com/page/partner-certifications",
+          "https://anthropic-partners.skilljar.com/page/faq-certifications"
+        ],
+        "confidence": "High for FAQ and guide. Recheck item count on booking.",
+        "checked": "2026-12-20"
+      },
+      {
+        "name": "Claude Certified Associate – Foundations",
+        "code": "CCAO-F",
+        "url": "https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification",
+        "guide": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+        "guide_sha256": "ddb102d57f4ef82c62767b610e810d68c0320de9644f1c9f3e44a1399cdbacec",
+        "domains": {
+          "Prompting and Task Execution": "14%",
+          "Output Evaluation and Validation": "21%",
+          "Product and Model Selection": "12%",
+          "Workflow Integration and Solution Design": "16%",
+          "Configuration and Knowledge Management": "12%",
+          "Governance, Risk, and Responsible Use": "15%",
+          "Troubleshooting and Optimization": "10%"
+        },
+        "terms": {
+          "usd": 99,
+          "minutes": 120,
+          "seat_minutes": 135,
+          "questions": 70,
+          "scored": 60,
+          "unscored": 10,
+          "pass_scaled": "720 (100–1000)",
+          "access": "18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply.",
+          "prerequisites": "No mandatory training or prior credential",
+          "guide_items": 60,
+          "guide_validity_months": 12,
+          "guide_format": "Multiple-choice and multiple-response"
+        },
+        "notes": [
+          "Exam booking not tested.",
+          "July 2026 guide lists 60 items. Use current FAQ for scheduling.",
+          "FAQ shortens to Claude Certified Associate in price table. Does not count toward partner standing."
+        ],
+        "sources": [
+          "https://anthropic-partners.skilljar.com/page/partner-certifications",
+          "https://anthropic-partners.skilljar.com/page/faq-certifications"
+        ],
+        "confidence": "High for FAQ and guide. Recheck item count on booking.",
+        "checked": "2026-12-20"
+      },
+      {
+        "name": "Claude Certified Developer – Foundations",
+        "code": "CCDV-F",
+        "url": "https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification",
+        "guide": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf",
+        "guide_sha256": "8c52679323cb546790d7d663cbbb48ff42f76f813bbe97239dfde5c32c1c32bd",
+        "domains": {
+          "Agents and Workflows": "14.7%",
+          "Applications and Integration": "33.1%",
+          "Claude Code": "3.1%",
+          "Eval, Testing, and Debugging": "2.6%",
+          "Model Selection and Optimization": "16.8%",
+          "Prompt and Context Engineering": "11.0%",
+          "Security and Safety": "8.1%",
+          "Tools and MCPs": "10.6%"
+        },
+        "terms": {
+          "usd": 125,
+          "minutes": 120,
+          "seat_minutes": 135,
+          "questions": 70,
+          "scored": 60,
+          "unscored": 10,
+          "pass_scaled": "720 (100–1000)",
+          "access": "18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply.",
+          "prerequisites": "No mandatory training or prior credential",
+          "guide_items": 53,
+          "guide_validity_months": 12,
+          "guide_format": "Multiple-choice and multiple-response"
+        },
+        "notes": [
+          "Exam booking not tested.",
+          "July 2026 guide lists 53 items. Use current FAQ for scheduling."
+        ],
+        "sources": [
+          "https://anthropic-partners.skilljar.com/page/partner-certifications",
+          "https://anthropic-partners.skilljar.com/page/faq-certifications"
+        ],
+        "confidence": "High for FAQ and guide. Recheck item count on booking.",
+        "checked": "2026-12-20"
+      },
+      {
+        "name": "Claude Certified Developer – Professional",
+        "code": null,
+        "url": "https://anthropic-partners.skilljar.com/claude-certified-developer-professional-certification",
+        "guide": null,
+        "guide_sha256": null,
+        "domains": null,
+        "terms": {
+          "usd": 175,
+          "minutes": 120,
+          "seat_minutes": 135,
+          "questions": 70,
+          "scored": 60,
+          "unscored": 10,
+          "pass_scaled": "720 (100–1000)",
+          "access": "18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply.",
+          "prerequisites": "No exam-specific requirement confirmed",
+          "guide_items": null,
+          "guide_validity_months": null,
+          "guide_format": null
+        },
+        "notes": [
+          "Exam booking not tested.",
+          "FAQ and registration page confirm identity. Missing from visible catalog. FREE registration shell does not establish exam price. No code, objective guide or prerequisite rule verified."
+        ],
+        "sources": [
+          "https://anthropic-partners.skilljar.com/page/partner-certifications",
+          "https://anthropic-partners.skilljar.com/page/faq-certifications"
+        ],
+        "confidence": "High for listing and FAQ terms. Scheduling unverified.",
+        "checked": "2026-12-20"
+      }
+    ],
+    "technical": [
+      "https://academy.claude.com/courses/claude-101",
+      "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+      "https://academy.claude.com/courses/claude-platform-101",
+      "https://academy.claude.com/courses/building-with-the-claude-api",
+      "https://academy.claude.com/courses/introduction-to-model-context-protocol",
+      "https://academy.claude.com/courses/claude-code-in-action",
+      "https://academy.claude.com/courses/model-context-protocol-advanced-topics",
+      "https://academy.claude.com/courses/tool-use-with-the-messages-api",
+      "https://academy.claude.com/courses/introduction-to-evals",
+      "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+      "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+      "https://www.anthropic.com/research/building-effective-agents"
+    ],
+    "openai": [
+      "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+      "https://help.openai.com/en/articles/20001151-openai-certified-app",
+      "https://openai.com/index/openai-certificate-courses/",
+      "https://www.credly.com/embedded_badge/59e38c7b-6afa-4da2-9ddd-4537e52837db",
+      "https://www.credly.com/org/openai/badge/chatgpt-foundations-for-teachers",
+      "https://www.coursera.org/learn/chatgpt-foundations-for-teachers",
+      "https://academy.openai.com/",
+      "https://www.credly.com/organizations/openai/badges.json"
+    ]
+  },
+  "review": {
+    "initial_lf_sha256": {
+      "docs/partner-ai/anthropic-claude-certified-architect-foundations.md": "aa39310aa639d729a6bba10bd620a8cd8048cc4999bb0fc19e84f3522c3799cf",
+      "docs/partner-ai/anthropic-claude-certified-architect-professional.md": "24564b51c66b14e722d6e313f73490167b315b06af72f2b9f30ae1d99c6aa80f",
+      "docs/partner-ai/anthropic-claude-certified-associate-foundations.md": "f1c6fb34d0b201d183fd6960ea445e188421abac61826477e14e073af9e19e09",
+      "docs/partner-ai/anthropic-claude-certified-developer-foundations.md": "de13a7443df31f1357c4ab1cc05bde11c7df64d96b57ef6b5fe9b4f5a2fea235",
+      "docs/partner-ai/anthropic-claude-certified-developer-professional.md": "2ede51b9cc788509c2e04422539ccd91b263ddb06e023ea7e8cf68e823b5e7dd",
+      "docs/partner-ai/claude-academy.md": "5255c9cdb16f21679b5af5bdb4b89b55f2e1e8e31febe0681e97ffaa698a8d21",
+      "docs/partner-ai/openai-academy.md": "fe848a7bcdc7217f80bc0f1906817cb1c938927956a311390d1f209f4574a6de",
+      "docs/partner-ai/openai-ai-foundations.md": "3536df78605845532adfa7d70ef7cbd4a7d6f83fe0cbffcfff1ae1756b06450a",
+      "docs/partner-ai/openai-applied-ai-foundations-pilot.md": "ae9a6f5adfc6a040bcddeacd7f78d352300fd1b8b8209a3c2ce1b4628acca3d9",
+      "docs/partner-ai/openai-teachers.md": "8b1a3d189103b0b012137eb825640831b1490196041a3d97d9b2d23343e4ecb3",
+      "docs/partner-ai/README.md": "6f451cb2a34b5a290f1d6e1d5b559b37e47eb54358b78dfa29a4502250535b98"
+    },
+    "final_lf_sha256": {
+      "docs/partner-ai/anthropic-claude-certified-architect-foundations.md": "6023763677f82f7a64b633554f3d77fade1dba1659fe06222bb517cf9675ba50",
+      "docs/partner-ai/anthropic-claude-certified-architect-professional.md": "ce2e0337c2c788a8435c787da844c8133433b46cfbd0fdc7b8be8d0c9641d3c6",
+      "docs/partner-ai/anthropic-claude-certified-associate-foundations.md": "1ac428c22e63a2713738c8551dd4b524e1946c49e538a86f996bc6ff0306b788",
+      "docs/partner-ai/anthropic-claude-certified-developer-foundations.md": "c91ac43d652f92f00b14b5c877b7b8cd758cd82c2d29839a1999c05c2a6624a4",
+      "docs/partner-ai/anthropic-claude-certified-developer-professional.md": "cf9f272f3ef91bcf0f4c769978539651cee37d629084c7c27e8a840541ee0204",
+      "docs/partner-ai/claude-academy.md": "c5b2f9a4ddaee65db0528d4c022ad5daded75deb58b9dfea64b6c676379058e9",
+      "docs/partner-ai/openai-academy.md": "dc2a471e1be5c89a8f6430bc0630d9f568d1f891110a7c3624a6001584fa9f4f",
+      "docs/partner-ai/openai-ai-foundations.md": "fc1e90336da453307d1016458b8459516af1ca979c0e1f9ea36701762654e7a2",
+      "docs/partner-ai/openai-applied-ai-foundations-pilot.md": "37d1e956595d303e7102201782d15f9e44af0d045c7d5877631a25077cf2e2da",
+      "docs/partner-ai/openai-teachers.md": "430c2f78341d5fa17e2a19d1b4f0e55d93c66cd3d806d19b89f9bf7b8dc7767a",
+      "docs/partner-ai/README.md": "5faa525aca262f0aabef6bf754cf0d8b3043a8738078caf592b74437b1cd3750"
+    },
+    "coordinator": "Compared program evidence, prices, domain outlines, course durations and access claims. Distinct registration and award rules retained.",
+    "independent_ai": "Fresh-context reviewer verified four public guide hashes and domain weights. Rechecked all 11 revised files and navigation. No material findings remain.",
+    "changes": [
+      "Clarified workspace invitation, pilot evidence and Academy badge criteria.",
+      "Included program-wide renewal rules, issuer authority and volatile-term warnings.",
+      "Separated client and server tool execution and registered every reference in site navigation."
+    ],
+    "limits": "No human review, live labs, purchases or exam scheduling. Developer Professional booking and pilot access unverified. Confirm regional payment and delivery eligibility separately."
+  }
+}

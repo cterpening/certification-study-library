@@ -17,7 +17,7 @@
           "vendor_id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
           "url": {"type": "string", "format": "uri", "pattern": "^https://"},
           "cadence": {"enum": ["weekly", "monthly"]},
-          "extract": {"enum": ["links", "headings", "text", "table", "github-json", "microsoft-json"]},
+          "extract": {"enum": ["links", "headings", "text", "table", "priced-exams", "github-json", "microsoft-json"]},
           "include": {"type": "string", "minLength": 1},
           "exclude": {"type": "string", "minLength": 1},
           "expected_text": {"type": "string", "minLength": 1},

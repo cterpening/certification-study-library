@@ -1,25 +1,35 @@
 ---
 title: Partner AI certification references
-description: Dated public-source learning maps and exam-contract status for partner AI certifications.
+description: Compare partner exams, restricted credentials and public learning routes.
 ---
 
 # Partner AI certification references
 
-These pages cover certification programs that matter to partner audiences and
-record when public evidence supports a future blueprint-mapped guide. They
-separate three things:
+> **Independent AI-assisted reference** · Public sources checked, human review pending. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
 
-- facts verified from public first-party pages;
-- an independent learning map built from public product documentation; and
-- partner-only material that an authorized downstream mirror may add.
+**Access checked December 20, 2026.** Anyone with a suitable personal account can start the public Academy courses. Claude exams require an eligible partner employer. OpenAI Certified requires a workspace invitation.
 
-This is the honest middle ground between ignoring a useful partner credential
-and inventing objectives from a private course. Recheck the dated contract table
-before relying on a page, because these programs and products can change quickly.
+## OpenAI
 
-## Available references
-
-| Reference | Current access | Public-library treatment |
+| Reference | Access | What you can earn |
 |---|---|---|
-| [OpenAI AI Foundations](openai-ai-foundations.md) | OpenAI Certified is invite-only for eligible ChatGPT Enterprise/Edu workspaces; a separate public Academy course is available to anyone with a ChatGPT account | Limited-access certification reference until a stable public blueprint and assessment contract are available |
-| [Anthropic Claude Certified Architect, Foundations](anthropic-claude-certified-architect-foundations.md) | Exam registration requires Claude Partner Network eligibility; public exam guides are now linked | September 17 contract update; blueprint mapping and a full guide audit remain pending |
+| [AI Foundations](openai-ai-foundations.md) | 🟠 Restricted access | Confirm the credential offered through your Enterprise or Edu invitation |
+| [Applied AI Foundations (Pilot)](openai-applied-ai-foundations-pilot.md) | Current access unverified | Issued pilot certification |
+| [ChatGPT Foundations for Teachers](openai-teachers.md) | 🟢 Publicly available | 🔵 Course completion credential on meeting the assessment requirements |
+| [Foundations](openai-academy.md#foundations), [Codex](openai-academy.md#codex) and [API](openai-academy.md#api) | 🟢 Publicly available | 🔵 Course completion badges and pathway certificates |
+
+## Anthropic
+
+[Claude Academy](claude-academy.md) is 🟢 **Publicly available**. A badge for a qualifying course is a 🔵 **Course completion credential**.
+
+All five exams in the [partner FAQ](https://anthropic-partners.skilljar.com/page/faq-certifications) have 🟠 **Restricted access**. Use your recognized work email through Partner Academy. Confirm price and availability with Pearson before paying.
+
+| Exam | List price | Public evidence |
+|---|---:|---|
+| [Claude Certified Associate – Foundations](anthropic-claude-certified-associate-foundations.md) | US$99 | CCAO-F · July 2026 guide and domain practice |
+| [Claude Certified Developer – Foundations](anthropic-claude-certified-developer-foundations.md) | US$125 | CCDV-F · July 2026 guide and domain practice |
+| [Claude Certified Developer – Professional](anthropic-claude-certified-developer-professional.md) | US$175 | FAQ and registration page only, booking unverified |
+| [Claude Certified Architect – Foundations](anthropic-claude-certified-architect-foundations.md) | US$125 | CCAR-F · July 2026 guide and domain practice |
+| [Claude Certified Architect – Professional](anthropic-claude-certified-architect-professional.md) | US$175 | CCAR-P · July 2026 guide and domain practice |
+
+These references sit outside the guide count. Domain exercises are independent practice. No gated questions or private course materials are included.

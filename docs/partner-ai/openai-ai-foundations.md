@@ -5,17 +5,13 @@ description: A provisional, partner-oriented OpenAI learning map based on public
 
 # OpenAI AI Foundations certification reference and learning map
 
-> **Status:** Limited-access certification reference, checked September 1, 2026.
-> This is **not** a blueprint-mapped exam guide. OpenAI now documents an
-> invite-only OpenAI Certified delivery experience, but this review did not find
-> a stable public AI Foundations objective list, weighting, scoring model,
-> practice assessment, or renewal contract.
+> **Independent AI-assisted reference** · Public sources checked, human review pending. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
 
-> **Catalog update — September 17, 2026:** Academy now lists 14 courses.
-> Course badges require completion and an assessment score of at least 80%;
-> completing an eligible pathway earns a completion certificate. Neither is a
-> formal certification. The separate OpenAI Certified app remains invite-only.
-> This update checks the credential catalog, not every technical section below.
+🟠 **Restricted access** · December 20, 2026
+
+The [OpenAI Certified app](https://help.openai.com/en/articles/20001151-openai-certified-app) requires OpenAI to invite an eligible Enterprise or Edu workspace. A workspace administrator must enable the app before you can connect it. Ask which credentials your invitation covers. The [launch announcement](https://openai.com/index/openai-certificate-courses/) describes AI Foundations. Public registration and an assessment blueprint remain unverified.
+
+For public options, compare [Academy pathways](openai-academy.md) and [ChatGPT Foundations for Teachers](openai-teachers.md). The [Applied AI Foundations pilot](openai-applied-ai-foundations-pilot.md) has separate evidence. This access check leaves the September technical review unchanged.
 
 This page gives partner learners something useful now without presenting an
 independent curriculum as official assessment scope. Its learning map uses
@@ -25,7 +21,7 @@ the source of truth and treat this page as preparation and technical context.
 
 ## Public certification contract
 
-| Contract element | Public status on September 1, 2026 | How to use it |
+| Contract element | Public status on December 20, 2026 | How to use it |
 |---|---|---|
 | AI Foundations certification | Announced and in limited rollout | OpenAI says completion can earn a job-ready-skills certification and contribute toward a broader OpenAI Certification. |
 | Current access | Invite-only for eligible ChatGPT Enterprise and Edu workspaces | Contact the OpenAI account representative; a workspace admin must enable OpenAI Certified before an eligible learner connects it. |
@@ -50,13 +46,13 @@ course. Both use **AI Foundations**, but the evidence they issue is different.
 
 | Offering | Access and delivery | Evidence | What is public |
 |---|---|---|---|
-| **OpenAI Certified — AI Foundations** | Invite-only for eligible ChatGPT Enterprise and Edu workspaces; delivered through the Coursera-powered OpenAI Certified app in ChatGPT | Eligible learners may receive an OpenAI-issued credential through Coursera and Credly | Program purpose and access path are public; a detailed objective and scoring contract is not. |
+| **AI Foundations / OpenAI Certified delivery route** | Invite-only for eligible ChatGPT Enterprise and Edu workspaces; delivered through the Coursera-powered OpenAI Certified app in ChatGPT | Eligible learners may receive an OpenAI-issued credential through Coursera and Credly | Program purpose and access path are public; a detailed objective and scoring contract is not. |
 | **OpenAI Academy — AI Foundations** | Free with a ChatGPT account; hosted through Gradual | Course badge through Accredible after completion and a passing assessment | A 60–75 minute course; part of the Foundations pathway. This is not an OpenAI Certification. |
 
 Use the credential label actually earned: an **Academy course badge** or a
 **pathway completion certificate**.
 
-## Academy catalog — September 17, 2026
+## Academy catalog — December 20, 2026
 
 The [official course catalog and credential rules](https://help.openai.com/en/articles/20001270-openai-academy-courses)
 separate these learning routes:

@@ -1,5 +1,25 @@
 # Changelog
 
+- December 20, 2026: Expanded [OpenAI and Claude references](docs/partner-ai/README.md) to cover five Claude exams, four published domain outlines, OpenAI pilot and teacher credentials, and public Academy routes. Added a weekly check of Anthropic’s exam FAQ and a changelog check for study content pull requests.
+
+- December 20, 2026: Added AB-400 and MO-240, refreshed Azure DevOps, resolved 16 deferred comparisons and completed the [53-guide review](https://github.com/cterpening/certification-study-library/pull/44). Repaired source links and scheduled [monthly best-effort assessments](https://github.com/cterpening/certification-study-library/pull/45) with slower checks for rate-sensitive providers.
+
+- December 20, 2026: Published [study packs, diagram exercises and podcast pilots](https://github.com/cterpening/certification-study-library/pull/31) and [updated exam objectives and source monitoring](https://github.com/cterpening/certification-study-library/pull/42).
+
+- December 19, 2026: Refreshed [AB-100 for the January 2027 exam update](https://github.com/cterpening/certification-study-library/pull/41).
+
+- December 16, 2026: Updated [Microsoft practice links](https://github.com/cterpening/certification-study-library/pull/40) to use AI Skills Navigator.
+
+- December 12, 2026: Documented [how certification maintenance works](https://github.com/cterpening/certification-study-library/pull/38) in the repository overview.
+
+- December 7, 2026: Added an [AB-100 grounding drill](https://github.com/cterpening/certification-study-library/pull/34) and preserved [partial monitoring results](https://github.com/cterpening/certification-study-library/pull/35) when checks fail.
+
+- December 6, 2026: Clarified the project background and review process and added [Cloudflare Web Analytics](https://github.com/cterpening/certification-study-library/pull/33).
+
+- November 23, 2026: Published the [library refresh](docs/research/2026-11-23-library-refresh.md) covering 240 certification records across 26 providers, including two beta guides, updated exam editions and revised study resources.
+
+- November 17, 2026: Added the [searchable website](https://cterpening.github.io/certification-study-library/) to the repository overview.
+
 - November 10, 2026: Applied [practice-first independent reviews](docs/research/2026-11-10-practice-first-review.md) to the AZ-900 scope and DP-900 SQL pairs. Reviewers recorded answers before seeing solutions, then checked sources and identified two medium and two low clarity/parity findings. All four were repaired and rechecked; the reusable brief now records this sequence and actual model settings. Human learner feedback remains pending.
 
 - November 10, 2026: Expanded the [diagram gallery](examples/visual-exercises/README.md) with an AZ-900 role/Policy scope map and a DP-900 Azure SQL comparison. Both have study/practice versions, visible responsibility or scope boundaries, and embedded original Microsoft icons. These improve existing selected topics; they do not claim complete exam coverage.
