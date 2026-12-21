@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "az-900-audio-study-guide.mp3",
   "mp3_sha256": "d620688919a1a8037256038160252b6dee51408b8d9ab49c133100da906406ec",
-  "package_manifest_sha256": "6eed33723490ed8b83c0cdd2580af0f471209f8652c7866fc246fe50c21161e6",
+  "package_manifest_sha256": "f08df132b06b32ab599ae7ce4b6650cd2d4442d892dc723839e05743bb9c09a3",
   "script_sha256": "73c0b6c5cdad75aaa914ad6e4c7018ba3bf03ab7b07247d4c5113b4dd9b71900",
   "transcript_sha256": "7366e646fe65cced40fbbd28e1ec935120dab78c7c6ce0d4e5161261da6b54d8",
   "duration_seconds": 734.4712,

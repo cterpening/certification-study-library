@@ -3991,6 +3991,66 @@
       "review_status": "ai-generated-draft",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Professional level. No prerequisite exams."
+    },
+    {
+      "code": "CCAO-F",
+      "vendor_id": "anthropic",
+      "title": "Claude Certified Associate – Foundations",
+      "level": "beginner",
+      "status": "active",
+      "study_guide_url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "guide_path": "guides/CCAO-F-claude-certified-associate-foundations.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "ai-generated-draft",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply. No mandatory training or prior credential"
+    },
+    {
+      "code": "CCDV-F",
+      "vendor_id": "anthropic",
+      "title": "Claude Certified Developer – Foundations",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "guide_path": "guides/CCDV-F-claude-certified-developer-foundations.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "ai-generated-draft",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply. No mandatory training or prior credential"
+    },
+    {
+      "code": "CCAR-F",
+      "vendor_id": "anthropic",
+      "title": "Claude Certified Architect – Foundations",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "guide_path": "guides/CCAR-F-claude-certified-architect-foundations.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "ai-generated-draft",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply. No exam-specific requirement confirmed"
+    },
+    {
+      "code": "CCAR-P",
+      "vendor_id": "anthropic",
+      "title": "Claude Certified Architect – Professional",
+      "level": "expert",
+      "status": "active",
+      "study_guide_url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf",
+      "guide_path": "guides/CCAR-P-claude-certified-architect-professional.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "ai-generated-draft",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply. No mandatory training or prior credential"
     }
   ]
 }

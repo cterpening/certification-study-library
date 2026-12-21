@@ -5,7 +5,7 @@ description: Compare the Foundations, Codex and API routes and standalone course
 
 # OpenAI Academy pathways
 
-> **Independent AI-assisted reference** · Public sources checked, human review pending. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
+> **Independent AI-assisted reference** · Public sources checked. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
 
 🟢 **Publicly available** · 🔵 **Course completion credential** · December 20, 2026
 

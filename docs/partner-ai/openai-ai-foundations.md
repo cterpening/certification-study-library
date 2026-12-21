@@ -5,7 +5,7 @@ description: A provisional, partner-oriented OpenAI learning map based on public
 
 # OpenAI AI Foundations certification reference and learning map
 
-> **Independent AI-assisted reference** · Public sources checked, human review pending. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
+> **Independent AI-assisted reference** · Public sources checked. **VERIFY CURRENT** access, fees and timing with the issuer. Official terms take precedence.
 
 🟠 **Restricted access** · December 20, 2026
 
@@ -390,3 +390,71 @@ Check this page weekly for the following changes:
 
 The inventory tracks this credential with a library key. Keep it outside
 `config/exams.json` until an official assessment contract supports a full guide.
+
+## Independent practice
+
+These exercises use fictional data. The issuer has not supplied a public objective map we could verify. These are learning suggestions only.
+
+### Generative AI and responsible use
+
+An AI-generated summary is a draft whose claims need verification against source material. Use synthetic examples and retain review responsibility for consequential decisions.
+
+Compare every named decision with a mock meeting record. A summary invents a staff member’s approval. What should happen?
+
+**Check your answer** — Remove unsupported approvals and request confirmation from the decision owner before use. [Supporting material](https://developers.openai.com/api/docs/guides/safety-best-practices)
+
+### Effective prompting
+
+A reusable request specifies audience, purpose, supporting material and handling of omissions. Define what to preserve when simplifying a technical memo.
+
+Compare two versions against a list of mandatory facts. An exception disappears from the simplified version. How should the prompt change?
+
+**Check your answer** — Require an explicit exceptions field and grade each required fact independently of readability. [Supporting material](https://developers.openai.com/api/docs/guides/text)
+
+### Model inputs and structured responses
+
+A structured response can constrain data shape without establishing factual accuracy. Define required fields and separate missing evidence from negative findings.
+
+Match each proposed department to an approved directory entry. A response passes format checks but assigns the wrong department. What is missing?
+
+**Check your answer** — Verify the relationship against authoritative data before accepting it. Schema compliance alone cannot establish ownership. [Supporting material](https://developers.openai.com/api/docs/guides/structured-outputs)
+
+### Grounding and retrieval
+
+Retrieval supplies candidate evidence from a selected collection. Relevance and authority still require review. Require a source reference and an effective date for each policy answer.
+
+Compare the publication and effective dates for an invented leave rule. Two versions of a handbook are retrieved. Which determines the answer?
+
+**Check your answer** — Use the version governing the requested date and escalate if applicability remains unclear. [Supporting material](https://developers.openai.com/api/docs/guides/tools-file-search)
+
+### Agent workflow boundaries
+
+A tool request proposes an operation. The application determines whether to run it and what result to return. Keep read and write operations separate and require confirmation for significant changes.
+
+Trace a proposed call, its execution result and the final message. A tool call is shown but the requested update never appears. What is the distinction?
+
+**Check your answer** — A proposed call is not a receipt. Confirm execution and report only verified changes. [Supporting material](https://developers.openai.com/api/docs/guides/function-calling)
+
+### Evaluation and improvement
+
+A repeatable evaluation separates expected behavior from observed results across representative cases. Hold back examples for checking revisions and report errors by category.
+
+Compare labels on familiar and unseen examples using one rubric. Training examples improve but new requests still fail. What changed?
+
+**Check your answer** — The change may fit familiar examples too narrowly. Expand coverage and retain independent checks for regressions. [Supporting material](https://developers.openai.com/api/docs/guides/agent-evals)
+
+### Data and operational controls
+
+Data handling depends on the selected product, account configuration, features and workflow. Document where inputs, outputs and diagnostics travel before using sensitive information.
+
+Create a data-flow diagram containing an application log and a model endpoint. A team assumes a setting in one product applies to another. How should it proceed?
+
+**Check your answer** — Verify each destination separately with its responsible administrator and the applicable documentation. Minimize input until handling is understood. [Supporting material](https://developers.openai.com/api/docs/guides/your-data)
+
+### Suggested reading
+
+- [OpenAI Academy AI Foundations](https://academy.openai.com/public/courses/ai-foundations-juzjs) — Extract owners and due dates from a fictional meeting. Mark every missing detail for clarification. Free Academy course with ChatGPT sign-in. 60–75 minutes (Academy estimate). Academy badges and pathway certificates are distinct from OpenAI Certified access and the Applied pilot credential.
+
+- [OpenAI Academy Applied AI Foundations](https://academy.openai.com/public/courses/applied-ai-foundations-hgk7r) — Create a small set of fictional requests with known labels. Compare assisted routing against the manual labels and analyze errors. Free Academy course with ChatGPT sign-in. 75–90 minutes (Academy estimate). Academy badges and pathway certificates are distinct from OpenAI Certified access and the Applied pilot credential.
+
+- [OpenAI prompting guide](https://learn.chatgpt.com/docs/prompting) — Revise a vague task to specify audience, context and output structure. Compare both responses against a short source paragraph. Public first-party reading. No live calls needed for this exercise. About 20–30 minutes for reading and a paper exercise (library estimate). General skill practice. Confirm current interface availability.

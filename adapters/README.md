@@ -14,7 +14,7 @@ and requires this generated view to remain current.
 | `comptia-certification` | CompTIA | CompTIA exam code, lifecycle details, and weighted objective summary. |
 | `cpp-institute-certification` | C++ Institute | C/C++ Institute syllabus sections, exam metadata, and lifecycle signals. |
 | `databricks-certification` | Databricks | Databricks weighted coverage map, assessment details, and lifecycle signals. |
-| `exam-guide-pdf` | Citrix, VMware (Broadcom) | Citrix module and VMware objective identifiers with normalized PDF text fingerprints. Review changed editions and booking status separately. |
+| `exam-guide-pdf` | Anthropic, Citrix, VMware (Broadcom) | Citrix modules and VMware objectives with normalized text fingerprints. Whole-document hashes for Claude partner PDFs and the VCDX scan. Review changed editions and booking status separately. |
 | `fortinet-certification` | Fortinet | Fortinet exam topics, product-version scope, delivery details, and lifecycle signals. |
 | `google-cloud-certification` | Google Cloud | Google Cloud exam-guide sections, product scope, and lifecycle signals. |
 | `hashicorp-developer` | HashiCorp | HashiCorp exam baselines, objective lists, product versions, and lifecycle signals. |

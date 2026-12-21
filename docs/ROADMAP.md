@@ -43,11 +43,10 @@ until its live catalog can be independently enumerated from an official source.
 ## Library-wide publication status
 
 As of December 21, 2026 the [inventory](CERTIFICATION-INVENTORY.md) tracks
-**299 entries across 54 providers**. There are **266 published guides** across 28
-providers and 33 entries without full guides. The [provider references](references/README.md)
+**299 entries across 54 providers**. There are **270 published guides** across 29
+providers and 29 entries without full guides. The [provider references](references/README.md)
 and [partner AI pages](partner-ai/README.md) include shorter resources.
-Only MO-410 lacks both a full guide and a reference while we await public objectives. Four Claude exams have public domain outlines.
-Full guide publication requires task-level coverage and objective monitoring.
+Only MO-410 lacks both a full guide and a reference while we await public objectives. Four Claude guides map the published domains. CCAR-F also maps all 30 numbered tasks.
 
 ### Historical 223-guide milestone
 

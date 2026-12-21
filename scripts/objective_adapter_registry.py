@@ -9,7 +9,7 @@ from typing import TypeVar
 
 
 ADAPTER_DESCRIPTIONS = {
-    "exam-guide-pdf": "Citrix module and VMware objective identifiers with normalized PDF text fingerprints. Review changed editions and booking status separately.",
+    "exam-guide-pdf": "Citrix modules and VMware objectives with normalized text fingerprints. Whole-document hashes for Claude partner PDFs and the VCDX scan. Review changed editions and booking status separately.",
     "aws-exam-guide": "AWS exam identity, capability summary, weighted domains, and lifecycle signals.",
     "cisco-certification": "Cisco exam topics, domain weights, version identifiers, and lifecycle signals.",
     "comptia-certification": "CompTIA exam code, lifecycle details, and weighted objective summary.",

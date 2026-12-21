@@ -84493,6 +84493,76 @@
         "SPLUNK-SOAR-AUTOMATION-DEVELOPER"
       ],
       "notes": "On-premises 6.2.2. Debugging executes the playbook. Use only inert test actions in an authorized sandbox and exclude secrets from logs."
+    },
+    {
+      "id": "anthropic-ccao-f-claude-certified-associate-foundations-77f2fb09",
+      "title": "CCAO-F Claude Certified Associate – Foundations",
+      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "publisher": "Anthropic",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCAO-F"
+      ],
+      "notes": "Issuer exam PDF. Reconcile delivery with current partner FAQ."
+    },
+    {
+      "id": "anthropic-ccdv-f-claude-certified-developer-foundations-127342d5",
+      "title": "CCDV-F Claude Certified Developer – Foundations",
+      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "publisher": "Anthropic",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-F"
+      ],
+      "notes": "Issuer exam PDF. Reconcile delivery with current partner FAQ."
+    },
+    {
+      "id": "anthropic-claude-code-permissions-7b0e64d4",
+      "title": "Claude Code permissions",
+      "url": "https://code.claude.com/docs/en/permissions",
+      "publisher": "Anthropic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCDV-F"
+      ],
+      "notes": "Permission rules and precedence."
+    },
+    {
+      "id": "anthropic-ccar-f-claude-certified-architect-foundations-f173f383",
+      "title": "CCAR-F Claude Certified Architect – Foundations",
+      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "publisher": "Anthropic",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCAR-F"
+      ],
+      "notes": "Issuer exam PDF. Reconcile delivery with current partner FAQ."
+    },
+    {
+      "id": "anthropic-ccar-p-claude-certified-architect-professional-6d7a7da5",
+      "title": "CCAR-P Claude Certified Architect – Professional",
+      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf",
+      "publisher": "Anthropic",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCAR-P"
+      ],
+      "notes": "Issuer exam PDF. Reconcile delivery with current partner FAQ."
     }
   ]
 }
