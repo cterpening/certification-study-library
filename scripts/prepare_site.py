@@ -1119,8 +1119,9 @@ def render_queue(exams, records):
     return "\n".join(lines)
 
 
-def render_paths(paths):
+def render_paths(paths, exams=()):
     """Catalog rows include alternate routes and course awards outside guide counts."""
+    guide_paths = {exam["code"]: exam["guide_path"] for exam in exams}
     items = paths["items"]
     lines = ["## Catalog listings {#catalog}", "",
              f"[Issuer catalog]({paths['catalog']}) · {paths['observed']} · {len(items)} listings", "",
@@ -1133,7 +1134,10 @@ def render_paths(paths):
     for group, rows in groups.items():
         lines.extend([f"### {group}", "", "| Path | Identifier | Status |", "|---|---|---|"])
         for row in rows:
-            lines.append(f"| [{row['title']}]({row['url']}) | {row['code'] or '—'} | {row['status'].title()} |")
+            status = row["status"].title()
+            if row.get("guide_code") in guide_paths:
+                status += f" · [Study guide](../{guide_paths[row['guide_code']]})"
+            lines.append(f"| [{row['title']}]({row['url']}) | {row['code'] or '—'} | {status} |")
         lines.append("")
     if extras := paths.get("supplemental"):
         lines.extend(["### Additional catalog records", "", paths["supplemental_note"], ""])
@@ -1171,7 +1175,7 @@ def render_vendor_catalog(
         if not groups.strip():
             intro = "Check eligibility on the issuer’s site."
         intro += f" [Browse {len(paths['items'])} catalog listings](#catalog)."
-        groups += "\n\n" + render_paths(paths)
+        groups += "\n\n" + render_paths(paths, exams)
     return f"""---
 title: {title}
 description: Browse independent certification study resources for {vendor}.

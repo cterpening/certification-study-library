@@ -206,7 +206,7 @@
       "id": "vmware",
       "name": "VMware (Broadcom)",
       "certification_url": "https://www.broadcom.com/support/education/vmware/certification",
-      "objective_adapter": null
+      "objective_adapter": "exam-guide-pdf"
     },
     {
       "id": "nutanix",
@@ -290,7 +290,7 @@
       "id": "citrix",
       "name": "Citrix",
       "certification_url": "https://www.citrix.com/training-and-certifications",
-      "objective_adapter": null
+      "objective_adapter": "exam-guide-pdf"
     },
     {
       "id": "f5",

@@ -4,7 +4,7 @@
   "exam_code": "DP-900",
   "content_status": "ai-generated-draft",
   "package_path": "examples/study-packs/dp-900-data-decisions",
-  "package_manifest_sha256": "3a294c388b1bf4d30af127975e2bc17e94be6e208a407983ad0ccaeef46ae5e3",
+  "package_manifest_sha256": "64f9cac0d5eb01ee418e701f5196e47f83887fac192215cab8e9418dbdeae694",
   "hash_normalization": "UTF-8 text; CRLF/CR normalized to LF",
   "artifacts": {
     "instructions.txt": "5ce58a2aa616318a0db9ad7af049b61c3b483c47307f526a41d54249598b534b",

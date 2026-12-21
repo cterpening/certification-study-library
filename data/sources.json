@@ -82946,6 +82946,616 @@
         "AB-620"
       ],
       "notes": "Memory general availability rollout and regional preview caveat. No tenant testing."
+    },
+    {
+      "id": "citrix-citrix-certified-associate-virtualization-exam-guide-f125fb13",
+      "title": "Citrix Certified Associate – Virtualization exam guide",
+      "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf",
+      "publisher": "Cloud Software Group",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-V"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "citrix-technical-overview-cvad-2607-ltsr-05453c20",
+      "title": "Technical overview · CVAD 2607 LTSR",
+      "url": "https://docs.citrix.com/us/en/citrix-virtual-apps-desktops/2607-ltsr/technical-overview.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-V",
+        "CCP-V"
+      ],
+      "notes": "Direct internal path. External access can involve a Gateway."
+    },
+    {
+      "id": "citrix-vda-registration-cvad-2607-ltsr-3cdb39cf",
+      "title": "VDA registration · CVAD 2607 LTSR",
+      "url": "https://docs.citrix.com/us/en/citrix-virtual-apps-desktops/2607-ltsr/manage-deployment/vda-registration.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-V",
+        "CCP-V"
+      ],
+      "notes": "Check installed version and policy precedence. Avoid speculative registry changes."
+    },
+    {
+      "id": "citrix-local-host-cache-cvad-2607-ltsr-c560c5a7",
+      "title": "Local Host Cache · CVAD 2607 LTSR",
+      "url": "https://docs.citrix.com/us/en/citrix-virtual-apps-desktops/2607-ltsr/manage-deployment/local-host-cache.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-V",
+        "CCP-V"
+      ],
+      "notes": "Do not assume every feature remains available or exercise failover on a production site."
+    },
+    {
+      "id": "citrix-vdisks-citrix-provisioning-2507-1-ltsr-2869bda0",
+      "title": "vDisks · Citrix Provisioning 2507.1 LTSR",
+      "url": "https://docs.citrix.com/us/en/provisioning/2507-1-ltsr/manage/managing-vdisks.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-V",
+        "CCP-V"
+      ],
+      "notes": "Cache persistence varies by mode. Check the chosen cache location and provisioning release."
+    },
+    {
+      "id": "citrix-integrating-with-citrix-products-gateway-a56f5bf1",
+      "title": "Integrating with Citrix products · Gateway",
+      "url": "https://docs.netscaler.com/us/en/netscaler-gateway/current-release/integrate-citrix-gateway-with-citrix-products.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-V",
+        "CCA-APPDS-GATEWAY",
+        "CCP-V"
+      ],
+      "notes": "Distinguish appliance and cloud deployments."
+    },
+    {
+      "id": "citrix-diagnose-user-logon-issues-director-2507-ltsr-02c7f8fe",
+      "title": "Diagnose user logon issues · Director 2507 LTSR",
+      "url": "https://docs.citrix.com/us/en/citrix-virtual-apps-desktops/2507-ltsr/director/troubleshoot-deployments/user-issues/user-logon.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-V",
+        "CCP-V"
+      ],
+      "notes": "Match the VDA and Director versions before comparing available measurements."
+    },
+    {
+      "id": "citrix-stream-user-profiles-profile-management-2507-ltsr-df32ab44",
+      "title": "Stream user profiles · Profile Management 2507 LTSR",
+      "url": "https://docs.citrix.com/us/en/profile-management/2507-ltsr/configure/stream-profiles.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-V",
+        "CCP-V"
+      ],
+      "notes": "Preserve required default exclusions. Verify concurrent-session behavior with the selected configuration."
+    },
+    {
+      "id": "citrix-citrix-customer-access-faq-for-pluralsight-10644d78",
+      "title": "Citrix customer access FAQ for Pluralsight",
+      "url": "https://www.citrix.com/content/dam/eds-citrix/documents/faq-for-pluralsight-customer-access.pdf",
+      "publisher": "Cloud Software Group",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-V",
+        "CCA-APPDS-GATEWAY",
+        "CCA-APPDS-TRAFFIC-MANAGEMENT",
+        "CCP-APPDS",
+        "CCP-V"
+      ],
+      "notes": "A current subscription and eligible company address may be needed. Verify entitlement before budgeting."
+    },
+    {
+      "id": "citrix-citrix-administrator-academy-deploying-and-provisioni-109b71ee",
+      "title": "Citrix Administrator Academy — deploying and provisioning",
+      "url": "https://www.pluralsight.com/paths/citrix-administrator-academy",
+      "publisher": "Pluralsight",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-V",
+        "CCP-V"
+      ],
+      "notes": "Published video durations exclude exercises. The 2023–24 material may use earlier interfaces. Enrolled content was not inspected."
+    },
+    {
+      "id": "citrix-citrix-certified-associate-app-delivery-and-security-63bc834c",
+      "title": "Citrix Certified Associate – App Delivery and Security (Gateway) exam guide",
+      "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-app-delivery-and-security-cca-appds-gateway-exam-prep-guide.pdf",
+      "publisher": "Cloud Software Group",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-APPDS-GATEWAY"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "citrix-how-load-balancing-works-netscaler-46b9512c",
+      "title": "How load balancing works · NetScaler",
+      "url": "https://docs.netscaler.com/us/en/citrix-adc/current-release/load-balancing/load-balancing-how-it-works.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-APPDS-GATEWAY",
+        "CCA-APPDS-TRAFFIC-MANAGEMENT",
+        "CCP-APPDS"
+      ],
+      "notes": "Confirm effective monitor, weighting, persistence and method before inferring distribution."
+    },
+    {
+      "id": "citrix-configure-citrix-gateways-storefront-2507-ltsr-d6e4a773",
+      "title": "Configure Citrix Gateways · StoreFront 2507 LTSR",
+      "url": "https://docs.citrix.com/us/en/storefront/2507-ltsr/integrate-with-citrix-gateway-and-citrix-adc/configure-citrix-gateway.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-APPDS-GATEWAY",
+        "CCP-V"
+      ],
+      "notes": "Cloud Connector ticket handling differs. Confirm actual deployment mode."
+    },
+    {
+      "id": "citrix-configuring-synchronization-netscaler-af718ca2",
+      "title": "Configuring synchronization · NetScaler",
+      "url": "https://docs.netscaler.com/us/en/citrix-adc/current-release/system/high-availability-introduction/configuring-synchronization-high-availability.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-APPDS-GATEWAY",
+        "CCA-APPDS-TRAFFIC-MANAGEMENT",
+        "CCP-APPDS"
+      ],
+      "notes": "Synchronization replaces configuration on the secondary. Avoid forcing it in a live environment."
+    },
+    {
+      "id": "citrix-nfactor-terminology-netscaler-01c9f602",
+      "title": "nFactor terminology · NetScaler",
+      "url": "https://docs.netscaler.com/us/en/citrix-adc/current-release/aaa-tm/authentication-methods/multi-factor-nfactor-authentication/nfactor-terminology.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-APPDS-GATEWAY",
+        "CCP-APPDS"
+      ],
+      "notes": "Prompts and available factors depend on the specific flow and release."
+    },
+    {
+      "id": "citrix-server-authentication-netscaler-ff1115af",
+      "title": "Server authentication · NetScaler",
+      "url": "https://docs.netscaler.com/us/en/citrix-adc/current-release/ssl/server-authentication.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-APPDS-GATEWAY",
+        "CCA-APPDS-TRAFFIC-MANAGEMENT",
+        "CCP-APPDS"
+      ],
+      "notes": "Check the certificate chain and configured name against the installed build."
+    },
+    {
+      "id": "citrix-netscaler-administrator-academy-storefront-and-gatewa-273f744d",
+      "title": "NetScaler Administrator Academy — StoreFront and Gateway",
+      "url": "https://www.pluralsight.com/paths/netscaler-administrator-academy",
+      "publisher": "Pluralsight",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-APPDS-GATEWAY",
+        "CCA-APPDS-TRAFFIC-MANAGEMENT",
+        "CCP-APPDS"
+      ],
+      "notes": "Published video durations exclude exercises. The 2023–24 material may use earlier interfaces. Enrolled content was not inspected."
+    },
+    {
+      "id": "citrix-citrix-certified-associate-app-delivery-and-security-f4788367",
+      "title": "Citrix Certified Associate – App Delivery and Security (Traffic Management) exam guide",
+      "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-app-delivery-and-security-cca-appds-traffic-management-exam-prep-guide_updated.pdf",
+      "publisher": "Cloud Software Group",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-APPDS-TRAFFIC-MANAGEMENT"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "citrix-configure-basic-content-switching-netscaler-4a88c5df",
+      "title": "Configure basic content switching · NetScaler",
+      "url": "https://docs.netscaler.com/us/en/citrix-adc/current-release/content-switching/basic-configuration.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-APPDS-TRAFFIC-MANAGEMENT",
+        "CCP-APPDS"
+      ],
+      "notes": "Check the expression type and target binding for the installed version."
+    },
+    {
+      "id": "citrix-how-dns-supports-gslb-netscaler-9e3f98b5",
+      "title": "How DNS supports GSLB · NetScaler",
+      "url": "https://docs.netscaler.com/us/en/citrix-adc/current-release/global-server-load-balancing/how-dns-works-with-gslb.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-APPDS-TRAFFIC-MANAGEMENT",
+        "CCP-APPDS"
+      ],
+      "notes": "Simplified exercise. Resolver policy and separate client caching can change observed timing."
+    },
+    {
+      "id": "citrix-responder-compared-with-rewrite-netscaler-f9e0b53a",
+      "title": "Responder compared with Rewrite · NetScaler",
+      "url": "https://docs.netscaler.com/us/en/citrix-adc/current-release/appexpert/responder.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCA-APPDS-TRAFFIC-MANAGEMENT",
+        "CCP-APPDS"
+      ],
+      "notes": "Confirm actual policy bindings, priority and traffic direction."
+    },
+    {
+      "id": "citrix-citrix-certified-professional-app-delivery-and-securi-dd398ace",
+      "title": "Citrix Certified Professional – App Delivery and Security exam guide",
+      "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-professional-appds-exam-prep-guide_updated.pdf",
+      "publisher": "Cloud Software Group",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCP-APPDS"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "citrix-web-app-firewall-profiles-netscaler-ffb44e8d",
+      "title": "Web App Firewall profiles · NetScaler",
+      "url": "https://docs.netscaler.com/us/en/citrix-adc/current-release/application-firewall/profiles.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCP-APPDS"
+      ],
+      "notes": "Learning suggestions require review. Check profile type, logging and blocking separately."
+    },
+    {
+      "id": "citrix-citrix-certified-professional-virtualization-exam-gui-982788f3",
+      "title": "Citrix Certified Professional – Virtualization exam guide",
+      "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-professional-virtualization-ccp-v-exam-prep-guide_updated.pdf",
+      "publisher": "Cloud Software Group",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCP-V"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "citrix-cpu-management-workspace-environment-management-cadfbff5",
+      "title": "CPU Management · Workspace Environment Management",
+      "url": "https://docs.citrix.com/us/en/workspace-environment-management/current-release/user-interface-description/system-optimization/cpu-management.html",
+      "publisher": "Cloud Software Group",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "CCP-V"
+      ],
+      "notes": "Confirm sampling intervals, exclusions and server topology before tuning."
+    },
+    {
+      "id": "vmware-vmware-certified-professional-vmware-cloud-foundation-11b1f655",
+      "title": "VMware Certified Professional - VMware Cloud Foundation Architect exam guide",
+      "url": "https://docs.broadcom.com/doc/vmware-cloud-foundation-architect-exam-guide",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-13-25"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "vmware-planning-a-successful-vmware-cloud-foundation-9-0-dep-733d384e",
+      "title": "Planning a Successful VMware Cloud Foundation 9.0 Deployment",
+      "url": "https://blogs.vmware.com/cloud-foundation/2025/07/28/planning-a-successful-vmware-cloud-foundation-9-0-deployment/",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-13-25",
+        "VCF-ADMIN",
+        "2V0-15-25"
+      ],
+      "notes": "VCF 9.0 guidance. Verify release-specific configuration and licensing for the deployed build."
+    },
+    {
+      "id": "vmware-deployment-pathways-for-vmware-cloud-foundation-9-8804c977",
+      "title": "Deployment Pathways for VMware Cloud Foundation 9",
+      "url": "https://blogs.vmware.com/cloud-foundation/2025/07/03/vcf-9-0-deployment-pathways/",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-13-25",
+        "VCF-ADMIN",
+        "2V0-15-25"
+      ],
+      "notes": "Recheck convergence and import prerequisites separately against the installer build. Avoid using launch-era minimums as sizing targets."
+    },
+    {
+      "id": "vmware-self-service-networking-with-virtual-private-clouds-2268e48e",
+      "title": "Self-service networking with Virtual Private Clouds",
+      "url": "https://blogs.vmware.com/cloud-foundation/2025/06/25/self-service-networking-with-virtual-private-clouds/",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-13-25",
+        "VCF-ADMIN",
+        "2V0-15-25"
+      ],
+      "notes": "VCF 9.0 guidance. Verify release-specific configuration and licensing for the deployed build."
+    },
+    {
+      "id": "vmware-mastering-namespaces-in-vcf-vsphere-kubernetes-servic-ce4ba0d2",
+      "title": "Mastering namespaces in VCF, vSphere Kubernetes Service and VCF Automation",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/03/05/the-hierarchy-of-modern-infrastructure-mastering-namespaces-in-vmware-cloud-foundation-vsphere-kubernetes-service-and-vcf-automation/",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-13-25",
+        "VCF-ADMIN",
+        "2V0-15-25"
+      ],
+      "notes": "Conceptual hierarchy. Verify 9.0 UI and entitlement rules separately. Do not infer access to Automation from a VVF license."
+    },
+    {
+      "id": "vmware-stretched-topologies-using-vsan-storage-clusters-in-v-3686141c",
+      "title": "Stretched topologies using vSAN storage clusters in VCF 9.0",
+      "url": "https://blogs.vmware.com/cloud-foundation/2025/06/19/stretched-topologies-using-vsan-storage-clusters-in-vcf-9-0/",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-13-25",
+        "VCF-ADMIN",
+        "2V0-15-25"
+      ],
+      "notes": "This topology-specific example does not establish requirements for every stretched deployment."
+    },
+    {
+      "id": "vmware-operations-in-vmware-cloud-foundation-9-0-e79bfcb3",
+      "title": "Operations in VMware Cloud Foundation 9.0",
+      "url": "https://blogs.vmware.com/cloud-foundation/2025/06/17/modern-infrastructure-operations-vcf-9-0/",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-13-25",
+        "VCF-ADMIN",
+        "2V0-15-25"
+      ],
+      "notes": "VCF 9.0 guidance. Verify release-specific configuration and licensing for the deployed build."
+    },
+    {
+      "id": "vmware-performance-best-practices-for-vmware-vsphere-9-0-8f1a395e",
+      "title": "Performance Best Practices for VMware vSphere 9.0",
+      "url": "https://www.vmware.com/docs/vsphere-esxi-vcenter-server-90-performance-best-practices",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-13-25",
+        "VCF-ADMIN",
+        "2V0-15-25",
+        "2V0-16-25",
+        "2V0-18-25"
+      ],
+      "notes": "Performance guidance for 9.0. Check current compatibility and measured workload baselines before acting on a threshold."
+    },
+    {
+      "id": "vmware-capacity-planning-hol-2711-08-vcf-l-0fecf5ca",
+      "title": "Capacity planning · HOL-2711-08-VCF-L",
+      "url": "https://blogs.vmware.com/hol/2026/09/the-next-generation-of-hands-on-labs.html",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-13-25",
+        "VCF-ADMIN",
+        "2V0-15-25",
+        "2V0-16-25",
+        "2V0-18-25"
+      ],
+      "notes": "The September 2026 catalog lists VCF 9.1 successors. Compare steps against the 9.0 exam version. No lab executed."
+    },
+    {
+      "id": "vmware-vmware-cloud-foundation-9-0-lab-descriptions-727f18cd",
+      "title": "VMware Cloud Foundation 9.0 lab descriptions",
+      "url": "https://blogs.vmware.com/cloud-foundation/2025/06/19/vmware-cloud-foundation-9-0-hands-on-labs-dive-in-and-unlock-your-potential/",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-13-25",
+        "VCF-ADMIN",
+        "2V0-15-25",
+        "2V0-16-25"
+      ],
+      "notes": "June 2025 index. Use the newer catalog for replacement IDs. A VCF lab does not establish VVF entitlement."
+    },
+    {
+      "id": "vmware-vmware-certified-professional-vmware-cloud-foundation-202505d9",
+      "title": "VMware Certified Professional - VMware Cloud Foundation Administrator exam guide",
+      "url": "https://docs.broadcom.com/doc/vmware-cloud-foundation-administrator-exam-guide",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "VCF-ADMIN"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "vmware-vmware-certified-professional-vmware-cloud-foundation-775197e5",
+      "title": "VMware Certified Professional - VMware Cloud Foundation Support exam guide",
+      "url": "https://docs.broadcom.com/doc/vmware-cloud-foundation-support-exam-guide",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-15-25"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "vmware-vsphere-performance-tools-workshop-outline-6c67bc7c",
+      "title": "vSphere performance tools workshop outline",
+      "url": "https://blogs.vmware.com/cloud-foundation/2025/08/18/new-performance-hands-on-labs-for-vcf-9-0-at-vmware-explore-2025/",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-15-25",
+        "2V0-18-25"
+      ],
+      "notes": "August 2025 workshop. Availability of the original environment is unconfirmed."
+    },
+    {
+      "id": "vmware-vmware-certified-professional-vmware-vsphere-foundati-bd11e081",
+      "title": "VMware Certified Professional - VMware vSphere Foundation Administrator exam guide",
+      "url": "https://docs.broadcom.com/doc/vmware-vsphere-foundation-administrator-exam-guide",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-16-25"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
+    },
+    {
+      "id": "vmware-vmware-certified-professional-vmware-vsphere-foundati-fcd7fc40",
+      "title": "VMware Certified Professional - VMware vSphere Foundation Support exam guide",
+      "url": "https://docs.broadcom.com/doc/vmware-vsphere-foundation-support-exam-guide",
+      "publisher": "Broadcom / VMware",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "2V0-18-25"
+      ],
+      "notes": "Public issuer PDF. Scope and assessment only. Compare changed editions manually."
     }
-]
+  ]
 }

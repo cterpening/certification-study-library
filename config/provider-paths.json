@@ -246,35 +246,40 @@
         "code": "CCA-V",
         "group": "EUC",
         "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "CCA-V"
       },
       {
         "title": "Citrix Certified Associate – App Delivery and Security (Gateway)",
         "code": "CCA-AppDS-Gateway",
         "group": "NetScaler",
         "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-app-delivery-and-security-cca-appds-gateway-exam-prep-guide.pdf",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "CCA-APPDS-GATEWAY"
       },
       {
         "title": "Citrix Certified Associate – App Delivery and Security (Traffic Management)",
         "code": "CCA-AppDS-Traffic Management",
         "group": "NetScaler",
         "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-app-delivery-and-security-cca-appds-traffic-management-exam-prep-guide_updated.pdf",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "CCA-APPDS-TRAFFIC-MANAGEMENT"
       },
       {
         "title": "Citrix Certified Professional – App Delivery and Security",
         "code": "CCP-AppDS",
         "group": "NetScaler",
         "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-professional-appds-exam-prep-guide_updated.pdf",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "CCP-APPDS"
       },
       {
         "title": "Citrix Certified Professional – Virtualization",
         "code": "CCP-V",
         "group": "EUC",
         "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-professional-virtualization-ccp-v-exam-prep-guide_updated.pdf",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "CCP-V"
       }
     ],
     "observed": "2026-12-20"
@@ -3704,35 +3709,40 @@
         "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-vcf-architect",
         "code": "2V0-13.25",
         "group": "Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "2V0-13-25"
       },
       {
         "title": "VMware Certified Professional - VMware Cloud Foundation Administrator",
         "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-vcf-administrator",
         "code": "2V0-17.25",
         "group": "Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "VCF-ADMIN"
       },
       {
         "title": "VMware Certified Professional - VMware Cloud Foundation Support",
         "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-vcf-support",
         "code": "2V0-15.25",
         "group": "Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "2V0-15-25"
       },
       {
         "title": "VMware Certified Professional - VMware vSphere Foundation Administrator",
         "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-vvf-administrator",
         "code": "2V0-16.25",
         "group": "Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "2V0-16-25"
       },
       {
         "title": "VMware Certified Professional - VMware vSphere Foundation Support",
         "url": "https://www.broadcom.com/support/education/vmware/certification/vcp-vvf-support",
         "code": "2V0-18.25",
         "group": "Professional",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "2V0-18-25"
       },
       {
         "title": "VMware Certified Advanced Professional - VMware Cloud Foundation Automation",

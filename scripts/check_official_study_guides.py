@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Monitor supported public certification objective pages for changes.
 
-This script uses only the Python standard library. It downloads each configured
+PDF monitoring additionally uses pypdf from requirements-site.txt. It downloads each configured
 objective page, selects the vendor adapter registered in ``data/vendors.json``,
 extracts the objective section plus any announced update or retirement, and
 compares both with committed snapshots. With --write it updates changed snapshots
@@ -12,6 +12,8 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
+import time
 import html
 from html.parser import HTMLParser
 import json
@@ -2267,7 +2269,62 @@ def fetch_oracle_mylearn_payload(url: str, timeout: int = 45) -> str:
     return retry_transient(page_data).decode("utf-8")
 
 
+def read_exam_pdf(payload: bytes) -> str:
+    """Reject login pages, scans and incomplete downloads rather than accepting empty outlines."""
+    from pypdf import PdfReader
+    if not payload.startswith(b"%PDF-") or len(payload) > 12 * 1024 * 1024:
+        raise ValueError("Expected an exam PDF of at most 12 MiB")
+    try:
+        pdf = PdfReader(io.BytesIO(payload))
+        if len(pdf.pages) > 80:
+            raise ValueError("Unexpectedly long exam guide")
+        return "\n".join(page.extract_text() for page in pdf.pages)
+    except Exception as exc:
+        raise ValueError("Unable to read exam guide PDF") from exc
+
+
+def fetch_exam_pdf(url: str) -> str:
+    hostname = validate_public_https_url(url, label="Objective URL")
+    request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/pdf"})
+    with open_public_https(request, timeout=45, allowed_redirect_hosts=same_site_hosts(hostname)) as response:
+        return read_exam_pdf(response.read(12 * 1024 * 1024 + 1))
+
+
+def pdf_sections(text: str) -> tuple[str, list[re.Match]]:
+    if "Domains Covered by the Test" in text and "Citrix" in text:
+        label, pattern = "Module", r"\bModule\s+(\d+)\s*:"
+    elif "VMware" in text and "6V0-23.26" in text:
+        label, pattern = "Topic", r"(?m)^0?([1-9]|1\d|2[0-4]) (?=[A-Z])"
+    elif "VMware" in text and "6V0-24.26" in text:
+        label, pattern = "Section", r"(?m)^Section (\d+) [–-]"
+    elif "VMware" in text and "Exam" in text:
+        label, pattern = "Objective", r"\bObjective\s+(\d+\.\d+)\b"
+    else:
+        raise ValueError("Unknown exam guide format")
+    matches = list(re.finditer(pattern, text))
+    if not matches:
+        raise ValueError(f"No {label} identifiers in exam guide")
+    return label, matches
+
+
+def pdf_objectives(text: str) -> str:
+    """Detect edits within sections without redistributing the issuer's question blueprint."""
+    label, matches = pdf_sections(text)
+    lines = []
+    for index, match in enumerate(matches):
+        end = matches[index + 1].start() if index + 1 < len(matches) else len(text)
+        section = " ".join(text[match.start():end].split())
+        lines.append(f"{label} {match[1]} {digest(section)}")
+    return "\n".join(lines) + "\n"
+
+
+def pdf_status(text: str) -> dict:
+    label, sections = pdf_sections(text)
+    return {"unit": label, "count": len(sections), "document_sha256": digest(" ".join(text.split()))}
+
+
 OBJECTIVE_ADAPTERS = checked_implementations({
+    "exam-guide-pdf": (pdf_objectives, pdf_status),
     "microsoft-learn": (extract_skills_section, extract_exam_status),
     "microsoft-office-specialist": (
         extract_microsoft_office_objectives,
@@ -2442,6 +2499,8 @@ def monitor(
     results: list[dict[str, object]] = []
     limitations = load_monitor_limitations(limitations_config)
     snapshot_dir.mkdir(parents=True, exist_ok=True)
+    pdf_last_request = {}
+    blocked_pdf_hosts = set()
     for exam in load_config(config, vendor_config):
         # A retired exam's last verified baseline is intentionally frozen. Its
         # former landing page may disappear, so lifecycle/reference links are
@@ -2463,7 +2522,22 @@ def monitor(
             "status_snapshot_path": str(status_path),
         }
         try:
-            if (
+            if exam["objective_adapter"] == "exam-guide-pdf":
+                url = exam["study_guide_url"]
+                host = urlparse(url).hostname
+                if host in blocked_pdf_hosts:
+                    raise ValueError("PDF host paused after access denial or rate limit")
+                if host in pdf_last_request:
+                    time.sleep(max(0, pdf_last_request[host] + 6 - time.monotonic()))
+                try:
+                    page_html = fetch_exam_pdf(url)
+                except REQUEST_ERRORS as exc:
+                    if getattr(exc, "code", None) in {401, 403, 429}:
+                        blocked_pdf_hosts.add(host)
+                    raise
+                finally:
+                    pdf_last_request[host] = time.monotonic()
+            elif (
                 exam["objective_adapter"] == "oracle-learning-path"
                 and urlparse(exam["study_guide_url"]).hostname
                 == "mylearn.oracle.com"

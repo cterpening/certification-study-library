@@ -1,0 +1,96 @@
+{
+  "scope": "December 21 public exam PDFs and documented examples. AI-assisted draft. No live labs or exam booking.",
+  "guides": {
+    "CCA-V": {
+      "guide": "guides/CCA-V-associate-virtualization.md",
+      "guide_sha256_lf": "2227b5511195ebb6b874959b91aa322022df0e3cb0e079c824cba95f32f3a3b7",
+      "snapshot": "data/objective-snapshots/cca-v-official-objectives.txt",
+      "objective_sha256": "aa62780b6427237b0ffa0d57b32fdcaaacf3b4721dc8a7a2d573c962ec4ba39e",
+      "pdf_sha256": "0936fac107ad5904a724c9034df4f783f7a8c56f47ebb185bca02dfad8765c44",
+      "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf",
+      "units": 9
+    },
+    "CCA-APPDS-GATEWAY": {
+      "guide": "guides/CCA-APPDS-GATEWAY-associate-app-delivery-and-security-gateway.md",
+      "guide_sha256_lf": "7f4b0f5f7522b8e60f45c913cd3ccdea123f006a3dac6a52d21155384eaacade",
+      "snapshot": "data/objective-snapshots/cca-appds-gateway-official-objectives.txt",
+      "objective_sha256": "8165ac1b9dedf83db5ee28525909ed10fcbed7afc48b3931091c6249f07efe27",
+      "pdf_sha256": "03960a3354639f5ec7fa9726af71dff07cee578892c260ff46796d9c8af47604",
+      "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-app-delivery-and-security-cca-appds-gateway-exam-prep-guide.pdf",
+      "units": 11
+    },
+    "CCA-APPDS-TRAFFIC-MANAGEMENT": {
+      "guide": "guides/CCA-APPDS-TRAFFIC-MANAGEMENT-associate-app-delivery-and-security-traffic-management.md",
+      "guide_sha256_lf": "7d8e7321ed3aa1462a7e70a7b54ffe599fa78db47e92e8e6f595515b91d36714",
+      "snapshot": "data/objective-snapshots/cca-appds-traffic-management-official-objectives.txt",
+      "objective_sha256": "40dfa2920328d1af59e555185d5f723e70ab131cfa98fdc4c0986fde9ef84a45",
+      "pdf_sha256": "cea5bfceb6547b3ec5df118bb550983702a11f9bbb23de84fcca4a6db9191174",
+      "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-app-delivery-and-security-cca-appds-traffic-management-exam-prep-guide_updated.pdf",
+      "units": 12
+    },
+    "CCP-APPDS": {
+      "guide": "guides/CCP-APPDS-professional-app-delivery-and-security.md",
+      "guide_sha256_lf": "3ee1722c4c2ba98bce7fac95cda2cbfd1bcf18a1c8848aad22e34c9a08072084",
+      "snapshot": "data/objective-snapshots/ccp-appds-official-objectives.txt",
+      "objective_sha256": "27b984cf9c7b4244b1df0cdb8e23aa1be4e174ee6ddf0f9169dd95aeac14a522",
+      "pdf_sha256": "59ab7b15a12f5d57d888ba5f90898fa93b553121a18bcd48563cd760df856ff3",
+      "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-professional-appds-exam-prep-guide_updated.pdf",
+      "units": 12
+    },
+    "CCP-V": {
+      "guide": "guides/CCP-V-professional-virtualization.md",
+      "guide_sha256_lf": "91eb033e906fbfd1c3d52dd9a18ce3bd1970a8b473c45b1cc4e9bc9cd97ff1c9",
+      "snapshot": "data/objective-snapshots/ccp-v-official-objectives.txt",
+      "objective_sha256": "8ea53dbc44e4cc677ac2d34e0356b61e107cd58c751f4c3d32f565dfc07be2be",
+      "pdf_sha256": "23e698ed486127baac845a0efb8ce5e76fe31d2b653900e578f1cba3f1edd1d0",
+      "url": "https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-professional-virtualization-ccp-v-exam-prep-guide_updated.pdf",
+      "units": 7
+    },
+    "2V0-13-25": {
+      "guide": "guides/2V0-13-25-vmware-cloud-foundation-architect.md",
+      "guide_sha256_lf": "bac11445bdfc984fe539a8879f362898bf3911791403d9392b5eb4accdb5ac1e",
+      "snapshot": "data/objective-snapshots/2v0-13-25-official-objectives.txt",
+      "objective_sha256": "d6514ae6863e3ffafe007ad2a12fe8179d687c9a38d82504a17629f49e1b1ce2",
+      "pdf_sha256": "71db3440f6ef4706f0b44960077885e3fe456dd7b9bfb3964c40660200382004",
+      "url": "https://docs.broadcom.com/doc/vmware-cloud-foundation-architect-exam-guide",
+      "units": 20
+    },
+    "VCF-ADMIN": {
+      "guide": "guides/VCF-ADMIN-vmware-cloud-foundation-administrator.md",
+      "guide_sha256_lf": "dc35a8d5597b2d97f1293d54b6e837fba14e8a8484cad34a72fcdf2d8f998388",
+      "snapshot": "data/objective-snapshots/vcf-admin-official-objectives.txt",
+      "objective_sha256": "40daec5269f91ee56864e3baa17bc6373e75f7ee3924f4e87c57b8edaee7f191",
+      "pdf_sha256": "91a657f85c2af171bf576b3b3e290ad59dc754ab261e77389737722cc7f0920b",
+      "url": "https://docs.broadcom.com/doc/vmware-cloud-foundation-administrator-exam-guide",
+      "units": 9
+    },
+    "2V0-15-25": {
+      "guide": "guides/2V0-15-25-vmware-cloud-foundation-support.md",
+      "guide_sha256_lf": "002997329215cf4f4e81951005c50d6ffcf412b0bbecaaa633fcca6a3e3944ea",
+      "snapshot": "data/objective-snapshots/2v0-15-25-official-objectives.txt",
+      "objective_sha256": "08939f6348df9c27406948730eb7f57bf8989a5b1727a570b6bb88446fcbad84",
+      "pdf_sha256": "c9344336d896fac88185a5ab0b78fa76b78246584ab8a06d93cd1605db0cd7a5",
+      "url": "https://docs.broadcom.com/doc/vmware-cloud-foundation-support-exam-guide",
+      "units": 10
+    },
+    "2V0-16-25": {
+      "guide": "guides/2V0-16-25-vmware-vsphere-foundation-administrator.md",
+      "guide_sha256_lf": "b72d228531a08e9e9f158a53d47c701220b1b95fb0508bc5fbce07a5dd1c9845",
+      "snapshot": "data/objective-snapshots/2v0-16-25-official-objectives.txt",
+      "objective_sha256": "61386585f5c309cdf37daa604f0af95332ceaf99a322ab52fa65a485e1017f4e",
+      "pdf_sha256": "464d4ae430a9bbc31661222d27fb5d4362ba2ead9778f041b44b4cde73c85819",
+      "url": "https://docs.broadcom.com/doc/vmware-vsphere-foundation-administrator-exam-guide",
+      "units": 9
+    },
+    "2V0-18-25": {
+      "guide": "guides/2V0-18-25-vmware-vsphere-foundation-support.md",
+      "guide_sha256_lf": "775b7ba3fa5cfbbd1ec55f909c51d8145465a041f50e9f96425efeee435c7e71",
+      "snapshot": "data/objective-snapshots/2v0-18-25-official-objectives.txt",
+      "objective_sha256": "afcd86f1ef98ae77ce6369b27159e1d6f37c30f21377407285faa10f34172d1c",
+      "pdf_sha256": "1834880a7fb0e3da176eb28ec0dbeb37db0fa0058a77f91722fd0bbb341fd82a",
+      "url": "https://docs.broadcom.com/doc/vmware-vsphere-foundation-support-exam-guide",
+      "units": 9
+    }
+  },
+  "review": "Editorial AI review and fresh-context read-only AI review of ten guides. Corrected the historical restore example, Gateway trace tool and glossary definitions. No human review or lab execution."
+}
