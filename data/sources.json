@@ -6251,7 +6251,8 @@
       "source_type": "official-announcement",
       "access_model": "public",
       "supported_exams": [
-        "PANW-CYBERSECURITY-APPRENTICE"
+        "PANW-CYBERSECURITY-APPRENTICE",
+        "PANW-IDIRA-PAM-SH"
       ],
       "last_checked": "2026-09-29",
       "notes": "September 29 PANW-CYBERSECURITY-APPRENTICE deep review: Complete 14,594-character public article main through FAQs read. Avihay Nathan, September 17, 2026, advertised 8 minutes. Direct body contains sections absent from indexed excerpt; direct main used. Machine/agent identity, constrained access and separate attribution are vendor context. 109:1, 99%, near-90% and under-ten-hour claims not independently verified/adopted. Linked Gartner research not read; product/availability claims not converted into exam requirements. No demo, signup or subscription action. See docs/research/2026-09-29-panw-cybersecurity-apprentice-deep-review.md No live infrastructure execution."
@@ -61937,7 +61938,8 @@
         "CRISC",
         "PANW-SECURITY-OPERATIONS-ARCHITECT",
         "CC",
-        "CISSP"
+        "CISSP",
+        "GSEC"
       ],
       "notes": "Authoritative outcome-oriented cybersecurity governance and risk reference; use selected material for related context, not as an ISACA blueprint. September 29 CC deep review: Current main portal/resource descriptions and latestupdates read. SixFunction explanation supported by SP800-61r3summary. AIanalysisdraft banner not adopted as finalized guidance;not all CSF resources/profiles read. See docs/research/2026-09-29-cc-deep-review.md No live infrastructure execution. September 29 CISSP deep review: Fresh main portal announcement/resource context selected. CSF2governance/outcomes andSeptemberAIinitialpublicdraft consultation distinguished fromfinalbaseline. NotfullCSFpublication oralllinkedresources. See docs/research/2026-09-29-cissp-deep-review.md No live infrastructure execution. September 29 CISA deep review: Complete public landing main/resource directory read, not full CSF PDF or every linked quick-start guide. Current AI analysis/reporting quick-start is a draft with October 15 comment deadline; not a new CISA outline. No draft guidance adopted as mandatory criteria. See docs/research/2026-09-29-cisa-deep-review.md No live infrastructure execution. September 29 CISM deep review: Complete public landing/resource directory read during same-day CISA review and fresh CISM receipt captured. Full CSF PDF and linked draft quick-start guides not consumed; no draft adopted as exam scope. See docs/research/2026-09-29-cism-deep-review.md No live infrastructure execution. September 29 CRISC deep review: Complete public landing and resource directory read during the same-day CISA review and freshly captured here. Full framework PDF and linked drafts not consumed; no draft quick-start topic adopted as CRISC scope. See docs/research/2026-09-29-crisc-deep-review.md No live infrastructure execution."
     },
@@ -85403,6 +85405,314 @@
         "CCFA"
       ],
       "notes": "Public CrowdStrike overview. Full training access may require sign-in. Overview only. Confirm the current learning sequence in CrowdStrike University."
+    },
+    {
+      "id": "palo-alto-networks-palo-alto-networks-certified-privileged-a-592a2721",
+      "title": "Palo Alto Networks Certified Privileged Access Manager Self-Hosted Analyst (Idira, formerly CyberArk) official scope",
+      "url": "https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-analyst",
+      "publisher": "Palo Alto Networks",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "PANW-IDIRA-PAM-SH"
+      ],
+      "notes": "Issuer outline or stated preparation scope. Two study sections organize the public description. The linked datasheet remains the authority on detailed coverage. Check the current Idira name and the self-hosted track."
+    },
+    {
+      "id": "palo-alto-networks-idira-pam-self-hosted-administration-ceab080d",
+      "title": "Idira PAM Self-Hosted Administration",
+      "url": "https://www.paloaltonetworks.com/services/education/ilt-idira-pam-sh-administration",
+      "publisher": "Palo Alto Networks",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "PANW-IDIRA-PAM-SH"
+      ],
+      "notes": "Public course outline. Contact the provider for enrollment and pricing. Assumes basic Windows administration and networking. Applies to an existing self-hosted deployment."
+    },
+    {
+      "id": "giac-giac-security-essentials-official-scope-acae487e",
+      "title": "GIAC Security Essentials official scope",
+      "url": "https://www.giac.org/certifications/security-essentials-gsec",
+      "publisher": "GIAC",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GSEC"
+      ],
+      "notes": "Issuer outline or stated preparation scope. This map follows the 26 outcome headings and focuses on defensive controls, governance and incident review. Practical exam tasks are outside these paper exercises."
+    },
+    {
+      "id": "giac-sans-sec401-security-essentials-6d1567c2",
+      "title": "SANS SEC401 Security Essentials",
+      "url": "https://www.sans.org/cyber-security-courses/security-essentials",
+      "publisher": "SANS Institute",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GSEC"
+      ],
+      "notes": "Public outline. Paid training. The full course goes beyond this defensive exercise. Confirm current delivery options before enrolling."
+    },
+    {
+      "id": "giac-the-18-cis-critical-security-controls-b653ecd0",
+      "title": "The 18 CIS Critical Security Controls",
+      "url": "https://www.cisecurity.org/controls/cis-controls-list",
+      "publisher": "Center for Internet Security",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GSEC"
+      ],
+      "notes": "Selected concepts for GSEC. Verify version and implementation details before use."
+    },
+    {
+      "id": "giac-managing-file-system-permissions-in-red-hat-enterprise-2d18be44",
+      "title": "Managing file system permissions in Red Hat Enterprise Linux 9",
+      "url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/managing-file-system-permissions_configuring-basic-system-settings",
+      "publisher": "Red Hat",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GSEC"
+      ],
+      "notes": "Selected concepts for GSEC. Verify version and implementation details before use."
+    },
+    {
+      "id": "giac-mdn-transport-layer-security-5da9c10e",
+      "title": "MDN Transport Layer Security",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Transport_Layer_Security",
+      "publisher": "MDN Web Docs",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GSEC"
+      ],
+      "notes": "Selected concepts for GSEC. Verify version and implementation details before use."
+    },
+    {
+      "id": "giac-windows-access-management-and-control-b1871df9",
+      "title": "Windows access management and control",
+      "url": "https://learn.microsoft.com/en-us/windows/security/identity-protection/access-control/access-control",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GSEC"
+      ],
+      "notes": "Selected concepts for GSEC. Verify version and implementation details before use."
+    },
+    {
+      "id": "giac-nist-sp-800-153-wireless-lan-security-bbc840e0",
+      "title": "NIST SP 800-153 Wireless LAN Security",
+      "url": "https://csrc.nist.gov/pubs/sp/800/153/final",
+      "publisher": "NIST",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GSEC"
+      ],
+      "notes": "Selected concepts for GSEC. Verify version and implementation details before use."
+    },
+    {
+      "id": "elastic-elastic-certified-engineer-official-scope-f5cbd2d4",
+      "title": "Elastic Certified Engineer official scope",
+      "url": "https://www.elastic.co/training/elastic-certified-engineer-exam",
+      "publisher": "Elastic",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ELASTIC-CERTIFIED-ENGINEER"
+      ],
+      "notes": "Issuer outline or stated preparation scope. Six areas and 23 task checks follow the exam page. Verify the release and try each exercise in a disposable training cluster."
+    },
+    {
+      "id": "elastic-quickstart-for-vector-and-full-text-search-11fd8968",
+      "title": "Quickstart for vector and full-text search",
+      "url": "https://www.elastic.co/docs/solutions/search/get-started/quickstarts",
+      "publisher": "Elastic",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ELASTIC-CERTIFIED-ENGINEER"
+      ],
+      "notes": "Public tutorial. A hosted project may require an account and incur charges. The tutorial includes broader search features. Confirm availability in the target release."
+    },
+    {
+      "id": "elastic-elasticsearch-explicit-mapping-b163f8c9",
+      "title": "Elasticsearch explicit mapping",
+      "url": "https://www.elastic.co/docs/manage-data/data-store/mapping/explicit-mapping",
+      "publisher": "Elastic",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ELASTIC-CERTIFIED-ENGINEER"
+      ],
+      "notes": "Public documentation. Hands-on work requires an authorized environment. Check syntax against the Elasticsearch release used for practice."
+    },
+    {
+      "id": "elastic-elasticsearch-distributed-architecture-80b5585e",
+      "title": "Elasticsearch distributed architecture",
+      "url": "https://www.elastic.co/docs/deploy-manage/distributed-architecture",
+      "publisher": "Elastic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ELASTIC-CERTIFIED-ENGINEER"
+      ],
+      "notes": "Selected concepts for ELASTIC-CERTIFIED-ENGINEER. Verify version and implementation details before use."
+    },
+    {
+      "id": "elastic-elasticsearch-ingest-pipelines-1f2923cb",
+      "title": "Elasticsearch ingest pipelines",
+      "url": "https://www.elastic.co/docs/manage-data/ingest/transform-enrich/ingest-pipelines",
+      "publisher": "Elastic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ELASTIC-CERTIFIED-ENGINEER"
+      ],
+      "notes": "Selected concepts for ELASTIC-CERTIFIED-ENGINEER. Verify version and implementation details before use."
+    },
+    {
+      "id": "elastic-elasticsearch-cluster-health-status-7eb879ed",
+      "title": "Elasticsearch cluster health status",
+      "url": "https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-health",
+      "publisher": "Elastic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ELASTIC-CERTIFIED-ENGINEER"
+      ],
+      "notes": "Selected concepts for ELASTIC-CERTIFIED-ENGINEER. Verify version and implementation details before use."
+    },
+    {
+      "id": "elastic-elastic-user-roles-5135689f",
+      "title": "Elastic user roles",
+      "url": "https://www.elastic.co/docs/deploy-manage/users-roles/cluster-or-deployment-auth/user-roles",
+      "publisher": "Elastic",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "ELASTIC-CERTIFIED-ENGINEER"
+      ],
+      "notes": "Selected concepts for ELASTIC-CERTIFIED-ENGINEER. Verify version and implementation details before use."
+    },
+    {
+      "id": "open-group-togaf-enterprise-architecture-foundation-official-8dc387f5",
+      "title": "TOGAF Enterprise Architecture Foundation official scope",
+      "url": "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam",
+      "publisher": "The Open Group",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "OGEA-101"
+      ],
+      "notes": "Issuer outline or stated preparation scope. The percentages are calculated from the published question counts, in order 8, 14, 6, 4, 3 and 5 out of 40. Use the issuer page to confirm delivery and any updates."
+    },
+    {
+      "id": "open-group-understanding-the-togaf-standard-6fe542a9",
+      "title": "Understanding the TOGAF Standard",
+      "url": "https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard",
+      "publisher": "The Open Group",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "OGEA-101"
+      ],
+      "notes": "Public overview. Separate terms apply to the full standard. The overview points to more detailed material for phase definitions and outputs."
+    },
+    {
+      "id": "open-group-togaf-standard-10th-edition-study-materials-735a3543",
+      "title": "TOGAF Standard, 10th Edition study materials",
+      "url": "https://help.opengroup.org/hc/en-us/articles/14728008055057-Where-Can-I-Find-Study-Materials-for-the-TOGAF-Standard-10th-Edition",
+      "publisher": "The Open Group",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "OGEA-101"
+      ],
+      "notes": "Public directory. Check purchase and sign-in terms for the selected study materials. The directory covers several credentials. Select Enterprise Architecture Foundation for OGEA-101."
+    },
+    {
+      "id": "google-education-gemini-certified-educator-official-scope-92efe12a",
+      "title": "Gemini Certified Educator official scope",
+      "url": "https://services.google.com/fh/files/misc/geminieducatorexamguide.pdf",
+      "publisher": "Google for Education",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GEMINI-CERTIFIED-EDUCATOR"
+      ],
+      "notes": "Issuer outline or stated preparation scope. Use the three sections and 36 numbered checks to plan study. Confirm licensing first and use fictional student records only."
+    },
+    {
+      "id": "google-education-ai-resources-for-k-12-educators-85bbf44b",
+      "title": "AI resources for K–12 educators",
+      "url": "https://edu.google.com/resources/ai-for-k-12-educators/",
+      "publisher": "Google for Education",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GEMINI-CERTIFIED-EDUCATOR"
+      ],
+      "notes": "Public Google for Education resources. Classroom use depends on school account settings. Examples require teacher judgment and local policy checks."
+    },
+    {
+      "id": "google-education-google-ai-resources-in-education-754b05da",
+      "title": "Google AI resources in education",
+      "url": "https://edu.google.com/ai-resources-in-education/",
+      "publisher": "Google for Education",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "GEMINI-CERTIFIED-EDUCATOR"
+      ],
+      "notes": "Public resource collection. Individual tools may require account access. Resources span several Google tools. Confirm licensing, school policy and feature availability for the intended learners."
     }
   ]
 }

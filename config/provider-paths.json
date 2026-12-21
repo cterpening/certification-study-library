@@ -660,7 +660,8 @@
         "code": null,
         "group": "Performance-based",
         "status": "listed",
-        "url": "https://www.elastic.co/training/certification/faq"
+        "url": "https://www.elastic.co/training/certification/faq",
+        "guide_code": "ELASTIC-CERTIFIED-ENGINEER"
       },
       {
         "title": "Elastic Certified Observability Engineer",
@@ -1025,7 +1026,8 @@
         "title": "GIAC Security Essentials",
         "group": "Cyber defense",
         "url": "https://www.giac.org/focus-areas/cyber-defense",
-        "status": "listed"
+        "status": "listed",
+        "guide_code": "GSEC"
       },
       {
         "code": "GCED",
@@ -1319,7 +1321,8 @@
         "code": null,
         "group": "Gemini",
         "status": "listed",
-        "url": "https://edu.google.com/learning-center/certifications/"
+        "url": "https://edu.google.com/learning-center/certifications/",
+        "guide_code": "GEMINI-CERTIFIED-EDUCATOR"
       },
       {
         "title": "Gemini Certified Faculty",
@@ -1910,7 +1913,8 @@
         "code": "OGEA-101",
         "group": "TOGAF",
         "status": "listed",
-        "url": "https://help.opengroup.org/hc/en-us/articles/11147047948305-What-certifications-are-available-for-the-TOGAF-Standard-10th-Edition"
+        "url": "https://help.opengroup.org/hc/en-us/articles/11147047948305-What-certifications-are-available-for-the-TOGAF-Standard-10th-Edition",
+        "guide_code": "OGEA-101"
       },
       {
         "title": "TOGAF Enterprise Architecture Practitioner",
@@ -2050,7 +2054,8 @@
         "code": null,
         "group": "Identity Security",
         "status": "listed",
-        "url": "https://www.paloaltonetworks.com/services/education/certification"
+        "url": "https://www.paloaltonetworks.com/services/education/certification",
+        "guide_code": "PANW-IDIRA-PAM-SH"
       }
     ],
     "observed": "2026-12-20"

@@ -314,13 +314,13 @@
       "id": "giac",
       "name": "GIAC",
       "certification_url": "https://www.giac.org/focus-areas/cyber-defense",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "elastic",
       "name": "Elastic",
       "certification_url": "https://www.elastic.co/training/certification/faq",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "confluent",
@@ -338,7 +338,7 @@
       "id": "open-group",
       "name": "The Open Group",
       "certification_url": "https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     },
     {
       "id": "langchain",
@@ -350,7 +350,7 @@
       "id": "google-education",
       "name": "Google for Education",
       "certification_url": "https://edu.google.com/learning-center/certifications/",
-      "objective_adapter": null
+      "objective_adapter": "exam-guide-pdf"
     },
     {
       "id": "meta",

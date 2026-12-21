@@ -4,6 +4,8 @@
 
 > **Independent AI-assisted reference** · Public evidence checked. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
+[Study guide with domain exercises and answer key](../../guides/PANW-IDIRA-PAM-SH-palo-alto-networks-certified-privileged-access-manager-self.md)
+
 ## Access and scope
 
 The issuer links to Pearson registration and targets administrators with three to six months of Idira PAM Self-Hosted experience.

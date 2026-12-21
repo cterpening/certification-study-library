@@ -4,6 +4,8 @@
 
 > **Independent AI-assisted reference** · Public evidence checked. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
+[Study guide with domain exercises and answer key](../../guides/GEMINI-CERTIFIED-EDUCATOR-gemini-certified-educator.md)
+
 ## Access and scope
 
 Google lists free registration and a three-year credential term. Confirm exam duration and account requirements at registration.

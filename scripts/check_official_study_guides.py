@@ -1523,7 +1523,7 @@ def extract_palo_alto_networks_objectives(page_html: str) -> str:
     """
 
     lines = normalize_lines(visible_text(page_html))
-    start = next((index for index, line in enumerate(lines) if line == "Objectives"), None)
+    start = next((index for index, line in enumerate(lines[:-1]) if line == "Objectives" and lines[index + 1] != "Target Audience"), None)
     if start is None:
         raise ValueError("Could not find Palo Alto Networks certification objectives")
     end = next(
@@ -1553,7 +1553,7 @@ def extract_palo_alto_networks_status(page_html: str) -> dict[str, list[str]]:
         (
             lines[index + 1]
             for index, line in enumerate(lines[:-1])
-            if line == "Target Audience"
+            if line == "Target Audience" and lines[index + 1] != "Recommended Prerequisites"
         ),
         None,
     )
@@ -2343,7 +2343,7 @@ def fetch_exam_pdf(url: str) -> str:
         payload = response.read(12 * 1024 * 1024 + 1)
         if hostname == "everpath-course-content.s3-accelerate.amazonaws.com":
             return scanned_blueprint(payload, "Claude partner")
-        if hostname in {"certification-learning.hpe.com", "www.crowdstrike.com", "www.zscaler.com"}:
+        if hostname in {"certification-learning.hpe.com", "www.crowdstrike.com", "www.zscaler.com", "services.google.com"}:
             return scanned_blueprint(payload, "Provider exam")
         return scanned_blueprint(payload) if url == VCDX_BLUEPRINT else read_exam_pdf(payload)
 
@@ -2392,6 +2392,11 @@ def provider_outline(page_html: str) -> list[str]:
     lines = normalize_lines(visible_text(page_html))
     if not lines:
         raise ValueError("Empty provider page")
+    if "Elastic Certified Engineer Exam" in lines[0]:
+        topics, _ = json.JSONDecoder().raw_decode(page_html.split('"topics":', 1)[-1])
+        if not isinstance(topics, str) or "Data Management" not in topics:
+            raise ValueError("Missing Elastic exam topics")
+        return [lines[0], *normalize_lines(visible_text(topics))]
     if "Jira Administration for Cloud" in lines[0]:
         raw = page_html.replace('\\"', '"')
         topics, _ = json.JSONDecoder().raw_decode(raw.split('"examTopics":', 1)[-1])
@@ -2408,6 +2413,8 @@ def provider_outline(page_html: str) -> list[str]:
         ("What will you learn?", "Available languages for the ITIL Foundation"),
         ("The certification requires passing five exams:", "Was this article helpful?"),
         ("Exam description", "Prepare for your exam"),
+        ("Exam Format", "Practice Tests"),
+        ("Exam Structure", "Summary"),
         ("Knowledge Objectives", "Related Courses"),
         ("Exam objectives", "Register for"),
         ("Exam audience", "Refer to these curated resources"),

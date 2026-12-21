@@ -4,6 +4,8 @@
 
 > **Independent AI-assisted reference** · Public evidence checked. **VERIFY CURRENT** access, eligibility and exam version with the issuer. Official terms take precedence.
 
+[Study guide with domain exercises and answer key](../../guides/OGEA-101-togaf-enterprise-architecture-foundation.md)
+
 ## Access and scope
 
 The Part 1 plan lists 40 multiple-choice questions. Confirm language and delivery options with The Open Group.
