@@ -144,8 +144,9 @@ class SitePreparationTests(unittest.TestCase):
             for title, slug, _ in vendor["courses"]:
                 self.assertIn(title, page)
                 self.assertNotIn(f"{slug}.md", inventory)
-        expected = {p.relative_to(ROOT).as_posix() for p in (ROOT / "docs/partner-ai").glob("*.md")}
-        self.assertEqual(expected, {"docs/partner-ai/README.md", *prepare_site.reference_documents(vendors)})
+        expected = {p.relative_to(ROOT).as_posix() for folder in ("partner-ai", "references")
+                    for p in (ROOT / "docs" / folder).glob("*.md") if p.name != "README.md"}
+        self.assertEqual(expected, set(prepare_site.reference_documents(vendors)))
 
     def test_partner_accreditation_is_visible_without_claiming_a_certification(self) -> None:
         vendors = prepare_site.read_json(ROOT / "data/vendors.json")["vendors"]

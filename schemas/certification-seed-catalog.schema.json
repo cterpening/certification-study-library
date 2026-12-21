@@ -39,6 +39,7 @@
             "additionalProperties": false,
             "required": ["slug", "access"],
             "properties": {
+              "section": { "enum": ["partner-ai", "references"] },
               "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
               "access": { "type": "string", "minLength": 1 },
               "source_urls": {

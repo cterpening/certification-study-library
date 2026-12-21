@@ -318,6 +318,7 @@ PUBLIC_DOCUMENTS = (
     "docs/learning-journeys/README.md",
     "docs/learning-journeys/frontier-transformation-engineer.md",
     "docs/partner-ai/README.md",
+    "docs/references/README.md",
     "docs/PROJECT-BRIEF.md",
     "docs/PUBLISHING.md",
     "docs/ROADMAP.md",
@@ -520,10 +521,14 @@ def attach_references(vendors, certifications):
         vendor["courses"] = COURSE_PAGES.get(vendor["id"], ())
 
 
+def reference_path(ref):
+    return f"docs/{ref.get('section', 'partner-ai')}/{ref['slug']}"
+
+
 def reference_documents(vendors):
     for vendor in vendors:
         for item in vendor.get("references", []):
-            yield f"docs/partner-ai/{item['reference']['slug']}.md"
+            yield reference_path(item["reference"]) + ".md"
         for _, slug, _ in vendor.get("courses", ()):
             yield f"docs/partner-ai/{slug}.md"
 
@@ -965,8 +970,8 @@ def render_homepage(
 
 def render_reference_groups(vendor, prefix, heading_level):
     """Use the same card layout as guides without implying a blueprint review."""
-    def card(title, slug, label, access, official=None):
-        href = f"{prefix}docs/partner-ai/{slug}/"
+    def card(title, path, label, access, official=None):
+        href = f"{prefix}{path}/"
         heading = heading_level + 1
         action = "Open reference" if official else "Explore course options"
         listing = f'<a href="{escape(official)}">Official listing ↗</a>' if official else ""
@@ -989,8 +994,8 @@ def render_reference_groups(vendor, prefix, heading_level):
         ref = item["reference"]
         label = "Reference" if ref.get("library_key") else item["exam_code"]
         group = accreditations if is_accreditation(item) else references
-        group.append(card(item["title"], ref["slug"], label, ref["access"], item["official_url"]))
-    courses = [card(title, slug, "Course completion", access)
+        group.append(card(item["title"], reference_path(ref), label, ref["access"], item["official_url"]))
+    courses = [card(title, f"docs/partner-ai/{slug}", "Course completion", access)
                for title, slug, access in vendor.get("courses", ())]
     sections = []
     for title, cards in [
@@ -1046,7 +1051,7 @@ Every guide starts with the official blueprint, carries a visible review state, 
 
 Use global search when you know the concept but not the exam. Use the vendor sections below when you want to work through one certification.
 
-References summarize access and available preparation for certifications and partner accreditations. Public courses are listed separately within each provider.
+[Provider research and watchlist](../docs/references/README.md) covers certification references, partner access and programs under investigation. Public courses are listed separately within each provider.
 
 {chr(10).join(sections)}
 """
@@ -1074,7 +1079,7 @@ def render_vendor_catalog(
     )
     if only_accreditations and not groups:
         intro = "The partner program documents accreditation. Public individual exam registration remains unverified."
-    if refs:
+    if any(item["reference"].get("section", "partner-ai") == "partner-ai" for item in refs):
         intro += " [Compare access requirements](../docs/partner-ai/README.md)."
     groups += "\n\n" + render_reference_groups(vendor_record, "../../", 2)
     return f"""---
@@ -1171,6 +1176,7 @@ def render_nav(
         "nav:",
         "  - Home: index.md",
         "  - Certification inventory: certifications/index.md",
+        "  - Provider research and watchlist: docs/references/README.md",
         "  - Study guides:",
         "      - Browse all: exams/index.md",
     ]
@@ -1303,7 +1309,7 @@ def render_certification_inventory(
                 if ref.get("library_key"):
                     code = f"{code} (library key)"
                 status += " · " + ref["access"].replace("|", "\\|")
-                link = f"[Open reference](../docs/partner-ai/{ref['slug']}.md)"
+                link = f"[Open reference](../{reference_path(ref)}.md)"
                 guide_link = f"{guide_link} · {link}" if guide else link
             lines.append(
                 f"| {code} | {title} | {status} | "

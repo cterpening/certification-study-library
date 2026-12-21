@@ -1,0 +1,122 @@
+# Provider research and watchlist
+
+**December 20, 2026** · Independent AI-assisted review of public issuer materials. **VERIFY CURRENT** terms with the issuer. Human review is pending.
+
+Start with a role or platform below. Each linked reference covers one representative credential, a practice scenario and the next item to verify. An active listing does not guarantee an open appointment. Programs with only course awards or unclear enrollment appear separately.
+
+## Infrastructure, platforms and service management
+
+| Provider | Starting point | Access |
+|---|---|---|
+| VMware (Broadcom) | [VMware Certified Professional – VMware Cloud Foundation Administrator](vmware.md) | Proctored Pearson VUE exam. Check the VCF version and credential requirements before scheduling. |
+| Nutanix | [Nutanix Certified Professional – Multicloud Infrastructure](nutanix.md) | Register through Nutanix University. Check the exam version before choosing study materials. |
+| Veeam | [Veeam Certified Engineer+](veeam.md) | Required training precedes the proctored VMCE+ exam. Sign in to Veeam to schedule through Pearson. |
+| HPE Juniper Networking | [Junos, Associate (JNCIA-Junos)](juniper.md) | Pearson VUE written exam. No prerequisite certification listed. |
+| Okta | [Okta Certified Administrator](okta.md) | Active Okta Certified Professional required for registration. The performance exam includes hands-on use cases. |
+| Cloudflare | [Cloudflare Application Security Associate](cloudflare.md) | Live proctor at selected in-person events. Confirm a session near you before planning travel. |
+| SAP | [SAP Certified – SAP Business AI Platform Administrator](sap.md) | System-based assessment. Confirm SAP Universal ID and a Learning Hub subscription with available exam attempts. |
+| GitLab | [GitLab Certified Fundamentals Associate](gitlab.md) | Online and unproctored. The published exam window is 14 days from registration. |
+| Atlassian | [Jira Administration for Cloud](atlassian.md) | Public exam listing includes scheduling. Verify which edition applies to your appointment. |
+| PeopleCert | [ITIL Foundation (Version 5)](peoplecert.md) | Self-study permitted. Review exam purchase options directly with PeopleCert. |
+
+## Course awards and programs to watch
+
+These programs are outside the certification totals. Follow the linked provider pages for current eligibility. The suggested exercises are independent practice.
+
+### Hugging Face — AI Agents Course
+
+**Course or badge** · Free with a Hugging Face account for project work. Allow 3–4 hours per chapter each week.
+
+The completion certificate requires Unit 1, a use case assignment and the final challenge. The fundamentals award is separate.
+
+**Practice** — Sketch an agent that selects a calculator for an arithmetic request. Record how it checks the tool result before answering.
+
+**Recheck** — Recheck the final challenge submission rules and the separate Unit 1 award.
+
+[Program at huggingface.co](<https://huggingface.co/learn/agents-course/unit0/introduction>) · [Further evidence at huggingface.co](<https://huggingface.co/learn>)
+
+### Meta — AI and Performance Marketing Specialist
+
+**Course or badge** · Specialist badge for holders of Media Planning Professional or Media Buying Professional certification. Coursework and an assessment are required.
+
+The badge addresses campaign performance and conversions across Meta products. It does not establish a Llama developer qualification.
+
+**Practice** — Draft two campaign variants with one changed variable. Choose a conversion metric and explain how to compare results.
+
+**Recheck** — Check badge eligibility and monitor for a separate AI developer exam.
+
+[Program at www.facebook.com](<https://www.facebook.com/business/learn/certification>)
+
+### Mistral AI — Mistral AI learning catalog
+
+**Watch only** · Public events and videos. The course catalog displayed no available courses during this review.
+
+The 18-minute document processing replay covers workflows that combine OCR and Mistral models. No learner credential was verified.
+
+**Practice** — Draw a workflow for extracting a total from a fictional invoice and flagging unclear digits for human review.
+
+**Recheck** — Recheck the course catalog for enrollment, assessed learning paths and award criteria.
+
+[Program at learn.mistral.ai](<https://learn.mistral.ai/>) · [Further evidence at learn.mistral.ai](<https://learn.mistral.ai/public/courses>)
+
+### Cohere — Partner certification opportunities
+
+**Watch only** · The partner program mentions certifications. Individual eligibility, cost and exam duration remain unverified.
+
+The public developer hub points to LLM University for enterprise AI study. The partner page does not establish a specific exam title.
+
+**Practice** — Compare two fictional policy excerpts for relevance to a customer question. Explain which passage supports the answer.
+
+**Recheck** — Look for a named partner credential, assessment requirements and a public registration route.
+
+[Program at cohere.com](<https://cohere.com/partners>) · [Further evidence at cohere.com](<https://cohere.com/developers>)
+
+### DeepLearning.AI — Generative AI for Everyone
+
+**Course or badge** · Coursera lists about six hours and a shareable course certificate. Check certificate fees when enrolling.
+
+Andrew Ng covers generative AI capabilities, limitations, prompting and workplace applications.
+
+**Practice** — Rewrite a vague request as a prompt with an audience and output format. Compare each claim with the supplied source text.
+
+**Recheck** — Check the enrollment track for certificate eligibility and monitor for separate assessment programs.
+
+[Program at www.coursera.org](<https://www.coursera.org/learn/generative-ai-for-everyone>) · [Further evidence at www.coursera.org](<https://www.coursera.org/partners/deeplearning-ai>)
+
+### Perplexity — Computer Implementation Partners pilot
+
+**Watch only** · Curated applications for agencies, consultancies and independent operators. Public Academy courses currently offer no formal certification.
+
+The separate partner pilot describes certification training for Computer workflows, Connectors and Skills. Individual award title and assessment mechanics remain unverified.
+
+**Practice** — Map the data sources for a fictional sales briefing. Separate verified claims from unknowns and specify where review is needed.
+
+**Recheck** — Recheck pilot eligibility, credential title and assessment terms alongside the public Academy FAQ.
+
+[Program at www.perplexity.ai](<https://www.perplexity.ai/en-GB/hub/computer-partners>) · [Further evidence at www.perplexity.ai](<https://www.perplexity.ai/en-GB/hub/academy>)
+
+### Cursor — Learn Grok Build
+
+**Watch only** · The former Cursor Learn route redirects to public SpaceXSI documentation. No individual credential or duration verified.
+
+The lessons cover working with coding agents in Grok Build. The separate SpaceXSI partner accreditation has its own terms.
+
+**Practice** — Write a small change request for a disposable project. Specify the files in scope, tests to run and the evidence required for review.
+
+**Recheck** — Monitor the successor learning page for assessment criteria and avoid duplicating the SpaceXSI partner credential.
+
+[Program at docs.grok.com](<https://docs.grok.com/build/agents-window/learn>) · [Further evidence at cursor.com](<https://cursor.com/learn>)
+
+## Monitoring limits
+
+The weekly check compares selected public headings and text. It can miss content behind sign-in, script-loaded listings, PDFs and changes to links alone. The December intake required a manual check of these sources.
+
+- [vmware](https://www.broadcom.com/support/education/vmware/certification) — No usable listing returned by the automated reader.
+- [cloudflare](https://learn.cloudflare.com/pages/certifications) — No usable listing returned by the automated reader.
+- [netapp](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/) — Access denied to the automated reader.
+- [pure-storage](https://support.everpuredata.com/r/certifications/certification-exam-study-guides) — No usable listing returned by the automated reader.
+- [pmi](https://www.pmi.org/certifications/project-management-pmp/new-exam) — Access denied to the automated reader.
+- [open-group](https://help.opengroup.org/hc/en-us/articles/32127409055378-TOGAF-Enterprise-Architecture-Foundation-Certification-Overview) — Access denied to the automated reader.
+- [perplexity](https://www.perplexity.ai/en-GB/hub/computer-partners) — Access denied to the automated reader.
+
+Google for Education and Palo Alto Networks already have discovery sources. A missing page triggers investigation. Only issuer evidence establishes a retirement. See [discovery procedures](../AUTOMATION.md#certification-discovery-inventory).

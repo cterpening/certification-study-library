@@ -1030,6 +1030,1459 @@
       ]
     },
     {
+      "id": "intake-aruba",
+      "contract": "da8a03749884266c9c9edcfbae4cdaea42d538d996c9051e7c06e7893b2b96b5",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "certification resources",
+          "url": "https://networking-training.hpe.com",
+          "title": "Certification Resources"
+        },
+        {
+          "key": "certification tracks",
+          "url": "https://networking-training.hpe.com",
+          "title": "Certification Tracks"
+        },
+        {
+          "key": "develop edge to cloud networking expertise across campus access, management & operations, security, and switching.",
+          "url": "https://networking-training.hpe.com",
+          "title": "Develop edge to cloud networking expertise across Campus Access, Management & Operations, Security, and Switching."
+        },
+        {
+          "key": "earn up to 7 associate and 3 specialist certifications through hpe networking open learning",
+          "url": "https://networking-training.hpe.com",
+          "title": "Earn up to 7 associate and 3 specialist certifications through HPE Networking Open Learning"
+        },
+        {
+          "key": "jncie-ent certification self-study bundle",
+          "url": "https://networking-training.hpe.com",
+          "title": "JNCIE-ENT Certification Self-Study Bundle"
+        },
+        {
+          "key": "many courses can be used to recertify an existing hpe networking certification.",
+          "url": "https://networking-training.hpe.com",
+          "title": "Many courses can be used to recertify an existing HPE Networking certification."
+        },
+        {
+          "key": "recertification through course attendance",
+          "url": "https://networking-training.hpe.com",
+          "title": "Recertification through Course Attendance"
+        }
+      ]
+    },
+    {
+      "id": "intake-atlassian",
+      "contract": "08171fc22f24a47c0dd2988b68eb21713e1e30679e93328a5383139c006ff1b6",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "atlassian certified associate",
+          "url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "title": "Atlassian Certified Associate"
+        },
+        {
+          "key": "atlassian certified professional",
+          "url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "title": "Atlassian Certified Professional"
+        },
+        {
+          "key": "learning",
+          "url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "title": "Learning"
+        },
+        {
+          "key": "prepare for a certification",
+          "url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "title": "Prepare for a certification"
+        },
+        {
+          "key": "prepare for the atlassian cloud organization admin certification",
+          "url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "title": "Prepare for the Atlassian Cloud Organization Admin certification"
+        },
+        {
+          "key": "prepare for the confluence administration for cloud certification",
+          "url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "title": "Prepare for the Confluence Administration for Cloud certification"
+        },
+        {
+          "key": "prepare for the confluence essentials certification",
+          "url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "title": "Prepare for the Confluence Essentials certification"
+        },
+        {
+          "key": "prepare for the jira administration for cloud certification",
+          "url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "title": "Prepare for the Jira Administration for Cloud certification"
+        },
+        {
+          "key": "prepare for the jira service management agent essentials certification",
+          "url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "title": "Prepare for the Jira Service Management Agent Essentials certification"
+        },
+        {
+          "key": "prepare for the jira software essentials certification",
+          "url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "title": "Prepare for the Jira Software Essentials certification"
+        },
+        {
+          "key": "prepare for the managing jira projects for cloud certification",
+          "url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "title": "Prepare for the Managing Jira Projects for Cloud certification"
+        },
+        {
+          "key": "prepare for the managing jira service projects for cloud certification",
+          "url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+          "title": "Prepare for the Managing Jira Service Projects for Cloud certification"
+        }
+      ]
+    },
+    {
+      "id": "intake-citrix",
+      "contract": "52d693b0e7a8a6200bec211ac7338cfa323f7dd303e6c9447943eddbe74ab5e8",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "build hands-on skills",
+          "url": "https://www.citrix.com/training-and-certifications",
+          "title": "Build hands-on skills"
+        },
+        {
+          "key": "build skills. prepare. get certified.",
+          "url": "https://www.citrix.com/training-and-certifications",
+          "title": "Build skills. Prepare. Get certified."
+        },
+        {
+          "key": "certification tracks",
+          "url": "https://www.citrix.com/training-and-certifications",
+          "title": "Certification Tracks"
+        },
+        {
+          "key": "certifications",
+          "url": "https://www.citrix.com/training-and-certifications",
+          "title": "Certifications"
+        },
+        {
+          "key": "instructor-led training",
+          "url": "https://www.citrix.com/training-and-certifications",
+          "title": "Instructor-led training"
+        },
+        {
+          "key": "on demand training",
+          "url": "https://www.citrix.com/training-and-certifications",
+          "title": "On demand training"
+        },
+        {
+          "key": "ready to get certified?",
+          "url": "https://www.citrix.com/training-and-certifications",
+          "title": "Ready to get certified?"
+        },
+        {
+          "key": "validate practical skills. advance on your terms.",
+          "url": "https://www.citrix.com/training-and-certifications",
+          "title": "Validate practical skills. Advance on your terms."
+        }
+      ]
+    },
+    {
+      "id": "intake-cohere",
+      "contract": "86d7543a336a67b9d62960d634a7b4c649dffba5cd6f4d2bee4752c3a34ba20c",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "an introduction to cohere’s technology and partner program, designed to help organizations assess alignment and explore partnership pathways.",
+          "url": "https://cohere.com/partners",
+          "title": "An introduction to Cohere’s technology and Partner Program, designed to help organizations assess alignment and explore partnership pathways."
+        },
+        {
+          "key": "dedicated partner program team",
+          "url": "https://cohere.com/partners",
+          "title": "Dedicated partner program team"
+        },
+        {
+          "key": "enhance your ai skills with cohere’s apis, documentation, sandboxes, and certifications, empowering you to deliver scalable, differentiated solutions.",
+          "url": "https://cohere.com/partners",
+          "title": "Enhance your AI skills with Cohere’s APIs, documentation, sandboxes, and certifications, empowering you to deliver scalable, differentiated solutions."
+        },
+        {
+          "key": "our partner program empowers businesses with cutting-edge ai solutions that unlock new possibilities and deliver real value.",
+          "url": "https://cohere.com/partners",
+          "title": "Our Partner Program empowers businesses with cutting-edge AI solutions that unlock new possibilities and deliver real value."
+        },
+        {
+          "key": "partner program",
+          "url": "https://cohere.com/partners",
+          "title": "Partner Program"
+        },
+        {
+          "key": "partner program | cohere",
+          "url": "https://cohere.com/partners",
+          "title": "Partner Program | Cohere"
+        },
+        {
+          "key": "the cohere partner program is designed for established organizations ready to bring cohere's enterprise ai solutions to market.",
+          "url": "https://cohere.com/partners",
+          "title": "The Cohere Partner Program is designed for established organizations ready to bring Cohere's enterprise AI solutions to market."
+        }
+      ]
+    },
+    {
+      "id": "intake-confluent",
+      "contract": "e2c6cf74d9d20df442f7f8e4624fcc62c294fdd324adf946beeb89f4b70b8d79",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "am i required to sign a non-disclosure agreement (nda) before taking a confluent certification exam?",
+          "url": "https://www.confluent.io/certification",
+          "title": "Am I required to sign a Non-Disclosure Agreement (NDA) before taking a Confluent Certification exam?"
+        },
+        {
+          "key": "can i use reference materials during the certification exam?",
+          "url": "https://www.confluent.io/certification",
+          "title": "Can I use reference materials during the Certification exam?"
+        },
+        {
+          "key": "certification",
+          "url": "https://www.confluent.io/certification",
+          "title": "Certification"
+        },
+        {
+          "key": "confluent certified administrator for apache kafka®",
+          "url": "https://www.confluent.io/certification",
+          "title": "Confluent Certified Administrator for Apache Kafka®"
+        },
+        {
+          "key": "confluent certified administrator for apache kafka® exam guide",
+          "url": "https://www.confluent.io/certification",
+          "title": "Confluent Certified Administrator for Apache Kafka® Exam Guide"
+        },
+        {
+          "key": "confluent certified cloud operator",
+          "url": "https://www.confluent.io/certification",
+          "title": "Confluent Certified Cloud Operator"
+        },
+        {
+          "key": "confluent certified developer for apache kafka®",
+          "url": "https://www.confluent.io/certification",
+          "title": "Confluent Certified Developer for Apache Kafka®"
+        },
+        {
+          "key": "confluent certified developer for apache kafka® exam guide",
+          "url": "https://www.confluent.io/certification",
+          "title": "Confluent Certified Developer for Apache Kafka® Exam Guide"
+        },
+        {
+          "key": "confluent cloud certified operator exam guide",
+          "url": "https://www.confluent.io/certification",
+          "title": "Confluent Cloud Certified Operator Exam Guide"
+        },
+        {
+          "key": "confluent expert-led training",
+          "url": "https://www.confluent.io/certification",
+          "title": "Confluent Expert-led Training"
+        },
+        {
+          "key": "do i get a digital badge after i pass the confluent certification exam?",
+          "url": "https://www.confluent.io/certification",
+          "title": "Do I get a digital badge after I pass the confluent certification exam?"
+        },
+        {
+          "key": "does the certification expire?",
+          "url": "https://www.confluent.io/certification",
+          "title": "Does the Certification expire?"
+        },
+        {
+          "key": "get certified",
+          "url": "https://www.confluent.io/certification",
+          "title": "Get Certified"
+        },
+        {
+          "key": "get ready to become #confluentcertified",
+          "url": "https://www.confluent.io/certification",
+          "title": "Get Ready to Become #ConfluentCertified"
+        },
+        {
+          "key": "how is the certification exam administered?",
+          "url": "https://www.confluent.io/certification",
+          "title": "How is the Certification exam administered?"
+        },
+        {
+          "key": "i have a disability that might affect my performance on a certification exam. what accommodations are available?",
+          "url": "https://www.confluent.io/certification",
+          "title": "I have a disability that might affect my performance on a certification exam. What accommodations are available?"
+        },
+        {
+          "key": "is confluent certification affiliated with the apache software foundation?",
+          "url": "https://www.confluent.io/certification",
+          "title": "Is Confluent Certification affiliated with the Apache Software Foundation?"
+        },
+        {
+          "key": "is kafka worth learning?",
+          "url": "https://www.confluent.io/certification",
+          "title": "Is Kafka worth learning?"
+        },
+        {
+          "key": "not quite ready for certification?",
+          "url": "https://www.confluent.io/certification",
+          "title": "Not quite ready for Certification?"
+        },
+        {
+          "key": "what if i need to cancel my exam?",
+          "url": "https://www.confluent.io/certification",
+          "title": "What if I need to cancel my exam?"
+        },
+        {
+          "key": "what if i wish to retake the same exam?",
+          "url": "https://www.confluent.io/certification",
+          "title": "What if I wish to retake the same exam?"
+        },
+        {
+          "key": "what is a digital badge?",
+          "url": "https://www.confluent.io/certification",
+          "title": "What is a digital badge?"
+        },
+        {
+          "key": "what languages are available for a confluent certification exam?",
+          "url": "https://www.confluent.io/certification",
+          "title": "What languages are available for a Confluent Certification exam?"
+        },
+        {
+          "key": "what should i have when taking a confluent certification exam?",
+          "url": "https://www.confluent.io/certification",
+          "title": "What should I have when taking a Confluent Certification exam?"
+        },
+        {
+          "key": "what training classes should i take to prepare for the exam?",
+          "url": "https://www.confluent.io/certification",
+          "title": "What training classes should I take to prepare for the exam?"
+        },
+        {
+          "key": "what will i receive after passing the exam?",
+          "url": "https://www.confluent.io/certification",
+          "title": "What will I receive after passing the exam?"
+        },
+        {
+          "key": "when will i get my exam results?",
+          "url": "https://www.confluent.io/certification",
+          "title": "When will I get my exam results?"
+        }
+      ]
+    },
+    {
+      "id": "intake-crowdstrike",
+      "contract": "73ee260860557043f765cf8aa6e41a59d98c657e6f6afa83b05f7be26a03f8c3",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "access training whenever you want",
+          "url": "https://www.crowdstrike.com/en-us/crowdstrike-university",
+          "title": "Access training whenever you want"
+        },
+        {
+          "key": "crowdstrike falcon certification program",
+          "url": "https://www.crowdstrike.com/en-us/crowdstrike-university",
+          "title": "CrowdStrike Falcon Certification Program"
+        },
+        {
+          "key": "crowdstrike training and certification",
+          "url": "https://www.crowdstrike.com/en-us/crowdstrike-university",
+          "title": "CrowdStrike Training and Certification"
+        },
+        {
+          "key": "digital training library",
+          "url": "https://www.crowdstrike.com/en-us/crowdstrike-university",
+          "title": "Digital training library"
+        },
+        {
+          "key": "get crowdstrike certified",
+          "url": "https://www.crowdstrike.com/en-us/crowdstrike-university",
+          "title": "Get CrowdStrike certified"
+        },
+        {
+          "key": "instructor-led training classes",
+          "url": "https://www.crowdstrike.com/en-us/crowdstrike-university",
+          "title": "Instructor-led training classes"
+        },
+        {
+          "key": "learning starts here",
+          "url": "https://www.crowdstrike.com/en-us/crowdstrike-university",
+          "title": "Learning starts here"
+        },
+        {
+          "key": "partners",
+          "url": "https://www.crowdstrike.com/en-us/crowdstrike-university",
+          "title": "Partners"
+        }
+      ]
+    },
+    {
+      "id": "intake-cursor",
+      "contract": "60c24128cf85e554e6685f735b7e1726a8dfbdcafc6911bd39434340eb188851",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "get grok build",
+          "url": "https://docs.grok.com/build/agents-window/learn",
+          "title": "Get Grok Build"
+        },
+        {
+          "key": "grok build",
+          "url": "https://docs.grok.com/build/agents-window/learn",
+          "title": "Grok Build"
+        },
+        {
+          "key": "learn grok build",
+          "url": "https://docs.grok.com/build/agents-window/learn",
+          "title": "Learn Grok Build"
+        },
+        {
+          "key": "learn grok build | spacexsi docs",
+          "url": "https://docs.grok.com/build/agents-window/learn",
+          "title": "Learn Grok Build | SpaceXSI Docs"
+        },
+        {
+          "key": "the course starts with the foundations, then moves to practical patterns for building with agents. the examples use grok build, but the patterns apply to any ai model or product.",
+          "url": "https://docs.grok.com/build/agents-window/learn",
+          "title": "The course starts with the foundations, then moves to practical patterns for building with agents. The examples use Grok Build, but the patterns apply to any AI model or product."
+        }
+      ]
+    },
+    {
+      "id": "intake-deeplearning-ai",
+      "contract": "d5e6f2f23ed52cdb0d9087640d9ab9e2b5762c5a88a3e2421396b5aac8561bcc",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "certificates and specializations",
+          "url": "https://www.coursera.org/partners/deeplearning-ai",
+          "title": "Certificates and Specializations"
+        },
+        {
+          "key": "courses by deeplearning.ai",
+          "url": "https://www.coursera.org/partners/deeplearning-ai",
+          "title": "Courses by DeepLearning.AI"
+        },
+        {
+          "key": "deep learning",
+          "url": "https://www.coursera.org/partners/deeplearning-ai",
+          "title": "Deep Learning"
+        },
+        {
+          "key": "deeplearning.ai",
+          "url": "https://www.coursera.org/partners/deeplearning-ai",
+          "title": "DeepLearning.AI"
+        },
+        {
+          "key": "professional certificates",
+          "url": "https://www.coursera.org/partners/deeplearning-ai",
+          "title": "Professional Certificates"
+        }
+      ]
+    },
+    {
+      "id": "intake-dell",
+      "contract": "c3a0c09051ee2f8c64e167c43860bcdb6bc5893da48a21c78363388ae3e5f892",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "dell technologies badges",
+          "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html",
+          "title": "Dell Technologies Badges"
+        },
+        {
+          "key": "exam topics",
+          "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html",
+          "title": "Exam Topics"
+        },
+        {
+          "key": "manage your credential certtracker accounts ​",
+          "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html",
+          "title": "Manage Your Credential CertTracker Accounts ​"
+        },
+        {
+          "key": "ready to certify? plan your exam experience",
+          "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html",
+          "title": "Ready to Certify? Plan Your Exam Experience"
+        },
+        {
+          "key": "schedule your exam",
+          "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html",
+          "title": "Schedule Your Exam"
+        }
+      ]
+    },
+    {
+      "id": "intake-elastic",
+      "contract": "7c679aa272960a92d6b9a0ce384c2cafdb6056e88562d580565bd95b0335fa9d",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "can i take a break during the exam?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Can I take a break during the exam?"
+        },
+        {
+          "key": "context engineering",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Context engineering"
+        },
+        {
+          "key": "deployment options",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Deployment options"
+        },
+        {
+          "key": "do i have to attend training to become certified?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Do I have to attend training to become certified?"
+        },
+        {
+          "key": "do i need to install any special software or equipment to attempt the exam?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Do I need to install any special software or equipment to attempt the exam?"
+        },
+        {
+          "key": "does my exam attempt expire?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Does my exam attempt expire?"
+        },
+        {
+          "key": "elastic certification faq",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Elastic Certification FAQ"
+        },
+        {
+          "key": "exam integrity & academic honesty policy",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Exam Integrity & Academic Honesty Policy"
+        },
+        {
+          "key": "for how long is my certification available?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "For how long is my certification available?"
+        },
+        {
+          "key": "how do i attempt an elastic certification exam?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "How do I attempt an Elastic Certification exam?"
+        },
+        {
+          "key": "how do i become an elastic certified professional?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "How do I become an Elastic Certified Professional?"
+        },
+        {
+          "key": "how do i purchase an exam attempt?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "How do I purchase an exam attempt?"
+        },
+        {
+          "key": "how do i verify (and advertise) my certification?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "How do I verify (and advertise) my certification?"
+        },
+        {
+          "key": "how do you verify it's me taking the exam?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "How do you verify it's me taking the exam?"
+        },
+        {
+          "key": "how much does certification cost?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "How much does certification cost?"
+        },
+        {
+          "key": "is the exam refundable?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Is the exam refundable?"
+        },
+        {
+          "key": "my certification is about to expire, how do i get recertified?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "My certification is about to expire, how do I get recertified?"
+        },
+        {
+          "key": "search ai partner program",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Search AI Partner Program"
+        },
+        {
+          "key": "training",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Training"
+        },
+        {
+          "key": "upcoming exam release",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Upcoming exam release"
+        },
+        {
+          "key": "what if i need to change or cancel my exam registration?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "What if I need to change or cancel my exam registration?"
+        },
+        {
+          "key": "what is the format of the exam?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "What is the format of the exam?"
+        },
+        {
+          "key": "when can i start my scheduled exam?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "When can I start my scheduled exam?"
+        },
+        {
+          "key": "when do i receive my exam results?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "When do I receive my exam results?"
+        },
+        {
+          "key": "which version of elasticsearch is the exam using?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Which version of Elasticsearch is the exam using?"
+        },
+        {
+          "key": "why should i become an elastic certified professional?",
+          "url": "https://www.elastic.co/training/certification/faq",
+          "title": "Why should I become an Elastic Certified Professional?"
+        }
+      ]
+    },
+    {
+      "id": "intake-f5",
+      "contract": "a274b651bcd53d397bcfe6268c8f06425426fc8aeb83054953f75125a66f2af3",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "certifications",
+          "url": "https://support.education.f5.com/hc/en-us/articles/4406742723995-Difference-between-Exams-and-Certifications",
+          "title": "Certifications"
+        },
+        {
+          "key": "difference between exams and certifications",
+          "url": "https://support.education.f5.com/hc/en-us/articles/4406742723995-Difference-between-Exams-and-Certifications",
+          "title": "Difference between Exams and Certifications"
+        },
+        {
+          "key": "exams",
+          "url": "https://support.education.f5.com/hc/en-us/articles/4406742723995-Difference-between-Exams-and-Certifications",
+          "title": "Exams"
+        }
+      ]
+    },
+    {
+      "id": "intake-giac",
+      "contract": "ab26064f6ddc79a883d0d8c7f800b85b4a581e74d0bad3b2d82fa46fdb30ba58",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "blue team operations certifications",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "Blue Team Operations Certifications"
+        },
+        {
+          "key": "cyber defense certifications",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "Cyber Defense Certifications"
+        },
+        {
+          "key": "cyber defense essentials certifications",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "Cyber Defense Essentials Certifications"
+        },
+        {
+          "key": "giac certified detection analyst (gcda)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Certified Detection Analyst (GCDA)"
+        },
+        {
+          "key": "giac certified enterprise defender (gced)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Certified Enterprise Defender (GCED)"
+        },
+        {
+          "key": "giac certified incident handler (gcih)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Certified Incident Handler (GCIH)"
+        },
+        {
+          "key": "giac certified intrusion analyst (gcia)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Certified Intrusion Analyst (GCIA)"
+        },
+        {
+          "key": "giac continuous monitoring certification (gmon)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Continuous Monitoring Certification (GMON)"
+        },
+        {
+          "key": "giac defensible security architect certification (gdsa)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Defensible Security Architect Certification (GDSA)"
+        },
+        {
+          "key": "giac experienced cybersecurity specialist (gx-cs)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Experienced Cybersecurity Specialist (GX-CS)"
+        },
+        {
+          "key": "giac experienced intrusion analyst (gx-ia)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Experienced Intrusion Analyst (GX-IA)"
+        },
+        {
+          "key": "giac information security professional certification (gisp)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Information Security Professional Certification (GISP)"
+        },
+        {
+          "key": "giac machine learning engineer (gmle)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Machine Learning Engineer (GMLE)"
+        },
+        {
+          "key": "giac open source intelligence certification (gosi)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Open Source Intelligence Certification (GOSI)"
+        },
+        {
+          "key": "giac security operations certified (gsoc)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Security Operations Certified (GSOC)"
+        },
+        {
+          "key": "giac strategic osint analyst (gsoa)",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GIAC Strategic OSINT Analyst (GSOA)"
+        },
+        {
+          "key": "gsec recognized by forbes advisor for best hands-on examination",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "GSEC Recognized by Forbes Advisor for Best Hands-On Examination"
+        },
+        {
+          "key": "purple team certifications",
+          "url": "https://www.giac.org/focus-areas/cyber-defense",
+          "title": "Purple Team Certifications"
+        }
+      ]
+    },
+    {
+      "id": "intake-gitlab",
+      "contract": "615147ffd3866cd11ca0858d4e75ea848d33e68a5deccb9bf3b08275690ff528",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "gitlab certified agile portfolio management associate",
+          "url": "https://about.gitlab.com/professional-services",
+          "title": "GitLab Certified Agile Portfolio Management Associate"
+        },
+        {
+          "key": "gitlab certified ci/cd associate",
+          "url": "https://about.gitlab.com/professional-services",
+          "title": "GitLab Certified CI/CD Associate"
+        },
+        {
+          "key": "gitlab certified duo agent platform associate",
+          "url": "https://about.gitlab.com/professional-services",
+          "title": "GitLab Certified Duo Agent Platform Associate"
+        },
+        {
+          "key": "gitlab certified fundamentals associate",
+          "url": "https://about.gitlab.com/professional-services",
+          "title": "GitLab Certified Fundamentals Associate"
+        },
+        {
+          "key": "gitlab certified security associate",
+          "url": "https://about.gitlab.com/professional-services",
+          "title": "GitLab Certified Security Associate"
+        },
+        {
+          "key": "here are the standard technical certifications we offer:",
+          "url": "https://about.gitlab.com/professional-services",
+          "title": "Here are the standard technical certifications we offer:"
+        }
+      ]
+    },
+    {
+      "id": "intake-hugging-face",
+      "contract": "511238c21e855060a7ff0576bd22fc5869f8dc701d0190073f0eb6f36b2648d9",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "a smol course",
+          "url": "https://huggingface.co/learn",
+          "title": "a smol course"
+        },
+        {
+          "key": "agents course",
+          "url": "https://huggingface.co/learn",
+          "title": "Agents Course"
+        },
+        {
+          "key": "audio course",
+          "url": "https://huggingface.co/learn",
+          "title": "Audio Course"
+        },
+        {
+          "key": "community computer vision course",
+          "url": "https://huggingface.co/learn",
+          "title": "Community Computer Vision Course"
+        },
+        {
+          "key": "context course",
+          "url": "https://huggingface.co/learn",
+          "title": "Context Course"
+        },
+        {
+          "key": "deep rl course",
+          "url": "https://huggingface.co/learn",
+          "title": "Deep RL Course"
+        },
+        {
+          "key": "diffusion course",
+          "url": "https://huggingface.co/learn",
+          "title": "Diffusion Course"
+        },
+        {
+          "key": "llm course",
+          "url": "https://huggingface.co/learn",
+          "title": "LLM Course"
+        },
+        {
+          "key": "ml for 3d course",
+          "url": "https://huggingface.co/learn",
+          "title": "ML for 3D Course"
+        },
+        {
+          "key": "ml for games course",
+          "url": "https://huggingface.co/learn",
+          "title": "ML for Games Course"
+        },
+        {
+          "key": "robotics course",
+          "url": "https://huggingface.co/learn",
+          "title": "Robotics Course"
+        },
+        {
+          "key": "training agents course",
+          "url": "https://huggingface.co/learn",
+          "title": "Training Agents Course"
+        }
+      ]
+    },
+    {
+      "id": "intake-juniper",
+      "contract": "e71970c4dd55bb1870948a32b9f23032bc58a0089ff39ad3a9544a2bce1a6bc7",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "because jncia-junos provides a core understanding of the hpe juniper networking core operating system, it serves as the baseline certification for multiple certification tracks:",
+          "url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+          "title": "Because JNCIA-Junos provides a core understanding of the HPE Juniper Networking core operating system, it serves as the baseline certification for multiple certification tracks:"
+        },
+        {
+          "key": "here’s a high-level view of the skillset required to successfully complete the jncia-junos certification exam.",
+          "url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+          "title": "Here’s a high-level view of the skillset required to successfully complete the JNCIA-Junos certification exam."
+        },
+        {
+          "key": "jn0-106",
+          "url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+          "title": "JN0-106"
+        },
+        {
+          "key": "junos, associate (jncia-junos) certification overview",
+          "url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+          "title": "Junos, Associate (JNCIA-Junos) Certification Overview"
+        },
+        {
+          "key": "the jncia-junos certification is designed for networking professionals with beginner-intermediate knowledge of networking. the written exam verifies your understanding of the core functionality of the hpe juniper networking junos os.",
+          "url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+          "title": "The JNCIA-Junos certification is designed for networking professionals with beginner-intermediate knowledge of networking. The written exam verifies your understanding of the core functionality of the HPE Juniper Networking Junos OS."
+        }
+      ]
+    },
+    {
+      "id": "intake-langchain",
+      "contract": "f8dc4b6d4692d039e59c2938123d52d74c0f4c04686a34f5bdbbd8b753afbe4a",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "become a langchain certified agent engineer",
+          "url": "https://academy.langchain.com/pages/certifications-lcae",
+          "title": "Become a LangChain Certified Agent Engineer"
+        },
+        {
+          "key": "langchain certified agent engineer",
+          "url": "https://academy.langchain.com/pages/certifications-lcae",
+          "title": "LangChain Certified Agent Engineer"
+        },
+        {
+          "key": "online proctored",
+          "url": "https://academy.langchain.com/pages/certifications-lcae",
+          "title": "Online proctored"
+        },
+        {
+          "key": "prerequisite courses",
+          "url": "https://academy.langchain.com/pages/certifications-lcae",
+          "title": "Prerequisite courses"
+        },
+        {
+          "key": "take the prerequisite courses",
+          "url": "https://academy.langchain.com/pages/certifications-lcae",
+          "title": "Take the prerequisite courses"
+        },
+        {
+          "key": "you can resit as many times as you like. attempts beyond your free resit require paying the full exam fee again, and any discount or partner codes you're eligible for still apply.",
+          "url": "https://academy.langchain.com/pages/certifications-lcae",
+          "title": "You can resit as many times as you like. Attempts beyond your free resit require paying the full exam fee again, and any discount or partner codes you're eligible for still apply."
+        },
+        {
+          "key": "you'll receive two invites: one for the proctored exam itself, and one to a dedicated langsmith organization, sent roughly two hours before your start time. if either hasn't arrived by two hours before your exam, file a support ticket at ht",
+          "url": "https://academy.langchain.com/pages/certifications-lcae",
+          "title": "You'll receive two invites: one for the proctored exam itself, and one to a dedicated LangSmith organization, sent roughly two hours before your start time. If either hasn't arrived by two hours before your exam, file a support ticket at ht"
+        }
+      ]
+    },
+    {
+      "id": "intake-meta",
+      "contract": "e1ea421f1c3afdb6b27bc56c3658f3ca0c563a1abcc52d6b430de7a3baefe4dc",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "account security and brand protection specialist",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Account Security and Brand Protection Specialist"
+        },
+        {
+          "key": "additional questions?",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Additional questions?"
+        },
+        {
+          "key": "additional resources",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Additional resources"
+        },
+        {
+          "key": "advanced",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Advanced"
+        },
+        {
+          "key": "ai and performance marketing specialist",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "AI and Performance Marketing Specialist"
+        },
+        {
+          "key": "beginner",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Beginner"
+        },
+        {
+          "key": "business marketing strategy",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Business Marketing Strategy"
+        },
+        {
+          "key": "certifications",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Certifications"
+        },
+        {
+          "key": "certified company at meta",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Certified Company at Meta"
+        },
+        {
+          "key": "community management",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Community Management"
+        },
+        {
+          "key": "creative strategy professional",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Creative Strategy Professional"
+        },
+        {
+          "key": "creator marketing specialist",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Creator Marketing Specialist"
+        },
+        {
+          "key": "digital marketing associate",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Digital Marketing Associate"
+        },
+        {
+          "key": "hear from individuals who have earned a meta certification",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Hear from individuals who have earned a Meta Certification"
+        },
+        {
+          "key": "intermediate",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Intermediate"
+        },
+        {
+          "key": "live and recorded webinars",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Live and recorded webinars"
+        },
+        {
+          "key": "log in to meta for business",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Log in to Meta for Business"
+        },
+        {
+          "key": "marketing science professional",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Marketing Science Professional"
+        },
+        {
+          "key": "media buying professional",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Media Buying Professional"
+        },
+        {
+          "key": "media measurement specialist",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Media Measurement Specialist"
+        },
+        {
+          "key": "media planning professional",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Media Planning Professional"
+        },
+        {
+          "key": "meta blueprint > credentials",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Meta Blueprint > Credentials"
+        },
+        {
+          "key": "meta certificates on coursera",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Meta Certificates on Coursera"
+        },
+        {
+          "key": "meta certification",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Meta Certification"
+        },
+        {
+          "key": "meta certification can help you grow your career.",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Meta Certification can help you grow your career."
+        },
+        {
+          "key": "meta certification can improve your confidence.",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Meta Certification can improve your confidence."
+        },
+        {
+          "key": "meta certification can prove your expertise.",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Meta Certification can prove your expertise."
+        },
+        {
+          "key": "reach your professional goals on facebook, messenger, instagram and whatsapp",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Reach your professional goals on Facebook, Messenger, Instagram and WhatsApp"
+        },
+        {
+          "key": "related content",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Related Content"
+        },
+        {
+          "key": "role-based certifications",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Role-based certifications"
+        },
+        {
+          "key": "skill-based certifications",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Skill-based certifications"
+        },
+        {
+          "key": "specialist badges",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Specialist badges"
+        },
+        {
+          "key": "stay in the know with meta blueprint",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Stay in the know with Meta Blueprint"
+        },
+        {
+          "key": "technical implementation specialist",
+          "url": "https://www.facebook.com/business/learn/certification",
+          "title": "Technical Implementation Specialist"
+        }
+      ]
+    },
+    {
+      "id": "intake-mistral",
+      "contract": "5e9ffb83e637e43c798f54f2af97d39bf0615f0c2b78ff894af69633c5b3d12f",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "no courses yet.",
+          "url": "https://learn.mistral.ai/public/courses",
+          "title": "No courses yet."
+        }
+      ]
+    },
+    {
+      "id": "intake-nutanix",
+      "contract": "ab78c62518b119fd0d73bb8f90518c13b63540ab29f17346e3f0e34eba2a621e",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "certification pathfinder",
+          "url": "https://www.nutanix.com/support-services/training-certification/certifications",
+          "title": "Certification Pathfinder"
+        },
+        {
+          "key": "nutanix university certification",
+          "url": "https://www.nutanix.com/support-services/training-certification/certifications",
+          "title": "Nutanix University Certification"
+        },
+        {
+          "key": "top paying certification",
+          "url": "https://www.nutanix.com/support-services/training-certification/certifications",
+          "title": "Top Paying Certification"
+        },
+        {
+          "key": "why get certified?",
+          "url": "https://www.nutanix.com/support-services/training-certification/certifications",
+          "title": "Why Get Certified?"
+        }
+      ]
+    },
+    {
+      "id": "intake-okta",
+      "contract": "26d3fe75cf448849cd28a7f3366d4b6b38f5bc0d85125de5fa7e4cec86bb4bfd",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "auth0 certified developer",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Auth0 Certified Developer"
+        },
+        {
+          "key": "auth0 certified developer exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Auth0 Certified Developer Exam"
+        },
+        {
+          "key": "certified administrator exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Certified Administrator Exam"
+        },
+        {
+          "key": "certified consultant exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Certified Consultant Exam"
+        },
+        {
+          "key": "certified professional exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Certified Professional Exam"
+        },
+        {
+          "key": "certified technical architect exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Certified Technical Architect Exam"
+        },
+        {
+          "key": "complete the administration: series i plan",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Complete the Administration: Series I Plan"
+        },
+        {
+          "key": "complete the okta certified technical architect certification overview",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Complete the Okta Certified Technical Architect Certification Overview"
+        },
+        {
+          "key": "complete the okta professional series plan",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Complete the Okta Professional Series Plan"
+        },
+        {
+          "key": "core certification exams",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Core Certification Exams"
+        },
+        {
+          "key": "follow these steps to get certified",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Follow these steps to get certified"
+        },
+        {
+          "key": "maintenance exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Maintenance Exam"
+        },
+        {
+          "key": "okta certified developer exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Okta Certified Developer Exam"
+        },
+        {
+          "key": "okta certified professional",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Okta Certified Professional"
+        },
+        {
+          "key": "ready to take the exam?",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Ready to take the exam?"
+        },
+        {
+          "key": "review the auth0 developer exam study guide",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Review the Auth0 Developer Exam Study Guide"
+        },
+        {
+          "key": "review the certified administrator exam study guide",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Review the Certified Administrator Exam Study Guide"
+        },
+        {
+          "key": "review the certified consultant exam study guide",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Review the Certified Consultant Exam Study Guide"
+        },
+        {
+          "key": "review the certified professional exam study guide",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Review the Certified Professional Exam Study Guide"
+        },
+        {
+          "key": "review the certified technical architect exam study guide",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Review the Certified Technical Architect Exam Study Guide"
+        },
+        {
+          "key": "review the okta certified developer exam study guide",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Review the Okta Certified Developer Exam Study Guide"
+        },
+        {
+          "key": "take the auth0 certified developer premier practice exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Take the Auth0 Certified Developer Premier Practice Exam"
+        },
+        {
+          "key": "take the auth0 developer practice exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Take the Auth0 Developer Practice Exam"
+        },
+        {
+          "key": "take the certified administrator practice exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Take the Certified Administrator Practice Exam"
+        },
+        {
+          "key": "take the certified consultant premier practice exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Take the Certified Consultant Premier Practice Exam"
+        },
+        {
+          "key": "take the certified professional premier practice exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Take the Certified Professional Premier Practice Exam"
+        },
+        {
+          "key": "take the okta certified developer premier practice exam",
+          "url": "https://certification.okta.com/page/core-certification-exams",
+          "title": "Take the Okta Certified Developer Premier Practice Exam"
+        }
+      ]
+    },
+    {
+      "id": "intake-peoplecert",
+      "contract": "a722381fd6fb7b9406ce127c04941c6db99aea3191ceb900896554166a0bfe28",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "available languages for the itil foundation (version 5) exam",
+          "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+          "title": "Available languages for the ITIL Foundation (Version 5) exam"
+        },
+        {
+          "key": "complete a short exam and achieve the itil foundation (version 5) certification without repeating previously covered content.",
+          "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+          "title": "Complete a short exam and achieve the ITIL Foundation (Version 5) certification without repeating previously covered content."
+        },
+        {
+          "key": "explore itil foundation bridge (version 5)",
+          "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+          "title": "Explore ITIL Foundation Bridge (Version 5)"
+        },
+        {
+          "key": "itil foundation (version 5)",
+          "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+          "title": "ITIL Foundation (Version 5)"
+        },
+        {
+          "key": "itil foundation (version 5) | peoplecert.org",
+          "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+          "title": "ITIL Foundation (Version 5) | peoplecert.org"
+        },
+        {
+          "key": "the itil foundation bridge (version 5) module offers a quick and cost-efficient route for catching up with the new itil that only includes the key changes introduced at foundation level.",
+          "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+          "title": "The ITIL Foundation Bridge (Version 5) module offers a quick and cost-efficient route for catching up with the new ITIL that only includes the key changes introduced at Foundation level."
+        }
+      ]
+    },
+    {
+      "id": "intake-sap",
+      "contract": "055094c6ed6f610b2b8197d2e39fcd7fdf45611f4dfb00aafabc16db575c6865",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "get certified and validate your sap expertise.",
+          "url": "https://learning.sap.com/certifications",
+          "title": "Get certified and validate your SAP expertise."
+        },
+        {
+          "key": "learning support",
+          "url": "https://learning.sap.com/certifications",
+          "title": "Learning Support"
+        },
+        {
+          "key": "ready to get certified with sap?",
+          "url": "https://learning.sap.com/certifications",
+          "title": "Ready to get certified with SAP?"
+        },
+        {
+          "key": "sap certifications",
+          "url": "https://learning.sap.com/certifications",
+          "title": "SAP Certifications"
+        }
+      ]
+    },
+    {
+      "id": "intake-veeam",
+      "contract": "de6cf714efc1e44fab0c64a147ad8ed36c45b0c1428bb9590fd41f411f958ee9",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "grow your skills with veeam certifications.",
+          "url": "https://www.veeam.com/support/training/vmce-certification.html",
+          "title": "Grow your skills with Veeam certifications."
+        },
+        {
+          "key": "veeam certification",
+          "url": "https://www.veeam.com/support/training/vmce-certification.html",
+          "title": "Veeam Certification"
+        },
+        {
+          "key": "veeam university partner",
+          "url": "https://www.veeam.com/support/training/vmce-certification.html",
+          "title": "Veeam University Partner"
+        }
+      ]
+    },
+    {
+      "id": "intake-zscaler",
+      "contract": "940846bac6a6f42397a37445438f09d541a7bd085812a4013a4478f44e4c3b45",
+      "checked_on": "2026-12-20",
+      "items": [
+        {
+          "key": "certification programs",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Certification programs"
+        },
+        {
+          "key": "choose the learning style that suits you best",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Choose the learning style that suits you best"
+        },
+        {
+          "key": "course catalog",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Course catalog"
+        },
+        {
+          "key": "get certified",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Get Certified"
+        },
+        {
+          "key": "get latest updates on upcoming events, new courses, and key cybersecurity topics.",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Get latest updates on upcoming events, new courses, and key cybersecurity topics."
+        },
+        {
+          "key": "hybrid learning",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Hybrid learning"
+        },
+        {
+          "key": "instructor-led training",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Instructor-led training"
+        },
+        {
+          "key": "jump into zscaler cyber academy",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Jump into Zscaler Cyber Academy"
+        },
+        {
+          "key": "partner",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Partner"
+        },
+        {
+          "key": "partners",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Partners"
+        },
+        {
+          "key": "role-based learning paths",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Role-based learning paths"
+        },
+        {
+          "key": "self-paced e-learning",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Self-paced e-learning"
+        },
+        {
+          "key": "technology partnerships",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Technology Partnerships"
+        },
+        {
+          "key": "training and certifications organized by role, product, and learning level",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Training and certifications organized by role, product, and learning level"
+        },
+        {
+          "key": "z-badges",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Z-Badges"
+        },
+        {
+          "key": "zscaler certifications",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Zscaler Certifications"
+        },
+        {
+          "key": "zscaler cyber academy",
+          "url": "https://www.zscaler.com/zscaler-cyber-academy",
+          "title": "Zscaler Cyber Academy"
+        }
+      ]
+    },
+    {
       "id": "isaca-catalog",
       "contract": "59a5e32a8c3209ef1cddff233f6d9a95013e525db7fb51aac28f55682d60e9ef",
       "checked_on": "2026-09-17",

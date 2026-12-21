@@ -201,6 +201,66 @@
       "name": "SpaceX Super Intelligence",
       "certification_url": "https://spacexsi.com/partners/transformation",
       "objective_adapter": null
+    },
+    {
+      "id": "vmware",
+      "name": "VMware (Broadcom)",
+      "certification_url": "https://www.broadcom.com/support/education/vmware/certification",
+      "objective_adapter": null
+    },
+    {
+      "id": "nutanix",
+      "name": "Nutanix",
+      "certification_url": "https://www.nutanix.com/support-services/training-certification/certifications",
+      "objective_adapter": null
+    },
+    {
+      "id": "veeam",
+      "name": "Veeam",
+      "certification_url": "https://www.veeam.com/support/training/vmce-certification.html",
+      "objective_adapter": null
+    },
+    {
+      "id": "juniper",
+      "name": "HPE Juniper Networking",
+      "certification_url": "https://networking-training.hpe.com/content/user_activity_info.aspx?id=14354",
+      "objective_adapter": null
+    },
+    {
+      "id": "okta",
+      "name": "Okta",
+      "certification_url": "https://certification.okta.com/page/core-certification-exams",
+      "objective_adapter": null
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "certification_url": "https://learn.cloudflare.com/pages/certifications",
+      "objective_adapter": null
+    },
+    {
+      "id": "sap",
+      "name": "SAP",
+      "certification_url": "https://learning.sap.com/certifications",
+      "objective_adapter": null
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "certification_url": "https://university.gitlab.com/pages/ubs-certifications",
+      "objective_adapter": null
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "certification_url": "https://community.atlassian.com/learning/hub/prepare-for-a-certification",
+      "objective_adapter": null
+    },
+    {
+      "id": "peoplecert",
+      "name": "PeopleCert",
+      "certification_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+      "objective_adapter": null
     }
   ]
 }
