@@ -5,7 +5,7 @@
   "notes": "Reviewed the one-to-many join, order-level sums, duplicate payment amounts and the unmatched order. The two paid orders total forty dollars in both variants. Rechecked the episode-specific opening.",
   "reviewed_at": "2026-11-25T02:01:43.433546+00:00",
   "script_sha256": "e3f1df827ba4f55a4e707e8c5095b81992fcfc9e991f4f5f8884b2560d487f28",
-  "package_manifest_sha256": "2d884f37c5bc76dabd6770e1c07e86b084afc9016eab80d2171a74d4f9ac80bf",
+  "package_manifest_sha256": "0fc6072f29560ac76e98307e0af8793943f8c7288435913700e7fb0f30c75726",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation",
   "package_reconciliation": {
     "date": "2026-12-20",

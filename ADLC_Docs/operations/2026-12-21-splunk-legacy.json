@@ -1,0 +1,42 @@
+{
+  "scope": "December 21 public exam outlines and original practice examples. AI-assisted draft. No live labs or exam booking.",
+  "guides": {
+    "SPLUNK-ES-ADMIN": {
+      "guide": "guides/SPLUNK-ES-ADMIN-splunk-enterprise-security-certified-admin-legacy.md",
+      "guide_sha256_lf": "038c9fa2887e23390b5ad3a45d45e1c9e82e25ca978f381ed5fe91d5a22a93cf",
+      "snapshot": "data/objective-snapshots/splunk-es-admin-official-objectives.txt",
+      "objective_sha256": "914b77441440a20ddce0bae79590d12bcdd977b902858d01d82d967b622a1c56",
+      "url": "https://www.splunk.com/en_us/training/certification-track/splunk-es-certified-admin.html",
+      "units": 12,
+      "topics": 34,
+      "blueprint": "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-es-admin.pdf",
+      "blueprint_sha256": "e5c4917fcb91738939047b52f416689aa0538bf5a34229fb234d7dafe62801ba",
+      "outline_text_sha256_lf": "6ef89648430b179afe9496ccb67a7b9776ad5b411e75a6ea471716c6f59d09d7"
+    },
+    "SPLUNK-ITSI-ADMIN": {
+      "guide": "guides/SPLUNK-ITSI-ADMIN-splunk-it-service-intelligence-certified-admin-legacy.md",
+      "guide_sha256_lf": "6185f8f120b3f030a55ec1a71da70541a63e6e762a9c5180fb75215dbb08a2ca",
+      "snapshot": "data/objective-snapshots/splunk-itsi-admin-official-objectives.txt",
+      "objective_sha256": "baf4ac795b498a02d3e2c8b66a9e8d3fdf2870588d9aadc8840e2760585681af",
+      "url": "https://www.splunk.com/en_us/training/certification-track/splunk-itsi-certified-admin.html",
+      "units": 16,
+      "topics": 48,
+      "blueprint": "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-itsi-admin.pdf",
+      "blueprint_sha256": "27dfcaf89cfe024c165c96d9d60704aa7d5335a57d1b7e7aadadb139604399f8",
+      "outline_text_sha256_lf": "b47c9119764bae7b49a7c7b9e27ade798a95c031bb87e987b0848554748d40e8"
+    },
+    "SPLUNK-SOAR-AUTOMATION-DEVELOPER": {
+      "guide": "guides/SPLUNK-SOAR-AUTOMATION-DEVELOPER-splunk-soar-certified-automation-developer-legacy.md",
+      "guide_sha256_lf": "456876774dd6175c6955447b950fa50b10641b01565558701d09b268fa7ca2f1",
+      "snapshot": "data/objective-snapshots/splunk-soar-automation-developer-official-objectives.txt",
+      "objective_sha256": "c8c03ef469acea29123efc68c38f1c443050a139d1653a6c4efb54aeb5ed474a",
+      "url": "https://www.splunk.com/en_us/training/certification-track/splunk-soar-certified-automation-developer.html",
+      "units": 18,
+      "topics": 68,
+      "blueprint": "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-soar-automation-developer.pdf",
+      "blueprint_sha256": "aa76110454f8f11e893f97711d50a5d7b0befa57e5487080e8dcf0b6893ee614",
+      "outline_text_sha256_lf": "3f9a71ca005d9bacd892996e8df892f9a3e0bc80a0de90f6cfebd7dc79dd5055"
+    }
+  },
+  "review": "Independent AI review verified six initial hashes, dates and weights. Coordinator corrected three ITSI labels, expanded deployment and integration exercises, separated glossary definitions and flagged implementation checks. Track snapshots cover only the overview. The PDF and extracted outline hashes bind the separate weighted scope. No live lab or human review."
+}

@@ -3946,6 +3946,51 @@
       "review_status": "ai-generated-draft",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Snowflake describes at least one year of enterprise Gen AI experience with Snowflake. It assumes SQL and data engineering knowledge and mentions Python proficiency."
+    },
+    {
+      "code": "SPLUNK-ES-ADMIN",
+      "vendor_id": "splunk",
+      "title": "Splunk Enterprise Security Certified Admin (Legacy)",
+      "level": "intermediate",
+      "status": "legacy",
+      "study_guide_url": "https://www.splunk.com/en_us/training/certification-track/splunk-es-certified-admin.html",
+      "guide_path": "guides/SPLUNK-ES-ADMIN-splunk-enterprise-security-certified-admin-legacy.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "ai-generated-draft",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "Professional level. No prerequisite exams."
+    },
+    {
+      "code": "SPLUNK-ITSI-ADMIN",
+      "vendor_id": "splunk",
+      "title": "Splunk IT Service Intelligence Certified Admin (Legacy)",
+      "level": "intermediate",
+      "status": "legacy",
+      "study_guide_url": "https://www.splunk.com/en_us/training/certification-track/splunk-itsi-certified-admin.html",
+      "guide_path": "guides/SPLUNK-ITSI-ADMIN-splunk-it-service-intelligence-certified-admin-legacy.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "ai-generated-draft",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "Professional level. No prerequisite exams."
+    },
+    {
+      "code": "SPLUNK-SOAR-AUTOMATION-DEVELOPER",
+      "vendor_id": "splunk",
+      "title": "Splunk SOAR Certified Automation Developer (Legacy)",
+      "level": "intermediate",
+      "status": "legacy",
+      "study_guide_url": "https://www.splunk.com/en_us/training/certification-track/splunk-soar-certified-automation-developer.html",
+      "guide_path": "guides/SPLUNK-SOAR-AUTOMATION-DEVELOPER-splunk-soar-certified-automation-developer-legacy.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "ai-generated-draft",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "Professional level. No prerequisite exams."
     }
   ]
 }

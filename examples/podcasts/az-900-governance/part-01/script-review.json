@@ -5,7 +5,7 @@
   "notes": "The glossary changed the linked full-guide fingerprint. Recompilation reproduced all authored study units, flashcards, diagrams, script and transcript. The source export changed only its displayed guide hash. The prior script content review was AI-assisted.",
   "reviewed_at": "2026-11-25T00:58:57.437101+00:00",
   "script_sha256": "dc05cff6ccef090f8e9a243d4162ce8027a69a0894d642aad7f135b22666a232",
-  "package_manifest_sha256": "a812f2b91d4f6343b77f136fbe7f49ba5df6a7c9a0a8e8947c252e5a013d9d19",
+  "package_manifest_sha256": "6166f673f44d7a35362add2c79c8f2fea68a0a0a101f4515dc491747bf705eba",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation",
   "package_reconciliation": {
     "date": "2026-12-20",
