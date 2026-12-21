@@ -2492,7 +2492,7 @@
               "check": "catalog_comparison",
               "category": "documentation-gap",
               "title": "Learning and practice claims need product-specific qualification",
-              "url": "https://ums.edube.org/products/1-pi-pcad-3102-pt",
+              "url": "https://ums.edube.org/products/1-pi-pcad-p",
               "source_type": "product-documentation",
               "affected_exams": [
                 "PCAD-31-02"
@@ -2502,8 +2502,8 @@
               "evidence": "Standalone49USDkit lists10launcheseach;245bundle5;storeTestCandidate differsfromFAQ Learner. Shellcatalog andfailedKaggleretrieval do notsupportdurations.",
               "recommendation": "Removeunverifiedruntimes,identifyauthorbudgets andkeep product/redemption distinctionsvisible.",
               "disposition": "applied",
-              "source_id": "pcad-practice-kit",
-              "resolution": "Removeunverifiedruntimes,identifyauthorbudgets andkeep product/redemption distinctionsvisible."
+              "source_id": "pcad-practice-kit-2026-12",
+              "resolution": "Removeunverifiedruntimes,identifyauthorbudgets andkeep product/redemption distinctionsvisible. On 2026-12-20 the catalog moved to the current reference. Original evidence URL was https://ums.edube.org/products/1-pi-pcad-3102-pt (now unavailable). The current reference does not establish past page contents."
             },
             {
               "id": "pcad3102-deep-6",
@@ -2670,7 +2670,7 @@
               "affected_exams": [
                 "PCED-30-02"
               ],
-              "catalog_status": "registered",
+              "catalog_status": "not-registered",
               "confidence": "high",
               "evidence": "CredentialFAQ saysLearner; storesayTestCandidate. Standalonekit10launcheseach differsfrombundle5.",
               "recommendation": "Keep the support limitation visible pending authoritative evidence.",
@@ -3427,7 +3427,7 @@
               "check": "official_product_documentation",
               "category": "documentation-gap",
               "title": "Multiple precision needs a concrete library lifetime contract",
-              "url": "https://gmplib.org/manual/Rational-Number-Functions",
+              "url": "https://gmplib.org/manual/Rational-Number-Functions.html",
               "source_type": "product-documentation",
               "affected_exams": [
                 "CLP-12-01"
@@ -3437,8 +3437,8 @@
               "evidence": "Assigned rationals may be noncanonical; exact integer/fraction arithmetic differs from bounded floating arithmetic.",
               "recommendation": "Initialize and clear GMP objects, canonicalize 2/20 and verify 2^100 and 3/10 alongside compensated accumulation.",
               "disposition": "applied",
-              "source_id": "gmp-rational-functions",
-              "resolution": "Initialize and clear GMP objects, canonicalize 2/20 and verify 2^100 and 3/10 alongside compensated accumulation."
+              "source_id": "gmp-rational-functions-2026-12",
+              "resolution": "Initialize and clear GMP objects, canonicalize 2/20 and verify 2^100 and 3/10 alongside compensated accumulation. On 2026-12-20 the catalog moved to the current reference. Original evidence URL was https://gmplib.org/manual/Rational-Number-Functions (now unavailable). The current reference does not establish past page contents."
             },
             {
               "id": "clp1201-deep-7",
@@ -14407,7 +14407,7 @@
               "check": "official_blueprint_and_lifecycle",
               "category": "documentation-gap",
               "title": "Older PDF filename does not mean older objective weights",
-              "url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKS_Curriculum%20v1.34.pdf",
+              "url": "https://raw.githubusercontent.com/cncf/curriculum/main/CKS_Curriculum.pdf",
               "source_type": "product-documentation",
               "affected_exams": [
                 "CKS"
@@ -14417,8 +14417,8 @@
               "evidence": "Actual three-page v1.34-named PDF lists current 15/15/10/20/20/20 weights and 26 competencies, while CNCF overview retains older first-three weights.",
               "recommendation": "Clarify discrepancy and retain Linux Foundation canonical scope; do not overwrite baselines.",
               "disposition": "applied",
-              "source_id": "cks134-curriculum-pdf",
-              "resolution": "Clarify discrepancy and retain Linux Foundation canonical scope; do not overwrite baselines."
+              "source_id": "cncf-cks-curriculum-2026-11",
+              "resolution": "Clarify discrepancy and retain Linux Foundation canonical scope; do not overwrite baselines. On 2026-12-20 the catalog moved to the current reference. Original evidence URL was https://raw.githubusercontent.com/cncf/curriculum/master/CKS_Curriculum%20v1.34.pdf (now unavailable). The current reference does not establish past page contents."
             },
             {
               "id": "cks-deep-2",
@@ -19929,7 +19929,7 @@
               "check": "official_product_documentation",
               "category": "documentation-gap",
               "title": "Near-term Proton shutdown missing",
-              "url": "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html",
+              "url": "https://docs.aws.amazon.com/general/latest/gr/full_shutdown_services.html",
               "source_type": "product-documentation",
               "affected_exams": [
                 "DOP-C02"
@@ -19939,8 +19939,8 @@
               "evidence": "Support ends October 7, 2026; deployed infrastructure remains.",
               "recommendation": "Add migration and resource-ownership boundary with historical scope context.",
               "disposition": "applied",
-              "source_id": "aws-proton-retirement",
-              "resolution": "Add migration and resource-ownership boundary with historical scope context."
+              "source_id": "aws-proton-retirement-2026-12",
+              "resolution": "Add migration and resource-ownership boundary with historical scope context. On 2026-12-20 the catalog moved to the current reference. Original evidence URL was https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html (now unavailable). The current reference does not establish past page contents."
             },
             {
               "id": "dopc02-deep-3",
@@ -21679,7 +21679,7 @@
               "affected_exams": [
                 "MLA-C01"
               ],
-              "catalog_status": "registered",
+              "catalog_status": "not-registered",
               "confidence": "high",
               "evidence": "Direct GETs for landing and four domain pages returned404; official static PDF version1.0 returned200.",
               "recommendation": "Keep the support limitation visible pending authoritative evidence.",
@@ -49320,7 +49320,7 @@
               "affected_exams": [
                 "SPLK-5002"
               ],
-              "catalog_status": "registered",
+              "catalog_status": "not-registered",
               "confidence": "high",
               "evidence": "2 registered supporting Splunk Help or community references are marked blocked to automated source-health access. The current official blueprint and credential evidence remain accessible, and no conflicting product claim was observed.",
               "recommendation": "Retain the supporting references and recheck them through an allowed browser path during future content review; use the accessible official blueprint as the scope baseline.",
@@ -49387,7 +49387,7 @@
               "affected_exams": [
                 "SPLK-5003"
               ],
-              "catalog_status": "registered",
+              "catalog_status": "not-registered",
               "confidence": "high",
               "evidence": "2 registered supporting Splunk Help or community references are marked blocked to automated source-health access. The current official blueprint and credential evidence remain accessible, and no conflicting product claim was observed.",
               "recommendation": "Retain the supporting references and recheck them through an allowed browser path during future content review; use the accessible official blueprint as the scope baseline.",
@@ -54825,7 +54825,7 @@
               "check": "official_product_documentation",
               "category": "new-source",
               "title": "Strata Cloud Manager getting started",
-              "url": "https://docs.paloaltonetworks.com/strata-cloud-manager/navigation/get-started",
+              "url": "https://docs.paloaltonetworks.com/strata-cloud-manager/getting-started/core-configuration-elements",
               "source_type": "product-documentation",
               "affected_exams": [
                 "PANW-NETWORK-SECURITY-ANALYST"
@@ -54835,8 +54835,8 @@
               "evidence": "Current SCM docs provide product-specific orientation/setup.",
               "recommendation": "Keep product, version, SKU, management plane and tenant boundaries explicit.",
               "disposition": "applied",
-              "source_id": "panw-scm-get-started",
-              "resolution": "Added a current SCM orientation source with feature/license bounds."
+              "source_id": "panw-scm-get-started-2026-11",
+              "resolution": "Added a current SCM orientation source with feature/license bounds. On 2026-12-20 the catalog moved to the current reference. Original evidence URL was https://docs.paloaltonetworks.com/strata-cloud-manager/navigation/get-started (now unavailable). The current reference does not establish past page contents."
             },
             {
               "id": "panw-panos-nat-rules",
@@ -61398,7 +61398,7 @@
               "affected_exams": [
                 "PCEI-30-01"
               ],
-              "catalog_status": "registered",
+              "catalog_status": "not-registered",
               "confidence": "high",
               "evidence": "Issuer page says $29 practice test is available; linked product returned HTTP 404; FAQ retains planned Q1 2026.",
               "recommendation": "Retain explicit unresolved availability caveat and recheck the exact issuer store link before recommending purchase.",

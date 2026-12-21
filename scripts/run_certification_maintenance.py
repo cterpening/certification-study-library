@@ -141,8 +141,9 @@ def build_report(exams: list[dict], sources: list[dict], reports: dict,
                 source_issues.append({"id": sid, "url": source["url"], "status": status,
                                       "metadata_changed": sid in changed_sources,
                                       "review_overdue": sid in stale_sources})
-        if source_issues:
-            actions.append("Review linked-source failures, access blocks and metadata changes")
+        if any(item["status"] != "blocked" or item["metadata_changed"] or item["review_overdue"]
+               for item in source_issues):
+            actions.append("Review source failures, metadata changes and overdue checks")
 
         due_events = []
         for event in events:

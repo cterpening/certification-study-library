@@ -929,20 +929,6 @@
       "error": ""
     },
     {
-      "id": "flake8-quickstart",
-      "url": "https://flake8.pycqa.org/en/latest/user/quickstart.html",
-      "checked_at": "2026-12-20T18:53:49+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://flake8.pycqa.org/en/latest/user/quickstart.html",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
       "id": "ruff-linter",
       "url": "https://docs.astral.sh/ruff/linter/",
       "checked_at": "2026-10-29T05:24:28+00:00",
@@ -986,20 +972,6 @@
       ],
       "signal_fingerprint": "e223103b88fe27c483f4f073bf58dd7c8fe29cd1fd9af62102462298865b38ca",
       "error": ""
-    },
-    {
-      "id": "pcad-practice-kit",
-      "url": "https://ums.edube.org/products/1-pi-pcad-3102-pt",
-      "checked_at": "2026-12-20T18:53:49+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://ums.edube.org/products/1-pi-pcad-3102-pt",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
     },
     {
       "id": "pcad-retake-practice-bundle",
@@ -1410,20 +1382,6 @@
       ],
       "signal_fingerprint": "5e2a80b658499328c550ba7c8341ab3dfd31ca221502ecf34b632d1457cdaa7b",
       "error": ""
-    },
-    {
-      "id": "pced-practice-kit",
-      "url": "https://ums.edube.org/products/pced-practice-test",
-      "checked_at": "2026-12-20T18:53:49+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://ums.edube.org/products/pced-practice-test",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
     },
     {
       "id": "pced-retake-practice-bundle",
@@ -2586,20 +2544,6 @@
       "error": ""
     },
     {
-      "id": "posix-2024-ioctl",
-      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/ioctl.html",
-      "checked_at": "2026-12-20T18:53:49+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/ioctl.html",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
       "id": "posix-2024-recv",
       "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/recv.html",
       "checked_at": "2026-12-20T20:38:29+00:00",
@@ -2743,20 +2687,6 @@
       "duration_signals": [],
       "signal_fingerprint": "46f8f4fa6a14b80dd4680d6bf8bc859754b14e90a0281aace6c306a43884cbbe",
       "error": ""
-    },
-    {
-      "id": "gmp-rational-functions",
-      "url": "https://gmplib.org/manual/Rational-Number-Functions",
-      "checked_at": "2026-12-20T18:53:49+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://gmplib.org/manual/Rational-Number-Functions",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
     },
     {
       "id": "mpfr-manual",
@@ -12453,20 +12383,6 @@
       "error": ""
     },
     {
-      "id": "cks134-curriculum-pdf",
-      "url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKS_Curriculum%20v1.34.pdf",
-      "checked_at": "2026-12-20T18:53:50+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKS_Curriculum%20v1.34.pdf",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
       "id": "k8s135-audit-source",
       "url": "https://raw.githubusercontent.com/kubernetes/website/release-1.35/content/en/docs/tasks/debug/debug-cluster/audit.md",
       "checked_at": "2026-10-29T03:21:32+00:00",
@@ -17318,20 +17234,6 @@
       "error": ""
     },
     {
-      "id": "aws-proton-retirement",
-      "url": "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html",
-      "checked_at": "2026-12-20T18:53:51+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
       "id": "aws-incidentmanager-availability",
       "url": "https://docs.aws.amazon.com/incident-manager/latest/userguide/incident-manager-availability-change.html",
       "checked_at": "2026-10-29T03:03:06+00:00",
@@ -18406,7 +18308,7 @@
     {
       "id": "aws-mla-c01-pdf-static",
       "url": "https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf",
-      "checked_at": "2026-12-20T19:04:36+00:00",
+      "checked_at": "2026-12-21T00:07:23+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf",
@@ -31409,20 +31311,6 @@
       "error": ""
     },
     {
-      "id": "ab100-blog-credit-consumption",
-      "url": "https://microsoft.github.io/mcscatblog/posts/copilot-credit-consumption-api/",
-      "checked_at": "2026-12-20T18:53:51+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://microsoft.github.io/mcscatblog/posts/copilot-credit-consumption-api/",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
       "id": "ab100-blog-agent-review",
       "url": "https://microsoft.github.io/mcscatblog/posts/agent-review-tool/",
       "checked_at": "2026-10-28T16:19:14+00:00",
@@ -32788,20 +32676,6 @@
       "duration_signals": [],
       "signal_fingerprint": "b69f1354ce4ec2f9dcce965989d4900a48c71413481eae96d91df5b146028beb",
       "error": ""
-    },
-    {
-      "id": "ab-620-udemy-joshua-practice",
-      "url": "https://www.udemy.com/course/ab-620-practice-exams-copilot-studio-ai-agent-builder/",
-      "checked_at": "2026-10-28T18:43:36+00:00",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": "https://www.udemy.com/course/ab-620-practice-exams-copilot-studio-ai-agent-builder/",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Forbidden"
     },
     {
       "id": "ab-620-udemy-kuljot-course",
@@ -36959,17 +36833,17 @@
     },
     {
       "id": "aws-clf-c02-containers",
-      "url": "https://docs.aws.amazon.com/decision-guides/latest/containers-on-aws-how-to-choose/containers-on-aws-how-to-choose.html",
-      "checked_at": "2026-10-29T02:32:15+00:00",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": "https://docs.aws.amazon.com/decision-guides/latest/containers-on-aws-how-to-choose/",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "url": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-container-service.html",
+      "checked_at": "2026-12-21T00:07:23+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-container-service.html",
+      "content_type": "text/html",
+      "page_title": "Choosing an AWS container service - AWS Decision GuidesChoosing an AWS container service - AWS Decision Guides",
+      "canonical_url": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-container-service.html",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Forbidden"
+      "signal_fingerprint": "708cd32e57440b49d170dee339c27d3fb0bc3d2d6b2d9926fe4ed6eea45696c8",
+      "error": ""
     },
     {
       "id": "aws-clf-c02-cost-management",
@@ -37219,17 +37093,17 @@
     },
     {
       "id": "aws-clf-c02-storage",
-      "url": "https://docs.aws.amazon.com/decision-guides/latest/storage-on-aws-how-to-choose/aws-storage-how-to-choose.html",
-      "checked_at": "2026-10-29T02:32:15+00:00",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": "https://docs.aws.amazon.com/decision-guides/latest/storage-on-aws-how-to-choose/",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "url": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html",
+      "checked_at": "2026-12-21T00:07:23+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html",
+      "content_type": "text/html",
+      "page_title": "Choosing an AWS storage service - AWS Decision GuidesChoosing an AWS storage service - AWS Decision Guides",
+      "canonical_url": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Forbidden"
+      "signal_fingerprint": "d020a4e8f6affc0b10ed5de97b4c47b65182388cd65a2315c7c3679e265c693e",
+      "error": ""
     },
     {
       "id": "aws-clf-c02-support-plans",
@@ -37317,20 +37191,6 @@
       ],
       "signal_fingerprint": "30dd2ccc11e53a16b459c0bf6025a09c3fae18713821a4c88b55ea59b1a6310f",
       "error": ""
-    },
-    {
-      "id": "aws-clf-c02-well-architected",
-      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
-      "checked_at": "2026-12-20T18:53:51+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
     },
     {
       "id": "aws-clf-c02-whizlabs",
@@ -38324,20 +38184,6 @@
       "error": ""
     },
     {
-      "id": "aws-mla-c01-blueprint",
-      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html",
-      "checked_at": "2026-12-20T18:53:52+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
       "id": "aws-mla-c01-certification",
       "url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
       "checked_at": "2026-12-20T19:04:36+00:00",
@@ -38352,62 +38198,6 @@
       ],
       "signal_fingerprint": "e736be6fdd853fbdb6d02c48e0f55c20db50110283ff5e8cbb901cab74fdd3b6",
       "error": ""
-    },
-    {
-      "id": "aws-mla-c01-domain1",
-      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain1.html",
-      "checked_at": "2026-12-20T18:53:52+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain1.html",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
-      "id": "aws-mla-c01-domain2",
-      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain2.html",
-      "checked_at": "2026-12-20T18:53:52+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain2.html",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
-      "id": "aws-mla-c01-domain3",
-      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain3.html",
-      "checked_at": "2026-12-20T18:53:52+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain3.html",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
-      "id": "aws-mla-c01-domain4",
-      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain4.html",
-      "checked_at": "2026-12-20T18:53:52+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain4.html",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
     },
     {
       "id": "aws-mla-c01-linkedin-learning",
@@ -39852,20 +39642,6 @@
       "error": "Forbidden"
     },
     {
-      "id": "aws-soa-c03-whizlabs",
-      "url": "https://www.whizlabs.com/aws-certified-cloudops-engineer-associate/",
-      "checked_at": "2026-12-20T18:53:51+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://www.whizlabs.com/aws-certified-cloudops-engineer-associate/",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
       "id": "az-104-app-service-overview",
       "url": "https://learn.microsoft.com/en-us/azure/app-service/overview",
       "checked_at": "2026-10-28T18:42:36+00:00",
@@ -40335,62 +40111,6 @@
       "duration_signals": [],
       "signal_fingerprint": "",
       "error": "Forbidden"
-    },
-    {
-      "id": "az-120-pluralsight-big-picture",
-      "url": "https://www.pluralsight.com/courses/sap-azure-big-picture",
-      "checked_at": "2026-12-20T18:53:51+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://www.pluralsight.com/courses/sap-azure-big-picture",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
-      "id": "az-120-pluralsight-building-deploying",
-      "url": "https://www.pluralsight.com/courses/building-deploying-azure-sap-workloads",
-      "checked_at": "2026-12-20T18:53:51+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://www.pluralsight.com/courses/building-deploying-azure-sap-workloads",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
-      "id": "az-120-pluralsight-hadr",
-      "url": "https://www.pluralsight.com/courses/azure-sap-workloads-designing-implementing-ha-disaster-recovery-cert",
-      "checked_at": "2026-12-20T18:53:51+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://www.pluralsight.com/courses/azure-sap-workloads-designing-implementing-ha-disaster-recovery-cert",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
-      "id": "az-120-pluralsight-infrastructure",
-      "url": "https://www.pluralsight.com/courses/azure-infrastructure-designing-implementing-sap-workloads-cert",
-      "checked_at": "2026-12-20T18:53:51+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://www.pluralsight.com/courses/azure-infrastructure-designing-implementing-sap-workloads-cert",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
     },
     {
       "id": "az-120-rise-integration",
@@ -44441,17 +44161,17 @@
     },
     {
       "id": "az-ssh-direct-centos-stream9-hv-sock-package",
-      "url": "https://rpmfind.net/linux/RPM/centos-stream/9/baseos/x86_64/kernel-modules-core-5.14.0-704.el9.x86_64.html",
-      "checked_at": "2026-12-20T18:53:53+00:00",
-      "status": "error",
-      "http_status": null,
-      "final_url": "https://rpmfind.net/linux/RPM/centos-stream/9/baseos/x86_64/kernel-modules-core-5.14.0-704.el9.x86_64.html",
-      "content_type": "",
+      "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/os/repodata/repomd.xml",
+      "checked_at": "2026-12-21T00:07:23+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/os/repodata/repomd.xml",
+      "content_type": "text/xml",
       "page_title": "",
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
-      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>"
+      "error": ""
     },
     {
       "id": "az-ssh-direct-fedora44-openssh-socket",
@@ -45378,16 +45098,16 @@
     {
       "id": "c1000-156-blueprint",
       "url": "https://www.ibm.com/training/credentials/getExam/C1000-156",
-      "checked_at": "2026-10-29T01:53:30+00:00",
-      "status": "error",
-      "http_status": null,
+      "checked_at": "2026-12-21T00:11:35+00:00",
+      "status": "ok",
+      "http_status": 200,
       "final_url": "https://www.ibm.com/training/credentials/getExam/C1000-156",
-      "content_type": "",
+      "content_type": "application/json; charset=utf-8",
       "page_title": "",
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
-      "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+      "error": ""
     },
     {
       "id": "c1000-175-blueprint",
@@ -45584,20 +45304,6 @@
       "duration_signals": [],
       "signal_fingerprint": "",
       "error": "Forbidden"
-    },
-    {
-      "id": "cisa-qae-database",
-      "url": "https://www.isaca.org/store/items/xmxca1712m",
-      "checked_at": "2026-12-20T18:53:52+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://www.isaca.org/store/items/xmxca1712m",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
     },
     {
       "id": "cisa-zero-trust-maturity-model",
@@ -46414,20 +46120,6 @@
       "duration_signals": [],
       "signal_fingerprint": "b8d235e93d2da3c9dece2abba7cb8c37a660d190b6b16cc96c78bc135427a563",
       "error": ""
-    },
-    {
-      "id": "cncf-cks-curriculum",
-      "url": "https://github.com/cncf/curriculum/blob/master/CKS_Curriculum%20v1.34.pdf",
-      "checked_at": "2026-12-20T18:53:52+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://github.com/cncf/curriculum/blob/main/CKS_Curriculum%20v1.34.pdf",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
     },
     {
       "id": "cncf-cks-overview",
@@ -49331,20 +49023,6 @@
       "duration_signals": [],
       "signal_fingerprint": "a5b086b6469d35a757321046890d2596df3ba8ce5ead536686fb08b3bc9c5cff",
       "error": ""
-    },
-    {
-      "id": "databricks-mlp-whizlabs",
-      "url": "https://www.whizlabs.com/databricks-certified-machine-learning-professional/",
-      "checked_at": "2026-12-20T18:53:51+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://www.whizlabs.com/databricks-certified-machine-learning-professional/",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
     },
     {
       "id": "databricks-spark-blueprint",
@@ -58188,16 +57866,18 @@
     {
       "id": "ibm-qradar-75-docs",
       "url": "https://www.ibm.com/docs/en/qsip/7.5",
-      "checked_at": "2026-10-29T01:53:31+00:00",
-      "status": "error",
-      "http_status": null,
-      "final_url": "https://www.ibm.com/docs/en/qsip/7.5",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+      "checked_at": "2026-12-21T00:11:36+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.ibm.com/docs/en/qsip/7.5.0",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SS42VS_7.5 - Bot Index",
+      "canonical_url": "https://www.ibm.com/docs/en/qsip/7.5.0",
+      "duration_signals": [
+        "24 hours"
+      ],
+      "signal_fingerprint": "360dac35683417890ad6cc909543000cfc36b1cc828e9a9c02c1b56576876232",
+      "error": ""
     },
     {
       "id": "ibm-watsonx-docs",
@@ -59384,20 +59064,6 @@
       ],
       "signal_fingerprint": "9a5e5420734c4a5073c78e56a18739a03032031b8ce828af098124f81fded5ee",
       "error": ""
-    },
-    {
-      "id": "lf-lfcs-curriculum-path",
-      "url": "https://training.linuxfoundation.org/wp-content/uploads/2024/10/LFCS.pdf",
-      "checked_at": "2026-12-20T18:53:52+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://training.linuxfoundation.org/wp-content/uploads/2024/10/LFCS.pdf",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
     },
     {
       "id": "lf-lfcs-kodekloud",
@@ -72173,30 +71839,30 @@
     {
       "id": "panw-xsoar-engineer-source-4",
       "url": "https://learn.microsoft.com/powershell/",
-      "checked_at": "2026-10-29T01:53:30+00:00",
-      "status": "error",
-      "http_status": null,
-      "final_url": "https://learn.microsoft.com/powershell/",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "checked_at": "2026-12-21T00:11:34+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learn.microsoft.com/en-us/powershell/",
+      "content_type": "text/html",
+      "page_title": "PowerShell Documentation - PowerShell",
+      "canonical_url": "https://learn.microsoft.com/en-us/powershell/",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+      "signal_fingerprint": "0f7f256c1a17418666a518190a99064b246f31f4f2cedc5253a588e05ae25dca",
+      "error": ""
     },
     {
       "id": "panw-xsoar-engineer-source-5",
       "url": "https://owasp.org/API-Security/",
-      "checked_at": "2026-10-29T01:53:30+00:00",
-      "status": "error",
-      "http_status": null,
-      "final_url": "https://owasp.org/API-Security/",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "checked_at": "2026-12-21T00:11:35+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://api-security.owasp.org/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "OWASP API Security Top 10 - OWASP API Security Top 10",
+      "canonical_url": "https://owasp.org/API-Security/",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+      "signal_fingerprint": "9e339edab2dc96ac7e1df2fbe554cc11b12871df62d7d0d672403c9ab0ead5da",
+      "error": ""
     },
     {
       "id": "paramiko-documentation",
@@ -73047,20 +72713,6 @@
       "error": ""
     },
     {
-      "id": "pl-400-official-labs",
-      "url": "https://github.com/MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer",
-      "checked_at": "2026-12-20T18:53:51+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://github.com/MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
       "id": "pl-400-oreilly-crash-course",
       "url": "https://www.oreilly.com/live-events/exam-pl-400-microsoft-power-platform-developer-crash-course/0636920092700/",
       "checked_at": "2026-10-28T17:07:02+00:00",
@@ -73665,20 +73317,6 @@
       "error": ""
     },
     {
-      "id": "pluralsight-python-catalog",
-      "url": "https://www.pluralsight.com/browse/software-development/python",
-      "checked_at": "2026-12-20T18:53:52+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://www.pluralsight.com/browse/software-development/python",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
       "id": "pluralsight-python-essentials",
       "url": "https://www.pluralsight.com/paths/python-essentials",
       "checked_at": "2026-10-29T04:23:07+00:00",
@@ -73790,20 +73428,6 @@
       ],
       "signal_fingerprint": "f8942172279eb1706273fc25feaf2a8a8db01858bc2ded750ba49043b4450e1d",
       "error": ""
-    },
-    {
-      "id": "pluralsight-splunk-9-security-introduction",
-      "url": "https://www.pluralsight.com/courses/splunk-9-splunk-security-introduction",
-      "checked_at": "2026-12-20T18:53:52+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://www.pluralsight.com/courses/splunk-9-splunk-security-introduction",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
     },
     {
       "id": "pluralsight-terraform-associate-004-path",
@@ -77744,20 +77368,6 @@
       "error": "Forbidden"
     },
     {
-      "id": "sc-500-pluralsight-az500-legacy",
-      "url": "https://www.pluralsight.com/paths/az-500-microsoft-azure-security-technologies",
-      "checked_at": "2026-12-20T18:53:51+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://www.pluralsight.com/paths/az-500-microsoft-azure-security-technologies",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
       "id": "sc-500-policy-effects",
       "url": "https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-basics",
       "checked_at": "2026-10-28T19:10:51+00:00",
@@ -78705,20 +78315,6 @@
       "error": ""
     },
     {
-      "id": "splk-5002-source-1",
-      "url": "https://help.splunk.com/en/splunk-enterprise-security",
-      "checked_at": "2026-10-29T01:53:16+00:00",
-      "status": "blocked",
-      "http_status": 403,
-      "final_url": "https://help.splunk.com/en/splunk-enterprise-security",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Forbidden"
-    },
-    {
       "id": "splk-5002-source-2",
       "url": "https://help.splunk.com/en/splunk-soar",
       "checked_at": "2026-10-29T01:53:16+00:00",
@@ -78821,16 +78417,16 @@
     {
       "id": "splk-5003-source-6",
       "url": "https://www.ntia.gov/page/software-bill-materials",
-      "checked_at": "2026-10-29T01:53:17+00:00",
-      "status": "error",
-      "http_status": null,
+      "checked_at": "2026-12-21T00:11:33+00:00",
+      "status": "ok",
+      "http_status": 200,
       "final_url": "https://www.ntia.gov/page/software-bill-materials",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SOFTWARE BILL OF MATERIALS | National Telecommunications and Information AdministrationLock",
+      "canonical_url": "https://www.ntia.gov/page/software-bill-materials",
       "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>"
+      "signal_fingerprint": "177495e83288e7613361a4f839ae92a9bed53a1aad770d0dcbbb43b6ad0aef02",
+      "error": ""
     },
     {
       "id": "splunk-advanced-power-user-blueprint",
@@ -78935,16 +78531,16 @@
     {
       "id": "splunk-certification-candidate-handbook",
       "url": "https://www.splunk.com/en_us/pdfs/training/splunk-certification-candidate-handbook.pdf",
-      "checked_at": "2026-09-30T11:42:44+00:00",
-      "status": "error",
-      "http_status": null,
+      "checked_at": "2026-12-21T00:11:32+00:00",
+      "status": "ok",
+      "http_status": 200,
       "final_url": "https://www.splunk.com/en_us/pdfs/training/splunk-certification-candidate-handbook.pdf",
-      "content_type": "",
+      "content_type": "application/pdf",
       "page_title": "",
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
-      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+      "error": ""
     },
     {
       "id": "splunk-certification-exams-study-guide",
@@ -79076,11 +78672,11 @@
     },
     {
       "id": "splunk-cloud-admin-source-6",
-      "url": "https://help.splunk.com/splunk-cloud-platform/get-data-in/get-started-getting-data-in/9.2.2406/get-data-from-files-and-directories/monitor-files-and-directories",
-      "checked_at": "2026-10-29T01:53:15+00:00",
+      "url": "https://help.splunk.com/en/splunk-cloud-platform/get-started/get-data-in/10.0.2503/get-data-from-files-and-directories/monitor-files-and-directories",
+      "checked_at": "2026-12-21T00:07:23+00:00",
       "status": "blocked",
       "http_status": 403,
-      "final_url": "https://help.splunk.com/splunk-cloud-platform/get-data-in/get-started-getting-data-in/9.2.2406/get-data-from-files-and-directories/monitor-files-and-directories",
+      "final_url": "https://help.splunk.com/en/splunk-cloud-platform/get-started/get-data-in/10.0.2503/get-data-from-files-and-directories/monitor-files-and-directories",
       "content_type": "",
       "page_title": "",
       "canonical_url": "",
@@ -79381,7 +78977,7 @@
     {
       "id": "splunk-enterprise-security-8-docs",
       "url": "https://help.splunk.com/en/splunk-enterprise-security-8",
-      "checked_at": "2026-09-29T17:47:00+00:00",
+      "checked_at": "2026-12-21T00:07:23+00:00",
       "status": "blocked",
       "http_status": 403,
       "final_url": "https://help.splunk.com/en/splunk-enterprise-security-8",
@@ -86019,20 +85615,6 @@
       "error": ""
     },
     {
-      "id": "g04-pluralsight-pl900-introduction",
-      "url": "https://www.pluralsight.com/courses/intro-microsoft-power-platform-fundamentals-900",
-      "checked_at": "2026-12-20T18:53:53+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://www.pluralsight.com/courses/intro-microsoft-power-platform-fundamentals-900",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
       "id": "ab250-supervisor-controls-unit",
       "url": "https://learn.microsoft.com/en-us/training/modules/configure-supervisor-experience-contact-center/2-enable-supervisor-controls",
       "checked_at": "2026-10-28T19:25:26+00:00",
@@ -89691,20 +89273,6 @@
       "error": ""
     },
     {
-      "id": "panw-scm-get-started",
-      "url": "https://docs.paloaltonetworks.com/strata-cloud-manager/navigation/get-started",
-      "checked_at": "2026-12-20T18:53:53+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://docs.paloaltonetworks.com/strata-cloud-manager/navigation/get-started",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
-    },
-    {
       "id": "c1000-185-watsonx-dev-tutorial",
       "url": "https://developer.ibm.com/articles/awb-get-started-with-watsonx/",
       "checked_at": "2026-10-29T01:18:50+00:00",
@@ -92251,20 +91819,6 @@
       "duration_signals": [],
       "signal_fingerprint": "0974038d9c44c303c7b195c91ee310bc41f48c078a73b572848369026b2e48c5",
       "error": ""
-    },
-    {
-      "id": "pcei-practice-store",
-      "url": "https://ums.edube.org/products/pcei-exam-prep",
-      "checked_at": "2026-12-20T18:53:53+00:00",
-      "status": "missing",
-      "http_status": 404,
-      "final_url": "https://ums.edube.org/products/pcei-exam-prep",
-      "content_type": "",
-      "page_title": "",
-      "canonical_url": "",
-      "duration_signals": [],
-      "signal_fingerprint": "",
-      "error": "Not Found"
     },
     {
       "id": "python-314-documentation",

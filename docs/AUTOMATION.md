@@ -27,8 +27,9 @@ after their date until a maintainer resolves or reschedules them with evidence.
 Dates trigger review, never automatic retirement or a claim that an exam launched.
 Future blueprints remain distinct from the currently taught exam baseline.
 
-The **Review certification maintenance** workflow is a manual full sweep in
-Actions. It checks all configured catalogs and announcement channels, retains
+The **Review certification maintenance** workflow runs on the fourth of each
+month at 03:17 UTC and can also be started manually in Actions. This best-effort
+assessment checks all configured catalogs and announcement channels, retains
 reports/logs/candidate snapshots for **90 days**, publishes a run summary, and
 creates or refreshes one **Recurring certification maintenance review** issue.
 Its `GITHUB_TOKEN` needs `contents: read` and `issues: write`; no external AI
@@ -38,6 +39,9 @@ workflows. An issue permission failure leaves the summary and artifact available
 and fails visibly.
 
 The objective-cohort, discovery, and source-health workflows remain available.
+Close each assessment after triage. Record limitations, resolve confirmed
+findings or track them in separate issues. Access blocks alone do not require
+follow-up. Missing results and collection errors still require investigation.
 The consolidated workflow provides a complete review task; it does not replace
 their approved baselines. A maintainer or research agent opens canonical vendor
 evidence, applies supported guide/catalog/source corrections, runs the shared

@@ -31063,9 +31063,9 @@
   },
   "link_evidence": {
     "unique_external_links": 19,
-    "reachable": 16,
+    "reachable": 18,
     "access_blocked": 1,
-    "missing_or_error": 2
+    "missing_or_error": 0
   },
   "notes": "Full source/objective refresh checked current official scope, claims and linked sources. Objective snapshot is unchanged. A follow-up source-health recheck confirmed both the canonical XSOAR SaaS release index and documentation index are reachable; scoped link evidence is 16 reachable, 1 blocked, 2 missing/error of 19 unique external URLs. No material guide claim depends solely on an inaccessible source."
 },
@@ -31206,9 +31206,9 @@
     },
     "link_evidence": {
       "unique_external_links": 17,
-      "reachable": 11,
+      "reachable": 12,
       "access_blocked": 5,
-      "missing_or_error": 1
+      "missing_or_error": 0
     },
     "notes": "Full source/objective refresh checked current official scope, claims and linked sources. Objective snapshot is unchanged. Link health is a scoped automated observation only: 11 reachable, 5 blocked, 1 missing/error of 17 unique external URLs; no material guide claim depends solely on an inaccessible source."
   },
@@ -31887,9 +31887,9 @@
     },
     "link_evidence": {
       "unique_external_links": 7,
-      "reachable": 5,
+      "reachable": 7,
       "access_blocked": 0,
-      "missing_or_error": 2
+      "missing_or_error": 0
     },
     "notes": "Full source/objective refresh checked current official scope, claims and linked sources. Objective snapshot is unchanged. Link health is a scoped automated observation only: 5 reachable, 0 blocked, 2 missing/error of 7 unique external URLs; no material guide claim depends solely on an inaccessible source."
   },
@@ -33317,8 +33317,8 @@
   },
   "link_evidence": {
     "unique_external_links": 37,
-    "reachable": 33,
-    "access_blocked": 4,
+    "reachable": 35,
+    "access_blocked": 2,
     "missing_or_error": 0
   },
   "notes": "Official objectives, credential status, source catalog, release channels and relevant learning-resource listings rechecked October 28, 2026. Current product releases are context, not new objectives. See Group 7 report for dated findings, lifecycle caveats and access limits."
@@ -41606,9 +41606,9 @@
       },
       "link_evidence": {
         "unique_external_links": 9,
-        "reachable": 8,
+        "reachable": 9,
         "access_blocked": 0,
-        "missing_or_error": 1
+        "missing_or_error": 0
       },
       "notes": "Targeted issuer, guide and resource checks are documented in the November 23 packet. The objective coverage below is retained from the prior review. Full source validation of the revised guide remains pending."
     },
@@ -42781,9 +42781,9 @@
       },
       "link_evidence": {
         "unique_external_links": 30,
-        "reachable": 14,
+        "reachable": 15,
         "access_blocked": 15,
-        "missing_or_error": 1
+        "missing_or_error": 0
       },
       "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."
     },
@@ -44066,9 +44066,9 @@
         "exam_integrity_policy_passed": true
       },
       "link_evidence": {
-        "unique_external_links": 63,
+        "unique_external_links": 62,
         "reachable": 61,
-        "access_blocked": 2,
+        "access_blocked": 1,
         "missing_or_error": 0
       },
       "notes": "Scoped addition of memory rollout documentation. Prior objective coverage and open checks retained. See docs/research/2026-12-20-microsoft-fabric-business.md.",

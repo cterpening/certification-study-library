@@ -824,20 +824,6 @@
       "notes": "September 30 PCET-30-01 deep review: Latest URL identifies development documentation 4.2.0-dev0. Lines 1–100 navigation only; selected 859–920 actual invocation/modules/files/PYTHONPATH/checkers/enable-disable and configuration opening; 974–1009 parallel note and full bitmask exit-code table. Remaining navigation/configuration unread. Pylint absent and never executed or installed. See docs/research/2026-09-30-pcet-30-01-deep-review.md No live infrastructure execution."
     },
     {
-      "id": "flake8-quickstart",
-      "title": "Flake8 quickstart",
-      "url": "https://flake8.pycqa.org/en/latest/user/quickstart.html",
-      "publisher": "PyCQA",
-      "authority_class": 2,
-      "source_type": "official-reference",
-      "access_model": "public",
-      "supported_exams": [
-        "PCET-30-01"
-      ],
-      "last_checked": "2026-09-30",
-      "notes": "December 20, 2026: Historical URL unavailable. See flake8-stable-documentation. Earlier record: September 30 PCET-30-01 deep review: Candidate latest/user/quickstart.html returned 404. Retained as failed discovery evidence, not cited by guide or silently represented as working. Separate stable index URL was registered, fetched and read. See docs/research/2026-09-30-pcet-30-01-deep-review.md No live infrastructure execution."
-    },
-    {
       "id": "flake8-stable-documentation",
       "title": "Flake8 stable documentation",
       "url": "https://flake8.pycqa.org/en/stable/index.html",
@@ -882,20 +868,6 @@
       ],
       "last_checked": "2026-09-29",
       "notes": "September 29 PCAD-31-02 deep review: Complete indexed primary policy body read: introduction/delivery/admission/NDA/rescheduling/accommodations/retake/age/environment/conduct/prohibitions/penalties/footer, lastJuly15 2025. Local partner24-hour rescheduling differs from global unredeemed-voucher route; failed15-day rule and broaderfooter phrasing distinguished. No actual account, device or system test. Direct retrieval failed. See docs/research/2026-09-29-pcad-31-02-deep-review.md No live infrastructure execution."
-    },
-    {
-      "id": "pcad-practice-kit",
-      "title": "PCAD practice test kit",
-      "url": "https://ums.edube.org/products/1-pi-pcad-3102-pt",
-      "publisher": "OpenEDG / Python Institute",
-      "authority_class": 2,
-      "source_type": "official-practice",
-      "access_model": "public",
-      "supported_exams": [
-        "PCAD-31-02"
-      ],
-      "last_checked": "2026-10-29",
-      "notes": "Historical reference. For the current location see pcad-practice-kit-2026-12. September 29 PCAD-31-02 deep review: Complete indexed public body and fresh text read. USD49, two tests/up to10 launches each,12-month voucher,TestCandidate→Practice,no exam. Marketing says four domains but lists five; blueprint/table controls scope. No interior, purchase, entitlement or actual cart action. See docs/research/2026-09-29-pcad-31-02-deep-review.md No live infrastructure execution. October 29 direct web-reader observation: exact full public product page reopened and body checked; pricing, test counts, launch limits, voucher validity and Test Candidate/Practice wording reconfirmed. Python HTTP health client returned automated 404; web-reader content is readable. Do not infer purchased entitlement or course interior."
     },
     {
       "id": "pcad-retake-practice-bundle",
@@ -1290,20 +1262,6 @@
       ],
       "last_checked": "2026-10-29",
       "notes": "September 29 PCED-30-02 deep review: Complete4094-character public body read. Beginner/self-contained/noformalprerequisite,English,5weeksabout1hour/day,PCED association,PD102comingsoon. Core lessons andmodule tests free;Full/Pro49USD interactivequizzes/labs/projects/diploma;40+hands-onlabsproviderclaim. No enrolledlessons or assessedcompletion. See docs/research/2026-09-29-pced-30-02-deep-review.md No live infrastructure execution. September 29 PCAD-31-02 deep review: Complete fresh4094-character public body read. Free Core lessons/module tests,USD49 Full/Pro interactive exercises/labs/quizzes/diploma,providerfiveweeksaboutonehour/day,English,PCED alignment,PD102comingsoon. No enrolled content or fullPCAD alignment audit. PCAD exam-page in-development wording remains a discrepancy. See docs/research/2026-09-29-pcad-31-02-deep-review.md No live infrastructure execution. October 29 recheck: live course is English, five weeks/about one hour daily; free Core and paid Pro tiers. PCED-aligned, not evidence of full PCAD coverage."
-    },
-    {
-      "id": "pced-practice-kit",
-      "title": "PCED practice test kit",
-      "url": "https://ums.edube.org/products/pced-practice-test",
-      "publisher": "OpenEDG / Python Institute",
-      "authority_class": 2,
-      "source_type": "official-practice",
-      "access_model": "public",
-      "supported_exams": [
-        "PCED-30-02"
-      ],
-      "last_checked": "2026-10-29",
-      "notes": "Historical reference. For the current location see pced-practice-kit-2026-12. September 29 PCED-30-02 deep review: Complete public indexed body and matching fresh3475-character response read. USD29/two practice tests/up-to10launcheseach/12monthvoucher/TestCandidatePractice; no officialexam included. No purchasedinterior, live entitlement or examquestions. Difference from bundle5launches and credentialFAQ Learner remains explicit. See docs/research/2026-09-29-pced-30-02-deep-review.md No live infrastructure execution. October 29 direct web-reader observation: exact full public product page reopened and body checked; pricing, test counts, launch limits, voucher validity and Test Candidate/Practice wording reconfirmed. Python HTTP health client returned automated 404; web-reader content is readable. Do not infer purchased entitlement or course interior."
     },
     {
       "id": "pced-retake-practice-bundle",
@@ -2439,20 +2397,6 @@
       "notes": "September 29 CLP-12-01 deep review: Direct request failed; no complete page body read. Registered as an attempted primary reference, not verified reading. Separately bounded fallback and observed original-code evidence support the guide where available. See docs/research/2026-09-29-clp-12-01-deep-review.md No live infrastructure execution."
     },
     {
-      "id": "posix-2024-ioctl",
-      "title": "POSIX.1-2024 ioctl",
-      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/ioctl.html",
-      "publisher": "The Open Group",
-      "authority_class": 2,
-      "source_type": "official-reference",
-      "access_model": "public",
-      "supported_exams": [
-        "CLP-12-01"
-      ],
-      "last_checked": "2026-09-29",
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: September 29 CLP-12-01 deep review: Direct request failed; no complete page body read. Registered as an attempted primary reference, not verified reading. Separately bounded fallback and observed original-code evidence support the guide where available. See docs/research/2026-09-29-clp-12-01-deep-review.md No live infrastructure execution."
-    },
-    {
       "id": "posix-2024-recv",
       "title": "POSIX.1-2024 recv",
       "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/recv.html",
@@ -2591,20 +2535,6 @@
       ],
       "last_checked": "2026-12-20",
       "notes": "Official GNU MP 6.3.0 manual HTML page returned HTTP 200 with matching section title. Link maintenance only. Reuse existing source if registered. Previous URL: https://gmplib.org/manual/Initializing-Integers"
-    },
-    {
-      "id": "gmp-rational-functions",
-      "title": "GMP rational functions",
-      "url": "https://gmplib.org/manual/Rational-Number-Functions",
-      "publisher": "GNU Project",
-      "authority_class": 2,
-      "source_type": "product-documentation",
-      "access_model": "public",
-      "supported_exams": [
-        "CLP-12-01"
-      ],
-      "last_checked": "2026-10-28",
-      "notes": "Historical reference. For the current location see gmp-rational-functions-2026-12. September 29 CLP-12-01 deep review: Complete current6.3.0 introduction/canonicalization read. Pure assignment does not canonicalize; arithmetic requires canonical operands. Original 2/20 canonicalized before addition. See docs/research/2026-09-29-clp-12-01-deep-review.md No live infrastructure execution."
     },
     {
       "id": "mpfr-manual",
@@ -12078,20 +12008,6 @@
       "notes": "September 29 GOOGLE-CLOUD-DIGITAL-LEADER deep review: Read quota purpose, allocation/rate/concurrency types, hierarchy and location dimensions. No capacity or financial ceiling inferred. See docs/research/2026-09-29-google-cloud-digital-leader-deep-review.md No live infrastructure execution."
     },
     {
-      "id": "cks134-curriculum-pdf",
-      "title": "CNCF CKS v1.34 curriculum PDF",
-      "url": "https://raw.githubusercontent.com/cncf/curriculum/master/CKS_Curriculum%20v1.34.pdf",
-      "publisher": "CNCF",
-      "authority_class": 2,
-      "source_type": "official-reference",
-      "access_model": "public",
-      "supported_exams": [
-        "CKS"
-      ],
-      "last_checked": "2026-09-29",
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: September 29 CKS deep review: Actual170239byte three-pagePDF fullyread,SHAreceiptretained;26competencies/currentweights matchcanonicalapartfromminorwording/case,despitev1.34filename. RepositorycontentsAPIshowsnootherCKSfilename atcheck. See docs/research/2026-09-29-cks-deep-review.md No live infrastructure execution."
-    },
-    {
       "id": "k8s135-audit-source",
       "title": "Kubernetes 1.35 audit documentation source",
       "url": "https://raw.githubusercontent.com/kubernetes/website/release-1.35/content/en/docs/tasks/debug/debug-cluster/audit.md",
@@ -16868,20 +16784,6 @@
       "notes": "September 28 DOP-C02 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-28-dop-c02-deep-review.md No live infrastructure execution."
     },
     {
-      "id": "aws-proton-retirement",
-      "title": "Proton deprecation and migration",
-      "url": "https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html",
-      "publisher": "AWS",
-      "authority_class": 2,
-      "source_type": "official-reference",
-      "access_model": "public",
-      "supported_exams": [
-        "DOP-C02"
-      ],
-      "last_checked": "2026-10-28",
-      "notes": "Historical reference. For the current location see aws-proton-retirement-2026-12. September 28 DOP-C02 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-28-dop-c02-deep-review.md No live infrastructure execution."
-    },
-    {
       "id": "aws-incidentmanager-availability",
       "title": "Incident Manager availability change",
       "url": "https://docs.aws.amazon.com/incident-manager/latest/userguide/incident-manager-availability-change.html",
@@ -17930,13 +17832,13 @@
       "url": "https://d1.awsstatic.com/training-and-certification/docs-machine-learning-engineer-associate/AWS-Certified-Machine-Learning-Engineer-Associate_Exam-Guide.pdf",
       "publisher": "AWS",
       "authority_class": 1,
-      "source_type": "official-reference",
+      "source_type": "exam-blueprint",
       "access_model": "public",
       "last_checked": "2026-10-28",
       "supported_exams": [
         "MLA-C01"
       ],
-      "notes": "September 28 MLA-C01 deep review: Read candidate/exam contract, all knowledge and70skill bullets and service appendix; version1.0 historical fallback only. See docs/research/2026-09-28-mla-c01-deep-review.md No live infrastructure execution."
+      "notes": "September 28 MLA-C01 deep review: Read candidate/exam contract, all knowledge and70skill bullets and service appendix; version1.0 historical fallback only. See docs/research/2026-09-28-mla-c01-deep-review.md No live infrastructure execution. December 20, 2026. Use the published English C01 PDF for historical scope. Check AWS delivery and language notices separately."
     },
     {
       "id": "aws-ml-clarify-availability",
@@ -30559,20 +30461,6 @@
       "notes": "Adi Leibowitz; published 2026-04-19, updated 2026-08-02; 7 minutes. Deploy/testing example for the standard harness. The blanket claim that Power Platform pipelines cannot gate on tests conflicts with newer official Kit guidance; the guide explicitly corrects it. Authentication assumptions need tenant verification. Public article; author-attributed links and original synthesis only, no code/images copied. CC BY 4.0 notice visible. No exam-integrity concerns found in the reviewed article. Bounded blog-discovery follow-up; no tenant execution or new full objective audit claimed."
     },
     {
-      "id": "ab100-blog-credit-consumption",
-      "title": "Where Are Your Copilot Credits Going? Build a Tenant-Wide View with the Power Platform API",
-      "url": "https://microsoft.github.io/mcscatblog/posts/copilot-credit-consumption-api/",
-      "publisher": "Microsoft Copilot Studio CAT",
-      "authority_class": 5,
-      "source_type": "expert-resource",
-      "access_model": "public",
-      "last_checked": "2026-11-20",
-      "supported_exams": [
-        "AB-100"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: November 20, 2026: The publisher withdrew this article. Use the Power Platform admin-center credit usage export for current reporting. Earlier record: Petros Feleskouras; published 2026-08-25, updated 2026-08-26; 6 minutes. Plan/cost and deploy/monitoring example; community implementation, optional telemetry fields vary by harness. The API reference is authoritative for documented response and pagination. Public article; author-attributed links and original synthesis only, no code/images copied. CC BY 4.0 notice visible. No exam-integrity concerns found in the reviewed article. Bounded blog-discovery follow-up; no tenant execution or new full objective audit claimed."
-    },
-    {
       "id": "ab100-blog-agent-review",
       "title": "Review Before Release: Using Agent Review Tool for Copilot Studio Agents",
       "url": "https://microsoft.github.io/mcscatblog/posts/agent-review-tool/",
@@ -39465,62 +39353,6 @@
       "notes": "Public technical enablement series; select episodes by objective and verify age-sensitive product behavior. September 28 AZ-120 deep review: Landing shell retrieved; no individual video/runtime verified. See docs/research/2026-09-28-az-120-deep-review.md No live infrastructure execution."
     },
     {
-      "id": "az-120-pluralsight-big-picture",
-      "title": "SAP on Azure: The Big Picture",
-      "url": "https://www.pluralsight.com/courses/sap-azure-big-picture",
-      "publisher": "Steve Buchanan via Pluralsight",
-      "authority_class": 5,
-      "source_type": "third-party-training",
-      "access_model": "paid",
-      "last_checked": "2026-09-28",
-      "supported_exams": [
-        "AZ-120"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Pluralsight displayed 1h 28m and a June 5, 2026 update. September 28 AZ-120 deep review: Public title/author/duration/update fields read: Steve Buchanan, 1h28, June 5, 2026. Paid lessons not opened. See docs/research/2026-09-28-az-120-deep-review.md No live infrastructure execution."
-    },
-    {
-      "id": "az-120-pluralsight-building-deploying",
-      "title": "Building and Deploying Azure for SAP Workloads",
-      "url": "https://www.pluralsight.com/courses/building-deploying-azure-sap-workloads",
-      "publisher": "Tim Warner via Pluralsight",
-      "authority_class": 5,
-      "source_type": "third-party-training",
-      "access_model": "paid",
-      "last_checked": "2026-09-28",
-      "supported_exams": [
-        "AZ-120"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Pluralsight displayed 2h 52m and a June 5, 2026 update. September 28 AZ-120 deep review: Public title/author/duration/update fields read: Tim Warner, 2h52, June 5, 2026. Paid lessons not opened. See docs/research/2026-09-28-az-120-deep-review.md No live infrastructure execution."
-    },
-    {
-      "id": "az-120-pluralsight-infrastructure",
-      "title": "Designing and Implementing Azure Infrastructure to Support SAP Workloads",
-      "url": "https://www.pluralsight.com/courses/azure-infrastructure-designing-implementing-sap-workloads-cert",
-      "publisher": "Steve Buchanan via Pluralsight",
-      "authority_class": 5,
-      "source_type": "third-party-training",
-      "access_model": "paid",
-      "last_checked": "2026-09-28",
-      "supported_exams": [
-        "AZ-120"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Pluralsight displayed 1h 14m and a June 5, 2026 update. September 28 AZ-120 deep review: Public title/author/duration/update fields read: Steve Buchanan, 1h14, June 5, 2026. Paid lessons not opened. See docs/research/2026-09-28-az-120-deep-review.md No live infrastructure execution."
-    },
-    {
-      "id": "az-120-pluralsight-hadr",
-      "title": "Designing and Implementing High Availability and Disaster Recovery for SAP Workloads on Azure",
-      "url": "https://www.pluralsight.com/courses/azure-sap-workloads-designing-implementing-ha-disaster-recovery-cert",
-      "publisher": "Roosevelt Wilmot via Pluralsight",
-      "authority_class": 5,
-      "source_type": "third-party-training",
-      "access_model": "paid",
-      "last_checked": "2026-09-28",
-      "supported_exams": [
-        "AZ-120"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Pluralsight displayed 1h 12m and a June 5, 2026 update. September 28 AZ-120 deep review: Public title/author/duration/update fields read: Roosevelt Wilmot, 1h12, June 5, 2026. Paid lessons not opened. See docs/research/2026-09-28-az-120-deep-review.md No live infrastructure execution."
-    },
-    {
       "id": "az-120-oreilly-implementation-guide",
       "title": "SAP on Azure Implementation Guide",
       "url": "https://www.oreilly.com/library/view/sap-on-azure/9781838983987/",
@@ -47874,20 +47706,6 @@
       "notes": "September 28 AB-620 deep review: Direct fetch blocked. Indexed public provider outline inspected: August update, twelve sections, 64 lectures, 9h27. No paid lesson access or coverage/originality verification. See docs/research/2026-09-28-ab-620-deep-review.md No live infrastructure execution."
     },
     {
-      "id": "ab-620-udemy-joshua-practice",
-      "title": "AB-620 Practice Exams: Copilot Studio AI Agent Builder",
-      "url": "https://www.udemy.com/course/ab-620-practice-exams-copilot-studio-ai-agent-builder/",
-      "publisher": "Udemy",
-      "authority_class": 4,
-      "source_type": "independent-assessment",
-      "access_model": "paid",
-      "last_checked": "2026-09-28",
-      "supported_exams": [
-        "AB-620"
-      ],
-      "notes": "Six 60-question tests whose listing states original questions; use only as a secondary readiness signal and resolve conflicts against Microsoft sources. September 28 AB-620 deep review: Direct fetch blocked. Indexed provider outline inspected: six times sixty questions, August update; claimed 100-minute real-exam window conflicts with official 120 minutes. Originality/difficulty not audited. See docs/research/2026-09-28-ab-620-deep-review.md No live infrastructure execution."
-    },
-    {
       "id": "sc-100-blueprint",
       "title": "SC-100 Microsoft Cybersecurity Architect study guide",
       "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100",
@@ -49997,20 +49815,6 @@
       "notes": "Scott Duffy and Jordi Koenderink; four tests/100 questions, updated August 2026, and explicitly states questions are not actual exam items. September 28 SC-500 deep review: Direct blocked; public indexed provider metadata read:August2026,four25-question tests,total100. No questions read or attempted. See docs/research/2026-09-28-sc-500-deep-review.md No live infrastructure execution."
     },
     {
-      "id": "sc-500-pluralsight-az500-legacy",
-      "title": "AZ-500 Microsoft Azure Security Technologies path",
-      "url": "https://www.pluralsight.com/paths/az-500-microsoft-azure-security-technologies",
-      "publisher": "Pluralsight",
-      "authority_class": 3,
-      "source_type": "third-party-training",
-      "access_model": "paid",
-      "last_checked": "2026-11-20",
-      "supported_exams": [
-        "SC-500"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: November 20, 2026: The legacy paid path returns 404. Use the nine-module Microsoft Learn Implement security for AI path for focused SC-500 practice. Earlier record: 12 hours 31 minutes and practice exam listed; retired AZ-500 foundation only, not complete for SC-500 AI/agent scope. September 28 SC-500 deep review: Complete six-entry course/five-lab public list and runtimes read:46h27courseentries,3h30labs=49h57(header50h). Old12h31 was practice entry alone; paid content not viewed. See docs/research/2026-09-28-sc-500-deep-review.md No live infrastructure execution."
-    },
-    {
       "id": "sc-500-oreilly-az500-legacy",
       "title": "Exam AZ-500 Microsoft Azure Security Technologies video",
       "url": "https://www.oreilly.com/library/view/exam-az-500-microsoft/9780137702039/",
@@ -51894,20 +51698,6 @@
         "PL-400"
       ],
       "notes": "Five-day advanced official course linking nine self-paced learning paths. October 28, 2026 learning-resource review: Current course outline still lists five days and developer prerequisites including C#/JavaScript and existing app/flow knowledge. Course landing page only; current module runtimes, class delivery and lab entitlements are separate checks. Public resource text/outline only; no lessons/videos/notebooks or cloud execution."
-    },
-    {
-      "id": "pl-400-official-labs",
-      "title": "MicrosoftLearning PL-400 course labs",
-      "url": "https://github.com/MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer",
-      "publisher": "MicrosoftLearning",
-      "authority_class": 3,
-      "source_type": "official-training",
-      "access_model": "public",
-      "last_checked": "2026-11-20",
-      "supported_exams": [
-        "PL-400"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: November 20, 2026: The GitHub repository, API and GitHub Pages are unavailable. Use the Dataverse plug-in registration walkthrough for targeted historical practice. Earlier record: Public MIT-licensed lab, demo and exercise repository maintained for the official course. October 28, 2026 learning-resource review: Current public repository still publishes official course exercises and declares MIT licensing. Its README says content can change outside the course release schedule. README and public repository metadata inspected; no individual lab or lesson accuracy claim. Existing about 15–30hour planning range remains editorial and was not independently measured. Public resource text/outline only; no lessons/videos/notebooks or cloud execution."
     },
     {
       "id": "pl-400-practice", "title": "PL-400 Practice Assessment", "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-developer-associate/practice/assessment?assessment-type=practice&assessmentId=66&practice-assessment-type=certification", "publisher": "Microsoft Learn", "authority_class": 1, "source_type": "independent-assessment", "access_model": "public", "last_checked": "2026-09-01", "supported_exams": ["PL-400"], "notes": "Free official readiness assessment linked from the credential and study-guide pages."
@@ -55307,20 +55097,6 @@
       "notes": "Current endpoint client and predict interface; reconcile provider-specific managed behavior."
     },
     {
-      "id": "databricks-mlp-whizlabs",
-      "title": "Databricks Certified Machine Learning Professional training and practice",
-      "url": "https://www.whizlabs.com/databricks-certified-machine-learning-professional/",
-      "publisher": "Whizlabs",
-      "authority_class": 4,
-      "source_type": "independent-assessment",
-      "access_model": "paid",
-      "last_checked": "2026-10-28",
-      "supported_exams": [
-        "DATABRICKS-MACHINE-LEARNING-PROFESSIONAL"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Training/practice product verified by title; stable public totals were not exposed, so verify blueprint alignment after sign-in and avoid recalled-question claims."
-    },
-    {
       "id": "databricks-mlp-oreilly-search",
       "title": "O'Reilly search — Databricks MLOps",
       "url": "https://www.oreilly.com/search/?q=Databricks%20MLOps",
@@ -55543,20 +55319,6 @@
       "id": "aws-clf-c02-in-scope-services", "title": "CLF-C02 in-scope AWS services and features", "url": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/clf-02-in-scope-services.html", "publisher": "Amazon Web Services", "authority_class": 1, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-10-28", "supported_exams": ["CLF-C02"], "notes": "Non-exhaustive official in-scope service-category list; service names and capabilities remain volatile."
     },
     {
-      "id": "aws-clf-c02-well-architected",
-      "title": "The pillars of the AWS Well-Architected Framework",
-      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
-      "publisher": "Amazon Web Services",
-      "authority_class": 2,
-      "source_type": "product-documentation",
-      "access_model": "public",
-      "last_checked": "2026-10-28",
-      "supported_exams": [
-        "CLF-C02"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. See aws-clf-c02-well-architected-2026-11. Earlier record: Current six-pillar design-review reference."
-    },
-    {
       "id": "aws-clf-c02-caf", "title": "AWS Cloud Adoption Framework", "url": "https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/welcome.html", "publisher": "Amazon Web Services", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-10-28", "supported_exams": ["CLF-C02"], "notes": "Current business, people, governance, platform, security and operations transformation context."
     },
     {
@@ -55575,10 +55337,32 @@
       "id": "aws-clf-c02-lambda", "title": "AWS Lambda developer guide", "url": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html", "publisher": "Amazon Web Services", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-10-28", "supported_exams": ["CLF-C02"], "notes": "Current event-driven serverless compute overview and responsibility boundary."
     },
     {
-      "id": "aws-clf-c02-containers", "title": "Choosing an AWS container service", "url": "https://docs.aws.amazon.com/decision-guides/latest/containers-on-aws-how-to-choose/containers-on-aws-how-to-choose.html", "publisher": "Amazon Web Services", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-10-28", "supported_exams": ["CLF-C02"], "notes": "Current ECS, EKS and adjacent container-service comparison."
+      "id": "aws-clf-c02-containers",
+      "title": "Choosing an AWS container service",
+      "url": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-container-service.html",
+      "publisher": "Amazon Web Services",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "CLF-C02"
+      ],
+      "notes": "Use the official guide for comparing AWS container services."
     },
     {
-      "id": "aws-clf-c02-storage", "title": "Choosing an AWS storage service", "url": "https://docs.aws.amazon.com/decision-guides/latest/storage-on-aws-how-to-choose/aws-storage-how-to-choose.html", "publisher": "Amazon Web Services", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-10-28", "supported_exams": ["CLF-C02"], "notes": "Current object, block, file and other storage-category decision guide."
+      "id": "aws-clf-c02-storage",
+      "title": "Choosing an AWS storage service",
+      "url": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html",
+      "publisher": "Amazon Web Services",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "CLF-C02"
+      ],
+      "notes": "Use the official guide for choosing AWS storage services."
     },
     {
       "id": "aws-clf-c02-databases", "title": "Choosing an AWS database service", "url": "https://docs.aws.amazon.com/decision-guides/latest/databases-on-aws-how-to-choose/databases-on-aws-how-to-choose.html", "publisher": "Amazon Web Services", "authority_class": 2, "source_type": "product-documentation", "access_model": "public", "last_checked": "2026-10-28", "supported_exams": ["CLF-C02"], "notes": "Current relational, key-value, document, graph and related database decision guide."
@@ -55864,20 +55648,6 @@
       "id":"aws-soa-c03-tutorials-dojo-practice","title":"AWS Certified CloudOps Engineer Associate SOA-C03 practice exams","url":"https://portal.tutorialsdojo.com/courses/aws-certified-cloudops-engineer-associate-practice-exams/","publisher":"Tutorials Dojo","authority_class":4,"source_type":"third-party-training","access_model":"paid","last_checked":"2026-10-28","supported_exams":["SOA-C03"],"notes":"Current page lists randomized, six timed, six review and five domain-based sets with explanations and references."
     },
     {
-      "id": "aws-soa-c03-whizlabs",
-      "title": "AWS Certified CloudOps Engineer Associate SOA-C03 path",
-      "url": "https://www.whizlabs.com/aws-certified-cloudops-engineer-associate/",
-      "publisher": "Whizlabs",
-      "authority_class": 4,
-      "source_type": "third-party-training",
-      "access_model": "paid",
-      "last_checked": "2026-10-28",
-      "supported_exams": [
-        "SOA-C03"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Current course/practice/lab/sandbox route; public counts were not consistently exposed, so duration is a planning estimate."
-    },
-    {
       "id":"aws-dea-c01-blueprint","title":"AWS Certified Data Engineer - Associate DEA-C01 exam guide","url":"https://docs.aws.amazon.com/aws-certification/latest/data-engineer-associate-01/data-engineer-associate-01.html","publisher":"Amazon Web Services","authority_class":1,"source_type":"exam-blueprint","access_model":"public","last_checked":"2026-10-28","supported_exams":["DEA-C01"],"notes":"Canonical version 1.1 four-domain guide, scored/unscored contract and monitored objective source."
     },
     {
@@ -56028,77 +55798,7 @@
       "id":"aws-dva-c02-whizlabs","title":"AWS Certified Developer - Associate DVA-C02 course","url":"https://www.whizlabs.com/aws-developer-associate/","publisher":"Whizlabs","authority_class":4,"source_type":"third-party-training","access_model":"paid","last_checked":"2026-10-28","supported_exams":["DVA-C02"],"notes":"Exact current course page resolves publicly, but stable video/lab/practice totals were not exposed in the review response; verify after access."
     },
     {
-      "id": "aws-mla-c01-blueprint",
-      "title": "AWS Certified Machine Learning Engineer - Associate MLA-C01 exam guide",
-      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01.html",
-      "publisher": "Amazon Web Services",
-      "authority_class": 1,
-      "source_type": "exam-blueprint",
-      "access_model": "public",
-      "last_checked": "2026-09-01",
-      "supported_exams": [
-        "MLA-C01"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Canonical retiring C01 guide with candidate, exam contract, four weighted domains, and links to detailed tasks and service scope."
-    },
-    {
       "id":"aws-mla-c01-certification","title":"AWS Certified Machine Learning Engineer - Associate certification page","url":"https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/","publisher":"Amazon Web Services","authority_class":1,"source_type":"product-documentation","access_model":"public","last_checked":"2026-10-28","supported_exams":["MLA-C01","MLA-C02"],"notes":"Live delivery, price, language, preparation and transition source: English C01 ends September 28; C02 beta registration is open under ME1-C02 with September 29 delivery, 170 minutes, 85 questions, USD 75 and English-only status."
-    },
-    {
-      "id": "aws-mla-c01-domain1",
-      "title": "MLA-C01 Domain 1: Data Preparation for Machine Learning",
-      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain1.html",
-      "publisher": "Amazon Web Services",
-      "authority_class": 1,
-      "source_type": "product-documentation",
-      "access_model": "public",
-      "last_checked": "2026-09-01",
-      "supported_exams": [
-        "MLA-C01"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Official ingestion/storage, transformation/feature-engineering, and integrity/readiness task detail supporting the canonical guide."
-    },
-    {
-      "id": "aws-mla-c01-domain2",
-      "title": "MLA-C01 Domain 2: ML Model Development",
-      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain2.html",
-      "publisher": "Amazon Web Services",
-      "authority_class": 1,
-      "source_type": "product-documentation",
-      "access_model": "public",
-      "last_checked": "2026-09-01",
-      "supported_exams": [
-        "MLA-C01"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Official modeling-approach, training/refinement, and performance-analysis task detail supporting the canonical guide."
-    },
-    {
-      "id": "aws-mla-c01-domain3",
-      "title": "MLA-C01 Domain 3: Deployment and Orchestration of ML Workflows",
-      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain3.html",
-      "publisher": "Amazon Web Services",
-      "authority_class": 1,
-      "source_type": "product-documentation",
-      "access_model": "public",
-      "last_checked": "2026-09-01",
-      "supported_exams": [
-        "MLA-C01"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Official deployment selection, scripted infrastructure, orchestration, CI/CD, testing, retraining, and rollback detail supporting the canonical guide."
-    },
-    {
-      "id": "aws-mla-c01-domain4",
-      "title": "MLA-C01 Domain 4: ML Solution Monitoring, Maintenance, and Security",
-      "url": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-01/machine-learning-engineer-associate-01-domain4.html",
-      "publisher": "Amazon Web Services",
-      "authority_class": 1,
-      "source_type": "product-documentation",
-      "access_model": "public",
-      "last_checked": "2026-09-01",
-      "supported_exams": [
-        "MLA-C01"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Official inference monitoring, infrastructure/cost optimization, and security task detail supporting the canonical guide."
     },
     {
       "id":"aws-mla-c01-mla-c02-blueprint","title":"AWS Certified Machine Learning Engineer - Associate MLA-C02 exam guide","url":"https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html","publisher":"Amazon Web Services","authority_class":1,"source_type":"exam-blueprint","access_model":"public","last_checked":"2026-10-28","supported_exams":["MLA-C02"],"notes":"Canonical initial C02 guide with target candidate, standard-form contract, four weighted domains, detailed skills, service scope and C01 comparison."
@@ -57054,20 +56754,6 @@
       "notes": "Canonical five-domain weighted page and current distribution-independent, two-hour performance assessment; no prerequisite, two-year validity, 12-month eligibility, one retake and two simulator attempts listed."
     },
     {
-      "id": "lf-lfcs-curriculum-path",
-      "title": "LFCS sample curriculum path",
-      "url": "https://training.linuxfoundation.org/wp-content/uploads/2024/10/LFCS.pdf",
-      "publisher": "Linux Foundation",
-      "authority_class": 2,
-      "source_type": "official-training",
-      "access_model": "public",
-      "last_checked": "2026-10-29",
-      "supported_exams": [
-        "LFCS"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Optional official path from free Introduction to Linux through LFS207; three-to-six-month estimate depends on experience. September 29 LFCS deep review: Actual one-page PDF fetched with SHA/page receipt and all text read; optional3–6month course route, not current detailed exam blueprint or mandatory prerequisite. See docs/research/2026-09-29-lfcs-deep-review.md No live infrastructure execution."
-    },
-    {
       "id": "lf-lfcs-lfs207",
       "title": "Linux System Administration Essentials (LFS207)",
       "url": "https://training.linuxfoundation.org/training/linux-system-administration-essentials-lfs207/",
@@ -57201,20 +56887,6 @@
     },
     {
       "id":"cncf-cks-overview","title":"CNCF Certified Kubernetes Security Specialist overview","url":"https://www.cncf.io/training/certification/cks/","publisher":"CNCF","authority_class":1,"source_type":"official-reference","access_model":"public","last_checked":"2026-10-28","supported_exams":["CKS"],"notes":"Official program and prerequisite page, but it still shows earlier 10/15/15 first-three weights. Use the live Linux Foundation v1.35 page for current objective weights until reconciled."
-    },
-    {
-      "id": "cncf-cks-curriculum",
-      "title": "CNCF CKS v1.34 curriculum",
-      "url": "https://github.com/cncf/curriculum/blob/master/CKS_Curriculum%20v1.34.pdf",
-      "publisher": "CNCF",
-      "authority_class": 1,
-      "source_type": "official-reference",
-      "access_model": "public",
-      "last_checked": "2026-10-28",
-      "supported_exams": [
-        "CKS"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Latest publicly named CKS PDF visible in the CNCF curriculum repository is v1.34 while the exam page names v1.35; gap-check and do not use it to override the live page."
     },
     {
       "id":"lf-cks-lfs260","title":"Kubernetes Security Essentials (LFS260)","url":"https://training.linuxfoundation.org/training/kubernetes-security-essentials-lfs260/","publisher":"Linux Foundation","authority_class":2,"source_type":"official-training","access_model":"paid","last_checked":"2026-10-28","supported_exams":["CKS"],"notes":"Official aligned self-paced course with 26–30 hours, hands-on labs and assignments listed; requires strong CKA-level readiness."
@@ -61956,7 +61628,9 @@
       "access_model": "public",
       "last_checked": "2026-09-29",
       "supported_exams": [
-        "SPLK-5001"
+        "SPLK-5001",
+        "SPLK-5002",
+        "SPLK-5003"
       ],
       "notes": "Current product reference for CIM, data models, assets and identities, findings/investigations, detections, dashboards, risk, threat intelligence and response. September 29 SPLK-5001 deep review: Direct HTTP 403 at documentation root. Separate indexed, versioned child articles were read with their own boundaries; full documentation tree not audited. See docs/research/2026-09-29-splk-5001-deep-review.md No live infrastructure execution."
     },
@@ -62056,20 +61730,6 @@
         "SPLUNK-O11Y-METRICS-USER"
       ],
       "notes": "Official tutorial channel named by the blueprint, including the two Introduction to Security Domain videos. Select current playlists by objective gap. September 29 SPLK-5001 deep review: Title/footer only, 176 characters. No playback or complete playlist review; two blueprint-named videos remain optional learning resources. See docs/research/2026-09-29-splk-5001-deep-review.md No live infrastructure execution. September 30 SPLUNK-CORE-USER deep review: Fresh direct response was only176characters of page shell. Shell read; no video, playlist, duration or current catalog reviewed. See docs/research/2026-09-30-splunk-core-user-deep-review.md No live infrastructure execution. September 30 SPLUNK-CORE-POWER-USER deep review: New direct176-character parsed shell equals earlier CoreUser reading; rawHTMLhash differs. No playlist/video/course duration reviewed. See docs/research/2026-09-30-splunk-core-power-user-deep-review.md No live infrastructure execution. September 30 SPLUNK-ADVANCED-POWER-USER deep review: Complete fresh 176-character shell read. No video/playlist/course duration or protected content reviewed. See docs/research/2026-09-30-splunk-advanced-power-user-deep-review.md No live infrastructure execution."
-    },
-    {
-      "id": "pluralsight-splunk-9-security-introduction",
-      "title": "Splunk 9: Introduction to Splunk for Security Detection and Monitoring",
-      "url": "https://www.pluralsight.com/courses/splunk-9-splunk-security-introduction",
-      "publisher": "Pluralsight / Matt Conran",
-      "authority_class": 3,
-      "source_type": "third-party-training",
-      "access_model": "paid",
-      "last_checked": "2026-09-29",
-      "supported_exams": [
-        "SPLK-5001"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: 1h36m January 2026 visual orientation to Splunk security, ES and SOAR. It is a supplement, not complete SPLK-5001 coverage or exam authority. September 29 SPLK-5001 deep review: Full public main and table of contents read: Matt Conran, January 7, 2026, beginner, 1 hour 36 minutes. No paid lesson/trial/interior or complete CDA-alignment verification. See docs/research/2026-09-29-splk-5001-deep-review.md No live infrastructure execution."
     },
     {
       "id": "udemy-complete-splunk-beginner",
@@ -62187,20 +61847,6 @@
         "CISM"
       ],
       "notes": "Official self-paced certification review catalog. Verify that the purchased CISM product matches the November 2026 outline transition; fixed seat times are not exposed. September 29 CISA deep review: Complete public directory read. Featured 2024 CISA course advertises more than 40 modules, five domains and one year of access. No stated single seat-time verification or paid interior; 20–30 hours remains a study estimate. See docs/research/2026-09-29-cisa-deep-review.md No live infrastructure execution. September 29 CISM deep review: Complete public directory read during same-day CISA review and fresh CISM receipt captured. General CISM listing is not proof of a particular purchased edition or November alignment. Separate rendered course listing supplies duration/access metadata. See docs/research/2026-09-29-cism-deep-review.md No live infrastructure execution."
-    },
-    {
-      "id": "cisa-qae-database",
-      "title": "CISA Questions, Answers & Explanations Database",
-      "url": "https://www.isaca.org/store/items/xmxca1712m",
-      "publisher": "ISACA",
-      "authority_class": 1,
-      "source_type": "official-training",
-      "access_model": "paid",
-      "last_checked": "2026-09-29",
-      "supported_exams": [
-        "CISA"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Official 1,070-question pool, explanations, domain planning and three full timed practices with six-month access; estimate 25–45 hours for explanation-led use. September 29 CISA deep review: Old store/items URL returned missing/404 directly despite indexed historical listing. Retained as historical catalog evidence; public guide now uses verified current store2 route. No paid items consumed. See docs/research/2026-09-29-cisa-deep-review.md No live infrastructure execution."
     },
     {
       "id": "cisa-free-practice-quiz",
@@ -64327,20 +63973,6 @@
       "notes": "Free current Tk/Tkinter tutorial for event-driven GUI practice. September 29 PCPP-32-101 deep review: Direct/web retrieval failed. No current tutorial body, linked lessons, duration or full alignment verified. Optional independent resource; primary Python Tkinter contracts control corrected teaching. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution."
     },
     {
-      "id": "pluralsight-python-catalog",
-      "title": "Python Courses and Learning Paths",
-      "url": "https://www.pluralsight.com/browse/software-development/python",
-      "publisher": "Pluralsight",
-      "authority_class": 3,
-      "source_type": "third-party-training",
-      "access_model": "paid",
-      "last_checked": "2026-09-29",
-      "supported_exams": [
-        "PCPP-32-101"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. See pluralsight-python-essentials. Earlier record: Broad Python catalog, not an exact PCPP path. Select 20–35 hours by objective gaps and verify course recency. September 29 PCPP-32-101 deep review: Complete fetched public body read. URL resolves to broad software-development catalog, with Python Foundations2h41m and Python Regular Expressions1h23m among unrelated courses. Not a verified PCPP1 path or a complete subscription-content review; paid interiors not accessed. Removed implication of verified Python path/alignment. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution."
-    },
-    {
       "id": "pced-30-02-syllabus",
       "title": "PCED-30-02 Exam Syllabus",
       "url": "https://pythoninstitute.org/pced-exam-syllabus",
@@ -65523,7 +65155,18 @@
       "id":"splunk-cloud-admin-source-5","title":"service details","url":"https://help.splunk.com/en/splunk-cloud-platform/get-started/service-terms-and-policies/10.5.2605/information-about-the-service/splunk-cloud-platform-service-details","publisher":"Splunk","authority_class":1,"source_type":"product-documentation","access_model":"public","last_checked":"2026-09-02","supported_exams":["SPLUNK-CLOUD-ADMIN"],"notes":"Public product, training, standards or expert reference used for objective-aligned explanation and practice."
     },
     {
-      "id":"splunk-cloud-admin-source-6","title":"monitor files/directories guidance","url":"https://help.splunk.com/splunk-cloud-platform/get-data-in/get-started-getting-data-in/9.2.2406/get-data-from-files-and-directories/monitor-files-and-directories","publisher":"Splunk","authority_class":1,"source_type":"product-documentation","access_model":"public","last_checked":"2026-09-02","supported_exams":["SPLUNK-CLOUD-ADMIN"],"notes":"Public product, training, standards or expert reference used for objective-aligned explanation and practice."
+      "id": "splunk-cloud-admin-source-6",
+      "title": "Monitor files and directories | Splunk Cloud Platform 10.0.2503",
+      "url": "https://help.splunk.com/en/splunk-cloud-platform/get-started/get-data-in/10.0.2503/get-data-from-files-and-directories/monitor-files-and-directories",
+      "publisher": "Splunk",
+      "authority_class": 1,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-20",
+      "supported_exams": [
+        "SPLUNK-CLOUD-ADMIN"
+      ],
+      "notes": "Use the official guide for forwarder-based file monitoring in Splunk Cloud Platform."
     },
     {
       "id":"splunk-cloud-admin-source-7","title":"O'Reilly Splunk Cloud search","url":"https://www.oreilly.com/search/?q=Splunk%20Cloud","publisher":"O'Reilly","authority_class":3,"source_type":"third-party-training","access_model":"paid","last_checked":"2026-09-02","supported_exams":["SPLUNK-CLOUD-ADMIN"],"notes":"Optional changing catalog resource; verify currency, objective coverage and hands-on quality, and reject recalled-question products."
@@ -65685,9 +65328,6 @@
         "SPLUNK-O11Y-METRICS-USER"
       ],
       "notes": "Canonical live certification status, logistics and preparation links."
-    },
-    {
-      "id":"splk-5002-source-1","title":"Splunk Enterprise Security docs","url":"https://help.splunk.com/en/splunk-enterprise-security","publisher":"Splunk","authority_class":1,"source_type":"product-documentation","access_model":"public","last_checked":"2026-09-02","supported_exams":["SPLK-5002","SPLK-5003"],"notes":"Public product, training, standards or expert reference used for objective-aligned explanation and practice."
     },
     {
       "id":"splk-5002-source-2","title":"Splunk SOAR docs","url":"https://help.splunk.com/en/splunk-soar","publisher":"Splunk","authority_class":1,"source_type":"product-documentation","access_model":"public","last_checked":"2026-09-02","supported_exams":["SPLK-5002","SPLK-5003"],"notes":"Public product, training, standards or expert reference used for objective-aligned explanation and practice."
@@ -70451,18 +70091,18 @@
     },
     {
       "id": "az-ssh-direct-centos-stream9-hv-sock-package",
-      "title": "CentOS Stream 9 kernel modules include hv_sock",
-      "url": "https://rpmfind.net/linux/RPM/centos-stream/9/baseos/x86_64/kernel-modules-core-5.14.0-704.el9.x86_64.html",
-      "publisher": "RPMFind",
-      "authority_class": 5,
+      "title": "CentOS Stream 9 BaseOS x86_64 repository metadata",
+      "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/os/repodata/repomd.xml",
+      "publisher": "CentOS Project",
+      "authority_class": 2,
       "source_type": "official-reference",
       "access_model": "public",
-      "last_checked": "2026-11-20",
+      "last_checked": "2026-12-20",
       "supported_exams": [
         "AZ-800",
         "AZ-802"
       ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: November 20, 2026: The old package URL is missing. CentOS Stream 9 BaseOS repository metadata and file lists confirm hv_sock in kernel-modules-core 5.14.0-765.el9.x86_64. Component evidence only. Earlier record: Third-party package-index evidence for one CentOS Stream build; verify the installed signed package and do not treat CentOS Stream as a RHEL support statement."
+      "notes": "Use the BaseOS filelists index to locate a package for the exact kernel build. This index alone cannot confirm hv_sock availability or RHEL support."
     },
     {
       "id": "az-ssh-direct-fedora44-openssh-socket",
@@ -76405,20 +76045,6 @@
       "notes": "October 28 group-04 learning review. Published approximate runtime 30 minutes. Bar-chart previous/running sum/moving average, matrix axis choice and hierarchical reset support inspectable calculation reasoning. Downloaded PBIX was not opened; UI/version availability must be checked. Read scope: Complete textual lab body including Axis, Reset, totals and save steps; screenshots/download not independently inspected. Limits: Public reading only. Requires learner-supplied authorized environment/tools; no lab execution. MIT repository license inspected; no copied lab text/code."
     },
     {
-      "id": "g04-pluralsight-pl900-introduction",
-      "title": "Introduction to Microsoft Power Platform Fundamentals (PL-900)",
-      "url": "https://www.pluralsight.com/courses/intro-microsoft-power-platform-fundamentals-900",
-      "publisher": "Pluralsight / Vlad Catrinescu",
-      "authority_class": 4,
-      "source_type": "commercial-course",
-      "access_model": "paid",
-      "last_checked": "2026-10-28",
-      "supported_exams": [
-        "PL-900"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. Earlier record: Coordinator opened current public landing page and six-item outline: published24min, visible LastUpdatedOct13,2026. Older search lead metadata differed; authored current row uses opened page. Orientation/study-planning fit only; not whole current blueprint, technical behavior evidence or paid-lesson/practice inspection. Replaces recommended404 path; original missing-source observation/history retained."
-    },
-    {
       "id": "g04-examb-desktop-calculated-tables",
       "title": "Create calculated tables in Power BI Desktop",
       "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-calculated-tables",
@@ -78189,20 +77815,6 @@
         "PANW-XSIAM-ENGINEER"
       ],
       "notes": "Current official case timeline/causality reference; keep XDR and Cortex Cloud scopes/entitlements distinct."
-    },
-    {
-      "id": "panw-scm-get-started",
-      "title": "Get Started with Strata Cloud Manager",
-      "url": "https://docs.paloaltonetworks.com/strata-cloud-manager/navigation/get-started",
-      "publisher": "Palo Alto Networks",
-      "authority_class": 1,
-      "source_type": "product-documentation",
-      "access_model": "public",
-      "last_checked": "2026-10-28",
-      "supported_exams": [
-        "PANW-NETWORK-SECURITY-ANALYST"
-      ],
-      "notes": "December 20, 2026: Historical URL unavailable. See panw-scm-get-started-2026-11. Earlier record: Official guidance on folder scope, variables/snippets and push status; verify capability by managed product/service/license."
     },
     {
       "id": "panw-panos-nat-policy-rules",
@@ -80832,20 +80444,6 @@
         "PCAT-31-01"
       ],
       "notes": "Current course page describes intermediate level, six modules, 40+ lessons, 4–5 weeks, free Core and $49 Pro. Study Resources gives a different 30–40-hour estimate. Core/Pro lab-entitlement wording conflicts; confirm access. No interior completed."
-    },
-    {
-      "id": "pcei-practice-store",
-      "title": "PCEI Exam Prep product listing",
-      "url": "https://ums.edube.org/products/pcei-exam-prep",
-      "publisher": "OpenEDG / edube.org",
-      "authority_class": 3,
-      "source_type": "practice-assessment",
-      "access_model": "public",
-      "last_checked": "2026-10-29",
-      "supported_exams": [
-        "PCEI-30-01"
-      ],
-      "notes": "Historical reference. For the current location see pcei-practice-store-2026-12. Linked from issuer credential page; returned 404 on 2026-10-29 while issuer page advertises a $29 practice test as available. Catalog record preserves the unresolved access claim; do not treat as purchasable."
     },
     {
       "id": "python-essentials-1",
