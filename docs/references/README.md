@@ -2,6 +2,8 @@
 
 **December 20, 2026** · Independent AI-assisted review of public issuer materials. **VERIFY CURRENT** terms with the issuer. Human review is pending.
 
+The [provider pages](https://cterpening.github.io/certification-study-library/exams/) include 485 catalog listings across 27 providers. These include exam routes, legacy items and course awards. Featured references below also appear in the catalogs.
+
 Start with a role or platform below. Each linked reference covers one representative credential, a practice scenario and the next item to verify. An active listing does not guarantee an open appointment. Programs with only course awards or unclear enrollment appear separately.
 
 ## Infrastructure, platforms and service management
@@ -56,6 +58,8 @@ These programs are outside the certification totals. Follow the linked provider 
 
 ### Hugging Face — AI Agents Course
 
+Also explore the [Model Context Protocol course](https://huggingface.co/learn/mcp-course/unit0/introduction) for tool integration.
+
 **Course or badge** · Free with a Hugging Face account for project work. Allow 3–4 hours per chapter each week.
 
 The completion certificate requires Unit 1, a use case assignment and the final challenge. The fundamentals award is separate.
@@ -70,7 +74,7 @@ The completion certificate requires Unit 1, a use case assignment and the final 
 
 **Course or badge** · Specialist badge for holders of Media Planning Professional or Media Buying Professional certification. Coursework and an assessment are required.
 
-The badge addresses campaign performance and conversions across Meta products. It does not establish a Llama developer qualification.
+[Meta Blueprint](https://www.facebook.com/business/learn/certification) also lists seven marketing certifications. [Compare the seven paths](https://cterpening.github.io/certification-study-library/exams/meta/#catalog). The badge addresses campaign performance and conversions across Meta products. It does not establish a Llama developer qualification.
 
 **Practice** — Draft two campaign variants with one changed variable. Choose a conversion metric and explain how to compare results.
 

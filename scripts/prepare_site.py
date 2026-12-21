@@ -479,8 +479,8 @@ PROJECT_NAV = (
 )
 
 REVIEW_LABELS = {
-    "ai-generated-draft": "AI-generated draft",
-    "source-validated": "Sources + objectives checked — human review pending",
+    "ai-generated-draft": "Published draft",
+    "source-validated": "Sources + objectives checked",
     "community-reviewed": "Community reviewed",
     "review-required": "Review required",
     "retired": "Retired",
@@ -585,7 +585,7 @@ def visible_vendors(
     if vendors is None:
         ordered_ids = list(dict.fromkeys(str(exam["vendor_id"]) for exam in exams))
         return [{"id": item, "name": vendor_name(item)} for item in ordered_ids]
-    return [vendor for vendor in vendors if str(vendor.get("id")) in used_ids or vendor.get("references") or vendor.get("courses")]
+    return [vendor for vendor in vendors if str(vendor.get("id")) in used_ids or vendor.get("references") or vendor.get("courses") or vendor.get("paths")]
 
 
 def yaml_string(value: str) -> str:
@@ -683,8 +683,12 @@ def render_guide_start(exam: dict[str, object], markdown: str) -> str:
         }
     )
     issue_url = f"{REPOSITORY_URL}/issues/new?{issue_query}"
-    review_status = str(exam["review_status"])
+    review_status = "retired" if exam.get("status") == "retired" else str(exam["review_status"])
     review_label = REVIEW_LABELS.get(review_status, review_status)
+    review_detail = (
+        f' <a href="../../review-queue/#{code.lower()}">See follow-up</a>'
+        if exam["review_status"] == "review-required" else ""
+    )
     podcast_section = {"AZ-900": "azure-fundamentals-az-900", "DP-900": "azure-data-fundamentals-dp-900"}.get(code)
     podcast_link = (
         f' <a href="../../examples/podcasts/#{podcast_section}">Try the {code} practice scenarios.</a>'
@@ -710,7 +714,7 @@ def render_guide_start(exam: dict[str, object], markdown: str) -> str:
   </div>
   <div class="guide-start__facts">
     <div><span>Blueprint checked</span><strong>{escape(str(exam['blueprint_last_checked']))}</strong></div>
-    <div><span>Review state</span><strong>{escape(review_label)}</strong></div>
+    <div><span>Review state</span><strong>{escape(review_label)}</strong>{review_detail}</div>
     <div><span>Guide-only active reading</span><strong>{escape(active_reading_estimate(markdown))}</strong></div>
   </div>
   <p><strong>Prerequisites:</strong> {escape(str(exam['study_prerequisites']))}</p>
@@ -815,7 +819,7 @@ def render_exam_card(
     guide_path = escape(page_prefix + guide_source_path.removesuffix(".md") + "/")
     blueprint = escape(str(exam["study_guide_url"]), quote=True)
     reviewed = escape(str(exam["blueprint_last_checked"]))
-    review_status = str(exam["review_status"])
+    review_status = "retired" if exam.get("status") == "retired" else str(exam["review_status"])
     review_label = escape(REVIEW_LABELS.get(review_status, review_status))
     review_class = escape(review_status)
     change_status = str(exam["upcoming_change_status"])
@@ -936,6 +940,8 @@ def render_homepage(
         summary = []
         if vendor_exams:
             summary.append(f"{len(vendor_exams)} guides · {codes}")
+        if paths := vendor_record.get("paths"):
+            summary.append(f"{len(paths['items'])} catalog listings")
         references = vendor_record.get("references", [])
         if references:
             accreditation_count = sum(map(is_accreditation, references))
@@ -1036,6 +1042,8 @@ def render_catalog(
             vendors=vendors,
         )
         groups += "\n\n" + render_reference_groups(vendor_record, "../", 3)
+        if paths := vendor_record.get("paths"):
+            groups = f"[Browse {len(paths['items'])} catalog listings]({vendor_id}.md#catalog)\n\n" + groups
         sections.append(
             f"""## {vendor} {{#{vendor_id}}}
 
@@ -1060,6 +1068,68 @@ Use global search when you know the concept but not the exam. Use the vendor sec
 
 {chr(10).join(sections)}
 """
+
+
+def public_review_text(markdown):
+    """Keep historical source files intact and omit pending sign-off boilerplate."""
+    markdown = markdown.replace("full technical and human review pending", "full technical review pending")
+    markdown = markdown.replace("A reviewed topic can still have human review pending.",
+                                "A topic review covers only that topic.")
+    markdown = markdown.replace("This same-context AI review leaves human review pending.",
+                                "The same AI context performed this review.")
+    markdown = markdown.replace("A completed AI content review does not satisfy pending human review.",
+                                "AI checks cannot confer community review.")
+    markdown = markdown.replace(" and pending human review", "")
+    markdown = markdown.replace(" is awaiting human review", " is a draft")
+    markdown = markdown.replace("Same-context AI review leaves human review pending.", "The same AI context performed this review.")
+    pending = r"(?:independent )?human review (?:(?:is|remains) )?pending"
+    markdown = re.sub(r"(?:[ \t][—·] |; *|,? (?:with|and) |, )" + pending, "", markdown, flags=re.I)
+    return re.sub(pending + r"\. ?", "", markdown, flags=re.I)
+
+
+def render_queue(exams, records):
+    flagged = [x for x in exams if x["review_status"] == "review-required"]
+    lines = ["# Review queue", "",
+             "We revisit flagged guides against the official outline and dated evidence. "
+             "Follow-up notes describe AI-assisted comparisons. They do not establish current booking, "
+             "live product testing or a full validation pass.", "",
+             f"[Report a correction]({REPOSITORY_URL}/issues/new/choose) · "
+             "[Review labels](../docs/ABOUT.md#what-the-review-labels-mean)", ""]
+    for retired, title in [(False, "Study guides"), (True, "Archive maintenance")]:
+        group = [x for x in flagged if (x["status"] == "retired") == retired]
+        lines.extend([f"## {title} ({len(group)})", ""])
+        for exam in sorted(group, key=lambda x: (x["upcoming_change_status"] != "scheduled",
+                                                 x["status"] != "changing", x["code"])):
+            code = exam["code"]
+            lines.extend([f"### {code} {{#{code.lower()}}}", "",
+                          f"[{exam['title']}](../{exam['guide_path']}) · [Official outline]({exam['study_guide_url']})", ""])
+            if code in records:
+                rec = records[code]
+                lines.extend([f"**Follow-up · {rec['date']}** — {rec['checked']} "
+                              f"[Evidence]({REPOSITORY_URL}/blob/main/{rec['evidence']})", "",
+                              f"**Next check** — {rec['remaining']}", ""])
+            else:
+                lines.extend(["Compare the latest issuer material with the guide and record any differences.", ""])
+    return "\n".join(lines)
+
+
+def render_paths(paths):
+    """Catalog rows include alternate routes and course awards outside guide counts."""
+    items = paths["items"]
+    lines = ["## Catalog listings {#catalog}", "",
+             f"[Issuer catalog]({paths['catalog']}) · {paths['observed']} · {len(items)} listings", "",
+             paths["scope"], "",
+             "Identifiers may name an exam or a credential. Listed means the issuer names the route. "
+             "Confirm eligibility and registration before paying.", ""]
+    groups = defaultdict(list)
+    for item in items:
+        groups[item["group"]].append(item)
+    for group, rows in groups.items():
+        lines.extend([f"### {group}", "", "| Path | Identifier | Status |", "|---|---|---|"])
+        for row in rows:
+            lines.append(f"| [{row['title']}]({row['url']}) | {row['code'] or '—'} | {row['status'].title()} |")
+        lines.append("")
+    return "\n".join(lines)
 
 
 def render_vendor_catalog(
@@ -1087,6 +1157,11 @@ def render_vendor_catalog(
     if any(item["reference"].get("section", "partner-ai") == "partner-ai" for item in refs):
         intro += " [Compare access requirements](../docs/partner-ai/README.md)."
     groups += "\n\n" + render_reference_groups(vendor_record, "../../", 2)
+    if paths := vendor_record.get("paths"):
+        if not groups.strip():
+            intro = "Check eligibility on the issuer’s site."
+        intro += f" [Browse {len(paths['items'])} catalog listings](#catalog)."
+        groups += "\n\n" + render_paths(paths)
     return f"""---
 title: {title}
 description: Browse independent certification study resources for {vendor}.
@@ -1201,6 +1276,7 @@ def render_nav(
         "nav:",
         "  - Home: index.md",
         "  - Certification inventory: certifications/index.md",
+        "  - Review queue: review-queue/index.md",
         "  - Provider research and watchlist: docs/references/README.md",
         "  - Study guides:",
         "      - Browse all: exams/index.md",
@@ -1302,6 +1378,7 @@ def render_certification_inventory(
             "title, or provider."
         ),
         "",
+        "For broader coverage, [browse provider catalogs](../exams/index.md). These include alternate routes, certificates and legacy listings that can overlap this inventory.", "",
         "[Browse the published study guides](../exams/index.md) · [How this inventory is maintained](../docs/CERTIFICATION-INVENTORY.md)",
         "",
     ]
@@ -1420,6 +1497,10 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
         published_sources.extend(stage_guide_diagrams(root, docs_dir, exam, guide_markdown))
 
     attach_references(vendors, certifications)
+    paths = read_json(root / "config/provider-paths.json")
+    for vendor in vendors:
+        if vendor["id"] in paths:
+            vendor["paths"] = paths[vendor["id"]]
     for relative_path in (*PUBLIC_DOCUMENTS, *reference_documents(vendors)):
         if relative_path in published_sources:
             continue
@@ -1465,6 +1546,17 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
             render_collection_page(collection, exams_by_code, vendors),
             encoding="utf-8",
         )
+
+    queue_dir = docs_dir / "review-queue"
+    queue_dir.mkdir()
+    records = read_json(root / "data/guide-follow-ups.json")
+    (queue_dir / "index.md").write_text(render_queue(exams, records), encoding="utf-8")
+    for page in docs_dir.rglob("*"):
+        if page.suffix not in {".md", ".svg", ".txt"}:
+            continue
+        source = page.read_text(encoding="utf-8")
+        if "human review" in source.lower():
+            page.write_text(public_review_text(source), encoding="utf-8")
 
     assets_source = website_dir / "assets"
     shutil.copytree(assets_source, docs_dir / "assets")

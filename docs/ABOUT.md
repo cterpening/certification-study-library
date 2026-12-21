@@ -6,23 +6,21 @@ Chris is an Azure-focused infrastructure architect and engineer who works as a c
 
 Every study guide is generated or substantially developed with AI. The project's automated and AI-assisted checks can confirm objective mapping, citation coverage, volatility labels, registered links, and policy compliance, but they cannot replace practitioner judgment. Chris reviews the certification he is studying at a given time rather than reviewing every guide in the library. A guide has complete human review only when it is explicitly labeled **Community reviewed**.
 
-The project began with GitHub and Microsoft certifications and now also covers HashiCorp credentials. Its goal is not to collect the most pages or prescribe one learning style. It is to make each published objective easier to understand, apply, verify, and revisit as products and blueprints change.
-
-## Current maturity
-
-The site is a working public library under active expansion. Published guides have complete objective maps and have passed the repository's sources-and-objectives quality gate. The catalog, source records, objective snapshots, automated checks, and deployment workflow are operational.
-
-Independent practitioner review is still in progress. GH-300, AZ-104, and Terraform Associate (004) are the first flagship guides for which the project is seeking complete external review. A guide must not be presented as **Community reviewed** until that review is recorded.
-
 ## What the review labels mean
 
-| Displayed state | What it establishes | What it does not establish |
-|---|---|---|
-| AI-generated draft | Public-source synthesis exists | Complete source, objective, or human review |
-| Sources + objectives checked — human review pending | Objective coverage, citations, volatility labels, tracked links, and exam-integrity checks passed for the dated baseline | Independent human endorsement or a guarantee that every explanation is correct |
-| Community reviewed | A contributor reviewed the complete guide in addition to the sources-and-objectives gate | Vendor endorsement or permanent currency |
-| Review required | A monitored source changed after the last accepted baseline | That the guide is unusable; the changed area needs inspection |
-| Retired | The credential is no longer active | That every underlying product concept is obsolete |
+A guide can be live while checks are still underway. Labels describe the evidence for the current version. A second pass can find an unresolved question, so counting passes alone would be misleading.
+
+| Label | How to use it |
+|---|---|
+| Published draft | This AI-assisted guide is available to read. The full set of source and objective checks is incomplete. Start with the official outline. |
+| Sources + objectives checked | The dated version passed checks for coverage, citations, changing details, tracked links and exam integrity. Check the date before relying on product behavior. |
+| Review required | Something changed or a question remains open. The [review queue](https://cterpening.github.io/certification-study-library/review-queue/) shows what a follow-up checked and what still needs attention. |
+| Community reviewed | A contributor also reviewed the entire guide and recorded the result. |
+| Retired | The exam is closed. Use the guide for historical context and check for a replacement before studying. |
+
+A provider listing or a source link is a starting point. It carries no guide review rating. **Follow-up** on the review queue means a later comparison with recorded evidence. A working link alone cannot confirm an explanation or a lab.
+
+Anyone can [open a GitHub issue](https://github.com/cterpening/certification-study-library/issues/new/choose). Include the exam code or page, the passage in question and an official link if available. Please leave out actual exam questions and private account details.
 
 The linked official vendor blueprint remains authoritative in every state. The detailed [validation records](SOURCE-VALIDATION.md) show exactly what the project checked, and the [source-quality policy](SOURCE-QUALITY.md) explains which evidence is acceptable.
 

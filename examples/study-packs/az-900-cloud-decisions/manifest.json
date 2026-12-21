@@ -13,7 +13,7 @@
   "objective_path": "data/objective-snapshots/az-900-official-objectives.txt",
   "content_path": "data/study-content/az-900-cloud-decisions.json",
   "input_fingerprints": {
-    "config/exams.json": "1432cbbd8ae306badf6889351b4667f3701c836d9398f91fa1d3397dfd61a3a3",
+    "config/exams.json": "171440b71fc95d519c7860e29f01237c16bc376232183ed96b7f101b8c938bb4",
     "data/objective-snapshots/az-900-official-objectives.txt": "8b4c89d325b3ce339eb881aa2dc4b251888e6d7a07d6351d81bcc2123b1c4449",
     "data/objective-snapshots/az-900-official-status.json": "0f30a5d589be04e1a7b6ed102fa537494796db50e4160607f8e49199d1c2eb0a",
     "data/source-health.json": "403fe3de8a698db4fb5cd50d8e8d315fee775f2625dd45dba34fcb16e2a7a40b",

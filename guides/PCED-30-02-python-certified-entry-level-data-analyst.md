@@ -6,14 +6,14 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-11-23
+last_verified: 2026-12-20
 upcoming_change_status: none-announced
 upcoming_change_checked: 2026-10-29
 ---
 
 # PCED-30-02 Certified Entry-Level Data Analyst with Python Study Guide
 
-**Review status.** The November 23 check covered the published exam information and the resources updated below. The previous full source review is historical. Full validation of this revision is pending.
+**Review status.** The December 20 follow-up compared the syllabus blocks and standalone practice listing with this guide. The previous full source review is historical. Full validation of this revision is pending.
 
 > **Independent AI-assisted resource — HISTORICAL SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** Validate this guide against the [official PCED syllabus](https://pythoninstitute.org/pced-exam-syllabus), rechecked October 29, 2026.
 
@@ -24,7 +24,7 @@ upcoming_change_checked: 2026-10-29
 
 The active version is **30-02**. The exam page says already-issued 30-01 vouchers may still be redeemed despite that version's retirement; verify the code attached to a voucher. The current syllabus gives each item a maximum of one point and reports a normalized percentage. The four weights are not four separate passing thresholds. No official questions or current partial-credit rules were accessed.
 
-**VERIFY CURRENT — November 23, 2026.** The October 29 store descriptions listed a USD 29 practice-only kit with up to ten launches per test and a USD 95 exam/retake/practice bundle with five. They listed 12-month voucher validity. Both product destinations now return 404 to the public client. The [PCED credential page](https://pythoninstitute.org/pced) advertises practice options. Confirm current availability, account profile, voucher validity and launch limits for the product you intend to use.
+**VERIFY CURRENT — December 20, 2026.** The November check found a broken store link. The [standalone PCED practice kit](https://ums.edube.org/products/0-pi-pced-p) lists two practice tests with up to ten launches each. Purchase and activation remain untested. Check price, validity and account requirements on the [PCED credential page](https://pythoninstitute.org/pced) and at checkout. Exam bundles may have different limits.
 
 ## How to use this guide
 
@@ -821,7 +821,7 @@ This is not a complete list. Choose one foundation path, reproduce the workbook,
 | [PD101 public course outline](https://edube.org/study/pd101) | Associated with PCED; Core lessons/module tests free; no formal prerequisite; English | Provider: 5 weeks at about 1 hour/day |
 | [PD101 Pro courseware](https://ums.edube.org/products/pi-pd101-courseware) | USD 49 public offer; interactive work, quizzes/labs/projects and diploma; minimum 12-month access after redemption; no enrolled interior inspected | Provider: same 5-week course outline; individual progress varies |
 | [Vendor PD101 overview](https://pythoninstitute.org/python-for-data-analytics-101) | Partly readable indexed page; public Edube/store bodies provide the fuller observed details | Do not infer lesson completion or unrestricted free access to Pro features |
-| [PCED issuer guidance on practice tests](https://pythoninstitute.org/pced) | The issuer lists a practice option. Current standalone price and launch limits remain unverified. | Allow 4–7 hours for practice and remediation (library estimate). |
+| [PCED issuer guidance on practice tests](https://pythoninstitute.org/pced) | The standalone listing advertises up to ten launches per test. Verify current price and bundle terms. Purchase and redemption were not tested. | Allow 4–7 hours for practice and remediation (library estimate). |
 | [PCED issuer guidance on exam bundles](https://pythoninstitute.org/pced) | Check whether the available bundle includes an exam attempt, a retake and practice access. Current entitlements remain unverified. | No measured exam-preparation duration |
 | [NumPy quickstart](https://numpy.org/doc/stable/user/quickstart.html) | Free primary documentation; select arrays, aggregation, indexing and copies | Author budget: 4–8 hours |
 | [Cisco Data Analytics Essentials](https://www.netacad.com/courses/data-analytics-essentials) | Response was a short application shell; current course contents/duration not verified | Verify current listing; prior 30-hour estimate removed |
