@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Added legacy Splunk Enterprise Security Administrator, IT Service Intelligence Administrator and SOAR Automation Developer guides. Each links the frozen exam blueprint separately from version-specific product documentation.
+
 - December 21, 2026: Added separate guides for AWS DVA-C03, SAP-C03, three Python Institute editions, Terraform Professional 002, Security+ SY0-801 and the announced GES-C03. Older editions remain available.
 
 - December 21, 2026: Added a VCDX Architect portfolio and workshop guide plus five VMware legacy guides. Historical editions are labeled separately from current paths.

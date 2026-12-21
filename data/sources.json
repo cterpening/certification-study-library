@@ -5774,7 +5774,8 @@
       "source_type": "official-documentation",
       "access_model": "public",
       "supported_exams": [
-        "SPLK-5001"
+        "SPLK-5001",
+        "SPLUNK-ES-ADMIN"
       ],
       "last_checked": "2026-09-29",
       "notes": "September 29 SPLK-5001 deep review: Direct HTTP 403; complete indexed main lines 499–594 read including entity fields, normalized identities, context zones and evidence drilldown. Some user/system examples appear swapped; not copied as authoritative labels. Installed identity mapping and field semantics unverified. See docs/research/2026-09-29-splk-5001-deep-review.md No live infrastructure execution."
@@ -64973,7 +64974,8 @@
       "access_model": "public",
       "last_checked": "2026-10-29",
       "supported_exams": [
-        "SPLUNK-CORE-POWER-USER"
+        "SPLUNK-CORE-POWER-USER",
+        "SPLUNK-ES-ADMIN"
       ],
       "notes": "Current CIM concepts, normalization and add-on reference. September 30 SPLUNK-CORE-POWER-USER deep review: Direct retrieval failed DNS. Existing versioned reference retained, but its body was not freshly read. No UI, knowledge-object, CIM or runtime validation; next-pass verification remains explicit. See docs/research/2026-09-30-splunk-core-power-user-deep-review.md No live infrastructure execution."
     },
@@ -65379,16 +65381,52 @@
       "id":"splk-5002-detection-overview-8-5","title":"ES 8.5 detection overview","url":"https://help.splunk.com/en/splunk-enterprise-security-8/administer/8.5/detections/use-detections-to-search-for-threats-in-splunk-enterprise-security","publisher":"Splunk","authority_class":1,"source_type":"product-documentation","access_model":"public","last_checked":"2026-09-30","supported_exams":["SPLK-5002"],"notes":"Selected output-type statements read through indexed public page; compare with creation instructions because vendor wording conflicts."
     },
     {
-      "id":"splk-5002-create-detection-8-5","title":"ES 8.5 create event-based detections","url":"https://help.splunk.com/en/splunk-enterprise-security-8/administer/8.5/detections/create-event-based-detections-in-splunk-enterprise-security","publisher":"Splunk","authority_class":1,"source_type":"product-documentation","access_model":"public","last_checked":"2026-09-30","supported_exams":["SPLK-5002"],"notes":"Selected output-type and trigger sections read through indexed public page; conflicting same-version wording retained as a runtime follow-up."
+      "id": "splk-5002-create-detection-8-5",
+      "title": "ES 8.5 create event-based detections",
+      "url": "https://help.splunk.com/en/splunk-enterprise-security-8/administer/8.5/detections/create-event-based-detections-in-splunk-enterprise-security",
+      "publisher": "Splunk",
+      "authority_class": 1,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-09-30",
+      "supported_exams": [
+        "SPLK-5002",
+        "SPLUNK-ES-ADMIN"
+      ],
+      "notes": "Selected output-type and trigger sections read through indexed public page; conflicting same-version wording retained as a runtime follow-up."
     },
     {
       "id":"splk-5002-es-8-0-limitations","title":"ES 8.0 release limitations","url":"https://help.splunk.com/en/splunk-enterprise-security-8/release-notes-and-resources/8.0/splunk-enterprise-security-release-notes/limitations","publisher":"Splunk","authority_class":1,"source_type":"product-documentation","access_model":"public","last_checked":"2026-09-30","supported_exams":["SPLK-5002"],"notes":"Selected pairing and timestamp limitations read through indexed public page; applies to stated release only."
     },
     {
-      "id":"splk-5002-es-8-6-compatibility","title":"ES 8.6 compatibility matrix","url":"https://help.splunk.com/en/splunk-enterprise-security-8/release-notes-and-resources/8.6/splunk-enterprise-security-release-notes/compatibility-and-regional-availability","publisher":"Splunk","authority_class":1,"source_type":"product-documentation","access_model":"public","last_checked":"2026-09-30","supported_exams":["SPLK-5002"],"notes":"Selected ES 8.5+ SOAR pairing matrix read through indexed public page; version, region and topology conditions apply."
+      "id": "splk-5002-es-8-6-compatibility",
+      "title": "ES 8.6 compatibility matrix",
+      "url": "https://help.splunk.com/en/splunk-enterprise-security-8/release-notes-and-resources/8.6/splunk-enterprise-security-release-notes/compatibility-and-regional-availability",
+      "publisher": "Splunk",
+      "authority_class": 1,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-09-30",
+      "supported_exams": [
+        "SPLK-5002",
+        "SPLUNK-ES-ADMIN"
+      ],
+      "notes": "Selected ES 8.5+ SOAR pairing matrix read through indexed public page; version, region and topology conditions apply."
     },
     {
-      "id":"splk-5002-soar-cloud-playbooks","title":"SOAR Cloud playbook guidance","url":"https://help.splunk.com/en/splunk-soar/soar-cloud/develop-apps/build-playbooks/introduction-to-splunk-soar-playbooks/use-playbooks-to-automate-analyst-workflows-in-splunk-soar-cloud","publisher":"Splunk","authority_class":1,"source_type":"product-documentation","access_model":"public","last_checked":"2026-09-30","supported_exams":["SPLK-5002"],"notes":"Selected playbook restart and Python compatibility boundaries read through indexed public page; no playbook executed."
+      "id": "splk-5002-soar-cloud-playbooks",
+      "title": "SOAR Cloud playbook guidance",
+      "url": "https://help.splunk.com/en/splunk-soar/soar-cloud/develop-apps/build-playbooks/introduction-to-splunk-soar-playbooks/use-playbooks-to-automate-analyst-workflows-in-splunk-soar-cloud",
+      "publisher": "Splunk",
+      "authority_class": 1,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-09-30",
+      "supported_exams": [
+        "SPLK-5002",
+        "SPLUNK-SOAR-AUTOMATION-DEVELOPER"
+      ],
+      "notes": "Selected playbook restart and Python compatibility boundaries read through indexed public page; no playbook executed."
     },
     {
       "id": "splk-5003-source-1",
@@ -80483,7 +80521,10 @@
       "supported_exams": [
         "SPLUNK-ADVANCED-POWER-USER",
         "SPLUNK-CORE-POWER-USER",
-        "SPLUNK-CORE-USER"
+        "SPLUNK-CORE-USER",
+        "SPLUNK-ES-ADMIN",
+        "SPLUNK-ITSI-ADMIN",
+        "SPLUNK-SOAR-AUTOMATION-DEVELOPER"
       ],
       "notes": "Official program PDF checked 2026-10-29. States coursework recertification ended 2026-03-01 and lists three Legacy certifications that do not include the three Core credentials."
     },
@@ -84242,6 +84283,216 @@
         "GES-C03"
       ],
       "notes": "Issuer scope and assessment. Use product documentation separately for behavior."
+    },
+    {
+      "id": "splunk-splunk-es-admin-splunk-enterprise-security-certified-316f1990",
+      "title": "SPLUNK-ES-ADMIN Splunk Enterprise Security Certified Admin (Legacy)",
+      "url": "https://www.splunk.com/en_us/training/certification-track/splunk-es-certified-admin.html",
+      "publisher": "Splunk",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-ES-ADMIN"
+      ],
+      "notes": "Issuer scope and assessment. Use product documentation separately for behavior."
+    },
+    {
+      "id": "splunk-splunk-enterprise-security-certified-admin-legacy-leg-01d161f2",
+      "title": "Splunk Enterprise Security Certified Admin (Legacy) legacy exam blueprint",
+      "url": "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-es-admin.pdf",
+      "publisher": "Splunk",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-ES-ADMIN"
+      ],
+      "notes": "Legacy weighted domain list and public exam details."
+    },
+    {
+      "id": "splunk-splunk-itsi-admin-splunk-it-service-intelligence-cert-b1511541",
+      "title": "SPLUNK-ITSI-ADMIN Splunk IT Service Intelligence Certified Admin (Legacy)",
+      "url": "https://www.splunk.com/en_us/training/certification-track/splunk-itsi-certified-admin.html",
+      "publisher": "Splunk",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-ITSI-ADMIN"
+      ],
+      "notes": "Issuer scope and assessment. Use product documentation separately for behavior."
+    },
+    {
+      "id": "splunk-splunk-it-service-intelligence-certified-admin-legacy-39616ed1",
+      "title": "Splunk IT Service Intelligence Certified Admin (Legacy) legacy exam blueprint",
+      "url": "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-itsi-admin.pdf",
+      "publisher": "Splunk",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-ITSI-ADMIN"
+      ],
+      "notes": "Legacy weighted domain list and public exam details."
+    },
+    {
+      "id": "splunk-create-a-single-service-in-itsi-ee408933",
+      "title": "Create a single service in ITSI",
+      "url": "https://help.splunk.com/en/splunk-it-service-intelligence/splunk-it-service-intelligence/visualize-and-assess-service-health/5.0/create-services/create-a-single-service-in-itsi",
+      "publisher": "Splunk",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-ITSI-ADMIN"
+      ],
+      "notes": "ITSI 5.0. Confirm role and module availability in the target environment."
+    },
+    {
+      "id": "splunk-creating-key-performance-indicators-in-itsi-4bf7a374",
+      "title": "Creating key performance indicators in ITSI",
+      "url": "https://help.splunk.com/en/splunk-it-service-intelligence/splunk-it-service-intelligence/visualize-and-assess-service-health/4.21/create-kpis/overview-of-creating-kpis-in-itsi",
+      "publisher": "Splunk",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-ITSI-ADMIN"
+      ],
+      "notes": "ITSI 4.21. Verify scheduling, time zone and threshold options for the installed release."
+    },
+    {
+      "id": "splunk-investigate-business-service-degradation-311bac63",
+      "title": "Investigate business service degradation",
+      "url": "https://help.splunk.com/en/splunk-it-service-intelligence/splunk-it-service-intelligence/visualize-and-assess-service-health/4.19/create-services/monitor-business-service-degradation-and-identify-the-root-cause",
+      "publisher": "Splunk",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-ITSI-ADMIN"
+      ],
+      "notes": "ITSI 4.19 walkthrough. A coincident spike alone cannot prove causation."
+    },
+    {
+      "id": "splunk-splunk-itsi-glass-table-editor-144b3497",
+      "title": "Splunk ITSI glass table editor",
+      "url": "https://help.splunk.com/en/splunk-it-service-intelligence/splunk-it-service-intelligence/visualize-and-assess-service-health/4.19/glass-tables/overview-of-the-glass-table-editor-in-itsi",
+      "publisher": "Splunk",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-ITSI-ADMIN"
+      ],
+      "notes": "Version-specific editor behavior."
+    },
+    {
+      "id": "splunk-splunk-itsi-glass-table-editor-fd39f560",
+      "title": "ITSI episode review 4.21",
+      "url": "https://help.splunk.com/en/splunk-it-service-intelligence/splunk-it-service-intelligence/detect-and-act-on-notable-events/4.21/episode-review/overview-of-episode-review-in-itsi",
+      "publisher": "Splunk",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-ITSI-ADMIN"
+      ],
+      "notes": "Version-specific editor behavior."
+    },
+    {
+      "id": "splunk-splunk-itsi-glass-table-editor-d0007457",
+      "title": "ITSI deep dives 4.18",
+      "url": "https://help.splunk.com/en/splunk-it-service-intelligence/splunk-it-service-intelligence/visualize-and-assess-service-health/4.18/deep-dives/overview-of-deep-dives-in-itsi",
+      "publisher": "Splunk",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-ITSI-ADMIN"
+      ],
+      "notes": "Version-specific editor behavior."
+    },
+    {
+      "id": "splunk-splunk-itsi-glass-table-editor-ea303eff",
+      "title": "ITSI KPI anomaly detection 5.0",
+      "url": "https://help.splunk.com/en/splunk-it-service-intelligence/splunk-it-service-intelligence/visualize-and-assess-service-health/5.0/kpi-alerting/apply-anomaly-detection-to-a-kpi-in-itsi",
+      "publisher": "Splunk",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-ITSI-ADMIN"
+      ],
+      "notes": "Version-specific editor behavior."
+    },
+    {
+      "id": "splunk-splunk-soar-automation-developer-splunk-soar-certifie-d9aaef0c",
+      "title": "SPLUNK-SOAR-AUTOMATION-DEVELOPER Splunk SOAR Certified Automation Developer (Legacy)",
+      "url": "https://www.splunk.com/en_us/training/certification-track/splunk-soar-certified-automation-developer.html",
+      "publisher": "Splunk",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-SOAR-AUTOMATION-DEVELOPER"
+      ],
+      "notes": "Issuer scope and assessment. Use product documentation separately for behavior."
+    },
+    {
+      "id": "splunk-splunk-soar-certified-automation-developer-legacy-leg-8e86c5d7",
+      "title": "Splunk SOAR Certified Automation Developer (Legacy) legacy exam blueprint",
+      "url": "https://www.splunk.com/en_us/pdfs/training/splunk-test-blueprint-soar-automation-developer.pdf",
+      "publisher": "Splunk",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-SOAR-AUTOMATION-DEVELOPER"
+      ],
+      "notes": "Legacy weighted domain list and public exam details."
+    },
+    {
+      "id": "splunk-using-data-preview-in-the-soar-playbook-editor-43daa63c",
+      "title": "Using Data Preview in the SOAR playbook editor",
+      "url": "https://help.splunk.com/en/splunk-soar/soar-on-premises/build-playbooks/8.7.0/use-the-playbook-editor-to-create-and-view-playbooks-to-automate-analyst-workflows/use-data-preview-to-build-test-and-edit-splunk-soar-on-premises-playbooks",
+      "publisher": "Splunk",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-SOAR-AUTOMATION-DEVELOPER"
+      ],
+      "notes": "On-premises 8.7.0. Check Enterprise Security pairing and playbook type before relying on preview inputs."
+    },
+    {
+      "id": "splunk-debug-playbooks-in-splunk-soar-8df60f8e",
+      "title": "Debug playbooks in Splunk SOAR",
+      "url": "https://help.splunk.com/en/splunk-soar/soar-on-premises/build-playbooks/6.2.2/manage-playbooks-and-playbook-settings/debug-playbooks-in-splunk-soar-on-premises",
+      "publisher": "Splunk",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SPLUNK-SOAR-AUTOMATION-DEVELOPER"
+      ],
+      "notes": "On-premises 6.2.2. Debugging executes the playbook. Use only inert test actions in an authorized sandbox and exclude secrets from logs."
     }
   ]
 }
