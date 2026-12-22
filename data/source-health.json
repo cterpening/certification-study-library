@@ -102280,6 +102280,285 @@
       "duration_signals": [],
       "signal_fingerprint": "",
       "error": ""
+    },
+    {
+      "id": "sap-act-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1",
+      "checked_at": "2026-12-22T02:46:12+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Project Manager - SAP Activate",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "12808763ae75a79ce81c259bf932daea97b3e75e85f4402456cbc001561add3a",
+      "error": ""
+    },
+    {
+      "id": "sap-act-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/discovering-sap-activate-implementation-tools-and-methodology",
+      "checked_at": "2026-12-22T02:46:12+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/discovering-sap-activate-implementation-tools-and-methodology",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Discovering SAP Activate - Implementation Tools and Methodology",
+      "canonical_url": "https://learning.sap.com/learning-journeys/discovering-sap-activate-implementation-tools-and-methodology",
+      "duration_signals": [],
+      "signal_fingerprint": "d993fddfbaf30059a1eddfc84d71204ef1d70dcef2f6bc417fa82f75988c771e",
+      "error": ""
+    },
+    {
+      "id": "sap-actai-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-specialist-project-manager-sap-activate-for-agile-implementation-management-1",
+      "checked_at": "2026-12-22T02:46:57+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-specialist-project-manager-sap-activate-for-agile-implementation-management-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Project Manager - SAP Activate for Agile Implemen",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-specialist-project-manager-sap-activate-for-agile-implementation-management-1",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "0b4bbadc9476ca1e8186c4f6774ae5f9d1fd1940f77efe037c08088afb6d5cb1",
+      "error": ""
+    },
+    {
+      "id": "sap-actai-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/discovering-sap-activate-agile-project-delivery",
+      "checked_at": "2026-12-22T02:47:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/discovering-sap-activate-agile-project-delivery",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Discovering SAP Activate - Agile Project Delivery",
+      "canonical_url": "https://learning.sap.com/learning-journeys/discovering-sap-activate-agile-project-delivery",
+      "duration_signals": [],
+      "signal_fingerprint": "6db88390f34a5b4a39046326c793e4e5f5984f0cc3a920201d710d5e4f9dff45",
+      "error": ""
+    },
+    {
+      "id": "sap-bcbtm-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-transformation-management-solutions",
+      "checked_at": "2026-12-22T02:46:15+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-transformation-management-solutions",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Positioning Business Transformation Management So",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-transformation-management-solutions",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "70a902fc210fb36a659941217ded321189654edc412a520a1b1b5a022908c948",
+      "error": ""
+    },
+    {
+      "id": "sap-bcbtm-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/positioning-business-transformation-management-solutions",
+      "checked_at": "2026-12-22T02:46:18+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/positioning-business-transformation-management-solutions",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Positioning Business Transformation Management Solutions",
+      "canonical_url": "https://learning.sap.com/learning-journeys/positioning-business-transformation-management-solutions",
+      "duration_signals": [],
+      "signal_fingerprint": "79c11097afff9bcb7c2a53bf9b95fd4e036ea17668e854be633ad35c388f2f81",
+      "error": ""
+    },
+    {
+      "id": "sap-bcepr-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-sap-certified-associate-selling-sap-cloud-erp-private",
+      "checked_at": "2026-12-22T02:46:21+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-sap-certified-associate-selling-sap-cloud-erp-private",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Positioning and Selling SAP Cloud ERP Private",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-sap-certified-associate-selling-sap-cloud-erp-private",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "1b26f096f1f32ea6430dbc48bbdc4039bc3b3cc0b30f343f47aa47101d42e705",
+      "error": ""
+    },
+    {
+      "id": "sap-bcepr-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/positioning-and-selling-sap-cloud-erp-private",
+      "checked_at": "2026-12-22T02:46:25+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/positioning-and-selling-sap-cloud-erp-private?userlogin=true",
+      "content_type": "text/html",
+      "page_title": "",
+      "canonical_url": "https://learning.sap.com/learning-journeys/positioning-and-selling-sap-cloud-erp-private?userlogin=true",
+      "duration_signals": [],
+      "signal_fingerprint": "651312b829b637773cb3d65670caa09e3fb4a18b365b12d30c72cc70ba5f362c",
+      "error": ""
+    },
+    {
+      "id": "sap-bcsbn-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions",
+      "checked_at": "2026-12-22T02:46:27+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Positioning SAP Supply Chain Management Solutions",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "1cd009f9271ae980e1175982dd337426ca4c4d618084a5dff984e437b32dbf7e",
+      "error": ""
+    },
+    {
+      "id": "sap-bcsbn-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/positioning-sap-supply-chain-solutions",
+      "checked_at": "2026-12-22T02:46:30+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/positioning-sap-supply-chain-solutions?userlogin=true",
+      "content_type": "text/html",
+      "page_title": "",
+      "canonical_url": "https://learning.sap.com/learning-journeys/positioning-sap-supply-chain-solutions?userlogin=true",
+      "duration_signals": [],
+      "signal_fingerprint": "95a1fef75bcd8af70b325ae13f4a792777ceee1b6bf0fd4d96e808100ae15674",
+      "error": ""
+    },
+    {
+      "id": "sap-bcsbs-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite",
+      "checked_at": "2026-12-22T02:46:33+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Positioning the Autonomous Enterprise",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "53a05254526fbe21abab8b0752b506683c12210246eadc9025ae257b37d1c74a",
+      "error": ""
+    },
+    {
+      "id": "sap-bcsbs-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/positioning-the-autonomous-enterprise",
+      "checked_at": "2026-12-22T02:46:36+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/positioning-the-autonomous-enterprise?userlogin=true",
+      "content_type": "text/html",
+      "page_title": "",
+      "canonical_url": "https://learning.sap.com/learning-journeys/positioning-the-autonomous-enterprise?userlogin=true",
+      "duration_signals": [],
+      "signal_fingerprint": "4e5190dd4db2d8e74ed066e343e2b212ac4803eaa65974826b1edde2fe0ccd0f",
+      "error": ""
+    },
+    {
+      "id": "sap-bcsss-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-sustainability-solutions-as-part-of-the-sap-business-suite",
+      "checked_at": "2026-12-22T02:46:39+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-sustainability-solutions-as-part-of-the-sap-business-suite",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Positioning SAP Sustainability Solutions as part",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-sustainability-solutions-as-part-of-the-sap-business-suite",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "9c6f4b1f13ec76813eea96df9b827d54e31aa767e245073756e7b95e9c95e8e4",
+      "error": ""
+    },
+    {
+      "id": "sap-bcsss-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/positioning-sap-sustainability-solutions",
+      "checked_at": "2026-12-22T02:46:42+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/positioning-sap-sustainability-solutions",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Positioning SAP Sustainability Solutions",
+      "canonical_url": "https://learning.sap.com/learning-journeys/positioning-sap-sustainability-solutions",
+      "duration_signals": [],
+      "signal_fingerprint": "8ced8dc406b91f8562154074d613da18363730413c0404d0a041a62cfede10fb",
+      "error": ""
+    },
+    {
+      "id": "sap-ocm-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-organizational-change-management",
+      "checked_at": "2026-12-22T02:46:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-organizational-change-management",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Organizational Change Management",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-organizational-change-management",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "b43c7ee3fe5783c5df09917d5fb4b5a6c40324d9f4e7548408322aaa37c20015",
+      "error": ""
+    },
+    {
+      "id": "sap-ocm-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/managing-the-people-side-of-sap-cloud-projects",
+      "checked_at": "2026-12-22T02:46:48+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/managing-the-people-side-of-sap-cloud-projects",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Managing the People Side of SAP Cloud Projects",
+      "canonical_url": "https://learning.sap.com/learning-journeys/managing-the-people-side-of-sap-cloud-projects",
+      "duration_signals": [],
+      "signal_fingerprint": "40686695130ae81c73e7b853d9e12aad505e3514acbe310f8ef15f89f2cf318b",
+      "error": ""
+    },
+    {
+      "id": "sap-risme-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience",
+      "checked_at": "2026-12-22T02:46:51+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - RISE with SAP Methodology and Experience",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "0f2326ecbade69c4c7ddf9b36cd1b20a77d05ec186e7cc76da8909860d1113ae",
+      "error": ""
+    },
+    {
+      "id": "sap-risme-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/rise-with-sap-methodology-and-experience",
+      "checked_at": "2026-12-22T02:46:54+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/rise-with-sap-methodology-and-experience",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "RISE with SAP Methodology and Experience",
+      "canonical_url": "https://learning.sap.com/learning-journeys/rise-with-sap-methodology-and-experience",
+      "duration_signals": [],
+      "signal_fingerprint": "388c51c7fa1875c3934315984c97757e0d4a63338a0d0b6be12aeae28bb9b27d",
+      "error": ""
     }
   ]
 }

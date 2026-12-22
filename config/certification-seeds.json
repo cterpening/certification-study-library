@@ -3748,7 +3748,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_ACT",
+      "exam_code": "SAP-ACT",
       "title": "SAP Certified - Project Manager - SAP Activate",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1",
       "status": "active",
@@ -3756,19 +3756,23 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. Journey prerequisite: None.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/discovering-sap-activate-implementation-tools-and-methodology"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page inspected December 21, 2026. No exam version, retirement date, or replacement notice was displayed; current booking availability was not verified."
+      },
+      "aliases": [
+        "C_ACT"
+      ]
     },
     {
       "vendor_id": "sap",
@@ -4058,7 +4062,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_BCBTM",
+      "exam_code": "SAP-BCBTM",
       "title": "SAP Certified - Positioning Business Transformation Management Solutions",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-transformation-management-solutions",
       "status": "active",
@@ -4066,23 +4070,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. Linked journey prerequisites are study guidance, not formal exam eligibility.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-transformation-management-solutions",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/positioning-business-transformation-management-solutions"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-transformation-management-solutions"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page inspected December 21, 2026. No exam version, retirement date, or replacement notice was displayed; current booking availability was not verified."
+      },
+      "aliases": [
+        "C_BCBTM"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_BCEPR",
+      "exam_code": "SAP-BCEPR",
       "title": "SAP Certified - Positioning and Selling SAP Cloud ERP Private",
       "official_url": "https://learning.sap.com/certifications/sap-certified-sap-certified-associate-selling-sap-cloud-erp-private",
       "status": "active",
@@ -4090,23 +4098,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. Journey content redirected to sign-in.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-sap-certified-associate-selling-sap-cloud-erp-private",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/positioning-and-selling-sap-cloud-erp-private"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-sap-certified-associate-selling-sap-cloud-erp-private"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page inspected December 21, 2026. No exam version, retirement date, or replacement notice was displayed; current booking availability was not verified."
+      },
+      "aliases": [
+        "C_BCEPR"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_BCSBN",
+      "exam_code": "SAP-BCSBN",
       "title": "SAP Certified - Positioning SAP Supply Chain Management Solutions",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions",
       "status": "active",
@@ -4114,23 +4126,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. Journey content redirected to sign-in.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/positioning-sap-supply-chain-solutions"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Multiple product categories. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page inspected December 21, 2026. No exam version, retirement date, or replacement notice was displayed; current booking availability was not verified."
+      },
+      "aliases": [
+        "C_BCSBN"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_BCSBS",
+      "exam_code": "SAP-BCSBS",
       "title": "SAP Certified - Positioning the Autonomous Enterprise",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite",
       "status": "active",
@@ -4138,23 +4154,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. Journey content redirected to sign-in.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/positioning-the-autonomous-enterprise"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page inspected December 21, 2026. No exam version, retirement date, or replacement notice was displayed; current booking availability was not verified."
+      },
+      "aliases": [
+        "C_BCSBS"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_BCSSS",
+      "exam_code": "SAP-BCSSS",
       "title": "SAP Certified - Positioning SAP Sustainability Solutions as part of SAP Business Suite",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-sustainability-solutions-as-part-of-the-sap-business-suite",
       "status": "active",
@@ -4162,19 +4182,23 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. “Discovering SAP” is journey guidance only.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-sustainability-solutions-as-part-of-the-sap-business-suite",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/positioning-sap-sustainability-solutions"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-sustainability-solutions-as-part-of-the-sap-business-suite"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Other SAP certifications. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page inspected December 21, 2026. No exam version, retirement date, or replacement notice was displayed; current booking availability was not verified."
+      },
+      "aliases": [
+        "C_BCSSS"
+      ]
     },
     {
       "vendor_id": "sap",
@@ -5006,7 +5030,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_OCM",
+      "exam_code": "SAP-OCM",
       "title": "SAP Certified - Organizational Change Management",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-organizational-change-management",
       "status": "active",
@@ -5014,23 +5038,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "No separate formal exam-eligibility prerequisite was displayed. SAP Activate foundational knowledge is highly recommended, not required. Basic project-management knowledge is a journey prerequisite only.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-organizational-change-management",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/managing-the-people-side-of-sap-cloud-projects"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-organizational-change-management"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Other SAP certifications. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page inspected December 21, 2026. No exam version, retirement date, or replacement notice was displayed; current booking availability was not verified."
+      },
+      "aliases": [
+        "C_OCM"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_RISME",
+      "exam_code": "SAP-RISME",
       "title": "SAP Certified - RISE with SAP Methodology and Experience",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience",
       "status": "active",
@@ -5038,19 +5066,23 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "The credential page states at least 24 months of active ERP project involvement in the previous 36 months, plus deep RISE with SAP Methodology understanding. Confirm the current rule and booking with SAP.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/rise-with-sap-methodology-and-experience"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Other SAP certifications. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page inspected December 21, 2026. No exam version, retirement date, or replacement notice was displayed; current booking availability was not verified."
+      },
+      "aliases": [
+        "C_RISME"
+      ]
     },
     {
       "vendor_id": "sap",
@@ -6190,7 +6222,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "E_ACTAI",
+      "exam_code": "SAP-ACTAI",
       "title": "SAP Certified - Project Manager - SAP Activate for Agile Implementation Management",
       "official_url": "https://learning.sap.com/certifications/sap-certified-specialist-project-manager-sap-activate-for-agile-implementation-management-1",
       "status": "active",
@@ -6198,19 +6230,23 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. No journey prerequisite section was visible.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-specialist-project-manager-sap-activate-for-agile-implementation-management-1",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/discovering-sap-activate-agile-project-delivery"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-specialist-project-manager-sap-activate-for-agile-implementation-management-1"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Other SAP certifications. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page inspected December 21, 2026. No exam version, retirement date, or replacement notice was displayed; current booking availability was not verified."
+      },
+      "aliases": [
+        "E_ACTAI"
+      ]
     },
     {
       "vendor_id": "sap",

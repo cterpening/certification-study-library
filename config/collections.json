@@ -327,7 +327,16 @@
         "SAP-BDCDA",
         "SAP-JSD",
         "SAP-LCNC",
-        "SAP-LIXEA"
+        "SAP-LIXEA",
+        "SAP-ACT",
+        "SAP-ACTAI",
+        "SAP-BCBTM",
+        "SAP-BCEPR",
+        "SAP-BCSBN",
+        "SAP-BCSBS",
+        "SAP-BCSSS",
+        "SAP-RISME",
+        "SAP-OCM"
       ],
       "exercise": "Choose one SAP role and trace a decision from business need through product boundary, user permission, evidence of success, and current official source. Record which details are published exam topics and which come from learning resources.",
       "related_pages": [
@@ -447,6 +456,37 @@
       "exam_codes": ["SAP-S4CPE", "SAP-S4CON"],
       "exercise": "For a fictional source landscape, decide whether the requested outcome calls for a new Private Edition implementation, system conversion, or release upgrade. Inventory source/target versions, platform, data, roles, integrations, downtime, service responsibilities, and acceptance evidence. Do not choose a technical procedure until current edition-specific requirements and companion documents are verified.",
       "related_pages": ["references/sap"]
+    },
+    {
+      "id": "sap-activate-project-management",
+      "title": "SAP Activate project management",
+      "summary": "Study SAP Activate project management and agile delivery with a clear distinction between the captured journey topics and the undisclosed task-level exam outline.",
+      "exam_codes": [
+        "SAP-ACT",
+        "SAP-ACTAI"
+      ],
+      "exercise": "For one fictional SAP project, prepare both a phase/workstream view and a short agile iteration plan. Compare goals, stakeholders, backlog, acceptance evidence, handoffs, risks, and release decisions. Use only current SAP evidence for product/tool behavior.",
+      "related_pages": [
+        "references/sap"
+      ]
+    },
+    {
+      "id": "sap-business-transformation-positioning",
+      "title": "SAP business transformation and solution positioning",
+      "summary": "Compare transformation, Cloud ERP Private, supply-chain, Autonomous Enterprise, sustainability, RISE, and organizational-change positioning while keeping product claims and credential-specific scope bounded by their sources.",
+      "exam_codes": [
+        "SAP-BCBTM",
+        "SAP-BCEPR",
+        "SAP-BCSBN",
+        "SAP-BCSBS",
+        "SAP-BCSSS",
+        "SAP-RISME",
+        "SAP-OCM"
+      ],
+      "exercise": "Use a fictional enterprise outcome and separate its customer challenges, people/process impacts, portfolio/architecture questions, evidence, and decision owner. Prepare a recommendation with alternatives and open source checks; do not substitute a neighboring credential or general SAP marketing page for the selected exam outline.",
+      "related_pages": [
+        "references/sap"
+      ]
     }
   ]
 }

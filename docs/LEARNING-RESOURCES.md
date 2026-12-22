@@ -6111,6 +6111,107 @@ This is a curated starting point, not a complete list. The official credential/j
 | [SAP S/4HANA Cloud Private Edition 2025 Feature Scope Description](https://help.sap.com/doc/9f8b1e91e4a442499364d2b49c8d4bdb/2025/en-US/FSD_CLOUD_PE_2025_latest.pdf) | Public v3.1 dated December 2, 2026, referencing 2025 FPS02; product-scope context, licensing qualifiers, not an exam blueprint or current setup manual. | About 60–90 minutes (library estimate for selected edition/scope sections). |
 | [Upgrade Guide for SAP S/4HANA Cloud Private Edition 2025](https://help.sap.com/doc/49908826699d4fcab6fe550bed34ac8f/2025/en-US/UPGR_PE2025.pdf#page=7) | Public version 3.0 dated October 7, 2026; release-scoped upgrade guidance and SAP ECS technical responsibility. It is not a new-implementation guide. | About 45–60 minutes (library estimate for selected responsibility/context sections). |
 
+### SAP-ACT — SAP Certified – Project Manager – SAP Activate
+
+Resource details from the [SAP-ACT guide](../guides/SAP-ACT-sap-activate-project-manager.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_ACT credential page](https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
+| [Discovering SAP Activate - Implementation Tools and Methodology](https://learning.sap.com/learning-journeys/discovering-sap-activate-implementation-tools-and-methodology) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
+| [SAP Activate methodology overview](https://www.sap.com/products/erp/activate-methodology.html) | Official high-level phase overview; it does not provide this exam’s objective map or an edition-specific roadmap. | About 10–15 minutes (library estimate to read the overview and note its scope limits; no provider runtime is recorded). |
+
+### SAP-ACTAI — SAP Certified – Project Manager – SAP Activate for Agile Implementation Management
+
+Resource details from the [SAP-ACTAI guide](../guides/SAP-ACTAI-sap-activate-agile-project-manager.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official E_ACTAI credential page](https://learning.sap.com/certifications/sap-certified-specialist-project-manager-sap-activate-for-agile-implementation-management-1) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
+| [Discovering SAP Activate - Agile Project Delivery](https://learning.sap.com/learning-journeys/discovering-sap-activate-agile-project-delivery) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
+| [SAP Activate methodology overview](https://www.sap.com/products/erp/activate-methodology.html) | Official high-level phase overview; it does not provide this exam’s objective map or an edition-specific roadmap. | About 10–15 minutes (library estimate to read the overview and note its scope limits; no provider runtime is recorded). |
+
+### SAP-BCBTM — SAP Certified – Positioning Business Transformation Management Solutions
+
+Resource details from the [SAP-BCBTM guide](../guides/SAP-BCBTM-sap-business-transformation-management-positioning.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_BCBTM credential page](https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-transformation-management-solutions) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
+| [Positioning Business Transformation Management Solutions](https://learning.sap.com/learning-journeys/positioning-business-transformation-management-solutions) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
+
+### SAP-BCEPR — SAP Certified – Positioning and Selling SAP Cloud ERP Private
+
+Resource details from the [SAP-BCEPR guide](../guides/SAP-BCEPR-sap-cloud-erp-private-positioning.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_BCEPR credential page](https://learning.sap.com/certifications/sap-certified-sap-certified-associate-selling-sap-cloud-erp-private) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
+| [Positioning and Selling SAP Cloud ERP Private](https://learning.sap.com/learning-journeys/positioning-and-selling-sap-cloud-erp-private) | The captured URL redirected to an SAP login variant; content was not reviewed. | Not available; the page redirected to sign-in and no provider runtime was visible. |
+
+### SAP-BCSBN — SAP Certified – Positioning SAP Supply Chain Management Solutions
+
+Resource details from the [SAP-BCSBN guide](../guides/SAP-BCSBN-sap-supply-chain-management-positioning.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_BCSBN credential page](https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
+| [Positioning SAP Supply Chain Solutions](https://learning.sap.com/learning-journeys/positioning-sap-supply-chain-solutions) | The captured URL redirected to an SAP login variant; content was not reviewed. | Not available; the page redirected to sign-in and no provider runtime was visible. |
+
+### SAP-BCSBS — SAP Certified – Positioning the Autonomous Enterprise
+
+Resource details from the [SAP-BCSBS guide](../guides/SAP-BCSBS-sap-autonomous-enterprise-positioning.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_BCSBS credential page](https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
+| [Positioning the Autonomous Enterprise](https://learning.sap.com/learning-journeys/positioning-the-autonomous-enterprise) | The captured URL redirected to an SAP login variant; content was not reviewed. | Not available; the page redirected to sign-in and no provider runtime was visible. |
+
+### SAP-BCSSS — SAP Certified – Positioning SAP Sustainability Solutions as part of SAP Business Suite
+
+Resource details from the [SAP-BCSSS guide](../guides/SAP-BCSSS-sap-sustainability-solutions-positioning.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_BCSSS credential page](https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-sustainability-solutions-as-part-of-the-sap-business-suite) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
+| [Positioning SAP Sustainability Solutions](https://learning.sap.com/learning-journeys/positioning-sap-sustainability-solutions) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
+
+### SAP-OCM — SAP Certified – Organizational Change Management
+
+Resource details from the [SAP-OCM guide](../guides/SAP-OCM-sap-organizational-change-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_OCM credential page](https://learning.sap.com/certifications/sap-certified-associate-organizational-change-management) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
+| [Managing the People Side of SAP Cloud Projects](https://learning.sap.com/learning-journeys/managing-the-people-side-of-sap-cloud-projects) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
+
+### SAP-RISME — SAP Certified – RISE with SAP Methodology and Experience
+
+Resource details from the [SAP-RISME guide](../guides/SAP-RISME-rise-with-sap-methodology-experience.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_RISME credential page](https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
+| [RISE with SAP Methodology and Experience](https://learning.sap.com/learning-journeys/rise-with-sap-methodology-and-experience) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.

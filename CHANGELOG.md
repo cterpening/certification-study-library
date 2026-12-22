@@ -1,5 +1,9 @@
 # Changelog
 
+- December 21, 2026: Added nine bounded SAP Activate, business-transformation, Cloud ERP Private, supply-chain, Autonomous Enterprise, sustainability, RISE, and organizational-change guides. Preserved the absence of task-level outlines, captured C_RISME’s page-stated 24-month experience rule, recorded inaccessible learning journeys, and documented C_SIGVT’s access error without inferring its scope. Added two focused study collections and paced source records; SAP now has 53 guide-backed entries in the dated 104-entry inventory.
+
+- December 21, 2026: Expanded the nine SAP strategy and transformation drafts with guide-specific worked decisions, deeper scenario practice, linked topic tables, and original reasoning checks after an independent review identified repeated glossary and depth gaps. Added the mapped Activate methodology overview as optional context for C_ACT/E_ACTAI, corrected C_BCBTM and C_OCM journey wording, and retained every objective, access, and product-verification limitation. All nine guides remain `review-required`.
+
 - December 21, 2026: Added bounded SAP S/4HANA transition guides for E_S4CON and E_S4CPE. Recorded E_S4CPE’s three weighted groups and E_S4CON’s missing task-level outline, separated implementation, conversion, and upgrade paths, cited version-scoped SAP Help documents, and added paced source-health records. SAP now has 44 guide-backed entries in its dated 104-entry inventory.
 
 - December 21, 2026: Added SAP S/4HANA Cloud Private Edition guides for Service, Management Accounting, and Financial Accounting. Preserved the four service groups and five/nine accounting groups, separated linked Academy/journey guidance from exam eligibility, and labeled product-specific procedures as needing current SAP documentation.

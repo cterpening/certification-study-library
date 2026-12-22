@@ -89930,7 +89930,9 @@
       "supported_exams": [
         "SAP-S4PM",
         "SAP-S4PM2",
-        "SAP-S4CPE"
+        "SAP-S4CPE",
+        "SAP-ACT",
+        "SAP-ACTAI"
       ],
       "notes": "Public high-level overview names Discover, Prepare, Explore, Realize, Deploy, and Run and points to roadmap content. No version/date visible in this pass; not a detailed, edition-specific roadmap or exam blueprint."
     },
@@ -90291,6 +90293,258 @@
         "SAP-S4CON"
       ],
       "notes": "Public conversion guide v1.0 dated 2026-02-09, explicitly for ABAP systems on UNIX/Linux. SAP identifies companion SUM and DMO documentation. Narrow platform/release scope; not evidence that a procedure applies to other landscapes or to Private Edition."
+    },
+    {
+      "id": "sap-act-credential",
+      "title": "SAP Certified - Project Manager - SAP Activate certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ACT"
+      ],
+      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 60% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. Journey prerequisite: None."
+    },
+    {
+      "id": "sap-act-learning-journey",
+      "title": "SAP Learning journey for C_ACT",
+      "url": "https://learning.sap.com/learning-journeys/discovering-sap-activate-implementation-tools-and-methodology",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ACT"
+      ],
+      "notes": "Journey summary inspected December 21, 2026: Methodology Foundation, SAP Cloud ALM, workstreams, cloud models, RISE with SAP, and cloud/on-premise transition paths. Prerequisite shown as None; this is journey guidance, not exam eligibility. No detailed exam task outline was published."
+    },
+    {
+      "id": "sap-bcbtm-credential",
+      "title": "SAP Certified - Positioning Business Transformation Management Solutions certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-transformation-management-solutions",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCBTM"
+      ],
+      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 60% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. Linked journey prerequisites are study guidance, not formal exam eligibility."
+    },
+    {
+      "id": "sap-bcbtm-learning-journey",
+      "title": "SAP Learning journey for C_BCBTM",
+      "url": "https://learning.sap.com/learning-journeys/positioning-business-transformation-management-solutions",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCBTM"
+      ],
+      "notes": "Journey summary inspected December 21, 2026: market and transformation-leader challenges, portfolio value across SAP/non-SAP environments, Autonomous Enterprise/Joule positioning, and customer stories. It lists two prerequisite journeys; those prerequisite pages were not opened. No task-level exam outline was published."
+    },
+    {
+      "id": "sap-bcepr-credential",
+      "title": "SAP Certified - Positioning and Selling SAP Cloud ERP Private certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-sap-certified-associate-selling-sap-cloud-erp-private",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCEPR"
+      ],
+      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 60% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. Journey content redirected to sign-in."
+    },
+    {
+      "id": "sap-bcepr-learning-journey",
+      "title": "SAP Learning journey for C_BCEPR",
+      "url": "https://learning.sap.com/learning-journeys/positioning-and-selling-sap-cloud-erp-private",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "free-account",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCEPR"
+      ],
+      "notes": "Exact linked journey inspected December 21, 2026; it redirected to the SAP login variant and no journey summary/topics were readable. Do not infer journey coverage. No task-level exam outline was published."
+    },
+    {
+      "id": "sap-bcsbn-credential",
+      "title": "SAP Certified - Positioning SAP Supply Chain Management Solutions certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCSBN"
+      ],
+      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 60% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. Journey content redirected to sign-in."
+    },
+    {
+      "id": "sap-bcsbn-learning-journey",
+      "title": "SAP Learning journey for C_BCSBN",
+      "url": "https://learning.sap.com/learning-journeys/positioning-sap-supply-chain-solutions",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "free-account",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCSBN"
+      ],
+      "notes": "Exact linked journey inspected December 21, 2026; it redirected to the SAP login variant and no journey summary/topics were readable. Do not infer journey coverage. No task-level exam outline was published."
+    },
+    {
+      "id": "sap-bcsbs-credential",
+      "title": "SAP Certified - Positioning the Autonomous Enterprise certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCSBS"
+      ],
+      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 60% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. Journey content redirected to sign-in."
+    },
+    {
+      "id": "sap-bcsbs-learning-journey",
+      "title": "SAP Learning journey for C_BCSBS",
+      "url": "https://learning.sap.com/learning-journeys/positioning-the-autonomous-enterprise",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "free-account",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCSBS"
+      ],
+      "notes": "Exact linked journey inspected December 21, 2026; it redirected to the SAP login variant and no journey summary/topics were readable. Do not infer journey coverage. No task-level exam outline was published."
+    },
+    {
+      "id": "sap-bcsss-credential",
+      "title": "SAP Certified - Positioning SAP Sustainability Solutions as part of SAP Business Suite certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-sustainability-solutions-as-part-of-the-sap-business-suite",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCSSS"
+      ],
+      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 60% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. “Discovering SAP” is journey guidance only."
+    },
+    {
+      "id": "sap-bcsss-learning-journey",
+      "title": "SAP Learning journey for C_BCSSS",
+      "url": "https://learning.sap.com/learning-journeys/positioning-sap-sustainability-solutions",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCSSS"
+      ],
+      "notes": "Journey summary inspected December 21, 2026: AI-First/Suite-First, solution/industry value propositions, customer challenges, and use cases. “Discovering SAP” is a journey prerequisite only, not exam eligibility. No task-level exam outline was published."
+    },
+    {
+      "id": "sap-ocm-credential",
+      "title": "SAP Certified - Organizational Change Management certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-organizational-change-management",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-OCM"
+      ],
+      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 60% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. No separate formal exam-eligibility prerequisite was displayed. SAP Activate foundational knowledge is highly recommended, not required. Basic project-management knowledge is a journey prerequisite only."
+    },
+    {
+      "id": "sap-ocm-learning-journey",
+      "title": "SAP Learning journey for C_OCM",
+      "url": "https://learning.sap.com/learning-journeys/managing-the-people-side-of-sap-cloud-projects",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-OCM"
+      ],
+      "notes": "Journey summary inspected December 21, 2026: change planning/delivery through SAP Activate, stakeholder engagement, communication, impact assessment, enablement, transition, and adoption. Basic project-management knowledge is journey guidance, not formal exam eligibility. No task-level exam outline was published."
+    },
+    {
+      "id": "sap-risme-credential",
+      "title": "SAP Certified - RISE with SAP Methodology and Experience certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-RISME"
+      ],
+      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 67% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. The credential page states at least 24 months of active ERP project involvement in the previous 36 months, plus deep RISE with SAP Methodology understanding. Confirm the current rule and booking with SAP."
+    },
+    {
+      "id": "sap-risme-learning-journey",
+      "title": "SAP Learning journey for C_RISME",
+      "url": "https://learning.sap.com/learning-journeys/rise-with-sap-methodology-and-experience",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-RISME"
+      ],
+      "notes": "Journey summary inspected December 21, 2026: RISE methodology phases, tools alongside SAP Activate, outcomes, and customer-success stories. It repeats the page-stated 24-month-in-36-month ERP project experience condition. No task-level exam outline was published."
+    },
+    {
+      "id": "sap-actai-credential",
+      "title": "SAP Certified - Project Manager - SAP Activate for Agile Implementation Management certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-specialist-project-manager-sap-activate-for-agile-implementation-management-1",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ACTAI"
+      ],
+      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 60% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. No journey prerequisite section was visible."
+    },
+    {
+      "id": "sap-actai-learning-journey",
+      "title": "SAP Learning journey for E_ACTAI",
+      "url": "https://learning.sap.com/learning-journeys/discovering-sap-activate-agile-project-delivery",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-ACTAI"
+      ],
+      "notes": "Journey summary inspected December 21, 2026: Agile/Scrum in SAP projects, setup/scaling, backlog, iterative build/release planning, sprints, and testing. No journey prerequisite section was visible. These are journey topics, not exam tasks."
     }
   ]
 }
