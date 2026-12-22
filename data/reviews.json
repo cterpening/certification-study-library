@@ -1,7 +1,292 @@
 {
   "$schema": "../schemas/review-catalog.schema.json",
   "schema_version": 1,
-  "reviews": [
+  "reviews": [    {
+      "id": "lcae-2026-12-21-source-validation",
+      "exam_code": "LCAE",
+      "guide_path": "guides/LCAE-langchain-certified-agent-engineer.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-21",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/lcae-official-objectives.txt",
+      "blueprint_snapshot_sha256": "4c9909286d8285919523c358af90408b23d3de67cd38252ebade0b6ad9b35093",
+      "objective_coverage": [
+        {
+          "objective_group": "Building Agents (25%)",
+          "guide_sections": [
+            "Building agents"
+          ]
+        },
+        {
+          "objective_group": "Testing Agents (25%)",
+          "guide_sections": [
+            "Testing agents"
+          ]
+        },
+        {
+          "objective_group": "Deploying Agents (25%)",
+          "guide_sections": [
+            "Deploying agents"
+          ]
+        },
+        {
+          "objective_group": "Monitoring Agents (25%)",
+          "guide_sections": [
+            "Monitoring agents"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 8,
+        "reachable": 8,
+        "access_blocked": 0,
+        "missing_or_error": 0
+      },
+      "notes": "Follow-on source-validation review of the current guide and exact registered first-party sources. All four captured weighted domains map to substantive sections; documented LangChain claims are bounded to the cited pages. The retrieval-grounding rubric is explicitly original/unconfirmed, not described as built-in behavior. This record followed the same-day AI content audit; date granularity does not imply it preceded that audit. No human review or live product/lab execution."
+    },
+    {
+      "id": "cloudflare-appsec-associate-2026-12-21-source-validation",
+      "exam_code": "CLOUDFLARE-APPSEC-ASSOCIATE",
+      "guide_path": "guides/CLOUDFLARE-APPSEC-ASSOCIATE-cloudflare-application-security-associate.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-21",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/cloudflare-appsec-associate-official-objectives.txt",
+      "blueprint_snapshot_sha256": "7c84f2e632534a8c0b056875b8c0d3472b30faad46a74f7017942a04bfa9b0bb",
+      "objective_coverage": [
+        {
+          "objective_group": "Earlier local broad capability note: interpret activity and select application controls; not an official objective group",
+          "guide_sections": [
+            "Interpret security activity",
+            "Choose application controls",
+            "Verify customer impact"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 4,
+        "reachable": 4,
+        "access_blocked": 0,
+        "missing_or_error": 0
+      },
+      "notes": "Blocked: the official certification page returned a JavaScript shell; identity, complete objective list, version, delivery, and current availability were not readable. Reachable WAF URLs do not supply retained claim-by-claim source text for all selected practice. Three themes remain library practice, not official domains."
+    },
+    {
+      "id": "ccdak-2026-12-21-source-validation",
+      "exam_code": "CCDAK",
+      "guide_path": "guides/CCDAK-confluent-certified-developer-apache-kafka.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-21",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/ccdak-official-objectives.txt",
+      "blueprint_snapshot_sha256": "f8652430a1f6db763a84df977a09c83d19d6a01146c65ae9c372d62f47f98b53",
+      "objective_coverage": [
+        {
+          "objective_group": "Earlier local broad capability note: develop, deploy, and maintain applications using Kafka APIs",
+          "guide_sections": [
+            "Event contracts",
+            "Consumer rollout",
+            "Consumer progress"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 5,
+        "reachable": 5,
+        "access_blocked": 0,
+        "missing_or_error": 0
+      },
+      "notes": "Blocked: current official listing exposed no readable syllabus or assessment contract. Selected event-contract, rollout, and consumer-progress themes do not establish complete objectives; retained source bodies do not verify all behavior claims."
+    },
+    {
+      "id": "d-pste-dy-00-2026-12-21-source-validation",
+      "exam_code": "D-PSTE-DY-00",
+      "guide_path": "guides/D-PSTE-DY-00-dell-powerstore-5-deploy.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-21",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/d-pste-dy-00-official-objectives.txt",
+      "blueprint_snapshot_sha256": "6a8b0c5aeef8519e321b88f9f35b947db947de76eb4c2b7e6043c508c22bd88a",
+      "objective_coverage": [
+        {
+          "objective_group": "Appliance readiness (14%)",
+          "guide_sections": [
+            "Appliance readiness"
+          ]
+        },
+        {
+          "objective_group": "Discovery and initialization (42%)",
+          "guide_sections": [
+            "Discovery and initialization"
+          ]
+        },
+        {
+          "objective_group": "Provisioning and protection (32%)",
+          "guide_sections": [
+            "Provisioning and protection"
+          ]
+        },
+        {
+          "objective_group": "Data movement boundaries (12%)",
+          "guide_sections": [
+            "Data movement boundaries"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 5,
+        "reachable": 4,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      },
+      "notes": "Blocked: direct Dell Learning listing was inaccessible. The four weighted headings are preserved from an earlier indexed issuer copy, not a readable current baseline; some appliance readiness and initialization claims lack model/release-matched retained product text."
+    },
+    {
+      "id": "ns0-165-2026-12-21-source-validation",
+      "exam_code": "NS0-165",
+      "guide_path": "guides/NS0-165-netapp-certified-data-administrator-ontap.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-21",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/ns0-165-official-objectives.txt",
+      "blueprint_snapshot_sha256": "1af9aa2eb0a83d86803cbb5c6ea92af1b7724b33b9594423147e65721376098b",
+      "objective_coverage": [
+        {
+          "objective_group": "Storage Platforms",
+          "guide_sections": [
+            "Storage platforms"
+          ]
+        },
+        {
+          "objective_group": "Core ONTAP",
+          "guide_sections": [
+            "Core ONTAP"
+          ]
+        },
+        {
+          "objective_group": "ONTAP Storage",
+          "guide_sections": [
+            "ONTAP storage"
+          ]
+        },
+        {
+          "objective_group": "Networking",
+          "guide_sections": [
+            "Networking"
+          ]
+        },
+        {
+          "objective_group": "Storage Protocols and Connectivity",
+          "guide_sections": [
+            "Storage protocols and connectivity"
+          ]
+        },
+        {
+          "objective_group": "Data Protection",
+          "guide_sections": [
+            "Data protection"
+          ]
+        },
+        {
+          "objective_group": "Security",
+          "guide_sections": [
+            "Security"
+          ]
+        },
+        {
+          "objective_group": "Performance",
+          "guide_sections": [
+            "Performance"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 5,
+        "reachable": 4,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      },
+      "notes": "Blocked: the readable credential page exposes eight unweighted domain names and topic bullets but does not show the exam code; NS0-165 comes from separate earlier issuer-event evidence and remains provisional. The exact credential page has an HTTP 403 automated health result, and the guide’s technical sections need nearby claim-level documentation."
+    },
+    {
+      "id": "pmp-2026-12-21-source-validation",
+      "exam_code": "PMP",
+      "guide_path": "guides/PMP-pmi-project-management-professional.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-21",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/pmp-official-objectives.txt",
+      "blueprint_snapshot_sha256": "2db3431b890a55ffd7fd4ad13e3a5250f171006963d689d0f3a94fa2d5ffe2f3",
+      "objective_coverage": [
+        {
+          "objective_group": "People (33%)",
+          "guide_sections": [
+            "People"
+          ]
+        },
+        {
+          "objective_group": "Process (41%)",
+          "guide_sections": [
+            "Process"
+          ]
+        },
+        {
+          "objective_group": "Business Environment (26%)",
+          "guide_sections": [
+            "Business Environment"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 4,
+        "reachable": 1,
+        "access_blocked": 3,
+        "missing_or_error": 0
+      },
+      "notes": "Blocked: the 2026 outline capture preserves three weighted domains and contract details but omits all 26 task headings, so task-level mapping cannot be established. Several contract/domain claims need the outline link adjacent to the claim; three recorded links are access-blocked and are disclosed."
+    },
     {
       "id": "pcat-31-01-2026-10-29-source-validation",
       "exam_code": "PCAT-31-01",
