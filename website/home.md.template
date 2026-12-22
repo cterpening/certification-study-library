@@ -12,7 +12,7 @@ hide:
 
 # Study the objective. <span>Understand the system.</span> {#main-content}
 
-  <p class="library-hero__lede">Independent, AI-generated and source-driven guides that connect official certification objectives to explanations, decisions, related concepts, hands-on practice, and carefully selected learning resources.</p>
+  <p class="library-hero__lede">Independent, AI-generated and source-driven guides that teach published certification objectives where available and clearly label scope gaps. They connect issuer evidence to explanations, decisions, related concepts, original practice, and carefully selected learning resources.</p>
   <div class="library-hero__actions">
     <a class="md-button md-button--primary" href="collections/">Explore collections</a>
     <a class="md-button" href="exams/">Browse all guides</a>
@@ -21,10 +21,9 @@ hide:
 </section>
 
 <section class="trust-strip" aria-label="Library summary">
-  <div><strong>{{GUIDE_COUNT}}</strong><span>objective-mapped guides</span></div>
-  <div><strong>{{CREDENTIAL_COUNT}}</strong><span>credentials in the inventory</span></div>
+  <div><strong>{{GUIDE_COUNT}}</strong><span>published study guides</span></div>
+  <div><strong>{{CREDENTIAL_COUNT}}</strong><span>inventory entries</span></div>
   <div><strong>{{SOURCE_COUNT}}</strong><span>registered public sources</span></div>
-  <div><strong>{{GUIDE_COUNT}} of {{GUIDE_COUNT}}</strong><span>published guide blueprints monitored</span></div>
 </section>
 
 <div class="section-heading">
