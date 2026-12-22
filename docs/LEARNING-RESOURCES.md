@@ -5778,6 +5778,106 @@ This is a curated starting point, not a complete list or a requirement to consum
 | [Kafka consumer client reference](https://docs.confluent.io/platform/current/clients/consumer.html) | Public documentation; check the client and platform versions before adapting configuration. | 25–40 minutes for selected reading and a paper exercise (library estimate). |
 | [Monitor consumer lag](https://docs.confluent.io/platform/current/monitor/monitor-consumer-lag.html) | Public documentation; metrics and dashboards vary by platform and release. | 20–30 minutes for selected reading and a paper exercise (library estimate). |
 
+### SAP-AIG — SAP Certified – SAP Generative AI Developer (C_AIG)
+
+Resource details from the [SAP-AIG guide](../guides/SAP-AIG-sap-generative-ai-developer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Learning paths and tutorials supplement the published objective map; they do not replace it. **VERIFY CURRENT** model, plan, and region availability.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_AIG page](https://learning.sap.com/certifications/sap-certified-associate-sap-generative-ai-developer) | Public identity, seven weighted groups, and assessment contract. | About 20–30 minutes (library estimate for reading and mapping the public topics). |
+| [Solving Business Problems using SAP's Generative AI Hub](https://learning.sap.com/learning-journeys/solving-business-problems-using-sap-s-generative-ai-hub) | Public summary covers model/workflow concepts, prompts, templates, and grounding; full unit detail/runtime was not visible. | About 30–45 minutes (library estimate for summary and a study map; not the provider journey runtime). |
+| [Generative AI with SAP AI Core mission](https://developers.sap.com/tutorials/mission-generative-ai-with-sap-ai-core) | Public 10-tutorial mission; provider estimate 350 minutes. Hands-on steps require an SAP BTP account and eligible SAP AI Core access; setup may add time. | 350 minutes provider estimate, plus account and environment setup. |
+| [Generative AI Hub prompt tutorial](https://developers.sap.com/tutorials/ai-core-generative-ai?embed=full) | Public tutorial page; the described hands-on path requires an account, authorized client, IDE, and eligible AI Core plan. | About 60–90 minutes (library estimate for selected prompt steps; excludes provisioning). |
+
+### SAP-BAIPA — SAP Certified – Solution Architect – SAP Business AI Platform (C_BAIPA)
+
+Resource details from the [SAP-BAIPA guide](../guides/SAP-BAIPA-sap-business-ai-platform-solution-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The material below supplements the public role description; it does not establish undisclosed exam tasks.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_BAIPA page](https://learning.sap.com/certifications/sap-certified-solution-architect-sap-business-ai-platform) | Public credential identity, role description, and scenario assessment contract. | About 20–30 minutes (library estimate for review and an architecture-role map). |
+| [Becoming an SAP Business AI Platform Solution Architect](https://learning.sap.com/learning-journeys/becoming-an-sap-business-ai-platform-solution-architect) | Public summary; journey prerequisites say none. Full unit list and runtime were not visible. | About 30–45 minutes (library estimate for the summary and a study map; not the provider journey runtime). |
+| [SAP Business AI Platform](https://www.sap.com/products/ai-platform.html) | Public product-positioning overview naming platform areas and pillars. | About 30–45 minutes (library estimate for selected reading and a component-to-need table). |
+
+### SAP-BCAIP — SAP Certified – Positioning SAP Business AI Platform (C_BCAIP)
+
+Resource details from the [SAP-BCAIP guide](../guides/SAP-BCAIP-positioning-sap-business-ai-platform.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Positioning study helps explain public platform cues; it cannot fill an unpublished task list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_BCAIP page](https://learning.sap.com/certifications/sap-certified-positioning-sap-business-ai-platform-1) | Public identity and scenario assessment contract; no weighted topic list. | About 15–25 minutes (library estimate for reading and noting the scope gap). |
+| [Positioning SAP Business AI Platform](https://learning.sap.com/learning-journeys/positioning-sap-business-ai-platform) | Public journey summary covers the platform pillars, Autonomous Enterprise, and business AI-agent framing. Journey prerequisites link to another course; this is learning-path context, not exam eligibility. | About 20–40 minutes (library estimate for summary and a positioning worksheet; full runtime was not visible). |
+| [SAP Business AI Platform](https://www.sap.com/products/ai-platform.html) | Public product-positioning overview. No distinct positioning-specific hands-on course was verified in this research pass. | About 30–45 minutes (library estimate for selected reading and a claim/evidence worksheet). |
+
+### SAP-BCBDC — SAP Certified – SAP Business Data Cloud (C_BCBDC)
+
+Resource details from the [SAP-BCBDC guide](../guides/SAP-BCBDC-sap-business-data-cloud.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Courses and tutorials supplement the public credential page and do not prove full exam coverage. **VERIFY CURRENT** product access, entitlements, and tutorial versions.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_BCBDC page](https://learning.sap.com/certifications/sap-certified-associate-sap-business-data-cloud) | Public identity, broad role description, and assessment contract. | About 20–30 minutes (library estimate for reading and recording the scope limit). |
+| [Exploring SAP Business Data Cloud](https://learning.sap.com/learning-journeys/exploring-sap-business-data-cloud) | Public summary covers architecture, use cases, BW modernization, data products, and Databricks. Full runtime/unit list was not visible. | About 30–45 minutes (library estimate for the public summary and study map; not the provider journey runtime). |
+| [Introduction to SAP Databricks in SAP Business Data Cloud](https://developers.sap.com/tutorials/teched2025-sapbdc-basic-trial?from=artificial-intelligence) | Public five-step tutorial; provider estimate 45 minutes. Requires an SAP account and BDC trial access. | 45 minutes provider estimate, plus registration and access setup. |
+| [Access and Query a Data Product in SAP HANA Cloud](https://developers.sap.com/tutorials/hana-cloud-data-products-consumption?embed=full) | Public seven-step tutorial; requires BDC and a productive HANA Cloud instance. | 10 minutes provider estimate, excluding service provisioning. |
+| [SAP Business Data Cloud overview](https://www.sap.com/products/data-cloud/what-is-sap-business-data-cloud.html) | Public product overview; positioning language should be verified against specific technical documentation. | About 30–45 minutes (library estimate for selected reading and a claim/evidence worksheet). |
+
+### SAP-BDCDA — SAP Certified – Data Architect – SAP Business Data Cloud (C_BDCDA)
+
+Resource details from the [SAP-BDCDA guide](../guides/SAP-BDCDA-sap-business-data-cloud-data-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The resources supplement the public role description and do not prove full exam coverage. **VERIFY CURRENT** service availability and destination support.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_BDCDA page](https://learning.sap.com/certifications/sap-certified-data-architect-sap-business-data-cloud) | Public identity, role description, and assessment contract. | About 20–30 minutes (library estimate for reading and noting the scope boundary). |
+| [Becoming a Certified SAP Data Architect](https://learning.sap.com/learning-journeys/becoming-a-certified-sap-data-architect) | Public summary includes data strategy, target-state architecture, third-party integration, and BDC data fabric/mesh. Full runtime was not visible. | About 30–45 minutes (library estimate for summary and an architecture map; not provider runtime). |
+| [Access and Query a Data Product in SAP HANA Cloud](https://developers.sap.com/tutorials/hana-cloud-data-products-consumption?embed=full) | Public seven-step walkthrough; requires BDC and a productive HANA Cloud instance. | 10 minutes provider estimate, excluding environment setup. |
+| [Operationalizing AI with SAP Databricks in SAP Business Data Cloud](https://github.com/SAP-samples/teched2025-DA266) | Public Apache-2.0 sample repository with event-era notebooks; prepared BDC/Databricks and AI Core access is needed. | Varies with environment and setup; no total provider runtime was stated. |
+
+### SAP-JSD — SAP Certified – Joule Studio Developer (C_JSD)
+
+Resource details from the [SAP-JSD guide](../guides/SAP-JSD-sap-joule-studio-developer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The official journey is required preparation according to the credential page; tutorials are supplementary. **VERIFY CURRENT** tenant, CLI, and feature availability.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_JSD page](https://learning.sap.com/certifications/sap-certified-joule-studio-developer) | Public identity, required-journey statement, hands-on/roleplay description, and assessment contract. | About 20–30 minutes (library estimate for mapping the public assessment description). |
+| [Developing with Joule Studio](https://learning.sap.com/learning-journeys/developing-with-joule-studio) | Public summary includes agents, agent extensions, and n8n workflows; prerequisite says Understanding AI. Full runtime was not visible. | About 30–45 minutes (library estimate for public summary and an exercise plan; not full required-journey runtime). |
+| [Build a Supplier Disruption Response Agent on SAP S/4HANA](https://developers.sap.com/tutorials/build-a-supplier-disruption-response-agent-on-sap/) | Public nine-step tutorial, provider estimate 40 minutes. Requires Joule Studio/Work access, VS Code, CLI, and a compatible coding agent. | 40 minutes provider estimate, plus access and local setup. |
+| [Use Joule Studio, Classic Edition to Create an Agent](https://developers.sap.com/tutorials/joulestudio-agent-create?embed=full) | Public seven-step tutorial, provider estimate 30 minutes; explicitly labels Classic Edition and has a narrower scope. | 30 minutes provider estimate; verify edition relevance before using. |
+
+### SAP-LCNC — SAP Certified – SAP Build Developer (C_LCNC)
+
+Resource details from the [SAP-LCNC guide](../guides/SAP-LCNC-sap-build-developer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The official weighted topic is Process Automation; tutorials are supplementary and do not establish full coverage. **VERIFY CURRENT** product lifecycle, access, and tenant setup.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_LCNC page](https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build) | Public one-topic objective, assessment contract, and successor announcement. | About 20–30 minutes (library estimate for recording the current/successor distinction and mapping Process Automation). |
+| [Developing with SAP Build](https://learning.sap.com/learning-journeys/developing-with-sap-build-from-apps-to-automation) | Public summary covers automation with APIs, Work Zone access, and KPIs; journey prerequisites are not exam eligibility. Full runtime was not visible. | About 30–45 minutes (library estimate for summary and process map; not provider journey runtime). |
+| [Create SAP Build App to Trigger Workflow](https://developers.sap.com/tutorials/build-apps-workflow-trigger) | Public eight-step tutorial, updated August 2026; requires configured SAP Build services, a service key, and destination. | 25 minutes provider estimate, plus setup and access. |
+
+### SAP-LIXEA — SAP Certified – Enterprise Architecture Consultant – SAP LeanIX (C_LIXEA)
+
+Resource details from the [SAP-LIXEA guide](../guides/SAP-LIXEA-sap-leanix-enterprise-architecture-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The journey offers broad enterprise-architecture and LeanIX learning topics, not proof of full exam coverage. **VERIFY CURRENT** workspace access and implementation details.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_LIXEA page](https://learning.sap.com/certifications/sap-certified-associate-enterprise-architecture-consultant-sap-leanix) | Public identity, role description, and assessment contract. | About 20–30 minutes (library estimate for reviewing the contract and scope limit). |
+| [Learning to Use LeanIX for Successful Enterprise Architecture](https://learning.sap.com/learning-journeys/learning-to-use-the-leanix-tool-for-successful-enterprise-architecture) | Public summary covers the named LeanIX and enterprise-architecture topics; no journey prerequisite was listed. Full runtime was not visible. | About 30–45 minutes (library estimate for the public summary and a portfolio worksheet; not provider journey runtime). |
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.

@@ -3772,26 +3772,30 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_AIG",
-      "title": "SAP Certified - SAP Generative AI Developer",
+      "exam_code": "SAP-AIG",
+      "title": "SAP Certified - SAP Generative AI Developer (C_AIG)",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-generative-ai-developer",
       "status": "active",
       "source_id": "sap-intake",
+      "aliases": [
+        "C_AIG"
+      ],
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Public SAP credential page checked 2026-12-21; confirm current enrollment, exam version, eligibility, and attempts with SAP.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-generative-ai-developer",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/solving-business-problems-using-sap-s-generative-ai-hub"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-generative-ai-developer"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
+        "notes": "Public page exposes seven weighted topics. Exam attempts are tied to an eligible Learning Hub subscription; booking and personal eligibility were not checked."
       }
     },
     {
@@ -3970,74 +3974,86 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_BAIPA",
-      "title": "SAP Certified - Solution Architect - SAP Business AI Platform",
+      "exam_code": "SAP-BAIPA",
+      "title": "SAP Certified - Solution Architect - SAP Business AI Platform (C_BAIPA)",
       "official_url": "https://learning.sap.com/certifications/sap-certified-solution-architect-sap-business-ai-platform",
       "status": "active",
       "source_id": "sap-intake",
+      "aliases": [
+        "C_BAIPA"
+      ],
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Public SAP credential page checked 2026-12-21; confirm current enrollment, exam version, eligibility, and attempts with SAP.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-solution-architect-sap-business-ai-platform",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/becoming-an-sap-business-ai-platform-solution-architect"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-solution-architect-sap-business-ai-platform"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
+        "notes": "Public role description is broad and no task list is displayed. Journey lists no learning-path prerequisite; that does not establish exam eligibility or booking."
       }
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_BCAIP",
-      "title": "SAP Certified - Positioning SAP Business AI Platform",
+      "exam_code": "SAP-BCAIP",
+      "title": "SAP Certified - Positioning SAP Business AI Platform (C_BCAIP)",
       "official_url": "https://learning.sap.com/certifications/sap-certified-positioning-sap-business-ai-platform-1",
       "status": "active",
       "source_id": "sap-intake",
+      "aliases": [
+        "C_BCAIP"
+      ],
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Public SAP credential page checked 2026-12-21; confirm current enrollment, exam version, eligibility, and attempts with SAP.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-positioning-sap-business-ai-platform-1",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/positioning-sap-business-ai-platform"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-positioning-sap-business-ai-platform-1"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
+        "notes": "Public page describes foundational positioning knowledge, with no task list. The linked prerequisite applies to the learning path, not exam eligibility; booking was not checked."
       }
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_BCBDC",
-      "title": "SAP Certified - SAP Business Data Cloud",
+      "exam_code": "SAP-BCBDC",
+      "title": "SAP Certified - SAP Business Data Cloud (C_BCBDC)",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-data-cloud",
       "status": "active",
       "source_id": "sap-intake",
+      "aliases": [
+        "C_BCBDC"
+      ],
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Public SAP credential page checked 2026-12-21; confirm current enrollment, exam version, eligibility, and attempts with SAP.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-business-data-cloud",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/exploring-sap-business-data-cloud"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-business-data-cloud"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
+        "notes": "Public page describes foundational project-team knowledge with no task list. No journey prerequisite was visible; booking and eligibility were not checked."
       }
     },
     {
@@ -4162,26 +4178,30 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_BDCDA",
-      "title": "SAP Certified - Data Architect - SAP Business Data Cloud",
+      "exam_code": "SAP-BDCDA",
+      "title": "SAP Certified - Data Architect - SAP Business Data Cloud (C_BDCDA)",
       "official_url": "https://learning.sap.com/certifications/sap-certified-data-architect-sap-business-data-cloud",
       "status": "active",
       "source_id": "sap-intake",
+      "aliases": [
+        "C_BDCDA"
+      ],
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Public SAP credential page checked 2026-12-21; confirm current enrollment, exam version, eligibility, and attempts with SAP.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-data-architect-sap-business-data-cloud",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/becoming-a-certified-sap-data-architect"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-data-architect-sap-business-data-cloud"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
+        "notes": "Public role describes foundational/core data-architect knowledge with no task list. The journey prerequisite is not exam eligibility; booking was not checked."
       }
     },
     {
@@ -4850,50 +4870,58 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_JSD",
-      "title": "SAP Certified - Joule Studio Developer ",
+      "exam_code": "SAP-JSD",
+      "title": "SAP Certified - Joule Studio Developer (C_JSD)",
       "official_url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer",
       "status": "active",
       "source_id": "sap-intake",
+      "aliases": [
+        "C_JSD"
+      ],
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Public SAP credential page checked 2026-12-21; confirm current enrollment, exam version, eligibility, and attempts with SAP.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-joule-studio-developer",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/developing-with-joule-studio"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-joule-studio-developer"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
+        "notes": "Credential page directs learners to a required journey and hands-on environment and displays Free voucher. Personal environment entitlement and booking were not established."
       }
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_LCNC",
-      "title": "SAP Certified - SAP Build Developer",
+      "exam_code": "SAP-LCNC",
+      "title": "SAP Certified - SAP Build Developer (C_LCNC)",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build",
       "status": "active",
       "source_id": "sap-intake",
+      "aliases": [
+        "C_LCNC"
+      ],
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Public SAP credential page checked 2026-12-21; confirm current enrollment, exam version, eligibility, and attempts with SAP.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/developing-with-sap-build-from-apps-to-automation"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
+        "notes": "Public page lists Process Automation (100%) and announces C_LCNC_2601 under development, planned H2 2026; launch and C_LCNC retirement are unconfirmed."
       }
     },
     {
@@ -4926,26 +4954,30 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_LIXEA",
-      "title": "SAP Certified - Enterprise Architecture Consultant - SAP LeanIX",
+      "exam_code": "SAP-LIXEA",
+      "title": "SAP Certified - Enterprise Architecture Consultant - SAP LeanIX (C_LIXEA)",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-enterprise-architecture-consultant-sap-leanix",
       "status": "active",
       "source_id": "sap-intake",
+      "aliases": [
+        "C_LIXEA"
+      ],
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Public SAP credential page checked 2026-12-21; confirm current enrollment, exam version, eligibility, and attempts with SAP.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-enterprise-architecture-consultant-sap-leanix",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/learning-to-use-the-leanix-tool-for-successful-enterprise-architecture"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-enterprise-architecture-consultant-sap-leanix"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Business Technology Platform. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
+        "notes": "Public role/journey summaries are broad with no weighted task list. No journey prerequisite was listed; booking and personal eligibility were not checked."
       }
     },
     {

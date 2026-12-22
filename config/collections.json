@@ -319,7 +319,15 @@
         "SAP-ARP2P",
         "SAP-ARSCC",
         "SAP-ARSOR",
-        "SAP-ARSUM"
+        "SAP-ARSUM",
+        "SAP-AIG",
+        "SAP-BAIPA",
+        "SAP-BCAIP",
+        "SAP-BCBDC",
+        "SAP-BDCDA",
+        "SAP-JSD",
+        "SAP-LCNC",
+        "SAP-LIXEA"
       ],
       "exercise": "Choose one SAP role and trace a decision from business need through product boundary, user permission, evidence of success, and current official source. Record which details are published exam topics and which come from learning resources.",
       "related_pages": [
@@ -339,6 +347,49 @@
         "SAP-ARSUM"
       ],
       "exercise": "Choose a fictional purchasing or supplier scenario. Record its business goal, participating roles, information handoffs, approval or decision evidence, and the product behavior that still needs a current SAP source. Separate public learning-journey topics from undisclosed exam tasks.",
+      "related_pages": [
+        "references/sap"
+      ]
+    },
+    {
+      "id": "sap-business-ai-and-platform",
+      "title": "SAP Business AI and Platform Development",
+      "summary": "Compare SAP Business AI platform positioning and architecture with generative AI, Joule Studio, SAP Build, and administration roles while preserving each credential's distinct scope.",
+      "exam_codes": [
+        "SAP-ADBTP",
+        "SAP-AIG",
+        "SAP-BAIPA",
+        "SAP-BCAIP",
+        "SAP-JSD",
+        "SAP-LCNC"
+      ],
+      "exercise": "Choose a fictional business process and map its user need, information, AI or workflow capability, permissions, human oversight, and success evidence. Keep published exam topics separate from product and learning-journey cues.",
+      "related_pages": [
+        "references/sap"
+      ]
+    },
+    {
+      "id": "sap-business-data-cloud",
+      "title": "SAP Business Data Cloud",
+      "summary": "Compare foundational project-team work with data-architecture decisions across SAP Business Data Cloud, data products, formations, integrations, and consumers.",
+      "exam_codes": [
+        "SAP-BCBDC",
+        "SAP-BDCDA"
+      ],
+      "exercise": "Trace a fictional data product from producer and business meaning through quality, access, supported sharing, consumer workload, and operational ownership. Record which claims come from public exam text and which come from product documentation.",
+      "related_pages": [
+        "references/sap"
+      ]
+    },
+    {
+      "id": "sap-leanix-enterprise-architecture",
+      "title": "SAP LeanIX Enterprise Architecture",
+      "summary": "Study SAP LeanIX foundational usage and AI-native enterprise-architecture context while distinguishing broad learning-journey topics from published exam scope.",
+      "exam_codes": [
+        "SAP-LIXAI",
+        "SAP-LIXEA"
+      ],
+      "exercise": "Model a fictional application portfolio with owners, capabilities, relationships, lifecycle evidence, and a rationalization decision. Identify stale or missing data and the person responsible for validating it.",
       "related_pages": [
         "references/sap"
       ]

@@ -88444,7 +88444,7 @@
       "url": "https://learning.sap.com/certifications/sap-certified-ai-native-enterprise-architecture-consultant-sap-leanix",
       "publisher": "SAP",
       "authority_class": 1,
-      "source_type": "exam-blueprint",
+      "source_type": "official-certification-page",
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
@@ -88570,7 +88570,7 @@
       "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-contingent-workforce-management",
       "publisher": "SAP",
       "authority_class": 1,
-      "source_type": "exam-blueprint",
+      "source_type": "official-certification-page",
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
@@ -88640,7 +88640,7 @@
       "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-services-procurement",
       "publisher": "SAP",
       "authority_class": 1,
-      "source_type": "exam-blueprint",
+      "source_type": "official-certification-page",
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
@@ -88738,7 +88738,7 @@
       "url": "https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant",
       "publisher": "SAP",
       "authority_class": 1,
-      "source_type": "exam-blueprint",
+      "source_type": "official-certification-page",
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
@@ -88822,7 +88822,7 @@
       "url": "https://learning.sap.com/certifications/sap-certified-configuration-administrator-concur-request-professional-edition",
       "publisher": "SAP",
       "authority_class": 1,
-      "source_type": "exam-blueprint",
+      "source_type": "official-certification-page",
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
@@ -88892,7 +88892,7 @@
       "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-expense-professional-edition",
       "publisher": "SAP",
       "authority_class": 1,
-      "source_type": "exam-blueprint",
+      "source_type": "official-certification-page",
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
@@ -89004,7 +89004,7 @@
       "url": "https://learning.sap.com/certifications/sap-certified-associate-managed-gateway-for-spend-network",
       "publisher": "SAP",
       "authority_class": 1,
-      "source_type": "exam-blueprint",
+      "source_type": "official-certification-page",
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
@@ -89032,7 +89032,7 @@
       "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-contracts",
       "publisher": "SAP",
       "authority_class": 1,
-      "source_type": "exam-blueprint",
+      "source_type": "official-certification-page",
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
@@ -89060,7 +89060,7 @@
       "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement",
       "publisher": "SAP",
       "authority_class": 1,
-      "source_type": "exam-blueprint",
+      "source_type": "official-certification-page",
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
@@ -89088,7 +89088,7 @@
       "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-network-supply-chain-collaboration",
       "publisher": "SAP",
       "authority_class": 1,
-      "source_type": "exam-blueprint",
+      "source_type": "official-certification-page",
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
@@ -89116,7 +89116,7 @@
       "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-sourcing",
       "publisher": "SAP",
       "authority_class": 1,
-      "source_type": "exam-blueprint",
+      "source_type": "official-certification-page",
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
@@ -89144,7 +89144,7 @@
       "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management",
       "publisher": "SAP",
       "authority_class": 1,
-      "source_type": "exam-blueprint",
+      "source_type": "official-certification-page",
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
@@ -89165,6 +89165,404 @@
         "SAP-ARSUM"
       ],
       "notes": "Public journey covers supplier information, lifecycle processes, performance, risk, reporting, setup, and administration. It states no prerequisites for the journey; that does not establish exam eligibility. Public unit outline and provider runtime were not visible."
+    },
+    {
+      "id": "sap-aig-official-scope",
+      "title": "SAP Certified – SAP Generative AI Developer official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-generative-ai-developer",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-AIG"
+      ],
+      "notes": "Exam page exposes seven weighted groups; booking not checked. Assessment contract and scope are limited to visible page text; booking was not checked."
+    },
+    {
+      "id": "sap-aig-learning-journey",
+      "title": "Solving Business Problems using SAP's Generative AI Hub",
+      "url": "https://learning.sap.com/learning-journeys/solving-business-problems-using-sap-s-generative-ai-hub",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-AIG"
+      ],
+      "notes": "Public summary covers LLM strengths/limits, SAP integration, Hub/model/workflow capabilities, prompts/templates/Prompt Registry, and grounding. Full unit list/runtime not visible; preparation material, not exam scope."
+    },
+    {
+      "id": "sap-baipa-official-scope",
+      "title": "SAP Certified – Solution Architect – SAP Business AI Platform official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-solution-architect-sap-business-ai-platform",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BAIPA"
+      ],
+      "notes": "Public role description is broad; no task-level or weighted objectives were displayed. Assessment contract and scope are limited to visible page text; booking was not checked."
+    },
+    {
+      "id": "sap-baipa-learning-journey",
+      "title": "Becoming an SAP Business AI Platform Solution Architect",
+      "url": "https://learning.sap.com/learning-journeys/becoming-an-sap-business-ai-platform-solution-architect",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BAIPA"
+      ],
+      "notes": "Public summary says it prepares solution architects for SAP Business AI Platform; journey prerequisites list None. Full unit detail/runtime not visible; this is not exam eligibility."
+    },
+    {
+      "id": "sap-bcaip-official-scope",
+      "title": "SAP Certified – Positioning SAP Business AI Platform official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-positioning-sap-business-ai-platform-1",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCAIP"
+      ],
+      "notes": "Public page describes foundational positioning knowledge; no task-level or weighted objectives were displayed. Assessment contract and scope are limited to visible page text; booking was not checked."
+    },
+    {
+      "id": "sap-bcaip-learning-journey",
+      "title": "Positioning SAP Business AI Platform",
+      "url": "https://learning.sap.com/learning-journeys/positioning-sap-business-ai-platform",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCAIP"
+      ],
+      "notes": "Public summary covers platform pillars, Autonomous Enterprise, AI for growth/resilience, and AI-agent business challenges. Prerequisite link is a learning-path prerequisite, not exam eligibility; full units/runtime not visible."
+    },
+    {
+      "id": "sap-bcbdc-official-scope",
+      "title": "SAP Certified – SAP Business Data Cloud official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-data-cloud",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCBDC"
+      ],
+      "notes": "Public page describes foundational project-team knowledge; no task-level or weighted objectives were displayed. Assessment contract and scope are limited to visible page text; booking was not checked."
+    },
+    {
+      "id": "sap-bcbdc-learning-journey",
+      "title": "Exploring SAP Business Data Cloud",
+      "url": "https://learning.sap.com/learning-journeys/exploring-sap-business-data-cloud",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCBDC"
+      ],
+      "notes": "Public summary covers use cases, architecture, SAP BW modernization, intelligent applications/data products, and sharing SAP data with SAP Databricks. Full unit list/runtime not visible."
+    },
+    {
+      "id": "sap-bdcda-official-scope",
+      "title": "SAP Certified – Data Architect – SAP Business Data Cloud official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-data-architect-sap-business-data-cloud",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BDCDA"
+      ],
+      "notes": "Public role is foundational/core data architecture; no task-level or weighted objectives were displayed. Assessment contract and scope are limited to visible page text; booking was not checked."
+    },
+    {
+      "id": "sap-bdcda-learning-journey",
+      "title": "Becoming a Certified SAP Data Architect",
+      "url": "https://learning.sap.com/learning-journeys/becoming-a-certified-sap-data-architect",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BDCDA"
+      ],
+      "notes": "Public summary covers data strategy, target-state architecture, DAMA-DMBOK/TOGAF, third-party integration, and BDC data-fabric/data-mesh solutions. Journey prerequisite is not exam eligibility; full units/runtime not visible."
+    },
+    {
+      "id": "sap-jsd-official-scope",
+      "title": "SAP Certified – Joule Studio Developer official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-JSD"
+      ],
+      "notes": "Page describes hands-on/roleplay preparation and marks the journey required; task weights and environment entitlement were not displayed. Assessment contract and scope are limited to visible page text; booking was not checked."
+    },
+    {
+      "id": "sap-jsd-learning-journey",
+      "title": "Developing with Joule Studio",
+      "url": "https://learning.sap.com/learning-journeys/developing-with-joule-studio",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-JSD"
+      ],
+      "notes": "Credential page marks the journey required; public summary covers agents, agent extensions, and n8n workflows. Journey prerequisite is Understanding AI; full units/runtime and environment entitlement not visible."
+    },
+    {
+      "id": "sap-lcnc-official-scope",
+      "title": "SAP Certified – SAP Build Developer official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LCNC"
+      ],
+      "notes": "Page lists Process Automation (100%) and announces C_LCNC_2601 as under development, planned H2 2026; launch is unconfirmed. Assessment contract and scope are limited to visible page text; booking was not checked."
+    },
+    {
+      "id": "sap-lcnc-learning-journey",
+      "title": "Developing with SAP Build",
+      "url": "https://learning.sap.com/learning-journeys/developing-with-sap-build-from-apps-to-automation",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LCNC"
+      ],
+      "notes": "Public summary covers process automation using APIs, Build Work Zone access, and KPIs. Prerequisites are learning-path context, not exam eligibility; full units/runtime not visible."
+    },
+    {
+      "id": "sap-lixea-official-scope",
+      "title": "SAP Certified – Enterprise Architecture Consultant – SAP LeanIX official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-enterprise-architecture-consultant-sap-leanix",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LIXEA"
+      ],
+      "notes": "Public role and journey summaries are broad; no weighted objective list was displayed. Assessment contract and scope are limited to visible page text; booking was not checked."
+    },
+    {
+      "id": "sap-lixea-learning-journey",
+      "title": "Learning to Use LeanIX for Successful Enterprise Architecture",
+      "url": "https://learning.sap.com/learning-journeys/learning-to-use-the-leanix-tool-for-successful-enterprise-architecture",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LIXEA"
+      ],
+      "notes": "Public summary covers fact sheets/relations, meta-model/data governance, data imports, diagrams/reports, portfolio assessment/rationalization, and integrations. No journey prerequisite; full units/runtime not visible."
+    },
+    {
+      "id": "sap-ai-core-manual-2026-05",
+      "title": "SAP AI Core manual, May 2026",
+      "url": "https://help.sap.com/doc/c31b38b32a5d4e07a4488cb0f8bb55d9/CLOUD/en-US/f17fa8568d0448c685f2a0301061a6ee.pdf#page=60",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-AIG",
+        "SAP-BAIPA"
+      ],
+      "notes": "Manual dated 2026-05-20; describes Generative AI Hub/service-plan access and orchestration capabilities including templates, grounding, masking, and content filtering. Plans, regions, models, and APIs are volatile; verify current state."
+    },
+    {
+      "id": "sap-business-data-cloud-manual-2026",
+      "title": "SAP Business Data Cloud manual, 2026",
+      "url": "https://help.sap.com/doc/5395a89391ff4332b7eedd5d6a2fc7d3/cloud/en-US/4e1c1e1d5d1947f5875e93e7597c4f4c.pdf#page=11",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCBDC",
+        "SAP-BDCDA"
+      ],
+      "notes": "Readable dated SAP manual covering formations, catalogs, SAP-managed data products, and activation/install/share flows across supported systems. Check exact current flow, destinations, entitlements, and product version."
+    },
+    {
+      "id": "sap-business-ai-platform-overview",
+      "title": "SAP Business AI Platform overview",
+      "url": "https://www.sap.com/products/ai-platform.html",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-guidance",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BAIPA",
+        "SAP-BCAIP"
+      ],
+      "notes": "Readable public SAP product overview frames building, contextualizing, and governing AI and names platform product areas. Positioning source, not detailed configuration or exam-objective evidence."
+    },
+    {
+      "id": "sap-business-data-cloud-overview",
+      "title": "SAP Business Data Cloud overview",
+      "url": "https://www.sap.com/products/data-cloud/what-is-sap-business-data-cloud.html",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-guidance",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCBDC",
+        "SAP-BDCDA"
+      ],
+      "notes": "Readable public SAP overview describes data-fabric/data-product positioning. Marketing claims such as zero-copy are not a guarantee of specific workload latency, cost, or access behavior."
+    },
+    {
+      "id": "sap-ai-core-generative-ai-mission",
+      "title": "Generative AI with SAP AI Core mission",
+      "url": "https://developers.sap.com/tutorials/mission-generative-ai-with-sap-ai-core",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-AIG"
+      ],
+      "notes": "Public mission of ten tutorials; provider estimate 350 minutes. Hands-on access requires an SAP BTP account and eligible AI Core access; environment provisioning adds time."
+    },
+    {
+      "id": "sap-ai-core-prompt-tutorial",
+      "title": "Generative AI Hub prompt tutorial",
+      "url": "https://developers.sap.com/tutorials/ai-core-generative-ai?embed=full",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-AIG"
+      ],
+      "notes": "Public tutorial supporting prompt work; described hands-on path needs a BTP global account, Extended AI Core plan, authorized client, and IDE. Access requirements and product behavior are volatile."
+    },
+    {
+      "id": "sap-bdc-databricks-intro-tutorial",
+      "title": "Introduction to SAP Databricks in SAP Business Data Cloud",
+      "url": "https://developers.sap.com/tutorials/teched2025-sapbdc-basic-trial?from=artificial-intelligence",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCBDC"
+      ],
+      "notes": "Public five-step tutorial; provider estimate 45 minutes. Requires SAP account and BDC basic trial; trial registration/access conditions and UI may change."
+    },
+    {
+      "id": "sap-bdc-hana-data-product-tutorial",
+      "title": "Access and Query a Data Product in SAP HANA Cloud",
+      "url": "https://developers.sap.com/tutorials/hana-cloud-data-products-consumption?embed=full",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCBDC",
+        "SAP-BDCDA"
+      ],
+      "notes": "Public seven-step tutorial; provider estimate 10 minutes. Requires BDC and a productive HANA Cloud instance; time excludes service provisioning."
+    },
+    {
+      "id": "sap-bdc-databricks-ai-samples",
+      "title": "Operationalizing AI with SAP Databricks in SAP Business Data Cloud",
+      "url": "https://github.com/SAP-samples/teched2025-DA266",
+      "publisher": "SAP Samples",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-BCBDC",
+        "SAP-BDCDA"
+      ],
+      "notes": "Public SAP sample repository with Apache-2.0 license link; TechEd-era notebooks require prepared BDC/Databricks and AI Core access. No total runtime stated; setup and APIs may be stale."
+    },
+    {
+      "id": "sap-joule-supplier-agent-tutorial",
+      "title": "Build a Supplier Disruption Response Agent on SAP S/4HANA",
+      "url": "https://developers.sap.com/tutorials/build-a-supplier-disruption-response-agent-on-sap/",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-JSD"
+      ],
+      "notes": "Public nine-step tutorial; provider estimate 40 minutes. Uses Joule Studio local/CLI flow and requires product access, VS Code, CLI, and a compatible coding agent; current availability and setup are volatile."
+    },
+    {
+      "id": "sap-joule-classic-agent-tutorial",
+      "title": "Use Joule Studio, Classic Edition to Create an Agent",
+      "url": "https://developers.sap.com/tutorials/joulestudio-agent-create?embed=full",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-JSD"
+      ],
+      "notes": "Public seven-step tutorial; provider estimate 30 minutes. Explicitly labeled Classic Edition with narrower scope; verify relevance to current journey before use."
+    },
+    {
+      "id": "sap-build-app-workflow-tutorial",
+      "title": "Create SAP Build App to Trigger Workflow",
+      "url": "https://developers.sap.com/tutorials/build-apps-workflow-trigger",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-LCNC"
+      ],
+      "notes": "Public eight-step tutorial, updated August 2026; provider estimate 25 minutes. Requires configured SAP Build services, a service key, and destination; verify current tenant setup and entitlement."
     }
   ]
 }
