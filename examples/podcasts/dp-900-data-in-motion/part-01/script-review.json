@@ -1,15 +1,10 @@
 {
   "schema_version": 1,
-  "reviewer": "Independent podcast script reviewer",
+  "reviewer": "Codex AI",
   "kind": "ai",
-  "notes": "Reviewed event time versus arrival time, three messages versus two distinct admissions, the late-event rule and genuine reentry. Rechecked the episode-specific opening and spoken counts.",
-  "reviewed_at": "2026-11-25T02:01:43.140510+00:00",
+  "notes": "Rechecked dependency-only package rebinding after unrelated catalog and source-health updates. Rebuilt package content artifacts, episode script and transcript are unchanged; only manifest input fingerprints changed, and the recording bytes/hash remain unchanged.",
+  "reviewed_at": "2026-12-22T15:04:15.744491+00:00",
   "script_sha256": "485438c2b0d1514507cdb22c3894993521ebd25a3757daa0571595d55a7127d3",
-  "package_manifest_sha256": "bef4cf2af7a8a5d41d298018fa900d2b78575cc76cf767c40f160ed05a5ec157",
-  "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation",
-  "package_reconciliation": {
-    "date": "2026-12-20",
-    "original_package_manifest_sha256": "dce90ca3ef96fe4ddfd6fdf882b4705b40e9c80951b4de764c437af5cc18639a",
-    "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
-  }
+  "package_manifest_sha256": "6efdcb3700245dc93ddf5df597cceff71771b2d372f357a8c83fa2295bf58d60",
+  "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
 }

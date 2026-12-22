@@ -3,7 +3,7 @@
   "exam_code": "AZ-900",
   "content_status": "ai-generated-draft; human review pending",
   "source_package": "examples/study-packs/az-900-governance",
-  "source_package_manifest_sha256": "3c19d1c8c9e72ba111445c3c5a8dd5817bb99816f2099d3d34d4b2815038b4a5",
+  "source_package_manifest_sha256": "14ad0d9b52b00f78edeca725e5d8cbb89b675e734699e339e4dae0eef41b512e",
   "source_units": {
     "permissions-and-policy": "b582037da541e60d1f129e28eaf634a9cd3962a227f98dbcfb2e334847b3f68f"
   },

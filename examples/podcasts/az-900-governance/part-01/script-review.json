@@ -1,15 +1,10 @@
 {
   "schema_version": 1,
-  "reviewer": "Glossary update source-binding check",
+  "reviewer": "Codex AI",
   "kind": "ai",
-  "notes": "The glossary changed the linked full-guide fingerprint. Recompilation reproduced all authored study units, flashcards, diagrams, script and transcript. The source export changed only its displayed guide hash. The prior script content review was AI-assisted.",
-  "reviewed_at": "2026-11-25T00:58:57.437101+00:00",
+  "notes": "Rechecked dependency-only package rebinding after unrelated catalog and source-health updates. Rebuilt package content artifacts, episode script and transcript are unchanged; only manifest input fingerprints changed, and the recording bytes/hash remain unchanged.",
+  "reviewed_at": "2026-12-22T15:04:16.501492+00:00",
   "script_sha256": "dc05cff6ccef090f8e9a243d4162ce8027a69a0894d642aad7f135b22666a232",
-  "package_manifest_sha256": "3c19d1c8c9e72ba111445c3c5a8dd5817bb99816f2099d3d34d4b2815038b4a5",
-  "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation",
-  "package_reconciliation": {
-    "date": "2026-12-20",
-    "original_package_manifest_sha256": "1d9ccfac2b84153a926e330751b7e4a4850e77ece5203592d2c5698316b0befe",
-    "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
-  }
+  "package_manifest_sha256": "14ad0d9b52b00f78edeca725e5d8cbb89b675e734699e339e4dae0eef41b512e",
+  "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
 }
