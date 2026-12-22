@@ -5078,7 +5078,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_S4CCO",
+      "exam_code": "SAP-S4CCO",
       "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Management Accounting",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-management-accounting",
       "status": "active",
@@ -5086,23 +5086,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected 2026-12-21; current eligibility and booking should be confirmed with SAP. The page recommends a Learning Hub subscription including certification attempts and a SAP Universal ID with a secondary email.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-management-accounting",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana-cloud"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-management-accounting"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed the award as active and exposed its current page contract. No retirement or replacement announcement was visible in the inspected page text; recheck with SAP before registration."
+      },
+      "aliases": [
+        "C_S4CCO"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_S4CFI",
+      "exam_code": "SAP-S4CFI",
       "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Financial Accounting",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-financial-accounting-1",
       "status": "active",
@@ -5110,23 +5114,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected 2026-12-21; current eligibility and booking should be confirmed with SAP. The page recommends a Learning Hub subscription including certification attempts and a SAP Universal ID with a secondary email.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-financial-accounting-1",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s4hana-cloud"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-financial-accounting-1"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed the award as active and exposed its current page contract. No retirement or replacement announcement was visible in the inspected page text; recheck with SAP before registration."
+      },
+      "aliases": [
+        "C_S4CFI"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_S4CPB",
+      "exam_code": "SAP-S4CPB",
       "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1",
       "status": "active",
@@ -5134,23 +5142,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected 2026-12-21; current eligibility and booking should be confirmed with SAP. The page recommends a Learning Hub subscription including certification attempts and a SAP Universal ID with a secondary email.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-public-edition"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed the award as active and exposed its current page contract. No retirement or replacement announcement was visible in the inspected page text; recheck with SAP before registration."
+      },
+      "aliases": [
+        "C_S4CPB"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_S4CPR",
+      "exam_code": "SAP-S4CPR",
       "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Sourcing and Procurement",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sourcing-and-procurement-1",
       "status": "active",
@@ -5158,23 +5170,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected 2026-12-21; current eligibility and booking should be confirmed with SAP. The page recommends a Learning Hub subscription including certification attempts and a SAP Universal ID with a secondary email.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sourcing-and-procurement-1",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/implement-sap-s-4hana-cloud-public-edition-for-sourcing-and-procurement"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sourcing-and-procurement-1"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed the award as active and exposed its current page contract. No retirement or replacement announcement was visible in the inspected page text; recheck with SAP before registration."
+      },
+      "aliases": [
+        "C_S4CPR"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_S4CS",
+      "exam_code": "SAP-S4CS",
       "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Sales",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sales-1",
       "status": "active",
@@ -5182,19 +5198,23 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected 2026-12-21; current eligibility and booking should be confirmed with SAP. The page recommends a Learning Hub subscription including certification attempts and a SAP Universal ID with a secondary email.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sales-1",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/implementing-sap-s4hana-cloud-public-edition-sales"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sales-1"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed the award as active and exposed its current page contract. No retirement or replacement announcement was visible in the inspected page text; recheck with SAP before registration."
+      },
+      "aliases": [
+        "C_S4CS"
+      ]
     },
     {
       "vendor_id": "sap",

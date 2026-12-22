@@ -89563,6 +89563,230 @@
         "SAP-LCNC"
       ],
       "notes": "Public eight-step tutorial, updated August 2026; provider estimate 25 minutes. Requires configured SAP Build services, a service key, and destination; verify current tenant setup and entitlement."
+    },
+    {
+      "id": "sap-s4cco-official-scope",
+      "title": "C_S4CCO official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-management-accounting",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CCO"
+      ],
+      "notes": "Credential page directly inspected December 21, 2026. Preserve only visible title, code, assessment contract, and weighted groups; booking was not opened. No objective revision date was shown."
+    },
+    {
+      "id": "sap-s4cco-learning-journey",
+      "title": "SAP Learning journey for C_S4CCO",
+      "url": "https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana-cloud",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CCO"
+      ],
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
+    },
+    {
+      "id": "sap-s4cfi-official-scope",
+      "title": "C_S4CFI official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-financial-accounting-1",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CFI"
+      ],
+      "notes": "Credential page directly inspected December 21, 2026. Preserve only visible title, code, assessment contract, and weighted groups; booking was not opened. No objective revision date was shown."
+    },
+    {
+      "id": "sap-s4cfi-learning-journey",
+      "title": "SAP Learning journey for C_S4CFI",
+      "url": "https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s4hana-cloud",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CFI"
+      ],
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
+    },
+    {
+      "id": "sap-s4cpb-official-scope",
+      "title": "C_S4CPB official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CPB"
+      ],
+      "notes": "Credential page directly inspected December 21, 2026. Preserve only visible title, code, assessment contract, and weighted groups; booking was not opened. No objective revision date was shown."
+    },
+    {
+      "id": "sap-s4cpb-learning-journey",
+      "title": "SAP Learning journey for C_S4CPB",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-public-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CPB"
+      ],
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
+    },
+    {
+      "id": "sap-s4cpr-official-scope",
+      "title": "C_S4CPR official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sourcing-and-procurement-1",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CPR"
+      ],
+      "notes": "Credential page directly inspected December 21, 2026. Preserve only visible title, code, assessment contract, and weighted groups; booking was not opened. No objective revision date was shown."
+    },
+    {
+      "id": "sap-s4cpr-learning-journey",
+      "title": "SAP Learning journey for C_S4CPR",
+      "url": "https://learning.sap.com/learning-journeys/implement-sap-s-4hana-cloud-public-edition-for-sourcing-and-procurement",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CPR"
+      ],
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
+    },
+    {
+      "id": "sap-s4cs-official-scope",
+      "title": "C_S4CS official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sales-1",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CS"
+      ],
+      "notes": "Credential page directly inspected December 21, 2026. Preserve only visible title, code, assessment contract, and weighted groups; booking was not opened. No objective revision date was shown."
+    },
+    {
+      "id": "sap-s4cs-learning-journey",
+      "title": "SAP Learning journey for C_S4CS",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-s4hana-cloud-public-edition-sales",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CS"
+      ],
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
+    },
+    {
+      "id": "sap-s4cco-budget-variance-tutorial",
+      "title": "Automate Budget Variance Management for Cost Centers with a Custom Joule Agent",
+      "url": "https://developers.sap.com/tutorials/budget-variance-agent",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CCO"
+      ],
+      "notes": "Eight-step tutorial; provider estimate 20 minutes. Narrow cost-center budget-variance/approval example. Requires Joule Studio and a suitably configured S/4HANA Cloud tenant; SAP labels Joule Studio pre-release, educational only, and potentially unstable. Not exam-scope evidence."
+    },
+    {
+      "id": "sap-s4cfi-balance-confirmation-tutorial",
+      "title": "Automate Balance Confirmation Workflows in Financial Accounting with a Custom Joule Agent",
+      "url": "https://developers.sap.com/tutorials/balance-confirmation-agent/",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CFI"
+      ],
+      "notes": "Eight-step tutorial; provider estimate 30 minutes. Requires Joule Studio and live S/4HANA Cloud financial data. SAP labels the lab pre-release, educational only, and potentially unstable. Narrow workflow example, not full FI scope."
+    },
+    {
+      "id": "sap-s4cfi-journal-entry-agent-tutorial",
+      "title": "Create an Extension for a Standard Agent",
+      "url": "https://developers.sap.com/tutorials/create-agent-extension?from=agent-extension-create-an-extension-for-a-standard-agent",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CFI"
+      ],
+      "notes": "Seven-step tutorial; provider estimate 20 minutes. Requires Joule Studio and configured Financial Closing Assistant; SAP labels the lab pre-release and notes that the lab user cannot deploy extensions. Narrow journal-entry proposal example, not general-ledger scope."
+    },
+    {
+      "id": "sap-s4cpr-shopping-cart-tutorial",
+      "title": "Create a Shopping Cart Business Object",
+      "url": "https://developers.sap.com/tutorials/abap-s4hanacloud-procurement-purchasereq-shop",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CPR"
+      ],
+      "notes": "Six-step tutorial; provider estimate 25 minutes. ABAP/RAP developer-extensibility example requiring ADT/Eclipse, an eligible S/4 system/tenant roles, and development setup. Narrow custom object, not functional sourcing/procurement preparation."
+    },
+    {
+      "id": "sap-s4cs-sales-order-action-tutorial",
+      "title": "Create Sales Order Action Project in SAP Build Actions",
+      "url": "https://developers.sap.com/tutorials/spa-process-action-create",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CS"
+      ],
+      "notes": "Six-step tutorial; provider estimate 20 minutes. Requires SAP BTP Process Automation, S/4HANA Cloud sales access, and an inbound communication user. Narrow API/action integration, not functional sales-process coverage; tenant route and setup are volatile."
+    },
+    {
+      "id": "sap-s4cpb-cbc-project-experience-2025",
+      "title": "SAP Central Business Configuration project experience, September 2025",
+      "url": "https://help.sap.com/doc/c38e987da8cf471f8888d703938f2ef1/SHIP3.0/en-US/SAPCentralBusinessConfiguration_ProjectExperience_en-US.pdf?mYjeYVRkz=ZyGmjVZNV",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CPB"
+      ],
+      "notes": "Readable PUBLIC SAP PDF dated September 2025. It documents CBC configuration-project workflows, scope/activation, and two-system versus three-system distinctions. Use only as dated Public Edition project context; it is not a current procedure, full SAP Activate guide, or exam blueprint."
     }
   ]
 }

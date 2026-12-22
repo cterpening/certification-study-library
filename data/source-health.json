@@ -101444,6 +101444,263 @@
       ],
       "signal_fingerprint": "2ac531b38f55ce0493e85e11e632b371591256074fb883d2dfac265968fe67ac",
       "error": ""
+    },
+    {
+      "id": "sap-s4cco-budget-variance-tutorial",
+      "url": "https://developers.sap.com/tutorials/budget-variance-agent",
+      "checked_at": "2026-12-22T00:26:26+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developers.sap.com/tutorials/budget-variance-agent",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Automate Budget Variance Management for Cost Centers with a Custom Joule Agent",
+      "canonical_url": "https://developers.sap.com/tutorials/budget-variance-agent/",
+      "duration_signals": [
+        "20 min",
+        "30 min"
+      ],
+      "signal_fingerprint": "f93350b82b3c90af76632b370e708cc779629d739fbf9c68d53b0a7385be4d95",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cco-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana-cloud",
+      "checked_at": "2026-12-22T00:26:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana-cloud",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing Management Accounting in SAP S/4HANA Cloud",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana-cloud",
+      "duration_signals": [],
+      "signal_fingerprint": "65a559b35294d266b2f8ae7206a6344a9c2c20af6ec041886c4f43000bdd9d86",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cco-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-management-accounting",
+      "checked_at": "2026-12-22T00:25:59+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-management-accounting",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Pub",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-management-accounting",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "33a820587cbccff148c931de912348b83af77f9284863b6301018c8546173cbb",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cfi-balance-confirmation-tutorial",
+      "url": "https://developers.sap.com/tutorials/balance-confirmation-agent/",
+      "checked_at": "2026-12-22T00:26:30+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developers.sap.com/tutorials/balance-confirmation-agent/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Automate Balance Confirmation Workflows in Financial Accounting with a Custom Joule Agent",
+      "canonical_url": "https://developers.sap.com/tutorials/balance-confirmation-agent/",
+      "duration_signals": [
+        "15 min",
+        "20 min",
+        "30 min"
+      ],
+      "signal_fingerprint": "ac44ff4235a9ab7adf9000f026fb05785ccd8765a6c32dcbda387292bdd80616",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cfi-journal-entry-agent-tutorial",
+      "url": "https://developers.sap.com/tutorials/create-agent-extension?from=agent-extension-create-an-extension-for-a-standard-agent",
+      "checked_at": "2026-12-22T00:26:33+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developers.sap.com/tutorials/create-agent-extension?from=agent-extension-create-an-extension-for-a-standard-agent",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Create an Extension for a Standard Agent",
+      "canonical_url": "https://developers.sap.com/tutorials/create-agent-extension/",
+      "duration_signals": [
+        "20 min",
+        "30 min",
+        "40 min"
+      ],
+      "signal_fingerprint": "d142d92c096ce606dddcae4b6dd45beb07621592e51708f92a0a7c7287e6e18e",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cfi-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s4hana-cloud",
+      "checked_at": "2026-12-22T00:26:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s4hana-cloud",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing Financial Accounting in SAP S/4HANA Cloud",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s4hana-cloud",
+      "duration_signals": [],
+      "signal_fingerprint": "c9536558af1a9aaa9dcc0340aec4651407e6f3f22e8a1b221c80b7c90c0555cc",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cfi-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-financial-accounting-1",
+      "checked_at": "2026-12-22T00:26:03+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-financial-accounting-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Pub",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-financial-accounting-1",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "84943a7e71f8288e1e7fb56e0d2ba77657c4a6a06ab751a1480126dfc9e92d3c",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cpb-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-public-edition",
+      "checked_at": "2026-12-22T00:26:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-public-edition",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing SAP S/4HANA Cloud Public Edition",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-public-edition",
+      "duration_signals": [],
+      "signal_fingerprint": "7b957783826efdf1453c9f4b1be77582718d51617d674e0f5d48339bcf3fd06e",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cpb-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1",
+      "checked_at": "2026-12-22T00:26:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Pub",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "6aa724498b3ac12ff00c055f83ca7dda6bbe5b1c158f6b74059c08e7c8eafd8b",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cpr-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implement-sap-s-4hana-cloud-public-edition-for-sourcing-and-procurement",
+      "checked_at": "2026-12-22T00:26:18+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implement-sap-s-4hana-cloud-public-edition-for-sourcing-and-procurement",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing SAP S/4HANA Cloud Public Edition, Sourcing and Procu",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implement-sap-s-4hana-cloud-public-edition-for-sourcing-and-procurement",
+      "duration_signals": [],
+      "signal_fingerprint": "8b687b86857464fd369420a6fd7477ee08b697815e72520ed31d00ba1bbd684f",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cpr-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sourcing-and-procurement-1",
+      "checked_at": "2026-12-22T00:26:14+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sourcing-and-procurement-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Pub",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sourcing-and-procurement-1",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "f9b94fea6640e32b7d5c9b54e03a2e8f9583d1674fc60d414195f75a6131ecc7",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cpr-shopping-cart-tutorial",
+      "url": "https://developers.sap.com/tutorials/abap-s4hanacloud-procurement-purchasereq-shop",
+      "checked_at": "2026-12-22T00:26:35+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developers.sap.com/tutorials/abap-s4hanacloud-procurement-purchasereq-shop",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Create a Shopping Cart Business Object",
+      "canonical_url": "https://developers.sap.com/tutorials/abap-s4hanacloud-procurement-purchasereq-shop/",
+      "duration_signals": [
+        "25 min"
+      ],
+      "signal_fingerprint": "d02c7932249d646c0b37a1a129284438a118835a35986ba23abebf0b198ee9d7",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cs-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-s4hana-cloud-public-edition-sales",
+      "checked_at": "2026-12-22T00:26:24+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-sap-s4hana-cloud-public-edition-sales",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing Sales in SAP S/4HANA Cloud Public Edition",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-sap-s4hana-cloud-public-edition-sales",
+      "duration_signals": [],
+      "signal_fingerprint": "91431535a7e6e71b2f92b7d2ab60ebec964e30196604d176addacfa05c66ae05",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cs-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sales-1",
+      "checked_at": "2026-12-22T00:26:21+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sales-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Pub",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sales-1",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "34baef74f3e523b036696b82107470cb52d8a8b3b32a9fe3340cda05c7d23e2e",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cs-sales-order-action-tutorial",
+      "url": "https://developers.sap.com/tutorials/spa-process-action-create",
+      "checked_at": "2026-12-22T00:26:39+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developers.sap.com/tutorials/spa-process-action-create",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Create Sales Order Action Project in SAP Build Actions",
+      "canonical_url": "https://developers.sap.com/tutorials/spa-process-action-create/",
+      "duration_signals": [
+        "10 min",
+        "15 min",
+        "20 min",
+        "5 min"
+      ],
+      "signal_fingerprint": "fa3615c7fc1f0fb1c219845479e685462d16bb91e9c46961b59358b3865e32a4",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cpb-cbc-project-experience-2025",
+      "url": "https://help.sap.com/doc/c38e987da8cf471f8888d703938f2ef1/SHIP3.0/en-US/SAPCentralBusinessConfiguration_ProjectExperience_en-US.pdf?mYjeYVRkz=ZyGmjVZNV",
+      "checked_at": "2026-12-22T00:34:28+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.sap.com/doc/c38e987da8cf471f8888d703938f2ef1/SHIP3.0/en-US/SAPCentralBusinessConfiguration_ProjectExperience_en-US.pdf?mYjeYVRkz=ZyGmjVZNV",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
     }
   ]
 }

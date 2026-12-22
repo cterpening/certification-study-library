@@ -5878,6 +5878,67 @@ This curated starting point is not a complete list. The journey offers broad ent
 | [Official C_LIXEA page](https://learning.sap.com/certifications/sap-certified-associate-enterprise-architecture-consultant-sap-leanix) | Public identity, role description, and assessment contract. | About 20–30 minutes (library estimate for reviewing the contract and scope limit). |
 | [Learning to Use LeanIX for Successful Enterprise Architecture](https://learning.sap.com/learning-journeys/learning-to-use-the-leanix-tool-for-successful-enterprise-architecture) | Public summary covers the named LeanIX and enterprise-architecture topics; no journey prerequisite was listed. Full runtime was not visible. | About 30–45 minutes (library estimate for the public summary and a portfolio worksheet; not provider journey runtime). |
 
+### SAP-S4CCO — SAP Certified – Implementation Consultant – SAP S/4HANA Cloud Public Edition, Management Accounting
+
+Resource details from the [SAP-S4CCO guide](../guides/SAP-S4CCO-sap-s4hana-cloud-public-management-accounting.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The official journey is the primary path; the other items are narrow supplements, not a substitute for its units or the published objective map. **VERIFY CURRENT** account, subscription, tenant, and preview availability.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_S4CCO page](https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-management-accounting) | Public identity, contract, and eight weighted groups. | About 20–30 minutes (library estimate to read and map the visible outline). |
+| [Implementing Management Accounting in SAP S/4HANA Cloud](https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana-cloud) | Official role journey; the public summary covers accounting, allocations, settlement, and product costing. Unit details/runtime showed “Loading” in the reviewed page. | About 1–2 hours (library estimate for a first pass through the visible journey summary and objective map; not provider runtime). |
+| [Automate Budget Variance Management for Cost Centers with a Custom Joule Agent](https://developers.sap.com/tutorials/budget-variance-agent) | Optional narrow practice. Requires Joule Studio and S/4HANA Cloud financial-planning data; SAP labels the lab pre-release, educational, and potentially unstable. | 20 minutes (provider estimate); tenant setup adds time. |
+
+### SAP-S4CFI — SAP Certified – Implementation Consultant – SAP S/4HANA Cloud Public Edition, Financial Accounting
+
+Resource details from the [SAP-S4CFI guide](../guides/SAP-S4CFI-sap-s4hana-cloud-public-financial-accounting.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The SAP journey is the primary route; the agent tutorials are narrow, pre-release examples and do not cover the full exam scope. **VERIFY CURRENT** access, tenant setup, and product status.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_S4CFI page](https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-financial-accounting-1) | Public identity, assessment contract, and twelve weighted groups. | About 20–30 minutes (library estimate to read and map the visible outline). |
+| [Implementing Financial Accounting in SAP S/4HANA Cloud](https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s4hana-cloud) | Official journey summary includes GL, AP/AR, assets, close, and reporting; unit details/runtime showed “Loading.” | About 1–2 hours (library estimate for a first pass through the visible summary and objective map; not provider runtime). |
+| [Automate Balance Confirmation Workflows in Financial Accounting with a Custom Joule Agent](https://developers.sap.com/tutorials/balance-confirmation-agent/) | Narrow customer/vendor reconciliation example. Requires BTP Joule Studio and live S/4HANA Cloud data; SAP labels the lab pre-release, educational, and potentially unstable. | 30 minutes (provider estimate); tenant setup adds time. |
+| [Create an Extension for a Standard Agent](https://developers.sap.com/tutorials/create-agent-extension?from=agent-extension-create-an-extension-for-a-standard-agent) | Journal-entry proposal example; requires Joule Studio and a configured Financial Closing Assistant. SAP notes the lab is pre-release and the lab user cannot deploy extensions. | 20 minutes (provider estimate); provisioning and setup add time. |
+
+### SAP-S4CPB — SAP Certified – Implementation Consultant – SAP S/4HANA Cloud Public Edition
+
+Resource details from the [SAP-S4CPB guide](../guides/SAP-S4CPB-sap-s4hana-cloud-public-implementation-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The official journey supports the full role path; the dated project PDF is only context, not a live procedure or blueprint. **VERIFY CURRENT** tenant edition, landscape availability, and access.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_S4CPB page](https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1) | Public identity, contract, and four weighted groups. | About 20–30 minutes (library estimate to read and map the visible outline). |
+| [Implementing SAP S/4HANA Cloud Public Edition](https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-public-edition) | Public summary covers landscape, authorization, fit-to-standard, CBC, Fiori, integration, migration, and testing; unit details/runtime showed “Loading.” | About 1–2 hours (library estimate for first-pass summary and map; not provider runtime). |
+| [SAP Central Business Configuration project experience](https://help.sap.com/doc/c38e987da8cf471f8888d703938f2ef1/SHIP3.0/en-US/SAPCentralBusinessConfiguration_ProjectExperience_en-US.pdf?mYjeYVRkz=ZyGmjVZNV) | Public PDF dated September 2025; useful for project-workflow orientation, with current availability and procedures to recheck. | About 45–60 minutes (library estimate for the relevant configuration-project sections). |
+
+### SAP-S4CPR — SAP Certified – Implementation Consultant – SAP S/4HANA Cloud Public Edition, Sourcing and Procurement
+
+Resource details from the [SAP-S4CPR guide](../guides/SAP-S4CPR-sap-s4hana-cloud-public-sourcing-procurement.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The official journey is the main functional path; the Developer Center exercise is a narrow technical supplement. **VERIFY CURRENT** subscription, system, development-role, and tenant requirements.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_S4CPR page](https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sourcing-and-procurement-1) | Public identity, assessment contract, and five weighted groups. | About 20–30 minutes (library estimate to map the outline). |
+| [Implementing SAP S/4HANA Cloud Public Edition, Sourcing and Procurement](https://learning.sap.com/learning-journeys/implement-sap-s-4hana-cloud-public-edition-for-sourcing-and-procurement) | Public summary covers procurement master data, configuration, workflows, purchasing, sourcing, and contracts; unit details/runtime showed “Loading.” | About 1–2 hours (library estimate for first-pass summary and objective map; not provider runtime). |
+| [Create a Shopping Cart Business Object](https://developers.sap.com/tutorials/abap-s4hanacloud-procurement-purchasereq-shop) | Optional ABAP/RAP developer example. Requires ADT/Eclipse, a suitable S/4 system and tenant roles; it is not a functional procurement course. | 25 minutes (provider estimate); environment setup adds time. |
+
+### SAP-S4CS — SAP Certified – Implementation Consultant – SAP S/4HANA Cloud Public Edition, Sales
+
+Resource details from the [SAP-S4CS guide](../guides/SAP-S4CS-sap-s4hana-cloud-public-sales.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The official journey is the functional path; the API tutorial is an optional integration example only. **VERIFY CURRENT** access, supported APIs, communication setup, and tenant configuration.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_S4CS page](https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-sales-1) | Public identity, assessment contract, and five weighted groups. | About 20–30 minutes (library estimate to map the outline). |
+| [Implementing Sales in SAP S/4HANA Cloud Public Edition](https://learning.sap.com/learning-journeys/implementing-sap-s4hana-cloud-public-edition-sales) | Public journey summary includes core processes, returns, third-party sales, contracts, and related planning/analytics; detailed unit runtime showed “Loading.” | About 1–2 hours (library estimate for a first pass through the visible summary and outline; not provider runtime). |
+| [Create Sales Order Action Project in SAP Build Actions](https://developers.sap.com/tutorials/spa-process-action-create) | Optional integration exercise. Requires BTP Process Automation and S/4HANA Cloud access plus an inbound communication user; it is not functional sales training. | 20 minutes (provider estimate); tenant setup adds time. |
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.

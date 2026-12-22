@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Added five S/4HANA Cloud Public Edition implementation guides for C_S4CCO, C_S4CFI, C_S4CPB, C_S4CPR, and C_S4CS. Captured each visible weighted outline and assessment contract, kept journey prerequisites separate from exam eligibility, excluded an INTERNAL-classified product-scope PDF from learner resources, and added narrowly scoped first-party tutorial supplements with access caveats. Added the Public Edition implementation collection, five objective snapshots, paced source-health records, and refreshed SAP inventory counts.
+
 - December 21, 2026: Added eight evidence-bounded SAP guides for Generative AI Developer, Business AI Platform, Business Data Cloud, Joule Studio, SAP Build, and LeanIX. Mapped the published weighted outlines for C_AIG and C_LCNC, preserved the other six task-level gaps, documented the C_LCNC successor as planned with launch unconfirmed, and added focused SAP AI, data, and LeanIX collections. Registered paced source evidence and clarified certification-page taxonomy.
 
 - December 21, 2026: Added bounded study-guide drafts for six SAP Ariba and Business Network implementation credentials: managed-gateway integration, Contracts, Procurement, Supply Chain Collaboration, Sourcing, and Supplier Management. Captured the public two-hour scenario-assessment contracts and linked learning journeys, while keeping the absence of weighted/task-level objectives explicit. Added the dedicated SAP Ariba and Business Network collection; SAP now has 17 of 104 directory-listed entries with guides.
