@@ -50,6 +50,7 @@ PUBLIC_DOCUMENTS = (
     "docs/research/2026-12-21-provider-paths-reconciliation.md",
     "docs/research/2026-12-21-sap-catalog-census.md",
     "docs/research/2026-12-21-sap-objective-readiness.md",
+    "docs/research/2026-12-22-unpublished-certification-verification.md",
     "examples/visual-exercises/README.md",
     "examples/visual-exercises/az-900-governance-scope/README.md",
     "examples/visual-exercises/az-900-governance-scope/brief.md",

@@ -90545,6 +90545,706 @@
         "SAP-ACTAI"
       ],
       "notes": "Journey summary inspected December 21, 2026: Agile/Scrum in SAP projects, setup/scaling, backlog, iterative build/release planning, sprints, and testing. No journey prerequisite section was visible. These are journey topics, not exam tasks."
+    },
+    {
+      "id": "sap-credential-c-brsom",
+      "title": "SAP Certified - SAP Billing and Revenue Innovation Mgmt. - Subscription Order Management — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-mgmt-subscription-order-management",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_BRSOM"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-bru2c",
+      "title": "SAP Certified - SAP Billing and Revenue Innovation Management - Usage to Cash — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-management-usage-to-cash",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_BRU2C"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-bw4h",
+      "title": "SAP Certified - Data Engineer - SAP BW/4HANA — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-reporting-modelling-and-data-acquisition-with-sap-bw-4hana",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_BW4H"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-c4h22",
+      "title": "SAP Certified - Implementation Consultant - SAP Engagement Cloud - Emarsys Edition — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-emarsys-edition",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_C4H22"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-c4h27",
+      "title": "SAP Certified - Implementation Consultant - SAP Engagement Cloud, enterprise edition — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-enterprise-edition",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_C4H27"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-c4h47",
+      "title": "SAP Certified - Implementation Consultant - SAP Sales Cloud Version 2 — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-sales-cloud-version-2",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_C4H47"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-c4h56",
+      "title": "SAP Certified - Implementation Consultant - SAP Service Cloud Version 2 — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-service-cloud-version-2",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_C4H56"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-c4h62",
+      "title": "SAP Certified - Implementation Consultant - SAP Customer Data Cloud — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-cloud",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_C4H62"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-c4h63",
+      "title": "SAP Certified - Implementation Consultant - SAP Customer Data Platform — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-platform",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_C4H63"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-c4hcx",
+      "title": "SAP Certified - Solution Architect - SAP Customer Experience — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-solution-architect-customer-experience",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_C4HCX"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-ci325",
+      "title": "SAP Certified - Configuration Consultant - Concur Invoice Professional Edition — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_CI325"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-cpi",
+      "title": "SAP Certified - Integration Developer — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-integration-developer",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_CPI"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-ct325",
+      "title": "SAP Certified - Configuration Consultant - legacy Concur Travel Professional Edition — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_CT325"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-dbadm",
+      "title": "SAP Certified - Database Administrator - SAP HANA — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-database-administrator-sap-hana",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_DBADM"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-fioad",
+      "title": "SAP Certified - SAP Fiori System Administration — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-system-administration",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_FIOAD"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-fiord",
+      "title": "SAP Certified - SAP Fiori Application Developer — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-application-developer-1",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_FIORD"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-fsm",
+      "title": "SAP Certified - SAP Field Service Management — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-field-service-management",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_FSM"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-hamod",
+      "title": "SAP Certified - Data Engineer - SAP HANA — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-data-engineer-sap-hana",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_HAMOD"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-hcmp",
+      "title": "SAP Certified - SAP HCM Payroll for SAP S/4HANA — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-hcm-payroll-for-sap-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_HCMP"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-hrhpc",
+      "title": "SAP Certified - SAP SuccessFactors Employee Central Payroll — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-for-employee-central-payroll",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_HRHPC"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-ibp",
+      "title": "SAP Certified - SAP Integrated Business Planning — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ibp-for-supply-chain",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_IBP"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-iee2e",
+      "title": "SAP Certified - Implementation Consultant - End-to-End Business Processes in SAP — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-end-to-end-business-processes-in-sap",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_IEE2E"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-inisr",
+      "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Professional Services — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-implementation-consultant-sap-s-4hana-cloud-public-edition-professional-services",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_INISR"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-mdg",
+      "title": "SAP Certified - SAP Master Data Governance — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-master-data-governance",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_MDG"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-sac",
+      "title": "SAP Certified - Data Analyst - SAP Analytics Cloud — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_SAC"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-scmes",
+      "title": "SAP Certified - Manufacturing Operations and Shopfloor Execution Consultant  — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-manufacturing-operations-and-shopfloor-execution-consultant",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_SCMES"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-sec",
+      "title": "SAP Certified - Security Administrator — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-security-administrator",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_SEC"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-sigda",
+      "title": "SAP Certified - Process Data Analyst - SAP Signavio — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-process-data-analyst-sap-signavio-1",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_SIGDA"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-sigpm",
+      "title": "SAP Certified - Process Management Consultant - SAP Signavio — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-process-management-consultant-sap-signavio-1",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_SIGPM"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-stc",
+      "title": "SAP Certified - Solution Transformation Consultant with SAP Cloud ALM — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-solution-transformation-consultant-with-sap-cloud-alm",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_STC"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-tb120",
+      "title": "SAP Certified - SAP Business One — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-one",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_TB120"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-tfg20",
+      "title": "SAP Certified - Implementing SAP Fieldglass — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-implementing-sap-fieldglass",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_TFG20"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr104",
+      "title": "SAP Certified - SmartRecruiters for SAP SuccessFactors — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-smartrecruiters-for-sap-successfactors",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR104"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr70",
+      "title": "SAP Certified - SAP Incentive Management — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-incentive-management",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR70"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr81",
+      "title": "SAP Certified - SAP SuccessFactors Employee Central Core and Position Management — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR81"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr82",
+      "title": "SAP Certified - SAP SuccessFactors Performance and Goals — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-performance-and-goals",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR82"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr83",
+      "title": "SAP Certified - SAP SuccessFactors Recruiting: Recruiter Experience — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-recruiter-experience",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR83"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr84",
+      "title": "SAP Certified - SAP SuccessFactors Recruiting: Candidate Experience — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-candidate-experience",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR84"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr85",
+      "title": "SAP Certified - SAP SuccessFactors Succession Management — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR85"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr86",
+      "title": "SAP Certified - SAP SuccessFactors Compensation — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-compensation",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR86"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr87",
+      "title": "SAP Certified - SAP SuccessFactors Variable Pay — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-variable-pay",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR87"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr88",
+      "title": "SAP Certified - SAP SuccessFactors Learning — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-learning-management",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR88"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr92",
+      "title": "SAP Certified - SAP SuccessFactors Platform: Reporting — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-people-analytics-reporting",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR92"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr94",
+      "title": "SAP Certified - SAP SuccessFactors Time and Workforce Management — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR94"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr95",
+      "title": "SAP Certified - SAP SuccessFactors Career Development Planning — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR95"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-thr97",
+      "title": "SAP Certified - SAP SuccessFactors Onboarding — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-onboarding",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_THR97"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-c-wme",
+      "title": "SAP Certified - WalkMe Digital Adoption Consultant — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-certified-associate-walkme-digital-adoption-consultant",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "C_WME"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-e-bw4he",
+      "title": "SAP Certified - SAP BW/4HANA Delta — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-bw-4hana-delta",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "E_BW4HE"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-p-c4h34",
+      "title": "SAP Certified - Developer - SAP Commerce Cloud — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-professional-developer-sap-commerce-cloud",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "P_C4H34"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+    },
+    {
+      "id": "sap-credential-p-sapea",
+      "title": "SAP Certified - SAP Enterprise Architect — official credential page",
+      "url": "https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-22",
+      "supported_exams": [
+        "P_SAPEA"
+      ],
+      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
     }
   ]
 }

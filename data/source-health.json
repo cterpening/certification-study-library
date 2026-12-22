@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/source-health.schema.json",
   "schema_version": 1,
-  "generated_on": "2026-12-21",
+  "generated_on": "2026-12-22",
   "sources": [
     {
       "id": "ab100-blog-sharepoint-metadata",
@@ -102558,6 +102558,856 @@
       "canonical_url": "https://learning.sap.com/learning-journeys/rise-with-sap-methodology-and-experience",
       "duration_signals": [],
       "signal_fingerprint": "388c51c7fa1875c3934315984c97757e0d4a63338a0d0b6be12aeae28bb9b27d",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-brsom",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-mgmt-subscription-order-management",
+      "checked_at": "2026-12-22T14:39:49+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-mgmt-subscription-order-management",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP Billing and Revenue Innovation Mgmt. - Subscr",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-mgmt-subscription-order-management",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "fd5880587a45ff09ed8b0a83a3d80255f3f307ea75f75584c918f4552fabd0d6",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-bru2c",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-management-usage-to-cash",
+      "checked_at": "2026-12-22T14:39:49+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-management-usage-to-cash",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP Billing and Revenue Innovation Management - U",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-management-usage-to-cash",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "4f2c9219da961b02b943e3240d60acaedfbb78df6694b016d47296203cd08fef",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-bw4h",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-reporting-modelling-and-data-acquisition-with-sap-bw-4hana",
+      "checked_at": "2026-12-22T14:39:49+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-reporting-modelling-and-data-acquisition-with-sap-bw-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Data Engineer - SAP BW/4HANA",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-reporting-modelling-and-data-acquisition-with-sap-bw-4hana",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "95d327b6c528d767b1eaa67528e72d888b793c04e4c6f1b6d66fe5ec1d61f4a2",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-c4h22",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-emarsys-edition",
+      "checked_at": "2026-12-22T14:39:49+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-emarsys-edition",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Get certified in SAP Emarsys Customer Engagement Implementation | SAP Learning",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-emarsys-edition",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "f3d65ac3ebc665107bd2a4c479e6faf9373426794b59f6c6a09cb0cfeacb0772",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-c4h27",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-enterprise-edition",
+      "checked_at": "2026-12-22T14:39:53+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-enterprise-edition",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP Engagement Cloud,",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-engagement-cloud-enterprise-edition",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "e664e3dd235e89c21a138a37b80501620edc17494d8a53d17d52ccaf27bb2f32",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-c4h47",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-sales-cloud-version-2",
+      "checked_at": "2026-12-22T14:39:55+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-sales-cloud-version-2",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP Sales Cloud Versi",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-sales-cloud-version-2",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "7779dec3ce6c98f966d4ffc9e7afcca48c47ff06afb1b9da7458f7ace906199c",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-c4h56",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-service-cloud-version-2",
+      "checked_at": "2026-12-22T14:39:59+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-service-cloud-version-2",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP Service Cloud Ver",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-service-cloud-version-2",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "5522b46c137f8a001c0dda0c1c7ad2abd65c50fff30ea5db421998db22665fc4",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-c4h62",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-cloud",
+      "checked_at": "2026-12-22T14:40:02+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-cloud",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP Customer Data Clo",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-cloud",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "21e88ec95d85fd77b25b4a2dade95773d554d90675a774a53b9fe671de70de26",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-c4h63",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-platform",
+      "checked_at": "2026-12-22T14:40:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-platform",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP Customer Data Pla",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-platform",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "e443911732bc6a790d8cb62e7871ee66fda6b55c0ca3a51f7d258eb68cc26c1b",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-c4hcx",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-solution-architect-customer-experience",
+      "checked_at": "2026-12-22T14:40:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-solution-architect-customer-experience",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Solution Architect - SAP Customer Experience",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-solution-architect-customer-experience",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "ea8232efeb6f53347c2a9931febd578d621cfd8816bcb72867d6938173242e20",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-ci325",
+      "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition",
+      "checked_at": "2026-12-22T14:40:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Configuration Consultant - Concur Invoice Profess",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "f3a8432a64ddfbefb8537bbb84e8f6d3ed5a551f30f539296be9698dfbd92e00",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-cpi",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-integration-developer",
+      "checked_at": "2026-12-22T14:40:14+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-integration-developer",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Integration Developer",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-integration-developer",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "6b848a5f52853d71e628956bd53d05e0cbac9c9859c889ffc0d6af5f1d9d84d9",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-ct325",
+      "url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition",
+      "checked_at": "2026-12-22T14:40:16+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Configuration Consultant - legacy Concur Travel P",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "8bcaddab370d7be53f332218664ed86f3848f4e0e8a310a4222159a6834ebd2e",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-dbadm",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-database-administrator-sap-hana",
+      "checked_at": "2026-12-22T14:40:19+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-database-administrator-sap-hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Database Administrator - SAP HANA",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-database-administrator-sap-hana",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "dc3378ca49d1448f3d0dcfdc7062cc8a1ec249cf85d8dbea6f460e26c5249006",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-fioad",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-system-administration",
+      "checked_at": "2026-12-22T14:40:22+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-system-administration",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP Fiori System Administration",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-system-administration",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "a660965b52799bfad9f515145033e61cd847c12807b95ec76f6b91979882e335",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-fiord",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-application-developer-1",
+      "checked_at": "2026-12-22T14:40:26+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-application-developer-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP Fiori Application Developer",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-application-developer-1",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "359d54a9e929b5b4ba5762022c9214a09e73b2907942d4a24e4c800439262810",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-fsm",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-field-service-management",
+      "checked_at": "2026-12-22T14:40:29+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-field-service-management",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP Field Service Management",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-field-service-management",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "c3df02cb0d9e79c72ba6644f02b6efd484c8548cccbe52c53d20016cf5b5a358",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-hamod",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-data-engineer-sap-hana",
+      "checked_at": "2026-12-22T14:40:31+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-data-engineer-sap-hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Data Engineer - SAP HANA",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-data-engineer-sap-hana",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "e45910016dae1b993d05521de10e40eb6543ae6ca1c4215412758e1818ddd6bf",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-hcmp",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-hcm-payroll-for-sap-s-4hana",
+      "checked_at": "2026-12-22T14:40:35+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-hcm-payroll-for-sap-s-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP HCM Payroll for SAP S/4HANA",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-hcm-payroll-for-sap-s-4hana",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "ccd3c3e4832cb3e85cd0a78eab277eca74b124b9fcf615318b6bf69b1a445c8c",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-hrhpc",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-for-employee-central-payroll",
+      "checked_at": "2026-12-22T14:40:37+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-for-employee-central-payroll",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Employee Central Payroll",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-for-employee-central-payroll",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "54991f70971453ee06b5a67fbed972e9c40150b234ca7deca68f21057e872b61",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-ibp",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ibp-for-supply-chain",
+      "checked_at": "2026-12-22T14:40:40+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ibp-for-supply-chain",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP Integrated Business Planning",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-ibp-for-supply-chain",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "149f75c82b217a3b5ff7b01e952a150e21f7593ac719bc462e86281d19dc3e89",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-iee2e",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-end-to-end-business-processes-in-sap",
+      "checked_at": "2026-12-22T14:40:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-end-to-end-business-processes-in-sap",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - End-to-End Business Processes in SAP",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-end-to-end-business-processes-in-sap",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "c04f5fe24c48b5eae7ec46cca11d2b89dbddd61fe301e317a27010244174fed9",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-inisr",
+      "url": "https://learning.sap.com/certifications/sap-certified-implementation-consultant-sap-s-4hana-cloud-public-edition-professional-services",
+      "checked_at": "2026-12-22T14:40:47+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-implementation-consultant-sap-s-4hana-cloud-public-edition-professional-services",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Pub",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-implementation-consultant-sap-s-4hana-cloud-public-edition-professional-services",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "b0a178bc4d347564e07738607cd783eff60183af730ef3e7cdbd0ba13c3c27fd",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-mdg",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-master-data-governance",
+      "checked_at": "2026-12-22T14:40:50+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-master-data-governance",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP Master Data Governance",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-master-data-governance",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "409eabd9bd734576891b0b0c81b03db8230cf82bac800f3710d8c7c47883991c",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-sac",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1",
+      "checked_at": "2026-12-22T14:40:52+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Data Analyst - SAP Analytics Cloud",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "97a6f80c3a201582482ece67250e8d7ac3463481ad92f8df6e75e5b010f22977",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-scmes",
+      "url": "https://learning.sap.com/certifications/sap-certified-manufacturing-operations-and-shopfloor-execution-consultant",
+      "checked_at": "2026-12-22T14:40:56+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-manufacturing-operations-and-shopfloor-execution-consultant",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Manufacturing Operations and Shopfloor Execution",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-manufacturing-operations-and-shopfloor-execution-consultant",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "925dd1050fc01ff62cb9452cb81926f4701eeb371680e8cc38a2504cd3031067",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-sec",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-security-administrator",
+      "checked_at": "2026-12-22T14:40:58+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-security-administrator",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Security Administrator",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-security-administrator",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "70fafe0dd57e328fc088eba9b4e1cd35d1b8fd481bc8e5dd3791f74567ee5c62",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-sigda",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-process-data-analyst-sap-signavio-1",
+      "checked_at": "2026-12-22T14:41:02+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-process-data-analyst-sap-signavio-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Process Data Analyst - SAP Signavio",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-process-data-analyst-sap-signavio-1",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "98e6ba6782f9102fa42932afdb37f701c235141c05987dfb5ee8fe550a9028af",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-sigpm",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-process-management-consultant-sap-signavio-1",
+      "checked_at": "2026-12-22T14:41:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-process-management-consultant-sap-signavio-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Process Management Consultant - SAP Signavio",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-process-management-consultant-sap-signavio-1",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "a6adca8f6ae4960a423d5a59f22d018765da62eaefb345c584aaa1d7b1271f51",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-stc",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-solution-transformation-consultant-with-sap-cloud-alm",
+      "checked_at": "2026-12-22T14:41:07+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-solution-transformation-consultant-with-sap-cloud-alm",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Solution Transformation Consultant with SAP Cloud",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-solution-transformation-consultant-with-sap-cloud-alm",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "0290dcec7243b954dad9f2a8146572005a8cbd84168888fd02773036561ac240",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-tb120",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-one",
+      "checked_at": "2026-12-22T14:41:10+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-one",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP Business One",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-business-one",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "08bd891bf3e0b1ce59d6c82b86dbef0706e710ca42af905d2d3b8a9ff1263daf",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-tfg20",
+      "url": "https://learning.sap.com/certifications/sap-certified-implementing-sap-fieldglass",
+      "checked_at": "2026-12-22T14:41:14+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-implementing-sap-fieldglass",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementing SAP Fieldglass",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-implementing-sap-fieldglass",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "1fef01a0dbe8a1ebac484c97f8c52bb17ee249677e5ea448ef9d5eadc4407d62",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr104",
+      "url": "https://learning.sap.com/certifications/sap-certified-smartrecruiters-for-sap-successfactors",
+      "checked_at": "2026-12-22T14:41:17+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-smartrecruiters-for-sap-successfactors",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SmartRecruiters for SAP SuccessFactors",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-smartrecruiters-for-sap-successfactors",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "f3e015c224e6b1e2c612d9468053a4100f1d28d620ddb682232416a9b38f1a8b",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr70",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-incentive-management",
+      "checked_at": "2026-12-22T14:41:20+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-incentive-management",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP Incentive Management",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-incentive-management",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "f2c1c07280e0c0e980f7a1b454e0e0ca1241f776457d37b29603beb32bc639cc",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr81",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core",
+      "checked_at": "2026-12-22T14:41:23+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Employee Central Core and Posi",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "f90f23d99b25fb84cadf7588eb95409a707c715df4ed7ee7c374d9bf968114c8",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr82",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-performance-and-goals",
+      "checked_at": "2026-12-22T14:41:26+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-performance-and-goals",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Performance and Goals",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-performance-and-goals",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "934a9455a13e5c07e45130d571c33157bbdae5e572a6e3170ab4d55f713911f1",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr83",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-recruiter-experience",
+      "checked_at": "2026-12-22T14:41:28+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-recruiter-experience",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Recruiting: Recruiter Experien",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-recruiter-experience",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "9c04626cdf87fa68854c7e1b0cd7d229a80972786ec270c9d6ff6b24052ee79b",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr84",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-candidate-experience",
+      "checked_at": "2026-12-22T14:41:32+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-candidate-experience",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Recruiting: Candidate Experien",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-candidate-experience",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "850717e1202294c29b7139c9a86ae27a05fdf5af0db4aa83232c9bd04104f944",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr85",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management",
+      "checked_at": "2026-12-22T14:41:35+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Succession Management",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "0d3db395ce442dd4c5c661ab0e2532a743da383f8a5233fbacba03be7292735d",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr86",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-compensation",
+      "checked_at": "2026-12-22T14:41:38+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-compensation",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Compensation",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-compensation",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "52b3b60aa8d8abd825d9b95b421ac6ed5dd31fc9dfcc9b0c5bb21ff5b405766a",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr87",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-variable-pay",
+      "checked_at": "2026-12-22T14:41:41+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-variable-pay",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Variable Pay",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-variable-pay",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "d2e2dca9858ea623b546de5cb517b8f3de48c9b45587bb3dcf24f17d05e0ac10",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr88",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-learning-management",
+      "checked_at": "2026-12-22T14:41:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-learning-management",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Learning",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-learning-management",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "f08f708e7897736999ac7e1aed7d05d7e38cd2b98b888f27087c28dcd373af60",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr92",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-people-analytics-reporting",
+      "checked_at": "2026-12-22T14:41:47+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-people-analytics-reporting",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Platform: Reporting",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-people-analytics-reporting",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "0e4f345c579a455651008fab2492553e455a1de507e8eee1d2b0ff3c69aa9b62",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr94",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management",
+      "checked_at": "2026-12-22T14:41:50+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Time and Workforce Management",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "261a62f44796ec5143df24a6185591de1b62bd1202177bb15e7ad1a355fa046d",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr95",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning",
+      "checked_at": "2026-12-22T14:41:53+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Career Development Planning",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "13105932f0d076b4c25730283d8b3a92b9b80bbd47fd239caae2c55849eb17d9",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-thr97",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-onboarding",
+      "checked_at": "2026-12-22T14:41:56+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-onboarding",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP SuccessFactors Onboarding",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-onboarding",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "aba78cda2c9076c3e1489f7860e387631ae7c982b0cbf1615a9103c253f86299",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-c-wme",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-certified-associate-walkme-digital-adoption-consultant",
+      "checked_at": "2026-12-22T14:41:59+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-certified-associate-walkme-digital-adoption-consultant",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - WalkMe Digital Adoption Consultant",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-certified-associate-walkme-digital-adoption-consultant",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "639db2b8ae695f2baadf26d724671129d6b260c21663a467dc99950bafb6a6c5",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-e-bw4he",
+      "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-bw-4hana-delta",
+      "checked_at": "2026-12-22T14:42:01+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-bw-4hana-delta",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP BW/4HANA Delta",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-bw-4hana-delta",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "da7719f482ae059030a8bb738d8763f2ddd99e8872cb6c55475323285c3672a3",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-p-c4h34",
+      "url": "https://learning.sap.com/certifications/sap-certified-professional-developer-sap-commerce-cloud",
+      "checked_at": "2026-12-22T14:42:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-professional-developer-sap-commerce-cloud",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Developer - SAP Commerce Cloud",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-professional-developer-sap-commerce-cloud",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "b3534c0dfc76881fad151985f0b120963aba33245b4dee649db4b2ecdab3b91d",
+      "error": ""
+    },
+    {
+      "id": "sap-credential-p-sapea",
+      "url": "https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect",
+      "checked_at": "2026-12-22T14:42:07+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Get certified in SAP Certified Professional - SAP Enterprise Architect| SAP Learning",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "7c5f2d22452608e3a084d4a496a2cd8b83ccfc92d94023f30eb62051cc7bfdbb",
       "error": ""
     }
   ]

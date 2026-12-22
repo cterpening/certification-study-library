@@ -71,6 +71,19 @@ credential entry requiring five exams. Check the issuer before using a
 credential abbreviation as a booking code. Only credentials with full guides
 are included in the published objective monitor.
 
+## Unpublished guide verification — December 22, 2026
+
+A direct issuer-page pass checked all 55 certification inventory entries without
+a published guide. Fifty of 51 SAP detail pages were readable; C_SIGVT remains
+inventory-only after an access error. The other 50 now have bounded SAP guides
+marked review-required. SAP pages generally expose a role description and
+recommended Learning Journey, while detailed exam topics vary by credential.
+OpenAI's two rows describe pilot course credentials without public exam outlines;
+GitLab's direct course page did not render in the reader; MO-410 remains announced
+without a usable outline. See the [verification report](research/2026-12-22-unpublished-certification-verification.md)
+for exact URLs, caveats, and the publication boundary. The page check did not
+advance any full-review dates or claim booking availability.
+
 ## Current coverage baseline
 
 The November intake adds guides for Microsoft's AB-330 and GitHub's GH-700,
