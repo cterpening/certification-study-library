@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Added four SAP S/4HANA Cloud Private Edition role guides for Project Systems, Production Planning and Manufacturing, Sourcing and Procurement, and Sales. Captured the exact weighted groups and contracts, separated journey material from exam scope, and kept product-specific configuration unconfirmed where no edition-specific documentation was mapped.
+
 - December 21, 2026: Clarified that the SAP catalog census’s 1-of-104 coverage figure is a historical pre-expansion baseline and linked it to the current 35-guide SAP inventory.
 
 - December 21, 2026: Added bounded SAP S/4HANA Cloud Private Edition drafts for Extended Warehouse Management (C_S4EWM) and Transportation Management (C_S4TM). Captured the four EWM weighted groups, preserved the lack of a published TM task outline, separated learning-journey prerequisites from exam eligibility, and added a focused logistics collection, exact public snapshots, paced source records, and updated SAP inventory counts.

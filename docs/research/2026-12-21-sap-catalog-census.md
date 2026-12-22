@@ -2,7 +2,7 @@
 
 ## Scope and result
 
-> **Historical baseline:** The repository-coverage counts below describe the state before the December 21, 2026 evidence-led guide batches. The current SAP reference records **35 of 104** inventory entries with guides and **69 catalog-only**; see [the current SAP overview](../references/sap.md). The dated 104-row directory census remains a snapshot, not a fresh confirmation of current booking.
+> **Historical baseline:** The repository-coverage counts below describe the state before the December 21, 2026 evidence-led guide batches. For current guide and catalog-only totals, see [the current SAP overview](../references/sap.md). The dated 104-row directory census remains a snapshot, not a fresh confirmation of current booking.
 
 This is a read-only next-work packet for the official SAP certification inventory. No guide, seed, catalog, source row, accepted snapshot, or review ledger was changed. Only this packet was written.
 

@@ -5026,6 +5026,66 @@
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "No separate formal exam-eligibility prerequisite was displayed. SAP recommends Learning Hub with certification attempts and an SAP Universal ID; confirm current access and booking. The journey lists Support Accreditation as a learning prerequisite only."
+    },
+    {
+      "code": "SAP-TS412",
+      "vendor_id": "sap",
+      "title": "SAP Certified – SAP S/4HANA Project Systems",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems",
+      "guide_path": "guides/SAP-TS412-sap-s4hana-project-systems.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "review-required",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "No separate formal exam-eligibility requirement was displayed. SAP recommends a Learning Hub subscription with certification attempts and a valid SAP Universal ID. The journey recommends project and SAP S/4HANA experience; that is learning guidance, not confirmed exam eligibility."
+    },
+    {
+      "code": "SAP-TS422",
+      "vendor_id": "sap",
+      "title": "SAP Certified – SAP S/4HANA Cloud Private Edition, Production Planning and Manufacturing",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing",
+      "guide_path": "guides/SAP-TS422-sap-s4hana-cloud-private-production-planning-manufacturing.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "review-required",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "No separate formal exam-eligibility requirement was displayed. SAP recommends Learning Hub with certification attempts and a valid SAP Universal ID. Support Accreditation is a journey prerequisite only, not confirmed exam eligibility."
+    },
+    {
+      "code": "SAP-TS452",
+      "vendor_id": "sap",
+      "title": "SAP Certified – SAP S/4HANA Cloud Private Edition, Sourcing and Procurement",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement",
+      "guide_path": "guides/SAP-TS452-sap-s4hana-cloud-private-sourcing-procurement.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "review-required",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "No formal exam-eligibility prerequisite was displayed. SAP recommends Learning Hub with certification attempts and an SAP Universal ID. Support Accreditation is a journey prerequisite only."
+    },
+    {
+      "code": "SAP-TS462",
+      "vendor_id": "sap",
+      "title": "SAP Certified – Implementation Consultant for SAP S/4HANA Cloud Private Edition, Sales",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales",
+      "guide_path": "guides/SAP-TS462-sap-s4hana-cloud-private-sales.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "review-required",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "No separate formal exam-eligibility prerequisite was displayed. SAP recommends Learning Hub with certification attempts and an SAP Universal ID. Support Accreditation is a journey prerequisite only."
     }
   ]
 }

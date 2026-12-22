@@ -431,6 +431,14 @@
       "exam_codes": ["SAP-S43", "SAP-S4EWM", "SAP-S4TM"],
       "exercise": "Map a fictional goods movement from a maintained asset or production site through warehouse receipt, storage, outbound planning, freight execution, and settlement. Mark the credential-page published groups, broad journey cues, product-scope context, and any behavior that requires current SAP Help or authorized tenant verification.",
       "related_pages": ["references/sap"]
+    },
+    {
+      "id": "sap-s4hana-cloud-private-functional-roles",
+      "title": "SAP S/4HANA Cloud Private Edition functional roles",
+      "summary": "Study Private Edition project, manufacturing, sourcing/procurement, sales, service, controlling, and financial-accounting roles while keeping each credential’s published scope separate.",
+      "exam_codes": ["SAP-TS412", "SAP-TS422", "SAP-TS452", "SAP-TS462"],
+      "exercise": "Use one fictional manufacturing business to map project planning, production, supplier procurement, and customer sales controls. For each event, record its owner, source evidence, approval, exception route, and reconciliation. Keep generic process reasoning separate from unverified SAP settings and release behavior.",
+      "related_pages": ["references/sap"]
     }
   ]
 }

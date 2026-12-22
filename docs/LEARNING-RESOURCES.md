@@ -6004,6 +6004,50 @@ This is a curated starting point, not a complete resource list. SAP’s public j
 | [Implementing Transportation Management in SAP S/4HANA Cloud](https://learning.sap.com/learning-journeys/implementing-transportation-management-in-sap-s-4hana-cloud) | Public summary covers TM fundamentals, planning, freight order management, and settlement; detailed journey body showed “Loading.” Support Accreditation is a journey prerequisite, not confirmed exam eligibility. | About 1–2 hours (library estimate for the visible summary and this guide’s objective-bound paper exercise; not provider runtime). |
 | [SAP S/4HANA Cloud Private Edition 2025 Feature Scope Description](https://help.sap.com/doc/9f8b1e91e4a442499364d2b49c8d4bdb/2025/en-US/FSD_CLOUD_PE_2025_latest.pdf) | Public, dated version 3.1/FPS02 product scope. It is not an exam blueprint or current configuration procedure. | About 60–90 minutes (library estimate for selected transportation and integration sections). |
 
+### SAP-TS412 — SAP Certified – SAP S/4HANA Project Systems
+
+Resource details from the [SAP-TS412 guide](../guides/SAP-TS412-sap-s4hana-project-systems.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The SAP journey is the primary role-learning route visible in this pass. Its detailed units and runtime were not readable; no separate Project Systems hands-on tutorial was verified. **VERIFY CURRENT** product release, project structures, configuration, integration, and assessment contract.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_TS412 page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems) | Public identity, system-based contract, and three weighted groups. No exam route or separate eligibility requirement was inspected. | About 20–30 minutes (library estimate to review the page and map its visible outline). |
+| [Implementing SAP S/4HANA EPPM Project System (PS)](https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-eppm-project-system-ps) | Public journey summary covers investment/logistics projects, planning, execution, integration, and period-end concepts. Its recommended experience is a journey prerequisite, not confirmed exam eligibility; detailed body showed “Loading.” | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+
+### SAP-TS422 — SAP Certified – SAP S/4HANA Cloud Private Edition, Production Planning and Manufacturing
+
+Resource details from the [SAP-TS422 guide](../guides/SAP-TS422-sap-s4hana-cloud-private-production-planning-manufacturing.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The SAP journey is the primary role-learning route visible in this pass. Its detailed units and runtime were not readable, and no independent manufacturing tutorial was verified. **VERIFY CURRENT** release, product applicability, planning methods, configuration, integration, and assessment contract.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_TS422 page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing) | Public identity, three-hour system-based contract, and four weighted groups; execution is listed at 60%. | About 20–30 minutes (library estimate to review the contract and map the visible groups). |
+| [Implementing Manufacturing in SAP S/4HANA Cloud Private Edition](https://learning.sap.com/learning-journeys/implementing-manufacturing-in-sap-s-4hana-cloud-private-edition) | Public summary names master data, planning, MRP/capacity, manufacturing modes, scheduling, and order lifecycle. Support Accreditation is a journey prerequisite, not confirmed exam eligibility; detailed body showed “Loading.” | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+
+### SAP-TS452 — SAP Certified – SAP S/4HANA Cloud Private Edition, Sourcing and Procurement
+
+Resource details from the [SAP-TS452 guide](../guides/SAP-TS452-sap-s4hana-cloud-private-sourcing-procurement.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The exact SAP journey is the primary role-learning route visible in this pass. Its detailed units and runtime were not readable; no close, edition-specific hands-on procurement resource was verified. **VERIFY CURRENT** Private Edition process behavior, configuration, supported special processes, access, and assessment contract.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_TS452 page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement) | Public identity, three-hour system-based contract, and eight weighted groups. | About 20–30 minutes (library estimate to review the contract and map the visible groups). |
+| [Implementing SAP S/4HANA Cloud Private Edition, Sourcing and Procurement](https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-sourcing-and-procurement) | Public summary covers implementation preparation and sourcing/procurement topics. Support Accreditation is a journey prerequisite, not exam eligibility; detailed units/runtime showed “Loading.” | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+
+### SAP-TS462 — SAP Certified – Implementation Consultant for SAP S/4HANA Cloud Private Edition, Sales
+
+Resource details from the [SAP-TS462 guide](../guides/SAP-TS462-sap-s4hana-cloud-private-sales.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. SAP’s linked journey is the primary role-learning route visible in this pass. Its detailed units and runtime were not readable; no independent Private Edition functional sales tutorial was verified. **VERIFY CURRENT** product edition, master data, pricing, delivery rules, billing behavior, integration, and assessment contract.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_TS462 page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales) | Public identity, three-hour system-based contract, and five weighted groups. | About 20–30 minutes (library estimate to review the contract and map the visible outline). |
+| [Implementing Sales in SAP S/4HANA Cloud Private Edition](https://learning.sap.com/learning-journeys/implementing-sales-in-sap-s-4hana-cloud-private-edition) | Public summary names sales setup, partner/customer data, scheduling/availability, delivery, billing, and pricing; detailed body showed “Loading.” Support Accreditation is a journey prerequisite, not confirmed exam eligibility. | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.

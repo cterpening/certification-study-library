@@ -101949,6 +101949,130 @@
       "duration_signals": [],
       "signal_fingerprint": "7ed0d3efd44513e3042f30c050d64c5b865b7fb0dc95d22e7dce3f5ceab8b0f6",
       "error": ""
+    },
+    {
+      "id": "sap-ts412-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-eppm-project-system-ps",
+      "checked_at": "2026-12-22T01:42:57+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-eppm-project-system-ps",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing SAP S/4HANA EPPM Project System (PS)",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-eppm-project-system-ps",
+      "duration_signals": [],
+      "signal_fingerprint": "c98cbbe535852161c4f5e2c1fbc63f98aedf2a0cd23c3aae0c08e38b95bae8ac",
+      "error": ""
+    },
+    {
+      "id": "sap-ts412-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems",
+      "checked_at": "2026-12-22T01:42:56+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP S/4HANA Project Systems",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "6706e7a9c00c39284b69240fdde67a80558bf1b20215999f373b7bb7e9cd041b",
+      "error": ""
+    },
+    {
+      "id": "sap-ts422-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-manufacturing-in-sap-s-4hana-cloud-private-edition",
+      "checked_at": "2026-12-22T01:43:03+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-manufacturing-in-sap-s-4hana-cloud-private-edition",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing Manufacturing in SAP S/4HANA Cloud Private Edition",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-manufacturing-in-sap-s-4hana-cloud-private-edition",
+      "duration_signals": [],
+      "signal_fingerprint": "927f3425a1602d054cad6b3feee647649c58822ec0c1503be26454a8415b9b73",
+      "error": ""
+    },
+    {
+      "id": "sap-ts422-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing",
+      "checked_at": "2026-12-22T01:43:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Production Pla",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "dc9536e513ecb77b22e66fae215620ae0ce5c794abaacd42f424c73ba1bf9d81",
+      "error": ""
+    },
+    {
+      "id": "sap-ts452-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-sourcing-and-procurement",
+      "checked_at": "2026-12-22T01:43:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-sourcing-and-procurement",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing SAP S/4HANA Cloud Private Edition, Sourcing and Proc",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-sourcing-and-procurement",
+      "duration_signals": [],
+      "signal_fingerprint": "71aef55e19559026a971c10ebbc6e511fe740b27d33c1bbe717880146bb0bb67",
+      "error": ""
+    },
+    {
+      "id": "sap-ts452-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement",
+      "checked_at": "2026-12-22T01:43:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Sourcing and P",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "a5f40d25c1b65120b5f074f3c7dc2f396283c9bc56e7ae3114f6c5c7320da348",
+      "error": ""
+    },
+    {
+      "id": "sap-ts462-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sales-in-sap-s-4hana-cloud-private-edition",
+      "checked_at": "2026-12-22T01:43:15+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-sales-in-sap-s-4hana-cloud-private-edition",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing Sales in SAP S/4HANA Cloud Private Edition",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-sales-in-sap-s-4hana-cloud-private-edition",
+      "duration_signals": [],
+      "signal_fingerprint": "f5e5dbe7e142151eec0ef60e3921e967ca98d4436d5eb00f3c3306c0c9319fc7",
+      "error": ""
+    },
+    {
+      "id": "sap-ts462-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales",
+      "checked_at": "2026-12-22T01:43:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant for SAP S/4HANA Cloud P",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "6b881c6b335e9254999f93186a6c88b6decec4214f61980997535fab88cf38c4",
+      "error": ""
     }
   ]
 }

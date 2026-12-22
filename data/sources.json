@@ -90007,6 +90007,102 @@
       "last_checked": "2026-12-21",
       "supported_exams": ["SAP-S4TM"],
       "notes": "Public summary inspected December 21, 2026: TM fundamentals, transportation planning, freight order management, and freight settlement. Journey lists Support Accreditation as a learning prerequisite; do not treat it as exam eligibility. Detailed units/runtime showed ‘Loading.’"
+    },
+    {
+      "id": "sap-ts412-official-scope",
+      "title": "SAP C_TS412 certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS412"],
+      "notes": "Credential page inspected December 21, 2026. One system-based assessment, 3 hours, 55%, English; three weighted groups. No objective revision date was displayed; no booking route was opened."
+    },
+    {
+      "id": "sap-ts412-learning-journey",
+      "title": "SAP Learning journey for C_TS412",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-eppm-project-system-ps",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS412"],
+      "notes": "Public journey summary inspected December 21, 2026. Includes investment/logistics projects, planning, capacity, cost/revenue, linked business documents, and period-end topics. Recommends project and SAP S/4HANA experience as journey guidance, not exam eligibility. Detailed body/runtime showed ‘Loading.’"
+    },
+    {
+      "id": "sap-ts422-official-scope",
+      "title": "SAP C_TS422 certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS422"],
+      "notes": "Credential page inspected December 21, 2026. One system-based assessment, 3 hours, 64%, English; four weighted groups. No objective revision date was displayed; no booking route was opened."
+    },
+    {
+      "id": "sap-ts422-learning-journey",
+      "title": "SAP Learning journey for C_TS422",
+      "url": "https://learning.sap.com/learning-journeys/implementing-manufacturing-in-sap-s-4hana-cloud-private-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS422"],
+      "notes": "Public summary inspected December 21, 2026: master data, planning, capacity, MRP variants, scheduling, and manufacturing order lifecycle. Support Accreditation is a journey prerequisite, not exam eligibility. Detailed body/runtime showed ‘Loading.’"
+    },
+    {
+      "id": "sap-ts452-official-scope",
+      "title": "SAP C_TS452 certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS452"],
+      "notes": "Credential page inspected December 21, 2026. One system-based assessment, 3 hours, 76%, English; eight weighted groups. No objective revision date was displayed; no booking route was opened."
+    },
+    {
+      "id": "sap-ts452-learning-journey",
+      "title": "SAP Learning journey for C_TS452",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-sourcing-and-procurement",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS452"],
+      "notes": "Public journey summary inspected December 21, 2026: implementation preparation, master data, basic configuration, requisitioning, purchasing, sourcing, and contracts. Support Accreditation is a journey prerequisite, not exam eligibility. Detailed body/runtime showed ‘Loading.’"
+    },
+    {
+      "id": "sap-ts462-official-scope",
+      "title": "SAP C_TS462 certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS462"],
+      "notes": "Credential page inspected December 21, 2026. One system-based assessment, 3 hours, 82%, English; five weighted groups. No objective revision date was displayed; no booking route was opened."
+    },
+    {
+      "id": "sap-ts462-learning-journey",
+      "title": "SAP Learning journey for C_TS462",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sales-in-sap-s-4hana-cloud-private-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS462"],
+      "notes": "Public journey summary inspected December 21, 2026: sales setup, partner/customer data, scheduling/availability, delivery, billing, and pricing. Support Accreditation is a journey prerequisite, not exam eligibility. Detailed body/runtime showed ‘Loading.’"
     }
   ]
 }

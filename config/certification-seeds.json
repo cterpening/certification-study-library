@@ -5970,7 +5970,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_TS412",
+      "exam_code": "SAP-TS412",
       "title": "SAP Certified - SAP S/4HANA Project Systems",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems",
       "status": "active",
@@ -5978,23 +5978,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected December 21, 2026. Confirm current access and booking with SAP; no exam booking route was opened. Journey prerequisites are not formal eligibility rules.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-eppm-project-system-ps"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed a Subscription label and current assessment contract. No retirement, replacement, or end-date notice was visible in the captured output; confirm availability with SAP before registration."
+      },
+      "aliases": [
+        "C_TS412"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_TS422",
+      "exam_code": "SAP-TS422",
       "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Production Planning and Manufacturing",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing",
       "status": "active",
@@ -6002,23 +6006,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected December 21, 2026. Confirm current access and booking with SAP; no exam booking route was opened. Journey prerequisites are not formal eligibility rules.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/implementing-manufacturing-in-sap-s-4hana-cloud-private-edition"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed a Subscription label and current assessment contract. No retirement, replacement, or end-date notice was visible in the captured output; confirm availability with SAP before registration."
+      },
+      "aliases": [
+        "C_TS422"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_TS452",
+      "exam_code": "SAP-TS452",
       "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Sourcing and Procurement",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement",
       "status": "active",
@@ -6026,23 +6034,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected December 21, 2026. Confirm current access and booking with SAP; no exam booking route was opened. Journey prerequisites are not formal eligibility rules.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-sourcing-and-procurement"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sourcing-and-procurement"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed a Subscription label and current assessment contract. No retirement, replacement, or end-date notice was visible in the captured output; confirm availability with SAP before registration."
+      },
+      "aliases": [
+        "C_TS452"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_TS462",
+      "exam_code": "SAP-TS462",
       "title": "SAP Certified - Implementation Consultant for SAP S/4HANA Cloud Private Edition, Sales",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales",
       "status": "active",
@@ -6050,19 +6062,23 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected December 21, 2026. Confirm current access and booking with SAP; no exam booking route was opened. Journey prerequisites are not formal eligibility rules.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/implementing-sales-in-sap-s-4hana-cloud-private-edition"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed a Subscription label and current assessment contract. No retirement, replacement, or end-date notice was visible in the captured output; confirm availability with SAP before registration."
+      },
+      "aliases": [
+        "C_TS462"
+      ]
     },
     {
       "vendor_id": "sap",
