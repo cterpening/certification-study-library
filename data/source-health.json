@@ -98625,8 +98625,7 @@
       "duration_signals": [],
       "signal_fingerprint": "",
       "error": ""
-    }
-,
+    },
     {
       "id": "atlassian-jira-work-item-context-2026",
       "url": "https://support.atlassian.com/jira-software-cloud/docs/add-files-images-and-other-content-to-describe-an-issue",
@@ -98752,8 +98751,7 @@
       "duration_signals": [],
       "signal_fingerprint": "",
       "error": ""
-    }
-,
+    },
     {
       "id": "atlassian-jsm-work-categories-2026",
       "url": "https://support.atlassian.com/jira-service-management-cloud/docs/how-categories-work-in-it-service-management-projects/",
@@ -98809,8 +98807,7 @@
       "duration_signals": [],
       "signal_fingerprint": "",
       "error": ""
-    }
-,
+    },
     {
       "id": "atlassian-jira-versions-releases-2026",
       "url": "https://support.atlassian.com/jira-software-cloud/docs/release-your-teams-work-in-versions/",
@@ -99132,8 +99129,7 @@
       "duration_signals": [],
       "signal_fingerprint": "",
       "error": ""
-    }
-,
+    },
     {
       "id": "atlassian-acp420-certification-prep-2026",
       "url": "https://community.atlassian.com/learning/course/managing-jira-service-projects-for-cloud-certification-prep-resources",
@@ -102165,6 +102161,124 @@
         "3hr"
       ],
       "signal_fingerprint": "c9446d557de3bd135ae5df99131cc6233924581747740a87692ed7cee9f98776",
+      "error": ""
+    },
+    {
+      "id": "sap-s4con-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-conversion-and-sap-system-upgrade",
+      "checked_at": "2026-12-22T02:07:57+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-conversion-and-sap-system-upgrade",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP S/4HANA Conversion and SAP System Upgrade",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-conversion-and-sap-system-upgrade",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "6bfa964fe76805131caf2bd216946cbe4cc20dab68d431efb9b988d35c160ee2",
+      "error": ""
+    },
+    {
+      "id": "sap-s4con-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/converting-and-upgrading-sap-s-4hana-systems",
+      "checked_at": "2026-12-22T02:07:57+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/converting-and-upgrading-sap-s-4hana-systems",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Converting and Upgrading SAP S/4HANA Systems",
+      "canonical_url": "https://learning.sap.com/learning-journeys/converting-and-upgrading-sap-s-4hana-systems",
+      "duration_signals": [],
+      "signal_fingerprint": "3eb777fcff77b99b43a6fe613785bc9e14b9afe78db84d6d3b9cda2dafd7181d",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cpe-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-cloud-private-edition-implementation-with-sap-activate",
+      "checked_at": "2026-12-22T02:08:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-cloud-private-edition-implementation-with-sap-activate",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Pri",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-cloud-private-edition-implementation-with-sap-activate",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "8a874ba35e7b341db64b214446d0ba2cde432043871669f230174b3dc151115a",
+      "error": ""
+    },
+    {
+      "id": "sap-s4cpe-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-1",
+      "checked_at": "2026-12-22T02:08:03+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing SAP S/4HANA Cloud Private Edition",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-1",
+      "duration_signals": [],
+      "signal_fingerprint": "15c3844dd5234a64d9a87371054bf01007ba2810812d5d86cc10ec00a5439ab7",
+      "error": ""
+    },
+    {
+      "id": "sap-s4hana-2025-getting-started",
+      "url": "https://help.sap.com/doc/819cdef021e44d7aad27b31c8bb1ebfc/2025/en-US/START_OP2025.pdf#page=6",
+      "checked_at": "2026-12-22T02:08:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.sap.com/doc/819cdef021e44d7aad27b31c8bb1ebfc/2025/en-US/START_OP2025.pdf#page=6",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "sap-s4hana-onprem-upgrade-guide-2025",
+      "url": "https://help.sap.com/doc/760ce610a2af4174a329d2d8315378e2/2025/en-US/UPGR_OP2025.pdf#page=11",
+      "checked_at": "2026-12-22T02:08:12+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.sap.com/doc/760ce610a2af4174a329d2d8315378e2/2025/en-US/UPGR_OP2025.pdf#page=11",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "sap-s4pe-upgrade-guide-2025",
+      "url": "https://help.sap.com/doc/49908826699d4fcab6fe550bed34ac8f/2025/en-US/UPGR_PE2025.pdf#page=7",
+      "checked_at": "2026-12-22T02:08:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.sap.com/doc/49908826699d4fcab6fe550bed34ac8f/2025/en-US/UPGR_PE2025.pdf#page=7",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "sap-sum-s4hana-conversion-sp25-unix",
+      "url": "https://help.sap.com/doc/08e459b0d229498fb74efe4b64d34163/convsum20.25/en-US/cg_s4hana_sum2_unix.pdf#page=8",
+      "checked_at": "2026-12-22T02:08:16+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.sap.com/doc/08e459b0d229498fb74efe4b64d34163/convsum20.25/en-US/cg_s4hana_sum2_unix.pdf#page=8",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
       "error": ""
     }
   ]

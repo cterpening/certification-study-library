@@ -439,6 +439,14 @@
       "exam_codes": ["SAP-TS412", "SAP-TS422", "SAP-TS452", "SAP-TS462", "SAP-TS470", "SAP-TS4CO", "SAP-TS4FI"],
       "exercise": "Use one fictional manufacturer with a service organization to map project planning, production, supplier procurement, customer sales, service execution, cost control, and financial close. For each event, record its owner, source evidence, approval, exception route, and reconciliation. Keep generic process reasoning separate from unverified SAP settings and release behavior.",
       "related_pages": ["references/sap"]
+    },
+    {
+      "id": "sap-s4hana-private-implementation-transitions",
+      "title": "SAP S/4HANA Cloud Private Edition implementation and transitions",
+      "summary": "Compare a Private Edition implementation with later system conversion or upgrade work while keeping the different project paths and technical responsibility boundaries clear.",
+      "exam_codes": ["SAP-S4CPE", "SAP-S4CON"],
+      "exercise": "For a fictional source landscape, decide whether the requested outcome calls for a new Private Edition implementation, system conversion, or release upgrade. Inventory source/target versions, platform, data, roles, integrations, downtime, service responsibilities, and acceptance evidence. Do not choose a technical procedure until current edition-specific requirements and companion documents are verified.",
+      "related_pages": ["references/sap"]
     }
   ]
 }

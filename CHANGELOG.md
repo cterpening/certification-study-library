@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Added bounded SAP S/4HANA transition guides for E_S4CON and E_S4CPE. Recorded E_S4CPE’s three weighted groups and E_S4CON’s missing task-level outline, separated implementation, conversion, and upgrade paths, cited version-scoped SAP Help documents, and added paced source-health records. SAP now has 44 guide-backed entries in its dated 104-entry inventory.
+
 - December 21, 2026: Added SAP S/4HANA Cloud Private Edition guides for Service, Management Accounting, and Financial Accounting. Preserved the four service groups and five/nine accounting groups, separated linked Academy/journey guidance from exam eligibility, and labeled product-specific procedures as needing current SAP documentation.
 
 - December 21, 2026: Added four SAP S/4HANA Cloud Private Edition role guides for Project Systems, Production Planning and Manufacturing, Sourcing and Procurement, and Sales. Captured the exact weighted groups and contracts, separated journey material from exam scope, and kept product-specific configuration unconfirmed where no edition-specific documentation was mapped.

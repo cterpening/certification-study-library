@@ -6238,7 +6238,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "E_S4CON",
+      "exam_code": "SAP-S4CON",
       "title": "SAP Certified - SAP S/4HANA Conversion and SAP System Upgrade",
       "official_url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-conversion-and-sap-system-upgrade",
       "status": "active",
@@ -6246,23 +6246,27 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected December 21, 2026. Confirm current access and booking with SAP; no exam booking route was opened. Journey prerequisites are not formal eligibility rules.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-conversion-and-sap-system-upgrade",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/converting-and-upgrading-sap-s-4hana-systems"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-conversion-and-sap-system-upgrade"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Other SAP certifications. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed a Subscription label and current assessment contract. No retirement, replacement, or end-date notice was visible in the capture; confirm availability with SAP before registration."
+      },
+      "aliases": [
+        "E_S4CON"
+      ]
     },
     {
       "vendor_id": "sap",
-      "exam_code": "E_S4CPE",
+      "exam_code": "SAP-S4CPE",
       "title": "SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Private Edition",
       "official_url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-cloud-private-edition-implementation-with-sap-activate",
       "status": "active",
@@ -6270,19 +6274,23 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected December 21, 2026. Confirm current access and booking with SAP; no exam booking route was opened. Journey prerequisites are not formal eligibility rules.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-cloud-private-edition-implementation-with-sap-activate",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-1"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-cloud-private-edition-implementation-with-sap-activate"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed a Subscription label and current assessment contract. No retirement, replacement, or end-date notice was visible in the capture; confirm availability with SAP before registration."
+      },
+      "aliases": [
+        "E_S4CPE"
+      ]
     },
     {
       "vendor_id": "sap",

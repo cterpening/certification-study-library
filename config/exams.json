@@ -5131,6 +5131,36 @@
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "No formal exam-eligibility prerequisite was displayed. SAP recommends Learning Hub with certification attempts and an SAP Universal ID. Course-specific prior knowledge and Support Accreditation are journey guidance, not confirmed exam eligibility."
+    },
+    {
+      "code": "SAP-S4CON",
+      "vendor_id": "sap",
+      "title": "SAP Certified – SAP S/4HANA Conversion and SAP System Upgrade",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-conversion-and-sap-system-upgrade",
+      "guide_path": "guides/SAP-S4CON-sap-s4hana-conversion-upgrade.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "review-required",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "No separate formal exam-eligibility prerequisite was displayed. SAP recommends Learning Hub with certification attempts and a valid SAP Universal ID. Course requirements in the journey are learning guidance, not confirmed exam eligibility."
+    },
+    {
+      "code": "SAP-S4CPE",
+      "vendor_id": "sap",
+      "title": "SAP Certified – Implementation Consultant – SAP S/4HANA Cloud Private Edition",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-cloud-private-edition-implementation-with-sap-activate",
+      "guide_path": "guides/SAP-S4CPE-s4hana-cloud-private-edition-implementation.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "review-required",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "No separate formal exam-eligibility prerequisite was displayed. SAP recommends Learning Hub with certification attempts and a valid SAP Universal ID. Support Accreditation is a journey prerequisite only."
     }
   ]
 }

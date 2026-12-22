@@ -89885,7 +89885,8 @@
         "SAP-S43",
         "SAP-S4PM2",
         "SAP-S4EWM",
-        "SAP-S4TM"
+        "SAP-S4TM",
+        "SAP-S4CPE"
       ],
       "notes": "Readable PUBLIC product-scope PDF; version 3.1 dated 2026-12-02, referencing 2025 FPS02. Broad Private Edition scope only, not an exam outline or current procedure; some features require separate licenses. Do not generalize to Public Edition."
     },
@@ -89928,7 +89929,8 @@
       "last_checked": "2026-12-21",
       "supported_exams": [
         "SAP-S4PM",
-        "SAP-S4PM2"
+        "SAP-S4PM2",
+        "SAP-S4CPE"
       ],
       "notes": "Public high-level overview names Discover, Prepare, Explore, Realize, Deploy, and Run and points to roadmap content. No version/date visible in this pass; not a detailed, edition-specific roadmap or exam blueprint."
     },
@@ -90175,6 +90177,120 @@
       "last_checked": "2026-12-21",
       "supported_exams": ["SAP-TS4FI"],
       "notes": "Public journey summary inspected December 21, 2026: organization/master data, GL, AP, AR, Asset Accounting, period/year-end close, and reporting. Course-specific prior knowledge and Support Accreditation are journey/course guidance, not exam eligibility. TS4F01/TS4F02 Academy links were named but not separately evaluated. Detailed body/runtime showed ‘Loading.’"
+    },
+    {
+      "id": "sap-s4con-credential",
+      "title": "SAP E_S4CON certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-conversion-and-sap-system-upgrade",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CON"
+      ],
+      "notes": "Credential page inspected December 21, 2026. One scenario-based assessment, 2 hours, 60%; format-dependent languages. Broad role/product/skill cues only; no weighted groups or task-level outline. No separate formal exam-eligibility prerequisite displayed; booking route not opened."
+    },
+    {
+      "id": "sap-s4con-learning-journey",
+      "title": "SAP Learning journey for E_S4CON",
+      "url": "https://learning.sap.com/learning-journeys/converting-and-upgrading-sap-s-4hana-systems",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CON"
+      ],
+      "notes": "Journey summary inspected December 21, 2026: administrator conversion and SAP system upgrade. ADM100, ADM110, and ADM325 listed as learning/course prerequisites, not exam eligibility. Detailed journey body/runtime showed “Loading.”"
+    },
+    {
+      "id": "sap-s4cpe-credential",
+      "title": "SAP E_S4CPE certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-specialist-sap-s-4hana-cloud-private-edition-implementation-with-sap-activate",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CPE"
+      ],
+      "notes": "Credential page inspected December 21, 2026. One system-based assessment, 3 hours, 82%, English; three weighted groups: Migrating Data (31–40%), Creating Users and Defining Authorizations (31–40%), Enterprise Structure Configuration (11–20%). No separate formal exam-eligibility prerequisite displayed; booking route not opened."
+    },
+    {
+      "id": "sap-s4cpe-learning-journey",
+      "title": "SAP Learning journey for E_S4CPE",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-1",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CPE"
+      ],
+      "notes": "Journey summary inspected December 21, 2026: team/landscape, users, fit-to-standard, configuration, Fiori, extensibility, integration, migration, and testing. Support Accreditation is journey guidance, not confirmed exam eligibility. Detailed journey body/runtime showed “Loading.”"
+    },
+    {
+      "id": "sap-s4hana-2025-getting-started",
+      "title": "Getting Started with SAP S/4HANA 2025",
+      "url": "https://help.sap.com/doc/819cdef021e44d7aad27b31c8bb1ebfc/2025/en-US/START_OP2025.pdf#page=6",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CON",
+        "SAP-S4CPE"
+      ],
+      "notes": "Public PDF v2.0 dated 2026-02-25. Distinguishes new implementation, system conversion, upgrade/update, and selective data transition and separates Private Edition from on-premise/Public Edition. Context only; not an exam outline or procedure."
+    },
+    {
+      "id": "sap-s4pe-upgrade-guide-2025",
+      "title": "Upgrade Guide for SAP S/4HANA Cloud Private Edition 2025",
+      "url": "https://help.sap.com/doc/49908826699d4fcab6fe550bed34ac8f/2025/en-US/UPGR_PE2025.pdf#page=7",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CON",
+        "SAP-S4CPE"
+      ],
+      "notes": "Public Private Edition upgrade guide v3.0 dated 2026-10-07, scoped to specified lower releases and 2025 target/FPS/SPS. States SAP ECS executes the technical SUM portion and points to companion guides. Edition/release-specific product context, not E_S4CON objectives or an implementation procedure."
+    },
+    {
+      "id": "sap-s4hana-onprem-upgrade-guide-2025",
+      "title": "Upgrade Guide for SAP S/4HANA 2025",
+      "url": "https://help.sap.com/doc/760ce610a2af4174a329d2d8315378e2/2025/en-US/UPGR_OP2025.pdf#page=11",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CON"
+      ],
+      "notes": "Public on-premise 2025 upgrade guide. Product/execution context is distinct from Private Edition; cited for comparison only. Do not apply its technical steps to a Private Edition system."
+    },
+    {
+      "id": "sap-sum-s4hana-conversion-sp25-unix",
+      "title": "SUM 2.0 SP25 conversion guide for ABAP systems on UNIX/Linux",
+      "url": "https://help.sap.com/doc/08e459b0d229498fb74efe4b64d34163/convsum20.25/en-US/cg_s4hana_sum2_unix.pdf#page=8",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4CON"
+      ],
+      "notes": "Public conversion guide v1.0 dated 2026-02-09, explicitly for ABAP systems on UNIX/Linux. SAP identifies companion SUM and DMO documentation. Narrow platform/release scope; not evidence that a procedure applies to other landscapes or to Private Edition."
     }
   ]
 }
