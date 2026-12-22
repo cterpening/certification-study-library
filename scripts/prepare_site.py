@@ -978,6 +978,10 @@ def render_homepage(
 </a>"""
         )
 
+    monitored_guide_count = sum(
+        (ROOT / "data/objective-snapshots" / f"{str(exam['code']).lower()}-official-objectives.txt").is_file()
+        for exam in exams
+    )
     exams_by_code = {str(exam["code"]): exam for exam in exams}
     collection_cards = "\n".join(
         render_collection_card(collection, exams_by_code=exams_by_code)
@@ -987,6 +991,7 @@ def render_homepage(
         template.replace("{{GUIDE_COUNT}}", str(len(exams)))
         .replace("{{CREDENTIAL_COUNT}}", str(credential_count))
         .replace("{{SOURCE_COUNT}}", str(source_count))
+        .replace("{{MONITORED_GUIDE_COUNT}}", str(monitored_guide_count))
         .replace("{{TRACK_CARDS}}", "\n".join(track_cards))
         .replace("{{COLLECTION_CARDS}}", collection_cards)
         .replace("{{GENERATED_DATE}}", date.today().isoformat())
