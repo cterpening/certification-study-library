@@ -10,6 +10,7 @@ import json
 from pathlib import Path
 import re
 import shutil
+import subprocess
 from urllib.parse import urlencode
 
 from build_guide_diagram import build_diagram, guide_lines
@@ -978,8 +979,25 @@ def render_homepage(
 </a>"""
         )
 
+    tracked_snapshot_paths: set[str] | None = None
+    try:
+        tracked = subprocess.run(
+            ["git", "ls-files", "--", "data/objective-snapshots"],
+            cwd=ROOT,
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        tracked_snapshot_paths = set(tracked.stdout.splitlines())
+    except (OSError, subprocess.CalledProcessError):
+        # A source archive without Git metadata can still be built from its files.
+        tracked_snapshot_paths = None
     monitored_guide_count = sum(
-        (ROOT / "data/objective-snapshots" / f"{str(exam['code']).lower()}-official-objectives.txt").is_file()
+        (
+            f"data/objective-snapshots/{str(exam['code']).lower()}-official-objectives.txt" in tracked_snapshot_paths
+            if tracked_snapshot_paths is not None
+            else (ROOT / "data/objective-snapshots" / f"{str(exam['code']).lower()}-official-objectives.txt").is_file()
+        )
         for exam in exams
     )
     exams_by_code = {str(exam["code"]): exam for exam in exams}
