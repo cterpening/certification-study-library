@@ -89883,9 +89883,11 @@
       "last_checked": "2026-12-21",
       "supported_exams": [
         "SAP-S43",
-        "SAP-S4PM2"
+        "SAP-S4PM2",
+        "SAP-S4EWM",
+        "SAP-S4TM"
       ],
-      "notes": "Readable PUBLIC product-scope PDF; version 3.1 dated 2026-12-02, referencing 2025 FPS02. Broad Private Edition scope only, not exam outline or learner journey; some features require separate licenses. Do not generalize to Public Edition."
+      "notes": "Readable PUBLIC product-scope PDF; version 3.1 dated 2026-12-02, referencing 2025 FPS02. Broad Private Edition scope only, not an exam outline or current procedure; some features require separate licenses. Do not generalize to Public Edition."
     },
     {
       "id": "sap-s43-maintenance-rap-archive",
@@ -89957,6 +89959,54 @@
         "SAP-S4PM2"
       ],
       "notes": "Public repository under SAP-samples; event-specific workshop uses speaker-supplied credentials for the internal Joule for Consultants tenant. README estimates ~100 minutes; agenda totals 90 minutes. Optional reading, not self-service lab, evergreen Activate roadmap, or exam blueprint."
+    },
+    {
+      "id": "sap-s4ewm-credential",
+      "title": "SAP C_S4EWM certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-S4EWM"],
+      "notes": "Public credential page inspected December 21, 2026. One system-based assessment, 3 hours, 65%, English; four weighted groups. No objective revision date was displayed. No formal exam prerequisite was shown; exact exam route was not opened."
+    },
+    {
+      "id": "sap-s4ewm-learning-journey",
+      "title": "SAP Learning journey for C_S4EWM",
+      "url": "https://learning.sap.com/learning-journeys/implementing-extended-warehouse-management-in-sap-s-4hana-cloud",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-S4EWM"],
+      "notes": "Public summary inspected December 21, 2026: EWM fundamentals, warehouse structure, inbound/outbound processes, and storage control. Journey lists Support Accreditation as a learning prerequisite; do not treat it as exam eligibility. Detailed units/runtime showed ‘Loading.’"
+    },
+    {
+      "id": "sap-s4tm-credential",
+      "title": "SAP C_S4TM certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-S4TM"],
+      "notes": "Public credential page inspected December 21, 2026. One scenario-based assessment, 2 hours, 60%; language options vary by format. No weighted/task-level exam outline or objective revision date was visible. No formal exam prerequisite was shown; exact exam route was not opened."
+    },
+    {
+      "id": "sap-s4tm-learning-journey",
+      "title": "SAP Learning journey for C_S4TM",
+      "url": "https://learning.sap.com/learning-journeys/implementing-transportation-management-in-sap-s-4hana-cloud",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-S4TM"],
+      "notes": "Public summary inspected December 21, 2026: TM fundamentals, transportation planning, freight order management, and freight settlement. Journey lists Support Accreditation as a learning prerequisite; do not treat it as exam eligibility. Detailed units/runtime showed ‘Loading.’"
     }
   ]
 }

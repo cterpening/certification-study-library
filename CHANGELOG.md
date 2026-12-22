@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Added bounded SAP S/4HANA Cloud Private Edition drafts for Extended Warehouse Management (C_S4EWM) and Transportation Management (C_S4TM). Captured the four EWM weighted groups, preserved the lack of a published TM task outline, separated learning-journey prerequisites from exam eligibility, and added a focused logistics collection, exact public snapshots, paced source records, and updated SAP inventory counts.
+
 - December 21, 2026: Added three SAP asset/project-management guides for C_S43, C_S4PM, and C_S4PM2. Mapped the four weighted C_S43 groups, preserved the absence of weighted task lists for the two project credentials, and documented Private Edition transition-evidence gaps. Added Public Edition project and Private Edition asset/project collections, official snapshots, and bounded SAP-owned learning resources.
 
 - December 21, 2026: Added five S/4HANA Cloud Public Edition implementation guides for C_S4CCO, C_S4CFI, C_S4CPB, C_S4CPR, and C_S4CS. Captured each visible weighted outline and assessment contract, kept journey prerequisites separate from exam eligibility, excluded an INTERNAL-classified product-scope PDF from learner resources, and added narrowly scoped first-party tutorial supplements with access caveats. Added the Public Edition implementation collection, five objective snapshots, paced source-health records, and refreshed SAP inventory counts.

@@ -5222,7 +5222,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_S4EWM",
+      "exam_code": "SAP-S4EWM",
       "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Extended Warehouse Management",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana",
       "status": "active",
@@ -5230,19 +5230,23 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected 2026-12-21; confirm current access and booking with SAP. The page recommends Learning Hub with certification attempts and a SAP Universal ID. Journey prerequisites are not exam eligibility.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/implementing-extended-warehouse-management-in-sap-s-4hana-cloud"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed the award as active and exposed its assessment contract. No retirement, replacement, or end-date notice was visible in the captured page; confirm availability with SAP before registration."
+      },
+      "aliases": [
+        "C_S4EWM"
+      ]
     },
     {
       "vendor_id": "sap",
@@ -5302,7 +5306,7 @@
     },
     {
       "vendor_id": "sap",
-      "exam_code": "C_S4TM",
+      "exam_code": "SAP-S4TM",
       "title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Transportation Management",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana",
       "status": "active",
@@ -5310,19 +5314,23 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Listed in SAP’s public certification directory snapshot. Confirm current enrollment, exam version, requirements, and available attempts with SAP; some SuccessFactors access may be partner-restricted.",
+        "access": "Credential page inspected 2026-12-21; confirm current access and booking with SAP. The page recommends Learning Hub with certification attempts and a SAP Universal ID. Journey prerequisites are not exam eligibility.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana",
-          "https://learning.sap.com/certifications"
-        ]
+          "https://learning.sap.com/learning-journeys/implementing-transportation-management-in-sap-s-4hana-cloud"
+        ],
+        "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-21",
         "source_urls": [
-          "https://learning.sap.com/certifications"
+          "https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana"
         ],
-        "notes": "Present in the SAP Certifications directory snapshot dated 2026-12-20; directory label: listed; product group: Enterprise Management. Individual booking, eligibility, assessment contract, and objective text were not rechecked. Some SuccessFactors credentials may have partner-provisioning limits; confirm access with SAP."
-      }
+        "notes": "Credential page showed the award as active and exposed its assessment contract. No retirement, replacement, or end-date notice was visible in the captured page; confirm availability with SAP before registration."
+      },
+      "aliases": [
+        "C_S4TM"
+      ]
     },
     {
       "vendor_id": "sap",

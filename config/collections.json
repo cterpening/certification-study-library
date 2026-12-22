@@ -423,6 +423,14 @@
       "related_pages": [
         "references/sap"
       ]
+    },
+    {
+      "id": "sap-s4hana-cloud-private-logistics",
+      "title": "SAP S/4HANA Cloud Private Edition logistics",
+      "summary": "Study asset, warehouse, and transportation management roles around SAP S/4HANA Cloud Private Edition while keeping each credential’s published scope and dated product context distinct.",
+      "exam_codes": ["SAP-S43", "SAP-S4EWM", "SAP-S4TM"],
+      "exercise": "Map a fictional goods movement from a maintained asset or production site through warehouse receipt, storage, outbound planning, freight execution, and settlement. Mark the credential-page published groups, broad journey cues, product-scope context, and any behavior that requires current SAP Help or authorized tenant verification.",
+      "related_pages": ["references/sap"]
     }
   ]
 }

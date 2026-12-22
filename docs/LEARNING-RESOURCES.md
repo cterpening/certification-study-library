@@ -5980,6 +5980,30 @@ This curated starting point is not a complete list. The official journey is the 
 | [SAP S/4HANA Cloud Private Edition 2025 Feature Scope Description](https://help.sap.com/doc/9f8b1e91e4a442499364d2b49c8d4bdb/2025/en-US/FSD_CLOUD_PE_2025_latest.pdf) | Public version 3.1 dated December 2, 2026; product scope only. Some features have separate license requirements. | About 60–90 minutes (library estimate for relevant scope sections). |
 | [SAP TechEd 2026 TM265 workshop](https://github.com/SAP-samples/teched2026-TM265) | Public materials; environment credentials are supplied by session speakers. README says ~100 minutes while agenda totals 90 minutes. Not an evergreen roadmap or self-service hands-on lab. | 90–100 minutes (conflicting repository agenda/README estimates; no tenant setup included). |
 
+### SAP-S4EWM — SAP Certified – SAP S/4HANA Cloud Private Edition, Extended Warehouse Management
+
+Resource details from the [SAP-S4EWM guide](../guides/SAP-S4EWM-sap-s4hana-cloud-private-extended-warehouse-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The SAP Learning journey is the primary route; the FSD is dated product-scope context. No hands-on tutorial was independently verified in the bounded search. **VERIFY CURRENT** edition, feature package, license, integration, and tenant details.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_S4EWM page](https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana) | Public identity, three-hour system-based contract, and four weighted groups. | About 20–30 minutes (library estimate to read and map the visible outline). |
+| [Implementing Extended Warehouse Management in SAP S/4HANA Cloud](https://learning.sap.com/learning-journeys/implementing-extended-warehouse-management-in-sap-s-4hana-cloud) | Public summary covers fundamentals, warehouse structure, inbound/outbound processes, and storage control; unit list/runtime showed “Loading.” Journey prerequisite is Support Accreditation, not confirmed exam eligibility. | About 1–2 hours (library estimate for the visible summary and objective map; not provider runtime). |
+| [SAP S/4HANA Cloud Private Edition 2025 Feature Scope Description](https://help.sap.com/doc/9f8b1e91e4a442499364d2b49c8d4bdb/2025/en-US/FSD_CLOUD_PE_2025_latest.pdf) | Public, dated version 3.1/FPS02 product scope; not an exam blueprint, and some features need separate licenses. | About 60–90 minutes (library estimate for selected warehouse scope sections). |
+
+### SAP-S4TM — SAP Certified – SAP S/4HANA Cloud Private Edition, Transportation Management
+
+Resource details from the [SAP-S4TM guide](../guides/SAP-S4TM-sap-s4hana-cloud-private-transportation-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete resource list. SAP’s public journey is the primary learning route visible in this pass. SAP did not expose its detailed units/runtime or C_S4TM task-level objectives, and no independent hands-on tutorial was verified. **VERIFY CURRENT** the credential contract, language options, edition, product behavior, integration, and access terms.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_S4TM page](https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana) | Public identity, two-hour scenario-based assessment, 60% pass score, and format-dependent language information. No weighted/task outline was visible. | About 20–30 minutes (library estimate to read the contract and record the published scope gap). |
+| [Implementing Transportation Management in SAP S/4HANA Cloud](https://learning.sap.com/learning-journeys/implementing-transportation-management-in-sap-s-4hana-cloud) | Public summary covers TM fundamentals, planning, freight order management, and settlement; detailed journey body showed “Loading.” Support Accreditation is a journey prerequisite, not confirmed exam eligibility. | About 1–2 hours (library estimate for the visible summary and this guide’s objective-bound paper exercise; not provider runtime). |
+| [SAP S/4HANA Cloud Private Edition 2025 Feature Scope Description](https://help.sap.com/doc/9f8b1e91e4a442499364d2b49c8d4bdb/2025/en-US/FSD_CLOUD_PE_2025_latest.pdf) | Public, dated version 3.1/FPS02 product scope. It is not an exam blueprint or current configuration procedure. | About 60–90 minutes (library estimate for selected transportation and integration sections). |
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.

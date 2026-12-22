@@ -4996,6 +4996,36 @@
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "No separate formal eligibility prerequisite was displayed. The journey lists experience and Support Accreditation prerequisites; these are not confirmed exam eligibility rules. SAP recommends Learning Hub with exam attempts and a SAP Universal ID; confirm current access and format."
+    },
+    {
+      "code": "SAP-S4EWM",
+      "vendor_id": "sap",
+      "title": "SAP Certified – SAP S/4HANA Cloud Private Edition, Extended Warehouse Management",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana",
+      "guide_path": "guides/SAP-S4EWM-sap-s4hana-cloud-private-extended-warehouse-management.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "review-required",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "No separate formal exam-eligibility prerequisite was displayed. SAP recommends Learning Hub with certification attempts and an SAP Universal ID; confirm current access and booking. The journey lists Support Accreditation as a learning prerequisite only."
+    },
+    {
+      "code": "SAP-S4TM",
+      "vendor_id": "sap",
+      "title": "SAP Certified – SAP S/4HANA Cloud Private Edition, Transportation Management",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana",
+      "guide_path": "guides/SAP-S4TM-sap-s4hana-cloud-private-transportation-management.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "review-required",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "No separate formal exam-eligibility prerequisite was displayed. SAP recommends Learning Hub with certification attempts and an SAP Universal ID; confirm current access and booking. The journey lists Support Accreditation as a learning prerequisite only."
     }
   ]
 }

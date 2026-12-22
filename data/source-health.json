@@ -101887,6 +101887,68 @@
       ],
       "signal_fingerprint": "8e29aa10baf85767d18566b55354330bd1b9fa7d55bae7a186b166106a3b6c0b",
       "error": ""
+    },
+    {
+      "id": "sap-s4ewm-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana",
+      "checked_at": "2026-12-22T01:10:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Extended Wareh",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-extended-warehouse-management-in-sap-s-4hana",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "884cb1adcfbe20ee6d347ff5bb119d05266e618abd6bcf66c5b092f4a2bb4ab9",
+      "error": ""
+    },
+    {
+      "id": "sap-s4ewm-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-extended-warehouse-management-in-sap-s-4hana-cloud",
+      "checked_at": "2026-12-22T01:10:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-extended-warehouse-management-in-sap-s-4hana-cloud",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing Extended Warehouse Management in SAP S/4HANA Cloud",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-extended-warehouse-management-in-sap-s-4hana-cloud",
+      "duration_signals": [],
+      "signal_fingerprint": "04a08ab7042a88fa1a805ce3cfefe204a1c2b8ffe02cd3a4162b7700007c63ff",
+      "error": ""
+    },
+    {
+      "id": "sap-s4tm-credential",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana",
+      "checked_at": "2026-12-22T01:10:15+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Transportation",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "914765dc60a8bfb3cee658294e25c4e89b366ffe4b8db60321388ffe934ad119",
+      "error": ""
+    },
+    {
+      "id": "sap-s4tm-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-transportation-management-in-sap-s-4hana-cloud",
+      "checked_at": "2026-12-22T01:10:17+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-transportation-management-in-sap-s-4hana-cloud",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing Transportation Management in SAP S/4HANA Cloud",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-transportation-management-in-sap-s-4hana-cloud",
+      "duration_signals": [],
+      "signal_fingerprint": "7ed0d3efd44513e3042f30c050d64c5b865b7fb0dc95d22e7dce3f5ceab8b0f6",
+      "error": ""
     }
   ]
 }
