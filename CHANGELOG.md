@@ -1,5 +1,7 @@
 # Changelog
 
+- December 21, 2026: Added SAP S/4HANA Cloud Private Edition guides for Service, Management Accounting, and Financial Accounting. Preserved the four service groups and five/nine accounting groups, separated linked Academy/journey guidance from exam eligibility, and labeled product-specific procedures as needing current SAP documentation.
+
 - December 21, 2026: Added four SAP S/4HANA Cloud Private Edition role guides for Project Systems, Production Planning and Manufacturing, Sourcing and Procurement, and Sales. Captured the exact weighted groups and contracts, separated journey material from exam scope, and kept product-specific configuration unconfirmed where no edition-specific documentation was mapped.
 
 - December 21, 2026: Clarified that the SAP catalog census’s 1-of-104 coverage figure is a historical pre-expansion baseline and linked it to the current 35-guide SAP inventory.

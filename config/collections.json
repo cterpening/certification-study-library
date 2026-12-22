@@ -436,8 +436,8 @@
       "id": "sap-s4hana-cloud-private-functional-roles",
       "title": "SAP S/4HANA Cloud Private Edition functional roles",
       "summary": "Study Private Edition project, manufacturing, sourcing/procurement, sales, service, controlling, and financial-accounting roles while keeping each credential’s published scope separate.",
-      "exam_codes": ["SAP-TS412", "SAP-TS422", "SAP-TS452", "SAP-TS462"],
-      "exercise": "Use one fictional manufacturing business to map project planning, production, supplier procurement, and customer sales controls. For each event, record its owner, source evidence, approval, exception route, and reconciliation. Keep generic process reasoning separate from unverified SAP settings and release behavior.",
+      "exam_codes": ["SAP-TS412", "SAP-TS422", "SAP-TS452", "SAP-TS462", "SAP-TS470", "SAP-TS4CO", "SAP-TS4FI"],
+      "exercise": "Use one fictional manufacturer with a service organization to map project planning, production, supplier procurement, customer sales, service execution, cost control, and financial close. For each event, record its owner, source evidence, approval, exception route, and reconciliation. Keep generic process reasoning separate from unverified SAP settings and release behavior.",
       "related_pages": ["references/sap"]
     }
   ]

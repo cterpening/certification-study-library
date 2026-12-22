@@ -90103,6 +90103,78 @@
       "last_checked": "2026-12-21",
       "supported_exams": ["SAP-TS462"],
       "notes": "Public journey summary inspected December 21, 2026: sales setup, partner/customer data, scheduling/availability, delivery, billing, and pricing. Support Accreditation is a journey prerequisite, not exam eligibility. Detailed body/runtime showed ‘Loading.’"
+    },
+    {
+      "id": "sap-ts470-official-scope",
+      "title": "SAP C_TS470 certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-cloud-private-edition-service",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS470"],
+      "notes": "Credential page inspected December 21, 2026. One system-based assessment, 3 hours, 71%, English; four weighted groups. Page says prior project experience is not necessarily required. About text retains an older Application Associate title string; no objective revision date was displayed."
+    },
+    {
+      "id": "sap-ts470-learning-journey",
+      "title": "SAP Learning journey for C_TS470",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-for-service-1",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS470"],
+      "notes": "Public summary inspected December 21, 2026: service order, advanced execution, in-house repair, contracts, recurring services, analytics, organizational/master data, and named integrations. Summary mentions Public and Private Cloud learning contexts; do not generalize Public Edition steps. No journey prerequisite; detailed body/runtime showed ‘Loading.’"
+    },
+    {
+      "id": "sap-ts4co-official-scope",
+      "title": "SAP C_TS4CO certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-management-accounting-associates",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS4CO"],
+      "notes": "Credential page inspected December 21, 2026. One system-based assessment, 3 hours, 59%, English; five weighted groups. No objective revision date was displayed; no booking route was opened."
+    },
+    {
+      "id": "sap-ts4co-learning-journey",
+      "title": "SAP Learning journey for C_TS4CO",
+      "url": "https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS4CO"],
+      "notes": "Public journey summary inspected December 21, 2026: cost accounting, product cost planning, cost-object controlling, profitability analysis, periodic activities, and reporting. Journey guidance includes prior S/4HANA implementation and Support Accreditation; not exam eligibility. TS4F03/TS4F04 Academy links were named but not separately evaluated. Detailed body/runtime showed ‘Loading.’"
+    },
+    {
+      "id": "sap-ts4fi-official-scope",
+      "title": "SAP C_TS4FI certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-financial-accounting",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS4FI"],
+      "notes": "Credential page inspected December 21, 2026. One system-based assessment, 3 hours, 60%, English; nine weighted groups. No objective revision date was displayed; no booking route was opened."
+    },
+    {
+      "id": "sap-ts4fi-learning-journey",
+      "title": "SAP Learning journey for C_TS4FI",
+      "url": "https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": ["SAP-TS4FI"],
+      "notes": "Public journey summary inspected December 21, 2026: organization/master data, GL, AP, AR, Asset Accounting, period/year-end close, and reporting. Course-specific prior knowledge and Support Accreditation are journey/course guidance, not exam eligibility. TS4F01/TS4F02 Academy links were named but not separately evaluated. Detailed body/runtime showed ‘Loading.’"
     }
   ]
 }

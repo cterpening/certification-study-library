@@ -6048,6 +6048,39 @@ This is a curated starting point, not a complete list. SAP’s linked journey is
 | [Official C_TS462 page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-sales) | Public identity, three-hour system-based contract, and five weighted groups. | About 20–30 minutes (library estimate to review the contract and map the visible outline). |
 | [Implementing Sales in SAP S/4HANA Cloud Private Edition](https://learning.sap.com/learning-journeys/implementing-sales-in-sap-s-4hana-cloud-private-edition) | Public summary names sales setup, partner/customer data, scheduling/availability, delivery, billing, and pricing; detailed body showed “Loading.” Support Accreditation is a journey prerequisite, not confirmed exam eligibility. | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
 
+### SAP-TS470 — SAP Certified – SAP S/4HANA Cloud Private Edition, Service
+
+Resource details from the [SAP-TS470 guide](../guides/SAP-TS470-sap-s4hana-cloud-private-service.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. SAP’s journey is the primary learning route visible in this pass. It includes content mentioning both Public and Private Cloud editions; detailed units/runtime showed “Loading.” No standalone Private Edition service procedure was verified. **VERIFY CURRENT** applicability, contract, product capabilities, configuration, integration, and access.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_TS470 page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-cloud-private-edition-service) | Public identity, system-based contract, four weighted groups, and the statement that prior project experience is not necessarily required. | About 20–30 minutes (library estimate to review the contract and visible topic map). |
+| [Implementing SAP S/4HANA Cloud, Private Edition for Service](https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-for-service-1) | Public summary names on-site, in-house, contracts, recurring service, analytics, and integrations. It also mentions Public Cloud learning content; detailed units/runtime were unavailable. | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+
+### SAP-TS4CO — SAP Certified – SAP S/4HANA Cloud Private Edition, Management Accounting
+
+Resource details from the [SAP-TS4CO guide](../guides/SAP-TS4CO-sap-s4hana-cloud-private-management-accounting.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The SAP journey is the primary role-learning route visible in this pass. Its detailed units/runtime were not readable; no close, edition-specific tutorial was verified. The journey links Academy courses TS4F03/TS4F04, but their pages were not opened or independently evaluated here. **VERIFY CURRENT** course access, product edition, cost methods, configuration, and assessment contract.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_TS4CO page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-management-accounting-associates) | Public identity, system-based contract, and five weighted groups. | About 20–30 minutes (library estimate to review the contract and map the visible outline). |
+| [Implementing Management Accounting in SAP S/4HANA](https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana) | Public summary covers cost accounting, product costing, profitability, periodic activities, and reporting. Support Accreditation/prior experience are journey guidance; detailed body/runtime showed “Loading.” | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+
+### SAP-TS4FI — SAP Certified – SAP S/4HANA Cloud Private Edition, Financial Accounting
+
+Resource details from the [SAP-TS4FI guide](../guides/SAP-TS4FI-sap-s4hana-cloud-private-financial-accounting.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The SAP journey is the primary role-learning route visible in this pass. Its detailed units/runtime were not readable; linked Academy courses were not separately evaluated. No close, edition-specific independent Financial Accounting tutorial was verified. **VERIFY CURRENT** product edition, document/payment/asset behavior, period-close process, and booking requirements.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_TS4FI page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-financial-accounting) | Public identity, system-based assessment contract, and nine weighted groups. | About 20–30 minutes (library estimate to review the contract and map the visible outline). |
+| [Implementing Financial Accounting in SAP S/4HANA](https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s-4hana) | Public summary covers org/master data, GL, AP, AR, assets, close, and reporting. Course-specific prerequisites and Support Accreditation are journey guidance, not exam eligibility; detailed units/runtime showed “Loading.” | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.

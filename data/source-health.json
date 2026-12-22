@@ -102073,6 +102073,99 @@
       ],
       "signal_fingerprint": "6b881c6b335e9254999f93186a6c88b6decec4214f61980997535fab88cf38c4",
       "error": ""
+    },
+    {
+      "id": "sap-ts470-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-for-service-1",
+      "checked_at": "2026-12-22T01:55:03+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-for-service-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing SAP S/4HANA Cloud, Private Edition for Service",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition-for-service-1",
+      "duration_signals": [],
+      "signal_fingerprint": "7141405ada84c29d417850a9f7c81438c591d16bd326b76d9e087c2e7f07af60",
+      "error": ""
+    },
+    {
+      "id": "sap-ts470-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-cloud-private-edition-service",
+      "checked_at": "2026-12-22T01:55:02+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-cloud-private-edition-service",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Service",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-cloud-private-edition-service",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "acdc146fef46563093fe21b53de5c01827886e73c9aa4786fed39f5bd80db625",
+      "error": ""
+    },
+    {
+      "id": "sap-ts4co-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana",
+      "checked_at": "2026-12-22T01:55:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing Management Accounting in SAP S/4HANA",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana",
+      "duration_signals": [],
+      "signal_fingerprint": "6d7ee911b543015610f935794793465a27a89a084af74c2a6a2c3d02d775b753",
+      "error": ""
+    },
+    {
+      "id": "sap-ts4co-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-management-accounting-associates",
+      "checked_at": "2026-12-22T01:55:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-management-accounting-associates",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Management Acc",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-management-accounting-associates",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "2d27aba68e7ed44d7fd9be2f5edfc1133613630be350239415b8e147b909582a",
+      "error": ""
+    },
+    {
+      "id": "sap-ts4fi-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s-4hana",
+      "checked_at": "2026-12-22T01:55:15+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing Financial Accounting in SAP S/4HANA",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s-4hana",
+      "duration_signals": [],
+      "signal_fingerprint": "093d3245b872eb63912242bce31329a74118925284242109b4dca4f86604d541",
+      "error": ""
+    },
+    {
+      "id": "sap-ts4fi-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-financial-accounting",
+      "checked_at": "2026-12-22T01:55:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-financial-accounting",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - SAP S/4HANA Cloud Private Edition, Financial Acco",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-financial-accounting",
+      "duration_signals": [
+        "3 hr",
+        "3hr"
+      ],
+      "signal_fingerprint": "c9446d557de3bd135ae5df99131cc6233924581747740a87692ed7cee9f98776",
+      "error": ""
     }
   ]
 }
