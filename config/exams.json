@@ -4951,6 +4951,51 @@
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "No separate formal eligibility prerequisite was displayed on the inspected credential page. SAP recommends an eligible Learning Hub subscription with certification attempts and a SAP Universal ID with a secondary email; confirm current booking requirements."
+    },
+    {
+      "code": "SAP-S43",
+      "vendor_id": "sap",
+      "title": "SAP Certified – Implementation Consultant for SAP S/4HANA Cloud Private Edition, Asset Management",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-asset-management",
+      "guide_path": "guides/SAP-S43-sap-s4hana-cloud-private-asset-management.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "review-required",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "No separate formal eligibility prerequisite was displayed. SAP recommends a Learning Hub subscription with certification attempts and a SAP Universal ID with a secondary email; confirm current booking and edition requirements."
+    },
+    {
+      "code": "SAP-S4PM",
+      "vendor_id": "sap",
+      "title": "SAP Certified – Managing SAP S/4HANA Cloud Public Edition Projects",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-managing-sap-s-4hana-cloud-public-edition-projects",
+      "guide_path": "guides/SAP-S4PM-sap-managing-s4hana-cloud-public-projects.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "review-required",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "No separate formal eligibility prerequisite was displayed. The journey lists experience and Support Accreditation prerequisites; these are not confirmed exam eligibility rules. SAP recommends Learning Hub with exam attempts and a SAP Universal ID; confirm current access and format."
+    },
+    {
+      "code": "SAP-S4PM2",
+      "vendor_id": "sap",
+      "title": "SAP Certified – Managing SAP S/4HANA Cloud Private Edition Projects",
+      "level": "intermediate",
+      "status": "active",
+      "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-managing-sap-s-4hana-cloud-private-edition-projects",
+      "guide_path": "guides/SAP-S4PM2-sap-managing-s4hana-cloud-private-projects.md",
+      "blueprint_last_checked": "2026-12-21",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2026-12-21",
+      "review_status": "review-required",
+      "content_basis": "public-sources-only",
+      "study_prerequisites": "No separate formal eligibility prerequisite was displayed. The journey lists experience and Support Accreditation prerequisites; these are not confirmed exam eligibility rules. SAP recommends Learning Hub with exam attempts and a SAP Universal ID; confirm current access and format."
     }
   ]
 }

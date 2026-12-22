@@ -403,9 +403,23 @@
         "SAP-S4CFI",
         "SAP-S4CPB",
         "SAP-S4CPR",
-        "SAP-S4CS"
+        "SAP-S4CS",
+        "SAP-S4PM"
       ],
       "exercise": "Plan one fictional Public Edition implementation. Map role access, accounting and purchasing/sales processes, integration and migration evidence, then mark which items are published exam groups and which are implementation context. Keep tenant-specific behavior tied to current SAP documentation.",
+      "related_pages": [
+        "references/sap"
+      ]
+    },
+    {
+      "id": "sap-s4hana-cloud-private-asset-and-project-management",
+      "title": "SAP S/4HANA Cloud Private Edition and asset/project management",
+      "summary": "Study Private Edition asset maintenance and project-delivery context while distinguishing Public Edition project management, Private Edition deployment assumptions, and the published scope limits of each credential.",
+      "exam_codes": [
+        "SAP-S43",
+        "SAP-S4PM2"
+      ],
+      "exercise": "Plan a fictional asset-intensive Private Edition project. Map technical objects, preventive and corrective maintenance, landscape/transition decisions, roles, risk, testing, and cutover; mark what the public credential page states versus what requires current SAP product/project evidence.",
       "related_pages": [
         "references/sap"
       ]

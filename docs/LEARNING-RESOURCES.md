@@ -5939,6 +5939,47 @@ This curated starting point is not a complete list. The official journey is the 
 | [Implementing Sales in SAP S/4HANA Cloud Public Edition](https://learning.sap.com/learning-journeys/implementing-sap-s4hana-cloud-public-edition-sales) | Public journey summary includes core processes, returns, third-party sales, contracts, and related planning/analytics; detailed unit runtime showed “Loading.” | About 1–2 hours (library estimate for a first pass through the visible summary and outline; not provider runtime). |
 | [Create Sales Order Action Project in SAP Build Actions](https://developers.sap.com/tutorials/spa-process-action-create) | Optional integration exercise. Requires BTP Process Automation and S/4HANA Cloud access plus an inbound communication user; it is not functional sales training. | 20 minutes (provider estimate); tenant setup adds time. |
 
+### SAP-S43 — SAP Certified – Implementation Consultant for SAP S/4HANA Cloud Private Edition, Asset Management
+
+Resource details from the [SAP-S43 guide](../guides/SAP-S43-sap-s4hana-cloud-private-asset-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The SAP journey is the primary role path; product-scope and repository examples are bounded supplements. **VERIFY CURRENT** edition, feature package, license, and tenant setup. The optional repositories below are not required for exam preparation.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_S43 page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-asset-management) | Public identity, contract, and four weighted groups. | About 20–30 minutes (library estimate to map the public outline). |
+| [Implementing Asset Management in SAP S/4HANA Cloud Private Edition](https://learning.sap.com/learning-journeys/implementing-asset-management-in-sap-s-4hana-cloud-private-edition) | Public journey summary includes technical objects, preventive and phase-based maintenance, checklists, refurbishment, spare parts, and customizing; full units/runtime showed “Loading.” | About 1–2 hours (library estimate for first pass through the visible summary and map; not provider runtime). |
+| [SAP S/4HANA Cloud Private Edition 2025 Feature Scope Description](https://help.sap.com/doc/9f8b1e91e4a442499364d2b49c8d4bdb/2025/en-US/FSD_CLOUD_PE_2025_latest.pdf) | Public, dated product-scope PDF (version 3.1 dated December 2, 2026; references 2025 FPS02). Not an exam blueprint; some features need separate licenses. | About 60–90 minutes (library estimate for selected Asset Management scope sections). |
+| [SAP Build Extensibility Scenario: Display Products for Maintenance Task List Operations](https://github.com/SAP-archive/abap-platform-rap-products-for-maintenance-operations) | Optional archived Public Edition RAP/Fiori code sample; not a current Private Edition functional course. Requires a compatible SAP environment and developer setup. | About 45–90 minutes (library estimate to inspect code/readme; live setup varies). |
+| [SAP-samples maintenance event integration](https://github.com/SAP-samples/btp-aws-monitron) | Optional complex SAP BTP/AWS integration sample; needs customer-owned SAP and AWS services. Branch is mutable; not required or a broad maintenance course. | About 2–4 hours (library estimate to understand architecture; provisioning may add substantial time). |
+
+### SAP-S4PM — SAP Certified – Managing SAP S/4HANA Cloud Public Edition Projects
+
+Resource details from the [SAP-S4PM guide](../guides/SAP-S4PM-sap-managing-s4hana-cloud-public-projects.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Use the official project journey for role preparation. The methodology overview and CBC PDF add limited context; neither is an exam blueprint or complete project roadmap. **VERIFY CURRENT** release, roadmap access, landscape availability, and assessment-format language.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_S4PM page](https://learning.sap.com/certifications/sap-certified-associate-managing-sap-s-4hana-cloud-public-edition-projects) | Public assessment contract and role description; no weighted task list shown. | About 20–30 minutes (library estimate to read and record the published scope limit). |
+| [Managing SAP S/4HANA Cloud Public Edition Projects](https://learning.sap.com/learning-journeys/managing-sap-s-4hana-cloud-public-edition-projects) | Official journey says it leads to the credential; its unit details/runtime showed “Loading.” Journey prerequisites are not exam eligibility. | About 1–2 hours (library estimate for first pass through the visible journey summary and map; not provider runtime). |
+| [SAP Activate methodology overview](https://www.sap.com/products/erp/activate-methodology.html) | Public high-level phase overview; not a detailed project roadmap. | About 30–45 minutes (library estimate to map the overview to a project plan). |
+| [SAP Central Business Configuration project experience](https://help.sap.com/doc/c38e987da8cf471f8888d703938f2ef1/SHIP3.0/en-US/SAPCentralBusinessConfiguration_ProjectExperience_en-US.pdf?mYjeYVRkz=ZyGmjVZNV) | Public PDF dated September 2025; supports dated CBC project context, not full methodology or current procedure. | About 45–60 minutes (library estimate for the project workflow sections). |
+
+### SAP-S4PM2 — SAP Certified – Managing SAP S/4HANA Cloud Private Edition Projects
+
+Resource details from the [SAP-S4PM2 guide](../guides/SAP-S4PM2-sap-managing-s4hana-cloud-private-projects.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The official journey is the primary Private Edition project path. The Activate overview is high-level, the FSD is product-scope evidence, and the TechEd repo is event-bound. **VERIFY CURRENT** roadmap access, service contract, landscape, release, and assessment-format language.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_S4PM2 page](https://learning.sap.com/certifications/sap-certified-associate-managing-sap-s-4hana-cloud-private-edition-projects) | Public role and scenario-assessment contract; no weighted task list shown. | About 20–30 minutes (library estimate to record the visible scope and evidence gap). |
+| [Managing SAP S/4HANA Cloud Private Edition Projects](https://learning.sap.com/learning-journeys/managing-sap-s-4hana-cloud-private-edition-projects) | Official journey links to project, change-management, Activate, and RISE topics; unit details/runtime showed “Loading.” Prerequisites apply to the journey, not confirmed exam eligibility. | About 1–2 hours (library estimate for first pass through visible summary and role map; not provider runtime). |
+| [SAP Activate methodology overview](https://www.sap.com/products/erp/activate-methodology.html) | Public high-level overview; does not provide an edition-specific roadmap. | About 30–45 minutes (library estimate to map phase names to a project decision log). |
+| [SAP S/4HANA Cloud Private Edition 2025 Feature Scope Description](https://help.sap.com/doc/9f8b1e91e4a442499364d2b49c8d4bdb/2025/en-US/FSD_CLOUD_PE_2025_latest.pdf) | Public version 3.1 dated December 2, 2026; product scope only. Some features have separate license requirements. | About 60–90 minutes (library estimate for relevant scope sections). |
+| [SAP TechEd 2026 TM265 workshop](https://github.com/SAP-samples/teched2026-TM265) | Public materials; environment credentials are supplied by session speakers. README says ~100 minutes while agenda totals 90 minutes. Not an evergreen roadmap or self-service hands-on lab. | 90–100 minutes (conflicting repository agenda/README estimates; no tenant setup included). |
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.

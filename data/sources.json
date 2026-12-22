@@ -89787,6 +89787,176 @@
         "SAP-S4CPB"
       ],
       "notes": "Readable PUBLIC SAP PDF dated September 2025. It documents CBC configuration-project workflows, scope/activation, and two-system versus three-system distinctions. Use only as dated Public Edition project context; it is not a current procedure, full SAP Activate guide, or exam blueprint."
+    },
+    {
+      "id": "sap-s43-official-scope",
+      "title": "C_S43 official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-asset-management",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S43"
+      ],
+      "notes": "Credential page directly inspected December 21, 2026. Preserve visible title, code, assessment contract and published scope only; booking was not opened. For C_S4PM/C_S4PM2 no weighted task list was visible."
+    },
+    {
+      "id": "sap-s43-learning-journey",
+      "title": "SAP Learning journey for C_S43",
+      "url": "https://learning.sap.com/learning-journeys/implementing-asset-management-in-sap-s-4hana-cloud-private-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S43"
+      ],
+      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
+    },
+    {
+      "id": "sap-s4pm-official-scope",
+      "title": "C_S4PM official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-managing-sap-s-4hana-cloud-public-edition-projects",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4PM"
+      ],
+      "notes": "Credential page directly inspected December 21, 2026. Preserve visible title, code, assessment contract and published scope only; booking was not opened. For C_S4PM/C_S4PM2 no weighted task list was visible."
+    },
+    {
+      "id": "sap-s4pm-learning-journey",
+      "title": "SAP Learning journey for C_S4PM",
+      "url": "https://learning.sap.com/learning-journeys/managing-sap-s-4hana-cloud-public-edition-projects",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4PM"
+      ],
+      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
+    },
+    {
+      "id": "sap-s4pm2-official-scope",
+      "title": "C_S4PM2 official certification page",
+      "url": "https://learning.sap.com/certifications/sap-certified-associate-managing-sap-s-4hana-cloud-private-edition-projects",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4PM2"
+      ],
+      "notes": "Credential page directly inspected December 21, 2026. Preserve visible title, code, assessment contract and published scope only; booking was not opened. For C_S4PM/C_S4PM2 no weighted task list was visible."
+    },
+    {
+      "id": "sap-s4pm2-learning-journey",
+      "title": "SAP Learning journey for C_S4PM2",
+      "url": "https://learning.sap.com/learning-journeys/managing-sap-s-4hana-cloud-private-edition-projects",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4PM2"
+      ],
+      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
+    },
+    {
+      "id": "sap-s4-private-edition-fsd-2025-fps02",
+      "title": "SAP S/4HANA Cloud Private Edition 2025 Feature Scope Description",
+      "url": "https://help.sap.com/doc/9f8b1e91e4a442499364d2b49c8d4bdb/2025/en-US/FSD_CLOUD_PE_2025_latest.pdf",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S43",
+        "SAP-S4PM2"
+      ],
+      "notes": "Readable PUBLIC product-scope PDF; version 3.1 dated 2026-12-02, referencing 2025 FPS02. Broad Private Edition scope only, not exam outline or learner journey; some features require separate licenses. Do not generalize to Public Edition."
+    },
+    {
+      "id": "sap-s43-maintenance-rap-archive",
+      "title": "SAP Build Extensibility Scenario: Display Products for Maintenance Task List Operations",
+      "url": "https://github.com/SAP-archive/abap-platform-rap-products-for-maintenance-operations",
+      "publisher": "SAP-archive",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S43"
+      ],
+      "notes": "Archived June 16, 2026 SAP sample; Public Edition RAP/Fiori extension, not current Private Edition functional training. Requires developer setup and compatible SAP access; optional only."
+    },
+    {
+      "id": "sap-s43-monitron-maintenance-event-sample",
+      "title": "Integrate AWS IoT SiteWise events with SAP S/4HANA using SAP BTP and Gen AI Hub",
+      "url": "https://github.com/SAP-samples/btp-aws-monitron",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S43"
+      ],
+      "notes": "Mutable SAP-samples repository showing an equipment-event-to-maintenance-notification integration. Requires SAP BTP/S/4HANA and multiple AWS services; its README does not establish compatibility with the C_S43 Private Edition configuration or required license/service mix. Narrow, infrastructure-heavy adjunct, not core Asset Management training or exam evidence."
+    },
+    {
+      "id": "sap-activate-methodology-overview",
+      "title": "SAP Activate methodology overview",
+      "url": "https://www.sap.com/products/erp/activate-methodology.html",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-guidance",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4PM",
+        "SAP-S4PM2"
+      ],
+      "notes": "Public high-level overview names Discover, Prepare, Explore, Realize, Deploy, and Run and points to roadmap content. No version/date visible in this pass; not a detailed, edition-specific roadmap or exam blueprint."
+    },
+    {
+      "id": "sap-s4pm-project-integration-sample",
+      "title": "SAP Partner Reference Application: integrate an SAP BTP app with S/4HANA Cloud Public Edition",
+      "url": "https://github.com/SAP-samples/partner-reference-application/blob/main/Tutorials/34a-S4HC-Integration.md",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4PM"
+      ],
+      "notes": "Mutable SAP-samples main-branch integration tutorial for Public Edition enterprise-project OData from a CAP/BTP app. Requires a customer S/4HANA Public Edition system and BTP setup; not project-management methodology or exam-scope evidence."
+    },
+    {
+      "id": "sap-s4pm2-teched2026-tm265-workshop",
+      "title": "SAP TechEd 2026 TM265: SAP Joule for Consultants workshop",
+      "url": "https://github.com/SAP-samples/teched2026-TM265",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-21",
+      "supported_exams": [
+        "SAP-S4PM2"
+      ],
+      "notes": "Public repository under SAP-samples; event-specific workshop uses speaker-supplied credentials for the internal Joule for Consultants tenant. README estimates ~100 minutes; agenda totals 90 minutes. Optional reading, not self-service lab, evergreen Activate roadmap, or exam blueprint."
     }
   ]
 }
