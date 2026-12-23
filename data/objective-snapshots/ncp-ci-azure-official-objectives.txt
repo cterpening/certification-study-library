@@ -1,0 +1,9 @@
+Public scope SHA256 d372b1eb634b45f55b50ad2c31b12aad46b41f21dcb9b84ad1ea1c0634f39fd8
+Source: Nutanix issuer page checked 2026-12-23; https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-azure
+
+Plan NC2 on Azure: Prepare Azure environment, subscribe to NC2, determine implementation requirements and identify network requirements.
+Deploy NC2 on Azure: Deploy cluster, configure provider networking and troubleshoot deployment.
+Configure NC2 on Azure: Modify cloud networking/security, configure Nutanix networking and troubleshoot connectivity.
+Manage NC2 on Azure: Identify node/cluster tasks and monitor cluster/cloud resource health.
+
+The official 6.10 EBG is the strongest objective baseline found. Confirm current booking/version; older 6.7 references are historical. Azure region/SKU/quota/support combinations change.

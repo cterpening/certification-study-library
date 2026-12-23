@@ -1,0 +1,9 @@
+Public scope SHA256 2d0251d1caffc71a7cc60288d7ddb8967d9b6401d5ecb701c1c5c3337424ee44
+Source: Juniper official flyer, August 2025; https://www.juniper.net/content/dam/www/assets/flyers/us/en/automation-and-devops-specialist-jncis-devops.pdf (current automated check returned 404; content available in official PDF search/open capture on 2026-12-23)
+
+Platform Automation Overview: MGD-based automation; JECT/JSD-based automation; Terraform.
+gRPC and gNMI: Protocol Buffers; gRPC protocol; OpenConfig; sensor paths; tools (gNMIc/TIG stack).
+Ansible: supported files; playbooks; Vault; JSNAPy; Jinja2 templates.
+Junos Automation Scripts: commit; op; event; SNMP scripts.
+YANG: syntax/data types; implementation concepts; OpenConfig.
+Exam contract: JN0-423; prerequisite JNCIA-DevOps; Junos OS 24.4; Pearson VUE; 90 minutes; 65 MCQ; English; 3-year validity.

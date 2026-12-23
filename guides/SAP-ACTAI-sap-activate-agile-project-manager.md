@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-ACTAI SAP Certified – Project Manager – SAP Activate for Agile Implementation Management (E_ACTAI) Study Guide

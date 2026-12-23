@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_THR88 SAP Certified - SAP SuccessFactors Learning (C_THR88) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** SAP says provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. Verify current eligibility with SAP. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,27 +32,21 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Connect content to a learner assignment
 
-Start with the official page's role description for **SAP Certified - SAP SuccessFactors Learning**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Model the relationship from a learning item to a curriculum and program, then assign it to a learner group. Record who owns content, assignment rules, due dates and completion evidence. Keep permissions separate for content administration, assignment and learner reporting. Official courses are preparation sources; they do not expose detailed exam tasks.
 
-### Learning Journey map
+### Track completion and exceptions
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
+Follow a learner registration through launch, completion status and reporting. Check what evidence supports completion and what happens when a learner is ineligible, an item is unavailable or a record fails to update. Do not treat a report row as proof of learning unless its status and source are understood.
 
-### Product evidence and change boundaries
+### Protect data and provisioning boundaries
 
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+Use synthetic learner records and verify current product release, role permissions and partner provisioning before promising implementation access. No SuccessFactors Learning tenant was accessed.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+Use synthetic learner Sam and model one item, a curriculum containing it, and a program that assigns the curriculum to a cohort. State the assignment rule, due date and authorized role; trace registration, launch and completion to a learner report. Add one learner outside the eligible audience and a completion record missing from reporting. Identify whether the issue is assignment, permission, completion status or reporting, then state evidence and owner. Verify exact behavior in current SAP documentation; this is not an exam prompt.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 

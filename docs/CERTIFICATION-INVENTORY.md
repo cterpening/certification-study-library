@@ -20,19 +20,19 @@ that its sources have been reviewed. Repository validation requires every
 published guide to have a seed, while research-only seeds remain valid inventory
 entries without a full guide.
 
-## Provider-path reconciliation — December 21, 2026
+## Provider-path reconciliation — December 23, 2026
 
-The current seed/query inventory has **409 rows**. The separate
+The current seed/query inventory has **466 rows**. The separate
 `config/provider-paths.json` discovery snapshot has **518 raw listings across
 27 providers**. After adding the 103 missing SAP directory rows, a
-code/alias/title crosswalk matches 161 path rows to 177 seed rows; 357 path
-rows still have no seed match. Those 357 are not all missing
+code/alias/title crosswalk matches 218 path rows to 234 seed rows; 300 path
+rows still have no seed match. Those 300 are not all missing
 certifications: the path snapshot includes legacy and retired listings,
 component exams, awards, beta/announced items, and unresolved identities. Each
 needs classification before it is added to the certification query list.
 
 SAP's December 20 directory snapshot records 104 SAP listings. All 104 now have
-seed rows; only C_ADBTP currently has a full guide. The separate SAP census
+seed rows and 103 have bounded guides marked review-required. The separate SAP census
 documents the source limitations and 12 additional Professional records that
 lack an exam code or audience and are outside that 104-row directory count.
 See the [provider-path reconciliation](research/2026-12-21-provider-paths-reconciliation.md)
@@ -71,7 +71,7 @@ credential entry requiring five exams. Check the issuer before using a
 credential abbreviation as a booking code. Only credentials with full guides
 are included in the published objective monitor.
 
-## Unpublished guide verification — December 22, 2026
+## Unpublished guide verification — December 23, 2026
 
 A direct issuer-page pass checked all 55 certification inventory entries without
 a published guide. Fifty of 51 SAP detail pages were readable; C_SIGVT remains

@@ -1,0 +1,9 @@
+GIAC Continuous Monitoring Certification
+Official source: https://www.giac.org/certifications/continuous-monitoring-certification-gmon
+Checked: 2026-12-23. Public objective clusters (unweighted):
+- Threat-informed monitoring: Use adversary behavior and business risk to choose what evidence to collect. A framework mapping helps organize coverage but cannot prove that a technique is fully observable.
+- Security architecture and perimeter controls: Place sensors and controls where they can observe the relevant paths. Note encrypted traffic, cloud boundaries and blind spots rather than treating an appliance inventory as complete coverage.
+- Network, endpoint and user signals: Join signals only when timestamps, identities and device context support a reliable relationship. Document collection gaps and telemetry quality.
+- Configuration, patching and inventory: Maintain an authoritative asset and software view, then prioritize configuration and patch work by exposure and business impact. Record unknown assets as coverage gaps.
+- SIEM, proxy and detection workflow: A SIEM query or alert is one monitoring control. Track source health, parsing, analytic logic, triage ownership and the feedback loop from investigations.
+Exam summary observed in public page: 82 questions, 3 hours; 74% for versions released on/after 2015-12-23; GIAC lists CyberLive. Candidate account controls exact attempt details. No replacement/retirement announcement observed on the page reviewed.

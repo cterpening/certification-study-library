@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_THR81 SAP Certified - SAP SuccessFactors Employee Central Core and Position Management (C_THR81) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** SAP says provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. Verify current eligibility with SAP. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; System Based, 3h, 59%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** System Based, 3h, 59%. SAP publishes Configure HR and Foundation Objects (41–50%), Configure Transactions (21–30%), and Manage Positions (21–30%); detailed task statements are not exposed. Verify the current page before booking.
 
 ## Public topic map
 
@@ -35,31 +35,19 @@ upcoming_change_checked: 2026-12-22
 
 ### Configure HR and Foundation Objects
 
-The issuer names **Configure HR and Foundation Objects** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
-
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+Foundation objects describe reusable organizational and employment structures. Check effective dates and relationships before using them in a transaction; a valid-looking record can still route an employee to the wrong downstream organization when an object is stale or incomplete. Verify exact object setup against the current release.
 
 ### Configure Transactions
 
-The issuer names **Configure Transactions** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
-
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+Separate the business event, effective date, permissions and resulting employee/job state. When a transaction fails, determine whether the input violates a rule, the actor lacks permission, or an effective-dated dependency is missing. Course prerequisites and partner provisioning are not exam eligibility conditions.
 
 ### Manage Positions
 
-The issuer names **Manage Positions** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
-
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+Track a position from creation through attributes, reporting relationship, occupancy and change. Distinguish a position update from the employee transaction that fills or changes it; compare effective dates and approval evidence before checking downstream views.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+Model a position change effective next month and an employee transaction that fills the updated position. List the foundation objects, effective-dated attributes and accountable roles. Keep position update and employee transaction as separate records with approval evidence. Add a missing reporting relationship, identify the owner and validation needed, then state which downstream view should confirm the change. Exact product behavior is release-dependent and must be verified; this does not add objectives beyond SAP's three public groups.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 

@@ -1,0 +1,88 @@
+---
+exam_code: IT4IT-3-FOUNDATION
+vendor_id: open-group
+official_blueprint: https://help.opengroup.org/hc/en-us/articles/32119769776402-The-IT4IT-Certification-Program
+content_basis: public-sources-only
+generation_method: AI-assisted synthesis
+authority: unofficial
+review_status: review-required
+last_verified: 2026-12-23
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-23
+---
+
+# IT4IT 3 Foundation Study Guide
+
+> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The Open Group issuer pages are authoritative; verify current syllabus, exam plan and eligibility before booking.
+
+**Route:** Pinned to IT4IT Standard 3.0; obtain current conformance requirements for detailed topic coverage.
+
+**Scope limit:** This guide maps public summary areas only. It does not claim a complete weighted syllabus. Use the current conformance requirements for exact objective wording.
+
+## Objective map
+
+| Public topic area | Study focus |
+|---|---|
+| [Terminology and reference architecture](#topic-1) | Use IT4IT 3.0 terms and explain the reference architecture’s purpose. |
+| [Value streams](#topic-2) | Relate value streams to the lifecycle of digital products and services. |
+| [Digital product lifecycle](#topic-3) | Explain how product lifecycle activities and information connect across organizational functions. |
+| [Architecture application](#topic-4) | Use the reference architecture to locate a capability or information flow while stating version and scope. |
+
+## Topic 1: Terminology and reference architecture
+
+Use IT4IT 3.0 terms and explain the reference architecture’s purpose.
+
+**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+
+## Topic 2: Value streams
+
+Relate value streams to the lifecycle of digital products and services.
+
+**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+
+## Topic 3: Digital product lifecycle
+
+Explain how product lifecycle activities and information connect across organizational functions.
+
+**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+
+## Topic 4: Architecture application
+
+Use the reference architecture to locate a capability or information flow while stating version and scope.
+
+**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+
+> **Related item:** The issuer program pages provide current route and candidate context; they do not expand the public scope map.
+
+> **About related items:** A related item supplies useful context and does not expand the public objective map.
+
+## Readiness check
+
+**Scenario:** A transformation proposal lists a target state but no baseline, stakeholder decision or evidence. What should be added?
+
+**Answer checkpoint:** Establish the current state and stakeholder concern, map the relevant architecture or risk concepts, make assumptions explicit, identify decision ownership and define evidence that would show whether the change achieved its goal.
+
+## Key terms and phrases
+
+| Term | Meaning in this guide |
+|---|---|
+| baseline | Current state used for comparison. |
+| capability | An ability an organization needs to achieve an outcome. |
+| concern | A stakeholder interest that shapes what an architecture view should show. |
+| evidence | An observable record that supports or challenges a claim. |
+| governance | Responsibilities and decisions used to direct and oversee change. |
+| model | A purposeful representation of selected system concepts and relationships. |
+| risk | Uncertain effect on objectives, including likelihood and consequence. |
+| stakeholder | Person or group that makes or is affected by an architecture or risk decision. |
+| trade-off | A decision balancing competing objectives and constraints. |
+| value stream | Activities that create and deliver an outcome. |
+
+## Places to learn
+
+This is a curated starting point, not a complete list.
+
+- [Open Group certification overview](https://help.opengroup.org/hc/en-us/articles/32119769776402-The-IT4IT-Certification-Program) — identity and public scope. **About 10–15 minutes** to review; details vary by credential.
+- [Open Group exam-based certifications](https://help.opengroup.org/hc/en-us/categories/32236278835986-Knowledge-Based-Certification-Exam-Based) — current candidate routes and program context. **About 10 minutes**; recheck current availability.
+- Use the issuer’s current conformance requirements or referenced standard for precise topic wording. Some standards and accredited course materials may require purchase; this guide does not reproduce protected content.
+
+**VERIFY CURRENT** syllabus version, exam plan, prerequisite, languages and delivery details before registering.

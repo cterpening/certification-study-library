@@ -1,0 +1,13 @@
+Public scope SHA256 42f71a241c98e4abb44a100ac4899c316d243dff9c51fafd7f270028fd6d5acc
+Source: issuer exam page captured 2026-12-23; https://www.netapp.com/support-and-training/netapp-learning-services/certifications/certified-cyber-resiliency/
+
+Ransomware protection and detection (18%): Recover from a ransomware attack; Configure immutable/indelible backups; Configure autonomous ransomware protection; Configure and monitor ransomware detection alerts; Configure tamperproof snapshots; Configure Data Infrastructure Insights SWS
+Disaster recovery (7%): Architect and configure replication for disaster recovery; Configure a cyber vault; Recover data from Snapshot copies
+Backup (9%): Configure Snapshot backup schedules; Test and verify backup data (SMV:DR); Determine SnapMirror and SnapVault configuration and policies; Identify monitoring differences between SnapMirror mirror-x and vault policies
+Governance and compliance (12%): Find unprotected data; Configure encryption; Classify data; Use Secure Purge to securely shred data
+Cybersecurity: common issues (18%): Identify replication failures to DR or vault; Identify/remediate IAM authentication failures; Use Active IQ to find/remediate CVEs; Monitor syslog and audit log; Harden storage; Configure encryption at rest/in flight; Monitor capacity and SnapMirror relationships
+Cybersecurity: encryption (13%): Set up onboard or external key manager; Configure NAE, NVE and NSE/SED encryption; Configure data-at-rest encryption; Determine when to use encryption with FabricPool; Use cluster-peering encryption
+Cybersecurity: IAM and authentication (13%): Configure MFA for SSH/SP; Configure System Manager MFA with SAML or WebAuthn; Configure local accounts with RBAC; Configure an AD domain access tunnel; Deploy IAM/MFA for management; Configure LDAP
+Cybersecurity: Zero Trust (10%): Configure MAV groups/rules against insider threats; Configure native file auditing or external FPolicy; Send audit logs to remote syslog
+
+Exam contract/lifecycle: Current NetApp exam overview captured 2026-12-23; the issuer does not publish a named product release baseline in this public objective table. Current NetApp exam page exposes a Register Now route. It lists 90 minutes and 60 questions subject to change; actual eligibility and appointment availability are account/region-specific.

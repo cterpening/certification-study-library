@@ -1,0 +1,9 @@
+Public scope SHA256 553a90171361d88174abe545b36f8c87a175d923300fd2ec2c0e4367412dab64
+Source: HPE official brochure a00151423enw, accessed via HPE PSNOW search index 2026-12-23; https://www.hpe.com/psnow/downloadDoc/Automation%20and%20DevOps%2C%20Associate%20%28JNCIA-DevOps%29-a00151423enw.pdf
+
+Junos Automation Stack and DevOps Concepts: automation tools; frameworks; APIs; DevOps culture/practices/tools.
+NETCONF/XML API: XML concepts/syntax; XPath; NETCONF; XML API concepts/syntax.
+Data Serialization: YAML; JSON.
+Python/PyEZ: syntax/concepts; JSNAPy; Jinja2; RPCs; exception handling; device status/configuration handling.
+REST API: Junos REST API; REST API Explorer; cURL access.
+Exam contract discrepancy: HPE brochure prints JNO-224 with letter O; HPE 2026 exam catalog and Juniper Jan 2025 flyer identify JN0-224 with zero. No prereq; Pearson VUE; 90 minutes; 65 MCQ; exam baseline Junos 24.2, Python 3.8.10, PyEZ 2.6.3.

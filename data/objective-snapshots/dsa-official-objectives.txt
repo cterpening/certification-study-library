@@ -1,0 +1,21 @@
+Current Everpure objective table for DSA, checked 2026-12-23: https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-dsa-certification
+Study guide/version source: https://support.everpuredata.com/r/certifications/data-storage-associate-study-guide
+
+Published weighted domains:
+- Networking: 20%
+  Issuer scope summary: Fibre Channel and Ethernet use cases, fabric concepts, links and throughput, iSCSI, VLANs, multipathing and network tradeoffs.
+- Virtualization and Containers: 10%
+  Issuer scope summary: Bare metal vs virtualized storage, oversubscription, container/orchestration concepts and operational differences.
+- Storage: 30%
+  Issuer scope summary: FC/iSCSI/NVMe-oF, SAN/NAS/DAS, block/file/object models, protection schemes, scale-up/scale-out, active-active/active-passive.
+- Cloud: 5%
+  Issuer scope summary: Public/private/hybrid models and file/block/object placement, including cost, security, availability-zone and egress considerations.
+- Data Protection: 20%
+  Issuer scope summary: Synchronous/asynchronous/near-synchronous replication, RPO/RTO, fault domains, backup, snapshots, application/crash consistency and security.
+- Hosts and Why Customers Have Them: 15%
+  Issuer scope summary: Host roles, MPIO, redundancy, server/client types and the way compute entities use storage.
+
+Recommended experience: The issuer recommends 3–6 months working with storage solutions. This is recommended experience, not a formal prerequisite.
+Version note: The public objective page is a broad foundation map and does not state one product-release baseline. Product-specific behavior and cloud service details must be checked against their current documentation.
+
+This snapshot summarizes the public objective table by domain. The linked page contains the complete numbered objectives and remains canonical. No sample questions/answers are included.

@@ -1,0 +1,15 @@
+Current Everpure objective table for CRP, checked 2026-12-23: https://support.everpuredata.com/r/certifications/crp-exam-objectives-and-commonly-referenced-documentation-1
+Study guide/version source: https://support.everpuredata.com/r/certifications/crp-study-guide-2
+
+Published weighted domains:
+- Local Protection: 37%
+  Issuer scope summary: Availability and health signals; snapshots and consistency; SafeMode and object protections; protection groups and policies; on-box security.
+- Off-System Protection: 38%
+  Issuer scope summary: FlashArray snapshot replication; file and object replication; ActiveCluster and ActiveDR; Kubernetes protection; Everpure Resilience service.
+- Tools and Planning: 25%
+  Issuer scope summary: Compare feature compatibility; design layered recovery; interpret Pure1 assessments; relate Evergreen//One and Fusion capabilities to resilience outcomes.
+
+Recommended experience: The issuer recommends 3+ years of relevant cyber-resilience industry experience and 2+ years of Everpure experience. This is recommended experience, not a formal prerequisite.
+Version note: The issuer says the latest questions added to the exam are written to Purity//FA 6.9.8 LLR (FlashArray//X, FlashArray//XL and FlashArray File Services) and Purity//FB 4.7.14 LLR. Earlier questions may remain where applicable.
+
+This snapshot summarizes the public objective table by domain. The linked page contains the complete numbered objectives and remains canonical. No sample questions/answers are included.

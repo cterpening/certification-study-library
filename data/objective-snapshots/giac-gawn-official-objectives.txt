@@ -1,0 +1,10 @@
+GIAC Assessing and Auditing Wireless Networks
+Official source: https://www.giac.org/certifications/assessing-auditing-wireless-networks-gawn
+Checked: 2026-12-23. Public unweighted objective clusters:
+- Wireless scope and RF safety: Wireless assessments can affect nearby users and safety-critical systems. Obtain written authority, define frequency/area limits and stop conditions; local law and RF rules apply.
+- 802.11 security and collection: Wi-Fi security depends on protocol generation, client behavior, configuration and capture position. A capture does not establish that a key is weak or a client is vulnerable.
+- Bluetooth and personal-area systems: Bluetooth profiles, pairing and device behavior vary by version and implementation. Test only owned lab devices; avoid collecting third-party identifiers.
+- RFID/NFC and SDR: RFID/NFC and software-defined radio cover different protocols and regulatory constraints. Hardware support and regional bands vary; course examples are not universally applicable.
+- Rogue infrastructure and client risk: Rogue access-point and client attack concepts belong in a controlled RF environment. A visible SSID or captured handshake alone does not prove compromise.
+- Audit findings and remediation: Report configuration, collection vantage, client impact, evidence and retest criteria. Keep device identifiers and personal data minimized.
+No objective weights inferred. Verify the current candidate attempt.

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_SIGPM SAP Certified - Process Management Consultant - SAP Signavio (C_SIGPM) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; Scenario Based, 2h, 55%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; Scenario Based, 2h, 55%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,29 +32,29 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Model a process with ownership and exceptions
 
-Start with the official page's role description for **SAP Certified - Process Management Consultant - SAP Signavio**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+For a process-management exercise, define the outcome, start/end boundaries, participants, activities, decisions and exception paths before drawing a model. A model that omits exception handling or an accountable owner may look tidy while failing to guide real work. SAP’s [Managing Business Processes with SAP Signavio Solutions journey](https://learning.sap.com/learning-journeys/managing-business-processes-with-sap-signavio-solutions) is listed as 12 hours 6 minutes / 11 units in the researched course listing. It covers process design/modeling, governance, administration, decision modeling and customer-journey topics as preparation, not as a detailed credential blueprint.
 
-### Learning Journey map
+### Make a decision rule reviewable
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
+Where a process uses a decision table or business rule, state the input facts, allowed outcomes, responsible owner and default/exception path. Check for overlapping or uncovered conditions. Keep the decision rule understandable to the people who own and operate the process; a diagram does not resolve an unclear policy. Verify current SAP Signavio functionality and notation in the [official product documentation](https://help.sap.com/docs/signavio-process-manager/user-guide) before making tool-specific claims.
 
-### Product evidence and change boundaries
+### Govern change and validate the result
 
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+Record the process owner, model version, approval status, affected participants, review date and evidence that the intended outcome is achieved. After a proposed change, compare the target model with the current workflow and identify impacted roles, customer touchpoints and exceptions. Do not treat publication of a model as proof that operational behavior changed.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
+Model a fictional employee expense approval process with a standard path, a high-value approval path, a missing-receipt exception and a rejected submission.
 
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+1. State the process outcome and boundaries, then name each role and its accountability.
+2. Draw activities and decision points; specify the input fields and conditions for each approval outcome.
+3. Look for a condition that overlaps or leaves a request unhandled. Add a default/error route and an owner for resolving it.
+4. Identify the customer or employee impact at each hand-off and the evidence that would show the process is working.
+5. Propose a governance record for approving a change and a follow-up check after implementation.
 
-**Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
+This is an original modeling exercise, not an exam question. The credential page exposes no task-level or weighted blueprint.
 
 ## Readiness check
 

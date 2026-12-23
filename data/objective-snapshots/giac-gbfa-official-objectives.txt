@@ -1,0 +1,9 @@
+GIAC Battlefield Forensics and Acquisition
+Official source: https://www.giac.org/certifications/battlefield-forensics-acquisition-gbfa
+Checked: 2026-12-23. Public unweighted outcome clusters:
+- Authority and preparation: Establish mission authority, scope, safety, roles and documentation before touching a system. Field conditions change available methods; state why a method was chosen and what it cannot recover.
+- Triage versus acquisition: Triage supports an immediate decision; forensic acquisition aims at defensible preservation. Volatile data may disappear at shutdown, while live collection changes system state.
+- Integrity and provenance: A hash can check whether bytes changed since hashing; it does not prove completeness or authority. Record identifiers, handlers, times, methods, tools and transfers.
+- Storage, mobile and cloud boundaries: Endpoints, mobile backups, IoT and cloud expose different interfaces and legal boundaries. A local image is not a provider export; accessibility is not authorization.
+- Rapid findings and reporting: Separate confirmed observations, likely explanations and open questions. Preserve enough context for another analyst to challenge the result.
+No objective percentages are inferred. Check the GIAC candidate account for exact attempt version and contract.

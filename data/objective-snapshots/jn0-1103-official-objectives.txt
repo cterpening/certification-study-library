@@ -1,0 +1,10 @@
+Public scope SHA256 9cb27eb291b378085f3207ee2d9f3c8836af8cfef5255eb6963786284dde394c
+Source: HPE activity 14353, captured 2026-12-23; https://networking-training.hpe.com/content/user_activity_info.aspx?id=14353
+
+Customer Network Design Requirements: lifecycle; proposal boundaries; greenfield/brownfield; top-down; capacity; product roles.
+Securing the Network: general; data-center; campus-WAN; zero trust; SASE.
+Network Management or Reliability: resilience; link/device redundancy; ESI LAG; SRX redundancy; virtual chassis; campus redundancy; automation (XML/REST/JSD/on-box/off-box); management separation/backups/console.
+Campus and Branch LAN Design: modular LAN; subnet/VLAN; access control; EVPN-VXLAN; oversubscription; WLAN requirements, coverage, contention and RF modeling.
+Campus and Branch WAN Design: connectivity; performance; VPN; active/active and active/passive HA; SD-WAN devices, assurance, intersite connectivity.
+Data Center Network Design: traffic patterns; virtual chassis; environment; fabric; IP fabric; spine/leaf; underlay/overlay; routing protocols; scale.
+Exam contract: JN0-1103; no prerequisite; Pearson VUE; 90 minutes; 65 MCQ; English; 3-year validity.

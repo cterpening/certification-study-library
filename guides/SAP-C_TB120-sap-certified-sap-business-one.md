@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_TB120 SAP Certified - SAP Business One (C_TB120) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** Broad areas implementation, logistics, financials, Web client; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** Broad areas implementation, logistics, financials, Web client; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,29 +32,27 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Set up a small company model
 
-Start with the official page's role description for **SAP Certified - SAP Business One**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Use a fictional distributor to connect company setup, chart of accounts, inventory items, document numbering, authorizations and reporting. Decide who owns each master record, which roles may change it, and how an approval is evidenced. SAP's [Implementing SAP Business One course](https://learning.sap.com/courses/implementing-sap-business-one) covers company setup and key settings, authorization/data ownership, numbering, user-defined objects, alerts and approvals, SQL queries and HANA analytics. These are course outcomes, not a detailed exam blueprint.
 
-### Learning Journey map
+### Trace logistics and accounting documents
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
+Follow a purchase receipt into inventory and its accounting consequence, then trace a sales document through delivery and invoice. Identify the source document, resulting stock movement, account impact, and reconciliation evidence at each transition. A report total should be explainable from the underlying documents, not just accepted because the dashboard renders.
 
-### Product evidence and change boundaries
+### Keep database and release boundaries visible
 
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+Business One behavior, schema and UI can vary by release and by SAP HANA versus Microsoft SQL Server. Older release 9.x training is not evidence for a current 10.0 deployment. Verify query syntax, screens and available analytics against the target system/version before relying on them; no tenant or lab was accessed for this guide.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
+On paper, configure a fictional distributor's process: receive 20 units of an item, approve a purchase document, sell 5 units, and produce a stock/account reconciliation.
 
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
-
-**Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
+1. Name the master data and roles needed before the transactions.
+2. State which documents change stock and which create accounting consequences.
+3. Add an approval threshold and identify the evidence that shows who approved the document.
+4. Reconcile opening stock plus receipts minus sales with the ending quantity; separately compare the expected accounting postings.
+5. Mark any database, UI or release-specific detail **VERIFY CURRENT** and check it against the target SAP Business One version.
 
 ## Readiness check
 

@@ -1,0 +1,9 @@
+GIAC iOS and macOS Examiner
+Official source: https://www.giac.org/certifications/ios-macos-examiner-gime
+Checked: 2026-12-23. Public unweighted outcome clusters:
+- Authority and acquisition limits: Device model, OS, lock state, encryption, backup type and legal authority constrain acquisition. Never promise a complete extraction; record method and unavailable evidence.
+- APFS and filesystem evidence: APFS volumes, snapshots and metadata vary by implementation and OS version. Treat paths and timestamps as contextual evidence, preserving timezone and source.
+- Unified logging and triage: Apple Unified Logging has structured events and privacy/retention behavior that affect visibility. An empty query does not prove an event never occurred.
+- Application and user data: Applications store different data and cloud sync can transform local evidence. Identify app/version, account and acquisition source before interpreting a record.
+- Incident and malware analysis: Preserve baseline, isolate safely and correlate system, app and network evidence. Labels and indicators are time-sensitive; a filename alone does not establish intent.
+No objective percentages are inferred. Check the GIAC candidate account for exact attempt version and contract.

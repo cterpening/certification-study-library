@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_MDG SAP Certified - SAP Master Data Governance (C_MDG) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,27 +32,27 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Govern a master-data request
 
-Start with the official page's role description for **SAP Certified - SAP Master Data Governance**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Treat a new or changed master record as a governed request: capture the business purpose, required fields and accountable owner; validate format and policy; route approval; resolve duplicate/conflicting records; and confirm the approved data reached intended consumers. SAP's [Exploring SAP Master Data Governance journey](https://learning.sap.com/learning-journeys/exploring-sap-master-data-governance) is preparation material. It does not establish undisclosed exam tasks.
 
-### Learning Journey map
+### Separate approval from replication
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
+An approved request is not necessarily replicated or usable downstream. Record the approved version, target systems, replication/processing status, rejected fields and consumer confirmation. Assign an exception owner and avoid creating a duplicate request simply because a downstream system is delayed.
 
-### Product evidence and change boundaries
+### Keep implementation details versioned
 
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+Exact workflow, data model, deployment and integration behavior depend on SAP MDG/S/4HANA version and configuration. Verify current SAP Help for the chosen deployment before asserting screens, task names or replication steps. No MDG system was accessed for this guide.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
+Create a synthetic request to add a supplier master record. Include required identity, address and payment fields; a possible duplicate; an approval decision; and two consumer systems.
 
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+1. Define the requester, data owner, validator and approver.
+2. Show how the duplicate/conflict is resolved before approval.
+3. Record approval evidence separately from replication status.
+4. Make one consumer reject a field and assign an exception owner; state what confirms successful resolution.
+5. Mark exact workflow and deployment behavior **VERIFY CURRENT** against the target SAP MDG release.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 

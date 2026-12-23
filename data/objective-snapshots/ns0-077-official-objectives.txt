@@ -1,0 +1,5 @@
+Issuer source checked 2026-12-23: https://www.netapp.com/insight/certification/
+
+Public scope: Administer StorageGRID through Grid Manager; understand topology and nodes/services; monitor and maintain the grid; apply information lifecycle management; work with S3 buckets and security/roles. Release details are VERIFY CURRENT.
+
+Boundary: No NS0-077 objective map or weights were publicly exposed. These role topics come from NetApp’s StorageGRID Administration course and current documentation only.

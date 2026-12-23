@@ -1,0 +1,12 @@
+Public scope SHA256 11d369ffa0ee32fb92c40b958fc606834722e494e7847382019898d3398d121d
+Source: HPE activity 14364, captured 2026-12-23; https://networking-training.hpe.com/content/user_activity_info.aspx?id=14364
+
+Troubleshooting Security Policies and Security Zones: tools; logging/tracing; outputs.
+Logical Systems and Tenant Systems: administrative roles; security profiles; logical-system communication; tenant administrators; tenant capacity.
+Layer 2 Security: transparent/mixed mode; secure wire; MACsec; EVPN-VXLAN; configure/monitor.
+Advanced NAT: persistent NAT; DNS doctoring; IPv6 NAT; scenario operations.
+Advanced IPsec VPNs: hub-and-spoke; PKI; ADVPN; routing; overlapping addresses; dynamic gateways; IPsec CoS.
+Advanced Policy-Based Routing: profiles; policies; routing instances; options.
+Multinode HA: chassis cluster comparison; deployment; SRG; interchassis link; active/active and active/passive; active-node behavior.
+Automated Threat Mitigation: third-party/multicloud integrations; Secure Enterprise.
+Exam contract: JN0-637; prerequisite JNCIS-SEC; Junos OS 22.2; Security Director 22.1; Pearson VUE; 90 minutes; 65 MCQ; English.

@@ -1,8 +1,28 @@
 # Atlassian Cloud certification study guides
 
-**Atlassian** · Public evidence checked December 21, 2026
+**Atlassian** · Public evidence checked December 23, 2026
 
 > **Independent AI-assisted references.** Each linked guide targets its own credential and published domain outline. The issuer controls eligibility, delivery, scoring, and current assessment content. **VERIFY CURRENT** appointment edition and plan-sensitive product behavior with Atlassian.
+
+## Essentials Associate exams
+
+[Confluence Essentials issuer page](https://community.atlassian.com/learning/landing/certification-detail/confluence-essentials) · [limited guide](../../guides/ATLASSIAN-CONFLUENCE-ESSENTIALS-atlassian-confluence-essentials.md)
+
+[Jira Essentials issuer page](https://community.atlassian.com/learning/landing/certification-detail/jira-software-essentials) · [limited guide](../../guides/ATLASSIAN-JIRA-ESSENTIALS-atlassian-jira-essentials.md)
+
+[Jira Service Management Agent Essentials issuer page](https://community.atlassian.com/learning/landing/certification-detail/jira-service-management-agent-essentials) · [limited guide](../../guides/ATLASSIAN-JSM-AGENT-ESSENTIALS-atlassian-jira-service-management-agent-essentials.md)
+
+Current issuer pages provide exam routes and short role summaries but do not expose detailed current objective tables or weights in the inspected text. The three guides keep those scope gaps visible; 2024 announcements are dated context only.
+
+## Certificate Holder routes
+
+These current certificates have short public scope summaries but no detailed objective maps or weights. The linked guides are limited, review-required references; recommended courses and product docs are not treated as exam blueprints.
+
+- [Rovo Fundamentals](https://community.atlassian.com/learning/certifications/rovo-fundamentals) · [limited guide](../../guides/ATLASSIAN-ROVO-FUNDAMENTALS-atlassian-rovo-fundamentals-certificate.md)
+- [Forge Fundamentals](https://community.atlassian.com/learning/certifications/forge-fundamentals) · [limited guide](../../guides/ATLASSIAN-FORGE-FUNDAMENTALS-atlassian-forge-fundamentals-certificate.md)
+- [Loom Fundamentals](https://community.atlassian.com/learning/certifications/loom-fundamentals) · [limited guide](../../guides/ATLASSIAN-LOOM-FUNDAMENTALS-atlassian-loom-fundamentals-certificate.md)
+- [Jira Service Management with AI Fundamentals](https://community.atlassian.com/learning/certifications/jira-service-management-with-AI-fundamentals) · [limited guide](../../guides/ATLASSIAN-JSM-AI-FUNDAMENTALS-atlassian-jira-service-management-with-ai-fundamentals-certificate.md)
+- [Atlassian Cloud Fundamentals](https://community.atlassian.com/learning/certifications/atlassian-cloud-fundamentals) · [limited guide](../../guides/ATLASSIAN-CLOUD-FUNDAMENTALS-atlassian-cloud-fundamentals-certificate.md)
 
 ## Jira Administration for Cloud
 

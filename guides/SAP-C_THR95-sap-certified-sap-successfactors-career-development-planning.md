@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_THR95 SAP Certified - SAP SuccessFactors Career Development Planning (C_THR95) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** SAP says provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. Verify current eligibility with SAP. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,27 +32,19 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Connect a target role to a development plan
 
-Start with the official page's role description for **SAP Certified - SAP SuccessFactors Career Development Planning**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Start with an employee's career target and its competencies. Compare current evidence with the target profile, agree on a development goal, and select a learning activity. Keep employee preference and manager assessment as separate inputs; a competency gap is a conversation prompt, not a performance rating.
 
-### Learning Journey map
+The Career Development Planning Academy is listed as 10 hours 5 minutes / eight units with THR80 as a **course prerequisite** in current learning research. This is preparation guidance, not exam eligibility. Verify course access; no tenant or learning assignment was accessed.
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
+### Review progress and exceptions
 
-### Product evidence and change boundaries
-
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+Define what evidence indicates progress, who reviews it and when the plan should change. If a goal is no longer relevant or an activity is unavailable, document why and agree on a replacement rather than marking it complete without evidence.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+Use synthetic employee Ari with a target role of team lead. List three target competencies, Ari's current evidence and one gap. Agree on a goal, learning activity, completion evidence and manager review date. Then make the activity unavailable and revise the plan with Ari instead of silently substituting a course. Keep partner-only provisioning separate from exam eligibility and do not use real employee data.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 

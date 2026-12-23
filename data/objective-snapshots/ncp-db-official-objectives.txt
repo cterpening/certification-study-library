@@ -1,0 +1,9 @@
+Public scope SHA256 40c59dfc5d9d206dfd288f6a614c75b1fd6f8aecf7719091562812a3e18b576e
+Source: Nutanix issuer page checked 2026-12-23; https://www.nutanix.com/en_sg/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-database-automation-v6-10
+
+Deploy and Configure NDB: Deploy NDB VM; configure NDB instance and high availability.
+Monitor Alerts and Storage: Manage alerts and storage usage.
+Operate and Maintain: Register database VMs/databases; provision, patch, troubleshoot, clone, restore and manage Time Machine.
+Administer NDB: Manage profiles/upgrades/clusters/networks/access; use APIs and end clients.
+
+A 7.5 objective map is public, but the beta announcement left live release pending and another issuer post says Version 7. Do not infer GA from a generic exam button; **VERIFY CURRENT**.

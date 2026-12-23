@@ -1,0 +1,9 @@
+Public scope SHA256 1886297dc0142c0ed5a060fd87a1e92136e2026afaa06192b9b897107b03f853
+Source: Nutanix issuer page checked 2026-12-23; https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-aws
+
+Prepare AWS environment: Prepare the cloud environment, subscribe to NC2, determine implementation requirements and identify networking needs.
+Deploy NC2 on AWS: Deploy a cloud cluster, configure provider networking and troubleshoot deployment.
+Configure NC2 on AWS: Configure cloud networking/security and troubleshoot connectivity.
+Manage NC2 on AWS: Identify node/cluster tasks and monitor cluster/cloud resource health.
+
+The official 6.10 EBG is the strongest objective baseline found. Confirm current registration/version; older 6.7 beta references are historical. AWS resources, regions, quotas and IAM change.

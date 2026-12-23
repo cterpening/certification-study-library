@@ -1,0 +1,137 @@
+---
+exam_code: PMI-PBA
+vendor_id: pmi
+official_blueprint: https://www.pmi.org/certifications/business-analysis-pba
+content_basis: public-sources-only
+generation_method: AI-assisted synthesis
+authority: unofficial
+review_status: review-required
+last_verified: 2026-12-23
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-23
+---
+
+# Professional in Business Analysis (PMI-PBA) Study Guide
+
+> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** PMI is authoritative.
+
+**Route:** PMI currently lists a secondary-degree route with 60 months of business-analysis experience and 35 contact hours, and a bachelor’s route with 36 months and 35 hours; it also describes a GAC route. Verify all current alternatives on PMI’s application page.
+
+**Assessment:** PMI’s [current credential page](https://www.pmi.org/certifications/business-analysis-pba) lists 200 questions and 240 minutes, with English and Chinese currently shown. The five weights below follow PMI’s public summary; the linked ECO bears a 2013 copyright date, and the page does not establish whether that document has been superseded. Treat the current page as the source for format and weights, and verify the outline before relying on task-level coverage.
+
+**Objective map:** Current public PMI domains and weights are recorded below. PMI’s current Exam Content Outline controls detailed tasks and exact requirements; this guide does not claim full task-by-task coverage.
+
+**Source and version:** PMI’s public page lists these five domains and weights. Its linked [PMI-PBA ECO](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/professional-business-analysis-exam-content-outline.pdf?rev=2c506a91b5fa49a8a50e2f75fbc8a137) is copyright-dated 2013 in the captured document; whether this is the latest outline is unresolved. Check the [current PBA page](https://www.pmi.org/certifications/business-analysis-pba).
+
+## Objective map
+
+| Published domain | Weight | Study focus |
+| [Needs Assessment](#topic-1) | 18% | Define the business need, assess current state and recommend a solution approach. |
+| [Planning](#topic-2) | 22% | Plan business-analysis work, stakeholder engagement, elicitation and requirements traceability. |
+| [Analysis](#topic-3) | 35% | Elicit, analyze, model, verify and validate requirements and solution options. |
+| [Traceability and Monitoring](#topic-4) | 15% | Maintain requirement links and monitor changes, coverage and solution progress. |
+| [Evaluation](#topic-5) | 10% | Evaluate solution performance and recommend actions to realize value or address gaps. |
+
+## Topic 1: Needs Assessment — 18%
+
+A need describes a performance gap or opportunity, not a requested feature. Establish evidence, constraints and desired outcome before proposing options.
+
+**Worked scenario and failure mode:** A sponsor asks for an app. Measure the current service problem and compare process, training and software options.
+
+**Practice:** State the business need, current-state evidence and measurable desired outcome.
+
+## Topic 2: Planning — 22%
+
+The analysis plan states scope, methods, decision roles and how requirements will be validated and managed.
+
+**Worked scenario and failure mode:** Users work across three time zones. Select interviews and asynchronous review that reach each group and record approval authority.
+
+**Practice:** Choose elicitation methods for two stakeholder groups and say how requirements will be approved.
+
+## Topic 3: Analysis — 35%
+
+Separate stakeholder statements from testable requirements. Model rules, data and process behavior; resolve conflicts against need and constraints.
+
+**Worked scenario and failure mode:** Two stakeholders request opposite approval rules. Model both cases and get the authorized owner to resolve the policy.
+
+**Practice:** Turn conflicting requests into a testable requirement and validation example.
+
+## Topic 4: Traceability and Monitoring — 15%
+
+Trace each requirement to its source, design/test evidence and outcome. Impact analysis supports controlled change rather than silent scope drift.
+
+**Worked scenario and failure mode:** A regulation changes mid-project. Trace affected requirements and tests before updating the release plan.
+
+**Practice:** Trace one changed need to affected requirements, tests and release decisions.
+
+## Topic 5: Evaluation — 10%
+
+Evaluation compares observed results with success measures and identifies causes of gaps, limitations and further action.
+
+**Worked scenario and failure mode:** A launched feature is used but support calls rise. Compare intended benefit and actual behavior before deciding to retain or revise it.
+
+**Practice:** Compare observed results with success criteria and recommend an action.
+
+> **About related items:** Examples are original and do not add undisclosed objectives.
+
+### Worked case: trace an eligibility problem
+
+A customer cannot complete checkout on mobile. Separate the business need (reduce abandoned purchases) from a proposed feature. Baseline abandonment by device and step; interview affected users and support; model the journey; compare form simplification with a payment-provider change. Link a measurable requirement to the need and acceptance evidence, then test with representative users. A conversion gain accompanied by worse fraud or accessibility outcomes does not meet the whole need.
+
+**Check:** Trace a requirement from business need through acceptance evidence and name a stakeholder who can reject the measure.
+
+## Readiness check
+
+Choose a scenario and explain the domain, evidence, assumption, decision and follow-up measure. State one alternative explanation and how you would test it.
+
+## Key terms and phrases
+
+| Term | Meaning in this guide |
+|---|---|
+| [Current state](#topic-1) | Evidence describing how a process or organization works now. |
+| [Future state](#topic-1) | Intended condition after a change addresses the business need. |
+| [Problem statement](#topic-1) | Concise description of a gap and its affected outcomes. |
+| [Stakeholder](#topic-2) | Person or group with a need, interest, decision right or impact. |
+| [Elicitation](#topic-2) | Methods to discover information from people, documents and observed work. |
+| [Interview](#topic-2) | Focused conversation used to learn needs, constraints and context. |
+| [Workshop](#topic-2) | Facilitated group session for shared discovery or decision-making. |
+| [Observation](#topic-2) | Review of work as performed to discover steps and exceptions. |
+| [Functional requirement](#topic-3) | Behavior or capability a solution is expected to provide. |
+| [Nonfunctional requirement](#topic-3) | Quality, constraint or operating condition on a solution. |
+| [Assumption](#topic-3) | Proposition treated as true for analysis but still needing confirmation. |
+| [Constraint](#topic-3) | Restriction that limits solution or delivery options. |
+| [Acceptance criteria](#topic-3) | Observable conditions used to determine whether a requirement is met. |
+| [Verification](#topic-3) | Check that a requirement or solution conforms to specified conditions. |
+| [Validation](#topic-3) | Evidence that the requirement or solution addresses the actual need. |
+| [Requirement lifecycle](#topic-4) | States and decisions through which a requirement is managed. |
+| [Prioritization](#topic-3) | Ordering requirements by value, risk, urgency and constraint. |
+| [Impact analysis](#topic-4) | Assessment of consequences when a requirement or solution changes. |
+| [Change control](#topic-4) | Defined review and decision process for proposed changes. |
+| [Prototype](#topic-3) | Representation used to explore or test a possible solution. |
+| [Process model](#topic-3) | Structured view of work steps, actors and decisions. |
+| [Data model](#topic-3) | Representation of data concepts and relationships relevant to a solution. |
+| [Option analysis](#topic-3) | Comparison of feasible ways to address a business need. |
+| [Business case](#topic-1) | Reasoned description of expected value, cost, risk and alternatives. |
+| [Solution evaluation](#topic-5) | Assessment of actual solution performance against intended outcomes. |
+| [Performance measure](#topic-5) | Defined indicator used to observe solution results. |
+| [Value realization](#topic-5) | Benefits actually achieved from a solution or change. |
+| [Recommendation](#topic-5) | Proposed action supported by analysis of options and evidence. |
+| [Accessibility outcome](#topic-5) | Evidence that intended users can use the proposed solution. |
+| [Business need](#topic-1) | Problem or opportunity motivating change. |
+| [Requirement](#topic-3) | Testable condition or capability needed by a stakeholder or solution. |
+| [Traceability](#topic-4) | Links among need, requirements, solution and verification evidence. |
+| [Evaluation criterion](#topic-5) | Measure used to judge observed solution performance. |
+
+| [User journey](#topic-3) | Ordered steps and touchpoints a person follows to achieve an outcome. |
+| [Baseline abandonment](#topic-5) | Observed checkout drop-off used to compare a proposed solution. |
+
+## Places to learn
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [PMI-PBA Exam Prep — International Institute for Learning](https://ccrs.pmi.org/search/course/572591) | PMI CCRS lists an English, live in-person 35-hour course with PMI Guide to Business Analysis content, exam tutorial, module quizzes and scenario questions. Check provider dates, venue and current enrollment before relying on availability. | 35 contact hours as listed; about 15 minutes to inspect catalog details and compare scope with the ECO. |
+| [PMI-PBA credential page and linked ECO](https://www.pmi.org/certifications/business-analysis-pba) | Public current format, eligibility and domains. Linked ECO carries a 2013 copyright date; currency remains unresolved. | About 15 minutes to compare page and downloadable outline. |
+
+**VERIFY CURRENT** ECO version, eligibility, assessment, language, application and renewal terms directly with PMI.

@@ -8,9 +8,19 @@
 
 [Issuer course and certification listing](https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate)
 
-The captured issuer page describes introductory GitLab topics. The catalog seed calls the award **GitLab Certified Fundamentals Associate**, while the saved issuer-derived summary uses **Certified GitLab Fundamentals Associate**. GitLab's broader certification catalog recommends Git Associate and does not resolve whether Fundamentals is an exam, a course-completion award, or a current certification route. The retained page output does not contain a detailed syllabus. The `gitlab-fundamentals` identifier is a library key, not an issuer exam code.
+The current issuer page now exposes a certification exam, nine tasks and six weighted domains. A limited [Fundamentals Associate study guide](../../guides/GITLAB-FUNDAMENTALS-gitlab-certified-fundamentals-associate.md) maps those tasks and weights. `GITLAB-FUNDAMENTALS` is a library key, not an issuer exam code. Product features, tier access and registration terms can change.
 
-This remains a provider reference rather than a certification guide until GitLab clarifies the award and exposes readable course outcomes or exam objectives. Confirm the award and registration route with the issuer before relying on the introductory-topic description.
+## Agile Portfolio Management Associate
+
+[Official exam page](https://university.gitlab.com/courses/gitlab-certified-agile-portfolio-management-associate) · [limited study guide](../../guides/GITLAB-AGILE-PORTFOLIO-gitlab-certified-agile-portfolio-management-associate.md)
+
+The current issuer page publishes five task groups and weights. The guide maps those groups and labels tier/version-dependent product behavior. GitLab’s Agile learning path is supplementary instruction; it does not enlarge the published exam scope. Training pages conflict on instructor-led duration, so check the current booked agenda.
+
+## Duo Agent Platform Associate
+
+[Issuer certification listing](https://university.gitlab.com/pages/certifications) · [limited study guide](../../guides/GITLAB-DUO-AGENT-PLATFORM-gitlab-certified-duo-agent-platform-associate.md)
+
+GitLab publicly describes the certification’s purpose across agent selection, custom agents/flows, MCP and AI-assisted development/security workflows. The detailed exam objective map and weights were not exposed in the inspected route. The guide preserves that scope gap and does not use the separate introductory course as a blueprint.
 
 ## Certified Git Associate
 

@@ -1,8 +1,16 @@
 # Certification inventory crosswalk
 
-Checked: December 21, 2026. Scope: `config/certification-seeds.json`, `config/provider-paths.json`, generated `CERTIFICATIONS.txt`, the specified provider and partner references, `docs/ROADMAP.md`, `docs/BACKLOG.md`, and only the three `docs/research/2026-12-21-*` notes. No web research was performed. This is a local evidence reconciliation, not live issuer verification.
+Checked: December 23, 2026. This is a local snapshot reconciliation of `config/certification-seeds.json`, `config/provider-paths.json` and linked guide files. Provider-path entries can be awards, components, older editions, announced products, portfolios or uncertain identities. Unmatched rows are investigation candidates, not confirmed missing certifications.
 
 ## Current reconciliation result
+
+The current inventory contains **496 seed entries**, of which **491 have guide records**. The provider-path snapshot has **518 rows** across 27 providers. A prior exact/explicit/title crosswalk reported 235 matched and 283 unmatched rows; six provider rows were subsequently mapped to new GitLab and Atlassian guides, bringing the current working count to **241 mapped and 277 unmatched candidate rows**. The provider-specific table below is a historical enumeration and is not a current row-by-row disposition. See the [December 22 gap-fill audit](2026-12-22-catalog-gap-fill-audit.md) for the ongoing evidence-backed review.
+
+The detailed historical enumeration below is preserved as dated research and is not a current row-by-row disposition. New batches and current decisions are recorded in `.maintenance/catalog-gap-fill/batch-*.md` and `docs/research/2026-12-22-catalog-gap-fill-audit.md`.
+
+Checked: December 21, 2026. Scope: `config/certification-seeds.json`, `config/provider-paths.json`, generated `CERTIFICATIONS.txt`, the specified provider and partner references, `docs/ROADMAP.md`, `docs/BACKLOG.md`, and only the three `docs/research/2026-12-21-*` notes. No web research was performed. This is a local evidence reconciliation, not live issuer verification.
+
+## December 21 baseline (superseded)
 
 The current seed file contains **409 rows**. `CERTIFICATIONS.txt` contains **409 rows** after regeneration and matches the seed inventory. The 518 provider-path records cover 27 provider IDs. Those providers now have 177 seed rows total; 161 path rows match and 357 path rows remain unmatched. These are not a 212-row arithmetic backlog: provider-paths includes supplementary listings, course/certificate awards, component exams, historical/uncertain products, and paths outside the selected seed scope, while many seed rows belong to other vendors.
 
@@ -55,7 +63,7 @@ The intake added the 103 previously unrepresented SAP directory rows with code, 
 3. Keep GitLab Certified Git Associate on watch until issuer evidence resolves its code and active exam route.
 4. Do not bulk-add all 357 unmatched path rows as current exams; several are awards, components, portfolios, older editions or uncertain listings.
 
-## Current provider-paths crosswalk (518 rows across 27 providers)
+## Historical provider-paths crosswalk (December 21 baseline; superseded)
 
 `config/provider-paths.json` contains 518 raw listing rows. Table values below use the current 409-row seed inventory. Per-provider “seed rows” counts include rows whose vendor ID appears in provider-paths, including selected seed rows that have no corresponding path entry. Status counts are taken from each unmatched item.
 

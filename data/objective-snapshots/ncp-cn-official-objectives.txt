@@ -1,0 +1,9 @@
+Public scope SHA256 f457b8a103baf204ce92fe3294e5adff06872e4c6f67707a0a8ae29150e2d590
+Source: Nutanix issuer page checked 2026-12-23; https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-native
+
+Prepare the Environment for an NKP Deployment: Seed private registry; prepare bootstrap cluster, license tier, bastion, machine images/nodes and target-provider inputs.
+Manage Building an NKP Cluster: Customize/deploy clusters and Kommander; apply appropriate licenses.
+Perform Day 2 NKP Operations: Configure authentication/authorization, logging, backup/recovery, monitoring, autoscaling and lifecycle management.
+Conduct NKP Fleet Management: Configure workspaces/projects/platform apps; deploy, attach, detach and delete workload clusters.
+
+The page publishes NCP-CN 7.5, while a beta announcement says registration reached capacity. Beta completion and general availability are unresolved; **VERIFY CURRENT** before exam booking.

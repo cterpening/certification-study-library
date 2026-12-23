@@ -6,67 +6,40 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_THR85 SAP Certified - SAP SuccessFactors Succession Management (C_THR85) Limited Study Companion
 
 > **Independent AI-assisted resource — Published draft.** SAP is authoritative for the credential, current objectives, exam version, access and booking. This guide is **review required** because the public page does not disclose detailed exam tasks for every topic. Examples below are original learning exercises, not exam questions.
 
-**Scope boundary — VERIFY CURRENT.** The issuer page exposes the topic labels below, but not detailed task statements. Use these labels as the current public scope map; do not infer hidden objectives or exam tasks. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management).
+**Scope boundary — VERIFY CURRENT.** No weighted task map was visible on the inspected credential page. The study sections below are bounded preparation context from SAP learning resources, not current exam objectives. Do not reuse older/circulated topic labels or weights as exam scope without a current issuer source. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management).
 
 **Access and prerequisites — VERIFY CURRENT.** SAP says provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. Verify current eligibility with SAP. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; System Based, 3h, 58%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; System Based, 3h, 58%. These details can change; verify the current issuer page before booking.
 
-## Public topic map
+## Public role evidence
 
-| Issuer topic | Published weight | Study approach |
-| --- | --- | --- |
-| Configure Nomination Settings and Permissions | 21–30% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Use the People Profile and Talent Search | 11–20% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Configure Talent Pools | 11–20% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Configure the Succession Org Chart | 41–50% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
+SAP describes fundamental SuccessFactors Succession Management implementation knowledge but exposes no weighted task map on the inspected credential page. The Academy and configuration journey are preparation resources, not proof that previously circulated objective percentages remain current; do not present those as exam weights without a current issuer source.
 
 > **About related items:** adjacent SAP credentials and product concepts are included only as context. Related knowledge is not evidence that SAP tests it.
 
 ## Study notes
 
-### Configure Nomination Settings and Permissions
+### Build a privacy-aware succession review
 
-The issuer names **Configure Nomination Settings and Permissions** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Use synthetic talent data to define nomination permissions, an eligible talent pool, readiness evidence and a target role/position match. Separate a manager's nomination from an administrator's configuration rights and identify who can see sensitive talent details. The Succession Management Academy and configuration journey are preparation resources; the inspected credential page exposes no current weighted task map.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+### Review fit and readiness
 
-### Use the People Profile and Talent Search
-
-The issuer names **Use the People Profile and Talent Search** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
-
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
-
-### Configure Talent Pools
-
-The issuer names **Configure Talent Pools** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
-
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
-
-### Configure the Succession Org Chart
-
-The issuer names **Configure the Succession Org Chart** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
-
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+Compare a synthetic candidate's documented competencies and experience with target-role requirements. Record evidence and a development gap; do not treat a readiness label as proof without a defined criterion. Verify current privacy, access and product behavior against official materials.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+Create a synthetic succession plan for one critical role with two potential successors. Define who may nominate, which talent attributes are relevant, what evidence supports readiness, and which roles may view the information. Add a duplicate nomination and a stale readiness assessment. Assign an owner to resolve each and state what approved record should appear in the succession view. Use no real employee data.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 
@@ -93,10 +66,10 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 | Provisioning | Access to configure or deliver a solution; SAP may restrict it separately from earning a credential. |
 | Prerequisite | An issuer-stated condition for taking an exam or receiving access; distinguish it from recommended experience. |
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
-| Permissions | A term in SAP's public topic label “Configure Nomination Settings and Permissions”; use the linked SAP learning material for the product-specific meaning. |
-| Search | A term in SAP's public topic label “Use the People Profile and Talent Search”; use the linked SAP learning material for the product-specific meaning. |
-| Pools | A term in SAP's public topic label “Configure Talent Pools”; use the linked SAP learning material for the product-specific meaning. |
-| Chart | A term in SAP's public topic label “Configure the Succession Org Chart”; use the linked SAP learning material for the product-specific meaning. |
+| Nomination | A documented proposal for a potential successor, handled under current role permissions and privacy controls. |
+| Talent pool | A grouping used for succession planning; verify current product behavior and data visibility before relying on it. |
+| Readiness evidence | The documented criteria and information supporting a succession-planning judgment; avoid treating a label alone as proof. |
+| Succession view | A view of roles and potential successors whose access must be limited to authorized users. |
 
 ## Places to learn
 

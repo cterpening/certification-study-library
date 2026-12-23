@@ -1,0 +1,10 @@
+Public scope SHA256 9751dee70b18639de9c111c198296b82f8ee61135a2dddeb744d028c4e1af349
+Source: issuer exam page captured 2026-12-23; https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PDM-DY-01
+
+Installation (16%): Define basic requirements for PowerProtect Data Manager vCenter deployments; Identify basic requirements for PowerProtect Data Manager Linux deployments; Configure PowerProtect Data Manager storage
+Initial Configuration (30%): Configure monitoring of the PowerProtect Data Manager software; Configure authentication for users; Demonstrate best practices of configuring PowerProtect Data Manager asset sources; Demonstrate the PowerProtect Data Manager engine use cases; Configure PowerProtect Data Manager disaster recovery
+Policy Creation and Configuration (28%): Demonstrate the requirements to protect an asset in PowerProtect Data Manager; Describe and create general policy configuration; Configure policy for virtual machine; Describe on-demand backups using centralized policy
+Restoration (12%): Perform file system restore; Perform VMWare virtual machine restores
+Troubleshooting (14%): Analyze PowerProtect Data Manager jobs; Determine health check status of PowerProtect Data Manager; Distinguish between log gatherings; Evaluate agent challenges
+
+Exam contract/lifecycle: Exam page names PowerProtect Data Manager 19.22. Preserve this exam baseline separately from current product releases. Current Dell page lists this exam, English/French, a voucher route and a PowerProtect Data Manager 19.22 familiarity baseline. Region-specific seats were not checked.

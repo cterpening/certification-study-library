@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_C4HCX SAP Certified - Solution Architect - SAP Customer Experience (C_C4HCX) Limited Study Companion
@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-22
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-solution-architect-customer-experience).
 
-**Access and prerequisites — VERIFY CURRENT.** The public page describes an associate architect with two or more years of SAP Customer Experience experience. Verify current eligibility with SAP.
+**Access and prerequisites — VERIFY CURRENT.** The page's “two or more years” describes the associate architect profile; it is not stated as a formal exam prerequisite. Confirm current eligibility, attempt access and booking with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No detailed topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No detailed topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,27 +32,17 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Choose an architecture from customer needs
 
-Start with the official page's role description for **SAP Certified - Solution Architect - SAP Customer Experience**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Start with the customer journey and business outcome, then decide which CX capabilities and systems are needed. Draw customer, commerce/service/sales components, identity, data and integration boundaries. State what remains the system of record and where synchronization or workflow hand-offs occur. SAP's initial [Becoming a Certified Solution Architect in SAP Customer Experience journey](https://learning.sap.com/learning-journeys/becoming-a-certified-solution-architect-in-sap-customer-experience) and [preparation lesson](https://learning.sap.com/courses/preparing-for-the-c-c4hcx-certification/how-to-prepare-for-the-certification_c479b006-53d7-4d37-80bf-922dab4851f4) are not an exam blueprint; the distinct Stay Certified journey is renewal-only.
 
-### Learning Journey map
+### Compare integration and extensibility options
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
-
-### Product evidence and change boundaries
-
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+For a fictional order-to-service flow, compare a standard integration path with a custom extension. Weigh ownership, data consistency, security, latency, operational support and upgrade risk. SAP BTP/Integration Suite/Build concepts are architectural context; current names, services, entitlements and availability must be verified against official documentation.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+Draw an architecture for a customer who orders online and later contacts service about that order. Identify the business need, CX capabilities, source-of-truth systems, integration events, identity boundary and failure owner. Compare one standard integration with a custom extension and state the trade-off and validation evidence. Mark current product/service availability **VERIFY CURRENT**; this is not an exam task claim.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 
@@ -82,6 +72,8 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
+- [Initial SAP Customer Experience solution architect journey](https://learning.sap.com/learning-journeys/becoming-a-certified-solution-architect-in-sap-customer-experience) — journey duration was not surfaced; its experience expectations are not formal exam eligibility.
+- [How to prepare for C_C4HCX lesson](https://learning.sap.com/courses/preparing-for-the-c-c4hcx-certification/how-to-prepare-for-the-certification_c479b006-53d7-4d37-80bf-922dab4851f4) — duration was not surfaced.
 - [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-solution-architect-customer-experience) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
 - [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
 

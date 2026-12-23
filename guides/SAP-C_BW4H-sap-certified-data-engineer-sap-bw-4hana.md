@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_BW4H SAP Certified - Data Engineer - SAP BW/4HANA (C_BW4H) Limited Study Companion
@@ -20,6 +20,10 @@ upcoming_change_checked: 2026-12-22
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
 **Issuer-reported assessment format (page checked December 22, 2026):** No topic map; System Based, 3h, 69%. These details can change; verify the current issuer page before booking.
+
+## Current public scope check (2026-12-23)
+
+BW/4HANA Data Engineer core skills and mentored project participation. Contract: 69%, one system-based assessment, 3 hours. Entry-level is recommended; it is not a formal prerequisite. No detailed public task map. No objective revision date was displayed. SAP Learning Hub and SAP Universal ID apply to exam attempts; appointment availability was not independently verified. Learning journeys and product documentation are preparation context, not exam task maps. [Official credential page](https://learning.sap.com/certifications/sap-certified-associate-reporting-modelling-and-data-acquisition-with-sap-bw-4hana)
 
 ## Public topic map
 

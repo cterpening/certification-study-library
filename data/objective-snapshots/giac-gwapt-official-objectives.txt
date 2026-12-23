@@ -1,0 +1,9 @@
+GIAC Web Application Penetration Tester
+Official source: https://www.giac.org/certifications/web-application-penetration-tester-gwapt
+Checked: 2026-12-23. Public unweighted objective clusters:
+- Application mapping and authentication: Map routes, roles, trust boundaries and session lifecycle before testing. Authentication and authorization are distinct; a valid session does not prove permission to every object.
+- Configuration and session management: Cookie attributes, token handling, transport security and cache behavior depend on framework and deployment. Confirm with current standards and application context.
+- Injection and input handling: Injection occurs when data changes how an interpreter processes a command or query. Test only intentionally vulnerable local applications; encode and parameterize according to the specific context.
+- Cross-site scripting and request forgery: Browser protections, origin rules and anti-forgery controls depend on request context. A scanner finding needs validation in an authorized test app.
+- Fuzzing, logic and reporting: Fuzzing explores inputs but does not establish business impact alone. Reproduce minimal safe cases and report preconditions, affected role and uncertainty.
+No objective weights inferred. Verify the current candidate attempt.

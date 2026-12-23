@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # P_C4H34 SAP Certified - Developer - SAP Commerce Cloud (P_C4H34) Limited Study Companion
@@ -20,6 +20,10 @@ upcoming_change_checked: 2026-12-22
 **Access and prerequisites — VERIFY CURRENT.** The public page states three years of SAP Commerce Cloud practical experience. Product documentation cited by SAP requires customer or partner access. Verify current eligibility and access with SAP. The issuer states a three-year practical experience requirement and links product documentation that requires SAP customer or partner access.
 
 **Issuer-reported assessment format (page checked December 22, 2026):** No detailed topic map; System Based, 3h, 65%. These details can change; verify the current issuer page before booking.
+
+## Current public scope check (2026-12-23)
+
+SAP Commerce Cloud Developer. Contract: 65%, one system-based assessment, 3 hours. SAP explicitly requires three years of practical Commerce Cloud experience; Commerce Suite documentation access is restricted to SAP customers/partners. No detailed public task map. No objective revision date was displayed. SAP Learning Hub and SAP Universal ID apply to exam attempts; appointment availability was not independently verified. Learning journeys and product documentation are preparation context, not exam task maps. [Official credential page](https://learning.sap.com/certifications/sap-certified-professional-developer-sap-commerce-cloud)
 
 ## Public topic map
 

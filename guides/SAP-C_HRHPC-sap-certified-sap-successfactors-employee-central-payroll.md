@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_HRHPC SAP Certified - SAP SuccessFactors Employee Central Payroll (C_HRHPC) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** SAP says implementing consultants need both C_HCMP and C_HRHPC. Provisioning rights may be limited to registered SAP partners. Verify the current rule and next version with SAP. The issuer says implementing consultants need both C_HCMP and C_HRHPC. The next version is expected around mid-June 2027; verify the date and current version.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,27 +32,19 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Follow employee and payroll data to a result
 
-Start with the official page's role description for **SAP Certified - SAP SuccessFactors Employee Central Payroll**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Map employee/job and payroll-relevant inputs that must be present before preparing a payroll period. Then trace the result and its status through the payroll process and monitoring evidence. A data-replication success does not prove a correct payroll result, and a payroll result does not prove that the accounting hand-off reconciled. The course page found in research is marked ES and has Spanish-named units, so verify language fit before planning around it.
 
-### Learning Journey map
+### Handle rejected and retroactive changes
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
+Use a synthetic employee record with one rejected job/payroll field and one retroactive effective-date change. Identify what should be held, what period is affected, which replication or payroll status supports the decision, and how a corrected result should be reconciled. Keep country localization, legal rules, release and configuration **VERIFY CURRENT**; never use real payroll data.
 
-### Product evidence and change boundaries
-
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+SAP states that Employee Central Payroll implementers need both C_HCMP and C_HRHPC. Keep that implementation credential condition separate from exam-taking eligibility and partner-only provisioning access.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+Draw an employee/job-data replication path into payroll, then an accounting hand-off. Add a rejected field and a retroactive correction. Identify source and target evidence, responsible owner, affected period, safe correction/reprocessing decision and reconciliation checks. Mark localization and exact process behavior **VERIFY CURRENT** for the country and release.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 

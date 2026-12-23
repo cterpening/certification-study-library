@@ -1,0 +1,11 @@
+Public scope SHA256 4a4978ccb14a3de7913c1f073bc0ddc6a0b938e60742c848e864a5d5c172418e
+Source: HPE activity 14348, captured 2026-12-23; https://networking-training.hpe.com/content/user_activity_info.aspx?id=14348
+
+Cloud Fundamentals: public/private/hybrid; SaaS/IaaS/PaaS; cloud-native architecture; automation tools.
+Cloud Infrastructure (NFV and SDN): NFV architecture/orchestration/VNFs; SDN architecture/controller/solutions.
+Network Virtualization: virtual networks; underlay/overlay; MPLS over GRE/UDP; VXLAN; EVPN with VXLAN; GENEVE.
+Cloud Virtualization: Linux; type 1/2 hypervisors; KVM/QEMU; VMs; container vs VM; components; Docker.
+Cloud Orchestration with OpenStack: VM creation/management; HEAT/YAML; UI; networking plugins; security groups.
+Cloud Orchestration with Kubernetes: containers; Pods; ReplicaSets; Deployments; Services; namespaces; CNI.
+Cloud Orchestration with OpenShift: workloads; CLI/Web UI; provisioner/control-plane node types; routable/provisioning/management network types.
+Exam contract: JN0-214; no prerequisite; Pearson VUE; 90 minutes; 65 MCQ; baseline Contrail 22.4, OpenStack Zed, Kubernetes 1.24, OpenShift 4.10.

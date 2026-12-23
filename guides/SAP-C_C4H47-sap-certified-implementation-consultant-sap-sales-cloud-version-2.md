@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_C4H47 SAP Certified - Implementation Consultant - SAP Sales Cloud Version 2 (C_C4H47) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; System Based, 2h, 75%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** One system-based assessment, 2 hours, 75%, English. Published groups: Master data for Sales Cloud v2 (58%), Config data for Sales Cloud v2 (21–30%), and Transaction data for Sales Cloud v2 (11–20%). Preserve the exact 58% label; booking remains unverified.
 
 ## Public topic map
 

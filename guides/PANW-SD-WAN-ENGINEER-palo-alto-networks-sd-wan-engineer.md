@@ -466,6 +466,10 @@ Establish affected sites/users/time and voice SLA; inspect classification, QoS q
 | [Jitter](#53-application-performance) | Variation in packet delay that can disrupt real-time applications even when average throughput looks adequate. |
 | [Throughput](#53-application-performance) | The rate at which data is successfully delivered over an interval. It can be lower than nominal link capacity because of overhead or congestion. |
 
+> **Related item:** The [Idira transition FAQ](https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244) describes current naming and exam route. It does not expand the public scope map.
+
+> **About related items:** A related item supplies useful context and does not expand the public objective map.
+
 ## Places to learn
 
 This is a selective starting set, not a complete list and not a prescription to consume everything. Pick and choose the official documentation, structured training, demonstrations, and labs that close your gaps. Times are planning estimates unless the provider states a duration; access, licensing, versions, titles, and prices change.

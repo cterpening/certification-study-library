@@ -1758,6 +1758,69 @@
       "review_on": "2027-04-01",
       "url": "https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview",
       "action": "Confirm April 30 non-Microsoft workload DLP file-policy retirement, supported migration tools and target enforcement."
+    },
+    {
+      "id": "dell-gapfill-objective-refresh-2027-01-22",
+      "exam_codes": [
+        "D-DP-DS-01",
+        "D-PE-FN-01",
+        "D-PEXE-OE-00",
+        "D-PE-OE-01",
+        "D-PVM-OE-01",
+        "D-PSC-MN-01",
+        "D-PST-DY-01",
+        "D-PSTE-OE-00",
+        "D-PST-DS-00"
+      ],
+      "review_on": "2027-01-22",
+      "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html",
+      "action": "Reopen each exact Dell exam page/PDF and compare current identity, objective map, version/replacement state, voucher route, and any product-version links with the review-required guide. Transcribe D-PSTE-OE-00 detailed topics; resolve the D-DP-DS-01 Security/PowerProtect wording and the D-PVM-OE-01 version boundary. Confirm scheduled courses and availability; do not advance review dates based only on automated link health."
+    },
+    {
+      "id": "dell-next-batch-objectives-2027-01-22",
+      "exam_codes": [
+        "D-PCM-DY-23",
+        "D-PDC-DY-23",
+        "D-NWG-FN-23",
+        "D-PM-IN-23",
+        "D-PVM-DS-01",
+        "D-PSC-DS-01",
+        "D-PSC-DY-01",
+        "D-PM-MN-23",
+        "D-UN-DY-01",
+        "D-PDD-DY-01"
+      ],
+      "review_on": "2027-01-22",
+      "url": "https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html",
+      "action": "Recheck exact exam identity, listing, objectives, replacements and scheduling status. Preserve 2023 exam baselines where applicable; update only with current official evidence. Recheck PowerScale Design course-duration conflict, PowerMax Design internal/partner audience, and all release-specific technical links."
+    },
+    {
+      "id": "juniper-current-baselines-2027-01-22",
+      "exam_codes": [
+        "JN0-352",
+        "JN0-650",
+        "JPR-946",
+        "JN0-364",
+        "JN0-664",
+        "JPR-962",
+        "JN0-281",
+        "JN0-481",
+        "JN0-683"
+      ],
+      "review_on": "2027-01-22",
+      "url": "https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+      "action": "Recheck current codes, prerequisites, objective pages, software baselines, training routes and booking access after the HPE Juniper transition. Reconcile JNCIS-ENT JN0-351 vs JN0-352 conflict. Verify current course availability and any new blueprint changes."
+    },
+    {
+      "id": "juniper-mist-ai-freshness-2027-01-22",
+      "exam_codes": [
+        "JN0-452",
+        "JN0-460",
+        "JN0-750"
+      ],
+      "review_on": "2027-01-22",
+      "url": "https://learningportal.juniper.net/juniper/resources/documents/learning-paths/certification-paths-by-credential.pdf",
+      "action": "Recheck Mist AI exam objectives, prerequisites, codes, course availability, cloud/product guidance, release constraints and registration links. Preserve the current JN0-750 official activity-page identity and either-specialist prerequisite."
     }
   ]
 }

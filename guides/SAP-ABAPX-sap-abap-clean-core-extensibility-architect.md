@@ -6,14 +6,19 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
-upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-21
+last_verified: 2026-12-23
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-ABAPX SAP Certified – ABAP Clean Core Extensibility Architect (C_ABAPX) Study Guide
 
-> **Independent AI-assisted resource — Published draft with a scope blocker.** SAP's local December 20 directory snapshot lists this code and title. The direct official credential URL could not be read on December 21, and the local SAP learning export had no matching certification record. No upcoming change was captured, but the inaccessible page means this is not evidence that no change exists. This page therefore offers a provisional Clean Core and ABAP Cloud architecture study path; it does not claim that these are C_ABAPX exam objectives or that it covers the exam.
+## Current public scope check (2026-12-23)
+
+ABAP Clean Core Extensibility Architect; key-user and side-by-side S/4HANA Cloud extension, released extension boundaries, and mentored project contribution. No weighted objective map or objective date is public. Contract: 60%, one scenario-based assessment, 2 hours; AI-guided roleplay/video language options are stated. SAP Go to exam required login, so appointment availability and regional seats were not verified. No objective revision date was displayed. Learning journeys are preparation resources, not exam blueprints. [Official credential page](https://learning.sap.com/certifications/sap-certified-abap-clean-core-extensibility-architect)
+
+
+> **Independent AI-assisted resource — Published limited guide.** SAP's credential page opened on December 23 and confirmed C_ABAPX identity, a 60% pass score, one 2-hour scenario-based assessment, and role scope covering key-user and side-by-side S/4HANA Cloud extensibility and clean-core project contribution. It publishes no weighted objective list or objective revision date. The guide is aligned to that role description and product evidence; it does not claim complete exam coverage.
 
 > **About related items:** Supporting concepts provide context for the stated role or published topics. They do not add objectives to an official outline.
 
@@ -22,16 +27,16 @@ upcoming_change_checked: 2026-12-21
 
 | Evidence | Finding |
 |---|---|
-| Directory identity | `C_ABAPX` — SAP Certified - ABAP Clean Core Extensibility Architect; listed in the dated local directory snapshot. |
-| Official credential page | Direct page was attempted once and was inaccessible in the page reader. No exam contract, outline, prerequisite, lifecycle, or booking detail was captured. |
+| Directory identity | `C_ABAPX` — SAP Certified - ABAP Clean Core Extensibility Architect; confirmed on the direct credential page on December 23, 2026. |
+| Official credential page | Page opened December 23. Contract: 60% pass, one Scenario Based Assessment, 2 hours. Role description covers key-user and side-by-side extensibility, Clean Core for S/4HANA Cloud, and mentored project contribution. No weighted task list, objective revision date, explicit prerequisite, or lifecycle statement was shown. The Go to exam route required login; booking availability is unknown. |
 | Learning support | SAP's Clean Core Extensibility course is a strong product match, but the opened page and search index disagree on duration and unit count. |
 | Scope of this guide | Provisional preparation on ABAP Cloud, released APIs, extension points, RAP/CDS, and on-stack versus side-by-side decisions. Product references are not proof of exam coverage. |
 
-**VERIFY CURRENT.** Recheck the official credential page when it is readable. Do not infer exam duration, score, delivery, prerequisites, or code identity beyond the dated directory record.
+**VERIFY CURRENT.** Recheck assessment terms and booking in SAP's authenticated route before registering. Do not infer task weights or detailed objectives from the role description or learning journey.
 
-## Provisional study map
+## Role-aligned study map
 
-These sections are a learning structure derived from the credential title and SAP product documentation, not an official blueprint.
+These sections organize the role scope confirmed by SAP and SAP product documentation. They are not a task-level official blueprint.
 
 | Provisional topic | Decision to practice | Evidence boundary |
 |---|---|---|
@@ -70,7 +75,7 @@ The useful design question is whether each dependency is released for the intend
 2. No. SAP states that extension points are opt-in; verify that the exact service exposes the relevant option.
 3. A dependency outside the supported/released boundary may not meet lifecycle and upgrade expectations.
 4. CDS defines data and service concepts; RAP supplies the model for transactional business objects, behavior, and service exposure.
-5. No. The official credential page was inaccessible and no objective or assessment contract was captured.
+5. No. SAP publishes role scope and an assessment contract but no weighted task list or objective revision date.
 
 - [ ] I can compare on-stack and side-by-side paths using current supported extension points.
 - [ ] I can trace an ABAP Cloud proposal through API release status, CDS model, RAP behavior, and service boundary.
@@ -97,8 +102,8 @@ This curated starting point is not a complete list. It supports product learning
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [C_ABAPX credential page](https://learning.sap.com/certifications/sap-certified-abap-clean-core-extensibility-architect) | Official route; unreadable in the December 21 check. Revisit for identity, objectives, and contract. | About 20–40 minutes (library estimate if the page becomes readable). |
-| [Practicing Clean Core Extensibility for SAP S/4HANA Cloud](https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud?source=text-Global-Sapcommunity-prdteng-BTP) | Strong conceptual course match. The opened page showed 7 hr 58 min/5 units while SAP's search index showed 4 hr 53 min/6 units; prerequisite is Managing Clean Core for SAP S/4HANA Cloud. Resolve the duration conflict in the learner view. | Conflicting provider/index totals; no single duration asserted. |
+| [C_ABAPX credential page](https://learning.sap.com/certifications/sap-certified-abap-clean-core-extensibility-architect) | Opened December 23; identity, contract, and role-level scope are visible, but no weighted objective map or revision date. | About 20–40 minutes (library estimate). |
+| [Practicing Clean Core Extensibility for SAP S/4HANA Cloud](https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud?source=text-Global-Sapcommunity-prdteng-BTP) | Strong conceptual course match. The directly opened page showed 7 hr 58 min/5 units; an older search result showed 4 hr 53 min/6 units. Treat the directly opened page as the current visible figure, but recheck the learner view because the discrepancy remains unresolved. Prerequisite: Managing Clean Core for SAP S/4HANA Cloud. | Conflicting provider/index totals; no single duration asserted. |
 | [ABAP Cloud Development Model](https://help.sap.com/docs/ABAP_Cloud/49f2f38ba2bd4f1cb8e0fd76d5a5f0d7/96b5eb63ee9d4bd18bbd4ba496e45e7f.html?locale=en-US&state=PRODUCTION&version=latest) | Official product concepts; not exam scope. | About 1–2 hours (library estimate for selected sections). |
 | [ABAP RAP](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?version=sap_btp) | SAP Help Portal product model. | About 1–2 hours (library estimate for architecture notes). |
 

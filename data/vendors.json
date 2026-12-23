@@ -356,7 +356,7 @@
       "id": "meta",
       "name": "Meta Blueprint",
       "certification_url": "https://www.facebook.com/business/learn/certification",
-      "objective_adapter": null
+      "objective_adapter": "provider-outline"
     }
   ]
 }

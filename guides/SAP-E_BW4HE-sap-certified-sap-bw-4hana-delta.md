@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # E_BW4HE SAP Certified - SAP BW/4HANA Delta (E_BW4HE) Limited Study Companion
@@ -19,15 +19,15 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No detailed topic map; System Based, 3h, 70%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** System Based, 3h, 70%. SAP publishes the three weighted groups below, without detailed task statements; verify the current issuer page before booking.
 
 ## Public topic map
 
 | Issuer topic | Published weight | Study approach |
 | --- | --- | --- |
-| Data Tiering Optimization | 31–40% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Modeling a Data Flow | 31–40% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Data Processing | 21–30% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
+| Data Tiering Optimization | 31–40% | Compare hot and less frequently used data needs, retention, query patterns, and storage/cost constraints; verify supported tier behavior for the target BW/4HANA release. |
+| Modeling a Data Flow | 31–40% | Draw source-to-target transformations and dependencies, identify where semantic changes occur, and specify reconciliation points. |
+| Data Processing | 21–30% | Trace a load from source through transformation and activation to consumption; distinguish failed, incomplete, and successfully processed data with evidence. |
 
 > **About related items:** adjacent SAP credentials and product concepts are included only as context. Related knowledge is not evidence that SAP tests it.
 
@@ -35,25 +35,25 @@ upcoming_change_checked: 2026-12-22
 
 ### Data Tiering Optimization
 
-The issuer names **Data Tiering Optimization** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Treat tiering as a workload and lifecycle decision. Classify data by access frequency, retention, latency tolerance, and cost; then check that the proposed placement supports actual queries and operational needs. Do not assume all BW/4HANA systems expose the same tier options: deployment, database and release matter. SAP's linked BW/4HANA journey is preparation context; the credential page publishes the group name and range, not a checklist of tiering tasks.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** For a fictional finance model, separate current-period data from closed historical periods. State which queries must remain responsive, what evidence would confirm reports still reconcile after a placement change, and what you would check before deciding a tier is supported.
 
 ### Modeling a Data Flow
 
-The issuer names **Modeling a Data Flow** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Represent each source, transformation, target and dependency. At every transformation, name the business meaning and key that must remain stable; at each hand-off, name the count or reconciliation check. This makes lineage and failure isolation clearer than a diagram of boxes alone.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Draw a source-to-report flow for monthly sales. Mark where currencies are normalized, where records are filtered, and how totals are reconciled. Add one late-arriving record and explain which downstream results need reprocessing or validation.
 
 ### Data Processing
 
-The issuer names **Data Processing** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Separate process completion from data correctness. A successful run can still yield incomplete or semantically wrong results if a source extract is partial, a transformation changes meaning, or a downstream activation is missed. Use run status, record counts, rejected-record details and business totals as separate evidence, subject to current product documentation.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Given a load whose technical status is green but whose target count is lower than the source count, list the checks you would perform in order. Identify the evidence needed to distinguish filtering, rejection, transformation and an incomplete downstream step.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
+On paper, model a BW/4HANA data flow from source to report and introduce one late-arriving record and one rejected record:
 
 1. State the goal and which role owns the decision.
 2. List the information and permissions required before the work starts.

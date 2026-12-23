@@ -1,0 +1,5 @@
+Source: current official issuer page captured 2026-12-23; https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate
+
+Official tasks (current issuer page, 2026-12-23): define GitLab’s core purpose and place it in the DevSecOps toolchain; create and submit merge requests; create, assign and manage issues; configure project visibility and member permissions; organize issues with labels, milestones and boards; create a basic .gitlab-ci.yml and pipeline stages; identify/resolve common pipeline failures; set up security scanning; analyze/interpret security scan results and reports.
+
+Weighted outline: Essential GitLab Functions 28%; GitLab CI/CD Functions 20%; GitLab Overview 16%; GitLab Security Functions 14%; GitLab Agile Planning 12%; Package and Release Functions 10%. The issuer’s non-exhaustive topic list also names the Package Registry, Container Registry, release management and release notes. The captured nine-task list does not specify a separate task for the 10% Package and Release Functions weighted domain; the guide treats it as bounded related product context. Exam format/price/access are volatile and are not scope.

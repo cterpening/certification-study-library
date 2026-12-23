@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-TS4FI SAP Certified – SAP S/4HANA Cloud Private Edition, Financial Accounting (C_TS4FI) Study Guide
@@ -16,6 +16,8 @@ upcoming_change_checked: 2026-12-21
 > **Independent AI-assisted resource — Published draft.** SAP publishes nine weighted C_TS4FI groups. They include explicit posting and payment topics; this guide explains generic accounting controls and does not invent SAP posting steps.
 
 > **About related items:** The journey mentions period/year-end close and reporting; these support Financial Accounting study but are not extra exam groups beyond the nine published topics.
+
+> **Edition boundary:** The credential title and exam scope identify SAP S/4HANA Cloud Private Edition, while the recommended Financial Accounting learning journey/course materials found in this review include Public Edition wording. Treat those materials as general preparation only; do not transfer a Public Edition configuration example to Private Edition without checking the current applicable SAP Help and edition.
 
 > The current SAP credential page and applicable SAP product documentation are authoritative; treat this independent guide as a provisional study aid.
 

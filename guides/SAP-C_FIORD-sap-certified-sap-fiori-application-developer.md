@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_FIORD SAP Certified - SAP Fiori Application Developer (C_FIORD) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** The public page recommends basic SAP Learning training and prefers practical project experience. It labels the certification entry-level; verify current expectations with SAP. The issuer recommends basic SAP Learning training and prefers practical project experience; it also labels this an entry-level certification.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,29 +32,27 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Separate app structure from controller behavior
 
-Start with the official page's role description for **SAP Certified - SAP Fiori Application Developer**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+SAPUI5 apps commonly combine views, controllers, models and services. Keep the UI description separate from the data/service boundary: the view presents state, controller logic coordinates user actions, and model/service behavior supplies or updates data. Use the official [Developing SAPUI5 Applications journey](https://learning.sap.com/learning-journeys/developing-sapui5-applications) and [SAPUI5 documentation](https://ui5.sap.com/) for current APIs and patterns. The journey's prerequisites are learning preparation guidance, not formal exam eligibility.
 
-### Learning Journey map
+### Choose annotations or custom code deliberately
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
+For an app based on a service model, first identify what the metadata and supported annotations can express. Add custom controller logic only when a requirement cannot be represented cleanly by the available standard behavior. Extra code creates another place for validation, error handling and upgrades to fail; annotations also need correct metadata and supported capabilities.
 
-### Product evidence and change boundaries
+### Validate the OData/model interaction
 
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+Trace a user change from control through model binding and service request to the returned state. Check required-field validation, service errors, pending changes and user feedback. UI-model behavior differs by framework/version and service; verify the exact API and application model in current SAP documentation before asserting implementation steps.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
+Design a small Fiori app for editing a service request.
 
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
-
-**Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
+1. List the fields and service metadata required to display and update a request.
+2. Identify which validation belongs in supported metadata/annotations and which, if any, requires controller logic.
+3. Trace an invalid required value and a server-side rejection. State how the user sees each error and how the UI avoids presenting stale success.
+4. Check the relevant OData/model and UI5 version documentation before choosing an exact API.
+5. Mark any environment-specific behavior **VERIFY CURRENT**; this is a learning scenario, not an exam task claim.
 
 ## Readiness check
 

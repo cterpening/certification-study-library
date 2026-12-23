@@ -6,18 +6,19 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # Confluent Certified Developer for Apache Kafka (CCDAK) Study Guide
 
 > **Independent AI-assisted resource — Published draft.** Confluent is authoritative for the current credential, exam scope, and terms. The public task list was not readable in this review, so this is a bounded learning guide rather than a claim of complete exam coverage.
 
-**Issuer evidence gap — VERIFY CURRENT.** The Confluent training listing returned no readable lines in the December 21, 2026 research pass. Existing local issuer notes describe the broad capability as developing, deploying, and maintaining applications that use Kafka APIs for real-time streaming. They also report a 90-minute exam and a 48-hour completion window after starting, with a 12-month purchase period and proctored delivery. These details were not confirmed from a readable current issuer source. No detailed objective list, weights, language requirements, or current contract is available in the retained evidence. This guide remains **Review required**; its three themes are independent practice, not official domain names.
+**Scope and exam detail gap — VERIFY CURRENT.** Confluent’s current certification page describes this credential as developing, deploying and maintaining real-time streaming applications using Kafka APIs and platform capabilities. The page lists a shared 90-minute proctored exam and two-year certification validity. It does not publish this credential’s question count, passing score, task list or weights. Training is recommended, not required. Check the candidate portal for current purchase and delivery terms; do not infer an exam start window from unavailable SCORM material.
 
-> **About related items:** Kafka client details and Confluent Cloud tutorials are useful technical context. Their examples are version- and environment-sensitive and do not define exam scope.
+> **About related items:** Supporting references explain concepts in the public developer role but do not turn it into a complete exam blueprint.
+> **Related item:** Kafka partitioning, consumer groups and offsets provide implementation context for the selected themes; see the [current consumer client reference](https://docs.confluent.io/platform/current/clients/consumer.html) for release-specific behavior, not hidden exam scope.
 
 ## Available scope evidence
 
@@ -31,7 +32,7 @@ The saved issuer description supports a broad developer capability across Kafka 
 
 ## Exam contract — VERIFY CURRENT
 
-The prior local reference reports a 90-minute proctored assessment, a 12-month purchase period, and a 48-hour completion window once the exam workflow is started. The current issuer pages did not confirm those details. Confirm the credential identity, purchase validity, start window, language, delivery, prerequisites, and duration before paying or selecting “Start Learning Now.”
+The current Confluent certification page gives a shared 90-minute proctored exam duration and two-year certification validity. It does not provide a code-specific pass score, question count or complete objective map. The official exam-preparation lesson is free; its detailed SCORM content was not readable in this public review. Confirm current purchase, start and delivery terms in Confluent’s candidate portal before enrolling.
 
 ## Selected study themes
 
@@ -122,7 +123,8 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 | Resource | Access | Estimated time |
 |---|---|---:|
-| [CCDAK training and certification listing](https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r) | Official issuer listing; no readable syllabus was exposed in this review. | 10–20 minutes to retry and check current assessment terms (library estimate). |
+| [CCDAK training and certification listing](https://training.confluent.io/learn/courses/1102/confluent-certified-developer-for-apache-kafka-r) | Official exam listing; do not treat its role summary as a detailed blueprint. | 10–20 minutes to check current assessment terms (library estimate). |
+| [Confluent Certified Developer Exam Preparation Guide](https://training.confluent.io/learn/courses/1072/confluent-certified-developer-exam-preparation-guide) | Free e-learning; visible description covers program/exam logistics and timing. SCORM lesson is not readable publicly; no detailed objective map is exposed. | No public runtime stated. |
 | [Send a first event to Apache Kafka](https://developer.confluent.io/courses/apache-kafka/get-started-hands-on/) | Public tutorial; practice requires Confluent Cloud access and CLI, with possible charges. | 20–35 minutes for selected reading and a paper exercise (library estimate). |
 | [Apache Kafka consumer exercise](https://developer.confluent.io/courses/apache-kafka/exercise-kafka-consumers/) | Public lesson; practice needs Python 3 and the course Kafka environment, which may incur cloud charges. | 30–45 minutes for selected reading and a paper exercise (library estimate). |
 | [Kafka consumer client reference](https://docs.confluent.io/platform/current/clients/consumer.html) | Public documentation; check the client and platform versions before adapting configuration. | 25–40 minutes for selected reading and a paper exercise (library estimate). |

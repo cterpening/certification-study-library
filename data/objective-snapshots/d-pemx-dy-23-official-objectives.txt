@@ -1,0 +1,5 @@
+Source: Dell Learning exact exam page checked 2026-12-23; https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PEMX-DY-23
+
+Published scope / snapshot boundary: MX-Series Features — 27%; MX7000 Administration — 29%; Installation — 17%; Implementation — 19%; Troubleshooting — 8%. PDF body names D-PEMX-DY-23 and lists MX740c, MX750c, MX760c, MX5016s, OME-Modular, iDRAC9 and SmartFabric; filename is anomalously D-MSS-DS-23.
+
+Boundary: The exact Dell listing and PDF body identify D-PEMX-DY-23; the PDF filename says D-MSS-DS-23. Preserve the metadata conflict and dated 2023 hardware boundary.

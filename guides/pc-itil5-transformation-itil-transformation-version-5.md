@@ -1,0 +1,99 @@
+---
+exam_code: PC-ITIL5-TRANSFORMATION
+vendor_id: peoplecert
+official_blueprint: https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173
+content_basis: public-sources-only
+generation_method: AI-assisted synthesis
+authority: unofficial
+review_status: review-required
+last_verified: 2026-12-23
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-23
+---
+
+# ITIL Transformation (Version 5) Study Guide
+
+> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** This internal library key is not an issuer exam code.
+
+**Route:** Any ITIL 4 certification or ITIL Foundation/Bridge (Version 5), plus ATO or official eLearning; proof required.
+
+**Current assessment summary:** 40 MCQ, 90 min, open book, 70%; current listing nine languages.
+
+**Scope limit:** Public issuer summary only; no complete weighted objective map is claimed. Verify the exact Transformation Model labels in current official learner material.
+
+## Objective map
+
+| Public topic area | Study focus |
+|---|---|
+| [Transformation concepts and complexity](#topic-1) | Frame transformation in a complex environment with explicit outcomes, constraints and feedback. |
+| [Transformation Model](#topic-2) | Use the issuer’s model layers, stages and steps as a structured route; exact model wording should be checked against current official learning material. |
+| [Patterns and approaches](#topic-3) | Compare transformation patterns and approaches against context, value, readiness and risk. |
+| [Governance and alignment](#topic-4) | Connect execution, governance and learning to strategic intent; identify decision owners and evidence for course correction. |
+
+## Topic 1: Transformation concepts and complexity
+
+Frame transformation in a complex environment with explicit outcomes, constraints and feedback.
+
+**Practice:** A transformation misses milestones. Recheck outcome, baseline, complexity, dependencies and stakeholder readiness before adding activity.
+
+## Topic 2: Transformation Model
+
+Use the issuer’s model layers, stages and steps as a structured route; exact model wording should be checked against current official learning material.
+
+**Practice:** Map a fictional case to the current issuer Transformation Model using official labels; do not substitute this guide’s generic sequence.
+
+## Topic 3: Patterns and approaches
+
+Compare transformation patterns and approaches against context, value, readiness and risk.
+
+**Practice:** Compare staged rollout and a broader release against readiness, value, risk and feedback. State a stop condition.
+
+## Topic 4: Governance and alignment
+
+Connect execution, governance and learning to strategic intent; identify decision owners and evidence for course correction.
+
+**Practice:** A transformation has governance reports but no learning loop. Identify decision owner, feedback signal and next adjustment.
+
+> **Related item:** The PeopleCert FAQ provides current route and lifecycle context; it does not expand the public scope map.
+
+> **About related items:** A related item supplies useful context and does not expand the public objective map.
+
+## Worked case
+
+A service transformation is behind schedule while reliability is declining. State the intended value and baseline, identify dependencies and stakeholders, assess readiness and risk, then choose a bounded intervention and feedback checkpoint. Revisit governance and the next step when evidence changes. Map the case to the current official Transformation Model using its exact labels; this guide does not supply an unverified model crosswalk.
+
+**Evidence to produce:** Write a one-page decision record with goal, assumptions, evidence, owner, risk/trade-off, next action and review condition. This is an original learning scenario, not an issuer exam question.
+
+## Readiness check
+
+**Scenario:** A transformation is behind plan and reliability is declining. What evidence would you review, what decision is needed, and who owns the next step?
+
+**Answer checkpoint:** State the baseline and assumptions, compare relevant evidence and dependencies, identify decision authority, then record an owner, review condition and safe next action.
+
+## Key terms and phrases
+
+| Term | Meaning in this guide |
+|---|---|
+| assumption | A condition accepted for analysis that still needs confirmation. |
+| baseline | A measured starting point for comparison. |
+| governance | Responsibilities and decisions used to direct and oversee work. |
+| outcome | An observed effect relevant to a stated goal. |
+| portfolio | A coordinated set of initiatives considered together for strategic decisions. |
+| risk | An uncertain event or condition that could affect an objective. |
+| stakeholder | A person or group that makes or is affected by a decision. |
+| strategy | Coordinated choices intended to achieve a goal. |
+| trade-off | A choice that balances competing objectives and constraints. |
+| Route-specific focus | Transformation outcome, baseline, dependency, governance, feedback, adaptation. |
+| value | Perceived benefit, usefulness and importance in a context. |
+
+## Places to learn
+
+This is a curated starting point, not a complete list.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173) — current scope and route. **About 10 minutes** to review. **10–12 hours** is published interactive course seat-time, not total preparation.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
+- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
+- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+
+**Related context, not exam scope:** [ISO/IEC 20000-1:2018 service-management overview](https://www.iso.org/standard/70636.html) — About 10 minutes; public abstract only.
+**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.

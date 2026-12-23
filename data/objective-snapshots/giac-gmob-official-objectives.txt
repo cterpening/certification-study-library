@@ -1,0 +1,9 @@
+GIAC Mobile Device Security Analyst
+Official source: https://www.giac.org/certifications/mobile-device-security-analyst-gmob
+Checked: 2026-12-23. Public unweighted objective clusters:
+- Device and platform security: Mobile controls vary by device, OS release, boot state, MDM and vendor support. Distinguish platform security claims from app-level observations.
+- Application permissions and storage: Permissions, local storage, backups and key handling depend on platform APIs and app design. Use current platform docs; never inspect another person’s device or data without authority.
+- App behavior and malware: Observe app behavior in an isolated emulator or authorized test device. A package name or detection result does not prove intent; preserve build, source and test conditions.
+- Reverse engineering and resilience: Static and dynamic observations can reveal control flow and protections, but obfuscation and platform updates affect results. State tool/device versions and avoid claims of universal bypass.
+- Network and transport testing: Traffic inspection depends on test proxy configuration, certificate trust and app protections. Do not intercept third-party traffic or claim that a lab trust certificate defeats production TLS guarantees.
+No objective weights inferred. Verify the current candidate attempt.

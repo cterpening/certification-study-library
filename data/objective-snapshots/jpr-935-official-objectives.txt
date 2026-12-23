@@ -1,0 +1,7 @@
+Public scope SHA256 d1dc4d2ce67264d75f2364b079448326109f0a3ff787b2f7ab72c844ddc8a45c
+Source: HPE activity 14365, captured 2026-12-23; https://networking-training.hpe.com/content/user_activity_info.aspx?id=14365
+
+Security Infrastructure: multi-site chassis cluster/redundancy groups; IPsec tunnels; zones; local-host/protocol access; policies; NAT; NTP/SSH/HTTPS and custom applications.
+Security Management: packet captures, security logs and session tables; screens; Security Director management/monitoring/reporting; custom syslog format.
+Advanced Security: AppTrack; APBR; IDP signature database/templates; PKI/SSL forward proxy with exclusions; ATP Cloud enrollment/monitoring/inspection/actions; geographic blocking in Security Director.
+Exam contract: JPR-935; prerequisite JNCIP-SEC; six-hour hands-on lab; delivered by Juniper; vSRX 23.2R1; Junos Space/Security Director/Insights 23.1R1; 3-year validity.

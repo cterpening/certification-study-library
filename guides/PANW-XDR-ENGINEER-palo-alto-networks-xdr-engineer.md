@@ -410,6 +410,10 @@ After a node update, an applet stops forwarding logs. Compare versions/health, s
 | [Failover](#broker-cluster-upgrade-incident) | Moving work to an alternate system or location when the primary cannot serve it. The switch must preserve usable dependencies and adequate capacity. |
 | [Incident](#broker-cluster-upgrade-incident) | A case that groups related alerts and evidence so an analyst can assess scope and coordinate a response. |
 
+> **Related item:** The [Idira transition FAQ](https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244) describes current naming and exam route. It does not expand the public scope map.
+
+> **About related items:** A related item supplies useful context and does not expand the public objective map.
+
 ## Places to learn
 
 This is a selective starting set, not a complete list and not a prescription to consume everything. Pick and choose official documentation, structured training, data/detection references and labs that close your gaps. Times are planning estimates unless a provider publishes duration; access, entitlements, versions and prices can change.

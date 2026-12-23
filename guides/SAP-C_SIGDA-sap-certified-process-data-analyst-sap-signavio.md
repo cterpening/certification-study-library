@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_SIGDA SAP Certified - Process Data Analyst - SAP Signavio (C_SIGDA) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; Scenario Based, 2h, 50%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; Scenario Based, 2h, 50%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,29 +32,31 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Read the event log before interpreting a process
 
-Start with the official page's role description for **SAP Certified - Process Data Analyst - SAP Signavio**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Process analysis starts with an event log whose rows describe activity events. For a small exercise, use a stable case identifier, activity name and event timestamp; inspect whether IDs are missing or duplicated, activity labels vary for the same step, and timestamps are parseable and ordered. These are study checks, not a claim that SAP publishes them as exam objectives. SAP’s [Signavio Process Intelligence user guide](https://help.sap.com/docs/signavio-process-intelligence/user-guide/content-in-sap-signavio-process-intelligence) and [Process Data Management guide](https://help.sap.com/docs/signavio-process-intelligence/user-guide/process-data-management) are the current product references. Exact ingestion and interface behavior should be checked against the current release.
 
-### Learning Journey map
+### Turn a question into a measurable analysis
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
+Write a process question before looking for a pattern. Example: “Where do approved purchase requests spend the most time before an order is issued?” Define a start event, end event, population and measure. Then compare the observed paths and durations, check whether exceptional cases or missing events change the result, and record a counter-explanation. A difference in event-log duration is an observation; it does not establish why the delay occurred.
 
-### Product evidence and change boundaries
+The [Analyzing Business Processes with SAP Signavio Solutions journey](https://learning.sap.com/learning-journeys/run-business-processes-with-sap-signavio-solutions) is official preparation and is listed as 9 hours 41 minutes / 10 units in the researched course listing. Treat its content as learning material, not a public exam map.
 
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+### Validate a process hypothesis
+
+Use SAP’s [SIGNAL reference](https://help.sap.com/docs/signavio-process-intelligence/signal-guide/intro?locale=en-US) when studying product-specific query syntax. Before relying on a query, define the cases included, verify the relevant fields, inspect a small set of source records, and compare the query result with an independently counted sample. Mark syntax and UI behavior **VERIFY CURRENT**; no query was run in a product environment for this guide.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
+Create a small synthetic event log for purchase requests. Include `case_id`, `activity`, `event_time`, and a synthetic source-system label. Add six cases: some complete, one with a missing timestamp, one with a duplicate activity event, and one that follows a different approval route.
 
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+1. Define the start and end events for “request to purchase order.”
+2. Validate IDs, labels and timestamps; state which rows you would exclude or correct and why.
+3. Compare the path and elapsed time for the two approval routes. State the exact case population and measure.
+4. Write one hypothesis for a delay and one alternative explanation; name the additional evidence needed to distinguish them.
+5. Record the conclusion without claiming that correlation identifies the cause.
 
-**Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
+This is an original analysis exercise using synthetic data, not a recalled exam task or an assertion about hidden exam objectives.
 
 ## Readiness check
 

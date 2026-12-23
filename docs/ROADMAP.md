@@ -42,17 +42,19 @@ until its live catalog can be independently enumerated from an official source.
 
 ## Library-wide publication status
 
-As of December 21, 2026 the [inventory](CERTIFICATION-INVENTORY.md) tracks
-**409 entries across 54 providers**. There are **301 published guides** across 52
-providers, 107 credential references and one announcement awaiting a public outline.
+As of December 23, 2026 the [inventory](CERTIFICATION-INVENTORY.md) tracks
+**466 entries across 54 providers**. There are **460 published guides** across 52
+providers and six inventory entries without guides.
 The separate provider-path snapshot contains **518 raw listings across 27
-providers**; after the SAP intake a local crosswalk finds 357 rows without a seed match. These include
+providers**; after the SAP, Confluent, CrowdStrike, NetApp, Nutanix, two Dell and three Juniper fill batches, a local crosswalk finds 300 rows without a seed match. These include
 awards, component exams, legacy/retired listings, and uncertain identities, so
-the count is not a set of 357 confirmed missing certifications. The [provider
+the count is not a set of 300 confirmed missing certifications. The [provider
 path reconciliation](research/2026-12-21-provider-paths-reconciliation.md)
-records the candidate rows and evidence gates. SAP's 104 directory records are
-now all represented in the seed inventory; one has a full study guide and 103
-remain catalog records pending objective-by-objective review.
+records the candidate rows and evidence gates. The [December 22 catalog gap-fill
+audit](research/2026-12-22-catalog-gap-fill-audit.md) adds direct checks for
+Nutanix, Atlassian, MongoDB, ISACA, and other high-signal leads. SAP's 104
+directory records are now all represented in the seed inventory; 103 have guides
+and one remains inventory-only while its issuer page is inaccessible.
 
 The December 21 provider refresh added separate AI-assisted drafts for Atlassian Cloud Organization Admin, ACP-620, ACP-420, ACP-220, VMCSE, and GitLab's CI/CD and Security Associate listings. ACP-620/420/220 map to the captured issuer topic PDFs. GitLab exam details remain provisional because the issuer pages returned JavaScript shells; VMCSE lacks a detailed public outline and SIEM/SOAR integration evidence. The same refresh published a CCDV-P study guide from Anthropic's November 2026 public weighted outline; partner eligibility and Pearson booking remain unverified. These are published study drafts, not human-reviewed guides.
 

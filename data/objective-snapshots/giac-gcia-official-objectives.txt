@@ -1,0 +1,9 @@
+GIAC Certified Intrusion Analyst
+Official source: https://www.giac.org/certifications/certified-intrusion-analyst-gcia
+Checked: 2026-12-23. Public objective clusters (unweighted):
+- TCP/IP and application protocols: Read a flow from link/network through transport and application context. Check sequence, direction, endpoints and capture visibility before interpreting a field.
+- Packet analysis and engineering: Use filters and packet relationships to test a hypothesis. Reassemble only when the capture contains the needed traffic; a partial capture cannot support claims about unseen content.
+- IDS rules and tuning: Compare an alert signature to the packet evidence, expected traffic and false-positive conditions. Tune narrowly and measure both detection and missed-traffic risk.
+- Network forensics and traffic analytics: Build a timeline from flows, packets and logs. Distinguish a host observation from a network-wide conclusion; identify where encryption, loss or sensor placement limits evidence.
+- Tools and protocol change: Wireshark, tcpdump, Snort, Zeek and SiLK are examples in the public preparation mapping. Pin tool versions and protocol assumptions when reproducing a result.
+Exam summary observed in public page: 106 questions, 4 hours; 67% for versions released on/after 2023-01-21; GIAC lists CyberLive. Candidate account controls exact attempt details. No replacement/retirement announcement observed on the page reviewed.

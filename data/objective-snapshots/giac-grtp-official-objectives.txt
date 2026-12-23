@@ -1,0 +1,9 @@
+GIAC Red Team Professional
+Official source: https://www.giac.org/certifications/red-team-professional-grtp
+Checked: 2026-12-23. Public unweighted objective clusters:
+- Engagement planning and rules: A red-team exercise starts with written authority, objectives, scope, exclusions, safety contacts and data handling. Emulation is measured against a defensive question, not an unrestricted intrusion goal.
+- Threat-informed emulation: Use a dated behavior framework to design a hypothesis and expected telemetry. Emulation should represent selected behaviors, not claim to reproduce an actor exactly.
+- Access, identity and movement: Initial access and movement examples belong only in isolated, explicitly authorized labs. Identity protections, host policy and network layout change outcomes; avoid reusable instructions against real targets.
+- Persistence, staging and exfiltration concepts: Discuss these as defender-observable phases and risk decisions. Do not provide an operational playbook or use external callbacks; scope and data-minimization rules take priority.
+- Reporting and retesting: Report objective, actions at a safe abstraction level, evidence, impact, limitations and corrective retest criteria. A tool result needs validation.
+No objective weights inferred. Verify the current candidate attempt.

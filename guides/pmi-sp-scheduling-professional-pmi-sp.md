@@ -1,0 +1,137 @@
+---
+exam_code: PMI-SP
+vendor_id: pmi
+official_blueprint: https://www.pmi.org/certifications/scheduling-sp
+content_basis: public-sources-only
+generation_method: AI-assisted synthesis
+authority: unofficial
+review_status: review-required
+last_verified: 2026-12-23
+upcoming_change_status: none-announced
+upcoming_change_checked: 2026-12-23
+---
+
+# Scheduling Professional (PMI-SP) Study Guide
+
+> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** PMI is authoritative.
+
+**Route:** PMI lists three routes: secondary degree plus 40 months scheduling experience in five years and 40 education hours; four-year degree plus 24 months and 30 hours; or GAC degree plus 12 months and 30 hours. Verify exact current criteria with PMI.
+
+**Assessment:** 170 multiple-choice questions, 210 minutes; current page indicates 20 pretest and 150 scored items. English currently listed; VERIFY CURRENT.
+
+**Objective map:** Current public PMI domains and weights are recorded below. PMI’s current Exam Content Outline controls detailed tasks and exact requirements; this guide does not claim full task-by-task coverage.
+
+**Source and version:** PMI’s current [PMI-SP page](https://www.pmi.org/certifications/scheduling-sp) links the [official PMI-SP Examination Content Outline](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/scheduling-professional-exam-outline.pdf). The linked document is copyright-dated 2012; its five domains and weights match PMI’s current page. The outline’s continued currency is not independently dated by PMI, so this guide limits its map to those matching public domains and weights.
+
+## Objective map
+
+| Published domain | Weight | Study focus |
+| [Schedule Strategy](#topic-1) | 14% | Select schedule approach, governance, tools, metrics and controls for context. |
+| [Schedule Planning and Development](#topic-2) | 31% | Define activities, logic, resources, durations, calendars and a schedule baseline. |
+| [Schedule Monitoring and Controlling](#topic-3) | 35% | Update actuals, analyze variance and forecasts, assess changes and recommend corrective action. |
+| [Schedule Closeout](#topic-4) | 6% | Close schedule records and capture performance evidence and lessons. |
+| [Stakeholder Communications Management](#topic-5) | 14% | Communicate schedule information, decisions, risks and forecasts to stakeholders. |
+
+## Topic 1: Schedule Strategy — 14%
+
+A schedule strategy states how work will be modeled, updated, analyzed and governed. Choose detail that supports decisions without creating false certainty.
+
+**Worked scenario and failure mode:** A short project gets a highly detailed network no one maintains. Right-size the model and define update ownership.
+
+**Practice:** State schedule assumptions, update cadence, governance and the decision supported by the model.
+
+## Topic 2: Schedule Planning and Development — 31%
+
+Build a network from deliverables and dependencies, validate calendars and assumptions, then calculate and review the forecast before approval.
+
+**Worked scenario and failure mode:** A milestone has no predecessor or owner. Trace required work and interfaces before using the date as a commitment.
+
+**Practice:** Trace a milestone to predecessor logic, calendar assumptions and acceptance evidence.
+
+## Topic 3: Schedule Monitoring and Controlling — 35%
+
+Compare progress with a valid baseline and current forecast. Explain critical-path movement and uncertainty instead of hiding variance through unapproved edits.
+
+**Worked scenario and failure mode:** A supplier delay moves the critical path. Reforecast, compare recovery options and route baseline change through governance.
+
+**Practice:** Reforecast after a critical-path delay without silently changing the baseline.
+
+## Topic 4: Schedule Closeout — 6%
+
+Closeout reconciles planned and actual dates, documents unresolved commitments and retains a usable record for organizational learning.
+
+**Worked scenario and failure mode:** A project closes with open vendor work. Assign ownership and dates for residual commitments before archiving the schedule.
+
+**Practice:** List residual commitments and who owns the schedule record at closeout.
+
+## Topic 5: Stakeholder Communications Management — 14%
+
+A useful schedule communication gives the audience status, forecast, uncertainty, decision needed and next review point.
+
+**Worked scenario and failure mode:** Executives receive a green milestone despite a narrow float. Explain the exposure and ask for the needed decision explicitly.
+
+**Practice:** Communicate forecast, float exposure and the decision needed to the right audience.
+
+> **About related items:** Examples are original and do not add undisclosed objectives.
+
+### Worked case: forecast and control a schedule
+
+A critical-path baseline is 40 workdays. After 20 elapsed days, remaining critical-path work is forecast at 25 days, making the current estimate 45 days, five later than baseline. Validate progress and remaining-duration assumptions with owners; inspect near-critical paths, calendars, constraints and approved changes. Recovery that adds resources can increase cost or handoff risk. Report forecast, variance, cause, decision and next review date together.
+
+**Check:** What evidence could show this variance is a status-data problem rather than a genuine delay?
+
+## Readiness check
+
+Choose a scenario and explain the domain, evidence, assumption, decision and follow-up measure. State one alternative explanation and how you would test it.
+
+## Key terms and phrases
+
+| Term | Meaning in this guide |
+|---|---|
+| [Schedule strategy](#topic-1) | Approach, assumptions, roles and controls used to manage a schedule. |
+| [Schedule management plan](#topic-1) | Methods for creating, updating, analyzing and controlling the schedule. |
+| [Work breakdown structure (WBS)](#topic-2) | Decomposition of scope into manageable deliverables or work packages. |
+| [Activity](#topic-2) | Schedulable unit of work with duration and relationships. |
+| [Milestone](#topic-2) | Zero-duration marker for an important event or decision point. |
+| [Predecessor](#topic-2) | Activity or event that logically comes before another item. |
+| [Successor](#topic-2) | Activity or event whose timing depends on an earlier item. |
+| [Schedule network](#topic-2) | Representation of activities and their logical relationships. |
+| [Critical path](#topic-2) | Longest-duration path through logic that determines earliest finish. |
+| [Near-critical path](#topic-2) | Path with little float that may become critical after small changes. |
+| [Total float](#topic-2) | Time an activity can move without delaying the defined project finish. |
+| [Free float](#topic-2) | Time an activity can move without delaying its immediate successor. |
+| [Schedule baseline](#topic-2) | Approved schedule model used as a comparison reference. |
+| [Status date](#topic-3) | Cutoff for recording actual progress and calculating an update. |
+| [Actual start](#topic-3) | Recorded date when an activity actually began. |
+| [Remaining duration](#topic-3) | Current estimate of work time still needed to complete an activity. |
+| [Estimate at completion](#topic-3) | Forecast finish based on progress and remaining work. |
+| [Schedule variance](#topic-3) | Difference between planned and observed or forecast performance. |
+| [Schedule performance index (SPI)](#topic-3) | Earned value divided by planned value; context and data quality matter. |
+| [Resource leveling](#topic-2) | Adjusting schedule dates to address resource availability constraints. |
+| [Schedule compression](#topic-3) | Seeking shorter duration through changed resources or overlapping work. |
+| [Crashing](#topic-3) | Adding resources or cost to shorten duration, subject to risk. |
+| [Fast tracking](#topic-3) | Overlapping sequential work, which increases coordination risk. |
+| [Schedule risk analysis](#topic-3) | Assessment of uncertainty in dates, durations and completion forecasts. |
+| [Calendar assumption](#topic-2) | Working-time rule that affects activity dates and available duration. |
+| [Constraint](#topic-3) | Date, resource, contract or logic limit on scheduling options. |
+| [Change control](#topic-3) | Governed review of proposed changes to an approved baseline. |
+| [Forecast](#topic-3) | Estimate of future dates based on status, remaining work and assumptions. |
+| [Schedule closeout](#topic-4) | Finalization, performance assessment and archival of schedule records. |
+| [Schedule logic](#topic-2) | Precedence relationships that describe work sequence. |
+| [Float](#topic-2) | Time an activity can move without affecting a defined date. |
+| [Baseline](#topic-2) | Approved schedule used for comparison. |
+
+| [Update cadence](#topic-1) | Agreed frequency for recording progress and issuing a schedule forecast. |
+| [Recovery option](#topic-3) | Proposed action to reduce a forecast delay, evaluated for cost and risk. |
+| [Critical-path movement](#topic-3) | Change in the path driving the forecast finish after progress or logic changes. |
+
+## Places to learn
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [PMI Practice Standard for Scheduling, Third Edition](https://www.pmi.org/standards/scheduling-third-edition) | PMI study reference and practice guide; member access may be included, other terms vary. Supplements, but does not replace, the ECO. | About 30–45 minutes to inspect public summary and contents. |
+| [PMI-SP credential page and linked ECO](https://www.pmi.org/certifications/scheduling-sp) | Current domains, exam contract, eligibility and download link for ECO; PDF target may change. | About 15 minutes to inspect page and outline. |
+
+**VERIFY CURRENT** ECO version, eligibility, assessment, language, application and renewal terms directly with PMI.

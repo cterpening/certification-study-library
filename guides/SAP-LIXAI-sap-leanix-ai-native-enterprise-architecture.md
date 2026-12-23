@@ -6,12 +6,17 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-LIXAI SAP Certified – AI-Native Enterprise Architecture Consultant – SAP LeanIX (C_LIXAI) Study Guide
+
+## Current public scope check (2026-12-23)
+
+AI in enterprise architecture with LeanIX: EA Assistant, MCP/external agents, agentic workflows, AI Governance Extension, and SAP AI Agent Hub. No weighted objective map/date. Contract: 60%, scenario-based, 2 hours. SAP Go to exam required login, so appointment availability and regional seats were not verified. No objective revision date was displayed. Learning journeys are preparation resources, not exam blueprints. [Official credential page](https://learning.sap.com/certifications/sap-certified-ai-native-enterprise-architecture-consultant-sap-leanix)
+
 
 > **Independent AI-assisted resource — Published draft.** The official page identifies C_LIXAI and describes AI in enterprise architecture with SAP LeanIX, but it publishes no weighted task list or objective revision date. The sections below organize the page's broad description and current LeanIX product evidence. They are a best-effort study path, not a complete exam blueprint.
 

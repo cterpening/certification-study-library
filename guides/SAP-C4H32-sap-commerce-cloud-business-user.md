@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-C4H32 SAP Certified – Business User – SAP Commerce Cloud (C_C4H32) Study Guide
@@ -21,6 +21,10 @@ upcoming_change_checked: 2026-12-21
 The title says **Business User**, while the About text describes core skills for a SAP Commerce Cloud **Business Analyst**. Keep both labels visible; do not turn that wording difference into a code mismatch. The local feed suffix `C_C4H32_2611` is not proof that objectives were revised in November 2026.
 
 **VERIFY CURRENT — exam contract and product screens.** The public page lists one system-based assessment activity, three hours, English, and a 60% pass score. It points candidates to a Learning Hub subscription with exam attempts and a SAP Universal ID. Its “Go to exam” route was login-gated in the public check; live scheduling was not confirmed. Product documents available during this research wave are for Commerce Cloud 2211, while the local feed record is labeled `C_C4H32_2611`. Treat every screen or procedure below as version-limited and recheck before use. [Official C_C4H32 page](https://learning.sap.com/certifications/sap-certified-associate-business-user-sap-commerce-cloud)
+
+## Current public scope check (2026-12-23)
+
+Official title is Business User; About text describes SAP Commerce Cloud Business Analyst. Preserve this title/role mismatch. Public topics: Product Content Management (21-30%); Web Content Management (11-20%); Commerce (21-30%); Order Management & Customer Support (11-20%); B2B Commerce (11-20%); Essential Foundation (11-20%). Contract: 60%, system-based, 3 hours, English. No objective date. Current matching 2611 product manual was not found; older 2211 docs are version-limited. SAP Go to exam required login, so appointment availability and regional seats were not verified. No objective revision date was displayed. Learning journeys are preparation resources, not exam blueprints. [Official credential page](https://learning.sap.com/certifications/sap-certified-associate-business-user-sap-commerce-cloud)
 
 ## Objective map
 

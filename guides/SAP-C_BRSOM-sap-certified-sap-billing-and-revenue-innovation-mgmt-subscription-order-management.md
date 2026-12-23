@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_BRSOM SAP Certified - SAP Billing and Revenue Innovation Mgmt. - Subscription Order Management (C_BRSOM) Limited Study Companion
@@ -19,16 +19,16 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; System Based, 3h, 64%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** System Based, 3h, 64%. SAP publishes the four weighted groups below without detailed task statements; verify the current issuer page before booking.
 
 ## Public topic map
 
 | Issuer topic | Published weight | Study approach |
 | --- | --- | --- |
-| Order Management | 21–30% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Contract Management | 21–30% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Overview | 31–40% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Master Data | 11–20% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
+| Order Management | 21–30% | Trace a subscription offer from a customer selection to an order and its fulfillment dependencies; identify the hand-off evidence. |
+| Contract Management | 21–30% | Track term, effective dates, amendments and renewal/cancellation events; identify which event should trigger downstream action. |
+| Overview | 31–40% | Draw the subscription lifecycle across order, contract, billing and customer/account records; mark exception and reconciliation points. |
+| Master Data | 11–20% | Check that customer, product, pricing and contract references remain consistent across lifecycle events. |
 
 > **About related items:** adjacent SAP credentials and product concepts are included only as context. Related knowledge is not evidence that SAP tests it.
 
@@ -36,31 +36,31 @@ upcoming_change_checked: 2026-12-22
 
 ### Order Management
 
-The issuer names **Order Management** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Model the sequence from a selected subscription offer to an accepted order and its downstream provisioning/billing hand-offs. Check that dates, quantities, selected options and customer identifiers are carried consistently. Exact product behavior depends on the current BRIM release and configuration; the [BRIM Subscription Order Management journey](https://learning.sap.com/learning-journeys/implementing-sap-billing-and-revenue-innovation-management-brim-subscription-order-management) is preparation material, not an exam task list.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Draw a new subscription order with one optional component. Mark the validation point for customer, product and effective date, then show what evidence confirms the order was accepted and passed to the next lifecycle step.
 
 ### Contract Management
 
-The issuer names **Contract Management** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Treat a subscription contract as a lifecycle with effective dates and explicit change events. For an amendment, renewal or cancellation, identify the source event, resulting contract state, dependent documents and reconciliation evidence. Do not infer exact status names or automation rules without checking current official help.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** A customer reduces a service mid-term. List the facts needed to decide when the change takes effect, which downstream records may change, and how you would check that old and new terms were not both billed incorrectly.
 
 ### Overview
 
-The issuer names **Overview** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Use one end-to-end diagram to connect order, contract, master data, usage/service delivery and billing. The purpose is to locate responsibility and hand-off evidence, not to assert a complete technical architecture. SAP’s course/journey cover implementation context; each exact integration and product capability remains release-specific.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Mark the owner and source of truth at each lifecycle hand-off. Add one failure where the order exists but the contract or billing state does not match, then specify the evidence needed to find the first divergence.
 
 ### Master Data
 
-The issuer names **Master Data** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Before tracing a transaction, verify the identifiers and effective dates that connect customer, subscription product, pricing and contract records. A correctly formatted transaction may still attach to the wrong customer or term when a reference is stale or ambiguous.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Create a paper master-data dependency table for a fictional subscription. Remove one referenced product or make a contract date invalid; predict which check should detect it and what records must be reviewed before retrying.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
+On paper, trace a mid-term subscription amendment from order entry through contract and billing consequences:
 
 1. State the goal and which role owns the decision.
 2. List the information and permissions required before the work starts.

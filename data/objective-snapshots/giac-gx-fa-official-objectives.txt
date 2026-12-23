@@ -1,0 +1,9 @@
+GIAC Experienced Forensics Analyst
+Official source: https://www.giac.org/certifications/experienced-forensics-analyst-gxfa
+Checked: 2026-12-23. Public unweighted objective clusters:
+- Applied Knowledge and scope: GIAC labels GX-FA Applied Knowledge and describes practical CyberLive work. Its page identifies experienced GCFA holders as an intended audience, not a confirmed hard prerequisite. Primary-fit training does not cover every possible platform/tool.
+- Filesystem and host triage: Filesystem, event and volatile evidence answer different questions. A host’s OS build, mount state and collection method affect interpretation.
+- Volatile and event evidence: Memory and event sources are time-sensitive and tool-dependent. Preserve acquisition context, symbols/build and parser version; missing output may be a compatibility issue.
+- Lateral movement and credential activity: Correlate identity, endpoint and network traces before inferring movement. Reused credentials, service accounts and normal admin tools can create lookalikes.
+- Practical synthesis: A hands-on result should answer a question, document method and state limits. Do not equate a primary-fit course with complete coverage of undisclosed scenario tools.
+No objective weights inferred. Verify the current candidate attempt.

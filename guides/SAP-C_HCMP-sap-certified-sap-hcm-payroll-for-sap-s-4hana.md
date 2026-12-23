@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_HCMP SAP Certified - SAP HCM Payroll for SAP S/4HANA (C_HCMP) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,27 +32,21 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Prepare a controlled payroll run
 
-Start with the official page's role description for **SAP Certified - SAP HCM Payroll for SAP S/4HANA**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Before calculating a payroll result, confirm the employee population, payroll area/period, relevant master data and time inputs, and the country/localization rules that apply. Distinguish missing input from an intentional retroactive change. Payroll law, localization, release and configuration are volatile; verify them for the actual jurisdiction and system. SAP's [Implementing SAP HCM Payroll for S/4HANA journey](https://learning.sap.com/learning-journeys/implementing-sap-hcm-payroll-for-sap-s-4hana) is preparation material, not a task-level exam outline.
 
-### Learning Journey map
+### Read and reconcile a result
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
+Use a synthetic employee example to follow input facts into a payroll result. Compare expected gross-to-net components and control totals, investigate rejected or incomplete records, and document which result is provisional versus accepted. Do not treat this conceptual exercise as legal/tax advice or assume a country-specific rule.
 
-### Product evidence and change boundaries
+### Handle a retroactive change
 
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+When a prior-period master-data or time change appears, identify the effective date, affected periods, recalculation evidence and downstream reconciliation needed. Verify exact retroactive-processing behavior in current country/version documentation; no payroll system or calculation was executed for this guide.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+Use a fictional employee and synthetic payroll inputs for a single period. Include one missing time input and one retroactive correction effective in the prior period. List the population and period controls, identify which records should be held/rejected, compare result totals before and after correction, and state what evidence must be reconciled before acceptance. Mark all country, legal, release and configuration assumptions **VERIFY CURRENT**.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 

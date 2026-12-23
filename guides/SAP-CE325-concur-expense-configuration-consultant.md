@@ -5,13 +5,18 @@ official_blueprint: https://learning.sap.com/certifications/sap-certified-config
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
-review_status: ai-generated-draft
-last_verified: 2026-12-21
+review_status: review-required
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-CE325 SAP Certified – Configuration Consultant – Concur Expense Professional Edition (C_CE325) Study Guide
+
+## Current public scope check (2026-12-23)
+
+Configure and manage Concur Expense Professional Edition. No weighted objective map/date. Contract: 60%, scenario-based, 2 hours. Page permission and partner delivery statements are operational caveats, not exam prerequisites. SAP Go to exam required login, so appointment availability and regional seats were not verified. No objective revision date was displayed. Learning journeys are preparation resources, not exam blueprints. [Official credential page](https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-expense-professional-edition)
+
 
 > **Independent AI-assisted resource — Published draft.** SAP's page identifies configuration and management of Concur Expense Professional Edition, but does not publish weighted objectives or an objective revision date. This guide uses official configuration examples and the learning path as preparation evidence; it does not claim complete exam coverage.
 

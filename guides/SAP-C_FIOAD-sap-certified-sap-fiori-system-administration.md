@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_FIOAD SAP Certified - SAP Fiori System Administration (C_FIOAD) Limited Study Companion
@@ -19,14 +19,14 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; System Based, 2h, 66%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** System Based, 2h, 66%. SAP publishes the two weighted groups below, without detailed task statements; verify the current issuer page before booking.
 
 ## Public topic map
 
 | Issuer topic | Published weight | Study approach |
 | --- | --- | --- |
-| Task List Execution | 41–50% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Enable SAP Fiori App Access for New Users | 41–50% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
+| Task List Execution | 41–50% | Establish prerequisites and scope, run the intended administration task, then verify resulting system state and resolve errors. |
+| Enabling SAP Fiori App access for new users | 41–50% | Trace user identity, role and current app-assignment model through to launch; test access and distinguish authorization from app/service availability. |
 
 > **About related items:** adjacent SAP credentials and product concepts are included only as context. Related knowledge is not evidence that SAP tests it.
 
@@ -34,19 +34,19 @@ upcoming_change_checked: 2026-12-22
 
 ### Task List Execution
 
-The issuer names **Task List Execution** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Before executing an administration task, identify the target system/client, required role, prerequisites and expected state change. Afterward check the task log and the relevant resulting object or service state; a completed job status alone does not prove the intended configuration is present. Use SAP's current Fiori System Administration journey and product documentation for release-specific task-list behavior. Practice-system access was not tested.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** A task list reports completion, but a new user still cannot launch the expected app. Separate task execution evidence from authorization/app-assignment evidence, then record what you would inspect next.
 
-### Enable SAP Fiori App Access for New Users
+### Enabling SAP Fiori App access for new users
 
-The issuer names **Enable SAP Fiori App Access for New Users** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Access requires more than creating a user: determine which role/authorization and app-discovery assignment model applies to the target release, then verify that the intended app/service is available. SAP's current system-administration documentation must settle exact catalogs, spaces/pages or alternative mechanisms for the release; do not treat one setup model as universal.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** A new user can sign in but cannot see or launch one business app. Check identity/user state, assigned role, app visibility assignment, authorization, and service availability as distinct layers. Record the evidence for each before changing access.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
+On paper, trace a task-list change and a new-user app-access request from prerequisites through verification:
 
 1. State the goal and which role owns the decision.
 2. List the information and permissions required before the work starts.

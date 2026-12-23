@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_INISR SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Professional Services (C_INISR) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map in opened extract; System Based, 3h, 62%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** One system-based assessment, 3 hours, 62%, English. The public page shows Project Execution (11–20%), Project Billing (11–20%), and Preparation and Project Setup (64%). The last value is printed as exactly 64%, not a range; preserve this anomaly and do not normalize it. Appointment availability remains unknown.
 
 ## Public topic map
 

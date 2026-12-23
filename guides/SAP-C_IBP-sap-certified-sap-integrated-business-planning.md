@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_IBP SAP Certified - SAP Integrated Business Planning (C_IBP) Limited Study Companion
@@ -19,15 +19,15 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; System Based, 3h, 90%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** System Based, 3h, 90%. SAP publishes Configuration (21–30%), Demand (54%) and Supply (21–30%). Preserve the standalone 54% exactly as shown; do not normalize it. Detailed task statements are not exposed.
 
 ## Public topic map
 
 | Issuer topic | Published weight | Study approach |
 | --- | --- | --- |
-| Configuration | 21–30% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Demand | 54% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Supply | 21–30% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
+| Configuration | 21–30% | Separate planning master data, planning levels/operators and model settings; check how each choice affects the planning result for the chosen release. |
+| Demand | 54% | Define history, assumptions and segmentation; compare the resulting demand plan with source data and document exceptions. |
+| Supply | 21–30% | Translate demand into supply/material/capacity constraints and explain an infeasible or late-supply exception. |
 
 > **About related items:** adjacent SAP credentials and product concepts are included only as context. Related knowledge is not evidence that SAP tests it.
 
@@ -35,25 +35,25 @@ upcoming_change_checked: 2026-12-22
 
 ### Configuration
 
-The issuer names **Configuration** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Start from the planning question and grain: which product/location/time attributes are being planned and at what level. Then identify the master data and planning configuration needed to make inputs comparable. Configuration and operator behavior are version-specific; use the [Implementing SAP Integrated Business Planning journey](https://learning.sap.com/learning-journeys/implementing-sap-integrated-business-planning) and current SAP Help, not an assumed universal setup.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** For a monthly product-location plan, list required attributes, time buckets and source measures. Identify one stale attribute that would split or misclassify demand and how you would detect it.
 
 ### Demand
 
-The issuer names **Demand** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Demand planning is an estimate under assumptions, not a confirmed order. State the history window, exclusions, product/location segmentation and any overrides before comparing a plan to actuals. Keep source facts distinct from planner judgment; a changed forecast may reflect input quality or an explicit override rather than a model effect.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Compare a baseline demand estimate with a scenario containing a one-time promotion and a product substitution. Explain which observations belong in history, what assumption changed and how you would measure forecast error without changing the source facts.
 
 ### Supply
 
-The issuer names **Supply** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Supply planning tests whether demand can be met given material, capacity, sourcing and timing constraints. A plan is not feasible simply because a quantity is calculated: verify the constraint, resource and date behind the proposed supply. Current operator behavior and integration specifics require version-specific documentation.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** A demand increase cannot be covered before the requested date. Identify whether the limiting factor is material, capacity or lead time; name the evidence needed and compare an expedite, alternate source or allocation decision. Reconcile planned supply back to the demand scenario.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
+Create a small product-location demand and supply scenario with a stale master-data attribute and one late supplier receipt:
 
 1. State the goal and which role owns the decision.
 2. List the information and permissions required before the work starts.

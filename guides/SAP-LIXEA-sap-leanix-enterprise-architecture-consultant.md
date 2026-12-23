@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-LIXEA SAP Certified – Enterprise Architecture Consultant – SAP LeanIX (C_LIXEA) Study Guide
@@ -20,6 +20,10 @@ upcoming_change_checked: 2026-12-21
 > **Related item:** Portfolio rationalization benefits from defined criteria and accountable data owners; these are learning-context prompts, not verified exam tasks.
 
 **VERIFY CURRENT — assessment contract.** SAP lists one scenario-based activity, two hours, and a 60% pass score. Languages vary by format. The page carries a subscription marker; individual booking eligibility was not checked. [Official C_LIXEA page](https://learning.sap.com/certifications/sap-certified-associate-enterprise-architecture-consultant-sap-leanix)
+
+## Current public scope check (2026-12-23)
+
+Enterprise Architecture Consultant with SAP LeanIX; the title display omits “Associate” although About text names SAP Certified Associate. Contract: 60%, one scenario-based assessment, 2 hours. No weighted public objective map or formal prerequisite. No objective revision date was displayed. SAP Learning Hub and SAP Universal ID apply to exam attempts; appointment availability was not independently verified. Learning journeys and product documentation are preparation context, not exam task maps. [Official credential page](https://learning.sap.com/certifications/sap-certified-associate-enterprise-architecture-consultant-sap-leanix)
 
 ## Public learning cues
 

@@ -1,0 +1,17 @@
+GIAC Reverse Engineering Malware Certification
+Official source: https://www.giac.org/certifications/reverse-engineering-malware-grem
+Checked: 2026-12-23. Public unweighted objective statements:
+- Analyzing .NET Malware
+- Analyzing Malicious Documents
+- Analyzing Script-Based Malware
+- API Patterns in Malware
+- Bypassing Anti-Analysis Techniques
+- Core Reversing Concepts
+- Debugging and Unpacking Malware
+- Function Essentials
+- Handling Misdirection Techniques
+- Initial Static Analysis
+- Interactive Behavioral Analysis
+- Malware Analysis Basics
+- Malware Flow Control
+SANS’s current GREM overview shows 15 objective names grouped into five areas versus these 13 GIAC-page outcomes; preserve the conflict and use the candidate account’s attempt-specific outline.

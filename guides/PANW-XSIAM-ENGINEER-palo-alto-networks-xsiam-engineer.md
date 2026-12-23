@@ -401,6 +401,10 @@ Detect increased failed tasks after content/pack update; compare versions/diff, 
 | [Telemetry](#siem-migration-with-duplicate-telemetry) | Records of activity from endpoints, networks or other systems that investigators can correlate into a timeline. |
 | [Indicator of compromise (IOC)](#custom-identity-source-and-risky-login-detection) | An observable value associated with suspicious activity, such as a file hash or domain, whose relevance depends on context. |
 
+> **Related item:** The [Idira transition FAQ](https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244) describes current naming and exam route. It does not expand the public scope map.
+
+> **About related items:** A related item supplies useful context and does not expand the public objective map.
+
 ## Places to learn
 
 This is a selective starting set, not a complete list and not a prescription to consume everything. Pick and choose the official documentation, structured training, videos, data-engineering references, and labs that close your gaps. Times are planning estimates unless the provider states a duration; access, entitlements, versions and prices can change.

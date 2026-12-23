@@ -49,6 +49,8 @@ PUBLIC_DOCUMENTS = (
     "docs/research/2026-11-10-diagram-expansion.md",
     "docs/research/2026-12-21-catalog-only-guide-conversions.md",
     "docs/research/2026-12-21-provider-paths-reconciliation.md",
+    "docs/research/2026-12-22-catalog-gap-fill-audit.md",
+    "docs/research/2026-12-22-confluent-guide-review.md",
     "docs/research/2026-12-21-sap-catalog-census.md",
     "docs/research/2026-12-21-sap-objective-readiness.md",
     "docs/research/2026-12-22-unpublished-certification-verification.md",
@@ -763,7 +765,16 @@ def prepare_guide_markdown(markdown: str, exam: dict[str, object]) -> str:
     if not disclosure:
         raise ValueError(f"Guide {exam['code']} is missing its visible disclosure")
     insertion = disclosure.end()
-    return markdown[:insertion] + "\n" + render_guide_start(exam, markdown) + "\n\n" + markdown[insertion:]
+    markdown = markdown[:insertion] + "\n" + render_guide_start(exam, markdown) + "\n\n" + markdown[insertion:]
+    # Objective-map links use stable #topic-N targets, while Markdown's
+    # automatic heading slugs also include the topic title. Add explicit
+    # anchors to the generated copy so those map links resolve consistently.
+    markdown = re.sub(
+        r"(?m)^(## Topic (\d+):)",
+        lambda match: f'<a id="topic-{match.group(2)}"></a>\n{match.group(1)}',
+        markdown,
+    )
+    return markdown
 
 
 def ensure_public_source(root: Path, relative_path: str) -> Path:

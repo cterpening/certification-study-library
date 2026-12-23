@@ -1,0 +1,15 @@
+GIAC Cloud Penetration Tester
+Official source: https://www.giac.org/certifications/cloud-penetration-tester-gcpn
+Checked: 2026-12-23. Public objective headings, in issuer order; no weights inferred:
+- AWS Authentication and Cloud Services
+- Azure Functions and Windows Containers
+- Cloud CLI and Application Mapping
+- Cloud Native Applications and CI/CD Pipelines
+- Cloud Penetration Testing Fundamentals
+- Containers and Kubernetes Structure
+- Discovering Cloud Services and Data
+- Microsoft Azure Cloud Services and Attacks
+- Password Attacks on Cloud Environments
+- Red Team Penetration Testing of Cloud Environments
+- Redirection and Attack Obfuscation
+- Web Application Attacks

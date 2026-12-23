@@ -1,23 +1,30 @@
 # Provider research and watchlist
 
-**December 21, 2026** · Independent AI-assisted review of public issuer materials. **VERIFY CURRENT** terms with the issuer.
+**December 23, 2026** · Independent AI-assisted review of public issuer materials. **VERIFY CURRENT** terms with the issuer.
 
-The [provider pages](https://cterpening.github.io/certification-study-library/exams/) include 518 catalog listings across 27 providers. These include exam routes, legacy items and course awards. This is a broader discovery snapshot than the 409-row `CERTIFICATIONS.txt` seed/query inventory; the [reconciliation](../research/2026-12-21-provider-paths-reconciliation.md) classifies the remaining unmatched paths before they are admitted as certification rows. Featured references below also appear in the catalogs.
+The [provider pages](https://cterpening.github.io/certification-study-library/exams/) include 518 catalog listings across 27 providers. These include exam routes, legacy items and course awards. This is a broader discovery snapshot than the 466-row `CERTIFICATIONS.txt` seed/query inventory; the [reconciliation](../research/2026-12-21-provider-paths-reconciliation.md) classifies the remaining unmatched paths before they are admitted as certification rows. Featured references below also appear in the catalogs.
 
-Start with a role or platform below. Each linked reference covers one representative credential, a practice scenario and the next item to verify. An active listing does not guarantee an open appointment. Programs with only course awards or unclear enrollment appear separately.
+Start with a role or platform below. A reference page may cover one representative credential or a related set; it records the evidence boundary and next item to verify. An active listing does not guarantee an open appointment. Programs with only course awards or unclear enrollment appear separately.
 
 ## Infrastructure, platforms and service management
 
 | Provider | Starting point | Access |
 |---|---|---|
 | VMware (Broadcom) | [VMware Certified Professional – VMware Cloud Foundation Administrator](vmware.md) | Proctored Pearson VUE exam. Check the VCF version and credential requirements before scheduling. |
-| Nutanix | [Nutanix Certified Professional – Multicloud Infrastructure](nutanix.md) | Register through Nutanix University. Check the exam version before choosing study materials. |
+| Nutanix | [Four current credential guides](nutanix.md) | Three limited guides map NCA, NCP-AI and NCP-BC public objectives; all remain review-required. Check exam versions and registration with Nutanix University. |
+| Dell Technologies | [Nineteen selected exam guides](dell.md) | Eighteen limited guides plus PowerStore 5.x Deploy. Check each exam edition; PowerStore 5.x Operate's detailed objective rows remain to be transcribed. |
+| NetApp | [NetApp data infrastructure credentials](netapp.md) | The four new guides are review-required; use current ONTAP/AI documentation and validate support or compatibility before applying procedures. |
 | Veeam | [Veeam Certified Engineer+](veeam.md) | Required training precedes the proctored VMCE+ exam. Sign in to Veeam to schedule through Pearson. |
-| HPE Juniper Networking | [Junos, Associate (JNCIA-Junos)](juniper.md) | Pearson VUE written exam. No prerequisite certification listed. |
+| HPE Juniper Networking | [23 selected credential guides](juniper.md) | JN0-106 plus 22 limited Juniper guides. Check the guide’s blueprint age and current regional registration terms. |
 | Okta | [Okta Certified Administrator](okta.md) | Active Okta Certified Professional required for registration. The performance exam includes hands-on use cases. |
 | SAP | [SAP Certified – SAP Business AI Platform Administrator](sap.md) | System-based assessment. Confirm SAP Universal ID and a Learning Hub subscription with available exam attempts. |
-| GitLab | [GitLab certification references](gitlab.md) | Award type and current registration routes remain unverified; the issuer pages returned JavaScript shells. |
-| Atlassian | [Jira Administration for Cloud](atlassian.md) | Public exam listing includes scheduling. Verify which edition applies to your appointment. |
+| Cloudflare | [Application Security Associate](cloudflare.md) | Review-required public-scope guide. Verify current exam access and product behavior with Cloudflare. |
+| Meta | [Meta Blueprint certification paths](meta.md) | Review-required role and competency guides. Verify current assessment routes and badge eligibility with Meta Blueprint. |
+| PMI | [PMI certification guides](pmi.md) | Current ECOs and PMI application requirements control; several guides have limited task-level coverage. |
+| Palo Alto Networks | [Current security and identity guide paths](palo-alto-networks.md) | Review-required public-scope guides. Verify the current exam identity, blueprint, prerequisites and registration route with the issuer. |
+| GitLab | [GitLab certification references](gitlab.md) | Three public exam candidates now have limited guides; Duo detailed objectives and several older route/title equivalences remain unresolved. |
+| Confluent | [CCAAK and CCAC certification references](confluent.md) | Limited guides; detailed objectives remain inside free SCORM exam preparation courses. |
+| Atlassian | [Atlassian certification references](atlassian.md) | Three limited Associate guides preserve the public role scope and missing detailed-objective maps; verify current product behavior and upcoming Jira editions. |
 | PeopleCert | [ITIL Foundation (Version 5)](peoplecert.md) | Self-study permitted. Review exam purchase options directly with PeopleCert. |
 
 ## Storage, networks and security
@@ -29,7 +36,7 @@ Start with a role or platform below. Each linked reference covers one representa
 | Citrix | [Citrix Certified Associate – Virtualization](citrix.md) | The guide lists no prerequisite. Citrix directs exam registration to Webassessor by Kryterion. |
 | F5 | [F5 Certified Administrator, BIG-IP](f5.md) | F5 requires all five F5CAB exams for the administrator credential. Each component has its own exam. |
 | Zscaler | [Zscaler Digital Transformation Administrator](zscaler.md) | Proctored exam. Zscaler recommends EDU 200 training, a hands-on lab and practical experience. |
-| CrowdStrike | [CrowdStrike Certified Falcon Administrator](crowdstrike.md) | The exam guide requires a voucher for registration. CrowdStrike University coursework requires an active account. |
+| CrowdStrike | [Seven role certifications](crowdstrike.md) | Individual role guides; exact exam objective transcription is incomplete for six. Check course access with CrowdStrike University and exam terms with Pearson. |
 | Palo Alto Networks Idira (CyberArk) | [Palo Alto Networks Certified Privileged Access Manager Self-Hosted Analyst](cyberark.md) | The issuer links to Pearson registration and targets administrators with three to six months of Idira PAM Self-Hosted experience. |
 | GIAC | [GIAC Security Essentials](giac.md) | GIAC requires a proctored exam. Check the details for the specific attempt in your GIAC account. |
 

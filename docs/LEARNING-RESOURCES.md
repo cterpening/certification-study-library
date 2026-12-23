@@ -6212,6 +6212,2601 @@ This is a curated starting point, not a complete list. The credential page is th
 | [Official C_RISME credential page](https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
 | [RISE with SAP Methodology and Experience](https://learning.sap.com/learning-journeys/rise-with-sap-methodology-and-experience) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
 
+### JPR-981 — Juniper Networks Data Center, Expert (JNCIE-DC)
+
+Resource details from the [JPR-981 guide](../guides/JPR-981-juniper-data-center-expert-jncie-dc.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to use every item.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official JPR-981 flyer](https://www.juniper.net/content/dam/www/assets/flyers/us/en/data-center-expert-jncie-dc.pdf) | Free public PDF; dated February 2022 | About 30–45 minutes |
+| [JNCIE-DC Self-Study Bundle](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=EDU-JUN-WBT-SSB-JNCIE-DC) | Official listing; purchase terms apply; described as blueprint-based with lab access; regional terms vary | Issuer listing notes one-year lab access and reservations; prep time not specified |
+| [Apstra documentation](https://www.juniper.net/documentation/product/us/en/apstra/) | Free public documentation | About 3–5 hours for selected fabric topics |
+| [Junos EVPN-VXLAN documentation](https://www.juniper.net/documentation/us/en/software/junos/evpn-vxlan/index.html) | Free public documentation | About 3–5 hours for selected topics |
+| [HPE Juniper certification path](https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=18) | Public pathway document; October 2026 edition | About 20–30 minutes |
+
+**Scope gap:** Objective detail and virtual stack are over four years old. Current live exam tooling, hardware/software versions, Apstra behavior and lab availability remain unverified. Use this as a dated study organizer only; no current lab equivalence, exam seat or full review is claimed.
+
+### JN0-232 — Juniper Networks Security, Associate (JNCIA-SEC)
+
+Resource details from the [JN0-232 guide](../guides/JN0-232-juniper-security-associate-jncia-sec.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to use every item.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [JNCIA-SEC official exam objectives](https://networking-training.hpe.com/content/user_activity_info.aspx?id=14362) | Free public page | About 20–30 minutes to map domains and details |
+| [Introduction to Juniper Security On-Demand](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=EDU-JUN-WBT-OD-IJSEC) | Paid listing; regional purchase terms vary; course lists 3 days, 365-day access and labs | 3 days as listed; verify current checkout terms |
+| [Junos Security Services documentation](https://www.juniper.net/documentation/us/en/software/junos/security-services/index.html) | Free public documentation | About 2–4 hours for selected SRX, policy and monitoring topics |
+| [Junos NAT documentation](https://www.juniper.net/documentation/us/en/software/junos/nat/topics/topic-map/security-nat.html) | Free public documentation | About 1–2 hours for translation types and examples |
+
+**Scope gap:** The public map names broad feature families but does not provide configuration depth, weights or a synchronized software baseline. This limited guide leaves release-specific commands and entitlement behavior to current official documentation. No exam item content, operational result or human review is claimed.
+
+### JN0-336 — Juniper Networks Security, Specialist (JNCIS-SEC)
+
+Resource details from the [JN0-336 guide](../guides/JN0-336-juniper-security-specialist-jncis-sec.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to use every item.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official JN0-336 objectives](https://networking-training.hpe.com/content/user_activity_info.aspx?id=14363) | Free public page | About 20–30 minutes |
+| [Juniper Security course path](https://learningportal.juniper.net/juniper/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=19) | Paid listing and labs; official catalog lists four days, current price/availability varies | 4 days as listed; verify current enrollment |
+| [Junos Security Services](https://www.juniper.net/documentation/us/en/software/junos/security-services/index.html) | Free public docs | About 2–4 hours for selected topics |
+| [Junos IPsec VPN documentation](https://www.juniper.net/documentation/us/en/software/junos/vpn-ipsec/index.html) | Free public docs | About 1–3 hours for negotiation, selectors and operations |
+| [Chassis cluster documentation](https://www.juniper.net/documentation/us/en/software/junos/chassis-cluster-security-devices/index.html) | Free public docs | About 1–3 hours for architecture and checks |
+
+**Scope gap:** The exam page is high-level and gives Junos 24.4 as the exam baseline, not a statement that all current products use that version. ATP entitlements, supported file types, identity integrations, certificate behavior and manager/device compatibility are volatile. This guide is not a complete configuration manual or proof of live behavior.
+
+### JN0-637 — Juniper Networks Security, Professional (JNCIP-SEC)
+
+Resource details from the [JN0-637 guide](../guides/JN0-637-juniper-security-professional-jncip-sec.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to use every item.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official JN0-637 objectives](https://networking-training.hpe.com/content/user_activity_info.aspx?id=14364) | Free public page | About 25–40 minutes |
+| [Advanced Juniper Security On-Demand](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=EDU-JUN-WBT-OD-AJSEC) | Paid, listed as 4 days with labs and 365-day access; course baseline Junos 23.2; terms/price vary | 4 days as listed; compare course scope and older baseline |
+| [Open Learning — Advanced Juniper Security](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=13511) | Listing advertises $0 and six months; lab access is not confirmed; baseline Junos 23.2 | 4 days as listed; verify current enrollment and lab terms |
+| [Junos security documentation](https://www.juniper.net/documentation/us/en/software/junos/security-services/index.html) | Free public docs | About 3–5 hours for selected advanced topics |
+| [Junos IPsec documentation](https://www.juniper.net/documentation/us/en/software/junos/vpn-ipsec/index.html) | Free public docs | About 2–4 hours for advanced VPN concepts |
+
+**Scope gap:** The official page's Junos 22.2/Security Director 22.1 baseline is old. Validate every command, product integration and feature against the current platform release. This guide intentionally does not translate the older blueprint into present-day production instructions. No lab execution or human review is claimed.
+
+### JPR-935 — Juniper Networks Security, Expert (JNCIE-SEC)
+
+Resource details from the [JPR-935 guide](../guides/JPR-935-juniper-security-expert-jncie-sec.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to use every item.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [JPR-935 official exam objectives](https://networking-training.hpe.com/content/user_activity_info.aspx?id=14365) | Free public page | About 30–45 minutes to convert outcomes into a checklist |
+| [JNCIE-SEC Self-Study Bundle](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=11036&sf99695175=1) | Official bundle listing; purchase and region terms must be confirmed; includes lab-related preparation per issuer | Use the issuer's current listed duration; no separate study-time estimate published |
+| [Juniper Security On-Demand](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=10925) | Paid official course listing; page advertises labs and 365-day access; verify current price, enrollment and regional availability before purchase | 4 days as listed on the checked page; reserve additional time for lab work |
+| [Junos Security Services](https://www.juniper.net/documentation/us/en/software/junos/security-services/index.html) | Free public documentation | About 3–5 hours for selected topics |
+| [IDP signature database guidance](https://www.juniper.net/documentation/us/en/software/junos/idp-policy/topics/topic-map/security-idp-signature-database.html) and [Application Security guide](https://www.juniper.net/documentation/us/en/software/junos/application-identification/application-identification.pdf) | Free public docs; verify software and hardware support for the target stack | About 2–4 hours for selected signature, SSL proxy and service-dependency topics |
+| [Security Director Cloud SRX use case](https://www.juniper.net/documentation/us/en/software/jvd/jvd-data-center-ngfw-use-case/jvd-data-center-ngfw-use-case.pdf) | Free public architecture example; not a universal configuration recipe | About 1–2 hours to map discovery, policy and telemetry boundaries |
+| [Junos VPN/IPsec documentation](https://www.juniper.net/documentation/us/en/software/junos/vpn-ipsec/index.html) | Free public documentation | About 2–4 hours for selected topics |
+| [Chassis cluster documentation](https://www.juniper.net/documentation/us/en/software/junos/chassis-cluster-security-devices/index.html) | Free public documentation | About 2–4 hours for design and operational checks |
+
+**Scope gap:** HPE publishes high-level task outcomes and an exam software stack, but does not document current lab image parity or every task's weighting. This guide is a practice framework only. Confirm exact stack, policies and booking details with HPE before treating any workflow as current exam behavior.
+
+### JN0-224 — Juniper Networks Automation and DevOps, Associate (JNCIA-DevOps)
+
+Resource details from the [JN0-224 guide](../guides/JN0-224-juniper-devops-associate-jncia-devops.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to use every item.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [JN0-224 HPE brochure and objectives](https://www.hpe.com/psnow/downloadDoc/Automation%20and%20DevOps%2C%20Associate%20%28JNCIA-DevOps%29-a00151423enw.pdf?contentDisposition=attachment&deepLink=&form=false&hf=regular&id=a00151423enw&isFutureVersion=true&isLinearized=false&originalObjectName=&prelaunchSection=&preview=false&print=&r=&section=&softrollSection=&ver=1) | Free public HPE PDF; contains a code typo (`JNO-224`) in the exam-details page | About 20–30 minutes |
+| [Junos automation documentation](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/index.html) | Free public documentation | About 2–4 hours for selected topics |
+| [Junos PyEZ documentation](https://www.juniper.net/documentation/us/en/software/junos-pyez/) | Free public documentation | About 2–3 hours for connection/configuration examples |
+| [PyEZ connection troubleshooting](https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/task/junos-pyez-connection-errors-troubleshooting.html) and [configuration troubleshooting](https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/task/junos-pyez-configuration-errors-troubleshooting.html) | Free public references | About 45–90 minutes to compare failure classes and write a safe retry/verification plan |
+| [NETCONF and XML API overview](https://www.juniper.net/documentation/us/en/software/junos/netconf/topics/concept/netconf-xml-protocol-and-junos-api-overview.html) and [REST API Explorer example](https://www.juniper.net/documentation/us/en/software/junos/rest-api/topics/example/rest-api-explorer-example.html) | Free public references; supported formats and methods vary by device/release | About 1–2 hours to trace one read-only RPC and inspect its XPath/API response |
+| [Junos REST API documentation](https://www.juniper.net/documentation/us/en/software/junos/rest-api/) | Free public documentation | About 1–2 hours for API concepts and examples |
+| [Official Juniper curriculum](https://learningportal.juniper.net/juniper/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=20) | Public course map; exact purchase and lab access vary | Course duration depends on current option; check listing |
+
+**Scope gap:** The flyer is versioned to Python 3.8.10, PyEZ 2.6.3 and Junos 24.2. Confirm current package/runtime and device support before running examples. This guide omits executable scripts because behavior was not tested against an authorized device.
+
+### JN0-423 — Juniper Networks Automation and DevOps, Specialist (JNCIS-DevOps)
+
+Resource details from the [JN0-423 guide](../guides/JN0-423-juniper-devops-specialist-jncis-devops.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to use every item.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official JN0-423 flyer](https://www.juniper.net/content/dam/www/assets/flyers/us/en/automation-and-devops-specialist-jncis-devops.pdf) | Free public flyer | About 20–30 minutes |
+| [Junos automation docs](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/index.html) | Free public docs | About 2–4 hours for selected script topics |
+| [Junos telemetry docs](https://www.juniper.net/documentation/us/en/software/junos/interfaces-telemetry/topics/topic-map/telemetry-interface-overview.html) | Free public docs | About 2–3 hours for model and transport concepts |
+| [Understanding Junos telemetry](https://www.juniper.net/documentation/us/en/software/junos/interfaces-telemetry/topics/concept/understanding-network-telemetry.html) and [gNMI Subscribe RPC](https://www.juniper.net/documentation/us/en/software/junos/interfaces-telemetry/topics/concept/subscribe-rpc.html) | Free public references; sensor and subscription support vary by release/platform | About 1–2 hours to trace one model path and compare one-shot and streamed data |
+| [Juniper Platform Automation and NetDevOps course outline](https://learningportal.juniper.net/juniper/resources/documents/course_descriptions/datasheets/Juniper%20Platform%20Automation%20and%20NetDevOps%20%28JAUT%29.pdf) | Official course outline; enrollment and lab access depend on current offer/region | About 30–45 minutes to inspect relevant modules; any course runtime is separate |
+| [Juniper learning-path curriculum](https://learningportal.juniper.net/juniper/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=20) | Public course map; course purchase/lab access varies | Mapped courses list 4–5 days; confirm exact current listing |
+| [Juniper Ansible collection](https://github.com/Juniper/ansible-junos-stdlib) | Public Juniper-maintained source and examples; collection license applies | About 3–6 hours for a lab playbook and result review; verify supported Ansible/Junos releases |
+| [Juniper Terraform walkthrough](https://github.com/Juniper/junos-terraform/blob/master/README-ansible.md) | Public Juniper-maintained repository walkthrough; dependencies and lab devices may be required | About 4–8 hours including setup; this is a repository-specific workflow, not general compatibility evidence |
+| [Terraform documentation](https://developer.hashicorp.com/terraform/docs) | Free public docs | About 2–3 hours for plan/state/provider basics |
+
+**Scope gap:** The blueprint's 24.4 baseline and tools named in the flyer do not establish today's support matrix. Verify Junos, Python, Ansible collections, provider and model versions before running examples. This limited guide does not provide a production automation recipe.
+
+### JN0-253 — Juniper Networks Mist AI, Associate (JNCIA-MistAI)
+
+Resource details from the [JN0-253 guide](../guides/JN0-253-juniper-mist-ai-associate-jncia-mistai.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to use every item.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official JN0-253 objectives](https://networking-training.hpe.com/content/user_activity_info.aspx?id=14358) | Free public HPE page | About 25–40 minutes |
+| [Mist product documentation](https://www.juniper.net/documentation/product/us/en/mist/) | Free public docs | About 3–5 hours for selected Assurance, API and location topics |
+| [Open Learning — Mist AI Associate](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=EDU-JUN-WBT-JOL-JNCIA-MISTAI-01) | Listing references six-month access; full-course purchase/price terms are not confirmed | Use current listing; no independent hours estimate |
+| [Mist Wi-Fi Assurance overview](https://www.juniper.net/documentation/us/en/software/mist/mist-wireless/topics/topic-map/wireless-network-overview.html) | Free public docs | About 1–2 hours |
+| [Mist API documentation](https://www.juniper.net/documentation/product/us/en/mist/api/) | Free public docs; do not use real credentials for study | About 1–3 hours |
+
+**Scope gap:** The published objective map and product pages cannot freeze the rapidly changing cloud UI, regional cloud endpoints, subscription gates, API schema or hardware/firmware support. Check exact current documentation for any operational action. No cloud behavior or lab result is claimed.
+
+### JN0-214 — Juniper Networks Cloud, Associate (JNCIA-Cloud)
+
+Resource details from the [JN0-214 guide](../guides/JN0-214-juniper-cloud-associate-jncia-cloud.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to use every item.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official JN0-214 objectives](https://networking-training.hpe.com/content/user_activity_info.aspx?id=14348) | Free public HPE page; version baseline is dated | About 25–40 minutes |
+| [Contrail Networking documentation](https://www.juniper.net/documentation/product/us/en/contrail-networking/) | Free public docs; product route can change | About 2–4 hours for selected concepts |
+| [OpenStack documentation](https://docs.openstack.org/) | Free public docs; use release-specific material | About 2–3 hours for networking concepts |
+| [Kubernetes documentation](https://kubernetes.io/docs/) | Free public docs; current versions differ from exam baseline | About 2–4 hours for networking fundamentals |
+| [HPE Juniper current exam list](https://www.hpe.com/psnow/downloadDoc/HPE%20Discover%202026%20-%20Technical%20certification%20exams-a00147895enw.pdf) | Free public PDF | About 15–25 minutes to check current listing context |
+
+**Scope gap:** The listed software context is old and the credential is grouped as an additional item in the current framework. The exam/test-provider listings support current catalog presence but not regional bookability. This guide teaches dated concepts only and makes no claim about current Contrail, OpenStack or Kubernetes deployment behavior.
+
+### JN0-1103 — Juniper Networks Design, Associate (JNCIA-Design)
+
+Resource details from the [JN0-1103 guide](../guides/JN0-1103-juniper-design-associate-jncia-design.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to use every item.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official JN0-1103 objectives](https://networking-training.hpe.com/content/user_activity_info.aspx?id=14353) | Free public page | About 25–40 minutes |
+| [Juniper Networks Design Fundamentals On-Demand](https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=13728) | Paid listing; 3 days, labs and 365-day access advertised; verify regional terms | 3 days as listed |
+| [Juniper Design Fundamentals course outline](https://learningportal.juniper.net/juniper/resources/documents/course_descriptions/datasheets/Juniper%20Networks%20Design%20Fundamentals%20%28JNDF%29.pdf) | Public course description | About 30–60 minutes |
+| [Junos EVPN-VXLAN documentation](https://www.juniper.net/documentation/us/en/software/junos/evpn-vxlan/index.html) | Free public technical docs | About 2–4 hours for selected design concepts |
+| [Juniper certification curriculum](https://learningportal.juniper.net/juniper/resources/documents/learning-paths/certification-paths-by-credential.pdf#page=24) | Public curriculum map | About 20–30 minutes |
+
+**Scope gap:** The public objectives enumerate design considerations but do not publish universal sizing values, required architectures or product selections. Real designs need current requirements, validated vendor limits, site data and qualified review. No architecture has been tested or endorsed.
+
+### D-PDM-DY-01 — Dell PowerProtect Data Manager Deploy
+
+Resource details from the [D-PDM-DY-01 guide](../guides/d-pdm-dy-01-dell-powerprotect-data-manager-deploy.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access, edition and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official exam page and scope](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PDM-DY-01) | Public Dell issuer page; appointment and regional seats remain unverified. | About 20–40 minutes to annotate the weighted map (library estimate). |
+| [PowerProtect Data Manager Info Hub](https://www.dell.com/support/kbdoc/en-us/000196987/dell-powerprotect-data-manager-info-hub-product-documents-and-information) | Public Dell product documentation; choose 19.22 references for exam-baseline study and current references for live work. | About 4–8 hours to map selected pages to the five weighted domains (library estimate). |
+| [PowerProtect Data Manager implementation and administration course](https://learningdev.dell.com/content/dell/en-us/home/training/data-protection/powerprotect-data-manager.html) | Dell Learning course catalog lists paid/credit-based options; schedule, course runtime and current release match vary. | Use the current course listing; no stable runtime was confirmed. |
+
+**Scope gap:** Learning resources and current product documentation do not prove complete exam coverage. Current Dell page lists this exam, English/French, a voucher route and a PowerProtect Data Manager 19.22 familiarity baseline. Region-specific seats were not checked. Exam page names PowerProtect Data Manager 19.22. Preserve this exam baseline separately from current product releases. No recalled or live exam questions are used.
+
+### D-PCR-DY-02 — Dell PowerProtect Cyber Recovery Deploy
+
+Resource details from the [D-PCR-DY-02 guide](../guides/d-pcr-dy-02-dell-powerprotect-cyber-recovery-deploy.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access, edition and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official exam page and scope](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PCR-DY-02) | Public Dell issuer page; verify the -02 exam route and current regional terms. | About 20–40 minutes to annotate the three weighted domains (library estimate). |
+| [PowerProtect Cyber Recovery Design and Administration](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESDPSS03390%26mod%3DClassroom) | Paid Dell course; product-aligned current resource, not a confirmed -02-specific training recommendation. | 24 hours as listed; schedule and access depend on Dell Learning. |
+| [CyberSense for Cyber Recovery Administration](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESDPSD05304%26mod%3DOn+Demand+Class) | Paid on-demand Dell training; supports CyberSense administration/monitoring, not all deployment tasks. | 3h30 as listed. |
+| [PowerProtect Cyber Recovery Administration Lab](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESDPSD03594%26mod%3DOn+Demand+Lab) | Paid on-demand Dell lab; isolate test data and credentials, verify release and availability. | 8 hours as listed; not executed for this guide. |
+
+**Scope gap:** Learning resources and current product documentation do not prove complete exam coverage. Dell lists D-PCR-DY-02 as current. Its D-PCR-DY-01 page says the predecessor retired November 12, 2026 and -02 became available November 13, 2026. Do not reuse predecessor objectives as the current blueprint. Current D-PCR-DY-02 public objective table; companion technical sources include Cyber Recovery 20.3 and PPDM Cyber Recovery 19.20 documents, which are not proof of the exam's exact supported integration stack. No recalled or live exam questions are used.
+
+### NS0-950 — NetApp Certified Cyber Resiliency Expert
+
+Resource details from the [NS0-950 guide](../guides/NS0-950-netapp-certified-cyber-resiliency-expert.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access, edition and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NS0-950 exam page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/certified-cyber-resiliency/) | Public NetApp issuer scope and Register Now route. Current exam details may change. | About 30–45 minutes to annotate all eight domains and reconcile the scenario map (library estimate). |
+| [Cyber Resilience Solutions Fundamentals](https://learningcenter.netapp.com/content/public/production/course_descriptions/STRSW-WBM-NCRSF_CourseDescription.pdf) | Official public course description, dated 2025-12-05; NetApp account/course registration may be required. Covers a subset of storage security, protection, backup and DR. | 1 hour as published. |
+| [ONTAP Cyber Resilience Administration skill path](https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/ontap-cyber-resilience-administration/) | Official path. Free introductory material plus paid/region-dependent instructor-led training; ONTAP-focused and not complete exam coverage. | 10-minute introduction + 1-hour fundamentals; optional instructor-led course is 3 days/36 training units. |
+| [Cyber Resilience webinar](https://www.netapp.com/forms/cyber-resilience/) | Free registration/on-demand overview; high-level context without objective-level practice. | About 45–60 minutes (library estimate; issuer did not publish a duration). |
+
+**Scope gap:** Learning resources and current product documentation do not prove complete exam coverage. Current NetApp exam page exposes a Register Now route. It lists 90 minutes and 60 questions subject to change; actual eligibility and appointment availability are account/region-specific. Current NetApp exam overview captured 2026-12-23; the issuer does not publish a named product release baseline in this public objective table. No recalled or live exam questions are used.
+
+### D-ISM-FN-02 — Dell Information Systems and Management Foundations
+
+Resource details from the [D-ISM-FN-02 guide](../guides/d-ism-fn-02-dell-information-systems-management-foundations.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access, edition and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official D-ISM-FN-02 exam page](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-ISM-FN-02) | Public Dell issuer page with the current weighted five-domain scope; verify booking and language terms. | About 30–45 minutes to annotate the map (library estimate). |
+| [SNIA storage-networking primer](https://www.snia.org/education/storage_networking_primer/san/what_san) | Public vendor-neutral foundation for SAN, Fibre Channel and storage networking; standards and product compatibility must be checked separately. | About 2–4 hours for the linked concept sections (library estimate). |
+| [Dell Information Storage and Management v5](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESOCMS03293%26mod%3DVirtual+Class) | Official Dell course description covers modern infrastructure, storage, networking, continuity, security and management. The catalog lists 40 hours, while the linked US page did not show an available US schedule in this review. Confirm regional access and dates; this broad course does not establish exact -02 objective mapping. | 40 hours listed in Dell catalog; schedule and regional availability vary, and this course is not proof of exact -02 objective mapping. |
+| [Dell PowerStore architecture and file-capability references](https://www.dell.com/en-us/infohub/articles/dell-powerstore-introduction-to-gen-1-gen-2-platforms) | Public Dell examples for unified block/file/vVol architecture and NAS concepts; product-specific, not complete exam coverage. | About 1–2 hours to compare selected concepts (library estimate). |
+
+**Scope gap:** Learning resources and current product documentation do not prove complete exam coverage. Dell lists D-ISM-FN-02 as current; the predecessor D-ISM-FN-01 retired October 15, 2026 and -02 became available October 16, 2026. Keep the v2 objective map distinct from older course/exam PDFs. Current D-ISM-FN-02 page captured 2026-12-23. This guide uses the published five-domain foundational map; product examples are illustrative and release-sensitive. No recalled or live exam questions are used.
+
+### NS0-701 — NetApp Cloud and Storage Services Engineer Professional
+
+Resource details from the [NS0-701 guide](../guides/NS0-701-certified-professional-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access and version before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NS0-701 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/certified-professional/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official product documentation](https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/concept-cvo-automation.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
+
+**Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
+
+### NS0-529 — NetApp Implementation Engineer — Data Protection Specialist
+
+Resource details from the [NS0-529 guide](../guides/NS0-529-data-protection-specialist-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access and version before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NS0-529 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/data-protection-specialist/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official product documentation](https://docs.netapp.com/us-en/data-services-backup-recovery/br-reference-limitations.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
+
+**Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
+
+### NS0-604 — NetApp Hybrid Cloud Architect
+
+Resource details from the [NS0-604 guide](../guides/NS0-604-cloud-architect-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access and version before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NS0-604 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/cloud-architect/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official product documentation](https://docs.netapp.com/us-en/ontap/snapmirror-active-sync/architecture-concept.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
+
+**Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
+
+### NS0-305 — NetApp Hybrid Cloud Administrator
+
+Resource details from the [NS0-305 guide](../guides/NS0-305-hybrid-cloud-administrator-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access and version before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NS0-305 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/hybrid-cloud-administrator/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official product documentation](https://docs.netapp.com/us-en/console-setup-admin/task-installing-linux.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
+
+**Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
+
+### NS0-516 — NetApp Implementation Engineer — SAN Specialist, E-Series
+
+Resource details from the [NS0-516 guide](../guides/NS0-516-implementation-engineer-eseries-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access and version before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NS0-516 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/implementation-engineer-eseries/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official product documentation](https://docs.netapp.com/us-en/e-series-santricity/sm-storage/how-pools-and-volume-groups-work.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
+
+**Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
+
+### NS0-185 — NetApp Storage Installation Engineer, ONTAP
+
+Resource details from the [NS0-185 guide](../guides/NS0-185-storage-installation-engineer-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access and version before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NS0-185 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/storage-installation-engineer/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official product documentation](https://docs.netapp.com/us-en/ontap-systems/get-up-and-run.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
+
+**Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
+
+### NS0-194 — NetApp Certified Support Engineer / Support Engineer ONTAP
+
+Resource details from the [NS0-194 guide](../guides/NS0-194-support-engineer-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access and version before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NS0-194 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/support-engineer/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official product documentation](https://docs.netapp.com/us-en/active-iq/concept_report_types.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
+
+**Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
+
+### NS0-404 — NetApp Hybrid Cloud Implementation Engineer
+
+Resource details from the [NS0-404 guide](../guides/NS0-404-implementation-engineer-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access and version before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NS0-404 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/implementation-engineer/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official product documentation](https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/concept-cvo-automation.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
+
+**Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
+
+### NS0-177 — Cisco and NetApp FlexPod Design Specialist
+
+Resource details from the [NS0-177 guide](../guides/NS0-177-flexpod-design-specialist-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access and version before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NS0-177 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/flexpod-design-specialist/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official product documentation](https://docs.netapp.com/us-en/flexpod/fp-def/dc-tech-spec_supported_versus_validated_flexpod_configurations.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
+
+**Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
+
+### NS0-176 — Cisco and NetApp FlexPod Implementation and Administration Specialist
+
+Resource details from the [NS0-176 guide](../guides/NS0-176-flexpod-implementation-administration-specialist-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm current access and version before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NS0-176 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/flexpod-implementation-administration-specialist/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official product documentation](https://docs.netapp.com/us-en/flexpod/fp-def/dc-tech-spec_solution_overview.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
+
+**Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
+
+### NCM-MCI — Nutanix Certified Master – Multicloud Infrastructure
+
+Resource details from the [NCM-MCI guide](../guides/NCM-MCI-ncm-mci-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm access, release and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCM-MCI page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-ncm-mci) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
+| [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Prism-Central-Guide-vpc_7_6%3Aportal-full-page-view-html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
+| [Official learning resource](https://www.nutanix.com/support-services/training-certification/training/nutanix-multicloud-infrastructure-design) | Official Nutanix Multicloud Infrastructure Design course route; enrollment, schedule and duration depend on region/account. Not a substitute for the NCM-MCI live lab or an exact exam map. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+
+**Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
+
+### NCP-CN — Nutanix Certified Professional – Cloud Native
+
+Resource details from the [NCP-CN guide](../guides/NCP-CN-ncp-cn-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm access, release and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCP-CN page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-native) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
+| [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_17%3Atop-get-started-nkp-t.html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
+| [Official learning resource](https://www.nutanix.com/en_gb/support-services/training-certification/training/course-details-nutanix-kubernetes-platform-administration) | Official NKP Administration course page; access, format, duration and current release are not established here. It recommends Kubernetes familiarity; course topics do not expand exam scope. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+
+**Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
+
+### NCP-NS — Nutanix Certified Professional – Network & Security
+
+Resource details from the [NCP-NS guide](../guides/NCP-NS-ncp-ns-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm access, release and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCP-NS page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-network-security) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
+| [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Flow-Virtual-Networking-Guide-Flow-Controller-v7_5%3Aportal-full-page-view-html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
+| [Official learning resource](https://www.nutanix.com/en_gb/support-services/training-certification/training/course-details-nutanix-network-and-security-administration) | Official Network & Security Administration course; regional seats/schedule and duration require current portal confirmation. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+
+**Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
+
+### NCP-US — Nutanix Certified Professional – Unified Storage
+
+Resource details from the [NCP-US guide](../guides/NCP-US-ncp-us-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm access, release and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCP-US page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-unified-storage) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
+| [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Files-v5_4%3ANutanix-Files-v5_4) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
+| [Official learning resource](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-unified-storage-administration) | Official Unified Storage Administration course; regional delivery/price and stable duration were not confirmed. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+
+**Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
+
+### NCP-MCA — Nutanix Certified Professional – Multicloud Automation
+
+Resource details from the [NCP-MCA guide](../guides/NCP-MCA-ncp-mca-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm access, release and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCP-MCA page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-automation) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
+| [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Self-Service-Admin-Operations-Guide%3Anuc-components-marketplace-overview-c.html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
+| [Official learning resource](https://www.nutanix.com/support-services/training-certification/training/nutanix-multicloud-automation-administration) | Official NMCAA course route; schedule, access and duration require current regional confirmation. Product naming/version is not the same as exam version. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+
+**Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
+
+### NCP-DB — Nutanix Certified Professional – Database Automation
+
+Resource details from the [NCP-DB guide](../guides/NCP-DB-ncp-db-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm access, release and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCP-DB page](https://www.nutanix.com/en_sg/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-database-automation-v6-10) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
+| [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-NDB-User-Guide) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
+| [Official learning resource](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-database-management-and-automation) | Official NDMA page lists 16-hour self-paced and 2-day instructor-led formats; seat price/availability and current 7.5 alignment need confirmation. It is NDB administration, not database-engine administration. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+
+**Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
+
+### NCP-CI-AWS — Nutanix Certified Professional – Cloud Integration – AWS
+
+Resource details from the [NCP-CI-AWS guide](../guides/NCP-CI-AWS-ncp-ci-aws-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm access, release and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCP-CI-AWS page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-aws) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
+| [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Clusters-AWS%3Aaws-clusters-aws-requirements-c.html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
+| [Official learning resource](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-aws-administration-nc2a-aws) | Official NC2 AWS Administration course page states 16-hour self-paced training; paid seat and region. Course detail references older 6.7 exam content, so do not treat it as exact 6.10 alignment. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+
+**Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
+
+### NCP-CI-AZURE — Nutanix Certified Professional – Cloud Integration – Azure
+
+Resource details from the [NCP-CI-AZURE guide](../guides/NCP-CI-AZURE-ncp-ci-azure-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm access, release and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCP-CI-AZURE page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-azure) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
+| [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Cloud-Clusters-Azure%3Anc2-clusters-azure-regions-c.html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
+| [Official learning resource](https://www.nutanix.com/en_au/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-azure-administration-nc2a-azure) | Official NC2 Azure course; seat-based regional delivery. Stable duration was not confirmed. The course page references older 6.7 content, not proof of 6.10 alignment. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+
+**Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
+
+### NCP-EUC — Nutanix Certified Professional – End-User Computing
+
+Resource details from the [NCP-EUC guide](../guides/NCP-EUC-ncp-euc-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm access, release and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCP-EUC page](https://www.nutanix.com/en_au/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-ncp-euc) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
+| [Official product documentation](https://www.nutanix.com/content/dam/nutanix/en/resources/misc/sko-daas-definitive-guide.pdf) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
+| [Official learning resource](https://www.nutanix.com/support-services/training-certification/training/course-details-euc-administration-neuca) | Official NEUCA course route; current release alignment, duration and regional delivery need confirmation. Public detailed Frame material found in this research is dated 2021 and is context only. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+
+**Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
+
+### NCX-MCI — Nutanix Certified Expert – Multicloud Infrastructure
+
+Resource details from the [NCX-MCI guide](../guides/NCX-MCI-npx-mci-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm access, release and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCX-MCI page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-expert-multicloud-infrastructure) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
+| [Official product documentation](https://portal.nutanix.com/page/documents/solutions/details?targetId=NVD-2174-Hybrid-Cloud-6-5-Mid-Market-Design%3ANVD-2174-Hybrid-Cloud-6-5-Mid-Market-Design) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
+| [Official learning resource](https://www.nutanix.com/support-services/training-certification/training/nutanix-multicloud-infrastructure-design) | Official NMCID design course, four-day instructor-led per public course page; price/schedule on request. Training and private templates are not reproduced. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+
+**Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
+
+### NPX — Nutanix Platform Expert
+
+Resource details from the [NPX guide](../guides/NPX-npx-platform-expert-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to use every resource. Confirm access, release and regional availability before planning.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NPX page](https://www.nutanix.com/support-services/training-certification/certifications/nutanix-platform-expert) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
+| [Official product documentation](https://portal.nutanix.com/page/documents/solutions/details?targetId=NVD-2174-Hybrid-Cloud-6-5-Mid-Market-Design%3ANVD-2174-Hybrid-Cloud-6-5-Mid-Market-Design) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
+| [Official learning resource](https://www.nutanix.com/support-services/training-certification/training/nutanix-multicloud-infrastructure-design) | Official NMCID course is a public design-learning route, not proof of NPX acceptance criteria. Schedule/pricing are regional/on-request. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+
+**Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
+
+### GITLAB-FUNDAMENTALS — GitLab Certified Fundamentals Associate
+
+Resource details from the [GITLAB-FUNDAMENTALS guide](../guides/GITLAB-FUNDAMENTALS-gitlab-certified-fundamentals-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to consume every resource. Time ranges marked as library estimates are planning aids, not vendor durations.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official exam page](https://university.gitlab.com/courses/gitlab-certified-fundamentals-associate) | Exam task list and weighted outline; registration terms can change. | About 30–45 minutes to annotate scope (library estimate). |
+| [GitLab Fundamentals self-paced route](https://university.gitlab.com/pages/getting-started) | Free/self-paced path; account and lab access may be required. Not the exam blueprint. | About 20–30 minutes to review route (library estimate). |
+| [First pipeline tutorial](https://docs.gitlab.com/ci/quick_start/) | First-party documentation; hands-on needs a suitable project and runner. | About 45–75 minutes for reading plus a disposable pipeline (library estimate). |
+| [GitLab application security overview](https://docs.gitlab.com/user/application_security/) | First-party docs; scanners and reports vary by plan/version/project. | About 30–60 minutes to map scan types and evidence (library estimate). |
+
+**Scope gap:** The public topics list is non-exhaustive, and product feature availability varies by plan, offering and version. No GitLab exam, paid course or live lab was accessed.
+
+### GITLAB-AGILE-PORTFOLIO — GitLab Certified Agile Portfolio Management Associate
+
+Resource details from the [GITLAB-AGILE-PORTFOLIO guide](../guides/GITLAB-AGILE-PORTFOLIO-gitlab-certified-agile-portfolio-management-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to consume every resource. Time ranges marked as library estimates are planning aids, not vendor durations.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official exam page](https://university.gitlab.com/courses/gitlab-certified-agile-portfolio-management-associate) | Task map, weights and current exam route. | About 30–45 minutes to annotate the published scope (library estimate). |
+| [Agile Portfolio Management self-paced path](https://university.gitlab.com/learning-paths/agile-portfolio-management) | Official learning route; sign-in/access and duration can vary. It is not the exam blueprint. | About 1–1.5 hours for linked learning and a paper exercise; library estimate, since no stable total was confirmed. |
+| [GitLab groups and permissions](https://docs.gitlab.com/user/group/) | First-party product documentation; feature tiers and role details vary. | About 30–45 minutes to review hierarchy and access cases (library estimate). |
+| [Agile sprint tutorial](https://docs.gitlab.com/tutorials/agile_sprint/) | First-party tutorial; some group/epic features need eligible tiers. | About 1–2 hours for reading and a disposable-project exercise (library estimate). |
+
+**Scope gap:** The task topics are non-exhaustive. Current objective alignment, feature entitlements and exam logistics must be checked against GitLab’s page and account route. No exam or product lab was accessed.
+
+### GITLAB-DUO-AGENT-PLATFORM — GitLab Certified Duo Agent Platform Associate
+
+Resource details from the [GITLAB-DUO-AGENT-PLATFORM guide](../guides/GITLAB-DUO-AGENT-PLATFORM-gitlab-certified-duo-agent-platform-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This list is a starting point, not a complete list or a requirement to consume every resource. The exam map remains a public-scope summary only; time ranges marked as library estimates are planning aids, not vendor durations.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [GitLab certification page](https://university.gitlab.com/pages/certifications) | Current public purpose summary; detailed objective weights were not exposed. | About 20–30 minutes to annotate the summary and gap (library estimate). |
+| [Introduction course](https://university.gitlab.com/courses/introduction-to-gitlab-duo-agent-platform) | Official self-paced learning route; publisher states 35 minutes including lab. Course outcomes do not define exam scope. | 35 minutes published; reserve 45–60 minutes for lab/notes if access permits. |
+| [Duo Agent Platform documentation](https://docs.gitlab.com/user/duo_agent_platform/) | First-party product behavior; plan, model, offering and release limits apply. | About 45–75 minutes for overview, agent/flow and session sections (library estimate). |
+| [MCP documentation](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/) | First-party client/server and access-control explanation; feature state is version-sensitive. | About 25–40 minutes to trace roles and note experimental boundaries (library estimate). |
+
+**Scope gap:** No detailed exam objective map or weights were visible in public sources inspected on 2026-12-23. Do not infer exam coverage from product docs or the intro course. No exam, account-only material, live model, MCP integration, product or lab was accessed.
+
+### ATLASSIAN-CONFLUENCE-ESSENTIALS — Confluence Essentials
+
+Resource details from the [ATLASSIAN-CONFLUENCE-ESSENTIALS guide](../guides/ATLASSIAN-CONFLUENCE-ESSENTIALS-atlassian-confluence-essentials.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to consume every resource. Time estimates are library estimates unless a publisher duration is stated.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Confluence Essentials credential page](https://community.atlassian.com/learning/landing/certification-detail/confluence-essentials) | Current exam role summary and scheduling route; detailed objectives not visible. | About 20–30 minutes to annotate scope and gaps (library estimate). |
+| [Confluence Essentials prep collection](https://community.atlassian.com/learning/collection/certification-prep/confluence-essentials-prep) | Free on-demand prep route may require an Atlassian Community account; no total duration published. | About 45–90 minutes for the public summary and selected docs (library estimate). |
+| [Create, edit and publish a page](https://support.atlassian.com/confluence-cloud/docs/create-edit-and-publish-a-page/) | First-party product docs; check current Cloud plan and permissions. | About 20–30 minutes to review lifecycle and permission steps (library estimate). |
+| [Whiteboards](https://support.atlassian.com/confluence-cloud/docs/create-and-edit-confluence-whiteboards/) | First-party docs; unavailable in Atlassian Government and other controls may vary. | About 20–30 minutes to review access and linking concepts (library estimate). |
+
+**Scope gap:** Public sources inspected on 2026-12-23 did not show detailed current exam objectives or weights. Do not treat the 2024 announcement or the product docs as a complete blueprint. No Confluence tenant, exam or lab was accessed.
+
+### ATLASSIAN-JIRA-ESSENTIALS — Jira Essentials
+
+Resource details from the [ATLASSIAN-JIRA-ESSENTIALS guide](../guides/ATLASSIAN-JIRA-ESSENTIALS-atlassian-jira-essentials.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to consume every resource. Times below are estimates unless noted.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Jira Essentials certification page](https://community.atlassian.com/learning/landing/certification-detail/jira-software-essentials) | Current role summary and exam route; detailed objectives not visible. | About 20–30 minutes to annotate public scope (library estimate). |
+| [Jira Essentials prep collection](https://community.atlassian.com/learning/collection/certification-prep/jira-software-essentials-prep) | Official prep route; no total duration published. Account/access terms may change. | About 60–90 minutes for selected material and paper exercise (library estimate). |
+| [Jira work item documentation](https://support.atlassian.com/jira-software-cloud/docs/what-is-a-work-item/) | First-party current terminology and behavior. | About 20–30 minutes (library estimate). |
+| [Kanban board documentation](https://support.atlassian.com/jira-software-cloud/docs/create-a-kanban-board-based-on-projects/) | First-party board behavior; rollout and permissions vary. | About 25–40 minutes to inspect filters/status mapping (library estimate). |
+| [Jira live training](https://community.atlassian.com/learning/team-training/course%3A15697694) | Optional scheduled instructor-led route; published session duration is four hours. It is not the exam blueprint. | Four hours published, excluding any team scheduling or practice time. |
+
+**Scope gap:** Public text inspected on 2026-12-23 did not expose a detailed exam objective table or weights. Do not infer those from training or third-party reports. No Jira tenant, exam, Rovo instance or lab was accessed.
+
+### ATLASSIAN-JSM-AGENT-ESSENTIALS — Jira Service Management Agent Essentials
+
+Resource details from the [ATLASSIAN-JSM-AGENT-ESSENTIALS guide](../guides/ATLASSIAN-JSM-AGENT-ESSENTIALS-atlassian-jira-service-management-agent-essentials.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to consume every resource. Time ranges are library estimates unless marked as publisher-stated.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Agent Essentials certification page](https://community.atlassian.com/learning/landing/certification-detail/jira-service-management-agent-essentials) | Public role summary and exam route; no detailed current objective table visible. | About 20–30 minutes to annotate scope and gap (library estimate). |
+| [JSM Agent Essentials prep collection](https://community.atlassian.com/learning/collection/certification-prep/jira-service-management-agent-essentials-prep) | Official on-demand route; account/access terms may apply. | About 45 minutes published across listed prep-resource modules, plus 30–60 minutes for a paper case (library estimate). |
+| [Requests and issues](https://support.atlassian.com/jira-service-management-cloud/docs/what-are-issues-and-requests/) | First-party docs; current product terms and subscription features apply. | About 20–30 minutes (library estimate). |
+| [Queues](https://support.atlassian.com/jira-service-management-cloud/docs/what-are-queues/) | First-party agent workflow documentation. | About 15–25 minutes to inspect queue/filter concepts (library estimate). |
+| [Create an SLA](https://support.atlassian.com/jira-service-management-cloud/docs/create-an-sla/) | First-party docs; feature access depends on subscription and configuration. | About 20–30 minutes (library estimate). |
+
+**Scope gap:** The current public page gives a role summary but not a detailed exam objective map or weights. The 2024 issuer post is dated context. No service project, paid exam or lab was accessed.
+
+### ATLASSIAN-ROVO-FUNDAMENTALS — Rovo Fundamentals
+
+Resource details from the [ATLASSIAN-ROVO-FUNDAMENTALS guide](../guides/ATLASSIAN-ROVO-FUNDAMENTALS-atlassian-rovo-fundamentals-certificate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to consume every resource. Time estimates are publisher-stated unless marked as a library estimate.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Rovo Fundamentals certificate page](https://community.atlassian.com/learning/certifications/rovo-fundamentals) | Current role summary; no detailed objective map visible. | About 20–30 minutes to annotate scope/gaps (library estimate). |
+| [Get the most out of Rovo](https://community.atlassian.com/learning/path/get-the-most-out-of-rovo) | Free on-demand issuer path; account/feature access may vary. | 1 hour 40 minutes, publisher-listed total (25 + 30 + 45 minutes). |
+| [Explore Rovo features](https://support.atlassian.com/rovo/docs/explore-rovo-features/) | First-party product docs; current plan and rollout apply. | About 20–30 minutes (library estimate). |
+| [Agent actions](https://support.atlassian.com/rovo/docs/agent-actions/) | First-party docs; permissions and action availability vary. | About 20–30 minutes to review controls (library estimate). |
+
+**Scope gap:** No detailed objective table or weights were public in the sources inspected. Product and connected-app behavior is volatile; **VERIFY CURRENT**. No Rovo tenant, model, connector or live action was used.
+
+### ATLASSIAN-FORGE-FUNDAMENTALS — Forge Fundamentals
+
+Resource details from the [ATLASSIAN-FORGE-FUNDAMENTALS guide](../guides/ATLASSIAN-FORGE-FUNDAMENTALS-atlassian-forge-fundamentals-certificate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to consume every resource. Times are publisher-stated unless marked as a library estimate.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Forge Fundamentals certificate page](https://community.atlassian.com/learning/certifications/forge-fundamentals) | Current role summary; detailed objectives not visible. | About 20–30 minutes to annotate scope (library estimate). |
+| [Get the most out of Forge](https://community.atlassian.com/learning/path/get-the-most-out-of-forge) | Free on-demand issuer path; account/platform access may vary. | 1 hour 40 minutes, publisher-listed module total. |
+| [Forge platform overview](https://developer.atlassian.com/platform/forge/introduction/the-forge-platform/) | First-party developer docs. | About 30–45 minutes for platform architecture reading (library estimate). |
+| [Build and launch a Forge app](https://developer.atlassian.com/platform/forge/build-and-launch-your-forge-app/) | First-party developer guide; live build not required for this paper guide. | About 45–75 minutes to read and map build/deploy/install stages (library estimate). |
+
+**Scope gap:** No detailed exam task map or weights were visible on the issuer page. Product docs and the training path do not fill that exam-map gap. No developer environment, app, deployment or exam was accessed.
+
+### ATLASSIAN-LOOM-FUNDAMENTALS — Loom Fundamentals
+
+Resource details from the [ATLASSIAN-LOOM-FUNDAMENTALS guide](../guides/ATLASSIAN-LOOM-FUNDAMENTALS-atlassian-loom-fundamentals-certificate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to consume every resource. Time ranges are publisher-stated unless marked library estimate.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Loom Fundamentals certificate page](https://community.atlassian.com/learning/certifications/loom-fundamentals) | Current issuer role summary and certificate route; detailed objectives unavailable. | About 20–30 minutes to annotate scope (library estimate). |
+| [Get the most out of Loom](https://community.atlassian.com/learning/path/get-the-most-out-of-loom) | Free on-demand; feature availability can depend on subscription. | 1 hour 50 minutes, publisher-listed total. |
+| [Edit your Loom video](https://support.atlassian.com/loom/docs/edit-your-loom-video) | First-party docs; current interface/plan caveats apply. | About 20–30 minutes (library estimate). |
+| [Manage privacy and permissions](https://support.atlassian.com/loom/docs/manage-the-permissions-and-privacy-of-your-videos/) | First-party sharing/privacy docs. | About 20–30 minutes (library estimate). |
+
+**Scope gap:** No detailed public exam objective map or weights were found. No Loom account or recording was accessed. **VERIFY CURRENT** feature and plan limits.
+
+### ATLASSIAN-JSM-AI-FUNDAMENTALS — Jira Service Management with AI Fundamentals
+
+Resource details from the [ATLASSIAN-JSM-AI-FUNDAMENTALS guide](../guides/ATLASSIAN-JSM-AI-FUNDAMENTALS-atlassian-jira-service-management-with-ai-fundamentals-certificate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is a starting point, not a complete list or a requirement to consume every resource. Times are publisher-stated unless marked library estimate.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [JSM with AI Fundamentals certificate page](https://community.atlassian.com/learning/certifications/jira-service-management-with-AI-fundamentals) | Current role summary; detailed objective map not visible. | About 20–30 minutes to annotate current scope (library estimate). |
+| [Get the most out of Jira Service Management](https://community.atlassian.com/learning/path/get-the-most-out-of-jira-service-management) | Free on-demand route; account/feature access can vary. | 1 hour 35 minutes, publisher-listed module total. |
+| [Atlassian Intelligence features in JSM](https://support.atlassian.com/organization-administration/docs/atlassian-intelligence-features-in-jira-service-management/) | First-party admin docs; eligibility/plan restrictions apply. | About 20–30 minutes (library estimate). |
+| [Request Resolver execution modes](https://support.atlassian.com/jira-service-management-cloud/docs/about-execution-modes-in-request-resolver/) | First-party docs; version/plan behavior is volatile. | About 20–30 minutes (library estimate). |
+
+**Scope gap:** Detailed current certificate objectives/weights were not public in the inspected sources. The June 2026 announcement is dated supplementary context. No JSM tenant or AI feature was accessed.
+
+### ATLASSIAN-CLOUD-FUNDAMENTALS — Atlassian Cloud Fundamentals
+
+Resource details from the [ATLASSIAN-CLOUD-FUNDAMENTALS guide](../guides/ATLASSIAN-CLOUD-FUNDAMENTALS-atlassian-cloud-fundamentals-certificate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. Course durations are publisher-listed where stated; reading estimates are library estimates.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Atlassian Cloud Fundamentals certificate](https://community.atlassian.com/learning/certifications/atlassian-cloud-fundamentals) | Issuer summary; no detailed exam map visible. | About 20–30 minutes to annotate the scope (library estimate). |
+| [Cloud Foundations preparation collection](https://community.atlassian.com/learning/collection/topic/atlassian-cloud-foundations-certification-prep-resources) | Free issuer collection; includes courses and links to additional resources. | About 2 hours 45 minutes for six listed overview courses; not a readiness estimate. |
+| [Explore Atlassian Cloud](https://community.atlassian.com/learning/course/explore-atlassian-cloud) | Free overview course. | 15 minutes, published duration. |
+| [Explore teamwork apps](https://community.atlassian.com/learning/course/explore-apps-for-teamwork) | Free overview course. | 25 minutes, published duration. |
+| [Explore software team apps](https://community.atlassian.com/learning/course/explore-apps-for-software-teams) | Free overview course. | 25 minutes, published duration. |
+| [Explore apps for strategy](https://community.atlassian.com/learning/course/explore-apps-for-strategy) | Free overview course. | 30 minutes, published duration. |
+| [Explore apps for service](https://community.atlassian.com/learning/course/explore-apps-for-service) | Free overview course. | 30 minutes, published duration. |
+| [Explore platform solutions](https://community.atlassian.com/learning/course/explore-solutions-available-across-atlassian-cloud-apps) | Free overview course. | 40 minutes, published duration. |
+
+**Scope gap:** The current public issuer page does not expose detailed exam objectives or weights. This guide is a broad orientation only. No tenant, paid plan, exam or live product workflow was accessed.
+
+### D-PDD-OE-01 — Dell PowerProtect Data Domain Operate
+
+Resource details from the [D-PDD-OE-01 guide](../guides/d-pdd-oe-01-dell-powerprotect-data-domain-operate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. Published times are distinguished from library reading estimates.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Dell exam page](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PDD-OE-01) | Current issuer identity and objective map; regional appointment availability is unverified. | About 20–30 minutes to annotate the four domains (library estimate). |
+| [Dell product documentation](https://www.dell.com/support/kbdoc/en-us/000130388/powerprotect-and-data-domain-hardware-documents) | First-party technical reference; select a release matched to the target environment. | About 60–90 minutes to locate the relevant admin/integration sections (library estimate). |
+
+**Scope gap:** The source packet does not confirm an appointment in a specific region or live technical behavior. Use the current issuer page and version-matched product documentation. No commercial exam material was used.
+
+### D-NWR-DY-02 — Dell NetWorker Deploy
+
+Resource details from the [D-NWR-DY-02 guide](../guides/d-nwr-dy-02-dell-networker-deploy.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. Published times are distinguished from library reading estimates.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Dell exam page](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-NWR-DY-02) | Current issuer identity and objective map; regional appointment availability is unverified. | About 20–30 minutes to annotate the three domains (library estimate). |
+| [Dell product documentation](https://www.dell.com/support/kbdoc/en-us/000415792/dell-networker-19-14-info-hub) | First-party technical reference; select a release matched to the target environment. | About 60–90 minutes to map deployment and validation references (library estimate). |
+
+**Scope gap:** The source packet does not confirm an appointment in a specific region or live technical behavior. Use the current issuer page and version-matched product documentation. No commercial exam material was used.
+
+### ARUBA-ACP-CA — Aruba Certified Professional, Campus Access
+
+Resource details from the [ARUBA-ACP-CA guide](../guides/acp-ca-aruba-certified-professional-campus-access.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of worthwhile learning resources. The course facts below come from the HPE October 2026 pathway PDF and need rechecking before enrollment. They are not exam objective evidence.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [HPE Aruba certification path by credential](https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf) | Public pathway metadata; Implementing Campus Access is listed for this credential. Account, regional access and seats were not checked. | HPE lists 5 days and eLearning; verify current availability. |
+| [HPE Aruba Networking documentation](https://www.arubanetworks.com/techdocs/) | Public documentation portal; select the exact product family and release. | About 45–90 minutes to locate role-relevant documents and compare them with the exact platform/release (library estimate). |
+| [Campus access design and troubleshooting](https://www.arubanetworks.com/techdocs/VSG/docs/010-campus-design/Media/PDF/Aruba_VSG_Campus-Design.pdf#page=80) | Related product/design context only; its version boundary and non-blueprint role are stated above. | About 30–60 minutes to annotate the relevant concepts (library estimate). |
+| [HPE credential description](https://certification-learning.hpe.com/tr/datacard/Certification/ACP-CamAcss) | Issuer role/skill summary; detailed objective map may not be exposed. | About 20–30 minutes to annotate the stated scope (library estimate). |
+
+**Unresolved gap:** No complete objective-by-objective or weighted public blueprint was located for this credential in the reviewed source set. The paired course is not a substitute. Candidate notes cover 2–5 years of portfolio experience, but current data-sheet wording needs recheck before treating it as more than guidance. Product behavior, commands, lab performance, current booking and course availability were not tested.
+
+### ARUBA-ACX-CAM — Aruba Certified Expert, Campus Access Mobility
+
+Resource details from the [ARUBA-ACX-CAM guide](../guides/acx-cam-aruba-certified-expert-campus-access-mobility.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of worthwhile learning resources. The course facts below come from the HPE October 2026 pathway PDF and need rechecking before enrollment. They are not exam objective evidence.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [HPE Aruba certification path by credential](https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf) | Public pathway metadata; Advanced Campus Access for Mobility is listed for this credential. Account, regional access and seats were not checked. | HPE lists 5 days and eLearning; verify current availability. |
+| [HPE Aruba Networking documentation](https://www.arubanetworks.com/techdocs/) | Public documentation portal; select the exact product family and release. | About 45–90 minutes to locate role-relevant documents and compare them with the exact platform/release (library estimate). |
+| [ArubaOS 8 architecture overview](https://developer.arubanetworks.com/aos8/docs/about) | Related product/design context only; its version boundary and non-blueprint role are stated above. | About 30–60 minutes to annotate the relevant concepts (library estimate). |
+| [HPE credential description](https://certification-learning.hpe.com/tr/datasheet/certification/ACX-CAM?version=3) | Issuer role/skill summary; detailed objective map may not be exposed. | About 20–30 minutes to annotate the stated scope (library estimate). |
+
+**Unresolved gap:** No complete objective-by-objective or weighted public blueprint was located for this credential in the reviewed source set. The paired course is not a substitute. HPE names written exam HPE7-A07 and practical exam HPE4-A51 as separate components. Senior RF engineer/architect and 5+ years complex wireless experience are typical-candidate guidance. Product behavior, commands, lab performance, current booking and course availability were not tested.
+
+### ARUBA-ACX-CAS — Aruba Certified Expert, Campus Access Switching
+
+Resource details from the [ARUBA-ACX-CAS guide](../guides/acx-cas-aruba-certified-expert-campus-access-switching.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of worthwhile learning resources. The course facts below come from the HPE October 2026 pathway PDF and need rechecking before enrollment. They are not exam objective evidence.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [HPE Aruba certification path by credential](https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf) | Public pathway metadata; Advanced Campus Access for Switching is listed for this credential. Account, regional access and seats were not checked. | HPE lists 5 days and eLearning; verify current availability. |
+| [HPE Aruba Networking documentation](https://www.arubanetworks.com/techdocs/) | Public documentation portal; select the exact product family and release. | About 45–90 minutes to locate role-relevant documents and compare them with the exact platform/release (library estimate). |
+| [AOS-CX 10.09 High Availability Guide](https://www.arubanetworks.com/techdocs/AOS-CX/10.09/PDF/high_availability.pdf#page=9) | Related product/design context only; its version boundary and non-blueprint role are stated above. | About 30–60 minutes to annotate the relevant concepts (library estimate). |
+| [HPE credential description](https://certification-learning.hpe.com/tr/datasheet/certification/ACX-CAS) | Issuer role/skill summary; detailed objective map may not be exposed. | About 20–30 minutes to annotate the stated scope (library estimate). |
+
+**Unresolved gap:** No complete objective-by-objective or weighted public blueprint was located for this credential in the reviewed source set. The paired course is not a substitute. HPE names written HPE7-A06 and practical HPE4-A52; the practical page says written exam first and live equipment kits. A local guide cannot substitute for that assessment. Product behavior, commands, lab performance, current booking and course availability were not tested.
+
+### ARUBA-ACP-CAA — Aruba Certified Professional, Campus Access Architect
+
+Resource details from the [ARUBA-ACP-CAA guide](../guides/acp-caa-aruba-certified-professional-campus-access-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of worthwhile learning resources. The course facts below come from the HPE October 2026 pathway PDF and need rechecking before enrollment. They are not exam objective evidence.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [HPE Aruba certification path by credential](https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf) | Public pathway metadata; Designing HPE Aruba Networking Campus Access Solutions is listed for this credential. Account, regional access and seats were not checked. | HPE lists 4 days and eLearning; verify current availability. |
+| [HPE Aruba Networking documentation](https://www.arubanetworks.com/techdocs/) | Public documentation portal; select the exact product family and release. | About 45–90 minutes to locate role-relevant documents and compare them with the exact platform/release (library estimate). |
+| [Campus access architecture design context](https://www.arubanetworks.com/techdocs/VSG/docs/010-campus-design/Media/PDF/Aruba_VSG_Campus-Design.pdf#page=80) | Related product/design context only; its version boundary and non-blueprint role are stated above. | About 30–60 minutes to annotate the relevant concepts (library estimate). |
+| [HPE credential description](https://certification-learning.hpe.com/tr/datasheet/certification/ACP-CamAccArc) | Issuer role/skill summary; detailed objective map may not be exposed. | About 20–30 minutes to annotate the stated scope (library estimate). |
+
+**Unresolved gap:** No complete objective-by-objective or weighted public blueprint was located for this credential in the reviewed source set. The paired course is not a substitute. HPE strongly recommends ACP-CA, while the new-candidate path states no formal prerequisite. Keep recommended preparation separate from a mandatory prerequisite. Product behavior, commands, lab performance, current booking and course availability were not tested.
+
+### ARUBA-ACX-CAA — Aruba Certified Expert, Campus Access Architect
+
+Resource details from the [ARUBA-ACX-CAA guide](../guides/acx-caa-aruba-certified-expert-campus-access-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of worthwhile learning resources. The course facts below come from the HPE October 2026 pathway PDF and need rechecking before enrollment. They are not exam objective evidence.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [HPE Aruba certification path by credential](https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf) | Public pathway metadata; Designing Advanced HPE Networking Campus Access Architect Solution is listed for this credential. Account, regional access and seats were not checked. | HPE lists 2 days and eLearning; verify current availability. |
+| [HPE Aruba Networking documentation](https://www.arubanetworks.com/techdocs/) | Public documentation portal; select the exact product family and release. | About 45–90 minutes to locate role-relevant documents and compare them with the exact platform/release (library estimate). |
+| [Campus access architecture design context](https://www.arubanetworks.com/techdocs/VSG/docs/010-campus-design/Media/PDF/Aruba_VSG_Campus-Design.pdf#page=80) | Related product/design context only; its version boundary and non-blueprint role are stated above. | About 30–60 minutes to annotate the relevant concepts (library estimate). |
+| [HPE credential description](https://certification-learning.hpe.com/tr/datacard/Certification/ACX-CamAccArc) | Issuer role/skill summary; detailed objective map may not be exposed. | About 20–30 minutes to annotate the stated scope (library estimate). |
+
+**Unresolved gap:** No complete objective-by-objective or weighted public blueprint was located for this credential in the reviewed source set. The paired course is not a substitute. HPE path identifies this as the Expert architecture track after the professional architecture pathway. Exact current exam identity and prerequisites need recheck. Product behavior, commands, lab performance, current booking and course availability were not tested.
+
+### ARUBA-ACP-DC — Aruba Certified Professional, Data Center
+
+Resource details from the [ARUBA-ACP-DC guide](../guides/acp-dc-aruba-certified-professional-data-center.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of worthwhile learning resources. The course facts below come from the HPE October 2026 pathway PDF and need rechecking before enrollment. They are not exam objective evidence.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [HPE Aruba certification path by credential](https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf) | Public pathway metadata; Implementing Data Center Networks is listed for this credential. Account, regional access and seats were not checked. | HPE lists 5 days and eLearning; verify current availability. |
+| [HPE Aruba Networking documentation](https://www.arubanetworks.com/techdocs/) | Public documentation portal; select the exact product family and release. | About 45–90 minutes to locate role-relevant documents and compare them with the exact platform/release (library estimate). |
+| [Data-center fabric design](https://www.arubanetworks.com/techdocs/VSG/docs/040-dc-design/Media/PDF/Aruba_VSG_Data-Center-Design.pdf#page=7) | Related product/design context only; its version boundary and non-blueprint role are stated above. | About 30–60 minutes to annotate the relevant concepts (library estimate). |
+| [HPE credential description](https://certification-learning.hpe.com/tr/datasheet/certification/ACP-DC?version=4) | Issuer role/skill summary; detailed objective map may not be exposed. | About 20–30 minutes to annotate the stated scope (library estimate). |
+
+**Unresolved gap:** No complete objective-by-objective or weighted public blueprint was located for this credential in the reviewed source set. The paired course is not a substitute. Typical-candidate material says 3+ years implementation/support experience. Course footnote recommends ACP-CA or ACP-S (or equivalent knowledge); this is a course recommendation, not an exam prerequisite. Product behavior, commands, lab performance, current booking and course availability were not tested.
+
+### ARUBA-ACP-DCA — Aruba Certified Professional, Data Center Architect
+
+Resource details from the [ARUBA-ACP-DCA guide](../guides/acp-dca-aruba-certified-professional-data-center-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of worthwhile learning resources. The course facts below come from the HPE October 2026 pathway PDF and need rechecking before enrollment. They are not exam objective evidence.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [HPE Aruba certification path by credential](https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf) | Public pathway metadata; Designing HPE Aruba Networking Data Center Solutions is listed for this credential. Account, regional access and seats were not checked. | HPE lists 3 days and eLearning; verify current availability. |
+| [HPE Aruba Networking documentation](https://www.arubanetworks.com/techdocs/) | Public documentation portal; select the exact product family and release. | About 45–90 minutes to locate role-relevant documents and compare them with the exact platform/release (library estimate). |
+| [Data-center architecture design](https://www.arubanetworks.com/techdocs/VSG/docs/040-dc-design/Media/PDF/Aruba_VSG_Data-Center-Design.pdf#page=7) | Related product/design context only; its version boundary and non-blueprint role are stated above. | About 30–60 minutes to annotate the relevant concepts (library estimate). |
+| [HPE credential description](https://certification-learning.hpe.com/tr/datacard/Certification/ACP-DCArc) | Issuer role/skill summary; detailed objective map may not be exposed. | About 20–30 minutes to annotate the stated scope (library estimate). |
+
+**Unresolved gap:** No complete objective-by-objective or weighted public blueprint was located for this credential in the reviewed source set. The paired course is not a substitute. The matched issuer course is supplementary context; it is not a complete exam objective list. Confirm current exam identifier and experience guidance on the live credential page. Product behavior, commands, lab performance, current booking and course availability were not tested.
+
+### ARUBA-ACA-NS — Aruba Certified Associate, Network Security
+
+Resource details from the [ARUBA-ACA-NS guide](../guides/aca-ns-aruba-certified-associate-network-security.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of worthwhile learning resources. The course facts below come from the HPE October 2026 pathway PDF and need rechecking before enrollment. They are not exam objective evidence.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [HPE Aruba certification path by credential](https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf) | Public pathway metadata; Network Security Fundamentals is listed for this credential. Account, regional access and seats were not checked. | HPE lists 4 days and eLearning; verify current availability. |
+| [HPE Aruba Networking documentation](https://www.arubanetworks.com/techdocs/) | Public documentation portal; select the exact product family and release. | About 45–90 minutes to locate role-relevant documents and compare them with the exact platform/release (library estimate). |
+| [ClearPass Policy Manager 6.12.7 introduction and overview](https://developer.arubanetworks.com/cppm/v6.12.7/docs/introduction-and-overview) | Related product/design context only; its version boundary and non-blueprint role are stated above. | About 30–60 minutes to annotate the relevant concepts (library estimate). |
+| [HPE credential description](https://certification-learning.hpe.com/tr/datasheet/certification/ACA-NS) | Issuer role/skill summary; detailed objective map may not be exposed. | About 20–30 minutes to annotate the stated scope (library estimate). |
+
+**Unresolved gap:** No complete objective-by-objective or weighted public blueprint was located for this credential in the reviewed source set. The paired course is not a substitute. Issuer page says six months to one year networking experience is typical candidate guidance, not a formal prerequisite. Scope page indicates an update went live October 15, 2024. Product behavior, commands, lab performance, current booking and course availability were not tested.
+
+### ARUBA-ACX-NS — Aruba Certified Expert, Network Security
+
+Resource details from the [ARUBA-ACX-NS guide](../guides/acx-ns-aruba-certified-expert-network-security.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of worthwhile learning resources. The course facts below come from the HPE October 2026 pathway PDF and need rechecking before enrollment. They are not exam objective evidence.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [HPE Aruba certification path by credential](https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf) | Public pathway metadata; Advanced Network Security is listed for this credential. Account, regional access and seats were not checked. | HPE lists 5 days and eLearning; verify current availability. |
+| [HPE Aruba Networking documentation](https://www.arubanetworks.com/techdocs/) | Public documentation portal; select the exact product family and release. | About 45–90 minutes to locate role-relevant documents and compare them with the exact platform/release (library estimate). |
+| [Campus role-based policy and segmentation design](https://www.arubanetworks.com/techdocs/VSG/docs/010-campus-design/Media/PDF/Aruba_VSG_Campus-Design.pdf#page=80) | Related product/design context only; its version boundary and non-blueprint role are stated above. | About 30–60 minutes to annotate the relevant concepts (library estimate). |
+| [HPE credential description](https://certification-learning.hpe.com/tr/datasheet/certification/ACX-NS?version=3) | Issuer role/skill summary; detailed objective map may not be exposed. | About 20–30 minutes to annotate the stated scope (library estimate). |
+
+**Unresolved gap:** No complete objective-by-objective or weighted public blueprint was located for this credential in the reviewed source set. The paired course is not a substitute. HPE path names written HPE7-A10 and practical HPE4-A50; current sheet notes an October 15, 2024 update including Atmos SSE. Preserve this dated boundary and verify product details. Product behavior, commands, lab performance, current booking and course availability were not tested.
+
+### CRP — Everpure Certified Cyber Resilience Professional
+
+Resource details from the [CRP guide](../guides/CRP-everpure-certified-cyber-resilience-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of worthwhile resources. Provider-authored resources are linked for discovery; no course enrollment, exam booking, product access or lab activity was performed.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Everpure CRP study guide](https://support.everpuredata.com/r/certifications/crp-study-guide-2) | Public issuer guide; its version statement and recommendations are noted above. | About 45–90 minutes to annotate (library estimate; issuer runtime not stated). |
+| [CRP exam objectives and resources](https://support.everpuredata.com/r/certifications/crp-exam-objectives-and-commonly-referenced-documentation-1) | Public issuer objective and product-reference table. Avoid the linked sample-question pages. | About 60–90 minutes to compare the three weighted domains with this guide (library estimate). |
+| [Everpure data protection documentation](https://support.everpuredata.com/p/data-protection) | First-party product documentation; select the exact product/release and account entitlement. | About 45–90 minutes to locate relevant sections (library estimate). |
+
+**Unresolved limits:** The issuer objective page can change; exam logistics and regional availability were not tested. The practices above are original study exercises, not validated product procedures. Check the current issuer guide and product documentation before relying on a version-sensitive detail.
+
+### DSA — Everpure Certified Data Storage Associate
+
+Resource details from the [DSA guide](../guides/DSA-everpure-certified-data-storage-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of worthwhile resources. Provider-authored resources are linked for discovery; no course enrollment, exam booking, product access or lab activity was performed.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Everpure Data Storage Associate study guide](https://support.everpuredata.com/r/certifications/data-storage-associate-study-guide) | Public issuer guide and prep route. On-demand training is described as no-charge with an Everpure Academy login; ILT/vILT registration is through a Partner or Channel Account Manager. | No public course duration stated; use the guide’s course listing to confirm access. |
+| [DSA exam objectives and documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-dsa-certification) | Public weighted objective table; domain weights in this guide match the issuer page. | About 60–90 minutes to annotate the six domains (library estimate). |
+| [Everpure study resources for DSA](https://support.everpuredata.com/r/certifications/study-resources-for-the-dsa-certification) | Issuer resource page links account-gated prep and supporting material. Course enrollment and eligibility depend on issuer route. | About 30–60 minutes to compare available options (library estimate). |
+
+**Unresolved limits:** The issuer objective page can change; exam logistics and regional availability were not tested. The practices above are original study exercises, not validated product procedures. Check the current issuer guide and product documentation before relying on a version-sensitive detail.
+
+### FASP — Everpure Certified FlashArray Storage Professional
+
+Resource details from the [FASP guide](../guides/FASP-everpure-certified-flasharray-storage-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of worthwhile resources. Provider-authored resources are linked for discovery; no course enrollment, exam booking, product access or lab activity was performed.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Everpure FlashArray Storage Professional study guide](https://support.everpuredata.com/r/certifications/flasharray-storage-professional-study-guide) | Public issuer guide. Latest-added questions use Purity//FA 6.11.x; older questions remain where applicable. | About 45–90 minutes to annotate (library estimate; issuer runtime not stated). |
+| [FASP exam objectives and documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flasharray-storage-professional-certification) | Public weighted objective table and product references. | About 60–90 minutes to map the five domains and identify older versioned references (library estimate). |
+| [FlashArray Storage Professional prep course](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-storage-professional-prep.pdf) | Official course description; supplementary learning, not exam blueprint. Academy access/eligibility and current enrollment were not checked. | Use the issuer-published course duration on the current listing; confirm before enrollment. |
+
+**Unresolved limits:** The issuer objective page can change; exam logistics and regional availability were not tested. The practices above are original study exercises, not validated product procedures. Check the current issuer guide and product documentation before relying on a version-sensitive detail.
+
+### FASS — Everpure Certified FlashArray Support Specialist
+
+Resource details from the [FASS guide](../guides/FASS-everpure-certified-flasharray-support-specialist.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. Course access and current availability vary by account and region.
+
+- [Official FASS exam objectives](https://support.everpuredata.com/r/certifications/fass-exam-objectives-and-commonly-referenced-documentation) — public scope authority; about 60–90 minutes to annotate the published domains (library estimate).
+- [Official FASS study guide](https://support.everpuredata.com/r/certifications/flasharray-support-specialist-study-guide) — issuer preparation references and version notes; about 45–90 minutes to compare its guidance with the objective map (library estimate).
+- [FASS study resources](https://support.everpuredata.com/r/certifications/study-resources-for-flasharray-support-specialist-certification?contentId=AR6wDRuQfs_oYgLj3OVLVQ) — about 20–30 minutes to compare options (library estimate). The PEAK overview says “COMING SOON,” while the 2026 PEAK catalog lists modalities; confirm current account access.
+- [FASS prep course outline](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-support-specialist-prep.pdf) — official course description, not blueprint; vendor lists 2-day ILT, 2-day vILT and 1-day on-demand options with virtual labs. about 30–60 minutes to inspect (library estimate); availability remains unresolved.
+- [ActiveCluster documentation](https://support.everpuredata.com/r/activecluster/activecluster-02) and [ActiveDR documentation](https://support.everpuredata.com/r/activedr/activedr-landing-page?contentId=cmfh3r8kppMi_tsutM84Zg) — about 45–90 minutes for relevant overview and requirements (library estimate).
+- [FlashArray QoS documentation](https://support.everpuredata.com/r/troubleshooting-for-vmware-solutions/quality-of-service-qos-on-the-everpure-flasharray?contentId=yUzfTISGoTfYmzgihnnwGw) — **about 20–40 minutes** (library estimate).
+- [Product documentation index](https://support.everpuredata.com/p/flasharray) — about 30–60 minutes to locate the exact current technical page for a subtopic (library estimate); the index is navigation, not technical evidence by itself.
+
+**Study state:** Review required. Sources were checked for publication and scope; no hardware, privileged support task, installation or recovery procedure was executed.
+
+### FBIS — Everpure Certified FlashBlade Implementation Specialist
+
+Resource details from the [FBIS guide](../guides/FBIS-everpure-certified-flashblade-implementation-specialist.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. Course access and current availability vary by account and region.
+
+- [Official FBIS exam objectives](https://support.everpuredata.com/r/certifications/fbis-exam-objectives-and-commonly-referenced-documentation) — public scope authority; ****about 60–90 minutes**** to annotate the published domains (library estimate).
+- [Official FBIS study guide](https://support.everpuredata.com/r/certifications/flashblade-implementation-specialist-study-guide) — issuer preparation references and version notes; ****about 45–90 minutes**** to compare its guidance with the objective map (library estimate).
+- [FBIS prep course outline](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-implementation-specialist-prep.pdf) — official training description; vendor lists 2-day ILT, 2-day vILT at 6 hours/day and 1-day on-demand with virtual labs. ****about 30–60 minutes**** to inspect (library estimate); account access and availability vary. It contains an apparent “Install Rails & Rack FlashArray” copy-edit error, not treated as FBIS scope.
+- [Objective-linked FBIS study PDF](https://support-be.purestorage.com/bundle/flashblade_implementation_specialist_fbis_11212024/raw/resource/enus/flashblade_implementation_specialist_fbis_11212024.pdf) — versioned source map; ****about 60–90 minutes**** for relevant objective tables (library estimate), not a current runbook.
+- [FlashBlade documentation index](https://support.everpuredata.com/p/flashblade) — ****about 30–60 minutes**** to locate exact model/release guidance (library estimate); this index is navigation only.
+
+**Study state:** Review required. Sources were checked for publication and scope; no hardware, privileged support task, installation or recovery procedure was executed.
+
+### FBSP — Everpure Certified FlashBlade Storage Professional
+
+Resource details from the [FBSP guide](../guides/FBSP-everpure-certified-flashblade-storage-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. Course access and current availability vary by account and region.
+
+- [Official FBSP exam objectives](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flashblade-storage-professional-certification) — public scope authority; ****about 60–90 minutes**** to annotate the published domains (library estimate).
+- [Official FBSP study guide](https://support.everpuredata.com/r/certifications/flashblflashblade-storage-professional-study-guide) — issuer preparation references and version notes; ****about 45–90 minutes**** to compare its guidance with the objective map (library estimate).
+- [FBSP study resources](https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-storage-professional-certification?contentId=7MMZVsPfOThUpgFrPRTyuw) — **about 20–30 minutes** to compare account-dependent options (library estimate).
+- [FBSP prep course outline](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-storage-professional-prep.pdf) — training description, not exam blueprint or current behavior proof; vendor lists 2-day ILT, 2-day vILT at 6 hours/day and 1-day on-demand with virtual labs. ****about 30–60 minutes**** (library estimate); availability/access must be confirmed.
+- [FlashBlade Object Services](https://support.everpuredata.com/r/flashblade-object-services/flashblade-object-services) — official object-services entry point with version/support caveats; ****about 45–90 minutes**** to follow relevant topics into current release docs (library estimate).
+- [FlashBlade documentation index](https://support.everpuredata.com/p/flashblade) — ****about 30–60 minutes**** to locate exact versioned administration, API, protection and hardware docs (library estimate); navigation only.
+
+**Study state:** Review required. Sources were checked for publication and scope; no hardware, privileged support task, installation or recovery procedure was executed.
+
+### HPE3-U01 — HPE Aruba Networking Certified Network Technician
+
+Resource details from the [HPE3-U01 guide](../guides/hpe3-u01-aruba-certified-network-technician.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource.
+
+- [HPE3-U01 exam page](https://certification-learning.hpe.com/tr/datasheet/exam/HPE3-U01?version=4) — **about 45–75 minutes** to review all seven weighted domains and current requirements (library estimate).
+- [ACNT credential page](https://certification-learning.hpe.com/tr/datasheet/certification/Aruba-ACNT?version=1) — **about 15–25 minutes** to confirm beginner scope and prerequisites (library estimate).
+- [Introduction to HPE Aruba Networking Solutions, Rev. 22.21](https://certification-learning.hpe.com/tr/datacard/course/0001196344) — three-day course; **about 60–90 minutes** to compare its outline with the exam map (library estimate). This is an older course revision and is supplementary.
+- [AOS-CX 10.16 documentation](https://arubanetworking.hpe.com/techdocs/AOS-CX/10.16/) — **about 30–60 minutes** to locate basic wired references (library estimate); not an exam target-version claim.
+- [AOS 10 documentation overview](https://arubanetworking.hpe.com/techdocs/aos/aos10/components/overview/) — **about 30–60 minutes** to inspect current WLAN architecture and management concepts (library estimate); availability varies by platform and account.
+
+**Study state:** Review required. No access point, Central tenant or lab was accessed.
+
+### HPE6-A86 — HPE Aruba Networking Certified Associate, Switching
+
+Resource details from the [HPE6-A86 guide](../guides/hpe6-a86-aruba-certified-associate-switching.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. Course delivery differs between HPE’s October 2026 path PDF and the individual course sheet; verify the current regional listing.
+
+- [HPE6-A86 exam page](https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A86?version=1) — **about 45–75 minutes** to review the five weighted domains and current exam details (library estimate).
+- [ACA-S credential page](https://certification-learning.hpe.com/tr/datasheet/certification/ACA-Switch?version=4) — **about 15–25 minutes** to confirm credential wording and prerequisites (library estimate).
+- [AOS-CX Switching Fundamentals Rev. 24.31](https://certification-learning.hpe.com/tr/datasheet/course/0001208242?version=1) — five-day course with required lab per the course sheet; **about 60–90 minutes** to compare its outline with the exam map (library estimate). Training is not exam authority.
+- [AOS-CX 10.16 documentation](https://arubanetworking.hpe.com/techdocs/AOS-CX/10.16/) — **about 45–90 minutes** to locate release-specific switching references (library estimate); this release is not asserted as the exam target.
+
+**Study state:** Review required. No switch or lab was accessed.
+
+### HPE6-A87 — HPE Advanced Product Certified, HPE Networking CX10000
+
+Resource details from the [HPE6-A87 guide](../guides/hpe6-a87-hpe-advanced-product-certified-cx10000.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource.
+
+- [HPE6-A87 exam page](https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A87) — **about 30–45 minutes** to verify current scope and any objective-table changes (library estimate).
+- [CX10000 credential page](https://certification-learning.hpe.com/tr/datasheet/certification/APC-CX10000) — **about 15–25 minutes** to confirm current identity and pathway (library estimate).
+- [AOS-CX 10.16 documentation](https://arubanetworking.hpe.com/techdocs/AOS-CX/10.16/) — **about 45–90 minutes** to locate exact supported platform references (library estimate); no exam target version is claimed.
+- [HPE Aruba Networking documentation index](https://arubanetworking.hpe.com/techdocs/) — **about 30–60 minutes** to locate current Fabric Composer and integration references (library estimate); this index is navigation only.
+
+**Study state:** Review required. No CX10000, Fabric Composer or PSM environment was accessed.
+
+### HPE6-A88 — HPE Advanced Product Certified, ClearPass
+
+Resource details from the [HPE6-A88 guide](../guides/hpe6-a88-hpe-advanced-product-certified-clearpass.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource.
+
+- [HPE6-A88 exam objectives](https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A88?version=2) — **about 45–75 minutes** to map all weighted domains (library estimate).
+- [APC ClearPass credential page](https://certification-learning.hpe.com/tr/datasheet/certification/APC-ClearPass?version=2) — **about 15–25 minutes** to confirm credential details (library estimate).
+- [ClearPass Policy Manager 6.11 guide](https://arubanetworking.hpe.com/techdocs/ClearPass/6.11/PolicyManager/Content/CPPM_UserGuide/About%20ClearPass/About_ClearPass.htm) — **about 60–90 minutes** to inspect concepts and linked guides (library estimate); release 6.11 is not asserted as the exam baseline.
+- [Implementing Network Security course](https://certification-learning.hpe.com/tr/datasheet/course/0001210365?version=1) — five-day course with labs; **about 60–90 minutes** to compare its outline against the exam map (library estimate); training is supplementary.
+
+**Study state:** Review required. No ClearPass system or lab was accessed.
+
+### HPE6-A89 — HPE Advanced Product Certified, Comware
+
+Resource details from the [HPE6-A89 guide](../guides/hpe6-a89-hpe-advanced-product-certified-comware.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource.
+
+- [HPE6-A89 exam page](https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A89) — **about 45–75 minutes** to verify the current scope and exam details (library estimate).
+- [Comware credential page](https://certification-learning.hpe.com/tr/datasheet/certification/APC-Comwr) — **about 15–25 minutes** to confirm credential identity and current route (library estimate).
+- [HPE networking documentation index](https://arubanetworking.hpe.com/techdocs/) — **about 30–60 minutes** to locate documentation for the exact Comware product and release (library estimate); this index is navigation only.
+
+**Study state:** Review required. No Comware device or lab was accessed.
+
+### HPE6-A90 — HPE Advanced Product Certified, HPE Aruba Networking Central
+
+Resource details from the [HPE6-A90 guide](../guides/hpe6-a90-hpe-advanced-product-certified-central.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. Verify regional delivery, account access and Central licensing.
+
+- [HPE6-A90 exam page](https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A90) — **about 30–45 minutes** to check current exam details and whether the objective table has changed (library estimate).
+- [APC Central credential page](https://certification-learning.hpe.com/tr/datasheet/certification/APC-Central) — **about 15–25 minutes** to confirm current credential summary (library estimate).
+- [HPE October 2026 credential pathway PDF](https://networking-training.hpe.com/content/resources/documents/learning-paths/certification-paths-by-credential.pdf) — **about 20–30 minutes** to compare pathway/course references (library estimate); delivery labels may differ from individual course pages.
+- [Central documentation](https://arubanetworking.hpe.com/techdocs/central/latest/content/home.htm) — **about 45–90 minutes** to locate current product documentation for relevant wired or wireless concepts (library estimate); access and licensing can restrict views.
+- [Central client connectivity troubleshooting](https://arubanetworking.hpe.com/techdocs/central/latest/content/nms/trblshooting-guide/tsg-client-connectivity.htm) — **about 30–45 minutes** to study an evidence-led troubleshooting path (library estimate); specific views can require a licensed connected gateway.
+
+**Study state:** Review required. No Central account, network or lab was accessed.
+
+### HPE7-A02 — HPE Aruba Networking Certified Professional, Network Security
+
+Resource details from the [HPE7-A02 guide](../guides/hpe7-a02-aruba-certified-professional-network-security.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource.
+
+- [Current HPE7-A02 exam page](https://certification-learning.hpe.com/tr/datasheet/exam/HPE7-A02?version=5) — **about 30–45 minutes** to review current scope and version fields (library estimate); the detailed objective table is empty in the checked version.
+- [ACP-NS credential page](https://certification-learning.hpe.com/tr/datasheet/certification/ACP-NS) — **about 15–25 minutes** to confirm current credential wording (library estimate).
+- [Implementing Network Security course](https://certification-learning.hpe.com/tr/datacard/course/0001210365) — **about 45–75 minutes** to compare its training outline with the current exam page (library estimate); course topics are supplementary, not exam scope.
+- [ClearPass Policy Manager 6.11 documentation](https://arubanetworking.hpe.com/techdocs/ClearPass/6.11/PolicyManager/Content/CPPM_UserGuide/About%20ClearPass/About_ClearPass.htm) — **about 45–90 minutes** for current product concepts (library estimate); its release is not an HPE7-A02 exam baseline.
+
+**Study state:** Review required. No product, tenant, exam or lab was accessed.
+
+### HPE7-A08 — HPE Aruba Networking Certified Professional, Switching
+
+Resource details from the [HPE7-A08 guide](../guides/hpe7-a08-aruba-certified-professional-switching.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. HPE’s path PDF calls the five-day course eLearning, while the current individual course sheet lists ILT/VILT; confirm regional delivery.
+
+- [HPE7-A08 exam page](https://certification-learning.hpe.com/tr/datasheet/exam/HPE7-A08?version=2) — **about 45–75 minutes** to review current weighted scope and exam details (library estimate).
+- [ACP-Switch credential page](https://certification-learning.hpe.com/tr/datasheet/certification/ACP-Switch?version=1) — **about 15–25 minutes** to confirm credential name and requirements (library estimate).
+- [Implementing AOS-CX Switching Rev. 24.31](https://certification-learning.hpe.com/tr/datacard/Course/0001208243) — five-day course with required labs; **about 60–90 minutes** to compare its training outline with the exam page (library estimate).
+- [AOS-CX 10.16 technical documentation](https://arubanetworking.hpe.com/techdocs/AOS-CX/10.16/) — **about 45–90 minutes** to follow current release-specific references (library estimate); not an exam version claim.
+
+**Study state:** Review required. No switch, Central tenant or lab was accessed.
+
+### HPE7-A09 — HPE Aruba Networking Certified Expert, Switching
+
+Resource details from the [HPE7-A09 guide](../guides/hpe7-a09-aruba-certified-expert-switching.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. HPE practical-exam setup and availability can vary; confirm the current official requirements.
+
+- [HPE7-A09 written exam](https://certification-learning.hpe.com/tr/datasheet/exam/HPE7-A09?version=3) — **about 45–75 minutes** to review current scope and assessment details (library estimate).
+- [HPE4-A53 practical exam](https://certification-learning.hpe.com/tr/datasheet/exam/HPE4-A53?version=7) — **about 30–45 minutes** to check prerequisites and current assessment setup (library estimate); do not reproduce scenario prompts.
+- [ACX-Switch credential page](https://certification-learning.hpe.com/tr/datasheet/certification/ACX-Switch) — **about 15–25 minutes** to confirm the current pathway mapping (library estimate).
+- [Advanced AOS-CX Switching Rev. 25.11 course](https://certification-learning.hpe.com/tr/datasheet/course/0001208241?version=1) — five-day ILT/VILT course with labs; **about 60–90 minutes** to compare its outline to written and practical preparation needs (library estimate).
+- [AOS-CX 10.16 documentation](https://arubanetworking.hpe.com/techdocs/AOS-CX/10.16/) — **about 45–90 minutes** for current release-specific references (library estimate); not an exam target-version claim.
+
+**Study state:** Review required. No practical kit, product or lab was accessed.
+
+### D-GAI-F-01 — Dell Gen AI Foundations Achievement Assessment
+
+Resource details from the [D-GAI-F-01 guide](../guides/d-gai-f-01-dell-genai-foundations.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list or a requirement to consume every resource.
+
+- **Estimated time: about 15–25 minutes** (guide estimate) — [Dell assessment listing](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-GAI-F-01) — about 15–25 minutes to review the public assessment type and unweighted topic summary; estimate based on the dynamic page. Do not rely on confidential course or assessment documents.
+- **Estimated time: 1 hour** (issuer-listed course runtime) — [Dell Generative AI Foundations course record](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESDTFD08243) — issuer-listed one-hour on-demand course, with account and regional access to verify. Dell's other 2024 recommended-training PDF lists a different set of older short courses; those are not combined into a required sequence.
+- **Estimated time: about 45–75 minutes** (guide estimate) — [Dell RAG technical white paper](https://www.dell.com/en-us/infohub/articles/protecting-dell-ai-factory-with-dell-powerprotect-one-technical-white-paper) — about 45–75 minutes to read and diagram the example data flow; estimate based on document length. One workload-specific Dell architecture, not proof of universal RAG guarantees.
+- **Estimated time: about 15–25 minutes** (guide estimate) — [Dell AI Factory overview](https://www.dell.com/en-us/blog/built-for-innovation-the-full-stack-behind-dell-ai-leadership) — about 15–25 minutes, estimated from the article; use as one dated ecosystem example and recheck product/model claims.
+
+**Exam integrity:** This guide contains no recalled assessment questions or answers. Exercises are original and hypothetical.
+
+### D-MSS-DS-23 — Dell Midrange Storage Solutions Design 2023
+
+Resource details from the [D-MSS-DS-23 guide](../guides/d-mss-ds-23-dell-midrange-storage-solutions-design.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list or a requirement to consume every resource.
+
+- **Estimated time: about 20–35 minutes** (guide estimate) — [Dell exam description](https://learning.dell.com/content/dam/dell-emc/documents/en-english/D-MSS-DS-23-Design_Midrange_Exam.pdf) — about 20–35 minutes to map the three weighted domains and 2023 product baseline; estimate based on reading the PDF, not course runtime.
+- **Estimated time: 1 hour 30 minutes** (issuer-listed course runtime) — [Dell Midrange Storage Solution Design course record](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESSTGD04959) — issuer lists 1 hour 30 minutes on demand; paid/account access and current availability need verification.
+- **Estimated time: 4 hours** (issuer-listed course runtime) — [Dell Midrange Storage Performance Planning course record](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESSTGD05299) — issuer lists four hours on demand; paid/account access and current availability need verification. The two course records together provide about 5.5 hours of stated runtime, but are optional preparation.
+- **Estimated time: about 60–90 minutes** (guide estimate) — [PowerStore documentation and videos hub](https://www.dell.com/support/kbdoc/en-us/000130110/powerstore-info-hub-product-documentation-videos) — about 60–90 minutes to locate and compare current release-specific topics; estimated navigation/reading time. Current docs are supplemental, not the PowerStore 3.0 exam baseline.
+- **Estimated time: about 45–75 minutes** (guide estimate) — [Unity documentation hub](https://www.dell.com/support/kbdoc/en-us/000126652/dell-emc-unity-info-hub-product-documents-and-information) — about 45–75 minutes to review architecture and release-matrix references; estimate only. Verify the exact Unity release before applying technical steps.
+
+**Exam integrity:** No recalled questions or answers are included. Examples use invented workloads and requirements.
+
+### D-VXR-DY-02 — Dell VxRail Deploy
+
+Resource details from the [D-VXR-DY-02 guide](../guides/d-vxr-dy-02-dell-vxrail-deploy.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list or a requirement to consume every resource.
+
+- **Estimated time: about 20–35 minutes** (guide estimate) — [Dell D-VXR-DY-02 exam page](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-VXR-DY-02) — about 20–35 minutes to map the weighted objectives and write a readiness checklist; estimate based on the public page.
+- **Estimated time: about 60–90 minutes** (guide estimate) — [Dell Deployment Planning Guide](https://www.dell.com/support/manuals/en-us/vxrail-p-series-nodes/vxr_p_vxrail_dep_guide/deploy-vxrail) — about 60–90 minutes to study prerequisites and validation stages; estimate based on reading and note taking. Exact procedures, release applicability and self-deployment eligibility must be verified.
+- **Estimated time: about 30–45 minutes** (guide estimate) — [Dell VxRail Configuration Portal overview](https://www.dell.com/support/manuals/en-us/vxrail-p-series-nodes/vxr_p_vxrail_dep_guide/vxrail-configuration-portal-overview) — about 30–45 minutes, estimated for a conceptual review; access and current portal behavior may vary.
+- **Estimated time: about 10–20 minutes** (guide estimate) — [Dell VxRail deployment planning video](https://www.dell.com/support/contents/en-us/videos/videoplayer/how-to-deployment-planning-for-vxrail/1710762632287335586) — about 10–20 minutes including notes; estimate based on short-video review. Treat it as an overview, not a version-independent deployment recipe.
+- **Estimated time: about 30–60 minutes** (guide estimate) — [Dell VxRail documentation index](https://www.dell.com/support/product-details/en-us/product/vxrail-appliance-series/resources/manuals) — about 30–60 minutes to locate the exact release guide and support matrix; navigation time estimate. Some support material may require an account.
+
+**VERIFY CURRENT:** Hardware/software compatibility, supported network combinations, firmware, service access, upgrade paths and deployment procedure. This guide does not substitute for Dell-authorized support instructions.
+
+**Exam integrity:** No recalled questions or answers are included. Scenarios are original and hypothetical.
+
+### D-VXR-OE-02 — Dell VxRail Operate v3
+
+Resource details from the [D-VXR-OE-02 guide](../guides/d-vxr-oe-02-dell-vxrail-operate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list or a requirement to consume every resource.
+
+- [Dell D-VXR-OE-02 exam page](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-VXR-OE-02) — about 20–35 minutes to map the current weighted objectives and distinguish them from -01; estimate based on page review.
+- [Dell VxRail documentation index](https://www.dell.com/support/product-details/en-us/product/vxrail-appliance-series/resources/manuals) — about 45–75 minutes to identify the exact administration guide and support matrix; estimate based on navigation and focused reading. Procedures vary by release and may require account access.
+- [Dell VxRail 8.x Administration Guide](https://www.dell.com/support/manuals/en-us/vxrail-software/vxrail-8.x_admin_guide/configure-telemetry-settings-from-vxrail-manager?guid=guid-4ef13dda-2195-4889-9c7e-74b1686acd9f&lang=en-us) — about 60–90 minutes for selected monitoring and lifecycle sections; estimated reading time. Verify whether the learner's release uses the same behavior.
+- [VxRail Administration course](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ES124CPX00078%26mod%3DVirtual+Class) — Dell lists 24 hours with labs and simulations; this course was mapped to predecessor D-VXR-OE-01, not confirmed for -02. Account/paid access and applicability require verification.
+
+**VERIFY CURRENT:** Course alignment, VxRail/vSAN version support, API behavior, telemetry, firmware, network matrix, service entitlement and replacement procedures.
+
+**Exam integrity:** No recalled exam questions or answers are used. Scenarios and troubleshooting prompts are original.
+
+### D-CIS-FN-01 — Dell Cloud Infrastructure and Services Foundations v2
+
+Resource details from the [D-CIS-FN-01 guide](../guides/d-cis-fn-01-dell-cloud-infrastructure-services-foundations.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list or a requirement to consume every resource.
+
+- **Estimated time: about 25–40 minutes** (guide estimate) — [Dell v2 exam description](https://learning.dell.com/content/dam/dell-emc/documents/en-us/ExamDescriptionDellCloudInfrastructureandServicesFoundations%20v2ExamD-CIS-FN-01.pdf) — about 25–40 minutes to map domains, examples and prerequisites; estimate from the PDF, not course runtime.
+- **Estimated time: about 30–45 minutes** (guide estimate) — [NIST SP 800-145: The NIST Definition of Cloud Computing](https://csrc.nist.gov/pubs/sp/800/145/final) — about 30–45 minutes to read and note essential characteristics and service/deployment models; estimated. Foundational and dated, not current product guidance.
+- **Estimated time: about 60–90 minutes** (guide estimate) — [NIST SP 500-292: Cloud Computing Reference Architecture](https://www.nist.gov/publications/nist-cloud-computing-reference-architecture) — about 60–90 minutes for selected actor and service-management sections; estimate. It does not define Dell exam scope.
+- **Estimated time: 32 hours** (issuer-listed optional course total) — Dell lists Cloud Infrastructure and Services v4 (ESDTFD00629) and Information Storage and Management v5 (ESOCMD03294) as recommended training in the [exam description](https://learning.dell.com/content/dam/dell-emc/documents/en-us/ExamDescriptionDellCloudInfrastructureandServices%20v2ExamD-CIS-FN-01.pdf). A separate [2024 recommended-training document](https://learning.dell.com/content/dam/dell-emc/documents/en-us/recommendedtraining/RecommendedTrainingDellCloudInfrastructureandServicesFoundationsv2ExamD-CIS-FN-01.pdf) gives a combined 32-hour course time; current enrollment/access and alignment should be verified. This is optional, not a required study duration.
+
+**VERIFY CURRENT:** Cloud service contracts, provider features, pricing, data residency, Dell product examples and any exact supported architecture.
+
+**Exam integrity:** No recalled questions or answers are included. Scenarios are original and hypothetical.
+
+### D-CS-DS-23 — Dell Cloud Services Design 2023
+
+Resource details from the [D-CS-DS-23 guide](../guides/d-cs-ds-23-dell-cloud-services-design.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list or a requirement to consume every resource.
+
+- [Dell D-CS-DS-23 exam description](https://learning.dell.com/content/dam/dell-emc/documents/en-english/D-CS-DS-23_Cloud_Services_Design_Exam.pdf) — about 25–40 minutes to map the seven weighted areas and dated 2023 baseline; estimated PDF reading time.
+- [NIST SP 800-145: Cloud Computing](https://csrc.nist.gov/pubs/sp/800/145/final) — about 30–45 minutes, estimated, for service and deployment model vocabulary; this 2011 foundation does not cover all exam domains.
+- [NIST SP 500-292: Cloud Computing Reference Architecture](https://www.nist.gov/publications/nist-cloud-computing-reference-architecture) — about 60–90 minutes for actor, orchestration and service-management sections; estimate. It is broad and dated, not Dell scope evidence.
+- Dell's [Cloud Services Management course record](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESOCMD03118) is referenced by the 2023 PDF as optional on-demand preparation. Current access and runtime were not confirmed; allow about 3–5 hours as a planning estimate only if the course is available, not as a claim of issuer duration.
+
+**VERIFY CURRENT:** Exam availability, course access, legal and regulatory requirements, provider capabilities, pricing and cloud service terms.
+
+**Exam integrity:** No recalled exam questions or answers are included. All scenarios are original and hypothetical.
+
+### D-ZT-DS-01 — Dell Zero Trust Design v2
+
+Resource details from the [D-ZT-DS-01 guide](../guides/d-zt-ds-01-dell-zero-trust-design-v2.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list or a requirement to consume every resource.
+
+- [Dell D-ZT-DS-01 exam page](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-ZT-DS-01) — about 20–35 minutes to map the ten weights and -01 boundary; estimate from the public page.
+- [NIST SP 800-207: Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final) — about 60–90 minutes to read core principles and architecture models; estimate. It supports general concepts, not Dell-specific scope or products.
+- [NIST SP 800-207A](https://csrc.nist.gov/pubs/sp/800/207/a/final) — about 45–75 minutes for cloud-native application access concepts; estimated and supplemental.
+- [CISA Zero Trust Maturity Model v2.0](https://www.cisa.gov/sites/default/files/2023-04/CISA_Zero_Trust_Maturity_Model_Version_2_508c.pdf) — about 60–90 minutes, estimated, to compare pillars and maturity stages. CISA frames the model for federal agencies; use as guidance, not as a Dell blueprint.
+- [Dell PowerProtect Zero Trust architecture article](https://www.dell.com/en-us/infohub/articles/dell-powerprotect-data-domain-cybersecurity-framework-and-zero-trust-architecture) — about 20–35 minutes, estimated; one product-specific design example with release-dependent behavior.
+
+**VERIFY CURRENT:** Identity products, AI threats and safeguards, cloud controls, service support, legal obligations and Dell product examples.
+
+**Exam integrity:** No recalled questions or answers are included. All scenarios are original and hypothetical.
+
+### D-PST-OE-23 — Dell PowerStore Operate 2023
+
+Resource details from the [D-PST-OE-23 guide](../guides/d-pst-oe-23-dell-powerstore-operate-2023.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list or a requirement to consume every resource.
+
+- [Dell D-PST-OE-23 exam description](https://learning.dell.com/content/dam/dell-emc/documents/en-us/D-PST-OE-23-Operate_PowerStore_Exam.pdf) — about 20–35 minutes to map its seven domains and PowerStore 3.0 baseline; estimate from the dated PDF.
+- [PowerStore 3.0 Administration and Management course record](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESSTGD06766) — issuer record showed eight hours and a paid/sign-in access model during research. This historical course may not be available and is not a claim about current software.
+- [PowerStore documentation hub](https://www.dell.com/support/kbdoc/en-us/000130110/powerstore-info-hub-product-documentation-videos) — about 45–75 minutes to locate selected provisioning, protection and migration references; estimate. The hub includes later PowerStoreOS releases and may require a support account for some material.
+- [PowerStore replication technologies](https://www.dell.com/en-us/infohub/articles/dell-powerstore-replication-technologies) — about 20–30 minutes to compare current concepts; estimated reading. Do not treat later-release behavior as exam-version evidence.
+
+**VERIFY CURRENT:** Exam lifecycle and availability, course access, PowerStore release support, UI, protocols, replication behavior and migration procedures.
+
+**Exam integrity:** No recalled questions or answers are included. The scenario is original and hypothetical.
+
+### D-PEMX-DY-23 — Dell PowerEdge MX Modular Deploy 2023
+
+Resource details from the [D-PEMX-DY-23 guide](../guides/d-pemx-dy-23-dell-poweredge-mx-modular-deploy.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list or a requirement to consume every resource.
+
+- [Dell D-PEMX-DY-23 exam description](https://learning.dell.com/content/dam/dell-emc/documents/en-us/D-MSS-DS-23-Deploy_PowerEdgeMXModular_Exam.pdf) — about 20–35 minutes to map objectives and the 2023 component baseline; estimate from the PDF. Its filename says D-MSS, while the body identifies D-PEMX-DY-23.
+- [Dell PowerEdge MX Networking Deployment Guide](https://www.dell.com/en-us/infohub/articles/dell-poweredge-mx-networking-deployment-guide-1) — about 60–90 minutes to review the architecture and deployment sections; estimate. Published November 2026 and includes newer hardware; use for present-day context only.
+- [OME-Modular documentation hub](https://www.dell.com/support/product-details/en-pw/product/openmanage-enterprise-modular/resources/manuals) — about 30–45 minutes to locate the version-matched guide; estimate. Access, supported versions and procedures must be verified for the actual system.
+- [Dell PowerEdge MX7000 documentation](https://www.dell.com/support/product-details/en-us/product/poweredge-mx7000/resources/manuals) — about 45–60 minutes to review selected administration and component references; estimate based on reading. Physical work requires an authorized system and exact release match.
+- The 2023 exam PDF above lists ES182SVR00518 as a 12-hour on-demand course and ES181SVR00151 as a 24-hour virtual instructor-led course. Current course enrollment and regional availability are unverified; the courses are optional preparation, not tested scope.
+
+**VERIFY CURRENT:** MX model support, firmware, fabric configuration, OME-Modular version, service access and course availability.
+
+**Exam integrity:** No recalled exam questions or answers are included. Scenarios and checks are original.
+
+### SAP-ABAPX — SAP Certified – ABAP Clean Core Extensibility Architect (C_ABAPX)
+
+Resource details from the [SAP-ABAPX guide](../guides/SAP-ABAPX-sap-abap-clean-core-extensibility-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. It supports product learning, not confirmation of exam scope. **VERIFY CURRENT** versions, course outline, and practice-system access.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [C_ABAPX credential page](https://learning.sap.com/certifications/sap-certified-abap-clean-core-extensibility-architect) | Official route; opened December 23; identity, contract, and role-level scope are visible, but there is no weighted objective map or revision date. | About 20–40 minutes (library estimate if the page becomes readable). |
+| [Practicing Clean Core Extensibility for SAP S/4HANA Cloud](https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud?source=text-Global-Sapcommunity-prdteng-BTP) | Strong conceptual course match. The opened page showed 7 hr 58 min/5 units while SAP's search index showed 4 hr 53 min/6 units; prerequisite is Managing Clean Core for SAP S/4HANA Cloud. Resolve the duration conflict in the learner view. | Conflicting provider/index totals; no single duration asserted. |
+| [ABAP Cloud Development Model](https://help.sap.com/docs/ABAP_Cloud/49f2f38ba2bd4f1cb8e0fd76d5a5f0d7/96b5eb63ee9d4bd18bbd4ba496e45e7f.html?locale=en-US&state=PRODUCTION&version=latest) | Official product concepts; not exam scope. | About 1–2 hours (library estimate for selected sections). |
+| [ABAP RAP](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?version=sap_btp) | SAP Help Portal product model. | About 1–2 hours (library estimate for architecture notes). |
+
+### SAP-LIXAI — SAP Certified – AI-Native Enterprise Architecture Consultant – SAP LeanIX (C_LIXAI)
+
+Resource details from the [SAP-LIXAI guide](../guides/SAP-LIXAI-sap-leanix-ai-native-enterprise-architecture.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The learning journey is preparation material, not proof of full exam coverage. **VERIFY CURRENT** feature availability and tenant access.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_LIXAI page](https://learning.sap.com/certifications/sap-certified-ai-native-enterprise-architecture-consultant-sap-leanix) | Public identity, broad About scope, and assessment contract; no weighted outline. | About 20–40 minutes (library estimate to map scope and access questions). |
+| [Mastering AI-Native Enterprise Architecture with SAP LeanIX](https://learning.sap.com/learning-journeys/mastering-ai-native-enterprise-architecture-with-sap-leanix) | Product/role learning path covering assistant, MCP, governance, Hub, and AI landscape. Prerequisite: LeanIX foundation journey and working LeanIX APM knowledge. Tenant access is separate. | About 8–12 hours (library estimate for the journey and notes; provider total not published). |
+| [SAP LeanIX AI Features](https://help.sap.com/docs/LEANIX/72d375467c1e4dcb872dfa2998b6328d/ai-features-overview?locale=en-US&state=PRODUCTION&version=CLOUD) | Current LeanIX CLOUD product overview; availability depends on workspace and subscription. | About 1–2 hours (library estimate for selected feature and access sections). |
+| [LeanIX MCP Server permissions](https://help.sap.com/docs/LEANIX/72d375467c1e4dcb872dfa2998b6328d/bbad8c66a1814f7185482a62a3bd11c3.html?locale=en-US&q=mcp&state=PRODUCTION&version=CLOUD) | Permission boundary and tool access reference. | About 30–60 minutes (library estimate for a permission matrix). |
+
+### SAP-TFG51 — SAP Certified – Administrator – SAP Fieldglass Contingent Workforce Management (C_TFG51)
+
+Resource details from the [SAP-TFG51 guide](../guides/SAP-TFG51-sap-fieldglass-contingent-workforce-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list and does not prove exam coverage. Verify current access and tenant-specific flow.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_TFG51 page](https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-contingent-workforce-management) | Issuer identity and broad role description; no task-level objective list. | About 20–40 minutes (library estimate to map role cues and access questions). |
+| [Discovering SAP Fieldglass Contingent Workforce Management](https://learning.sap.com/learning-journeys/discovering-sap-fieldglass-contingent-workforce-management-1) | Exact product-area journey covering job postings, hiring, worker management, analytics, and evaluation. SAP Support Accreditation is listed as a prerequisite; tenant access is not stated. | About 4–8 hours (library estimate; provider total not published). |
+| [Hiring Temp Workers](https://help.sap.com/docs/SAP_Fieldglass/3b75472dc6104b0e8224345605250b54/637f74bc63c14321a1ee942982a8709a.html) | Official workflow reference; SAP notes company variation. | About 30–60 minutes (library estimate for process notes). |
+
+### SAP-TFG61 — SAP Certified – Administrator – SAP Fieldglass Services Procurement (C_TFG61)
+
+Resource details from the [SAP-TFG61 guide](../guides/SAP-TFG61-sap-fieldglass-services-procurement.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list and does not prove exam coverage. Verify current configuration and access.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_TFG61 page](https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-services-procurement) | Issuer identity and broad scope; no weighted task outline. | About 20–40 minutes (library estimate). |
+| [Discovering SAP Fieldglass Services Procurement](https://learning.sap.com/learning-journeys/discovering-sap-fieldglass-services-procurement-1) | Exact product-area journey covering SOWs and SOW workers. SAP Support Accreditation is listed; tenant access is separate. | About 4–8 hours (library estimate; provider total not published). |
+| [SAP Fieldglass Statements of Work](https://help.sap.com/docs/SAP_Fieldglass/83ee364ad6f849fc82ad6e5dd1bef38a/28598019c7e644a2aa0bd1e04166ab81.html) | Official SOW product reference for workflow concepts. | About 30–60 minutes (library estimate for a workflow map). |
+
+### SAP-ABAPD — SAP Certified – Backend Developer – ABAP Cloud (Beta Version) (C_ABAPD)
+
+Resource details from the [SAP-ABAPD guide](../guides/SAP-ABAPD-sap-backend-developer-abap-cloud-beta.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Learning resources do not prove beta exam coverage or booking availability.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_ABAPD page](https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud) | Beta identity, three weighted groups, and stated system-based contract; no beta end date or task-level list. | About 20–40 minutes (library estimate to review the public scope and booking questions). |
+| [Acquiring Core ABAP Skills](https://learning.sap.com/learning-journeys/acquiring-core-abap-skills?listPosition=1&searchId=6206bac9-1825-4086-8b45-d5eb8fb4d4af) | SAP journey for ABAP, RAP, Clean Core, and Joule orientation. Provider does not publish total duration; check learner view. | About 8–16 hours (library planning estimate; provider total not published). |
+| [Building Transactional Apps with ABAP RAP](https://learning.sap.com/courses/building-transactional-apps-with-the-abap-restful-application-programming-model) | Advanced course; prerequisite knowledge includes object-oriented ABAP, modern syntax, and CDS/data modeling. | 20 hr 22 min (provider). |
+| [ABAP RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?version=sap_btp) | SAP Help Portal product model, not an exam task list. | About 1–2 hours (library estimate for selected model and service sections). |
+
+### SAP-CPE — SAP Certified – Backend Developer – SAP Cloud Application Programming Model (C_CPE)
+
+Resource details from the [SAP-CPE guide](../guides/SAP-CPE-sap-cloud-application-programming-model.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Pick a resource for a specific gap; you do not need to consume everything. **VERIFY CURRENT** access, versions, prerequisites, and runtime details.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_CPE page](https://learning.sap.com/certifications/sap-certified-associate-backend-developer-sap-cloud-programming-model) | Public issuer page for identity, topic groups, and the stated assessment contract. It is not a task-level lab. | About 20–40 minutes (library estimate to mark the scope and access questions). |
+| [Develop extensions with SAP Cloud Application Programming Model](https://learning.sap.com/courses/develop-extensions-with-sap-cloud-application-programming-model) | Public SAP Learning course in a free Learning Journey. Covers CAP extension development, Node.js, Fiori Elements, services, authorization, and deployment. Provider lists prerequisites: Managing Clean Core for S/4HANA Cloud and Getting Started with CAP. Product-system access is not established by the course page. | 7 hr 40 min (provider). |
+| [CAP Core Data Services](https://cap.cloud.sap/docs/cds/) | SAP-maintained rolling documentation for models, services, queries, and expressions. | About 1–2 hours (library estimate to read selected sections and annotate a small model). |
+| [CAP Node.js SDK](https://cap.cloud.sap/docs/node.js/) or [CAP Java SDK](https://cap.cloud.sap/docs/java/index) | Choose the documentation for the runtime you use; do not combine examples across runtimes without checking differences. | About 1–3 hours (library estimate for a focused service and API review). |
+| [CAP authorization](https://cap.cloud.sap/docs/guides/security/authorization) | SAP-maintained guide for service authentication and authorization concepts; verify the current SDK syntax in the matching runtime docs. | About 30–60 minutes (library estimate for selected security sections). |
+| [CAP deployment to Cloud Foundry](https://cap.cloud.sap/docs/guides/deploy/to-cf) | SAP-maintained deployment guide; match the service bindings and runtime to the current project before following steps. | About 30–60 minutes (library estimate for a deployment-boundary review). |
+
+### SAP-SIGBT — SAP Certified – Business Transformation Consultant (C_SIGBT)
+
+Resource details from the [SAP-SIGBT guide](../guides/SAP-SIGBT-sap-business-transformation-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. The broad SAP scope description and learning resources do not establish full exam coverage.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_SIGBT page](https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant) | Public broad role description and assessment contract; no weighted objective list. | About 20–40 minutes (library estimate). |
+| [Exploring Business and Solution Transformation Tools and Methodology](https://learning.sap.com/learning-journeys/exploring-business-and-solution-transformation-tools-and-methodology?trk=public_profile_certification-title) | Broad SAP Cloud ALM, Signavio, LeanIX, and Tricentis orientation; not deep product training. | About 3–4 hours (library estimate to review the journey and take notes; journey total not listed). |
+| [Exploring Business Transformation Tools and Methodology](https://learning.sap.com/courses/exploring-business-transformation-tools-and-methodology) | SAP course overview of transformation-methodology and product interplay; not deep Tricentis, LeanIX, or Cloud ALM product training. | 2 hr 59 min (provider). |
+| [Signavio and Cloud ALM Integration](https://help.sap.com/docs/erp-transformation-with-itc/btm/sap-signavio-and-sap-cloud-alm-integration) | Current product responsibility and sync-boundary reference. | About 30–60 minutes (library estimate for a handoff diagram). |
+| [SAP Cloud ALM Implementation Feature Scope](https://help.sap.com/docs/cloud-alm/feature-scope-description/implementation) | Official scope for Cloud ALM implementation capabilities. | About 1–2 hours (library estimate for selected process/task sections). |
+
+### SAP-C4H32 — SAP Certified – Business User – SAP Commerce Cloud (C_C4H32)
+
+Resource details from the [SAP-C4H32 guide](../guides/SAP-C4H32-sap-commerce-cloud-business-user.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Select resources to address your gaps. **VERIFY CURRENT** the product version, access, and actual workflow before depending on a procedure.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_C4H32 page](https://learning.sap.com/certifications/sap-certified-associate-business-user-sap-commerce-cloud) | Public issuer page for identity, the six topic groups, and the stated assessment contract. It does not provide task-level objectives. | About 20–40 minutes (library estimate to map the six labels and access questions). |
+| [Configuring SAP Commerce Cloud](https://learning.sap.com/learning-journeys/configuring-sap-commerce-cloud) | Public SAP Learning Journey covering product/content management, B2B fundamentals, Backoffice, search, promotions, and coupons. It lists Business User and Consultant roles; it is not evidence of full exam coverage. System access is not established by the page. | About 6–10 hours (library planning estimate to review the journey and take notes; the provider page does not publish a total). |
+| [Backoffice Product Content Management — 2211](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/4f0890f9dbc242dfbd2c5a352d572027/index.html?locale=en-US) | SAP Help Portal content tied to Commerce Cloud 2211. Useful for concepts and historical interface vocabulary; confirm a newer version before following procedures. | About 1–2 hours (library estimate for selected content-management sections). |
+| [Products Search and Browse View — 2211](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/9b5366ff6eb34df5be29881ff55f97d2/2ade2158c7154f29a744fd93c971956b.html?version=v2211) | Versioned product-search and maintenance reference; not a current 2611 UI baseline. | About 30–60 minutes (library estimate for selected sections and a short note). |
+| [Synchronization in Backoffice Product Cockpit — 2211](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/9b5366ff6eb34df5be29881ff55f97d2/78aab43ba72a4e64bcfd753bdf57f934.html?q=widgetDefinitionId) | Version-bound reference for Staged-to-Online catalog synchronization; verify current workflow names before using. | About 30–60 minutes (library estimate for selected sections and a state-transition note). |
+| [Deprecated Cockpit Extensions — 2211](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/9b5366ff6eb34df5be29881ff55f97d2/eed83e2b3de8482d9c2c7d283778691a.html) | Historical 2211 notice about cockpit extensions; points to Backoffice and SmartEdit and is not a current UI guide. | About 15–30 minutes (library estimate to read the notice and record the migration warning). |
+
+### SAP-CR125 — SAP Certified – Configuration Administrator – Concur Request Professional Edition (C_CR125)
+
+Resource details from the [SAP-CR125 guide](../guides/SAP-CR125-concur-request-configuration-administrator.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Confirm current tenant roles and admin-guide version.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_CR125 page](https://learning.sap.com/certifications/sap-certified-configuration-administrator-concur-request-professional-edition) | Credential identity, assessment contract, and permission notes; no weighted objectives. | About 20–40 minutes (library estimate). |
+| [Becoming a Certified Configuration Administrator in Concur Request Professional Edition](https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-administrator-in-concur-request-professional-edition) | Product-role journey; lists Getting Started with Support from SAP (Support Accreditation). | About 6–10 hours (library estimate; journey total not published). |
+| [Getting Started with Concur Request for Administrators](https://learning.sap.com/courses/getting-started-with-concur-request-professional-for-administrators) | Exact admin course, provider duration 4 hr 53 min/14 units; prerequisite CR0000 for business users. Actual configuration access is separate. | 4 hr 53 min (provider). |
+| [Request configuration steps](https://help.sap.com/docs/concur-request/concur-request-professional-edition-administration-guides/configuration-steps-3241f1596f341014879cefa2448390e3) | Versioned 2026_09 procedure example, not a full blueprint. | About 30–60 minutes (library estimate to map a workflow). |
+
+### SAP-CE325 — SAP Certified – Configuration Consultant – Concur Expense Professional Edition (C_CE325)
+
+Resource details from the [SAP-CE325 guide](../guides/SAP-CE325-concur-expense-configuration-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Learning paths do not establish full exam scope. Confirm current permissions and product versions.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official C_CE325 page](https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-expense-professional-edition) | Credential identity and assessment contract; no weighted task list. | About 20–40 minutes (library estimate). |
+| [Expense configuration consultant learning journey](https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-consultant-in-concur-expense-professional-edition) | Journey lists CE0001 and SAP Support Accreditation. Course access does not imply customer-site permission. | About 6–10 hours (library estimate; provider total not published). |
+| [Working with Primary Configuration in Concur Expense](https://learning.sap.com/courses/working-with-primary-configuration-in-concur-expense-professional-edition) | Provider lists 3 hr 30 min/9 units; requires CE0001. | 3 hr 30 min (provider). |
+| [Working with Secondary Configuration and Administrative Tools](https://learning.sap.com/courses/working-with-secondary-configuration-and-administrative-tools-in-concur-expense-professional-edition) | Provider lists 11 hr 6 min/20 units; requires CE3502, the primary configuration course. | 11 hr 6 min (provider). |
+
+### C_CI325 — SAP Certified - Configuration Consultant - Concur Invoice Professional Edition (C_CI325)
+
+Resource details from the [C_CI325 guide](../guides/SAP-C_CI325-sap-certified-configuration-consultant-concur-invoice-professional-edition.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_CT325 — SAP Certified - Configuration Consultant - legacy Concur Travel Professional Edition (C_CT325)
+
+Resource details from the [C_CT325 guide](../guides/SAP-C_CT325-sap-certified-configuration-consultant-legacy-concur-travel-professional-edition.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_SAC — SAP Certified - Data Analyst - SAP Analytics Cloud (C_SAC)
+
+Resource details from the [C_SAC guide](../guides/SAP-C_SAC-sap-certified-data-analyst-sap-analytics-cloud.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_BW4H — SAP Certified - Data Engineer - SAP BW/4HANA (C_BW4H)
+
+Resource details from the [C_BW4H guide](../guides/SAP-C_BW4H-sap-certified-data-engineer-sap-bw-4hana.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-reporting-modelling-and-data-acquisition-with-sap-bw-4hana) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_HAMOD — SAP Certified - Data Engineer - SAP HANA (C_HAMOD)
+
+Resource details from the [C_HAMOD guide](../guides/SAP-C_HAMOD-sap-certified-data-engineer-sap-hana.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-data-engineer-sap-hana) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_DBADM — SAP Certified - Database Administrator - SAP HANA (C_DBADM)
+
+Resource details from the [C_DBADM guide](../guides/SAP-C_DBADM-sap-certified-database-administrator-sap-hana.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-database-administrator-sap-hana) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### P_C4H34 — SAP Certified - Developer - SAP Commerce Cloud (P_C4H34)
+
+Resource details from the [P_C4H34 guide](../guides/SAP-P_C4H34-sap-certified-developer-sap-commerce-cloud.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-professional-developer-sap-commerce-cloud) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_IEE2E — SAP Certified - Implementation Consultant - End-to-End Business Processes in SAP (C_IEE2E)
+
+Resource details from the [C_IEE2E guide](../guides/SAP-C_IEE2E-sap-certified-implementation-consultant-end-to-end-business-processes-in-sap.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-end-to-end-business-processes-in-sap) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### GITLAB-GIT-ASSOCIATE — GitLab Certified Git Associate
+
+Resource details from the [GITLAB-GIT-ASSOCIATE guide](../guides/GITLAB-GIT-ASSOCIATE-gitlab-certified-git-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is incomplete; it is not a complete list of preparation resources.
+
+- [GitLab Docs: Use Git](https://docs.gitlab.com/topics/git/) — current product learning; **about 30–60 minutes** to review the basic operations sections (library estimate; GitLab publishes no duration).
+- [GitLab Docs: make your first commit](https://docs.gitlab.com/tutorials/make_first_git_commit/) — **about 20–40 minutes** to work through (library estimate); requires local Git and GitLab access.
+- [GitLab Certified Fundamentals instructor-led course](https://university.gitlab.com/courses/gitlab-with-git-fundamentals) — adjacent material only; the current indexed schedule showed past January 2026 sessions and did not establish a current class or Git Associate exam mapping. No reliable current consumption-time estimate or session is listed.
+
+**Review status:** review-required. No exam registration, purchase, GitLab project or lab was accessed.
+
+### GITLAB-MIGRATION-SERVICES — GitLab Certified Migration Services Certification Exam
+
+Resource details from the [GITLAB-MIGRATION-SERVICES guide](../guides/GITLAB-MIGRATION-SERVICES-gitlab-migration-services-component-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is incomplete; it is not a complete list of preparation resources.
+
+- [PSE partner learning path](https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1) — **24–40 hours** is the aggregate partner path estimate across multiple components.
+- [Project export/import docs](https://docs.gitlab.com/user/project/settings/import_export/) — **about 30–60 minutes** to review the relevant constraints (library estimate; GitLab publishes no duration). This is not Congregate training.
+
+**Review status:** review-required; partner-only audience. No partner access, migration, exam or lab was performed.
+
+### GITLAB-IMPLEMENTATION-SERVICES — GitLab Certified Implementation Services Exam
+
+Resource details from the [GITLAB-IMPLEMENTATION-SERVICES guide](../guides/GITLAB-IMPLEMENTATION-SERVICES-gitlab-implementation-services-component-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is incomplete; it is not a complete list of preparation resources.
+
+- [PSE partner learning path](https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1) — **24–40 hours** is the aggregate partner path estimate across multiple components, not this component exam.
+- [Installation methods](https://docs.gitlab.com/install/install_methods/) and [reference architectures](https://docs.gitlab.com/administration/reference_architectures/) — **about 1–2 hours** to compare selected sections (library estimate; GitLab publishes no course duration).
+
+**Review status:** review-required; partner-only audience. No GitLab deployment, partner training, exam, lab or customer environment was accessed.
+
+### F5-CTP — F5 Certified Technical Professional in Sales
+
+Resource details from the [F5-CTP guide](../guides/f5-ctp.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is not a complete list of preparation resources.
+
+- [Pre-Sales Fundamentals 202 blueprint](https://techdocs.f5.com/dam/f5/kb/global/solutions/K29900360.html/202_-_Pre-Sales_Fundamentals.pdf) — **about 30–60 minutes** to read and turn the blueprint into a customer-needs matrix (library estimate; no aligned study-course duration was found).
+- [F5 Support: where to find study guides](https://support.education.f5.com/hc/en-us/articles/4408928161051-Where-can-I-find-study-guides-for-F5-certification) — **about 10–20 minutes** (library estimate). F5 recommends blueprint-first study and practical experience.
+
+**VERIFY CURRENT** product releases, component prerequisites, course access and exam scheduling with F5 before relying on volatile details.
+
+**Review status:** review-required. No F5 portal purchase, paid enrollment, product, lab, practice test or exam appointment was accessed.
+
+### F5-CA-NGINX — F5 Certified Administrator, NGINX
+
+Resource details from the [F5-CA-NGINX guide](../guides/f5-ca-nginx.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is not a complete list of preparation resources.
+
+- [Four-exam NGINX blueprint](https://techdocs.f5.com/dam/f5/kb/global/solutions/k29900360/NGINX%20Certification%20Blueprint.pdf) — **about 2–4 hours** to map all components (library estimate; no provider study duration). Each component’s 30-minute listing is exam time, not course time.
+- [NGINX Open Source docs](https://nginx.org/en/docs/) — **about 1–2 hours** for selected HTTP/core sections (library estimate).
+
+**VERIFY CURRENT** product releases, component prerequisites, course access and exam scheduling with F5 before relying on volatile details.
+
+**Review status:** review-required. No F5 portal purchase, paid enrollment, product, lab, practice test or exam appointment was accessed.
+
+### F5-CTS-LTM — F5 Certified Technology Specialist, BIG-IP LTM
+
+Resource details from the [F5-CTS-LTM guide](../guides/f5-cts-ltm.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is not a complete list of preparation resources.
+
+- [301a blueprint](https://techdocs.f5.com/dam/f5/kb/global/solutions/k29900360/Exam301a_BluePrint.pdf) and [301b issuer page](https://education.f5.com/certification/big-ip-ltm-specialist-maintain-and-troubleshoot-301b) — **about 2–4 hours** to review the version-labeled objectives (library estimate; no current course duration verified).
+- [LTM beta blueprint](https://support.education.f5.com/hc/en-us/articles/47143630730267-F5-Certified-Technology-Specialist-BIG-IP-LTM-BETA-Blueprint) — historical evidence only; beta window elapsed.
+
+**VERIFY CURRENT** product releases, component prerequisites, course access and exam scheduling with F5 before relying on volatile details.
+
+**Review status:** review-required. No F5 portal purchase, paid enrollment, product, lab, practice test or exam appointment was accessed.
+
+### F5-CTS-DNS — F5 Certified Technology Specialist, BIG-IP DNS
+
+Resource details from the [F5-CTS-DNS guide](../guides/f5-cts-dns.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is not a complete list of preparation resources.
+
+- [302 exam blueprint](https://techdocs.f5.com/dam/f5/kb/global/solutions/k29900360/302_-_BIG-IP_DNS_Specialist.pdf) — **about 1–2 hours** to review (library estimate; no provider study duration).
+- [BIG-IP DNS introduction](https://education.f5.com/courses/1103) — **51 minutes** listed for two modules; this is introductory training and not full exam coverage.
+
+**VERIFY CURRENT** product releases, component prerequisites, course access and exam scheduling with F5 before relying on volatile details.
+
+**Review status:** review-required. No F5 portal purchase, paid enrollment, product, lab, practice test or exam appointment was accessed.
+
+### F5-CTS-ASM — F5 Certified Technology Specialist, BIG-IP ASM
+
+Resource details from the [F5-CTS-ASM guide](../guides/f5-cts-asm.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is not a complete list of preparation resources.
+
+- [303 exam blueprint](https://techdocs.f5.com/dam/f5/kb/global/solutions/k29900360/303_-_BIG-IP_ASM_Specialist.pdf) — **about 1–2 hours** to review (library estimate; no provider study duration).
+- [Configuring BIG-IP Advanced WAF](https://education.f5.com/courses/1121) — public catalog lists **33 hr 22 min**, 136 modules, and a $900 price. This is a paid broader course listing; no enrollment/content was accessed and it is not an exam blueprint.
+
+**VERIFY CURRENT** product releases, component prerequisites, course access and exam scheduling with F5 before relying on volatile details.
+
+**Review status:** review-required. No F5 portal purchase, paid enrollment, product, lab, practice test or exam appointment was accessed.
+
+### F5-CTS-APM — F5 Certified Technology Specialist, BIG-IP Access Policy Manager
+
+Resource details from the [F5-CTS-APM guide](../guides/f5-cts-apm.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is not a complete list of preparation resources.
+
+- [304 APM blueprint](https://techdocs.f5.com/dam/f5/kb/global/solutions/k29900360/304_-_BIG-IP_APM_Specialist.pdf) — **about 1–2 hours** to review (library estimate).
+- [Configuring BIG-IP APM](https://education.f5.com/courses/1195) — listing describes remote access, access policies, directory/RADIUS authentication and SSO/SAML, but shows zero minutes/modules. Treat timing as missing; no enrollment or lab was accessed.
+
+**VERIFY CURRENT** product releases, component prerequisites, course access and exam scheduling with F5 before relying on volatile details.
+
+**Review status:** review-required. No F5 portal purchase, paid enrollment, product, lab, practice test or exam appointment was accessed.
+
+### F5-CSE-SEC — F5 Certified Solution Expert, Security
+
+Resource details from the [F5-CSE-SEC guide](../guides/f5-cse-sec.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is not a complete list of preparation resources.
+
+- [401 exam and blueprint route](https://education.f5.com/exams/security-solutions-401) — **about 1–2 hours** to review the blueprint and draw a requirements map (library estimate; no whole-path course duration).
+- Use current component blueprints for prerequisite knowledge; no individual course establishes complete 401 coverage.
+
+**VERIFY CURRENT** product releases, component prerequisites, course access and exam scheduling with F5 before relying on volatile details.
+
+**Review status:** review-required. No F5 portal purchase, paid enrollment, product, lab, practice test or exam appointment was accessed.
+
+### F5-CSE-CLOUD — F5 Certified Solution Expert, Cloud
+
+Resource details from the [F5-CSE-CLOUD guide](../guides/f5-cse-cloud.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated list is not a complete list of preparation resources.
+
+- [402 Cloud Solutions exam/blueprint route](https://education.f5.com/exams/cloud-solutions-402) — **about 1–2 hours** to inspect the blueprint and work a solution-design case (library estimate; no provider course duration).
+- Use current LTM and DNS component blueprints for prerequisites; component preparation does not establish complete cloud-solution coverage.
+
+**VERIFY CURRENT** product releases, component prerequisites, course access and exam scheduling with F5 before relying on volatile details.
+
+**Review status:** review-required. No F5 portal purchase, paid enrollment, product, lab, practice test or exam appointment was accessed.
+
+### ADEV1 — Auth0 Certified Developer
+
+Resource details from the [ADEV1 guide](../guides/adev1-auth0-certified-developer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official exam page](https://certification.okta.com/adev1-auth0-certified-developer-exam) — current credential identity and registration details. **About 15–25 minutes** to review.
+- [Official study guide](https://certification.okta.com/page/developer-auth0-exam-study-guide) — current scope and preparation pointers. **About 45–90 minutes** for a first-pass topic map; estimate is based on the number of topic tables and linked resources.
+- [Okta product documentation](https://help.okta.com/) — current behavior and configuration reference; select only the pages relevant to your topic map. **About 1–2 hours** for a focused subset; estimate depends on experience.
+
+Product versions, account entitlements and exam terms can change. Verify current details with Okta before practice or registration.
+
+### CLOUDFLARE-ZERO-TRUST-ASSOCIATE — Cloudflare Zero Trust Associate
+
+Resource details from the [CLOUDFLARE-ZERO-TRUST-ASSOCIATE guide](../guides/cloudflare-zero-trust-associate-cloudflare-zero-trust-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official credential/objective page](https://certifications.cloudflare.com/) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Cloudflare One documentation](https://developers.cloudflare.com/cloudflare-one/) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
+
+Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
+
+### ELASTIC-CERTIFIED-ANALYST — Elastic Certified Analyst
+
+Resource details from the [ELASTIC-CERTIFIED-ANALYST guide](../guides/elastic-certified-analyst-elastic-certified-analyst.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official credential/objective page](https://www.elastic.co/training/elastic-certified-analyst-exam) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Kibana Discover documentation](https://www.elastic.co/guide/en/kibana/current/discover.html) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
+
+Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
+
+### ELASTIC-CERTIFIED-OBSERVABILITY-ENGINEER — Elastic Certified Observability Engineer
+
+Resource details from the [ELASTIC-CERTIFIED-OBSERVABILITY-ENGINEER guide](../guides/elastic-certified-observability-engineer-elastic-certified-observability-engineer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official credential/objective page](https://www.elastic.co/training/elastic-certified-observability-engineer-exam) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Elastic Observability documentation](https://www.elastic.co/guide/en/observability/current/observability-introduction.html) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
+
+Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
+
+### ELASTIC-CERTIFIED-SIEM-ANALYST — Elastic Certified SIEM Analyst
+
+Resource details from the [ELASTIC-CERTIFIED-SIEM-ANALYST guide](../guides/elastic-certified-siem-analyst-elastic-certified-siem-analyst.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official credential/objective page](https://www.elastic.co/training/elastic-certified-siem-analyst-exam) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Elastic Security documentation](https://www.elastic.co/guide/en/security/current/getting-started.html) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
+
+Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
+
+### GEMINI-CERTIFIED-FACULTY — Gemini Certified Faculty
+
+Resource details from the [GEMINI-CERTIFIED-FACULTY guide](../guides/gemini-certified-faculty-gemini-certified-faculty.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official credential/objective page](https://edu.google.com/learning-center/certifications/) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Google AI for Education](https://edu.google.com/ai/education/) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
+
+Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
+
+### GEMINI-CERTIFIED-STUDENT-K12 — Gemini Certified Student (K–12, ages 13–17)
+
+Resource details from the [GEMINI-CERTIFIED-STUDENT-K12 guide](../guides/gemini-certified-student-k12-gemini-certified-student-k-12-ages-13-17.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official credential/objective page](https://edu.google.com/learning-center/certifications/) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Gemini Apps Help](https://support.google.com/gemini/) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
+
+Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
+
+### GEMINI-CERTIFIED-STUDENT-UNIVERSITY — Gemini Certified Student (university, ages 18+)
+
+Resource details from the [GEMINI-CERTIFIED-STUDENT-UNIVERSITY guide](../guides/gemini-certified-student-university-gemini-certified-student-university-ages-18.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official credential/objective page](https://edu.google.com/learning-center/certifications/) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Google AI student training](https://grow.google/students/) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
+
+Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
+
+### GOOGLE-EDUCATOR-LEVEL-1 — Google Certified Educator Level 1
+
+Resource details from the [GOOGLE-EDUCATOR-LEVEL-1 guide](../guides/google-educator-level-1-google-certified-educator-level-1.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official credential/objective page](https://services.google.com/fh/files/misc/level1_certified_educator_exam_guide.pdf) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Google Workspace for Education Learning Center](https://edu.google.com/learning-center/) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
+
+Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
+
+### GOOGLE-EDUCATOR-LEVEL-2 — Google Certified Educator Level 2
+
+Resource details from the [GOOGLE-EDUCATOR-LEVEL-2 guide](../guides/google-educator-level-2-google-certified-educator-level-2.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official credential/objective page](https://services.google.com/fh/files/misc/level2_certified_educator_exam_guide.pdf) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Google Workspace for Education Learning Center](https://edu.google.com/learning-center/) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
+
+Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
+
+### LIB-PC-AIOPS-FOUNDATION-V11 — AIOps Foundation v1.1
+
+Resource details from the [LIB-PC-AIOPS-FOUNDATION-V11 guide](../guides/lib-pc-aiops-foundation-v11-aiops-foundation-v11.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/aiops-foundation-v11-4111) — official identity and current public information. **About 20–40 minutes** to review page and outline.
+- [PeopleCert public blueprint](https://www.peoplecert.org/-/media/036086926d8a48cfb6ff64bd20e6e86d.ashx) — scope reference. **About 20–40 minutes** to read and annotate.
+- [Supplementary reference](https://www.nist.gov/itl/ai-risk-management-framework) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+
+Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
+
+### LIB-PC-CONTINUOUS-TESTING-FOUNDATION — Continuous Testing Foundation
+
+Resource details from the [LIB-PC-CONTINUOUS-TESTING-FOUNDATION guide](../guides/lib-pc-continuous-testing-foundation-continuous-testing-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/continuous-testing-foundation-3786) — official identity and current public information. **About 20–40 minutes** to review page and outline.
+- [PeopleCert public blueprint](https://www.peoplecert.org/-/media/folders-reorganized/pdfs/devops-blueprints/Continuous-Testing-Foundation-Blueprint.pdf) — scope reference. **About 20–40 minutes** to read and annotate.
+- [Supplementary reference](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/continuous-testing-foundation-3786) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+
+Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
+
+### LIB-PC-DEVOPS-FOUNDATION — DevOps Foundation
+
+Resource details from the [LIB-PC-DEVOPS-FOUNDATION guide](../guides/lib-pc-devops-foundation-devops-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devops-foundation-2457) — official identity and current public information. **About 20–40 minutes** to review page and outline.
+- [PeopleCert public blueprint](https://www.peoplecert.org/-/media/aca28f7694e5488094737a3042a09772.ashx) — scope reference. **About 20–40 minutes** to read and annotate.
+- [Supplementary reference](https://dora.dev/guides/dora-metrics/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+
+Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
+
+### LIB-PC-DEVOPS-LEADER — DevOps Leader
+
+Resource details from the [LIB-PC-DEVOPS-LEADER guide](../guides/lib-pc-devops-leader-devops-leader.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devops-leader-3774) — official identity and current public information. **About 20–40 minutes** to review page and outline.
+- [PeopleCert public blueprint](https://www.peoplecert.org/-/media/0256260BAC5E4E39B171DD9393BE8387.ashx) — scope reference. **About 20–40 minutes** to read and annotate.
+- [Supplementary reference](https://dora.dev/guides/dora-metrics/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+
+Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
+
+### LIB-PC-DEVSECOPS-FOUNDATION — DevSecOps Foundation
+
+Resource details from the [LIB-PC-DEVSECOPS-FOUNDATION guide](../guides/lib-pc-devsecops-foundation-devsecops-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devsecops-foundation-3778) — official identity and current public information. **About 20–40 minutes** to review page and outline.
+- [PeopleCert public blueprint](https://www.peoplecert.org/-/media/01D77A1AFFA74617A7CC6607AF1DD87A.ashx) — scope reference. **About 20–40 minutes** to read and annotate.
+- [Supplementary reference](https://csrc.nist.gov/pubs/sp/800/218/final) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+
+Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
+
+### LIB-PC-DEVSECOPS-PRACTITIONER-V11 — DevSecOps Practitioner v1.1
+
+Resource details from the [LIB-PC-DEVSECOPS-PRACTITIONER-V11 guide](../guides/lib-pc-devsecops-practitioner-v11-devsecops-practitioner-v11.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devsecops-practitioner-v11-4090) — official identity and current public information. **About 20–40 minutes** to review page and outline.
+- [PeopleCert public blueprint](https://www.peoplecert.jp/doc/DOI_DSO_PRT_Syllabus_EN_v1_1.pdf) — scope reference. **About 20–40 minutes** to read and annotate.
+- [Supplementary reference](https://csrc.nist.gov/pubs/sp/800/218/final) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+
+Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
+
+### LIB-PC-OBSERVABILITY-FOUNDATION-V11 — Observability Foundation v1.1
+
+Resource details from the [LIB-PC-OBSERVABILITY-FOUNDATION-V11 guide](../guides/lib-pc-observability-foundation-v11-observability-foundation-v11.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/observability-foundation-v11-4127) — official identity and current public information. **About 20–40 minutes** to review page and outline.
+- [PeopleCert public blueprint](https://www.peoplecert.org/-/media/folders-reorganized/pdfs/devops-blueprints/Observability-Foundation-Blueprint.pdf) — scope reference. **About 20–40 minutes** to read and annotate.
+- [Supplementary reference](https://opentelemetry.io/docs/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+
+Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
+
+### LIB-PC-SRE-FOUNDATION — SRE Foundation
+
+Resource details from the [LIB-PC-SRE-FOUNDATION guide](../guides/lib-pc-sre-foundation-sre-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/sre-foundation-3782) — official identity and current public information. **About 20–40 minutes** to review page and outline.
+- [PeopleCert public blueprint](https://www.peoplecert.org/-/media/folders-reorganized/pdfs/devops-blueprints/sre-foundation-blueprint.pdf) — scope reference. **About 20–40 minutes** to read and annotate.
+- [Supplementary reference](https://sre.google/workbook/table-of-contents/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+
+Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
+
+### LIB-PC-SRE-PRACTITIONER — SRE Practitioner
+
+Resource details from the [LIB-PC-SRE-PRACTITIONER guide](../guides/lib-pc-sre-practitioner-sre-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/sre-practitioner-3784) — official identity and current public information. **About 20–40 minutes** to review page and outline.
+- [PeopleCert public blueprint](https://www.peoplecert.org/-/media/EE3086F231C44222A64E00237FFF9690.ashx) — scope reference. **About 20–40 minutes** to read and annotate.
+- [Supplementary reference](https://sre.google/workbook/table-of-contents/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+
+Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
+
+### LIB-PC-VSM-FOUNDATION-V2 — Value Stream Management (VSM) Foundation Version 2
+
+Resource details from the [LIB-PC-VSM-FOUNDATION-V2 guide](../guides/lib-pc-vsm-foundation-v2-value-stream-management-vsm-foundation-version-2.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/value-stream-management-vsm-foundation-version-2-4232) — official identity and current public information. **About 20–40 minutes** to review page and outline.
+- [PeopleCert public blueprint](https://www.peoplecert.org/-/media/folders-reorganized/PDFs/DevOps-blueprints/Value-Stream-Management-Foundation-Certification-Blueprint-Version-2.pdf) — scope reference. **About 20–40 minutes** to read and annotate.
+- [Supplementary reference](https://dora.dev/guides/dora-metrics/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+
+Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
+
+### OKAG3 — Okta Certified Access Gateway - Specialty
+
+Resource details from the [OKAG3 guide](../guides/okag3-okta-certified-access-gateway-specialty.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official exam page](https://certification.okta.com/okag3-okta-certified-access-gateway-specialty-certification-exam) — current credential identity and registration details. **About 15–25 minutes** to review.
+- [Official study guide](https://certification.okta.com/page/okta-access-gateway-specialty-certification-exam-study-guide) — current scope and preparation pointers. **About 45–90 minutes** for a first-pass topic map; estimate is based on the number of topic tables and linked resources.
+- [Okta product documentation](https://help.okta.com/) — current behavior and configuration reference; select only the pages relevant to your topic map. **About 1–2 hours** for a focused subset; estimate depends on experience.
+
+Product versions, account entitlements and exam terms can change. Verify current details with Okta before practice or registration.
+
+### OKCON1 — Okta Certified Consultant
+
+Resource details from the [OKCON1 guide](../guides/okcon1-okta-certified-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official exam page](https://certification.okta.com/okcon1-okta-certified-consultant-hands-on-configuration-exam) — current credential identity and registration details. **About 15–25 minutes** to review.
+- [Official study guide](https://certification.okta.com/page/occ-hoc-exam-study-guide) — current scope and preparation pointers. **About 45–90 minutes** for a first-pass topic map; estimate is based on the number of topic tables and linked resources.
+- [Okta product documentation](https://help.okta.com/) — current behavior and configuration reference; select only the pages relevant to your topic map. **About 1–2 hours** for a focused subset; estimate depends on experience.
+
+Product versions, account entitlements and exam terms can change. Verify current details with Okta before practice or registration.
+
+### OKDEV1 — Okta Certified Developer
+
+Resource details from the [OKDEV1 guide](../guides/okdev1-okta-certified-developer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official exam page](https://certification.okta.com/path/okta-developer-certification-exam) — current credential identity and registration details. **About 15–25 minutes** to review.
+- [Official study guide](https://certification.okta.com/page/okta-developer-wic-exam-study-guide) — current scope and preparation pointers. **About 45–90 minutes** for a first-pass topic map; estimate is based on the number of topic tables and linked resources.
+- [Okta product documentation](https://help.okta.com/) — current behavior and configuration reference; select only the pages relevant to your topic map. **About 1–2 hours** for a focused subset; estimate depends on experience.
+
+Product versions, account entitlements and exam terms can change. Verify current details with Okta before practice or registration.
+
+### OKPRO1 — Okta Certified Professional
+
+Resource details from the [OKPRO1 guide](../guides/okpro1-okta-certified-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official exam page](https://certification.okta.com/path/okta-certified-professional-performance-exam) — current credential identity and registration details. **About 15–25 minutes** to review.
+- [Official study guide](https://certification.okta.com/page/professional-performance-exam-study-guide) — current scope and preparation pointers. **About 45–90 minutes** for a first-pass topic map; estimate is based on the number of topic tables and linked resources.
+- [Okta product documentation](https://help.okta.com/) — current behavior and configuration reference; select only the pages relevant to your topic map. **About 1–2 hours** for a focused subset; estimate depends on experience.
+
+Product versions, account entitlements and exam terms can change. Verify current details with Okta before practice or registration.
+
+### OKTA-TECHNICAL-ARCHITECT — Okta Certified Technical Architect
+
+Resource details from the [OKTA-TECHNICAL-ARCHITECT guide](../guides/okta-technical-architect-okta-certified-technical-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official exam page](https://certification.okta.com/okta-technical-architect-certification-overview) — current credential identity and registration details. **About 15–25 minutes** to review.
+- [Official study guide](https://certification.okta.com/page/octa-study-guide) — current scope and preparation pointers. **About 45–90 minutes** for a first-pass topic map; estimate is based on the number of topic tables and linked resources.
+- [Okta product documentation](https://help.okta.com/) — current behavior and configuration reference; select only the pages relevant to your topic map. **About 1–2 hours** for a focused subset; estimate depends on experience.
+
+Product versions, account entitlements and exam terms can change. Verify current details with Okta before practice or registration.
+
+### OKWF1 — Okta Certified Workflows - Specialty
+
+Resource details from the [OKWF1 guide](../guides/okwf1-okta-certified-workflows-specialty.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official exam page](https://certification.okta.com/okwf1-okta-certified-workflows-specialty-certification-exam) — current credential identity and registration details. **About 15–25 minutes** to review.
+- [Official study guide](https://certification.okta.com/page/workflowscertexamstudyguide) — current scope and preparation pointers. **About 45–90 minutes** for a first-pass topic map; estimate is based on the number of topic tables and linked resources.
+- [Okta product documentation](https://help.okta.com/) — current behavior and configuration reference; select only the pages relevant to your topic map. **About 1–2 hours** for a focused subset; estimate depends on experience.
+
+Product versions, account entitlements and exam terms can change. Verify current details with Okta before practice or registration.
+
+### PC-ECDL-ADV-WORDPROCESSING — ECDL Advanced Word Processing
+
+Resource details from the [PC-ECDL-ADV-WORDPROCESSING guide](../guides/pc-ecdl-adv-wordprocessing-ecdl-advanced-word-processing.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official issuer page](https://www.peoplecert.org/browse-certifications/computer-skills/ECDL-19/advanced-word-processing-2405) — identity, current route and public scope. **About 20–40 minutes** for a first pass; estimate reflects the visible page and its product details.
+- [ECDL Advanced Word Processing syllabus (Greek, version 3.0)](https://www.peoplecert.org/-/media/ecdlmedia/ecdl-document/syllabi_022026/ecdl-advanced-profile/ecdl-advanced-word-processing-syllabus-el.ash) — official learning or scope context. **About 30–90 minutes** for the relevant sections; estimate is for focused reading and varies by topic.
+
+Check language, regional access, product version and assessment terms directly with the issuer before enrolling.
+
+### PC-ITIL4-BRM — ITIL 4 Specialist: Business Relationship Management
+
+Resource details from the [PC-ITIL4-BRM guide](../guides/pc-itil4-brm-itil-4-specialist-business-relationship-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official issuer page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1) — identity, current route and public scope. **About 20–40 minutes** for a first pass; estimate reflects the visible page and its product details.
+- [PeopleCert ITIL candidate FAQ (course route)](https://www.peoplecert.org/Partners/support/Support-FAQ) — official learning or scope context. **3 days** for the course length stated in the PeopleCert FAQ; provider schedule and access vary.
+
+Check language, regional access, product version and assessment terms directly with the issuer before enrolling.
+
+### PC-ITIL4-CHANGE — ITIL 4 Practitioner: Change Enablement
+
+Resource details from the [PC-ITIL4-CHANGE guide](../guides/pc-itil4-change-itil-4-practitioner-change-enablement.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-change-enablement-3794) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
+- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+
+The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
+
+### PC-ITIL4-CI — ITIL 4 Practitioner: Continual Improvement
+
+Resource details from the [PC-ITIL4-CI guide](../guides/pc-itil4-ci-itil-4-practitioner-continual-improvement.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-continual-improvement-3871) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
+- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+
+The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
+
+### PC-ITIL4-DEPLOY — ITIL 4 Practitioner: Deployment Management
+
+Resource details from the [PC-ITIL4-DEPLOY guide](../guides/pc-itil4-deploy-itil-4-practitioner-deployment-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-deployment-management-3796) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
+- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+
+The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
+
+### PC-ITIL4-FOUNDATION — ITIL 4 Foundation
+
+Resource details from the [PC-ITIL4-FOUNDATION guide](../guides/pc-itil4-foundation-itil-4-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official issuer page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565) — identity, current route and public scope. **About 20–40 minutes** for a first pass; estimate reflects the visible page and its product details.
+- [PeopleCert official ITIL 4 Foundation eLearning](https://www.peoplecert.org/news-and-announcements/2024/ITIL-Official-eLearning) — official learning or scope context. **9 hours** for PeopleCert’s published Foundation eLearning duration; access/package terms vary.
+
+Check language, regional access, product version and assessment terms directly with the issuer before enrolling.
+
+### PC-ITIL4-HOW-IMPLEMENT — ITIL 4 How to Implement
+
+Resource details from the [PC-ITIL4-HOW-IMPLEMENT guide](../guides/pc-itil4-how-implement-itil-4-how-to-implement.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official issuer page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-how-to-implement-3880) — identity, current route and public scope. **About 20–40 minutes** for a first pass; estimate reflects the visible page and its product details.
+- [PeopleCert ITIL How to Implement product page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-how-to-implement-3880) — official learning or scope context. **About 4–8 hours** for a first eBook pass; this is a planning estimate, not an issuer-published course duration. The eBook is Plus-member gated.
+
+Check language, regional access, product version and assessment terms directly with the issuer before enrolling.
+
+### PC-ITIL4-INCM — ITIL 4 Practitioner: Incident Management
+
+Resource details from the [PC-ITIL4-INCM guide](../guides/pc-itil4-incm-itil-4-practitioner-incident-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-incident-management-3684) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
+- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+
+The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
+
+### PC-ITIL4-ISM — ITIL 4 Practitioner: Information Security Management
+
+Resource details from the [PC-ITIL4-ISM guide](../guides/pc-itil4-ism-itil-4-practitioner-information-security-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-information-security-management-3873) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
+- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+
+The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
+
+### PC-ITIL4-ITAM — ITIL 4 Practitioner: IT Asset Management
+
+Resource details from the [PC-ITIL4-ITAM guide](../guides/pc-itil4-itam-itil-4-practitioner-it-asset-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official issuer page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-it-asset-management-3792) — identity, current route and public scope. **About 20–40 minutes** for a first pass; estimate reflects the visible page and its product details.
+- [PeopleCert ITIL official eLearning overview](https://www.peoplecert.org/news-and-announcements/2024/ITIL-Official-eLearning) — official learning or scope context. **2–3 hours** for the published ITAM eLearning; access/package terms vary.
+
+Check language, regional access, product version and assessment terms directly with the issuer before enrolling.
+
+### PC-ITIL4-ME — ITIL 4 Practitioner: Monitoring and Event Management
+
+Resource details from the [PC-ITIL4-ME guide](../guides/pc-itil4-me-itil-4-practitioner-monitoring-and-event-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-monitoring-and-event-management-3686) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
+- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+
+The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
+
+### PC-ITIL4-MSF — ITIL 4 Specialist: Monitor, Support, Fulfil
+
+Resource details from the [PC-ITIL4-MSF guide](../guides/pc-itil4-msf-itil-4-specialist-monitor-support-fulfil.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-monitor-support-and-fulfil-batch-1-3682) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
+- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+
+The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
+
+### PC-ITIL4-PRBM — ITIL 4 Practitioner: Problem Management
+
+Resource details from the [PC-ITIL4-PRBM guide](../guides/pc-itil4-prbm-itil-4-practitioner-problem-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-problem-management-3688) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
+- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+
+The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
+
+### PC-ITIL4-SD — ITIL 4 Practitioner: Service Desk
+
+Resource details from the [PC-ITIL4-SD guide](../guides/pc-itil4-sd-itil-4-practitioner-service-desk.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-service-desk-3706) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
+- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+
+The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
+
+### PC-ITIL4-SRM — ITIL 4 Practitioner: Service Request Management
+
+Resource details from the [PC-ITIL4-SRM guide](../guides/pc-itil4-srm-itil-4-practitioner-service-request-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-service-request-management-3690) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
+- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+
+The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
+
+### PC-ITIL4-CLOUD — ITIL 4 Specialist: Acquiring & Managing Cloud Services
+
+Resource details from the [PC-ITIL4-CLOUD guide](../guides/pc-itil4-cloud-itil-4-specialist-acquiring-managing-cloud-services.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-acquiring-managing-cloud-services-cb-3260) — current identity, public scope and assessment route. **About 30–60 minutes** to compare the public page, cloud-specific badge/explainer and recorded discrepancy; this is not exam preparation.
+- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
+- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+
+**VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
+
+### PC-ITIL4-DITS — ITIL 4 Leader: Digital and IT Strategy
+
+Resource details from the [PC-ITIL4-DITS guide](../guides/pc-itil4-dits-itil-4-leader-digital-and-it-strategy.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-leader-digital-it-strategy-2924) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
+- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
+- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+
+**VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
+
+### PC-ITIL4-RELEASE — ITIL 4 Practitioner: Release Management
+
+Resource details from the [PC-ITIL4-RELEASE guide](../guides/pc-itil4-release-itil-4-practitioner-release-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-release-management-3798) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
+- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
+- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+
+**VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
+
+### PC-ITIL4-RM — ITIL 4 Practitioner: Relationship Management
+
+Resource details from the [PC-ITIL4-RM guide](../guides/pc-itil4-rm-itil-4-practitioner-relationship-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-relationship-management-3865) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
+- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
+- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+
+**VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
+
+### PC-ITIL4-SALES — ITIL 4 Sales Professional
+
+Resource details from the [PC-ITIL4-SALES guide](../guides/pc-itil4-sales-itil-4-sales-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-sales-professional-3882) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
+- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
+- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+
+**VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
+
+### PC-ITIL4-SCM — ITIL 4 Practitioner: Service Configuration Management
+
+Resource details from the [PC-ITIL4-SCM guide](../guides/pc-itil4-scm-itil-4-practitioner-service-configuration-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-service-configuration-management-3800) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
+- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
+- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+
+**VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
+
+### PC-ITIL4-SLM — ITIL 4 Practitioner: Service Level Management
+
+Resource details from the [PC-ITIL4-SLM guide](../guides/pc-itil4-slm-itil-4-practitioner-service-level-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-service-level-management-3867) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
+- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
+- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+
+**VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
+
+### PC-ITIL4-SUPPLIER — ITIL 4 Practitioner: Supplier Management
+
+Resource details from the [PC-ITIL4-SUPPLIER guide](../guides/pc-itil4-supplier-itil-4-practitioner-supplier-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-supplier-management-3869) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
+- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
+- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+
+**VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
+
+### PC-ITIL4-CDS — ITIL 4 Specialist: Create, Deliver and Support
+
+Resource details from the [PC-ITIL4-CDS guide](../guides/pc-itil4-cds-itil-4-specialist-create-deliver-and-support.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-create-deliver-and-support-2693) — current identity, public scope and terms. PeopleCert publishes 8–10 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
+- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+
+**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+
+### PC-ITIL4-DPI — ITIL 4 Strategist: Direct, Plan and Improve
+
+Resource details from the [PC-ITIL4-DPI guide](../guides/pc-itil4-dpi-itil-4-strategist-direct-plan-and-improve.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-strategist-direct-plan-and-improve-2695) — current identity, public scope and terms. PeopleCert publishes 8–10 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
+- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+
+**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+
+### PC-ITIL4-DSV — ITIL 4 Specialist: Drive Stakeholder Value
+
+Resource details from the [PC-ITIL4-DSV guide](../guides/pc-itil4-dsv-itil-4-specialist-drive-stakeholder-value.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-drive-stakeholder-value-2812) — current identity, public scope and terms. PeopleCert publishes 8–10 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
+- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+
+**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+
+### PC-ITIL4-HVIT — ITIL 4 Specialist: High-Velocity IT
+
+Resource details from the [PC-ITIL4-HVIT guide](../guides/pc-itil4-hvit-itil-4-specialist-high-velocity-it.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-high-velocity-it-2814) — current identity, public scope and terms. PeopleCert publishes 8–10 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
+- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+
+**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+
+### PC-ITIL4-PIC — ITIL 4 Specialist: Plan, Implement, and Control
+
+Resource details from the [PC-ITIL4-PIC guide](../guides/pc-itil4-pic-itil-4-specialist-plan-implement-and-control.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-plan-implement-and-control-3804) — current identity, public scope and terms. PeopleCert publishes 12 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
+- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+
+**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+
+### PC-ITIL4-SUST — ITIL 4 Specialist: Sustainability in Digital and IT
+
+Resource details from the [PC-ITIL4-SUST guide](../guides/pc-itil4-sust-itil-4-specialist-sustainability-in-digital-and-it.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-sustainability-in-digital-and-it-3262) — current identity, public scope and terms. No reliable issuer eLearning duration was confirmed. Check the current official course outline; do not infer one from a neighboring module.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
+- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+
+**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+
+### PC-ITIL5-AIG — ITIL AI Governance (Version 5)
+
+Resource details from the [PC-ITIL5-AIG guide](../guides/pc-itil5-aig-itil-ai-governance-version-5.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-ai-governance-version-5-4234) — current identity, public scope and terms. PeopleCert publishes 8 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
+- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+
+**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+
+### PC-ITIL5-BRIDGE — ITIL Foundation Bridge (Version 5)
+
+Resource details from the [PC-ITIL5-BRIDGE guide](../guides/pc-itil5-bridge-itil-foundation-bridge-version-5.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-foundation-bridge-version-5-4158) — current identity, public scope and terms. PeopleCert describes a one-day bridge course and short assessment; verify current eligibility, route and voucher terms.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
+- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+
+**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+
+### PC-ITIL5-EXP — ITIL Experience (Version 5)
+
+Resource details from the [PC-ITIL5-EXP guide](../guides/pc-itil5-exp-itil-experience-version-5.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177) — current identity, public scope and terms. PeopleCert publishes 10–12 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
+- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+
+**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+
+### PC-ITIL5-PROD — ITIL Product (Version 5)
+
+Resource details from the [PC-ITIL5-PROD guide](../guides/pc-itil5-prod-itil-product-version-5.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179) — current identity, public scope and terms. PeopleCert publishes 10–12 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
+- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+
+**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+
+### PANW-EPM-ENGINEER — Palo Alto Networks Certified Endpoint Privilege Manager Engineer
+
+Resource details from the [PANW-EPM-ENGINEER guide](../guides/panw-epm-engineer-palo-alto-networks-certified-endpoint-privilege-manager-engineer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [EPM Engineer credential page](https://www.paloaltonetworks.com/services/education/palo-alto-networks-epm-engineer) — current role summary and recommended experience. **About 10 minutes**; its linked PDF was not readable in the research pass.
+- [EPM product overview](https://www.paloaltonetworks.com/idira/human/endpoint-privilege-manager) — product boundary and stated capabilities. **About 10–15 minutes**; product context, not the exam blueprint.
+- [Policy review using reports](https://live.paloaltonetworks.com/t5/endpoint-privilege-manager-epm/epm-policy-best-practices-policy-review-using-reports/ta-p/1428300) — examples of report questions and limits. **About 10 minutes**; UI can vary by release.
+- [Official training catalog](https://www.paloaltonetworks.com/services/education/ilt) — locate Idira Endpoint Privilege Manager Administration. **About 10 minutes** to check access and schedule; not exam duration.
+- [Idira transition FAQ](https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244) — naming and exam route. **About 10 minutes**; recheck before booking.
+
+**VERIFY CURRENT** product versions, datasheet, experience recommendation, Pearson registration, exam format, language and regional availability.
+
+### PANW-IAM-ENGINEER — Palo Alto Networks Certified Identity and Access Management Engineer
+
+Resource details from the [PANW-IAM-ENGINEER guide](../guides/panw-iam-engineer-palo-alto-networks-certified-identity-and-access-management-engineer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [IAM credential page](https://www.paloaltonetworks.com/services/education/palo-alto-networks-iam-engineer) — confirm public role scope, recommended experience and handbook. **About 10 minutes** for the page; detailed datasheet text was not accessible in the research pass.
+- [Palo Alto Networks IAM overview](https://www2.paloaltonetworks.com/cyberpedia/what-is-identity-and-access-management) — authentication, authorization and least-privilege context. **About 10 minutes**; general context, not Idira exam objectives.
+- [Palo Alto Networks training catalog](https://www.paloaltonetworks.com/services/education/ilt) — locate current IAM learning options. **About 10 minutes** to check; access and availability vary.
+- [Idira transition FAQ](https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244) — current naming and exam route. **About 10 minutes**; recheck before booking.
+
+**VERIFY CURRENT** product versions, datasheet, experience recommendation, Pearson registration, exam format, language and regional availability.
+
+### PANW-PAM-SAAS-ENGINEER — Palo Alto Networks Certified Privileged Access Manager SaaS Engineer
+
+Resource details from the [PANW-PAM-SAAS-ENGINEER guide](../guides/panw-pam-saas-engineer-palo-alto-networks-certified-privileged-access-manager-saas-engineer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [PAM SaaS Engineer credential page](https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-saas-engineer) — current scope and recommended experience. **About 10 minutes**; use the linked issuer datasheet for weights.
+- [Idira PAM SaaS Setup and Manage](https://www.paloaltonetworks.com.au/services/education/ilt-idira-pam-saas-setup-manage) — architecture, onboarding, credential management and secure access context. **About 15 minutes** for the public outline; the four-day course is paid/instructor-led and not exam duration.
+- [PAM SaaS versus Self-Hosted](https://live.paloaltonetworks.com/t5/pam-saas-articles/differences-in-solution-approaches-between-pam-self-hosted-and/ta-p/1427196) — responsibility and feature-boundary context. **About 15 minutes**; version-sensitive community article.
+- [Idira transition FAQ](https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244) — current naming and exam route. **About 10 minutes**; recheck before booking.
+
+**VERIFY CURRENT** product versions, datasheet, experience recommendation, Pearson registration, exam format, language and regional availability.
+
+### PANW-PAM-SH-ENGINEER — Palo Alto Networks Certified Privileged Access Manager Self-Hosted Engineer
+
+Resource details from the [PANW-PAM-SH-ENGINEER guide](../guides/panw-pam-sh-engineer-palo-alto-networks-certified-privileged-access-manager-self-hosted-engineer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [PAM Self-Hosted Engineer credential page](https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-engineer) — role scope and recommended experience. **About 10 minutes**; use the linked NOV2026 datasheet for weights.
+- [Palo Alto Networks training catalog](https://www.paloaltonetworks.com/services/education/ilt) — locate the current Self-Hosted Install and Configure course. **About 10 minutes** to check; four-day course duration is not exam duration.
+- [PAM SaaS versus Self-Hosted](https://live.paloaltonetworks.com/t5/pam-saas-articles/differences-in-solution-approaches-between-pam-self-hosted-and/ta-p/1427196) — architecture boundary context. **About 15 minutes**; version-sensitive community article.
+- [Idira transition FAQ](https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244) — current naming and exam route. **About 10 minutes**; recheck before booking.
+
+**VERIFY CURRENT** product versions, datasheet, experience recommendation, Pearson registration, exam format, language and regional availability.
+
+### ARCHIMATE-3-FOUNDATION — ArchiMate 3 Foundation
+
+Resource details from the [ARCHIMATE-3-FOUNDATION guide](../guides/archimate-3-foundation-archimate-3-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Open Group certification overview](https://help.opengroup.org/hc/en-us/articles/32127602186002-ArchiMate-3-Foundation-Certification-Overview) — identity and public scope. **About 10–15 minutes** to review; details vary by credential.
+- [Open Group exam-based certifications](https://help.opengroup.org/hc/en-us/categories/32236278835986-Knowledge-Based-Certification-Exam-Based) — current candidate routes and program context. **About 10 minutes**; recheck current availability.
+- Use the issuer’s current conformance requirements or referenced standard for precise topic wording. Some standards and accredited course materials may require purchase; this guide does not reproduce protected content.
+
+**VERIFY CURRENT** syllabus version, exam plan, prerequisite, languages and delivery details before registering.
+
+### ARCHIMATE-3-PRACTITIONER — ArchiMate 3 Practitioner
+
+Resource details from the [ARCHIMATE-3-PRACTITIONER guide](../guides/archimate-3-practitioner-archimate-3-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Open Group certification overview](https://help.opengroup.org/hc/en-us/articles/32115890396562-ArchiMate-Certification-Exam-Q-As) — identity and public scope. **About 10–15 minutes** to review; details vary by credential.
+- [Open Group exam-based certifications](https://help.opengroup.org/hc/en-us/categories/32236278835986-Knowledge-Based-Certification-Exam-Based) — current candidate routes and program context. **About 10 minutes**; recheck current availability.
+- Use the issuer’s current conformance requirements or referenced standard for precise topic wording. Some standards and accredited course materials may require purchase; this guide does not reproduce protected content.
+
+**VERIFY CURRENT** syllabus version, exam plan, prerequisite, languages and delivery details before registering.
+
+### IT4IT-3-FOUNDATION — IT4IT 3 Foundation
+
+Resource details from the [IT4IT-3-FOUNDATION guide](../guides/it4it-3-foundation-it4it-3-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Open Group certification overview](https://help.opengroup.org/hc/en-us/articles/32119769776402-The-IT4IT-Certification-Program) — identity and public scope. **About 10–15 minutes** to review; details vary by credential.
+- [Open Group exam-based certifications](https://help.opengroup.org/hc/en-us/categories/32236278835986-Knowledge-Based-Certification-Exam-Based) — current candidate routes and program context. **About 10 minutes**; recheck current availability.
+- Use the issuer’s current conformance requirements or referenced standard for precise topic wording. Some standards and accredited course materials may require purchase; this guide does not reproduce protected content.
+
+**VERIFY CURRENT** syllabus version, exam plan, prerequisite, languages and delivery details before registering.
+
+### META-BMS — Meta Business Marketing Strategy
+
+Resource details from the [META-BMS guide](../guides/meta-bms-business-marketing-strategy.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Meta certification catalog](https://business-auth.facebook.com/business/learn/certification) — current titles, role/skill summaries and available certification resources. **About 15 minutes** to locate the relevant entry; exam detail and access may vary by certification/account.
+- [Meta learning programs overview](https://business.facebook.com/business/learn/digital-skills-programs/agency-and-brand-marketers?locale=en_GB) — context for role-based learning. **About 15 minutes**; not a detailed objective map.
+- Meta lists courses, study guides and practice tests for some paths. Check the current credential page and account availability; no exam length, passing score or prerequisite is inferred here.
+
+**VERIFY CURRENT** exact certification title, exam availability, prerequisites, exam format and included study resources before registering.
+
+### META-COMMUNITY — Meta Community Management
+
+Resource details from the [META-COMMUNITY guide](../guides/meta-community-community-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Meta certification catalog](https://business-auth.facebook.com/business/learn/certification) — current titles, role/skill summaries and available certification resources. **About 15 minutes** to locate the relevant entry; exam detail and access may vary by certification/account.
+- [Meta learning programs overview](https://business.facebook.com/business/learn/digital-skills-programs/agency-and-brand-marketers?locale=en_GB) — context for role-based learning. **About 15 minutes**; not a detailed objective map.
+- Meta lists courses, study guides and practice tests for some paths. Check the current credential page and account availability; no exam length, passing score or prerequisite is inferred here.
+
+**VERIFY CURRENT** exact certification title, exam availability, prerequisites, exam format and included study resources before registering.
+
+### META-CSP — Meta Creative Strategy Professional
+
+Resource details from the [META-CSP guide](../guides/meta-csp-creative-strategy-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Meta certification catalog](https://business-auth.facebook.com/business/learn/certification) — current titles, role/skill summaries and available certification resources. **About 15 minutes** to locate the relevant entry; exam detail and access may vary by certification/account.
+- [Meta learning programs overview](https://business.facebook.com/business/learn/digital-skills-programs/agency-and-brand-marketers?locale=en_GB) — context for role-based learning. **About 15 minutes**; not a detailed objective map.
+- Meta lists courses, study guides and practice tests for some paths. Check the current credential page and account availability; no exam length, passing score or prerequisite is inferred here.
+
+**VERIFY CURRENT** exact certification title, exam availability, prerequisites, exam format and included study resources before registering.
+
+### META-DMA — Meta Digital Marketing Associate
+
+Resource details from the [META-DMA guide](../guides/meta-dma-digital-marketing-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Meta certification catalog](https://business-auth.facebook.com/business/learn/certification) — current titles, role/skill summaries and available certification resources. **About 15 minutes** to locate the relevant entry; exam detail and access may vary by certification/account.
+- [Meta learning programs overview](https://business.facebook.com/business/learn/digital-skills-programs/agency-and-brand-marketers?locale=en_GB) — context for role-based learning. **About 15 minutes**; not a detailed objective map.
+- Meta lists courses, study guides and practice tests for some paths. Check the current credential page and account availability; no exam length, passing score or prerequisite is inferred here.
+
+**VERIFY CURRENT** exact certification title, exam availability, prerequisites, exam format and included study resources before registering.
+
+### META-MBP — Meta Media Buying Professional
+
+Resource details from the [META-MBP guide](../guides/meta-mbp-media-buying-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Meta certification catalog](https://business-auth.facebook.com/business/learn/certification) — current titles, role/skill summaries and available certification resources. **About 15 minutes** to locate the relevant entry; exam detail and access may vary by certification/account.
+- [Meta learning programs overview](https://business.facebook.com/business/learn/digital-skills-programs/agency-and-brand-marketers?locale=en_GB) — context for role-based learning. **About 15 minutes**; not a detailed objective map.
+- Meta lists courses, study guides and practice tests for some paths. Check the current credential page and account availability; no exam length, passing score or prerequisite is inferred here.
+
+**VERIFY CURRENT** exact certification title, exam availability, prerequisites, exam format and included study resources before registering.
+
+### META-MPP — Meta Media Planning Professional
+
+Resource details from the [META-MPP guide](../guides/meta-mpp-media-planning-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Meta certification catalog](https://business-auth.facebook.com/business/learn/certification) — current titles, role/skill summaries and available certification resources. **About 15 minutes** to locate the relevant entry; exam detail and access may vary by certification/account.
+- [Meta learning programs overview](https://business.facebook.com/business/learn/digital-skills-programs/agency-and-brand-marketers?locale=en_GB) — context for role-based learning. **About 15 minutes**; not a detailed objective map.
+- Meta lists courses, study guides and practice tests for some paths. Check the current credential page and account availability; no exam length, passing score or prerequisite is inferred here.
+
+**VERIFY CURRENT** exact certification title, exam availability, prerequisites, exam format and included study resources before registering.
+
+### META-MSP — Meta Marketing Science Professional
+
+Resource details from the [META-MSP guide](../guides/meta-msp-marketing-science-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Meta certification catalog](https://business-auth.facebook.com/business/learn/certification) — current titles, role/skill summaries and available certification resources. **About 15 minutes** to locate the relevant entry; exam detail and access may vary by certification/account.
+- [Meta learning programs overview](https://business.facebook.com/business/learn/digital-skills-programs/agency-and-brand-marketers?locale=en_GB) — context for role-based learning. **About 15 minutes**; not a detailed objective map.
+- Meta lists courses, study guides and practice tests for some paths. Check the current credential page and account availability; no exam length, passing score or prerequisite is inferred here.
+
+**VERIFY CURRENT** exact certification title, exam availability, prerequisites, exam format and included study resources before registering.
+
+### OAA-PRACTITIONER — Open Agile Architecture Practitioner
+
+Resource details from the [OAA-PRACTITIONER guide](../guides/oaa-practitioner-open-agile-architecture-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Open Group certification overview](https://help.opengroup.org/hc/en-us/articles/32111090949522-Open-Agile-Architecture-Practitioner-Certification-Overview) — identity and public scope. **About 10–15 minutes** to review; details vary by credential.
+- [Open Group exam-based certifications](https://help.opengroup.org/hc/en-us/categories/32236278835986-Knowledge-Based-Certification-Exam-Based) — current candidate routes and program context. **About 10 minutes**; recheck current availability.
+- Use the issuer’s current conformance requirements or referenced standard for precise topic wording. Some standards and accredited course materials may require purchase; this guide does not reproduce protected content.
+
+**VERIFY CURRENT** syllabus version, exam plan, prerequisite, languages and delivery details before registering.
+
+### OGBA-101 — TOGAF Business Architecture Foundation
+
+Resource details from the [OGBA-101 guide](../guides/ogba-101-togaf-business-architecture-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Open Group certification overview](https://help.opengroup.org/hc/en-us/articles/32127305940882-TOGAF-Business-Architecture-Foundation-Certification-Overview) — identity and public scope. **About 10–15 minutes** to review; details vary by credential.
+- [Open Group exam-based certifications](https://help.opengroup.org/hc/en-us/categories/32236278835986-Knowledge-Based-Certification-Exam-Based) — current candidate routes and program context. **About 10 minutes**; recheck current availability.
+- Use the issuer’s current conformance requirements or referenced standard for precise topic wording. Some standards and accredited course materials may require purchase; this guide does not reproduce protected content.
+
+**VERIFY CURRENT** syllabus version, exam plan, prerequisite, languages and delivery details before registering.
+
+### OGEA-102 — TOGAF Enterprise Architecture Practitioner
+
+Resource details from the [OGEA-102 guide](../guides/ogea-102-togaf-enterprise-architecture-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Open Group certification overview](https://help.opengroup.org/hc/en-us/articles/32127464135698-TOGAF-Enterprise-Architecture-Practitioner-Certification-Overview) — identity and public scope. **About 10–15 minutes** to review; details vary by credential.
+- [Open Group exam-based certifications](https://help.opengroup.org/hc/en-us/categories/32236278835986-Knowledge-Based-Certification-Exam-Based) — current candidate routes and program context. **About 10 minutes**; recheck current availability.
+- Use the issuer’s current conformance requirements or referenced standard for precise topic wording. Some standards and accredited course materials may require purchase; this guide does not reproduce protected content.
+
+**VERIFY CURRENT** syllabus version, exam plan, prerequisite, languages and delivery details before registering.
+
+### OPEN-FAIR-2-FOUNDATION — Open FAIR 2 Foundation
+
+Resource details from the [OPEN-FAIR-2-FOUNDATION guide](../guides/open-fair-2-foundation-open-fair-2-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Open Group certification overview](https://help.opengroup.org/hc/en-us/articles/32119881201682-Open-FAIR-2-Foundation-Certification-Overview) — identity and public scope. **About 10–15 minutes** to review; details vary by credential.
+- [Open Group exam-based certifications](https://help.opengroup.org/hc/en-us/categories/32236278835986-Knowledge-Based-Certification-Exam-Based) — current candidate routes and program context. **About 10 minutes**; recheck current availability.
+- Use the issuer’s current conformance requirements or referenced standard for precise topic wording. Some standards and accredited course materials may require purchase; this guide does not reproduce protected content.
+
+**VERIFY CURRENT** syllabus version, exam plan, prerequisite, languages and delivery details before registering.
+
+### PC-ITIL4-CAI — ITIL 4 Specialist: Collaborate, Assure and Improve
+
+Resource details from the [PC-ITIL4-CAI guide](../guides/pc-itil4-cai-itil-4-specialist-collaborate-assure-and-improve.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-collaborate-assure-and-improve-3875) — current scope and route. **About 10 minutes** to review. **12 hours** is published interactive course seat-time, not total preparation.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
+- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
+- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+
+**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+
+### PC-ITIL5-MPT — ITIL Managing Professional Transition (Version 5)
+
+Resource details from the [PC-ITIL5-MPT guide](../guides/pc-itil5-mpt-itil-managing-professional-transition-version-5.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-managing-professional-transition-version-5-4227) — current scope and route. **About 10 minutes** to review. **20–24 hours** is published interactive course seat-time, not total preparation.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
+- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
+- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+
+**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+
+### PC-ITIL5-SERVICE — ITIL Service (Version 5)
+
+Resource details from the [PC-ITIL5-SERVICE guide](../guides/pc-itil5-service-itil-service-version-5.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181) — current scope and route. **About 10 minutes** to review. **10–12 hours** is published interactive course seat-time, not total preparation.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
+- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
+- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+
+**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+
+### PC-ITIL5-STRATEGY — ITIL Strategy (Version 5)
+
+Resource details from the [PC-ITIL5-STRATEGY guide](../guides/pc-itil5-strategy-itil-strategy-version-5.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-strategy-version-5-4175) — current scope and route. **About 10 minutes** to review. **10–12 hours** is published interactive course seat-time, not total preparation.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
+- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
+- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+
+**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+
+### PC-ITIL5-TRANSFORMATION — ITIL Transformation (Version 5)
+
+Resource details from the [PC-ITIL5-TRANSFORMATION guide](../guides/pc-itil5-transformation-itil-transformation-version-5.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173) — current scope and route. **About 10 minutes** to review. **10–12 hours** is published interactive course seat-time, not total preparation.
+- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
+- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
+- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+
+**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+
+### PC-MOP-FOUNDATION — MoP Foundation
+
+Resource details from the [PC-MOP-FOUNDATION guide](../guides/pc-mop-foundation-mop-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-foundation-2644) — current scope, edition and exam details. **About 10 minutes** to review. No publisher course runtime was found in this review.
+- [PeopleCert credential family](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/mop-4) — distinguish the current family and edition. **About 10 minutes**; family listing does not replace the specific syllabus.
+- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+
+**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+
+### PC-MOP-PRACTITIONER — MoP Practitioner
+
+Resource details from the [PC-MOP-PRACTITIONER guide](../guides/pc-mop-practitioner-mop-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-practitioner-2646) — current scope, edition and exam details. **About 10 minutes** to review. No publisher course runtime was found in this review.
+- [PeopleCert credential family](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/mop-4) — distinguish the current family and edition. **About 10 minutes**; family listing does not replace the specific syllabus.
+- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+
+**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+
+### PC-MOR3-FOUNDATION — M_o_R Foundation (3rd edition)
+
+Resource details from the [PC-MOR3-FOUNDATION guide](../guides/pc-mor3-foundation-m-o-r-foundation-3rd-edition.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-foundation-3rd-edition-774) — current scope, edition and exam details. **About 10 minutes** to review. No publisher course runtime was found in this review.
+- [PeopleCert credential family](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3) — distinguish the current family and edition. **About 10 minutes**; family listing does not replace the specific syllabus.
+- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+
+**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+
+### PC-MOR3-PRACTITIONER — M_o_R Practitioner
+
+Resource details from the [PC-MOR3-PRACTITIONER guide](../guides/pc-mor3-practitioner-m-o-r-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-practitioner-776) — current scope, edition and exam details. **About 10 minutes** to review. No publisher course runtime was found in this review.
+- [PeopleCert credential family](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3) — distinguish the current family and edition. **About 10 minutes**; family listing does not replace the specific syllabus.
+- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+
+**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+
+### PC-MOR4-PRACTITIONER — M_o_R 4 Practitioner
+
+Resource details from the [PC-MOR4-PRACTITIONER guide](../guides/pc-mor4-practitioner-m-o-r-4-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-4-practitioner-3303) — current scope, edition and exam details. **About 10 minutes** to review. Published interactive course runtime is 10–12 hours; seat-time only.
+- [PeopleCert credential family](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3) — distinguish the current family and edition. **About 10 minutes**; family listing does not replace the specific syllabus.
+- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+
+**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+
+### PC-PRINCE2-7-FOUNDATION — PRINCE2 Project Management Foundation (Version 7)
+
+Resource details from the [PC-PRINCE2-7-FOUNDATION guide](../guides/pc-prince2-7-foundation-prince2-project-management-foundation-version-7.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2-7-foundation-3579) — current identity and published summary. About 10–15 minutes to review; public page only.
+- Use the current official learner guide or authorized training route for complete syllabus details; detailed materials may be paid or access controlled.
+- No third-party course or lab was validated for this limited guide.
+
+**VERIFY CURRENT** title, edition, prerequisites, assessment format, training route, languages and regional availability directly with PeopleCert.
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.

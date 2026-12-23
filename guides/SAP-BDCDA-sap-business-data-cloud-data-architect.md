@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-BDCDA SAP Certified – Data Architect – SAP Business Data Cloud (C_BDCDA) Study Guide
@@ -20,6 +20,10 @@ upcoming_change_checked: 2026-12-21
 > **Related item:** DAMA-DMBOK and TOGAF appear in the learning journey; the credential page does not state them as separate exam objectives.
 
 **VERIFY CURRENT — assessment contract.** SAP lists one scenario-based activity, two hours, and a 60% pass score. Languages vary by format. The page carries a subscription marker; personal booking eligibility was not checked. [Official C_BDCDA page](https://learning.sap.com/certifications/sap-certified-data-architect-sap-business-data-cloud)
+
+## Current public scope check (2026-12-23)
+
+SAP Data Architect role: fundamental/core data-architecture knowledge and project-team participation. Contract: 60%, one scenario-based assessment, 2 hours. No task-level public objective map or explicit prerequisite. No objective revision date was displayed. SAP Learning Hub and SAP Universal ID apply to exam attempts; appointment availability was not independently verified. Learning journeys and product documentation are preparation context, not exam task maps. [Official credential page](https://learning.sap.com/certifications/sap-certified-data-architect-sap-business-data-cloud)
 
 ## Public learning and role cues
 

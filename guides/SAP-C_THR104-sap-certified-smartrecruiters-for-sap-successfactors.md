@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_THR104 SAP Certified - SmartRecruiters for SAP SuccessFactors (C_THR104) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,27 +32,17 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Follow a SmartRecruiters hiring flow
 
-Start with the official page's role description for **SAP Certified - SmartRecruiters for SAP SuccessFactors**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Model company/user setup, requisition, advertising or sourcing, candidate experience, interview, offer and communications. Keep recruiter and candidate roles distinct, record access/approval checks, and identify which role owns each status or communication. The [SmartRecruiters Academy](https://learning.sap.com/courses/smartrecruiters-for-sap-successfactors-academy) is a 19-hour-26-minute / 14-unit preparation course; a separate administration course/badge has different scope. These are not a detailed exam blueprint.
 
-### Learning Journey map
+### Verify integration and access assumptions
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
-
-### Product evidence and change boundaries
-
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+Confirm current SAP/SmartRecruiters product integration, data ownership and permissions in official course/product materials before describing a specific tenant capability. The inspected credential page did not state a partner-only provisioning restriction, so do not infer one from other SuccessFactors credentials. No tenant was accessed.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+Use synthetic requisition SR-5. Trace hiring-manager approval, recruiter setup, posting, candidate application, interview feedback, offer decision and candidate communications. Add an access issue for one interviewer and a missed offer notification. Identify the owner and evidence for both, then state which integration assumptions need current verification. Use no real candidate data.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 

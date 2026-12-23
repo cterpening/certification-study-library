@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_HAMOD SAP Certified - Data Engineer - SAP HANA (C_HAMOD) Limited Study Companion
@@ -20,6 +20,10 @@ upcoming_change_checked: 2026-12-22
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
 **Issuer-reported assessment format (page checked December 22, 2026):** Topics: SAP HANA Cloud/on-prem data provisioning and modeling; System Based, 3h, 60%. These details can change; verify the current issuer page before booking.
+
+## Current public scope check (2026-12-23)
+
+Data provisioning and modeling in SAP HANA Cloud and SAP HANA. Contract: 60%, one system-based assessment, 3 hours. Learning/training and practice-system suggestions are not formal prerequisites. No detailed public task map. No objective revision date was displayed. SAP Learning Hub and SAP Universal ID apply to exam attempts; appointment availability was not independently verified. Learning journeys and product documentation are preparation context, not exam task maps. [Official credential page](https://learning.sap.com/certifications/sap-certified-associate-data-engineer-sap-hana)
 
 ## Public topic map
 

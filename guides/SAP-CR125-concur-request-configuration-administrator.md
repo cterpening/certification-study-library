@@ -5,13 +5,18 @@ official_blueprint: https://learning.sap.com/certifications/sap-certified-config
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
-review_status: ai-generated-draft
-last_verified: 2026-12-21
+review_status: review-required
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-CR125 SAP Certified – Configuration Administrator – Concur Request Professional Edition (C_CR125) Study Guide
+
+## Current public scope check (2026-12-23)
+
+Configure and manage Concur Request Professional Edition. No weighted objective map/date. Contract: 60%, scenario-based, 2 hours. Page permission and partner delivery statements are operational caveats, not exam prerequisites. SAP Go to exam required login, so appointment availability and regional seats were not verified. No objective revision date was displayed. Learning journeys are preparation resources, not exam blueprints. [Official credential page](https://learning.sap.com/certifications/sap-certified-configuration-administrator-concur-request-professional-edition)
+
 
 > **Independent AI-assisted resource — Published draft.** SAP's page identifies configuring and managing Concur Request Professional Edition but provides no weighted topic list or objective revision date. The guide uses documented Request configuration examples and marks product procedures by release. It does not claim a complete blueprint.
 

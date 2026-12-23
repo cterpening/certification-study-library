@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_THR86 SAP Certified - SAP SuccessFactors Compensation (C_THR86) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** SAP says provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. Verify current eligibility with SAP. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,27 +32,17 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Build and review a compensation plan
 
-Start with the official page's role description for **SAP Certified - SAP SuccessFactors Compensation**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Use synthetic employee data to define eligible population, effective period, budget, guideline and approval roles. Keep plan policy separate from system calculation. Before publication, review worksheet results for excluded employees, out-of-range amounts, missing inputs and budget impact. The Compensation Academy page in current research lists 7 hours 16 minutes / eight units and a THR80 course prerequisite; this is course guidance, not exam eligibility. An earlier duration observation differed, so confirm the live course page before relying on time estimates.
 
-### Learning Journey map
+### Close out with traceable evidence
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
-
-### Product evidence and change boundaries
-
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+Record which recommendations were approved, adjusted or rejected, who made each decision and how final allocations reconcile to the budget. Compensation details are sensitive; use synthetic values in practice and protect role-based access. Product rules and plan behavior require current SAP documentation and authorized access.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+Use a synthetic plan with a fixed budget, two employee groups and an eligibility rule. Add one employee with missing data and one proposed amount above the guideline. Identify which record is excluded or flagged, what reviewer evidence is required, and how approved amounts reconcile to the budget. Show the effect of a correction before closeout; do not use actual compensation information or imply this is an exam scenario.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 

@@ -1,0 +1,9 @@
+GIAC Defending Advanced Threats
+Official source: https://www.giac.org/certifications/defending-advanced-threats-gdat
+Checked: 2026-12-23. Public unweighted outcome clusters:
+- Adversary models and evidence: Framework labels organize hypotheses; a technique match is not proof of actor or procedure. Record framework version and map claims to observable evidence.
+- Payload delivery and execution: Delivery, execution, privilege, persistence and lateral movement are separate stages. Email, endpoint, identity and network controls see different evidence.
+- Exploitation and mitigation: A weakness may permit execution or access, but the result depends on exact product, version and exposure. A vulnerability catalog does not establish exploitation of a specific asset.
+- Deception and hunting: Deception can create high-value observations when decoys are scoped and isolated. A hunt needs a testable question and telemetry coverage; no hit in incomplete data is not absence.
+- Adversary emulation and response: An emulation plan states authorization, scope, safety limits, expected signals and rollback. Pair behavior with a defensive objective and measure actual configuration.
+No objective percentages are inferred. Check the GIAC candidate account for exact attempt version and contract.

@@ -1,0 +1,9 @@
+GIAC Network Forensic Analyst
+Official source: https://www.giac.org/certifications/network-forensic-analyst-gnfa
+Checked: 2026-12-23. Public unweighted outcome clusters:
+- Architecture and visibility: Packets reflect one capture point and are bounded by filters, loss, routing, NAT and asymmetric paths. State vantage and interval.
+- Protocol analysis: Use specifications and field relationships to distinguish expected structure from anomaly. Parser labels are aids, not proof.
+- Encryption and encoding: Encoding changes representation; encryption conceals content. Metadata can remain visible without revealing the full action.
+- Flow, packet and log evidence: NetFlow/IPFIX summarizes conversations, not packet contents; logs use source-specific semantics. Correlation depends on sampling, fields and retention.
+- Proxies, wireless and logging: Proxy and wireless evidence depend on vantage, policy, channel and configuration. Protect sensitive content and secure aggregation.
+No objective percentages are inferred. Check the GIAC candidate account for exact attempt version and contract.

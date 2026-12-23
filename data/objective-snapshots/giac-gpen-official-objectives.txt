@@ -1,0 +1,9 @@
+GIAC Penetration Tester Certification
+Official source: https://www.giac.org/certifications/penetration-tester-gpen
+Checked: 2026-12-23. Public unweighted objective clusters:
+- Scope and planning: A penetration test needs written permission, target boundaries, time windows, prohibited actions and incident contacts. Asset ownership and cloud-provider rules matter.
+- Reconnaissance and scanning: Scanning output reflects tool versions, rate, network position and filters; it is not proof of exploitability. Validate an observation safely within scope.
+- Vulnerability validation: A finding should connect affected version/configuration, reachability, evidence and impact. Prefer non-destructive checks and document false positives.
+- Identity, privilege and cloud paths: Directory and cloud identity paths depend on roles, policies, tenant configuration and time. Use diagrams and synthetic logs; do not treat one environment as universal.
+- Reporting and remediation: Communicate affected assets, evidence, likelihood, business impact, remediation and retest. Redact credentials, personal data and secrets.
+No objective weights inferred. Verify the current candidate attempt.

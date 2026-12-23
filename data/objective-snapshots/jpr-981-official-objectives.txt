@@ -1,0 +1,11 @@
+Public scope SHA256 2f9d66e34bac9ef10b487cc1f93d457c74dd1005fb8742c2a5fe909148d6cba8
+Source: Juniper official JPR-981 flyer Feb 2022; https://www.juniper.net/content/dam/www/assets/flyers/us/en/data-center-expert-jncie-dc.pdf (now HTTP 404 in automated check); current HPE lab listing https://learningportal.juniper.net/juniper/user_activity_schedule_info.aspx?activity=11411&id=185459
+
+Layer 3 Underlay: IP fabric; routing policies; advertise only required addresses; use all available links.
+Controllerless Overlay: EBGP/IBGP EVPN-VXLAN; single/multihoming; separate L2/L3 tenants; inter-L3-tenant routing; multicast.
+Apstra-Managed Overlay: EBGP EVPN-VXLAN; multihoming; L3 tenants; inter-tenant routing; restrict device configuration to Apstra.
+DCI: Type 2/5 EVPN between Apstra and controllerless fabric; VXLAN-to-VXLAN stitching; unmanaged preconfigured peer VNI.
+Security: protect fabric/edge; restrict protocols/networks; monitor excessive traffic and spanning tree.
+CoS: configure/troubleshoot server-facing leaf traffic.
+Management: tags/probes/anomaly triggers/configlets; BFD; time sync/logging; streaming telemetry; SNMP.
+Exam contract from 2022 flyer: JPR-981; prerequisite JNCIP-DC; six-hour Juniper-delivered hands-on lab; dated stack vQFX 21.3, vSRX 20.2, vMX 20.4, Apstra 4.0.2. Current HPE schedule listing confirms six-hour Apstra/Junos CLI lab, Clos, EVPN/VXLAN, DCI and CoS; detailed current blueprint/version not found.

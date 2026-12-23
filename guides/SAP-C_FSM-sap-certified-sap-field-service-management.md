@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_FSM SAP Certified - SAP Field Service Management (C_FSM) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,29 +32,27 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Plan and dispatch work
 
-Start with the official page's role description for **SAP Certified - SAP Field Service Management**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Start with a service request, customer/location, asset or installed product, and the skills/parts needed. A dispatcher must balance promised time, technician availability, travel and required skills; a planned slot is not proof that the work is executable. Confirm current cloud-cluster capabilities and configuration in SAP's [Field Service Management Help](https://help.sap.com/docs/SAP_FIELD_SERVICE_MANAGEMENT).
 
-### Learning Journey map
+### Execute and close a mobile visit
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
+Follow assignment, technician acceptance, travel, work, customer confirmation and completion evidence. Capture labor, used parts, readings and follow-up needs as distinct facts. The official implementation journey covers planning/dispatch and mobile execution; exact app behavior and offline synchronization depend on current release and device configuration.
 
-### Product evidence and change boundaries
+### Handle forms and synchronization exceptions
 
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+SmartForms can structure field data collection, but a completed form does not guarantee that every update reached the server. Identify local save/sync state, unresolved conflicts and the record owner before retrying. Avoid creating a duplicate visit or losing a technician's notes. No mobile application or cluster was accessed for this guide.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
+Plan a fictional HVAC repair visit for an asset with a time-bound service agreement.
 
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
-
-**Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
+1. List the customer, location, asset, service request, skills, parts and timing information needed to schedule it.
+2. Explain how a missing part or unavailable technician changes the dispatch decision and who communicates the new plan.
+3. Record the technician's work, parts, readings and customer confirmation as separate completion evidence.
+4. Introduce a mobile sync interruption after work is recorded. State what local/server status you would check before retrying and how you would prevent a duplicate visit.
+5. Mark mobile/offline details **VERIFY CURRENT** for the tenant's release, cluster and device settings.
 
 ## Readiness check
 

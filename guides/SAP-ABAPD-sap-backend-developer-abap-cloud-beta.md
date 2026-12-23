@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-ABAPD SAP Certified – Backend Developer – ABAP Cloud (Beta Version) Study Guide
@@ -19,6 +19,10 @@ upcoming_change_checked: 2026-12-21
 
 
 **VERIFY CURRENT — exam contract.** SAP lists one system-based activity, three hours, a 67% pass score, and English. SAP requires a Learning Hub subscription with exam attempts and SAP Universal ID; the login-gated exam route did not expose seat availability. Do not infer that the directory's beta status means a learner can currently book. [Official C_ABAPD page](https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud)
+
+## Current public scope check (2026-12-23)
+
+Beta credential. Public topics: Using ABAP and Building Data Models (61%); Designing Effective Object-Oriented Code (21-30%); Applying Basic Techniques and Concepts (11-20%). Preserve ranges as published; their arithmetic is unresolved. Contract: 67%, system-based, 3 hours, English. Scope includes RAP and Joule for Developers; no beta end date/objective date is public. SAP Go to exam required login, so appointment availability and regional seats were not verified. No objective revision date was displayed. Learning journeys are preparation resources, not exam blueprints. [Official credential page](https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud)
 
 ## Objective map
 

@@ -1,0 +1,10 @@
+GIAC Foundational Cybersecurity Technologies
+Official source: https://www.giac.org/certifications/foundational-cybersecurity-technologies-gfact
+Checked: 2026-12-23. Public unweighted outcome clusters:
+- Computing and virtualization: A system combines compute, memory, storage, networking and software. Virtualization adds a host-controlled boundary; guest observations do not reveal every host resource or policy.
+- Networking and services: Follow an application request through name resolution, transport, routing, filtering and service response. A timeout can have several causes; one ping cannot isolate the failing layer.
+- Operating systems and storage: Processes execute programs with identities and permissions; filesystems store names, metadata and content with different semantics. Pin commands to a platform release.
+- Programming and logic: Variables, conditions, loops and functions support repeatable checks. Validate input and test errors with small synthetic data before operational use.
+- Security foundations: Threat, vulnerability, exposure and impact are different. A control can prevent, detect or limit an event, but its presence does not prove coverage.
+- Forensics and post-exploitation: Preserve provenance and time context. A log or artifact can support a hypothesis but rarely proves a chain by itself; correlate independent sources and state retention gaps.
+No objective percentages are inferred. Check the GIAC candidate account for exact attempt version and contract.

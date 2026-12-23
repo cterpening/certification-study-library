@@ -1,0 +1,21 @@
+GIAC Certified Web Application Defender
+Official source: https://www.giac.org/certifications/certified-web-application-defender-gweb
+Checked: 2026-12-23. Public objective headings, in issuer order; no weights inferred:
+- Access Control
+- AI/LLM and Microservices Security
+- Authentication
+- Browser Security Features and Clickjacking
+- Cloud Security and SSRF
+- Cross-Site Scripting and Cross-Site Request Forgery
+- Deserialization, Business Logic, and Concurrency
+- HTTP Protocol Introduction
+- Injection Foundations
+- MLSecOps and Threat Modeling
+- Oauth, OIDC, JWT, and SAML
+- REST and GraphQL API Security
+- Same Origin Policy, CORS, and Cross-Origin Attacks
+- Transport Security and Cryptography
+- Unicode and Internationalization Security
+- Web Architecture and Configuration
+- Web Services Security
+- XSS Defense and Client-Side Supply Chain

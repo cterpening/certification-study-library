@@ -6,14 +6,19 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-SIGBT SAP Certified – Business Transformation Consultant (C_SIGBT) Study Guide
 
-> **Independent AI-assisted resource — Published draft.** SAP's credential page describes transformation work across Signavio, LeanIX, Cloud ALM, and Tricentis, but does not expose a weighted task list or objective revision date. This guide teaches documented product boundaries and leaves Tricentis implementation details and full exam coverage open.
+## Current public scope check (2026-12-23)
+
+Business transformation toolchain scope includes SAP Cloud ALM, Signavio, LeanIX, WalkMe, Tricentis, and Syniti, with toolchain interplay. No weighted objective map/date. Contract: 60%, scenario-based, 2 hours. Product integration access and licensing can vary. SAP Go to exam required login, so appointment availability and regional seats were not verified. No objective revision date was displayed. Learning journeys are preparation resources, not exam blueprints. [Official credential page](https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant)
+
+
+> **Independent AI-assisted resource — Published draft.** SAP's credential page describes SAP Cloud ALM, Signavio, LeanIX, WalkMe, Tricentis, and Syniti and their toolchain interplay, but does not expose a weighted task list or objective revision date. This guide teaches the product boundaries supported by current first-party sources. WalkMe and Syniti have no substantive workflow coverage here, and Tricentis implementation details remain unverified; this is not complete exam coverage.
 
 > **About related items:** Supporting concepts provide context for the stated role or published topics. They do not add objectives to an official outline.
 
@@ -77,7 +82,7 @@ A fictional company redesigns an order-fulfillment process. Record the modeled p
 
 ## Places to learn
 
-This curated starting point is not a complete list. The broad SAP scope description and learning resources do not establish full exam coverage.
+This curated starting point is not a complete list. WalkMe and Syniti are named by SAP but lack substantiated workflow instruction here; Tricentis mechanics are also unverified. The broad SAP scope description and learning resources do not establish full exam coverage.
 
 | Resource | Access | Estimated time |
 |---|---|---|

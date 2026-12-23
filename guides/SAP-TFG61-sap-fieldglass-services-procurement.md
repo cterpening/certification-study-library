@@ -6,12 +6,17 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-TFG61 SAP Certified – Administrator – SAP Fieldglass Services Procurement (C_TFG61) Study Guide
+
+## Current public scope check (2026-12-23)
+
+Fieldglass services procurement configuration, administration, analytics, integration, workflow understanding, and mentored project work. Keep separate from contingent workforce. No weighted objective map/date. Contract: 60%, scenario-based, 2 hours. SAP Go to exam required login, so appointment availability and regional seats were not verified. No objective revision date was displayed. Learning journeys are preparation resources, not exam blueprints. [Official credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-services-procurement)
+
 
 > **Independent AI-assisted resource — Published draft.** SAP's page describes configuration, administration, analytics, and integration for Services Procurement, but publishes no weighted objective list or objective revision date. This guide is an evidence-bounded preparation path, not a complete task-level blueprint.
 

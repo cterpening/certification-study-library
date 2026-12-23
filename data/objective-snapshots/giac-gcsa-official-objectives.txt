@@ -1,0 +1,21 @@
+GIAC Cloud Security Automation
+Official source: https://www.giac.org/certifications/cloud-security-automation-gcsa
+Checked: 2026-12-23. Public objective headings, in issuer order; no weights inferred:
+- Architecture and Fundamentals of Container Orchestration
+- Automated Cloud Remediation
+- Cloud Compliance as Code
+- Cloud Native Observability
+- Container Lifecycle Security
+- Deploying Cloud Infrastructure as Code
+- Edge Identity and Authentication
+- Managing Secrets
+- Microservice API Gateways
+- Microservices Architecture and Deployment
+- Policy Enforcement
+- Risks, Authentication, and Access-Control of Container Orchestration
+- Runtime Security in Container Orchestration
+- Securing the DevOps Workflow
+- Software Supply Chain Security
+- Understanding the DevOps Workflow
+- Utilizing Configuration Management
+- Workload Security in Container Orchestration

@@ -1,0 +1,9 @@
+GIAC Experienced Forensics Examiner
+Official source: https://www.giac.org/certifications/experienced-forensics-examiner-gxfe
+Checked: 2026-12-23. Public unweighted outcome clusters:
+- Applied Knowledge scope: GIAC classifies GX-FE as Applied Knowledge and describes open-book/open-notes practical CyberLive tasks. Public course fit does not enumerate all tools or scenarios.
+- Execution and file activity: Execution and file artifacts have different meanings. Reconcile user, host, path and time before concluding application or file use.
+- Cloud and browser evidence: Local sync traces, browser records and provider-side audits are distinct. Account attribution, retention and licensing limit what exists.
+- USB, location and profile: Device, location and account artifacts can be incomplete due to clock, privacy, reuse or shared accounts. Corroborate and retain uncertainty.
+- Practical workflow: Organize a scenario around question, provenance and repeatable validation; do not assume a particular tool or artifact database.
+No objective percentages are inferred. Check the GIAC candidate account for exact attempt version and contract.

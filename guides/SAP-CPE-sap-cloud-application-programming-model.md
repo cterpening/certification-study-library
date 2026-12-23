@@ -5,10 +5,10 @@ official_blueprint: https://learning.sap.com/certifications/sap-certified-associ
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
-review_status: ai-generated-draft
-last_verified: 2026-12-21
+review_status: review-required
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-CPE SAP Certified – Backend Developer – SAP Cloud Application Programming Model (C_CPE) Study Guide
@@ -21,6 +21,10 @@ upcoming_change_checked: 2026-12-21
 The public page lists two system-based assessment topic groups. They are the guide's only objective headings. Product documentation below explains CAP concepts; it does not reveal the assessment's undisclosed system task.
 
 **VERIFY CURRENT — exam contract.** The public page lists one system-based assessment activity, three hours, English, and a 100% pass score. Preserve that unusually strict score as stated and confirm it in SAP's current booking flow before relying on it. SAP describes access through a Learning Hub subscription with certification attempts and a SAP Universal ID. A logged-in booking route was not inspected. [Official C_CPE page](https://learning.sap.com/certifications/sap-certified-associate-backend-developer-sap-cloud-programming-model)
+
+## Current public scope check (2026-12-23)
+
+CAP side-by-side extension development for SAP applications on BTP using Node.js/JavaScript, Java, CDS, and Fiori Elements. Public topics: Data Modeling and Data Initialization (41-50%); Service Exposure and Deployment (41-50%). Contract: 100%, system-based, 3 hours, English. Preserve displayed ranges; no objective date. SAP Go to exam required login, so appointment availability and regional seats were not verified. No objective revision date was displayed. Learning journeys are preparation resources, not exam blueprints. [Official credential page](https://learning.sap.com/certifications/sap-certified-associate-backend-developer-sap-cloud-programming-model)
 
 ## Objective map
 

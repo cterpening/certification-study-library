@@ -1,0 +1,9 @@
+GIAC Certified Enterprise Defender
+Official source: https://www.giac.org/certifications/certified-enterprise-defender-gced
+Checked: 2026-12-23. Public objective clusters (unweighted):
+- Enterprise records and visibility: Keep asset, identity, configuration and network records current enough to support response. Identify their owner, sources, age and missing populations.
+- Security operations and traffic analysis: Join monitoring evidence to a defensive question. State what telemetry supports a conclusion and what remains unseen.
+- Attack-surface and identity hardening: Prioritize exposed services, weak configurations and identity paths by risk and business context. Validate changes without assuming one baseline fits every system.
+- Incident investigation, containment and recovery: Preserve evidence, establish scope, choose a proportionate containment action and confirm recovery criteria before restoring normal access.
+- Malware triage and defensive controls: Use isolated, authorized analysis methods. Distinguish static indicators from observed behavior and keep tool/OS versions with the finding.
+Exam summary observed in public page: 115 questions, 3 hours; 69% for versions released on/after 2022-10-01. Candidate account controls exact attempt details. No replacement/retirement announcement observed on the page reviewed.

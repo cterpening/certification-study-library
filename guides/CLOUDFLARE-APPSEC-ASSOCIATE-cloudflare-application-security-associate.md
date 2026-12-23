@@ -6,27 +6,29 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # Cloudflare Application Security Associate Study Guide
 
 > **Independent AI-assisted resource — Published draft.** Cloudflare is authoritative for the current credential and assessment scope. This guide is a selected application-security learning map; it does not claim complete exam-objective coverage.
 
-**Issuer evidence gap — VERIFY CURRENT.** The Cloudflare University certification page returned a JavaScript shell in the December 21, 2026 review. No issuer exam code, detailed objective list, weights, version, or current delivery schedule was readable. Earlier local reference material describes the focus as interpreting security activity and choosing controls for application threats. Those broad topics and the exercises below are not a substitute for a current issuer outline. The older reference reports in-person live proctoring at selected events; confirm present availability and requirements with Cloudflare.
+**Issuer evidence gap — VERIFY CURRENT.** The current official Cloudflare certification listing describes broad capabilities in threat identification, security-event analysis, application threat mitigation, API protection, bot management and malicious-traffic control. Cloudflare recommends basic hands-on Application Security experience and general OSI-model understanding. The listing describes a 60-question multiple-choice/matching exam, 90 minutes and in-person live proctoring at select events. Booking availability outside those events remains unclear; verify the current route and requirements with Cloudflare. The public capability list is not a detailed weighted objective map.
 
 > **About related items:** WAF analytics and control choices are useful application-security context. The vendor documentation explains product features but does not establish exam scope or complete coverage.
 
 ## Available scope evidence
 
-The existing issuer-derived summary exposes two broad capabilities: interpret application-security activity and choose controls for application threats. Cloudflare's WAF documentation supports useful selected practice in event interpretation, scoped rules, and customer impact. No domain weights or task names are available to map.
+The official listing exposes six broad capability areas. Use them as a bounded map, not as a complete or weighted set of exam tasks. Cloudflare WAF documentation provides selected product context for event analysis and controls; it does not add exam objectives.
 
 | Selected learning theme | Study focus |
 |---|---|
-| [Interpret security activity](#interpret-security-activity) | Compare event rates with request populations and validate what an event represents. |
-| [Choose application controls](#choose-application-controls) | Evaluate detections, scope actions, and consider false positives. |
+| [Identify application threats](#interpret-security-activity) | Describe a threat and the application surface it targets. |
+| [Analyze security events](#interpret-security-activity) | Interpret event fields, actions and sampling limits. |
+| [Mitigate attacks and protect APIs](#choose-application-controls) | Choose a bounded control and consider false positives and API exposure. |
+| [Manage bots and malicious traffic](#verify-customer-impact) | Compare traffic and action evidence against customer impact. |
 | [Verify customer impact](#verify-customer-impact) | Measure user outcomes and set rollback conditions for a controlled change. |
 
 ## Access and exam terms — VERIFY CURRENT

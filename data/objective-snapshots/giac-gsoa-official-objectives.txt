@@ -1,0 +1,9 @@
+GIAC Strategic OSINT Analyst
+Official source: https://www.giac.org/certifications/strategic-osint-analyst-gsoa
+Checked: 2026-12-23. Public objective clusters (unweighted):
+- Advanced OSINT and identity: Resolve identities using independent attributes, time and provenance. Treat a match as a hypothesis until corroborated; document plausible lookalikes.
+- Dark-web and cryptocurrency context: Record the boundary between an observable public claim and restricted access. Public transaction data can support tracing but rarely identifies a person alone.
+- Multimedia, AI and disinformation: Verify provenance, metadata and independent context. Detection tools and AI-content classifiers are fallible; do not treat one model score as authenticity proof.
+- International and sector research: Account for language, jurisdiction, local context and source incentives. Keep translation and cultural uncertainty visible.
+- Automation and protected material: Use scripts/APIs with documented limits and authorization. Do not bypass access controls; avoid collecting protected files or personal information outside a lawful scope.
+Exam summary observed in public page: 82 questions, 3 hours; 66% for versions released on/after 2025-11-08; GIAC lists CyberLive. Candidate account controls exact attempt details. No replacement/retirement announcement observed on the page reviewed.

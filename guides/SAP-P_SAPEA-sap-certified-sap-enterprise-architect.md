@@ -6,27 +6,31 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # P_SAPEA SAP Certified - SAP Enterprise Architect (P_SAPEA) Limited Study Companion
 
-> **Independent AI-assisted resource — Published draft.** SAP is authoritative for the credential, current objectives, exam version, access and booking. This guide is **review required** because the public page does not disclose detailed exam tasks for every topic. Examples below are original learning exercises, not exam questions.
+> **Independent AI-assisted resource — Published draft.** SAP is authoritative for the credential, current objectives, exam version, access and booking. This guide is **review required** because the linked objective PDF is dated and carries a confidentiality notice despite being linked from SAP's public credential page. Examples below are original learning exercises, not exam questions.
 
-**Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect).
+**Scope boundary — VERIFY CURRENT.** SAP's [public credential page](https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect) links the [SAP Enterprise Architect exam guide](https://cdn.training.sap.com/cdn/pdf/P_SAPEA_2023_Exam_Guide.pdf). Its heading calls it public, while its final disclaimer calls it confidential/proprietary; its change log ends October 25, 2024. To reconcile the direct issuer link with that conflict, this guide records only the four topic labels and weight ranges shown in the PDF, does not reproduce its task wording, and does not claim that this dated map is confirmed for a future exam version. Check SAP's current page and booking route before relying on it.
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP. The issuer links a dated 2024 PDF whose opening page says PUBLIC but whose final disclaimer describes confidential/proprietary material. This guide does not rely on its detailed scope; use the current public credential page and verify acceptable access with SAP.
+**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP. The issuer links a dated 2024 PDF whose opening page says PUBLIC but whose final disclaimer describes confidential/proprietary material. This guide uses only the summarized topic labels and weights above, does not reproduce detailed tasks, and keeps current applicability unresolved.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** Skills areas link https://url.sap/f5oplb; Learning Journey Becoming an SAP Enterprise Architect; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** Skills areas link https://url.sap/f5oplb; Learning Journey Becoming an SAP Enterprise Architect; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
-| Evidence visible on the issuer page | What this guide can support |
+| Topic label in SAP-linked 2024 PDF | Published weight |
 | --- | --- |
-| Credential title and role description for **SAP Certified - SAP Enterprise Architect** | A starting study path for the named product/role; this is not an official objective map. |
-| Recommended SAP Learning Journey | A preparation resource to inspect for modules and hands-on opportunities; its presence does not prove complete exam coverage. |
+| SAP Enterprise Architecture Framework and Toolset | 11–20% |
+| Architecture Vision and Roadmap | 21–30% |
+| Business Architecture | 21–30% |
+| Data, Application, and Technology Architecture | 21–30% |
+
+These are exact area labels and ranges, not a reproduction of the detailed tasks. The range bounds sum to 74–110%; retain them exactly rather than normalize. The PDF lists 5+ years of engagement experience among **recommended qualification criteria**, not as a confirmed mandatory exam gate.
 
 > **About related items:** adjacent SAP credentials and product concepts are included only as context. Related knowledge is not evidence that SAP tests it.
 

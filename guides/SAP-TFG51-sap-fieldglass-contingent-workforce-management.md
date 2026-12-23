@@ -6,12 +6,17 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-23
 ---
 
 # SAP-TFG51 SAP Certified – Administrator – SAP Fieldglass Contingent Workforce Management (C_TFG51) Study Guide
+
+## Current public scope check (2026-12-23)
+
+Fieldglass contingent workforce configuration, administration, analytics, integration, workflow understanding, and mentored project work. Keep separate from services procurement. No weighted objective map/date. Contract: 60%, scenario-based, 2 hours. SAP Go to exam required login, so appointment availability and regional seats were not verified. No objective revision date was displayed. Learning journeys are preparation resources, not exam blueprints. [Official credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-contingent-workforce-management)
+
 
 > **Independent AI-assisted resource — Published draft.** SAP's page describes configuring, administering, analyzing, and integrating contingent-workforce workflows, but publishes no weighted objective list or objective revision date. The guide organizes those broad role cues around current SAP Fieldglass documentation. It is a bounded preparation draft, not a complete task-level blueprint.
 

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_TFG20 SAP Certified - Implementing SAP Fieldglass (C_TFG20) Limited Study Companion
@@ -19,63 +19,65 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** Topics: SAP Activate Prepare, Explore, Realize, Deploy, Run; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** Topics: SAP Activate Prepare, Explore, Realize, Deploy, Run; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public topic map
 
 | Issuer topic | Published weight | Study approach |
 | --- | --- | --- |
-| Prepare | No weight published | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Explore | No weight published | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Realize | No weight published | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Deploy | No weight published | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Run | No weight published | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
+| Prepare | No weight published | Define workforce or services scope, owners, required data, and acceptance evidence before configuration. |
+| Explore | No weight published | Map current and target workflows; separate policy decisions from product configuration. |
+| Realize | No weight published | Specify connector inputs, identifiers, validation, error ownership, and reconciliation. |
+| Deploy | No weight published | Plan migration and cutover evidence, stop conditions, and fallback. |
+| Run | No weight published | Monitor connector exceptions and reporting completeness against policy. |
 
 > **About related items:** adjacent SAP credentials and product concepts are included only as context. Related knowledge is not evidence that SAP tests it.
 
 ## Study notes
 
+The five phase names below are the complete public scope available on SAP's credential page. The examples are **supplemental Fieldglass implementation learning**, grounded in SAP's implementation course and Help materials; they are not a claim that SAP assigns these tasks to individual exam phases.
+
 ### Prepare
 
-The issuer names **Prepare** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Frame a contingent-workforce or services-procurement implementation before configuring anything. Record which worker/service populations, suppliers, approvals, locations, and reporting outcomes are in scope. Identify owners for policy, security, integrations, and reporting. A common failure is to start with a form or connector before agreeing on the process and data owners.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** For a fictional staffing program, write a one-page scope with worker type, supplier, approval chain, required data, and acceptance evidence. Mark each assumption that must be confirmed with the customer.
 
 ### Explore
 
-The issuer names **Explore** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Map the customer's current request-to-engagement workflow and compare it with the desired Fieldglass process. Separate policy decisions (who may submit or approve) from product configuration decisions. Confirm which business objects and data are exchanged with surrounding systems. A common failure is to treat a demo workflow as the customer's approved process.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Draw the current and target workflow, mark hand-offs and exceptions, then list the open decisions that block configuration. Use SAP's Fieldglass implementation course as a learning aid; its recommended credential journey is sales/partner oriented and does not provide a weighted exam map.
 
 ### Realize
 
-The issuer names **Realize** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Translate approved process decisions into configuration and integration work packages. SAP's [Configuration Tools documentation](https://help.sap.com/docs/SAP_Fieldglass/b363c9b90a9d4d34bc8ced1065edb922/e69aa6525ca14eb9a42fc426b585d841.html) describes upload/download connectors, data formats, business logic, configuration, and monitoring. The [Fieldglass implementation course](https://learning.sap.com/courses/implementing-sap-fieldglass) provides a broader technical companion; neither resource adds exam weights. For each interface, specify the source, target, identifiers, validation rules, error owner, and reconciliation evidence. A common failure is a technically accepted file that creates incomplete or duplicate business records.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Design a synthetic inbound worker-data file check. Define required fields, a duplicate-key check, rejection handling, and a reconciliation count. Do not use customer data or assume access to a tenant.
 
 ### Deploy
 
-The issuer names **Deploy** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Plan migration, role/permission checks, integration cutover, user communication, and a rollback or pause decision. Reconcile record counts and sample business outcomes before declaring the workflow ready. The exact tools and release behavior depend on the tenant and current product version, so verify them in current SAP Help before a real deployment.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Write a cutover checklist with entry criteria, owner, evidence, stop condition, and fallback for each data load and integration.
 
 ### Run
 
-The issuer names **Run** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Treat operations as a continuing cycle: monitor connector outcomes, resolve exceptions with accountable owners, and review whether approvals and reports still match policy. SAP Fieldglass Analytics materials cover report data sources, fields, filters, formulas, and access permissions; verify current release documentation before relying on a specific UI or feature. SAP documents these concepts in its [Fieldglass Analytics guide](https://help.sap.com/doc/9a1ee02f015d4ee58c6f4e6ae9e1e972/Cloud/en-US/SAP_FG_SAP_Fieldglass_Analytics.pdf#page=6). A common failure is a report that appears complete but excludes records because of filters or permissions.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Build a paper reconciliation plan comparing submitted, accepted, rejected, and downstream-confirmed records; include a report-access check and an escalation path.
+
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
+A staffing supplier sends a worker record for a project, but the record is rejected because its identifier is missing. Meanwhile, a previously accepted record is absent from an operations report.
 
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+1. For the rejected record, identify the data owner, required identifier, connector validation evidence, correction route, and duplicate-prevention check.
+2. For the missing report row, check report filters, data source/field selection, and the viewer's permissions before treating it as a failed transaction.
+3. State what evidence would reconcile submitted, accepted, rejected, and report-visible counts.
+4. Mark tenant-specific connector and report behavior **VERIFY CURRENT** and do not infer a particular exam task from this exercise.
 
-**Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
+**Checkpoint:** Keep business-process decisions, connector behavior, and report visibility as separate troubleshooting layers.
 
 ## Readiness check
 

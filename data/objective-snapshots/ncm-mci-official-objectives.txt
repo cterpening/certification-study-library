@@ -1,0 +1,10 @@
+Public scope SHA256 62a3a6a0b2ae59f0fb3ec3e7fbe685d38fe7f5f17f5c3f7f6e85e5758b88f2fb
+Source: Nutanix issuer page checked 2026-12-23; https://www.nutanix.com/support-services/training-certification/certifications/certification-details-ncm-mci
+
+Monitoring & Troubleshooting: Use Prism analysis to locate performance issues; run health checks and collect logs; interpret alerts; create reports and custom metrics.
+Optimize & Scale: Evaluate workload change scenarios; apply workload-based practices; use APIs to automate management.
+Security: Configure clusters, Flow Network Security, advanced logging, authentication and encryption/KMS.
+Design Implementation: Configure products, networking, cluster settings, availability/resiliency policies and workload VMs to meet requirements.
+Business Continuity: Design protection policies from RPO/RTO; create application recovery plans; execute and validate recovery.
+
+The 7.5 scope is public, but the official EBG still says beta and conflicts with the detail page on live-lab scenario count. General availability and the exact scenario count remain **VERIFY CURRENT**; no GA claim is made.

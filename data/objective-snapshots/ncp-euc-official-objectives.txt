@@ -1,0 +1,9 @@
+Public scope SHA256 ee853cac0b8be11226cad11298169eab54215a320502a03a2756171eea4e9842
+Source: Nutanix issuer page checked 2026-12-23; https://www.nutanix.com/en_au/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-ncp-euc
+
+Deploy an EUC Environment: Allocate desktops/apps, choose configuration, manage policies/broker, image catalogs and security.
+Monitor an EUC Environment: Monitor infrastructure health and create/analyze reports.
+Manage EUC Workloads: Deploy/manage workloads and control plane; configure storage; evaluate DR.
+Troubleshoot an EUC Environment: Analyze workload performance; troubleshoot network, desktop registration and GPU-enabled desktops.
+
+The public page identifies 7.6; an earlier beta post says registration closed but does not confirm GA. Verify live status. Detailed public product evidence for Frame is older/limited, so this guide avoids current operational recipes.

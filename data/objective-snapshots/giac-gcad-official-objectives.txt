@@ -1,0 +1,21 @@
+GIAC Cloud Security Architecture and Design
+Official source: https://www.giac.org/certifications/cloud-security-architecture-design-gcad
+Checked: 2026-12-23. Public objective headings, in issuer order; no weights inferred:
+- Architecting Cross-Cloud Identity
+- Centralizing Shared Network Services
+- Cloud Identity
+- Cloud Network Micro Segmentation
+- Comprehensive Logging and Aggregation
+- Conditional Access Policies
+- Customer Identity and Access Management
+- Data Classification and Resource Tagging
+- Data Security
+- Defending Data in the Cloud
+- Federated Access and SSO
+- Hierarchical Cloud Structures
+- Implementing Zero Trust
+- Incident Response in the Cloud
+- Key Management Architecture
+- Managing Cloud Networks at Scale
+- Network Firewalls and Traffic Inspection
+- Orchestrating Log Integrations for Operational Value

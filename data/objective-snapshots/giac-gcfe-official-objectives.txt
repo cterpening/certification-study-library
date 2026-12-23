@@ -1,0 +1,10 @@
+GIAC Certified Forensic Examiner
+Official source: https://www.giac.org/certifications/certified-forensic-examiner-gcfe
+Checked: 2026-12-23. Public unweighted outcome clusters:
+- Windows evidence context: Artifacts depend on Windows build, update, account, policy and app version. Record host/time context, acquisition and tool versions; work from verified copies when authorized.
+- Registry evidence: Registry values may be absent, overwritten or policy-shaped. Interpret a key with hive, path, value type, user context and timestamp semantics.
+- Event logs: Logs are structured records subject to provider semantics and configured retention. Event IDs need version, fields and context; gaps may reflect rollover or collection failure.
+- Browser, email and user actions: Browser and email artifacts expose different traces and levels of attribution. Shared devices, sync and deletion complicate conclusions.
+- USB and application activity: Device connection, shortcut and execution artifacts answer different questions. Correlate serial, time and user context; presence does not prove deliberate use.
+- Reporting: Explain method, validation, limits and reproducibility. Parser output is not self-authenticating.
+No objective percentages are inferred. Check the GIAC candidate account for exact attempt version and contract.

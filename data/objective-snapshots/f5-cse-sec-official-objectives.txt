@@ -1,0 +1,11 @@
+F5 Certified Solution Expert, Security
+Official page: https://education.f5.com/exams/security-solutions-401
+Checked: 2026-12-23.
+
+The public exam page’s MQC covers identifying threats/business impact, designing mitigations, analyzing anomalous data to recognize incidents, multi-module troubleshooting, and architecting technical solutions to business requirements. The exam summary names BIG-IP LTM, DNS, ASM, APM, AFM, BIG-IQ modules, IP Intelligence Services, WebSafe and MobileSafe as cross-product solution context. The linked detailed blueprint is not independently captured in this snapshot.
+
+One 401 exam awards the Security CSE; it is not awarded by simply accumulating component exams. 105 minutes, English, test-center proctored, scaled score 245, USD $180.
+
+Separate component pages identify CTS LTM, ASM and APM as prerequisite tracks, but the 401 page does not expose a complete prerequisite checklist. Verify it directly with F5; the LTM production route remains uncertain.
+
+No appointment, product or lab was accessed. Follow the official blueprint for complete details and current eligibility.

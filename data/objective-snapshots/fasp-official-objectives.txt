@@ -1,0 +1,19 @@
+Current Everpure objective table for FASP, checked 2026-12-23: https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flasharray-storage-professional-certification
+Study guide/version source: https://support.everpuredata.com/r/certifications/flasharray-storage-professional-study-guide
+
+Published weighted domains:
+- Administration: 30%
+  Issuer scope summary: FlashArray storage concepts, volume and host administration, access and administrative configuration.
+- Monitoring: 20%
+  Issuer scope summary: Pure1 fleet monitoring, capacity/workload forecasting, data-reduction interpretation and upgrade prerequisites.
+- Troubleshooting: 18%
+  Issuer scope summary: Choose evidence sources, interpret graphs/logs/CLI output, investigate ports and connectivity, and decide when to escalate.
+- Data Resilience: 15%
+  Issuer scope summary: Snapshots, replication, RPO/RTO comparisons, failover behavior and SafeMode distinctions.
+- FlashArray File: 17%
+  Issuer scope summary: File services, DNS and directory integration, exports/shares, permissions, Kerberos, NFS/TLS and QoS.
+
+Recommended experience: The issuer recommends 6–12 months working with FlashArray. This is recommended experience, not a formal prerequisite.
+Version note: The issuer says newly added questions are written to Purity//FA 6.11.x; older applicable questions remain. This is not a claim that every exam item targets 6.11.x or that 6.11.x is the current product release.
+
+This snapshot summarizes the public objective table by domain. The linked page contains the complete numbered objectives and remains canonical. No sample questions/answers are included.

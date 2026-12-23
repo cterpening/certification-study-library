@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_STC SAP Certified - Solution Transformation Consultant with SAP Cloud ALM (C_STC) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map in extract; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No topic map in extract; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,27 +32,17 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Organize a solution transformation
 
-Start with the official page's role description for **SAP Certified - Solution Transformation Consultant with SAP Cloud ALM**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Turn a customer outcome into scoped work, phase/quality gates, accountable roles, risks and evidence. Separate implementation tasks from operational hand-off and record dependencies that can block the next phase. The initial [Transforming for Success with SAP Cloud ALM journey](https://learning.sap.com/learning-journeys/transforming-for-success-with-sap-cloud-alm) and its [Introducing SAP Cloud ALM](https://learning.sap.com/courses/introducing-sap-cloud-alm) and [Implementing with SAP Cloud ALM](https://learning.sap.com/courses/implementing-with-sap-cloud-alm) courses are preparation; the separate Stay Certified journey is renewal-only.
 
-### Learning Journey map
+### Use lifecycle evidence for decisions
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
-
-### Product evidence and change boundaries
-
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+For a fictional implementation, define deliverables, owners, status evidence, risks, decisions and hand-offs through deployment and operations. A project view is useful only when completion evidence and blockers are current. The 10h40 implementation course lists basic ALM knowledge as a **course prerequisite**, not an exam rule. Verify current Cloud ALM product features and access; no tenant or course was executed.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+Plan a fictional transformation with discovery, design, implementation, testing, deployment and operations hand-off. For each phase, list an owner, deliverable, dependency, risk and evidence that permits transition. Add a critical unresolved test defect and decide whether to proceed, pause or re-scope. Keep product-specific Cloud ALM workflow names **VERIFY CURRENT** and do not represent this as an exam scenario.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 
@@ -82,6 +72,10 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
+- [Initial Transforming for Success with SAP Cloud ALM journey](https://learning.sap.com/learning-journeys/transforming-for-success-with-sap-cloud-alm) — journey duration not surfaced; SAP lists no journey prerequisites.
+- [Introducing SAP Cloud ALM](https://learning.sap.com/courses/introducing-sap-cloud-alm) — **5 hours 11 minutes / 6 units**.
+- [Implementing with SAP Cloud ALM](https://learning.sap.com/courses/implementing-with-sap-cloud-alm) — **10 hours 40 minutes / 10 units**; basic ALM knowledge is a course prerequisite, not an exam rule.
+- [Onboarding, Setting Up, and Administering SAP Cloud ALM](https://learning.sap.com/courses/onboarding-setting-up-and-administering-sap-cloud-alm) — **2 hours 15 minutes / 3 units**.
 - [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-solution-transformation-consultant-with-sap-cloud-alm) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
 - [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
 

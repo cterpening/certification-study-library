@@ -1,0 +1,10 @@
+GIAC Experienced Cybersecurity Specialist
+Official source: https://www.giac.org/certifications/experienced-cyber-security-gxcs
+Checked: 2026-12-23. Public objective clusters (unweighted):
+- Advanced network analysis: Use traffic evidence to validate protocol, route and security hypotheses; note the sensor and capture gaps.
+- Windows and Linux evaluation: Compare system state and logs against an approved baseline. Keep commands, versions and privilege context explicit.
+- File and malicious-program analysis: Use safe isolated workflows and known-good hashes. Separate static properties from behavior observed in a controlled environment.
+- Network security and exploitation context: Keep probing and exploit validation within authorized systems. A finding is not a production instruction; document scope and impact safely.
+- Password analysis and security tooling: Evaluate password exposure with approved data and policy; never test real users or credentials. Tool, ruleset and workload influence results.
+- Applied Knowledge assessment practice: The 25 CyberLive tasks require applying knowledge in practical environments. GIAC lists SEC401 as primary-fit and other affiliated courses; none covers all possible exam content. Active GSEC is associated with discounted pricing, not asserted as a universal prerequisite.
+Exam summary observed in public page: Applied Knowledge: proctored, open-book/open-notes, four hours, 25 CyberLive hands-on items; confirm exact attempt details and eligibility in GIAC account. Candidate account controls exact attempt details. No replacement/retirement announcement observed on the page reviewed.

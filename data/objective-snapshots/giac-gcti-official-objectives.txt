@@ -1,0 +1,10 @@
+GIAC Cyber Threat Intelligence
+Official source: https://www.giac.org/certifications/cyber-threat-intelligence-gcti
+Checked: 2026-12-23. Public unweighted outcome clusters:
+- Requirements and intelligence levels: Strategic, operational and tactical products serve different decisions. Start from the consumer and identify evidence that could change the decision.
+- Analysis and confidence: Separate source reliability, information credibility and analytic confidence. Test alternatives and source dependencies.
+- Campaign and attribution: Kill chain and Diamond Model are lenses, not proof of identity. Attribution needs evidence, competing explanations and explicit uncertainty.
+- Collection, storage and pivoting: Feeds, domains, certificates and internal logs can seed collection, but indicators decay and infrastructure is shared. Preserve context and times.
+- Malware as source: Malware may reveal capabilities but safe analysis needs isolation and authorization. A hash or label alone does not establish campaign or intent.
+- Sharing and reporting: State audience, confidence, handling and actionable recommendation. TLP does not authorize disclosure of regulated or personal data.
+No objective percentages are inferred. Check the GIAC candidate account for exact attempt version and contract.

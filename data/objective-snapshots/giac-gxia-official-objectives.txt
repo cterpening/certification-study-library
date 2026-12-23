@@ -1,0 +1,9 @@
+GIAC Experienced Intrusion Analyst
+Official source: https://www.giac.org/certifications/experienced-intrusion-analyst-gxia
+Checked: 2026-12-23. Public objective clusters (unweighted):
+- Advanced traffic analysis: Combine protocol, host and timing evidence to test a multi-step hypothesis. Keep capture coverage and encrypted portions explicit.
+- Application traffic: Distinguish expected application behavior from an anomaly using a protocol-aware baseline and related endpoint/server evidence.
+- Intrusion detection: Correlate IDS output to packet evidence and configuration. Explain why a signature fired, what it misses and how a bounded tuning change would be validated.
+- Malicious traffic and network forensics: Reconstruct a defensible timeline from available traces. Preserve provenance and avoid attributing an actor or intent beyond the evidence.
+- Applied Knowledge practical work: GIAC describes hands-on CyberLive tasks. Practice in authorized environments with varied tooling; the primary-fit SEC503 course is not a complete inventory of tested platforms or tools. Active GCIA is associated with discounted pricing, not asserted here as a universal prerequisite.
+Exam summary observed in public page: Applied Knowledge: proctored, open-book/open-notes, four hours, 25 CyberLive hands-on items; confirm exact attempt details and eligibility in GIAC account. Candidate account controls exact attempt details. No replacement/retirement announcement observed on the page reviewed.

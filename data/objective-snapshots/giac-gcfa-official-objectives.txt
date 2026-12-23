@@ -1,0 +1,9 @@
+GIAC Certified Forensic Analyst
+Official source: https://www.giac.org/certifications/certified-forensic-analyst-gcfa
+Checked: 2026-12-23. Public unweighted outcome clusters:
+- Investigation and hunting: A hunt begins with a behavior hypothesis and data needed to test it. A technique mapping is not attribution; calibrate confidence to evidence.
+- Memory acquisition: Memory can preserve volatile evidence, but acquisition changes the system and results depend on OS build, symbols and parser. State image and tool provenance.
+- Timeline analysis: A timeline combines clocks, time zones and precision. Normalize carefully but retain originals; matching timestamps do not establish causality.
+- Anti-forensics: Deletion or log clearing can complicate analysis, but a sign alone does not prove concealment. Compare independent sources and benign explanations.
+- Response and reporting: Connect findings to response without overstating certainty. Preserve decision rationale, scope and remaining collection needs.
+No objective percentages are inferred. Check the GIAC candidate account for exact attempt version and contract.

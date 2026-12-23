@@ -1,0 +1,9 @@
+GIAC Linux Incident Responder
+Official source: https://www.giac.org/certifications/linux-incident-responder-glir
+Checked: 2026-12-23. Public unweighted objective clusters:
+- Triage and system context: Linux evidence depends on distribution, kernel, init system, packages and configuration. Record build, boot state, timezone and collection method before comparing artifacts.
+- Evidence collection and filesystems: Mount options and filesystem state can affect visibility and modification. Preserve source media and document read-only handling where appropriate; do not assume a copied path represents the full disk state.
+- Logs and timelines: Journal, audit, authentication and application logs have different producers, retention and time semantics. Normalize cautiously and retain original timestamps.
+- Memory, devices and anti-forensics: Memory and device artifacts vary by kernel, driver and collection tool. A missing artifact may reflect collection limits; signs of deletion do not alone establish intent.
+- Threat hunting and response: A hunt starts with a falsifiable behavior question and known telemetry. Isolate only within authority and preserve evidence needed for later review.
+No objective weights inferred. Verify the current candidate attempt.

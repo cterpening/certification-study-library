@@ -1,0 +1,8 @@
+Public scope SHA256 27bd8d029306fa158ab370fe848ccdc3158c742a53230056193f05cc95b7f00b
+Source: issuer exam page captured 2026-12-23; https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-PCR-DY-02
+
+Deploy (32%): Implement and maintain security controls; Given a scenario, determine how to fulfill vaults MTREES; Locate the correct files needed for deployment; Based on a scenario, deploy and Configure Cyber Recover and Cyber Sense; Verify ports are available and not blocked by a firewall; Based on scenario, connect to hosts via both UI and CLI
+Troubleshooting Cyber Recovery performance (32%): Set file permissions; Verify logs to see what's on the logs; Confirm replication times; Check the vault status; Check status of a job; Collect data and logs over multiple directories and filesystems/volumes
+Monitoring (36%): Configure SMTP; Monitor the replication into the vault; Monitor alerts; Monitor Cyber Sense; Monitor vault status
+
+Exam contract/lifecycle: Current D-PCR-DY-02 public objective table; companion technical sources include Cyber Recovery 20.3 and PPDM Cyber Recovery 19.20 documents, which are not proof of the exam's exact supported integration stack. Dell lists D-PCR-DY-02 as current. Its D-PCR-DY-01 page says the predecessor retired November 12, 2026 and -02 became available November 13, 2026. Do not reuse predecessor objectives as the current blueprint.

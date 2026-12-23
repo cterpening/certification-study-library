@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_BRU2C SAP Certified - SAP Billing and Revenue Innovation Management - Usage to Cash (C_BRU2C) Limited Study Companion
@@ -19,15 +19,15 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; System Based, 3h, 61%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** System Based, 3h, 61%. SAP publishes the three weighted groups below but no detailed task list; verify the current issuer page before booking.
 
 ## Public topic map
 
 | Issuer topic | Published weight | Study approach |
 | --- | --- | --- |
-| Master Data maintenance | 21–30% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Documents and postings | 31–40% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| FI-CA/CI customizing | 31–40% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
+| Master Data maintenance | 21–30% | Trace which customer, contract, product and account data a usage-to-cash flow needs and how an incomplete record blocks later processing. |
+| Documents and postings | 31–40% | Follow usage through billable items, invoicing and financial postings; reconcile counts and amounts across each hand-off. |
+| FI-CA/CI customizing | 31–40% | Explain at a high level how configuration affects charging/invoicing and downstream contract-account processing; verify release-specific details in SAP Help. |
 
 > **About related items:** adjacent SAP credentials and product concepts are included only as context. Related knowledge is not evidence that SAP tests it.
 
@@ -35,25 +35,25 @@ upcoming_change_checked: 2026-12-22
 
 ### Master Data maintenance
 
-The issuer names **Master Data maintenance** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Usage-to-cash depends on consistent business partner, contract, product/charge and account relationships. Build a dependency map: for each record, name its identifier, owner, effective dates and downstream consumer. A syntactically valid usage record can still fail if it cannot resolve the intended customer or contract. The official BRIM journey provides preparation context; it does not publish these as individual exam tasks.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Create a fictional customer with two contracts and a usage product. Mark which identifiers connect usage to the correct contract and account. Introduce a missing or expired relationship and trace which downstream step should reject or hold the record.
 
 ### Documents and postings
 
-The issuer names **Documents and postings** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Model the chain from usage capture to charge calculation, billable item, convergent invoicing and financial posting. At each transition, record the source count, target count, amount total and status of exceptions. Distinguish “document created” from “amount posted to the intended account.”
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Given 100 usage records, 96 billable items, 95 invoice items and a posting total that differs from the expected amount, identify the first hand-off that needs investigation. List the evidence and avoid guessing a product-specific cause.
 
 ### FI-CA/CI customizing
 
-The issuer names **FI-CA/CI customizing** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+At a conceptual level, connect configuration choices to the processing outcomes they influence: charge/usage handling, invoice grouping, account assignment and exception processing. Use SAP Help and the versioned BRIM learning content to confirm any exact setting, sequence or screen; no configuration was executed for this guide.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+**Exercise:** Sketch two valid customer scenarios that should produce different invoice grouping or account outcomes. State which business rule drives the difference, where you would verify it in the target system, and how you would test it without using production data.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
+On paper, trace a fictional usage event through customer/contract resolution, billable-item creation, invoicing and financial posting:
 
 1. State the goal and which role owns the decision.
 2. List the information and permissions required before the work starts.

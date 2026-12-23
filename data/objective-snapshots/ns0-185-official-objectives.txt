@@ -1,0 +1,13 @@
+Public scope SHA256 182cce71d0a1b6b2511bcd2c6edfb9fe7c2fc8b93c46cc7cbb40f5c8d6edd2c6
+Source: issuer credential page captured 2026-12-23; https://www.netapp.com/support-and-training/netapp-learning-services/certifications/storage-installation-engineer/
+
+Basic Installation Topics and Tools: prepare a new cluster and required documentation; perform physical cabling.
+ONTAP Concepts: update systems; work with controllers and aggregates; install/expand clusters.
+ONTAP Networking: understand system and network types.
+ONTAP Switches: cable switched clusters and configure switches with the relevant configuration software.
+ONTAP Configuration: make node changes, establish peering, harden systems and locate troubleshooting resources.
+Customer Handoff: review tools and provide customer handoff/documentation.
+
+Exam contract/lifecycle: issuer page is listed in the current INSIGHT catalog and has a registration route. Exact booking availability, duration, pricing and regional terms were not independently confirmed. Six to twelve months of ONTAP installation experience is stated. NCDA is recommended, not required.
+
+

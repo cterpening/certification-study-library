@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_WME SAP Certified - WalkMe Digital Adoption Consultant (C_WME) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** Topics stated: digital adoption/WalkMe foundations, success methodology, building solutions/content for business challenges; Scenario Based, 2h, 65%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** Topics stated: digital adoption/WalkMe foundations, success methodology, building solutions/content for business challenges; Scenario Based, 2h, 65%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,27 +32,17 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Design a digital-adoption intervention
 
-Start with the official page's role description for **SAP Certified - WalkMe Digital Adoption Consultant**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Begin with a specific user friction and measurable business outcome, such as reducing abandoned completion of a workflow. Choose an intervention that fits the user context, then define its content, audience, timing and success measure. SAP's [Digital Adoption Journey](https://learning.sap.com/learning-journeys/starting-your-digital-adoption-journey-with-walkme) includes [WalkMe Fundamentals](https://learning.sap.com/courses/starting-your-digital-adoption-journey-walkme-fundamentals) (27 minutes), [Getting Started with Building WalkMe Solutions](https://learning.sap.com/courses/getting-started-with-building-walkme-solutions) (10h07; Fundamentals is a course prerequisite), and [Advancing your Skills in Building WalkMe Solutions](https://learning.sap.com/courses/advancing-your-skills-in-building-walkme-solutions) (12h11; earlier courses are prerequisites). These are course prerequisites, not exam eligibility.
 
-### Learning Journey map
+### Quality-check and improve content
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
-
-### Product evidence and change boundaries
-
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+Check the content against the target workflow, audience, accessibility and expected application state. Review engagement evidence and unintended effects; revise or remove an intervention that interrupts successful users. WalkMe Editor/product access requires an authorized account, and detailed Help needs a WalkMe account. No partner-only provisioning restriction appeared on the inspected credential page; do not infer one.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+Users abandon a fictional expense submission when they miss one required step. State the friction and baseline measure, design a short in-context guide, define the intended audience and success measure, and list a quality check to ensure it appears at the right workflow step. After launch, compare synthetic engagement/completion evidence and decide whether to revise or remove the content. Do not assume product access or use real user data.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 
@@ -82,6 +72,10 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
+- [Starting your Digital Adoption Journey with WalkMe](https://learning.sap.com/learning-journeys/starting-your-digital-adoption-journey-with-walkme) — journey total duration not surfaced.
+- [WalkMe Fundamentals](https://learning.sap.com/courses/starting-your-digital-adoption-journey-walkme-fundamentals) — **27 minutes / 1 unit**; no prerequisite.
+- [Getting Started with Building WalkMe Solutions](https://learning.sap.com/courses/getting-started-with-building-walkme-solutions) — **10 hours 7 minutes / 15 units**; Fundamentals is a course prerequisite.
+- [Advancing your Skills in Building WalkMe Solutions](https://learning.sap.com/courses/advancing-your-skills-in-building-walkme-solutions) — **12 hours 11 minutes**; earlier courses are prerequisites.
 - [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-certified-associate-walkme-digital-adoption-consultant) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
 - [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
 

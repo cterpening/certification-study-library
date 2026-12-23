@@ -1,0 +1,9 @@
+GIAC Enterprise Incident Response
+Official source: https://www.giac.org/certifications/enterprise-incident-responder-geir
+Checked: 2026-12-23. Public unweighted outcome clusters:
+- Command and coordination: Enterprise response needs roles, decision authority, communication and evolving scope. Keep decisions and rationale separate from unconfirmed technical observations.
+- Hunting and telemetry: A hunt needs a testable hypothesis and telemetry map. Cloud, endpoint, identity and network sources have distinct retention and licensing limits.
+- Correlation and timelines: Normalize timestamps and identifiers but preserve raw values. Deduplicate repeated alerts and test alternate explanations; joins inherit clock and key quality.
+- Multi-platform artifacts: Windows, Linux, macOS, containers and cloud expose different boundaries. A container event is not proof of host compromise.
+- Response and recovery: NIST SP 800-61 Rev. 3 integrates response into risk management; tailor it to authority and service dependencies.
+No objective percentages are inferred. Check the GIAC candidate account for exact attempt version and contract.

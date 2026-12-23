@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_THR92 SAP Certified - SAP SuccessFactors Platform: Reporting (C_THR92) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-22
 
 **Access and prerequisites — VERIFY CURRENT.** SAP says provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. Verify current eligibility with SAP. The current page title is SAP SuccessFactors Platform: Reporting. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -32,27 +32,17 @@ upcoming_change_checked: 2026-12-22
 
 ## Study notes
 
-### Product and role foundations
+### Design a report around a question
 
-Start with the official page's role description for **SAP Certified - SAP SuccessFactors Platform: Reporting**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Write the question, population and decision before selecting fields or filters. Identify the source, required permissions and date range, then check whether exclusions or missing values change the result. The [People Analytics journey](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-people-analytics) is preparation. A 2505 course outline is versioned material, not a current exam blueprint; verify current product docs and report capabilities.
 
-### Learning Journey map
+### Validate the result and protect data
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
-
-### Product evidence and change boundaries
-
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
+Compare the report total with an independent count or source sample. Test with a role that should see only the intended population, and inspect whether filters, row-level permissions or stale source data explain a discrepancy. Use synthetic HR data and protect employee privacy; never broaden access just to make a report appear complete.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+Build a synthetic headcount report. State the population, source, reporting period, fields and filters, then calculate a total independently from six sample records. Remove one record with a filter and test with a restricted viewer role. Explain the changed result and distinguish a data issue from intended permission filtering. Do not use real employee data or treat this workflow as an exam prompt.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 

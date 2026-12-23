@@ -515,6 +515,10 @@ Correlate audit log, identity, resource, outpost/scanner job, API/egress/storage
 | [Commit](#vulnerable-service-from-commit-to-runtime) | Validating and applying a candidate configuration on the relevant management system. Distributing a centrally managed change to devices is a separate step. |
 | [Playbook](#suspected-credential-abuse-and-cost-spike) | A defined workflow for handling a type of case, including inputs, decisions, actions and evidence. |
 
+> **Related item:** The [Idira transition FAQ](https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244) describes current naming and exam route. It does not expand the public scope map.
+
+> **About related items:** A related item supplies useful context and does not expand the public objective map.
+
 ## Places to learn
 
 This is a selective starting set, not a complete list and not a prescription to consume everything. Pick and choose the official documentation, provider fundamentals, focused courses, and hands-on labs that close your gaps. Times are planning estimates unless a provider publishes duration; access, licensing, titles, versions and pricing can change.

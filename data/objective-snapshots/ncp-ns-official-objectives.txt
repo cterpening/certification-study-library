@@ -1,0 +1,10 @@
+Public scope SHA256 0bf4089b9c1f4b837ff8cbbe98a1154d8e40f45dfae74c6b3419cb6375c70d4d
+Source: Nutanix issuer page checked 2026-12-23; https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-network-security
+
+Configure Flow Virtual Networking: Create VPC/overlay and external networks; choose connectivity options.
+Configure Flow Network Security: Analyze/document application flows; create security policies; manage lifecycle and modes.
+Troubleshoot Flow Virtual Networking: Diagnose connectivity, alerts/logs and infrastructure health.
+Troubleshoot Flow Network Security: Investigate undesired communication, security logs and identity/group mapping failures.
+Deploy and Upgrade a Flow Environment: Prepare clusters, determine upgrade order/paths, configure virtual switches/MTU and user roles.
+
+The official 7.5 page publishes an objective map and exam route. Confirm the live regional version and booking details before scheduling.

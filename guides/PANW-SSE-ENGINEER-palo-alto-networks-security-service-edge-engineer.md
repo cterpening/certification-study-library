@@ -418,6 +418,10 @@ Choose browser/extension and agentless/private path from device and risk require
 | [Static route](#51-connectivity-and-performance) | A route installed by configuration, specifying a prefix and next hop or interface. It changes only through configuration or an associated tracking mechanism. |
 | [Split tunneling](#52-traffic-enforcement) | Sending selected traffic through a VPN while other traffic exits through another path. DNS and security policy must account for both paths. |
 
+> **Related item:** The [Idira transition FAQ](https://live.paloaltonetworks.com/t5/idira-success-blogs/cyberark-is-now-idira-frequently-asked-questions/ba-p/1430244) describes current naming and exam route. It does not expand the public scope map.
+
+> **About related items:** A related item supplies useful context and does not expand the public objective map.
+
 ## Places to learn
 
 This is a selective starting set, not a complete list and not a prescription to consume everything. Pick and choose the official documentation, structured training, videos, and labs that close your specific gaps. Times are planning estimates unless the provider publishes a duration; access, entitlements, versions, titles, and pricing can change.

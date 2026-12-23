@@ -6,67 +6,40 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-23
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-23
 ---
 
 # C_THR82 SAP Certified - SAP SuccessFactors Performance and Goals (C_THR82) Limited Study Companion
 
 > **Independent AI-assisted resource — Published draft.** SAP is authoritative for the credential, current objectives, exam version, access and booking. This guide is **review required** because the public page does not disclose detailed exam tasks for every topic. Examples below are original learning exercises, not exam questions.
 
-**Scope boundary — VERIFY CURRENT.** The issuer page exposes the topic labels below, but not detailed task statements. Use these labels as the current public scope map; do not infer hidden objectives or exam tasks. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-performance-and-goals).
+**Scope boundary — VERIFY CURRENT.** No weighted task map was visible on the inspected credential page. The study sections below are bounded preparation context from SAP learning resources, not current exam objectives. Do not reuse older/circulated topic labels or weights as exam scope without a current issuer source. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-performance-and-goals).
 
 **Access and prerequisites — VERIFY CURRENT.** SAP says provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. Verify current eligibility with SAP. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; System Based, 3h, 69%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; System Based, 3h, 69%. These details can change; verify the current issuer page before booking.
 
-## Public topic map
+## Public role evidence
 
-| Issuer topic | Published weight | Study approach |
-| --- | --- | --- |
-| Configure the Goal Plan Template | 53% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Perform Administrator and End User Tasks | 11–20% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Set Up Form Templates | 21–30% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
-| Configure Form Templates | ≤10% | Learn the term, identify the relevant input/output, and verify the behavior in the linked SAP Learning Journey or current product documentation. |
+SAP describes fundamental SuccessFactors Performance and Goals implementation knowledge but provides no weighted task map on the inspected credential page. The Academy and project-team orientation are learning resources with different audiences and scope; do not treat the previously circulated percentages as current exam objectives without a current issuer source.
 
 > **About related items:** adjacent SAP credentials and product concepts are included only as context. Related knowledge is not evidence that SAP tests it.
 
 ## Study notes
 
-### Configure the Goal Plan Template
+### Set up a synthetic goal cycle
 
-The issuer names **Configure the Goal Plan Template** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
+Define the cycle, population, goal fields, permissions and review dates. Separate administrator setup from employee entry and manager review. Check that goals can be created, updated and reviewed with the intended permissions, and that missing goals or incomplete forms are visible as exceptions. SAP's Performance and Goals Academy and configuration journey are learning material, not evidence of exam tasks.
 
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+### Review end-user and manager workflow
 
-### Perform Administrator and End User Tasks
-
-The issuer names **Perform Administrator and End User Tasks** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
-
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
-
-### Set Up Form Templates
-
-The issuer names **Set Up Form Templates** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
-
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
-
-### Configure Form Templates
-
-The issuer names **Configure Form Templates** as a public topic. The topic label is the boundary here; SAP does not expose detailed task statements on this page. Use the recommended Learning Journey to build product knowledge, then check the current Help Portal documentation for the version and deployment you study.
-
-**Practice:** Write down the decision this topic supports, the evidence you would inspect, and one failure mode. Mark any answer that depends on a product setting for a current-documentation check.
+Trace an employee goal from creation through manager feedback and completion evidence. Distinguish a blank field, missing permission, unavailable form and incomplete review; each needs a different owner/action. Course orientation and course prerequisites do not establish exam eligibility or map coverage.
 
 ## Original practice scenario
 
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
+For a synthetic goal cycle, define one employee goal and a manager-review form. Add one user who cannot edit the goal and one missing required field. Identify cycle/role/form prerequisites, trace employee entry and manager review, then specify evidence that the cycle is complete. Verify current settings and permissions; no product environment was accessed.
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 
@@ -93,9 +66,9 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 | Provisioning | Access to configure or deliver a solution; SAP may restrict it separately from earning a credential. |
 | Prerequisite | An issuer-stated condition for taking an exam or receiving access; distinguish it from recommended experience. |
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
-| Template | A term in SAP's public topic label “Configure the Goal Plan Template”; use the linked SAP learning material for the product-specific meaning. |
-| Tasks | A term in SAP's public topic label “Perform Administrator and End User Tasks”; use the linked SAP learning material for the product-specific meaning. |
-| Templates | A term in SAP's public topic label “Set Up Form Templates”; use the linked SAP learning material for the product-specific meaning. |
+| Goal cycle | A configured time period and workflow for entering and reviewing goals; this guide does not claim a detailed exam objective. |
+| Form | A structured set of fields and review steps used in an employee/manager workflow; verify current SuccessFactors configuration in official documentation. |
+| Review evidence | The status, role and completion evidence needed to understand whether a goal review is finished. |
 
 ## Places to learn
 
