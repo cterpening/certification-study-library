@@ -2582,15 +2582,6 @@
         "review_note": "Tool-vendor/ATV module. Public page reports an assessment format and Foundation/training prerequisite, but personal route classification remains unclear. Planned ITIL 4 sunset 2027-12-31; verify current route."
       },
       {
-        "title": "ITIL 4 Practitioner: IT Asset Management",
-        "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-itam-3547",
-        "code": null,
-        "group": "ITIL 4",
-        "status": "listed",
-        "guide_code": "PC-ITIL4-ITAM",
-        "review_note": "Current PeopleCert title is Practitioner: IT Asset Management; older provider label said Specialist. Verify ITIL 4/Version 5 transition and regional route."
-      },
-      {
         "title": "ITIL 4 Leader: Digital and IT Strategy",
         "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-leader-digital-it-strategy-2924",
         "code": "PC-ITIL4-DITS",
