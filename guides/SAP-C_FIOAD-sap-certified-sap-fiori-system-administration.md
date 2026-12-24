@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_FIOAD SAP Certified - SAP Fiori System Administration (C_FIOAD) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-23
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** System Based, 2h, 66%. SAP publishes the two weighted groups below, without detailed task statements; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** System Based, 2h, 66%. SAP publishes the two weighted groups below, without detailed task statements; verify the current issuer page before booking.
 
 ## Public topic map
 
@@ -84,8 +84,9 @@ On paper, trace a task-list change and a new-user app-access request from prereq
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-system-administration) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [SAP Fiori – System Administration](https://learning.sap.com/learning-journeys/sap-fiori-system-administration) — SAP’s recommended initial-certification journey. It describes landscape configuration, deployment, app activation, gateway, security, transport, troubleshooting and monitoring. SAP does not show a total duration; **about 2–8 hours** to inspect selected modules is a planning estimate, not a provider runtime. Its learning themes can support the two public weighted topic groups but are not a detailed exam crosswalk.
+- [Stay Certified for SAP Fiori System Administration](https://learning.sap.com/learning-journeys/stay-certified-for-sap-fiori-system-administration) — separate renewal route: 30-minute scenario-based assessment A_FIOAD_2610, extending certification 12 months. This is for current holders maintaining certification, not initial C_FIOAD preparation.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

@@ -106429,6 +106429,119 @@
       "error": ""
     },
     {
+      "id": "sap-c-ct325-business-user-course",
+      "url": "https://learning.sap.com/courses/getting-started-with-legacy-concur-travel-for-business-users",
+      "checked_at": "2026-12-24T17:44:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/getting-started-with-legacy-concur-travel-for-business-users",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Getting Started with Legacy Concur Travel for Business Users",
+      "canonical_url": "https://learning.sap.com/courses/getting-started-with-legacy-concur-travel-for-business-users",
+      "duration_signals": [
+        "1 hr 7 min",
+        "13 min",
+        "33 min",
+        "39 min",
+        "3hr 50min",
+        "45 min"
+      ],
+      "signal_fingerprint": "765cf2a0a8b3fa1b080c07cdc49fc14dc63e441731a54e36acffdbcc7955eaaa",
+      "error": ""
+    },
+    {
+      "id": "sap-c-ct325-journey",
+      "url": "https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-consultant-in-legacy-concur-travel-professional-edition",
+      "checked_at": "2026-12-24T17:44:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-consultant-in-legacy-concur-travel-professional-edition",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Becoming a Certified Configuration Consultant in legacy Concur Tr",
+      "canonical_url": "https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-consultant-in-legacy-concur-travel-professional-edition",
+      "duration_signals": [],
+      "signal_fingerprint": "d5645ae7a4eb02cbff32ddd2e33b3519db72621c1c444bd289b92112caa40e1c",
+      "error": ""
+    },
+    {
+      "id": "sap-c-dbadm-journey",
+      "url": "https://learning.sap.com/learning-journeys/becoming-a-certified-database-administrator-sap-hana",
+      "checked_at": "2026-12-24T17:44:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/becoming-a-certified-database-administrator-sap-hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Becoming a Certified Database Administrator - SAP HANA",
+      "canonical_url": "https://learning.sap.com/learning-journeys/becoming-a-certified-database-administrator-sap-hana",
+      "duration_signals": [],
+      "signal_fingerprint": "eff5fbea6b05eb14c5b29006cc94c1213f125e4747fec0e7b546faa873187ece",
+      "error": ""
+    },
+    {
+      "id": "sap-c-dbadm-stay-certified-course",
+      "url": "https://learning.sap.com/courses/database-administrator-sap-hana",
+      "checked_at": "2026-12-24T17:44:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/database-administrator-sap-hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Stay Certified – Database Administrator - SAP HANA",
+      "canonical_url": "https://learning.sap.com/courses/database-administrator-sap-hana",
+      "duration_signals": [
+        "1 hr 5 min",
+        "10 min",
+        "25 min",
+        "2hr 35min",
+        "55 min"
+      ],
+      "signal_fingerprint": "81661704c541c90d7bd428e8e7f9495796ad1f0310949e67abe0c5679ef3a0b9",
+      "error": ""
+    },
+    {
+      "id": "sap-c-fioad-initial-journey",
+      "url": "https://learning.sap.com/learning-journeys/sap-fiori-system-administration",
+      "checked_at": "2026-12-24T17:48:42+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/sap-fiori-system-administration",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Fiori – System Administration",
+      "canonical_url": "https://learning.sap.com/learning-journeys/sap-fiori-system-administration",
+      "duration_signals": [],
+      "signal_fingerprint": "d91c06d84f92daf057ce42333f076ae4e9955f1051c14d46bdf580fad2f7fc30",
+      "error": ""
+    },
+    {
+      "id": "sap-c-fioad-stay-certified-journey",
+      "url": "https://learning.sap.com/learning-journeys/stay-certified-for-sap-fiori-system-administration",
+      "checked_at": "2026-12-24T17:44:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/stay-certified-for-sap-fiori-system-administration",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Stay Certified for SAP Fiori System Administration",
+      "canonical_url": "https://learning.sap.com/learning-journeys/stay-certified-for-sap-fiori-system-administration",
+      "duration_signals": [
+        "30min"
+      ],
+      "signal_fingerprint": "bebad84267f9db987e88697df0dec0fde5e3d48a1f8208360d29e557ed051fc5",
+      "error": ""
+    },
+    {
+      "id": "sap-c-fiord-sapui5-journey",
+      "url": "https://learning.sap.com/learning-journeys/developing-sapui5-applications",
+      "checked_at": "2026-12-24T17:44:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/developing-sapui5-applications",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Developing SAPUI5 Applications",
+      "canonical_url": "https://learning.sap.com/learning-journeys/developing-sapui5-applications",
+      "duration_signals": [],
+      "signal_fingerprint": "5306e5d646c42f59894b8e874e9d2b7ce51894784885dd5e8aa28becbefe6719",
+      "error": ""
+    },
+    {
       "id": "sap-c4h32-backoffice-pcm-2211",
       "url": "https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/4f0890f9dbc242dfbd2c5a352d572027/index.html?locale=en-US",
       "checked_at": "2026-12-21T21:55:10+00:00",
@@ -106720,6 +106833,34 @@
       "canonical_url": "https://help.sap.com/docs/concur-request/concur-request-professional-edition-administration-guides/configuration-steps-3241f1596f341014879cefa2448390e3",
       "duration_signals": [],
       "signal_fingerprint": "0fbee63e08c81716a8be4ed6f54f058303a1942a78aaff9e5ab200c25e9542a1",
+      "error": ""
+    },
+    {
+      "id": "sap-concur-travel-auto-upgrade",
+      "url": "https://help.sap.com/docs/concur-travel/concur-travel-release-notes/ongoing-legacy-concur-travel-automatic-upgrades",
+      "checked_at": "2026-12-24T17:44:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.sap.com/docs/concur-travel/concur-travel-release-notes/ongoing-legacy-concur-travel-automatic-upgrades",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "SAP Help Portal | SAP Online Help",
+      "canonical_url": "https://help.sap.com/docs/concur-travel/concur-travel-release-notes/ongoing-legacy-concur-travel-automatic-upgrades",
+      "duration_signals": [],
+      "signal_fingerprint": "a0fce7eb15ed9c60efd03329456ba088c159789db46f5080d3757096b04b89fd",
+      "error": ""
+    },
+    {
+      "id": "sap-concur-travel-rule-class",
+      "url": "https://help.sap.com/docs/concur-travel/travel-services-help/rule-class-management",
+      "checked_at": "2026-12-24T17:44:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.sap.com/docs/concur-travel/travel-services-help/rule-class-management",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "SAP Help Portal | SAP Online Help",
+      "canonical_url": "https://help.sap.com/docs/concur-travel/travel-services-help/rule-class-management",
+      "duration_signals": [],
+      "signal_fingerprint": "7ceee3886eafa60ba97a0a8751b2512168357a72420356bb8bd4e508e2eb9e53",
       "error": ""
     },
     {
@@ -109085,6 +109226,25 @@
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "sap-support-accreditation-course",
+      "url": "https://learning.sap.com/courses/getting-started-with-support-from-sap-support-accreditation",
+      "checked_at": "2026-12-24T17:44:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/getting-started-with-support-from-sap-support-accreditation",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Getting Started with Support from SAP (Support Accreditation)",
+      "canonical_url": "https://learning.sap.com/courses/getting-started-with-support-from-sap-support-accreditation",
+      "duration_signals": [
+        "1hr 5min",
+        "25 min",
+        "33 min",
+        "7 min"
+      ],
+      "signal_fingerprint": "fe2dfdb287180d2c2854d3551b9ff792552858ef9f3c6e15a964a81f1d8ae396",
       "error": ""
     },
     {

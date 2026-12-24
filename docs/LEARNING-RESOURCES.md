@@ -7575,8 +7575,10 @@ This is a curated starting point, not a complete list of preparation resources.
 
 Resource details from the [C_CT325 guide](../guides/SAP-C_CT325-sap-certified-configuration-consultant-legacy-concur-travel-professional-edition.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Becoming a Certified Configuration Consultant in legacy Concur Travel Professional Edition](https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-consultant-in-legacy-concur-travel-professional-edition) — SAP’s exact recommended journey. The page lists no total duration. SAP lists the legacy Concur Travel business-user and Support Accreditation courses as journey prerequisites; these are learning-path prerequisites, not stated certification eligibility requirements. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Getting Started with Legacy Concur Travel for Business Users](https://learning.sap.com/courses/getting-started-with-legacy-concur-travel-for-business-users) — beginner, 6 units, provider-listed 3h 50m. Covers user travel profiles, booking/modifying trips, App Center, approvals and distinguishing legacy from new Concur Travel. Journey prerequisite context; not a configuration-consultant blueprint.
+- [Getting Started with Support from SAP (Support Accreditation)](https://learning.sap.com/courses/getting-started-with-support-from-sap-support-accreditation) — beginner, 3 units, provider-listed 1h 5m. SAP support tools and channels; journey prerequisite context, not an exam topic map.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 
@@ -7619,8 +7621,9 @@ This is a curated starting point, not a complete list of preparation resources.
 
 Resource details from the [C_DBADM guide](../guides/SAP-C_DBADM-sap-certified-database-administrator-sap-hana.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-database-administrator-sap-hana) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Becoming a Certified Database Administrator – SAP HANA](https://learning.sap.com/learning-journeys/becoming-a-certified-database-administrator-sap-hana) — SAP’s exact recommended journey. No total duration is displayed. It covers HANA architecture, installation/upgrades, configuration, monitoring, backup/recovery and migration to HANA Cloud; SAP lists basic Linux and database knowledge as journey prerequisites, not formal exam prerequisites. **About 2–8 hours** to inspect selected modules; planning estimate only. SAP also links a practice system through the journey; entitlement may apply.
+- [Stay Certified – Database Administrator - SAP HANA](https://learning.sap.com/courses/database-administrator-sap-hana) — intermediate, 4 units, provider-listed 2h 35m. This is for people who already hold C_DBADM to maintain certification; it is not initial exam preparation.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 
@@ -10535,6 +10538,30 @@ Resource details from the [C_CPI guide](../guides/SAP-C_CPI-sap-certified-integr
 - [Developing with SAP Integration Suite](https://learning.sap.com/learning-journeys/developing-with-sap-integration-suite) — official recommended journey; duration not surfaced. Credential page also lists Exploring SAP BTP and Managing Clean Core as prerequisites. **About 2–8 hours** to inspect selected modules; planning estimate only.
 - [Introduction to Integration Suite Capabilities](https://www.oreilly.com/library/view/introduction-to-integration/9781484296301/) — Jaspreet Bagga, August 2023, book, 366 pages, provider-listed 12h 56m; subscription access may apply. Broad Integration Suite coverage, but emphasizes capabilities beyond the 91% Business Data Integration domain, so it is a partial supplement, not an exam replacement. No exact Pluralsight route surfaced in bounded search.
 - [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_FIOAD — SAP Certified - SAP Fiori System Administration (C_FIOAD)
+
+Resource details from the [C_FIOAD guide](../guides/SAP-C_FIOAD-sap-certified-sap-fiori-system-administration.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP Fiori – System Administration](https://learning.sap.com/learning-journeys/sap-fiori-system-administration) — SAP’s recommended initial-certification journey. It describes landscape configuration, deployment, app activation, gateway, security, transport, troubleshooting and monitoring. SAP does not show a total duration; **about 2–8 hours** to inspect selected modules is a planning estimate, not a provider runtime. Its learning themes can support the two public weighted topic groups but are not a detailed exam crosswalk.
+- [Stay Certified for SAP Fiori System Administration](https://learning.sap.com/learning-journeys/stay-certified-for-sap-fiori-system-administration) — separate renewal route: 30-minute scenario-based assessment A_FIOAD_2610, extending certification 12 months. This is for current holders maintaining certification, not initial C_FIOAD preparation.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_FIORD — SAP Certified - SAP Fiori Application Developer (C_FIORD)
+
+Resource details from the [C_FIORD guide](../guides/SAP-C_FIORD-sap-certified-sap-fiori-application-developer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Developing SAPUI5 Applications](https://learning.sap.com/learning-journeys/developing-sapui5-applications) — SAP’s recommended developer journey; total duration is not displayed. It covers Fiori elements, views/controllers, models/data binding, localization, components, and adapting/extending apps. Learning prerequisites and journey topics are preparation context, not C_FIORD objectives. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [SAPUI5 documentation](https://ui5.sap.com/) — use the SDK documentation for the SAPUI5 release and OData version supported by the application; the documentation root is not a credential-specific exam map.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

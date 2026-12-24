@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_CT325 SAP Certified - Configuration Consultant - legacy Concur Travel Professional Edition (C_CT325) Limited Study Companion
@@ -35,6 +35,8 @@ SAP Concur Travel configuration and management. Contract: 60%, one scenario-base
 > **About related items:** adjacent SAP credentials and product concepts are included only as context. Related knowledge is not evidence that SAP tests it.
 
 ## Study notes
+
+**Related item — legacy and new Concur Travel:** SAP documents separate rule classes and configuration between the legacy and new experiences, and says migration/automatic upgrades are selective with exclusions. Do not assume legacy configurations are retired for every customer or that new-experience features map back to legacy tenants. Verify the customer edition, market and migration eligibility in the [legacy rule-class guidance](https://help.sap.com/docs/concur-travel/travel-services-help/rule-class-management) and [automatic-upgrade notes](https://help.sap.com/docs/concur-travel/concur-travel-release-notes/ongoing-legacy-concur-travel-automatic-upgrades).
 
 ### Product and role foundations
 
@@ -86,8 +88,10 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Becoming a Certified Configuration Consultant in legacy Concur Travel Professional Edition](https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-consultant-in-legacy-concur-travel-professional-edition) — SAP’s exact recommended journey. The page lists no total duration. SAP lists the legacy Concur Travel business-user and Support Accreditation courses as journey prerequisites; these are learning-path prerequisites, not stated certification eligibility requirements. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Getting Started with Legacy Concur Travel for Business Users](https://learning.sap.com/courses/getting-started-with-legacy-concur-travel-for-business-users) — beginner, 6 units, provider-listed 3h 50m. Covers user travel profiles, booking/modifying trips, App Center, approvals and distinguishing legacy from new Concur Travel. Journey prerequisite context; not a configuration-consultant blueprint.
+- [Getting Started with Support from SAP (Support Accreditation)](https://learning.sap.com/courses/getting-started-with-support-from-sap-support-accreditation) — beginner, 3 units, provider-listed 1h 5m. SAP support tools and channels; journey prerequisite context, not an exam topic map.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

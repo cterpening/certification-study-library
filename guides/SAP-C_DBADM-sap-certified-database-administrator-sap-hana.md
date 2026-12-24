@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_DBADM SAP Certified - Database Administrator - SAP HANA (C_DBADM) Limited Study Companion
@@ -21,9 +21,9 @@ upcoming_change_checked: 2026-12-23
 
 **Issuer-reported assessment format (page checked December 22, 2026):** Page describes administration, deploy/upgrade, performance, monitoring/troubleshooting, backup/recovery; System Based, 3h, 73%. These details can change; verify the current issuer page before booking.
 
-## Current public scope check (2026-12-23)
+## Credential role description (not an objective list)
 
-HANA Cloud and on-premise database administration: deployment/upgrades, performance, monitoring/troubleshooting, backup/recovery. Contract: 73%, one system-based assessment, 3 hours. No explicit prerequisite or detailed public task map. No objective revision date was displayed. SAP Learning Hub and SAP Universal ID apply to exam attempts; appointment availability was not independently verified. Learning journeys and product documentation are preparation context, not exam task maps. [Official credential page](https://learning.sap.com/certifications/sap-certified-associate-database-administrator-sap-hana)
+SAP describes the broader role as managing HANA Cloud and on-premises databases, including deployment/upgrades, performance, monitoring/troubleshooting, and backup/recovery. Keep this role summary separate from the four weighted public exam topics below; it does not add undisclosed objectives. The issuer page also shows 73%, one system-based assessment, and 3 hours. No exam prerequisite or objective revision date was displayed; check current access and booking details with SAP. [Official credential page](https://learning.sap.com/certifications/sap-certified-associate-database-administrator-sap-hana)
 
 ## Public topic map
 
@@ -104,8 +104,9 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-database-administrator-sap-hana) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Becoming a Certified Database Administrator – SAP HANA](https://learning.sap.com/learning-journeys/becoming-a-certified-database-administrator-sap-hana) — SAP’s exact recommended journey. No total duration is displayed. It covers HANA architecture, installation/upgrades, configuration, monitoring, backup/recovery and migration to HANA Cloud; SAP lists basic Linux and database knowledge as journey prerequisites, not formal exam prerequisites. **About 2–8 hours** to inspect selected modules; planning estimate only. SAP also links a practice system through the journey; entitlement may apply.
+- [Stay Certified – Database Administrator - SAP HANA](https://learning.sap.com/courses/database-administrator-sap-hana) — intermediate, 4 units, provider-listed 2h 35m. This is for people who already hold C_DBADM to maintain certification; it is not initial exam preparation.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

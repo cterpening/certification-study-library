@@ -99084,7 +99084,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_CT325"
       ],
@@ -99098,11 +99098,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_DBADM"
       ],
-      "notes": "HANA Cloud and on-premise database administration: deployment/upgrades, performance, monitoring/troubleshooting, backup/recovery. Contract: 73%, one system-based assessment, 3 hours. No explicit prerequisite or detailed public task map."
+      "notes": "Opened December 24, 2026. Supports identity, system-based assessment (3h, 73%), and the four public weighted groups: Configure SAP BTP (21–30%), Provisioning SAP HANA (21–30%), Increase HA and DT (11–20%), User Management (21–30%). The page also gives a broader role description covering deployment/upgrades, performance, monitoring/troubleshooting, and backup/recovery; treat that as role context, not added exam objectives. No dated objective edition or formal prerequisite was displayed."
     },
     {
       "id": "sap-credential-c-fioad",
@@ -99112,11 +99112,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_FIOAD"
       ],
-      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+      "notes": "Opened December 24, 2026. Supports C_FIOAD identity, 2h system-based assessment, 66% pass score, two public weighted groups (Task List Execution 41–50%; Enabling SAP Fiori App access for new users 41–50%), and recommended initial Learning Journey. No detailed task statements or dated objective edition displayed."
     },
     {
       "id": "sap-credential-c-fiord",
@@ -99126,7 +99126,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_FIORD"
       ],
@@ -116984,6 +116984,146 @@
         "C_CPI"
       ],
       "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "sap-c-ct325-journey",
+      "title": "Becoming a Certified Configuration Consultant in legacy Concur Travel Professional Edition",
+      "url": "https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-consultant-in-legacy-concur-travel-professional-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_CT325"
+      ],
+      "notes": "SAP recommended journey; legacy Concur Travel configuration/admin. Its business-user and SAP Support courses are learning-path prerequisites, not certification eligibility requirements. No total duration displayed."
+    },
+    {
+      "id": "sap-c-ct325-business-user-course",
+      "title": "Getting Started with Legacy Concur Travel for Business Users",
+      "url": "https://learning.sap.com/courses/getting-started-with-legacy-concur-travel-for-business-users",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_CT325"
+      ],
+      "notes": "SAP journey prerequisite context; beginner, 6 units, 3h50m. User workflow course; not a configuration consultant exam blueprint."
+    },
+    {
+      "id": "sap-support-accreditation-course",
+      "title": "Getting Started with Support from SAP (Support Accreditation)",
+      "url": "https://learning.sap.com/courses/getting-started-with-support-from-sap-support-accreditation",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_CT325"
+      ],
+      "notes": "SAP journey prerequisite context; beginner, 3 units, 1h05m. Support channel/tool learning, not certification objective coverage."
+    },
+    {
+      "id": "sap-c-dbadm-journey",
+      "title": "Becoming a Certified Database Administrator - SAP HANA",
+      "url": "https://learning.sap.com/learning-journeys/becoming-a-certified-database-administrator-sap-hana",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_DBADM"
+      ],
+      "notes": "Exact SAP recommended journey. No total duration displayed; public topics include architecture, install/upgrade, configuration, monitoring, backup/recovery and migration. Basic Linux/database are journey prerequisites, not formal exam requirements."
+    },
+    {
+      "id": "sap-c-dbadm-stay-certified-course",
+      "title": "Stay Certified - Database Administrator - SAP HANA",
+      "url": "https://learning.sap.com/courses/database-administrator-sap-hana",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_DBADM"
+      ],
+      "notes": "Renewal only for current C_DBADM holders; intermediate, 4 units, 2h35m. Not initial certification preparation."
+    },
+    {
+      "id": "sap-c-fioad-stay-certified-journey",
+      "title": "Stay Certified for SAP Fiori System Administration",
+      "url": "https://learning.sap.com/learning-journeys/stay-certified-for-sap-fiori-system-administration",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_FIOAD"
+      ],
+      "notes": "Renewal route, assessment A_FIOAD_2610, 30 minutes, scenario-based, extends certification 12 months. Not initial C_FIOAD preparation."
+    },
+    {
+      "id": "sap-c-fiord-sapui5-journey",
+      "title": "Developing SAPUI5 Applications",
+      "url": "https://learning.sap.com/learning-journeys/developing-sapui5-applications",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_FIORD"
+      ],
+      "notes": "Recommended SAPUI5 developer journey. Covers Fiori elements, views/controllers, models/data binding, localization and components; duration not displayed and it is not an objective crosswalk."
+    },
+    {
+      "id": "sap-concur-travel-rule-class",
+      "title": "Concur Travel rule class management",
+      "url": "https://help.sap.com/docs/concur-travel/travel-services-help/rule-class-management",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_CT325"
+      ],
+      "notes": "Current SAP Help documentation distinguishes legacy rule classes/configuration from new Concur Travel. Use for product context, not exam scope."
+    },
+    {
+      "id": "sap-concur-travel-auto-upgrade",
+      "title": "Ongoing legacy Concur Travel automatic upgrades",
+      "url": "https://help.sap.com/docs/concur-travel/concur-travel-release-notes/ongoing-legacy-concur-travel-automatic-upgrades",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "release-notes",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_CT325"
+      ],
+      "notes": "SAP notes automatic upgrades are selective and have exclusions; verify customer and market eligibility. Product lifecycle context, not exam scope."
+    },
+    {
+      "id": "sap-c-fioad-initial-journey",
+      "title": "SAP Fiori – System Administration",
+      "url": "https://learning.sap.com/learning-journeys/sap-fiori-system-administration",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_FIOAD"
+      ],
+      "notes": "Exact journey linked from the current C_FIOAD credential page. Intermediate; no total duration shown. Describes landscape configuration, deployment, app activation, gateway, security, transport, troubleshooting and monitoring. Preparation content, not detailed exam tasks."
     }
   ]
 }
