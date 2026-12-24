@@ -78214,7 +78214,7 @@
     {
       "id": "ns0-529-depth-7",
       "title": "Trident Protect requirements",
-      "url": "https://docs.netapp.com/us-en/trident-2510/trident-protect/trident-protect-requirements.html",
+      "url": "https://docs.netapp.com/us-en/trident/trident-protect/trident-protect-requirements.html",
       "publisher": "NetApp",
       "authority_class": 1,
       "source_type": "official-documentation",
@@ -78223,7 +78223,7 @@
       "supported_exams": [
         "NS0-529"
       ],
-      "notes": "First-party product documentation cited for a bounded hypothetical study example; not a statement of exam scope or a procedure executed in a lab."
+      "notes": "First-party product documentation cited for a bounded hypothetical study example; not a statement of exam scope or a procedure executed in a lab. Updated to the published Trident 26.10 requirements page checked December 23, 2026; this does not establish current exam-release alignment."
     },
     {
       "id": "ns0-529-official-exam",
@@ -114443,7 +114443,9 @@
       "source_type": "official-training",
       "access_model": "free-account",
       "last_checked": "2026-12-23",
-      "supported_exams": ["GITLAB-CICD-ASSOCIATE"],
+      "supported_exams": [
+        "GITLAB-CICD-ASSOCIATE"
+      ],
       "notes": "Official self-paced route. The five current listed modules are 60, 18, 45, 31 and 31 minutes (185 minutes total); GitLab account registration/access may be required. It is learning support, not the weighted exam blueprint."
     },
     {
@@ -114455,7 +114457,9 @@
       "source_type": "official-training",
       "access_model": "free-account",
       "last_checked": "2026-12-23",
-      "supported_exams": ["GITLAB-DUO-AGENT-PLATFORM"],
+      "supported_exams": [
+        "GITLAB-DUO-AGENT-PLATFORM"
+      ],
       "notes": "Publisher lists 22 minutes including optional labs. Covers custom-agent workflow selection, prompts/tools, visibility, and least-privilege/security basics; it does not supply the unavailable detailed exam rubric. Registration required and course interior not inspected."
     },
     {
@@ -114467,7 +114471,9 @@
       "source_type": "official-training",
       "access_model": "free-account",
       "last_checked": "2026-12-23",
-      "supported_exams": ["GITLAB-SECURITY-ASSOCIATE"],
+      "supported_exams": [
+        "GITLAB-SECURITY-ASSOCIATE"
+      ],
       "notes": "Publisher lists 56 minutes including optional labs and up to 60-day access after registration. Covers SAST, dependency, container, IaC, DAST, and API security scanners; assumes GitLab Fundamentals and CI/CD knowledge. Supplement the complete 11-domain exam map with the official security path and docs."
     },
     {
@@ -114479,7 +114485,10 @@
       "source_type": "official-training",
       "access_model": "free-account",
       "last_checked": "2026-12-23",
-      "supported_exams": ["GITLAB-FUNDAMENTALS", "GITLAB-GIT-ASSOCIATE"],
+      "supported_exams": [
+        "GITLAB-FUNDAMENTALS",
+        "GITLAB-GIT-ASSOCIATE"
+      ],
       "notes": "Official GitLab learning route. It supports the Fundamentals Associate path and has an adjacent Git Fundamentals module useful to Git Associate learners. Its public description does not establish a standalone Git Associate course or complete exam-domain alignment; verify current self-paced access."
     },
     {
@@ -114491,7 +114500,9 @@
       "source_type": "official-certification-page",
       "access_model": "partner-restricted",
       "last_checked": "2026-12-23",
-      "supported_exams": ["GITLAB-MIGRATION-SERVICES"],
+      "supported_exams": [
+        "GITLAB-MIGRATION-SERVICES"
+      ],
       "notes": "Describes an experiential route for GitLab team members and selected GitLab Certified Services Partners, including Congregate onboarding, migration shadowing, and supervised engagement. Not open public self-study; exact current candidate eligibility should be confirmed with the relevant manager or partner representative."
     },
     {
@@ -114503,7 +114514,9 @@
       "source_type": "official-learning-path",
       "access_model": "free-account",
       "last_checked": "2026-12-23",
-      "supported_exams": ["NS0-005"],
+      "supported_exams": [
+        "NS0-005"
+      ],
       "notes": "Broad optional product-learning background across ONTAP, E-Series, StorageGRID and BlueXP. The path's certification listing says NS0-NCTSP, not NS0-005, so this must not be presented as NS0-005 exam preparation until NetApp confirms a mapping."
     },
     {
@@ -114515,7 +114528,9 @@
       "source_type": "official-learning-path",
       "access_model": "free-account",
       "last_checked": "2026-12-23",
-      "supported_exams": ["NS0-077"],
+      "supported_exams": [
+        "NS0-077"
+      ],
       "notes": "Role-based StorageGRID product-learning sequence. Lists Introduction (10m), Fundamentals (1h), Administration (3 days/36 units), and troubleshooting components. No public NS0-077 exam objective map was located; do not call this full exam preparation."
     },
     {
@@ -114527,7 +114542,9 @@
       "source_type": "official-training",
       "access_model": "free-account",
       "last_checked": "2026-12-23",
-      "supported_exams": ["NS0-077"],
+      "supported_exams": [
+        "NS0-077"
+      ],
       "notes": "Publisher lists a free 1-hour web course; NetApp learning account/login may be required. Introduction to StorageGRID is listed as a prerequisite. This is product learning, not a verified NS0-077 blueprint match."
     },
     {
@@ -114539,7 +114556,9 @@
       "source_type": "official-training",
       "access_model": "free-account",
       "last_checked": "2026-12-23",
-      "supported_exams": ["NS0-077"],
+      "supported_exams": [
+        "NS0-077"
+      ],
       "notes": "Publisher lists a free 10-minute web-based introduction; account access may be required. This is introductory product learning, not an NS0-077 objective map."
     },
     {
@@ -114551,7 +114570,9 @@
       "source_type": "official-practice",
       "access_model": "free-account",
       "last_checked": "2026-12-23",
-      "supported_exams": ["NS0-176"],
+      "supported_exams": [
+        "NS0-176"
+      ],
       "notes": "Exact-code issuer-hosted practice assessment. No reliable public runtime was shown; it supports readiness practice but does not guarantee current item coverage or replace the published domain map."
     },
     {
@@ -114563,8 +114584,150 @@
       "source_type": "official-training",
       "access_model": "free-account",
       "last_checked": "2026-12-23",
-      "supported_exams": ["NS0-176"],
+      "supported_exams": [
+        "NS0-176"
+      ],
       "notes": "Broad FlexPod product foundation. Exact NS0-176 mapping, complete implementation/admin coverage, course runtime and prerequisites were not established from the public listing; treat as optional background learning."
+    },
+    {
+      "id": "netapp-flexpod-fundamentals-ns0-177",
+      "title": "FlexPod Fundamentals course",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRHW-WBM-FPFUND",
+      "publisher": "NetApp Learning Services",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-177"
+      ],
+      "notes": "One-hour introductory FlexPod product course. Optional background only; the public listing does not map it to the NS0-177 design blueprint or claim complete exam coverage. Enrollment requires a NetApp Support Site ID."
+    },
+    {
+      "id": "ns0-185-universal-aff-fas-installation",
+      "title": "Universal AFF and FAS Installation",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRHW-WBT-FASUNIINS",
+      "publisher": "NetApp Learning Services",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-185"
+      ],
+      "notes": "Five-hour WBT on installation preparation, cabling and customer handoff. Relevant to parts of the NS0-185 role; not represented as a complete exact-code exam course. Enrollment requires a NetApp Support Site account."
+    },
+    {
+      "id": "ns0-194-official-practice",
+      "title": "NS0-194 practice assessment",
+      "url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-194-PRACTICE/story.html",
+      "publisher": "NetApp Learning Center",
+      "authority_class": 1,
+      "source_type": "official-practice",
+      "access_model": "public",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-194"
+      ],
+      "notes": "Exact-code issuer practice assessment. Public page exposed only the title; detailed coverage, runtime, question count and learner access were not verified. Use as readiness support, not as a substitute for the domain map."
+    },
+    {
+      "id": "ns0-305-hybrid-cloud-admin-learning-path",
+      "title": "Hybrid Cloud Administrator learning path",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/hybrid-cloud-administrator/",
+      "publisher": "NetApp Learning Services",
+      "authority_class": 1,
+      "source_type": "official-learning-path",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-305"
+      ],
+      "notes": "Official role learning path includes product courses and a short prep session, but its exam entry says NS0-NCHC-AD rather than NS0-305. Guide treats its courses as optional role/product learning only until NetApp clarifies the relationship."
+    },
+    {
+      "id": "ns0-516-official-practice",
+      "title": "NS0-516 practice assessment",
+      "url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-516-PRACTICE/story.html",
+      "publisher": "NetApp Learning Center",
+      "authority_class": 1,
+      "source_type": "official-practice",
+      "access_model": "public",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-516"
+      ],
+      "notes": "Exact-code issuer practice assessment. Public page exposes the title; detailed coverage, runtime, question count and learner access were not verified."
+    },
+    {
+      "id": "ns0-516-eseries-fundamentals",
+      "title": "E-Series Fundamentals",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?STRHW-WBM-ESERFUND=",
+      "publisher": "NetApp Learning Services",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-516"
+      ],
+      "notes": "One-hour introductory E-Series portfolio, configuration and SANtricity course. Useful foundation, not complete implementation exam preparation. Enrollment requires a NetApp Support Site ID."
+    },
+    {
+      "id": "ns0-522-official-practice",
+      "title": "NS0-522 practice assessment",
+      "url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-522-PRACTICE/story.html",
+      "publisher": "NetApp Learning Center",
+      "authority_class": 1,
+      "source_type": "official-practice",
+      "access_model": "public",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-522"
+      ],
+      "notes": "Exact-code issuer assessment page. During the public review its shell showed an offline/reconnect message; detailed coverage and learner access remain unverified."
+    },
+    {
+      "id": "ns0-522-ontap-san-ilt",
+      "title": "ONTAP SAN Implementation and Administration",
+      "url": "https://learningcenter.netapp.com/content/public/production/course_descriptions/STRSW-ILT-SANIA_CourseDescription.pdf",
+      "publisher": "NetApp Learning Services",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-522"
+      ],
+      "notes": "Two-day instructor-led technical course with guided exercises. The public description does not claim exact NS0-522 alignment; treat as optional skills learning and verify current schedule and eligibility."
+    },
+    {
+      "id": "ns0-529-data-protection-fundamentals",
+      "title": "ONTAP Data Protection Fundamentals",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBT-DPFUND",
+      "publisher": "NetApp Learning Services",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-529"
+      ],
+      "notes": "One-hour introductory course covering Snapshot, SnapMirror, MetroCluster, DR, continuity and backup. Aligns with several role areas but is not stated as complete NS0-529 exam preparation. Enrollment requires a NetApp Support Site ID."
+    },
+    {
+      "id": "ns0-529-data-protection-admin",
+      "title": "ONTAP Data Protection Administration",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-ILT-DATAPROT-REV07",
+      "publisher": "NetApp Learning Services",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-529"
+      ],
+      "notes": "Two-day instructor-led course (24 units) with exercises, listing updated for ONTAP 9.16.1. Current public schedule found in this review had passed; verify the next session. Useful for several domains, not stated as exact NS0-529 preparation."
     }
   ]
 }

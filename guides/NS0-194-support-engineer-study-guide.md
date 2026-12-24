@@ -109,6 +109,7 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NS0-194 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/support-engineer/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official NS0-194 practice assessment](https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-194-PRACTICE/story.html) | Exact-code issuer assessment. Public page exposes only the title; Learning Center access, runtime, question count and detailed coverage are not stated. Use for readiness only, not as a substitute for the domain map. | Runtime not publicly stated. |
 | [Official product documentation](https://docs.netapp.com/us-en/active-iq/concept_report_types.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
 
 **Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.

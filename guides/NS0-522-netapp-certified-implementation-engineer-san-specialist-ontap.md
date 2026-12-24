@@ -84,6 +84,8 @@ This is a curated starting point, not a complete list or a requirement to consum
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Implementation Engineer SAN Specialist, ONTAP exam page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/implementation-engineer-san-specialist/) | Public objectives, NCDA prerequisite and registration link. | About 20–30 minutes (library estimate). |
+| [Official NS0-522 practice assessment](https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-522-PRACTICE/story.html) | Exact-code issuer assessment page; its public shell showed an offline message, so access and detailed scope remain unverified. | Runtime not publicly stated. |
+| [ONTAP SAN Implementation and Administration](https://learningcenter.netapp.com/content/public/production/course_descriptions/STRSW-ILT-SANIA_CourseDescription.pdf) | Official 2-day instructor-led course with guided exercises. Useful technical learning, but the public description does not claim exact NS0-522 alignment; check current schedule and account eligibility. | 2 days (provider listing). |
 | [Learn about ONTAP SAN configuration](https://docs.netapp.com/us-en/ontap/san-config/index.html) | Public overview; compatibility depends on ONTAP/platform/host configuration. | About 30–45 minutes for selected topics (library estimate). |
 | [ONTAP support for SAN host multipathing](https://docs.netapp.com/us-en/ontap/san-config/host-support-multipathing-concept.html) | Public technical reference; validate the exact host/ONTAP combination in IMT. | About 15–25 minutes (library estimate). |
 

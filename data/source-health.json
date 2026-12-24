@@ -81166,6 +81166,20 @@
       "error": "Forbidden"
     },
     {
+      "id": "netapp-flexpod-fundamentals-ns0-177",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRHW-WBM-FPFUND",
+      "checked_at": "2026-12-24T03:54:26+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRHW-WBM-FPFUND",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "netapp-https-docs-netapp-com-us-en-ontap-metrocluster",
       "url": "https://docs.netapp.com/us-en/ontap-metrocluster/",
       "checked_at": "2026-12-23T09:29:07+00:00",
@@ -82199,6 +82213,20 @@
       "error": ""
     },
     {
+      "id": "ns0-185-universal-aff-fas-installation",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRHW-WBT-FASUNIINS",
+      "checked_at": "2026-12-24T03:54:26+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRHW-WBT-FASUNIINS",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "ns0-194-official-exam",
       "url": "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/support-engineer/",
       "checked_at": "2026-12-23T07:38:24+00:00",
@@ -82211,6 +82239,20 @@
       "duration_signals": [],
       "signal_fingerprint": "",
       "error": "Forbidden"
+    },
+    {
+      "id": "ns0-194-official-practice",
+      "url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-194-PRACTICE/story.html",
+      "checked_at": "2026-12-24T03:54:27+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-194-PRACTICE/story.html",
+      "content_type": "text/html",
+      "page_title": "NetApp Certified Support Engineer Practice Exam (NS0-194)",
+      "canonical_url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-194-PRACTICE/story.html",
+      "duration_signals": [],
+      "signal_fingerprint": "f294a902f6844e15a8a6689c2c5a5fa135251cf106abc339f960ef4e7021843c",
+      "error": ""
     },
     {
       "id": "ns0-194-technical-1",
@@ -82253,6 +82295,20 @@
       "duration_signals": [],
       "signal_fingerprint": "d3c2d34df6a8c6f76fad0d038ebbc97b0e3c96a614dc4869b205a3eb480d7f29",
       "error": ""
+    },
+    {
+      "id": "ns0-305-hybrid-cloud-admin-learning-path",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/hybrid-cloud-administrator/",
+      "checked_at": "2026-12-24T03:54:27+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/hybrid-cloud-administrator/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
     },
     {
       "id": "ns0-305-official-exam",
@@ -82426,6 +82482,20 @@
       "error": ""
     },
     {
+      "id": "ns0-516-eseries-fundamentals",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?STRHW-WBM-ESERFUND=",
+      "checked_at": "2026-12-24T03:54:27+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?STRHW-WBM-ESERFUND=",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "ns0-516-official-exam",
       "url": "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/implementation-engineer-eseries/",
       "checked_at": "2026-12-23T07:38:24+00:00",
@@ -82438,6 +82508,20 @@
       "duration_signals": [],
       "signal_fingerprint": "",
       "error": "Forbidden"
+    },
+    {
+      "id": "ns0-516-official-practice",
+      "url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-516-PRACTICE/story.html",
+      "checked_at": "2026-12-24T03:54:27+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-516-PRACTICE/story.html",
+      "content_type": "text/html",
+      "page_title": "NetApp Certified Implementation Engineer - SAN, E-Series Practice Exam (NS0-516)",
+      "canonical_url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-516-PRACTICE/story.html",
+      "duration_signals": [],
+      "signal_fingerprint": "62c2cea544482a94cd396e1c1f310e0290e4308847adf1991941ffd08522b191",
+      "error": ""
     },
     {
       "id": "ns0-516-technical-1",
@@ -82482,17 +82566,73 @@
       "error": ""
     },
     {
-      "id": "ns0-529-depth-7",
-      "url": "https://docs.netapp.com/us-en/trident-2510/trident-protect/trident-protect-requirements.html",
-      "checked_at": "2026-12-23T07:59:11+00:00",
+      "id": "ns0-522-official-practice",
+      "url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-522-PRACTICE/story.html",
+      "checked_at": "2026-12-24T03:54:27+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://docs.netapp.com/us-en/trident-2510/trident-protect/trident-protect-requirements.html",
+      "final_url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-522-PRACTICE/story.html",
+      "content_type": "text/html",
+      "page_title": "NetApp Implementation Engineer – SAN ONTAP Exam (NS0-522)",
+      "canonical_url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-522-PRACTICE/story.html",
+      "duration_signals": [],
+      "signal_fingerprint": "3a099ab01801f83293f4f6da3329ac3ecdb656a3c35f4dbdc314d156ffaf775c",
+      "error": ""
+    },
+    {
+      "id": "ns0-522-ontap-san-ilt",
+      "url": "https://learningcenter.netapp.com/content/public/production/course_descriptions/STRSW-ILT-SANIA_CourseDescription.pdf",
+      "checked_at": "2026-12-24T03:54:27+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learningcenter.netapp.com/content/public/production/course_descriptions/STRSW-ILT-SANIA_CourseDescription.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "ns0-529-data-protection-admin",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-ILT-DATAPROT-REV07",
+      "checked_at": "2026-12-24T03:54:27+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-ILT-DATAPROT-REV07",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "ns0-529-data-protection-fundamentals",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBT-DPFUND",
+      "checked_at": "2026-12-24T03:54:27+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBT-DPFUND",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "ns0-529-depth-7",
+      "url": "https://docs.netapp.com/us-en/trident/trident-protect/trident-protect-requirements.html",
+      "checked_at": "2026-12-24T03:54:26+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://docs.netapp.com/us-en/trident/trident-protect/trident-protect-requirements.html",
       "content_type": "text/html",
       "page_title": "Trident Protect requirements",
-      "canonical_url": "https://docs.netapp.com/us-en/trident-2510/trident-protect/trident-protect-requirements.html",
+      "canonical_url": "https://docs.netapp.com/us-en/trident/trident-protect/trident-protect-requirements.html",
       "duration_signals": [],
-      "signal_fingerprint": "dc6f7276f3057ff103b3a7442e81302963b0c4421dad9208b0d0c541f469d580",
+      "signal_fingerprint": "cc288708f42e2b164c98edaaa1c8c2c84377820e2e0ab8bd7452c9aeffaeaf81",
       "error": ""
     },
     {

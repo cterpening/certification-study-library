@@ -6463,6 +6463,8 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NS0-529 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/data-protection-specialist/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [ONTAP Data Protection Fundamentals](https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBT-DPFUND) | Free web course; Learning Center enrollment requires a NetApp Support Site ID. Covers Snapshot, SnapMirror, MetroCluster, disaster recovery, continuity and backup. Domain-aligned product foundation, not a complete NS0-529 exam course. | 1 hour (provider listing). |
+| [ONTAP Data Protection Administration](https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-ILT-DATAPROT-REV07) | Official 2-day instructor-led course with exercises. Listing is updated for ONTAP 9.16.1; the latest public schedule found had passed, so verify the next session. Useful for several domains, but not stated as exact NS0-529 preparation. | 2 days (24 training units, provider listing). |
 | [Official product documentation](https://docs.netapp.com/us-en/data-services-backup-recovery/br-reference-limitations.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
 
 **Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
@@ -6489,6 +6491,7 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NS0-305 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/hybrid-cloud-administrator/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Hybrid Cloud Administrator learning path](https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/hybrid-cloud-administrator/) | Official role learning path with product courses and a 25-minute prep session. Its exam entry says **NS0-NCHC-AD**, not NS0-305; use the courses only as optional hybrid-cloud skills learning until NetApp clarifies the code relationship. | Course durations vary by module; check current enrollment details. |
 | [Official product documentation](https://docs.netapp.com/us-en/console-setup-admin/task-installing-linux.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
 
 **Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
@@ -6502,6 +6505,8 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NS0-516 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/implementation-engineer-eseries/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official NS0-516 practice assessment](https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-516-PRACTICE/story.html) | Exact-code issuer assessment. Public page exposes the title; Learning Center access, runtime, question count and detailed coverage are not stated. | Runtime not publicly stated. |
+| [E-Series Fundamentals](https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?STRHW-WBM-ESERFUND=) | Free web course; Learning Center enrollment requires a NetApp Support Site ID. Introductory portfolio, configuration and SANtricity content; not complete implementation exam preparation. | 1 hour (provider listing). |
 | [Official product documentation](https://docs.netapp.com/us-en/e-series-santricity/sm-storage/how-pools-and-volume-groups-work.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
 
 **Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
@@ -6515,6 +6520,7 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NS0-185 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/storage-installation-engineer/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Universal AFF and FAS Installation](https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRHW-WBT-FASUNIINS) | NetApp Learning Services web course; Support Site account required. Covers installation preparation, cabling and customer handoff, but is not mapped as complete NS0-185 exam prep. | 300 minutes (provider listing). |
 | [Official product documentation](https://docs.netapp.com/us-en/ontap-systems/get-up-and-run.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
 
 **Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
@@ -6528,6 +6534,7 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NS0-194 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/support-engineer/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Official NS0-194 practice assessment](https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-194-PRACTICE/story.html) | Exact-code issuer assessment. Public page exposes only the title; Learning Center access, runtime, question count and detailed coverage are not stated. Use for readiness only, not as a substitute for the domain map. | Runtime not publicly stated. |
 | [Official product documentation](https://docs.netapp.com/us-en/active-iq/concept_report_types.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
 
 **Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
@@ -6554,6 +6561,7 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NS0-177 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/flexpod-design-specialist/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [FlexPod Fundamentals](https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRHW-WBM-FPFUND) | Free web course; Learning Center enrollment requires a NetApp Support Site ID. Broad architecture, components, configurations, validated workloads, management and support. Optional product foundation, not a complete NS0-177 design course. | 1 hour (provider listing). |
 | [Official product documentation](https://docs.netapp.com/us-en/flexpod/fp-def/dc-tech-spec_supported_versus_validated_flexpod_configurations.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
 
 **Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
@@ -9578,6 +9586,20 @@ This is a curated starting point, not a complete list or a requirement to consum
 | [NetApp product documentation](https://docs.netapp.com/us-en/storagegrid/) | Current product docs; select release-matched procedures. | About 45–75 minutes to locate relevant sections (library estimate). |
 
 **Unresolved gap:** No public NS0-077 exam objective map was located. The StorageGRID Administration course is learning evidence, not an exam blueprint. No NetApp system, exam or lab was accessed.
+
+### NS0-522 — NetApp Certified Implementation Engineer SAN Specialist, ONTAP
+
+Resource details from the [NS0-522 guide](../guides/NS0-522-netapp-certified-implementation-engineer-san-specialist-ontap.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. Use the exam page for scope and current ONTAP/host docs for supported procedures.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Implementation Engineer SAN Specialist, ONTAP exam page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/implementation-engineer-san-specialist/) | Public objectives, NCDA prerequisite and registration link. | About 20–30 minutes (library estimate). |
+| [Official NS0-522 practice assessment](https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-522-PRACTICE/story.html) | Exact-code issuer assessment page; its public shell showed an offline message, so access and detailed scope remain unverified. | Runtime not publicly stated. |
+| [ONTAP SAN Implementation and Administration](https://learningcenter.netapp.com/content/public/production/course_descriptions/STRSW-ILT-SANIA_CourseDescription.pdf) | Official 2-day instructor-led course with guided exercises. Useful technical learning, but the public description does not claim exact NS0-522 alignment; check current schedule and account eligibility. | 2 days (provider listing). |
+| [Learn about ONTAP SAN configuration](https://docs.netapp.com/us-en/ontap/san-config/index.html) | Public overview; compatibility depends on ONTAP/platform/host configuration. | About 30–45 minutes for selected topics (library estimate). |
+| [ONTAP support for SAN host multipathing](https://docs.netapp.com/us-en/ontap/san-config/host-support-multipathing-concept.html) | Public technical reference; validate the exact host/ONTAP combination in IMT. | About 15–25 minutes (library estimate). |
 
 ## AWS
 

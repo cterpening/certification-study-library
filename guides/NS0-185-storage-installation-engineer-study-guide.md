@@ -109,6 +109,7 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NS0-185 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/storage-installation-engineer/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Universal AFF and FAS Installation](https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRHW-WBT-FASUNIINS) | NetApp Learning Services web course; Support Site account required. Covers installation preparation, cabling and customer handoff, but is not mapped as complete NS0-185 exam prep. | 300 minutes (provider listing). |
 | [Official product documentation](https://docs.netapp.com/us-en/ontap-systems/get-up-and-run.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
 
 **Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
