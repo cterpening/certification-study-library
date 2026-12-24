@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Practitioner: Information Security Management Study Guide
@@ -113,6 +113,8 @@ Select measures that reveal whether protection goals are met and whether excepti
 | Processes and value streams | Map security activities to service and product work so that protection supports outcomes and does not disappear at handoffs.. |
 | Roles, technology and suppliers | Assign security and service responsibilities and examine supplier dependencies. |
 | Measures and practice success | Select measures that reveal whether protection goals are met and whether exceptions are controlled. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

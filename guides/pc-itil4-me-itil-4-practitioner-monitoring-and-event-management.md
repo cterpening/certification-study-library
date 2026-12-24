@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Practitioner: Monitoring and Event Management Study Guide
@@ -113,6 +113,8 @@ Use a fictional service map to identify telemetry sources, dependencies and supp
 | Processes and value streams | Map how an observed condition becomes recorded evidence, notification, response or escalation. |
 | Roles and competencies | Assign ownership for selecting event conditions, reviewing them and responding. |
 | Technology and suppliers | Use a fictional service map to identify telemetry sources, dependencies and supplier boundaries. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

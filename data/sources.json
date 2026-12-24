@@ -88603,7 +88603,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-ITIL4-FOUNDATION",
         "PC-ITIL4-BRM",
@@ -88638,7 +88638,7 @@
         "PC-ITIL5-EXP",
         "PC-ITIL5-PROD"
       ],
-      "notes": "Official transition and planned ITIL 4 sunset context; recheck dates and regional routes."
+      "notes": "PeopleCert FAQ says the current plan is to sunset all ITIL 4 modules on 2027-12-31; ITIL 4 voucher validity dates are still to be announced. Planned date, not evidence of current retirement; recheck before booking."
     },
     {
       "id": "peoplecert-itil-version-5-explained-338ae78c",
@@ -115170,6 +115170,160 @@
         "PC-ITIL4-HVIT"
       ],
       "notes": "Selected chapters on SLOs, incident response, toil and postmortems are adjacent operational context. SRE framing is not ITIL exam prep or a full HVIT objective map."
+    },
+    {
+      "id": "pc34-release-itil-academy",
+      "title": "ITIL 4 Practitioner: Release Management Training Course",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-release-management",
+      "publisher": "ITIL Training Academy",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-RELEASE"
+      ],
+      "notes": "Exact named course/resource surfaced in a bounded public search. Check current availability, edition, access and terms; topic match is not proof of complete exam coverage."
+    },
+    {
+      "id": "pc34-learningtree-service-desk",
+      "title": "ITIL 4 Practitioner Service Desk",
+      "url": "https://www.learningtree.com/courses/itil-service-desk/",
+      "publisher": "Learning Tree",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-SD"
+      ],
+      "notes": "Exact named course/resource surfaced in a bounded public search. Check current availability, edition, access and terms; topic match is not proof of complete exam coverage."
+    },
+    {
+      "id": "pc34-learningtree-supplier",
+      "title": "ITIL 4 Practitioner Supplier Management Training",
+      "url": "https://www.learningtree.com/courses/itil-4-practitioner-supplier-management-training/",
+      "publisher": "Learning Tree",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-SUPPLIER"
+      ],
+      "notes": "Exact named course/resource surfaced in a bounded public search. Check current availability, edition, access and terms; topic match is not proof of complete exam coverage."
+    },
+    {
+      "id": "pc34-itil-academy-supplier",
+      "title": "ITIL 4 Practitioner Supplier Management Training Course",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-supplier-management",
+      "publisher": "ITIL Training Academy",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-SUPPLIER"
+      ],
+      "notes": "Exact named course/resource surfaced in a bounded public search. Check current availability, edition, access and terms; topic match is not proof of complete exam coverage."
+    },
+    {
+      "id": "pc34-qa-sustainability",
+      "title": "ITIL 4 Specialist Sustainability in Digital & IT",
+      "url": "https://www.qa.com/course-catalogue/courses/itil-4-specialist-sustainability-in-digital-it-itil4esidit/",
+      "publisher": "QA",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-SUST"
+      ],
+      "notes": "Exact named course/resource surfaced in a bounded public search. Check current availability, edition, access and terms; topic match is not proof of complete exam coverage."
+    },
+    {
+      "id": "pc34-academy-problem",
+      "title": "ITIL 4 Practitioner Training: Problem Management",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-problem-management",
+      "publisher": "ITIL Training Academy",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-PRBM"
+      ],
+      "notes": "Named exact ITIL 4 course listing and practice-specific outline are visible. The page has inconsistent duration signals/no current scheduled batches in the checked snapshot. Verify current syllabus, edition, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc34-academy-relationship",
+      "title": "ITIL 4 Practitioner Relationship Management Course",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-relationship-management",
+      "publisher": "ITIL Training Academy",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-RM"
+      ],
+      "notes": "Named exact ITIL 4 course listing and practice-specific outline are visible. The page has inconsistent duration signals/no current scheduled batches in the checked snapshot. Verify current syllabus, edition, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc34-academy-slm",
+      "title": "ITIL 4 Practitioner Service Level Management Course",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-level-management",
+      "publisher": "ITIL Training Academy",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-SLM"
+      ],
+      "notes": "Named exact ITIL 4 course listing and practice-specific outline are visible. The page has inconsistent duration signals/no current scheduled batches in the checked snapshot. Verify current syllabus, edition, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc34-academy-srm",
+      "title": "ITIL 4 Practitioner: Service Request Management",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-request-management",
+      "publisher": "ITIL Training Academy",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-SRM"
+      ],
+      "notes": "Named exact ITIL 4 course listing and practice-specific outline are visible. The page has inconsistent duration signals/no current scheduled batches in the checked snapshot. Verify current syllabus, edition, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc34-academy-sustainability",
+      "title": "ITIL 4 Specialist: Sustainability in Digital and IT (SDIT)",
+      "url": "https://www.itil.org.uk/training/itil-extension-modules/itil-4-specialist-sustainability-in-digital-it-itil4sdit",
+      "publisher": "ITIL Training Academy",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-SUST"
+      ],
+      "notes": "Named exact ITIL 4 course listing and practice-specific outline are visible. The page has inconsistent duration signals/no current scheduled batches in the checked snapshot. Verify current syllabus, edition, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc34-academy-scm-mismatch",
+      "title": "ITIL 4 Practitioner: Service Configuration Management Training",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-configuration-management",
+      "publisher": "ITIL Training Academy",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-SCM"
+      ],
+      "notes": "Title is an exact match, but checked page body includes deployment-management topics, outcomes and schedule under the SCM title. Rejected as a study recommendation until provider confirms a corrected current syllabus."
     }
   ]
 }

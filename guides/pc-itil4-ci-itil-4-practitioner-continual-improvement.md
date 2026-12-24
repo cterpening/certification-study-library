@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Practitioner: Continual Improvement Study Guide
@@ -113,6 +113,8 @@ Use an appropriate principle to shape the next step, then measure whether the ch
 | Improvement process and value stream | Show how an improvement moves from recognition and assessment through action and review. |
 | Roles and resource planning | Assign an owner for the improvement and identify skills, time and dependencies needed. |
 | Guiding principles and measures | Use an appropriate principle to shape the next step, then measure whether the change helped. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

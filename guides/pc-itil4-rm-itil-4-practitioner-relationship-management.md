@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Practitioner: Relationship Management Study Guide
@@ -115,12 +115,17 @@ Use relationship evidence to collaborate with partners and review whether a chan
 | Roles and measures | Describe needed responsibilities and competencies; choose measures tied to relationship health and outcomes. |
 | Partners and improvement | Use relationship evidence to collaborate with partners and review whether a change helped. |
 
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
+
 ## Places to learn
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-relationship-management-3865) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
-- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
-- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [Official PeopleCert Practitioner: Relationship Management page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-relationship-management-3865) — exact practice identity and official training route. Public course runtime was not found.
+- [ITIL Training Academy: Practitioner Relationship Management](https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-relationship-management) — named course page with stakeholder mapping, engagement, communication and practice-specific outline. No schedule was listed in the checked snapshot; verify the current course format, prerequisites, accreditation and exam terms.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 **VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.

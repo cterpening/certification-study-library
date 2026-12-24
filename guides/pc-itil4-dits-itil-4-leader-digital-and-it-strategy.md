@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Leader: Digital and IT Strategy Study Guide
@@ -122,6 +122,8 @@ Relate strategy execution to service value streams and review whether intended v
 | Strategic risk | Review strategic uncertainty and disruption, then state how leaders will revisit assumptions. |
 | Technology and data | Compare how technology and data could improve customer interactions, processes and services. |
 | Implementation | Relate strategy execution to service value streams and review whether intended value was realized. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

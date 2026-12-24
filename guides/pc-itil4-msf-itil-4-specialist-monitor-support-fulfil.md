@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Specialist: Monitor, Support, Fulfil Study Guide
@@ -113,6 +113,8 @@ Identify actual or potential causes, reduce incident likelihood/impact, and mana
 | Service Request Management | Fulfil predefined user-initiated requests at an agreed quality. |
 | Monitoring and Event Management | Observe selected service/component state changes and record or report events that require a response. |
 | Problem Management | Identify actual or potential causes, reduce incident likelihood/impact, and manage workarounds and known errors. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

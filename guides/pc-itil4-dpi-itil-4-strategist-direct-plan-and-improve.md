@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Strategist: Direct, Plan and Improve Study Guide
@@ -123,6 +123,8 @@ A value stream repeatedly waits for approvals, but management asks for more repo
 | Metrics and continual improvement | Select metrics that reveal progress and intended outcomes, then use feedback to refine improvement priorities. |
 | Value-stream mapping | Map activities, decisions and handoffs to identify delay or lost value; validate the map with evidence. |
 | Communication and change | Plan collaboration and organizational change so people understand decisions, responsibilities and next steps. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

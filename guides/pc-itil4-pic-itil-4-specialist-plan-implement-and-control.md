@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Specialist: Plan, Implement, and Control Study Guide
@@ -123,6 +123,8 @@ A production release follows a deployment, but configuration records are stale a
 | Release Management | Coordinate making new or changed services available in accordance with policy and consumer agreements. |
 | Service Configuration Management | Provide accurate and reliable configuration information when and where needed; identify data-integrity limits. |
 | IT Asset Management | Manage asset lifecycle information, value, cost and risk; distinguish asset records from configuration relationships. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

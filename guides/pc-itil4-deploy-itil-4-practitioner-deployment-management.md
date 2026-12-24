@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Practitioner: Deployment Management Study Guide
@@ -113,6 +113,8 @@ Distinguish deployment activity from change authorization and from making a serv
 | Roles, technology and suppliers | Clarify who prepares, authorizes, performs and verifies a deployment, including supplier handoffs. |
 | Measures and practice success | Measure whether the deployed item reached the intended environment and whether it behaved as expected. |
 | Deployment and adjacent practices | Distinguish deployment activity from change authorization and from making a service capability available to users. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

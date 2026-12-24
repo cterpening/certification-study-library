@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Specialist: Business Relationship Management Study Guide
@@ -114,6 +114,8 @@ Connect relationship health, service experience and measurable outcomes. Use fee
 | BRM roles and responsibilities | Describe relationship-management accountabilities and handoffs without treating one role title as a universal organization chart.. |
 | Relationship models and techniques | Choose a communication or engagement approach for a stated stakeholder context and explain its limitations.. |
 | Value and feedback | Connect relationship health, service experience and measurable outcomes. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

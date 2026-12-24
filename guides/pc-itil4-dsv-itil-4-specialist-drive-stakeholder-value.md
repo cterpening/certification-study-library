@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Specialist: Drive Stakeholder Value Study Guide
@@ -123,6 +123,8 @@ A customer journey has repeated identity checks at a supplier handoff and servic
 | Service relationships and co-creation | Explain how customers, users, suppliers and partners contribute to service relationships and co-create value. |
 | Service levels and feedback | Establish, monitor and report service levels with clear measures, parties and review conditions. |
 | Communication and improvement | Use stakeholder feedback to agree an improvement and communicate ownership and expected outcomes. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

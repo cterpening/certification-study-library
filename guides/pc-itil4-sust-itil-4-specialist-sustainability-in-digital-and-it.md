@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Specialist: Sustainability in Digital and IT Study Guide
@@ -124,12 +124,18 @@ A service refreshes equipment earlier than planned. Compare continued use, repai
 | Cost, risk and opportunity | Compare sustainability costs, risks and opportunities without inventing emissions factors or universal thresholds. |
 | Governance and regulation | Identify accountable roles, evidence and applicable regulatory questions; legal obligations depend on jurisdiction and current sources. |
 
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
+
 ## Places to learn
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-sustainability-in-digital-and-it-3262) — current identity, public scope and terms. No reliable issuer eLearning duration was confirmed. Check the current official course outline; do not infer one from a neighboring module.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
-- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [QA: ITIL 4 Specialist Sustainability in Digital & IT](https://www.qa.com/course-catalogue/courses/itil-4-specialist-sustainability-in-digital-it-itil4esidit/) — named exact course with a public outline; commercial instructor-led access, schedule and price depend on current availability.
+- [ITIL Training Academy: Sustainability in Digital and IT](https://www.itil.org.uk/training/itil-extension-modules/itil-4-specialist-sustainability-in-digital-it-itil4sdit) — named exact course listing with a sustainability-focused outline. The page shows conflicting duration signals and no schedule in the checked snapshot; verify the current version, format and assessment terms before booking.
+- PeopleCert’s current FAQ says all ITIL 4 modules are planned to sunset on 31 December 2027; voucher validity dates remain to be announced. Sustainability has distinct training and bridge eligibility conditions, so check its current issuer page before booking.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 **VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.

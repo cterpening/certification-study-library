@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Sales Professional Study Guide
@@ -115,12 +115,17 @@ Explain how implementation value will be measured and identify limitations and d
 | Implementation scope | Clarify stakeholders, assumptions, cost, risk and constraints before proposing an implementation. |
 | Measurement | Explain how implementation value will be measured and identify limitations and dependencies. |
 
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
+
 ## Places to learn
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-sales-professional-3882) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
-- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
-- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [Official PeopleCert ITIL 4 Sales Professional page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-sales-professional-3882) — confirm the current route and availability directly; this is a tool-vendor/ATV-oriented credential, not general sales training.
+- No exact third-party course was verified. Generic sales courses are not treated as ITIL 4 Sales Professional exam preparation.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 **VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.

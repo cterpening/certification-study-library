@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Specialist: Collaborate, Assure and Improve Study Guide
@@ -85,6 +85,8 @@ A supplier change causes repeated service-level misses and raises an information
 | trade-off | A choice that balances competing objectives and constraints. |
 | Route-specific focus | Relationship management, Supplier management, Service level management, Continual improvement, Information security management. |
 | value | Perceived benefit, usefulness and importance in a context. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

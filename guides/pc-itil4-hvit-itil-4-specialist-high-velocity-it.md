@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Specialist: High-Velocity IT Study Guide
@@ -123,6 +123,8 @@ A digital service deploys daily, but rollback time and customer incidents rise. 
 | Complex adaptive systems | Recognize complexity and feedback when deciding how to deliver change; avoid treating a plan as proof that outcomes will be predictable. |
 | Speed, quality and resilience | Balance speed and quality while considering security, resilience and customer impact. |
 | Automation and improvement | Use automation and feedback to improve a digital service while retaining ownership of risk and outcomes. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

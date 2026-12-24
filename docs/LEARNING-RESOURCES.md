@@ -8249,9 +8249,12 @@ Resource details from the [PC-ITIL4-PRBM guide](../guides/pc-itil4-prbm-itil-4-p
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-problem-management-3688) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
-- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
-- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [Official PeopleCert Practitioner: Problem Management page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-problem-management-3688) — exact practice credential, with official learner workbook and quick reference offered through the course route. Public page has no confirmed runtime; check edition, prerequisites and access at enrollment.
+- [ITIL Training Academy: Practitioner Problem Management](https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-problem-management) — named course with a practice-specific outline and exam preparation. The page advertises a one-day duration but also shows a separate 16-hour product panel; no schedule was listed in the checked snapshot. Confirm the current format, syllabus, accreditation and exam terms before booking.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
 
@@ -8261,9 +8264,12 @@ Resource details from the [PC-ITIL4-SD guide](../guides/pc-itil4-sd-itil-4-pract
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-service-desk-3706) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
-- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
-- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [PeopleCert Practitioner: Service Desk](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil4-practices-service-desk-3706) — exact official practice route and training materials; public runtime was not found.
+- [Learning Tree: ITIL 4 Practitioner Service Desk](https://www.learningtree.com/courses/itil-service-desk/) — named practice course with an exam voucher listed. Runtime, delivery schedule and current edition were not established in this search; confirm current availability and fit before purchase.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
 
@@ -8273,9 +8279,12 @@ Resource details from the [PC-ITIL4-SRM guide](../guides/pc-itil4-srm-itil-4-pra
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-service-request-management-3690) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
-- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
-- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [Official PeopleCert Practitioner: Service Request Management page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-service-request-management-3690) — exact practice credential and official training route. Public runtime was not found.
+- [ITIL Training Academy: Practitioner Service Request Management](https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-request-management) — named course page with request-lifecycle and fulfilment topics. No schedule was listed in the checked snapshot; confirm current format, prerequisites and exam terms.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.
 
@@ -8309,9 +8318,12 @@ Resource details from the [PC-ITIL4-RELEASE guide](../guides/pc-itil4-release-it
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-release-management-3798) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
-- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
-- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [PeopleCert Practitioner: Release Management](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-release-management-3798) — exact official practice route; course materials and delivery terms are listed through PeopleCert/its training partners.
+- [ITIL Training Academy: Practitioner Release Management](https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-release-management) — named exact course; public page describes planning, scheduling and deployment. Runtime, current edition and access format were not established; confirm its current PeopleCert accreditation and course terms.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 **VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
 
@@ -8321,9 +8333,12 @@ Resource details from the [PC-ITIL4-RM guide](../guides/pc-itil4-rm-itil-4-pract
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-relationship-management-3865) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
-- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
-- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [Official PeopleCert Practitioner: Relationship Management page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-relationship-management-3865) — exact practice identity and official training route. Public course runtime was not found.
+- [ITIL Training Academy: Practitioner Relationship Management](https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-relationship-management) — named course page with stakeholder mapping, engagement, communication and practice-specific outline. No schedule was listed in the checked snapshot; verify the current course format, prerequisites, accreditation and exam terms.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 **VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
 
@@ -8333,9 +8348,12 @@ Resource details from the [PC-ITIL4-SALES guide](../guides/pc-itil4-sales-itil-4
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-sales-professional-3882) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
-- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
-- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [Official PeopleCert ITIL 4 Sales Professional page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-sales-professional-3882) — confirm the current route and availability directly; this is a tool-vendor/ATV-oriented credential, not general sales training.
+- No exact third-party course was verified. Generic sales courses are not treated as ITIL 4 Sales Professional exam preparation.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 **VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
 
@@ -8345,9 +8363,12 @@ Resource details from the [PC-ITIL4-SCM guide](../guides/pc-itil4-scm-itil-4-pra
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-service-configuration-management-3800) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
-- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
-- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [Official PeopleCert Practitioner: Service Configuration Management page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-service-configuration-management-3800) — exact practice credential and official training route. Public runtime was not found.
+- The [ITIL Training Academy Service Configuration Management listing](https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-configuration-management) uses the exact course title, but its checked public page shows deployment-management course copy under that title. I excluded it as a study recommendation; ask the provider for a current, matching syllabus before considering it.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 **VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
 
@@ -8357,9 +8378,12 @@ Resource details from the [PC-ITIL4-SLM guide](../guides/pc-itil4-slm-itil-4-pra
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-service-level-management-3867) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
-- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
-- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [Official PeopleCert Practitioner: Service Level Management page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-service-level-management-3867) — exact practice credential and official training route. Public runtime was not found.
+- [ITIL Training Academy: Practitioner Service Level Management](https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-level-management) — named course page covering service levels, targets, agreements and improvement. No schedule was listed in the checked snapshot; confirm current format, prerequisites and exam terms.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 **VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
 
@@ -8369,9 +8393,12 @@ Resource details from the [PC-ITIL4-SUPPLIER guide](../guides/pc-itil4-supplier-
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-supplier-management-3869) — current identity, public scope and assessment route. **About 3–5 hours** for a first pass across the public scope and original scenario prompts; planning estimate, not publisher course duration.
-- [PeopleCert ITIL Version 5 FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned transition and qualification route. **About 15–25 minutes** to check the relevant section; dates and routes are volatile.
-- PeopleCert says accredited training or official eLearning is required for the ITIL practice exams. Course duration and access depend on route; consult the current official learner guide. No restricted course text is reproduced.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [PeopleCert/ATO course: ITIL 4 Practitioner Supplier Management](https://www.learningtree.com/courses/itil-4-practitioner-supplier-management-training/) — named exact practice course covering supplier performance, relationships, value and risk. Current runtime, edition and schedule were not established; confirm current PeopleCert accreditation and access terms.
+- [ITIL Training Academy: Practitioner Supplier Management](https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-supplier-management) — named practice course with supplier relationships, contracts, performance and risk in its public outline. Runtime and current edition were not established; verify current accreditation and prerequisites.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 **VERIFY CURRENT** assessment format, prerequisite, training proof, regional route and transition details directly with PeopleCert.
 
@@ -8443,9 +8470,13 @@ Resource details from the [PC-ITIL4-SUST guide](../guides/pc-itil4-sust-itil-4-s
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-sustainability-in-digital-and-it-3262) — current identity, public scope and terms. No reliable issuer eLearning duration was confirmed. Check the current official course outline; do not infer one from a neighboring module.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
-- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [QA: ITIL 4 Specialist Sustainability in Digital & IT](https://www.qa.com/course-catalogue/courses/itil-4-specialist-sustainability-in-digital-it-itil4esidit/) — named exact course with a public outline; commercial instructor-led access, schedule and price depend on current availability.
+- [ITIL Training Academy: Sustainability in Digital and IT](https://www.itil.org.uk/training/itil-extension-modules/itil-4-specialist-sustainability-in-digital-it-itil4sdit) — named exact course listing with a sustainability-focused outline. The page shows conflicting duration signals and no schedule in the checked snapshot; verify the current version, format and assessment terms before booking.
+- PeopleCert’s current FAQ says all ITIL 4 modules are planned to sunset on 31 December 2027; voucher validity dates remain to be announced. Sustainability has distinct training and bridge eligibility conditions, so check its current issuer page before booking.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 **VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
 

@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Practitioner: Incident Management Study Guide
@@ -113,6 +113,8 @@ Identify what service information and supporting technology enable restoration, 
 | Processes and value streams | Map how detection, recording, prioritization, diagnosis, resolution and closure contribute to a service value stream. |
 | Roles and competencies | Clarify who records, coordinates, communicates and resolves work. |
 | Information, technology and suppliers | Identify what service information and supporting technology enable restoration, and where a supplier handoff creates delay or missing evidence.. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

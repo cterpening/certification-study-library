@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Practitioner: IT Asset Management Study Guide
@@ -114,6 +114,8 @@ Use completeness, age, utilization, cost and control evidence with explicit popu
 | Roles and process | Clarify who requests, approves, records, operates and retires an asset. |
 | Data, tools and integrations | Define minimum accurate fields and authoritative sources for a fictional asset register. |
 | Measurement and improvement | Use completeness, age, utilization, cost and control evidence with explicit populations and periods. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

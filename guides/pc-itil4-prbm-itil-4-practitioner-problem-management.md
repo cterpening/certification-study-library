@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Practitioner: Problem Management Study Guide
@@ -114,12 +114,17 @@ Identify who owns investigation, who approves a change and how supplier evidence
 | Measures and practice success | Use measures that reflect recurrence, impact and effectiveness of corrective work. |
 | Roles, technology and suppliers | Identify who owns investigation, who approves a change and how supplier evidence is incorporated. |
 
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
+
 ## Places to learn
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-problem-management-3688) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
-- [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
-- PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
+- **About 10–15 minutes** to review the public resource pages listed here and confirm current route details. This estimate is page review only, not course seat time or study time.
+
+- [Official PeopleCert Practitioner: Problem Management page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil4-practices-problem-management-3688) — exact practice credential, with official learner workbook and quick reference offered through the course route. Public page has no confirmed runtime; check edition, prerequisites and access at enrollment.
+- [ITIL Training Academy: Practitioner Problem Management](https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-problem-management) — named course with a practice-specific outline and exam preparation. The page advertises a one-day duration but also shows a separate 16-hour product panel; no schedule was listed in the checked snapshot. Confirm the current format, syllabus, accreditation and exam terms before booking.
+
+- [PeopleCert ITIL transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — official current scheme status and routes. Recheck the planned sunset and voucher dates before booking.
 
 The individual practitioner exams and the combined Monitor, Support, Fulfil module have different assessment formats. Verify current language, prerequisites, training proof and regional booking before registering.

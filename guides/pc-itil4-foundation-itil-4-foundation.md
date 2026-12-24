@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Foundation Study Guide
@@ -114,6 +114,8 @@ Define a service-level expectation and suitable measure; distinguish a useful me
 | Four dimensions and guiding principles | Use organization and people, information and technology, partners and suppliers, and value streams and processes to test whether a change is considered in context. |
 | Practices and continual improvement | Relate practices to a service outcome and describe how feedback, measures and prioritized improvement actions form a cycle.. |
 | Service levels and operational context | Define a service-level expectation and suitable measure; distinguish a useful metric from a target that encourages harmful behavior.. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

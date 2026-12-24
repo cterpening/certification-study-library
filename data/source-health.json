@@ -93008,6 +93008,180 @@
       "error": ""
     },
     {
+      "id": "pc34-academy-problem",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-problem-management",
+      "checked_at": "2026-12-24T14:56:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-problem-management",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "ITIL® 4 Practitioner Training: Problem Management",
+      "canonical_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-problem-management",
+      "duration_signals": [
+        "16 hours"
+      ],
+      "signal_fingerprint": "c1b1e2efe7cd9f538d94a1b39a887e9e4556e07b4d30b638ca2873b46ed26a8f",
+      "error": ""
+    },
+    {
+      "id": "pc34-academy-relationship",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-relationship-management",
+      "checked_at": "2026-12-24T14:56:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-relationship-management",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "ITIL® 4 Practitioner Relationship Management Course",
+      "canonical_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-relationship-management",
+      "duration_signals": [
+        "16 hours"
+      ],
+      "signal_fingerprint": "91123f842ad68305635eb9b77a5781a9919894ce5efc82a8ca181b3c4b1ff4bb",
+      "error": ""
+    },
+    {
+      "id": "pc34-academy-scm-mismatch",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-configuration-management",
+      "checked_at": "2026-12-24T14:56:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-configuration-management",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "ITIL® 4 Practitioner: Service Configuration Management",
+      "canonical_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-configuration-management",
+      "duration_signals": [
+        "16 hours"
+      ],
+      "signal_fingerprint": "f825b0f313dfb97ad17f7fc4282fe4cc3391479031e7d50f17be09f97d1e7414",
+      "error": ""
+    },
+    {
+      "id": "pc34-academy-slm",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-level-management",
+      "checked_at": "2026-12-24T14:56:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-level-management",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "ITIL® 4 Practitioner Service Level Management Course",
+      "canonical_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-level-management",
+      "duration_signals": [
+        "16 hours"
+      ],
+      "signal_fingerprint": "fe4f60a0f392e19cb7e59775d71366f6842bc7760ceb5755924a91e89ecf77f7",
+      "error": ""
+    },
+    {
+      "id": "pc34-academy-srm",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-request-management",
+      "checked_at": "2026-12-24T14:56:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-request-management",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "ITIL® 4 Practitioner: Service Request Management",
+      "canonical_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-service-request-management",
+      "duration_signals": [
+        "16 hours"
+      ],
+      "signal_fingerprint": "cdf04b0a7021a01ff137b442948f60bd9aaea7644ac9293ee603b740b750689d",
+      "error": ""
+    },
+    {
+      "id": "pc34-academy-sustainability",
+      "url": "https://www.itil.org.uk/training/itil-extension-modules/itil-4-specialist-sustainability-in-digital-it-itil4sdit",
+      "checked_at": "2026-12-24T14:56:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.itil.org.uk/training/itil-extension-modules/itil-4-specialist-sustainability-in-digital-it-itil4sdit",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "ITIL® 4 Specialist: Sustainability in Digital and IT (SDIT)",
+      "canonical_url": "https://www.itil.org.uk/training/itil-extension-modules/itil-4-specialist-sustainability-in-digital-it-itil4sdit",
+      "duration_signals": [
+        "16 hours"
+      ],
+      "signal_fingerprint": "9abdaa1e23050a9cddc24c585538837e8e42123f36cc48e8f9af855259c98b75",
+      "error": ""
+    },
+    {
+      "id": "pc34-itil-academy-supplier",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-supplier-management",
+      "checked_at": "2026-12-24T14:56:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-supplier-management",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "ITIL® 4 Practitioner: Supplier Management Training Course",
+      "canonical_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-supplier-management",
+      "duration_signals": [
+        "16 hours"
+      ],
+      "signal_fingerprint": "bb81ff55068728efc73362bd628ac90f07829b8ec78c630f609e0e4bee479a35",
+      "error": ""
+    },
+    {
+      "id": "pc34-learningtree-service-desk",
+      "url": "https://www.learningtree.com/courses/itil-service-desk/",
+      "checked_at": "2026-12-24T14:56:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.learningtree.com/courses/itil-service-desk/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "ITIL® 4 Practitioner: Service Desk Training | Learning Tree",
+      "canonical_url": "https://www.learningtree.com/courses/itil-service-desk/",
+      "duration_signals": [],
+      "signal_fingerprint": "4de8cfdbe81c3fb243720da570f9253d0228f00c7bcaa8e60d990365330eadac",
+      "error": ""
+    },
+    {
+      "id": "pc34-learningtree-supplier",
+      "url": "https://www.learningtree.com/courses/itil-4-practitioner-supplier-management-training/",
+      "checked_at": "2026-12-24T14:56:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.learningtree.com/courses/itil-4-practitioner-supplier-management-training/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "ITIL® 4 Practitioner: Supplier Management Training | Learning Tree",
+      "canonical_url": "https://www.learningtree.com/courses/itil-4-practitioner-supplier-management-training/",
+      "duration_signals": [
+        "30 minutes"
+      ],
+      "signal_fingerprint": "423d5cc9512eb741b5f5e4409200ca498058ea41442148ebdbf774e98f8787a2",
+      "error": ""
+    },
+    {
+      "id": "pc34-qa-sustainability",
+      "url": "https://www.qa.com/course-catalogue/courses/itil-4-specialist-sustainability-in-digital-it-itil4esidit/",
+      "checked_at": "2026-12-24T14:56:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.qa.com/course-catalogue/courses/itil-4-specialist-sustainability-in-digital-it-itil4esidit/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "ITIL® 4 Specialist: Sustainability in Digital & IT (ITIL4ESIDIT)",
+      "canonical_url": "https://www.qa.com/course-catalogue/courses/itil-4-specialist-sustainability-in-digital-it-itil4esidit/",
+      "duration_signals": [
+        "60 minutes"
+      ],
+      "signal_fingerprint": "f73f3e6d91da52affe6b4fc2d5c11d5c951124b52bdbeacfd7304f86091387fd",
+      "error": ""
+    },
+    {
+      "id": "pc34-release-itil-academy",
+      "url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-release-management",
+      "checked_at": "2026-12-24T14:56:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-release-management",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "ITIL® 4 Practitioner : Release Management Training",
+      "canonical_url": "https://www.itil.org.uk/training/itil-4-practice-manager-pm/itil-4-practitioner-release-management",
+      "duration_signals": [
+        "16 hours"
+      ],
+      "signal_fingerprint": "1a778a091526181e98f8e0a50cf6d2ca8eb95dc02f6a18fb84fbd4ea34ee5bd8",
+      "error": ""
+    },
+    {
       "id": "pcad-31-02-syllabus",
       "url": "https://pythoninstitute.org/pcad-exam-syllabus",
       "checked_at": "2026-10-29T04:23:18+00:00",

@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Specialist: Create, Deliver and Support Study Guide
@@ -123,6 +123,8 @@ A support team automates a workflow and saves staff time, but users now repeat i
 | Automation and technology | Assess how automation and technology can support service work while keeping the service outcome and responsibilities clear. |
 | Culture and collaboration | Explain how a service-oriented culture and collaboration support consistent delivery and support. |
 | Guiding principles | Apply focus on value, start where you are, and optimize and automate to a fictional service improvement. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

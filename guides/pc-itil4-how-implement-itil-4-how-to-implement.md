@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 How to Implement Study Guide
@@ -114,6 +114,8 @@ Choose measures that show implementation progress and service outcomes, identify
 | Maturity and capability assessment | Use a stated assessment purpose and evidence to identify a capability gap; do not infer a maturity level from an unvalidated checklist.. |
 | Organization and technology | Relate roles, information, workflow and tooling to a proposed service-management change. |
 | Metrics and reporting | Choose measures that show implementation progress and service outcomes, identify a baseline and define when a result should trigger action.. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

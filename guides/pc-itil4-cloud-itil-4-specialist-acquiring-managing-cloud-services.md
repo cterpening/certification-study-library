@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Specialist: Acquiring & Managing Cloud Services Study Guide
@@ -114,6 +114,8 @@ Set outcomes, evidence, owners and review points. Pricing, residency, controls a
 | Business strategy | Relate cloud technology to business strategy, service relationships and customer experience. |
 | Supplier checks | Identify boundaries, responsibilities, data handling, continuity, security evidence, service levels and exit conditions. |
 | Ongoing evaluation | Set outcomes, evidence, owners and review points. Pricing, residency, controls and provider features are VERIFY CURRENT. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 

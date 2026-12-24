@@ -8,7 +8,7 @@ authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL 4 Practitioner: Change Enablement Study Guide
@@ -113,6 +113,8 @@ Identify change owner, affected service owners and supplier dependencies. Verify
 | Processes and value streams | Map proposal, assessment, authorization, implementation and review to the service value stream. |
 | Measures and practice success | Measure successful outcomes, unexpected impact and learning with clear definitions. |
 | Roles, technology and suppliers | Identify change owner, affected service owners and supplier dependencies. |
+
+**Lifecycle:** PeopleCert’s current plan is to sunset all ITIL 4 modules on 31 December 2027. ITIL 4 exam voucher validity dates have not yet been announced; verify current availability and booking terms with PeopleCert.
 
 ## Places to learn
 
