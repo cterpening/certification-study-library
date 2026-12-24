@@ -6,18 +6,18 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: ai-generated-draft
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # PCPP1-32-102 PCPP1 – Certified Professional Python Programmer: Software Development Study Guide
 
-> **Independent AI-assisted resource — Published draft.** The [Official PCPP1-32-102 outline](https://pythoninstitute.org/pcpp1-exam-syllabus) is authoritative. This review uses the public edition available on December 21, 2026. Examples and checks are original practice.
+> **Independent AI-assisted resource — Published draft.** The [Official PCPP1-32-102 outline](https://pythoninstitute.org/pcpp1-exam-syllabus) is authoritative. This review uses the public edition available on December 24, 2026. Examples and checks are original practice.
 
 **Preparation** — The syllabus assumes associate-level Python fluency. Practice design, maintenance and integration tasks. Verify formal registration requirements with the issuer.
 
-**VERIFY CURRENT.** 45 questions, 72% passing score. Duration was not established by the syllabus. Blueprint 1.3. Verify current delivery channel and booked version. The preceding syllabus has different scope. [Official PCPP1-32-102 outline](https://pythoninstitute.org/pcpp1-exam-syllabus)
+**VERIFY CURRENT.** 45 questions and 72% passing score. The issuer profile headline lists 70 minutes, but its FAQ says the final blueprint does not specify duration. Confirm the duration shown for your current voucher or booking. Blueprint 1.3. Verify delivery and version before scheduling. [Official PCPP1-32-102 outline](https://pythoninstitute.org/pcpp1-exam-syllabus), [issuer profile and duration FAQ](https://pythoninstitute.org/pcpp1)
 
 **Syllabus revision** — November 6, 2026. Compare this code with your voucher and use the matching syllabus. Earlier editions have different section numbers.
 
@@ -239,7 +239,7 @@ Parameterized statements bind data separately from the database instruction. Tra
 
 ### 6.5 · Configure and Analyze Application Logging {#practice-29}
 
-A logger creates records and handlers send accepted records to destinations. Propagation may forward them to ancestor handlers. Choose one intended handling path and redact sensitive fields. [Python3.13 logging](https://docs.python.org/3.13/library/logging.html)
+A logger creates records and handlers send accepted records to destinations. Propagation may forward them to ancestor handlers. Choose one intended handling path and redact sensitive fields. Structured logging adds named fields to an event so downstream systems can filter or serialize them; `structlog` is one implementation, not a Python standard-library feature. Compare a JSON-rendered record with a plain message and check that secret values are excluded. [Python 3.13 logging](https://docs.python.org/3.13/library/logging.html), [structlog documentation](https://www.structlog.org/en/stable/)
 
 **Failure clue** — A message appears twice even though the application logs once.
 
@@ -261,13 +261,13 @@ A decision record connects a technical choice to assumptions, risks and exit con
 
 ### 7.3 · Integrate AI-Assisted Tools into Professional Engineering Workflows {#practice-32}
 
-An AI-produced change should pass the same review and test boundaries as any other contribution. Request a small patch against synthetic examples and inspect each dependency and behavior change. [Responsible use of GitHub Copilot inline suggestions](https://docs.github.com/en/copilot/responsible-use/inline-suggestions)
+Choose a tool for the task: a code-completion model can help with a small local change, retrieval-augmented generation can ground answers in selected references, and an agent can perform a bounded sequence of repository actions. These modes differ in context, autonomy, cost and review effort; none establishes correctness. For an unfamiliar codebase, first map the entry points and tests, give the tool only the relevant context, constrain the requested change, and inspect dependencies, architecture impact and test evidence before accepting it. Use synthetic or approved data. [Official PCPP1-32-102 outline](https://pythoninstitute.org/pcpp1-exam-syllabus), [responsible use of GitHub Copilot inline suggestions](https://docs.github.com/en/copilot/responsible-use/inline-suggestions), [responsible use of GitHub Copilot agents](https://docs.github.com/en/copilot/responsible-use/agents)
 
 **Failure clue** — The patch silently broadens the public API.
 
 ### 7.4 · Apply Governance and Accountability to AI-Assisted Development {#practice-33}
 
-Accountability requires identifiable approval, evidence of verification and appropriate handling of data and source rights. Record material AI involvement according to policy and assign an accountable reviewer. [Responsible use of GitHub Copilot inline suggestions](https://docs.github.com/en/copilot/responsible-use/inline-suggestions)
+Treat generated code as untrusted until verified against authoritative API documentation, tests and project policy. Check for nonexistent APIs, hidden dependencies, security defects, license or provenance concerns, and sensitive data exposure. Record the evidence and material AI involvement required by policy, then obtain approval from an accountable person. A passing test suite is evidence for tested behavior, not proof of licensing or complete security. [Official PCPP1-32-102 outline](https://pythoninstitute.org/pcpp1-exam-syllabus), [responsible use of GitHub Copilot inline suggestions](https://docs.github.com/en/copilot/responsible-use/inline-suggestions), [responsible use of GitHub Copilot agents](https://docs.github.com/en/copilot/responsible-use/agents)
 
 **Failure clue** — The team cannot explain the provenance of newly generated code.
 
@@ -434,6 +434,8 @@ This curated starting point is not a complete list. Choose one resource to fill 
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official PCPP1-32-102 outline](https://pythoninstitute.org/pcpp1-exam-syllabus) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
-| [OpenEDG Python Advanced 1](https://edube.org/study/pcpp1-1) | Free public outline. Account for study. Study advanced class behavior, then compare composition with inheritance in a small program. The older 32-101 sequence predates 32-102. Verify exception groups, typing and collaboration separately. | Provider lists 42 hours |
-| [OpenEDG Python Advanced 2](https://edube.org/study/pcpp1-2) | Free public outline. Check enrollment. Apply Python conventions to a code review and justify each proposed change. Older course sequence. Check current PEP guidance and 32-102 maintenance objectives. | Provider lists 10 hours |
-| [Python logging reference](https://docs.python.org/3/library/logging.html) | Free public documentation Trace a diagnostic record through filters, levels and handlers using synthetic service events. Logging only. Practice service communication and collaborative engineering separately. | About 1–2 hours to compare logger and handler settings (library estimate) |
+| [Python Professional course series](https://pythoninstitute.org/python-professional-1) | Free official courses, but the issuer says the currently available series prepares for PCPP1-32-101. Use selected lessons for advanced OOP and conventions only; compare the 32-102 candidate guide and outline for exception groups, data modeling, security, quality tools, logging and collaborative/AI topics. | Provider lists 115 hours across the series; select only relevant lessons |
+| [PCPP1-32-101 to PCPP1-32-102 candidate guide](https://pythoninstitute.org/assets/6aedfd1a733a0843034573.pdf) | Free official version comparison. Use it to identify changed areas, then plan against the current 32-102 outline. | About 30–45 minutes (library estimate) |
+| [PCPP1 Certification Prep (PCPP1-32-102)](https://learn.modernagecoders.com/courses/pcpp1-python-professional-certification-course) | Paid live mentor course; the public page advertises a 20-week program and maps seven domains, including new exception-group, data-model, secure-templating and AI topics. Its 65-minute claim conflicts with the issuer profile headline of 70 minutes and FAQ saying duration is unspecified; do not rely on the course's logistics. Course quality and full coverage were not independently inspected. Verify cohort, price and syllabus before enrolling. | Provider advertises 20 weeks |
+| [structlog documentation](https://www.structlog.org/en/stable/) | Free project documentation. Compare structured event logging and JSON output with the exam's logging objective; this is a library reference, not certification training. | About 1–2 hours for a focused logging exercise (library estimate) |
+| [Learning Python, 6th Edition](https://www.oreilly.com/library/view/learning-python-6th/9781098171292/) | Paid O'Reilly subscription. Broad language reference for OOP, exceptions, descriptors and metaclasses; the public description targets Python 3.12, and it does not claim 32-102 coverage. Use selectively for foundations; it does not cover the new exam's full data-model, logging or collaborative/AI scope. | About 15–25 hours for selected chapters (library estimate) |

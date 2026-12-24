@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_CPI SAP Certified - Integration Developer (C_CPI) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-23
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Assessment statement:** SAP currently lists a 3-hour system-based assessment and 90% pass score. Its public labels are Business Data Integration (91%) and Internal Data Processing Pipeline (≤10%). These figures appear to total 91% plus an upper bound of 10%; preserve the source wording and do not normalize the anomaly.
+**Assessment statement (page checked December 24, 2026):** SAP currently lists a 3-hour system-based assessment and 90% pass score. Its public labels are Business Data Integration (91%) and Internal Data Processing Pipeline (≤10%). These figures appear to total 91% plus an upper bound of 10%; preserve the source wording and do not normalize the anomaly.
 
 ## Public topic map
 
@@ -74,8 +74,9 @@ A fictional retailer sends product and order updates to a partner. Draw the sour
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-integration-developer) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Developing with SAP Integration Suite](https://learning.sap.com/learning-journeys/developing-with-sap-integration-suite) — official recommended journey; duration not surfaced. Credential page also lists Exploring SAP BTP and Managing Clean Core as prerequisites. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Introduction to Integration Suite Capabilities](https://www.oreilly.com/library/view/introduction-to-integration/9781484296301/) — Jaspreet Bagga, August 2023, book, 366 pages, provider-listed 12h 56m; subscription access may apply. Broad Integration Suite coverage, but emphasizes capabilities beyond the 91% Business Data Integration domain, so it is a partial supplement, not an exam replacement. No exact Pluralsight route surfaced in bounded search.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

@@ -6,14 +6,14 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: ai-generated-draft
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # PCEP-30-03 PCEP – Certified Entry-Level Python Programmer Study Guide
 
-> **Independent AI-assisted resource — Published draft.** The [Official PCEP-30-03 outline](https://pythoninstitute.org/pcep-exam-syllabus) is authoritative. This review uses the public edition available on December 21, 2026. Examples and checks are original practice.
+> **Independent AI-assisted resource — Published draft.** The [Official PCEP-30-03 outline](https://pythoninstitute.org/pcep-exam-syllabus) is authoritative. This review uses the public edition available on December 24, 2026. Examples and checks are original practice.
 
 **Preparation** — Entry-level scope. Practice reading, tracing and writing short Python programs. Verify formal registration requirements with the issuer.
 
@@ -427,5 +427,8 @@ This curated starting point is not a complete list. Choose one resource to fill 
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official PCEP-30-03 outline](https://pythoninstitute.org/pcep-exam-syllabus) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
-| [OpenEDG Python Essentials 1](https://edube.org/study/pe1) | Free self-study with account Trace small programs through loops, collection changes and function calls. Earlier guide alignment was to 30-02. Check file handling and library requirements against 30-03. | Provider lists 42 hours |
+| [OpenEDG Python Essentials 1](https://edube.org/study/pe1) | Free self-study with account. The public course is a general PCEP route and does not name 30-03; use the current outline to check its file handling, CSV and module-import objectives. | Provider lists 42 hours |
+| [PCEP-30-02 to PCEP-30-03 candidate guide](https://openedg.org/assets/6aec777b9e9e6373633142.pdf) | Free official version comparison. Mark changed objectives and use the current 30-03 outline as the exam contract. | About 30–45 minutes (library estimate) |
+| [Pluralsight Python Essentials path](https://www.pluralsight.com/paths/python-essentials) | Paid subscription. Selected fundamentals, collections, functions/modules and file topics may supplement study; this is a broad path, not an exact 30-03 course, and does not replace the issuer's current outline. | Provider lists 47 hours; select only relevant topics |
+| [Learning Python, 6th Edition](https://www.oreilly.com/library/view/learning-python-6th/9781098171292/) | Paid O'Reilly subscription. Broad language reference with exercises; its public description targets Python 3.12 and does not claim PCEP-30-03 alignment. Use selected fundamentals and check all file/CSV/module objectives against the current outline. | About 15–25 hours for selected chapters (library estimate) |
 | [Harvard CS50P introductory sequence](https://cs50.harvard.edu/python/) | Free OpenCourseWare Predict output before running each example and explain exception paths. A fundamentals supplement. No claim of 30-03 alignment. | About 15–25 hours for weeks 0–3 with exercises (library estimate) |

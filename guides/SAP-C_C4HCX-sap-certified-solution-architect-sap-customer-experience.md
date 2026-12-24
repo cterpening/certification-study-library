@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_C4HCX SAP Certified - Solution Architect - SAP Customer Experience (C_C4HCX) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-23
 
 **Access and prerequisites — VERIFY CURRENT.** The page's “two or more years” describes the associate architect profile; it is not stated as a formal exam prerequisite. Confirm current eligibility, attempt access and booking with SAP.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** No detailed topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** No detailed topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -72,10 +72,9 @@ Draw an architecture for a customer who orders online and later contacts service
 
 ## Places to learn
 
-- [Initial SAP Customer Experience solution architect journey](https://learning.sap.com/learning-journeys/becoming-a-certified-solution-architect-in-sap-customer-experience) — journey duration was not surfaced; its experience expectations are not formal exam eligibility.
-- [How to prepare for C_C4HCX lesson](https://learning.sap.com/courses/preparing-for-the-c-c4hcx-certification/how-to-prepare-for-the-certification_c479b006-53d7-4d37-80bf-922dab4851f4) — duration was not surfaced.
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-solution-architect-customer-experience) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Becoming a Certified Solution Architect in SAP Customer Experience](https://learning.sap.com/learning-journeys/becoming-a-certified-solution-architect-in-sap-customer-experience) — official journey; duration not surfaced. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Preparing for the C_C4HCX Certification](https://learning.sap.com/courses/preparing-for-the-c-c4hcx-certification) — intermediate, 1 unit, provider-listed 31m. Maps topics to named learning units and identifies partial coverage/gaps; follow the full map rather than treating this short course as complete preparation. Notes no coding syntax/language/file-format questions.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

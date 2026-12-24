@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_BRSOM SAP Certified - SAP Billing and Revenue Innovation Mgmt. - Subscription Order Management (C_BRSOM) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-23
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** System Based, 3h, 64%. SAP publishes the four weighted groups below without detailed task statements; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** System Based, 3h, 64%. SAP publishes the four weighted groups below without detailed task statements; verify the current issuer page before booking.
 
 ## Public topic map
 
@@ -36,7 +36,7 @@ upcoming_change_checked: 2026-12-23
 
 ### Order Management
 
-Model the sequence from a selected subscription offer to an accepted order and its downstream provisioning/billing hand-offs. Check that dates, quantities, selected options and customer identifiers are carried consistently. Exact product behavior depends on the current BRIM release and configuration; the [BRIM Subscription Order Management journey](https://learning.sap.com/learning-journeys/implementing-sap-billing-and-revenue-innovation-management-brim-subscription-order-management) is preparation material, not an exam task list.
+Model the sequence from a selected subscription offer to an accepted order and its downstream provisioning/billing hand-offs. Check that dates, quantities, selected options and customer identifiers are carried consistently. Exact product behavior depends on the current BRIM release and configuration; the [BRIM Subscription Order Management journey](https://learning.sap.com/learning-journeys/sap-billing-and-revenue-innovation-management-brim-implementing-subscription-order-management) is preparation material, not an exam task list.
 
 **Exercise:** Draw a new subscription order with one optional component. Mark the validation point for customer, product and effective date, then show what evidence confirms the order was accepted and passed to the next lifecycle step.
 
@@ -99,8 +99,14 @@ On paper, trace a mid-term subscription amendment from order entry through contr
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-mgmt-subscription-order-management) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
+- [SAP BRIM Implementing Subscription Order Management learning journey](https://learning.sap.com/learning-journeys/sap-billing-and-revenue-innovation-management-brim-implementing-subscription-order-management) — official structured path for implementing subscription order management. The public journey does not give one reliable total duration. Its learning-path prerequisite is not an exam prerequisite; access to course content or a practice system may require SAP sign-in or entitlement.
+- [Implementing SAP Subscription Order Management](https://learning.sap.com/courses/implementing-sap-subscription-order-management) — exact SAP course, intermediate, 15 units; SAP lists **20 hours**. Topics include order capture, subscription contracts and products, contract changes, master agreements, solution quotes and BRIM integrations. The units provide useful depth around the public exam groups but are not an exam-to-unit blueprint.
+- [Discover the capabilities of SAP solutions for QTC Management (Private Cloud) for Solution Architects](https://learning.sap.com/courses/discover-the-capabilities-of-sap-solutions-for-qtc-management-private-cloud-for-solution-architects) — optional broader orientation to quote-to-cash and BRIM; intermediate, 8 units, SAP lists **9 hours**. It is adjacent context, not a C_BRSOM objective map.
+- [Discovering the capabilities of SAP Solutions for QTC Management (Private Cloud) for Business User](https://learning.sap.com/courses/discovering-the-capabilities-of-sap-solutions-for-qtc-management-private-cloud-for-business-user) — beginner orientation listed as prerequisite context by the Learning Journey, not by the C_BRSOM exam page. SAP lists 7 units and **3 hours 58 minutes**; this is path sequencing, not an exam prerequisite.
+- [SAP Certified Associate — C_BRSOM credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-mgmt-subscription-order-management) — authoritative current credential identity, visible topic groups and exam access instructions. SAP states certification attempts require the appropriate Learning Hub entitlement and SAP Universal ID; confirm current options before booking.
 - [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+
+No exact public O’Reilly or Pluralsight match surfaced in the bounded catalog search for C_BRSOM or SAP BRIM subscription order management. Account-only or differently titled resources may not appear in public search.
 
 This is a curated starting point, not a complete list of preparation resources.
 

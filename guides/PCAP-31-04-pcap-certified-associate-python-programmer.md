@@ -6,14 +6,14 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: ai-generated-draft
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # PCAP-31-04 PCAP – Certified Associate Python Programmer Study Guide
 
-> **Independent AI-assisted resource — Published draft.** The [Official PCAP-31-04 outline](https://pythoninstitute.org/pcap-exam-syllabus) is authoritative. This review uses the public edition available on December 21, 2026. Examples and checks are original practice.
+> **Independent AI-assisted resource — Published draft.** The [Official PCAP-31-04 outline](https://pythoninstitute.org/pcap-exam-syllabus) is authoritative. This review uses the public edition available on December 24, 2026. Examples and checks are original practice.
 
 **Preparation** — The syllabus assumes entry-level Python fluency. Practice organizing, testing and debugging programs. Verify formal registration requirements with the issuer.
 
@@ -501,6 +501,9 @@ This curated starting point is not a complete list. Choose one resource to fill 
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official PCAP-31-04 outline](https://pythoninstitute.org/pcap-exam-syllabus) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
-| [OpenEDG Python Essentials 2](https://edube.org/study/pe2) | Free course with account Implement small modules and compare exception handling and object behavior. Prior edition resource. Check testing, debugging and collaborative workflows separately for 31-04. | Provider lists 58 hours |
+| [OpenEDG Python Essentials 2](https://edube.org/study/pe2) | Free course with account. This official course page still names PCAP-31-02/03, so use it for modules, exceptions, strings and OOP as a legacy supplement; it does not establish coverage of 31-04 testing, collaboration or AI objectives. | Provider lists 58 hours |
+| [PCAP-31-03 to PCAP-31-04 candidate guide](https://openedg.org/assets/6aec778f8f52c323184479.pdf) | Free official version comparison. Mark changed objectives, then use the current 31-04 outline to decide what to practice. | About 30–45 minutes (library estimate) |
+| [Pluralsight Python 3 path](https://www.pluralsight.com/paths/python-3) | Paid subscription. Broad Python courses and labs can supplement classes, exceptions, generators, regex and debugging. The path is not exam-specific and its public course dates are mostly 2022–25; separately study current 31-04 collaboration and AI objectives. | Provider lists 53 hours 10 minutes; select only relevant topics |
+| [Learning Python, 6th Edition](https://www.oreilly.com/library/view/learning-python-6th/9781098171292/) | Paid O'Reilly subscription. Broad reference for language, modules, OOP, exceptions and Unicode; the public description targets Python 3.12 and has no 31-04 exam mapping. Use it for selected concepts and cover testing, collaboration and AI with the current outline and other sources. | About 15–25 hours for selected chapters (library estimate) |
 | [Python tutorial](https://docs.python.org/3/tutorial/) | Free public documentation Work through packages, classes, file operations and exceptions. The floating Python 3 documentation may differ from the interpreter used for study. | About 12–20 hours of selected chapters and coding (library estimate) |
 | [Python unittest reference](https://docs.python.org/3/library/unittest.html) | Free public documentation Write a normal-path test and an expected exception test for the same function. Use your interpreter version. This does not cover the entire collaboration domain. | About 1–2 hours for two small test cases and failure analysis (library estimate) |

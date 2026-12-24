@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_CI325 SAP Certified - Configuration Consultant - Concur Invoice Professional Edition (C_CI325) Limited Study Companion
@@ -17,11 +17,11 @@ upcoming_change_checked: 2026-12-23
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition).
 
-**Access and prerequisites — VERIFY CURRENT.** Customer permission eligibility requires Concur Invoice and an authorized support contact. Partner delivery has a separate SAP Concur Service Partner approval requirement. Verify current access with SAP. Customer permissions require Concur Invoice to be enabled and an authorized support contact; partner project delivery follows Concur Service Partner approval.
+**Access and prerequisites — VERIFY CURRENT.** Customer permission eligibility requires Concur Invoice to be enabled and an authorized support contact. Partner project delivery has a separate SAP Concur Service Partner approval requirement. These are operational access caveats, not exam prerequisites; verify current access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
-## Current public scope check (2026-12-23)
+## Current public scope check (2026-12-24)
 
 SAP Concur Invoice configuration and management. Contract: 60%, one scenario-based assessment, 2 hours. Customer permissions and partner delivery are operational caveats, not exam prerequisites. No detailed public task map. No objective revision date was displayed. SAP Learning Hub and SAP Universal ID apply to exam attempts; appointment availability was not independently verified. Learning journeys and product documentation are preparation context, not exam task maps. [Official credential page](https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition)
 
@@ -86,8 +86,9 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Getting Started with Concur Invoice for Administrators, Professional Edition](https://learning.sap.com/courses/getting-started-with-concur-invoice-professional-for-administrators) — beginner, 18 units, provider-listed 9h 42m; processor queues, AP dashboard, expense types/account codes, audit rules and configuration. Product-relevant lead only: public page does not confirm C_CI325 mapping and administrator scope may differ.
+- [Getting Started with Concur Invoice for Business Users](https://learning.sap.com/courses/getting-started-with-concur-invoice-for-business-users) — additional role-oriented product course; exact C_CI325 mapping not confirmed. Duration and access conditions were not surfaced in this bounded review; inspect the current course page before planning.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

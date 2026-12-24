@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_C4H62 SAP Certified - Implementation Consultant - SAP Customer Data Cloud (C_C4H62) Limited Study Companion
@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-22
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the topic labels below, but not detailed task statements. Use these labels as the current public scope map; do not infer hidden objectives or exam tasks. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-cloud).
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP. The page title says Implementation Consultant while its URL slug includes developer. The guide follows the visible page title; verify the exact identity with SAP.
+**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP. The page title says Implementation Consultant while its descriptive paragraph uses developer-profile wording; retain the visible title and do not infer detailed tasks from that wording. The page title says Implementation Consultant while its URL slug includes developer. The guide follows the visible page title; verify the exact identity with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; System Based, 3h, 63%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** No topic map; System Based, 3h, 63%. These details can change; verify the current issuer page before booking.
 
 ## Public topic map
 
@@ -123,8 +123,9 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-cloud) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Implementing SAP Customer Data Cloud](https://learning.sap.com/learning-journeys/implementing-sap-customer-data-cloud) — official recommended journey; duration not surfaced. Credential title says Implementation Consultant while URL slug and page description say Developer; wording conflict remains flagged. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Mastering SAP Customer Identity and Access Management](https://learning.sap.com/courses/mastering-sap-customer-identity-and-access-management) — beginner, 5 units, provider-listed 3h 13m; CDC schemas/console, identity, registration/authentication, security and governance. Foundational supplement, not a complete exam map.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

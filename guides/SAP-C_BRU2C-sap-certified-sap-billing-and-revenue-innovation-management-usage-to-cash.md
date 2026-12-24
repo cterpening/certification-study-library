@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_BRU2C SAP Certified - SAP Billing and Revenue Innovation Management - Usage to Cash (C_BRU2C) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-23
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** System Based, 3h, 61%. SAP publishes the three weighted groups below but no detailed task list; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** System Based, 3h, 61%. SAP publishes the three weighted groups below but no detailed task list; verify the current issuer page before booking.
 
 ## Public topic map
 
@@ -92,8 +92,16 @@ On paper, trace a fictional usage event through customer/contract resolution, bi
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-management-usage-to-cash) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
+- [SAP BRIM Implementing Usage to Cash learning journey](https://learning.sap.com/learning-journeys/sap-billing-and-revenue-innovation-management-brim-implementing-usage-to-cash) — exact official intermediate journey for integrated Usage to Cash, including Charging, FI-CA, Convergent Invoicing and related processing. [SAP's BRIM knowledge graph](https://developers.sap.com/concepts/brim-implementation-configuration/) lists **37.25 hours**, but individual course-page durations do not reconcile cleanly with that figure. Treat it as separate SAP metadata; do not add the course durations into a claimed journey total. The journey prerequisite is path sequencing, not an exam prerequisite.
+- [Implementing SAP Convergent Charging](https://learning.sap.com/courses/implementing-sap-convergent-charging) — intermediate, 11 units; SAP lists **10 hours 28 minutes**. Supports Charging and rating context. Course detail is broader than the certification page's public topic groups.
+- [Implementing SAP Financial Contract Accounting](https://learning.sap.com/courses/implementing-sap-financial-contract-accounting) — intermediate, 17 units; SAP lists **10 hours 31 minutes**. Useful for master data, FI-CA and document/posting context; these course units are not a detailed exam map.
+- [Implementing SAP Convergent Invoicing](https://learning.sap.com/courses/implementing-sap-convergent-invoicing) — intermediate, 16 units; SAP lists **18 hours**. Useful for billable items, invoicing, FI-CA/CI and postings; do not infer that every unit is examined.
+- [Discover the capabilities of SAP solutions for QTC Management (Private Cloud) for Solution Architects](https://learning.sap.com/courses/discover-the-capabilities-of-sap-solutions-for-qtc-management-private-cloud-for-solution-architects) — optional broader orientation; intermediate, 8 units, SAP lists **9 hours**. Not a C_BRU2C objective map.
+- [Discovering the capabilities of SAP Solutions for QTC Management (Private Cloud) for Business User](https://learning.sap.com/courses/discovering-the-capabilities-of-sap-solutions-for-qtc-management-private-cloud-for-business-user) — beginner orientation listed as prerequisite context by the Learning Journey, not by the C_BRU2C exam page. SAP lists 7 units and **3 hours 58 minutes**; this is path sequencing, not an exam prerequisite.
+- [SAP Certified Associate — C_BRU2C credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-management-usage-to-cash) — authoritative current credential identity, visible topic groups and exam access instructions. SAP states certification attempts require the appropriate Learning Hub entitlement and SAP Universal ID; confirm current options before booking.
 - [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+
+No exact public O’Reilly or Pluralsight match surfaced in the bounded catalog search for C_BRU2C or SAP BRIM Usage to Cash. Account-only or differently titled resources may not appear in public search.
 
 This is a curated starting point, not a complete list of preparation resources.
 

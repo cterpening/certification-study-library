@@ -7563,8 +7563,9 @@ This curated starting point is not a complete list. Learning paths do not establ
 
 Resource details from the [C_CI325 guide](../guides/SAP-C_CI325-sap-certified-configuration-consultant-concur-invoice-professional-edition.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Getting Started with Concur Invoice for Administrators, Professional Edition](https://learning.sap.com/courses/getting-started-with-concur-invoice-professional-for-administrators) — beginner, 18 units, provider-listed 9h 42m; processor queues, AP dashboard, expense types/account codes, audit rules and configuration. Product-relevant lead only: public page does not confirm C_CI325 mapping and administrator scope may differ.
+- [Getting Started with Concur Invoice for Business Users](https://learning.sap.com/courses/getting-started-with-concur-invoice-for-business-users) — additional role-oriented product course; exact C_CI325 mapping not confirmed. Check current duration/access before planning.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 
@@ -7596,8 +7597,8 @@ This is a curated starting point, not a complete list of preparation resources.
 
 Resource details from the [C_BW4H guide](../guides/SAP-C_BW4H-sap-certified-data-engineer-sap-bw-4hana.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-reporting-modelling-and-data-acquisition-with-sap-bw-4hana) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Exploring SAP BW/4HANA](https://learning.sap.com/learning-journeys/exploring-sap-bw-4hana) — official journey; no total duration surfaced. Covers modeling, acquisition, query/analytics and lifecycle themes, but does not claim exhaustive exam coverage. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 
@@ -10361,6 +10362,183 @@ This is a curated starting point, not a complete list. The official prep route i
 | [PEP objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-portworx-enterprise-professional-certification) | Public weighted objective map plus release-specific Portworx documentation. Product docs may be newer than exam question baselines. | About 45–75 minutes to map a learning gap (library estimate). |
 
 No exact O’Reilly, Pluralsight or Sander van Vugt PEP course was found. **VERIFY CURRENT** Academy access, course PDF/current version and Portworx release-specific behavior directly with Everpure.
+
+### PCAP-31-04 — PCAP – Certified Associate Python Programmer
+
+Resource details from the [PCAP-31-04 guide](../guides/PCAP-31-04-pcap-certified-associate-python-programmer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PCAP-31-04 outline](https://pythoninstitute.org/pcap-exam-syllabus) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [OpenEDG Python Essentials 2](https://edube.org/study/pe2) | Free course with account. This official course page still names PCAP-31-02/03, so use it for modules, exceptions, strings and OOP as a legacy supplement; it does not establish coverage of 31-04 testing, collaboration or AI objectives. | Provider lists 58 hours |
+| [PCAP-31-03 to PCAP-31-04 candidate guide](https://pythoninstitute.org/assets/6aedfd1a733a0843034573.pdf) | Free official version comparison. Mark changed objectives, then use the current 31-04 outline to decide what to practice. | About 30–45 minutes (library estimate) |
+| [Pluralsight Python 3 path](https://www.pluralsight.com/paths/python-3) | Paid subscription. Broad Python courses and labs can supplement classes, exceptions, generators, regex and debugging. The path is not exam-specific and its public course dates are mostly 2022–25; separately study current 31-04 collaboration and AI objectives. | Provider lists 53 hours 10 minutes; select only relevant topics |
+| [Learning Python, 6th Edition](https://www.oreilly.com/library/view/learning-python-6th/9781098171292/) | Paid O'Reilly subscription. Broad reference for language, modules, OOP, exceptions and Unicode; the public description targets Python 3.12 and has no 31-04 exam mapping. Use it for selected concepts and cover testing, collaboration and AI with the current outline and other sources. | About 15–25 hours for selected chapters (library estimate) |
+| [Python tutorial](https://docs.python.org/3/tutorial/) | Free public documentation Work through packages, classes, file operations and exceptions. The floating Python 3 documentation may differ from the interpreter used for study. | About 12–20 hours of selected chapters and coding (library estimate) |
+| [Python unittest reference](https://docs.python.org/3/library/unittest.html) | Free public documentation Write a normal-path test and an expected exception test for the same function. Use your interpreter version. This does not cover the entire collaboration domain. | About 1–2 hours for two small test cases and failure analysis (library estimate) |
+
+### PCEP-30-03 — PCEP – Certified Entry-Level Python Programmer
+
+Resource details from the [PCEP-30-03 guide](../guides/PCEP-30-03-pcep-certified-entry-level-python-programmer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PCEP-30-03 outline](https://pythoninstitute.org/pcep-exam-syllabus) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [OpenEDG Python Essentials 1](https://edube.org/study/pe1) | Free self-study with account. The public course is a general PCEP route and does not name 30-03; use the current outline to check its file handling, CSV and module-import objectives. | Provider lists 42 hours |
+| [PCEP-30-02 to PCEP-30-03 candidate guide](https://openedg.org/assets/6aec777b9e9e6373633142.pdf) | Free official version comparison. Mark changed objectives and use the current 30-03 outline as the exam contract. | About 30–45 minutes (library estimate) |
+| [Pluralsight Python Essentials path](https://www.pluralsight.com/paths/python-essentials) | Paid subscription. Selected fundamentals, collections, functions/modules and file topics may supplement study; this is a broad path, not an exact 30-03 course, and does not replace the issuer's current outline. | Provider lists 47 hours; select only relevant topics |
+| [Learning Python, 6th Edition](https://www.oreilly.com/library/view/learning-python-6th/9781098171292/) | Paid O'Reilly subscription. Broad language reference with exercises; its public description targets Python 3.12 and does not claim PCEP-30-03 alignment. Use selected fundamentals and check all file/CSV/module objectives against the current outline. | About 15–25 hours for selected chapters (library estimate) |
+| [Harvard CS50P introductory sequence](https://cs50.harvard.edu/python/) | Free OpenCourseWare Predict output before running each example and explain exception paths. A fundamentals supplement. No claim of 30-03 alignment. | About 15–25 hours for weeks 0–3 with exercises (library estimate) |
+
+### PCPP1-32-102 — PCPP1 – Certified Professional Python Programmer: Software Development
+
+Resource details from the [PCPP1-32-102 guide](../guides/PCPP1-32-102-pcpp1-certified-professional-python-programmer-software-deve.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PCPP1-32-102 outline](https://pythoninstitute.org/pcpp1-exam-syllabus) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Python Professional course series](https://pythoninstitute.org/python-professional-1) | Free official courses, but the issuer says the currently available series prepares for PCPP1-32-101. Use selected lessons for advanced OOP and conventions only; compare the 32-102 candidate guide and outline for exception groups, data modeling, security, quality tools, logging and collaborative/AI topics. | Provider lists 115 hours across the series; select only relevant lessons |
+| [PCPP1-32-101 to PCPP1-32-102 candidate guide](https://pythoninstitute.org/assets/6aedfd1a733a0843034573.pdf) | Free official version comparison. Use it to identify changed areas, then plan against the current 32-102 outline. | About 30–45 minutes (library estimate) |
+| [PCPP1 Certification Prep (PCPP1-32-102)](https://learn.modernagecoders.com/courses/pcpp1-python-professional-certification-course) | Paid live mentor course; the public page advertises a 20-week program and maps seven domains, including new exception-group, data-model, secure-templating and AI topics. Its 65-minute claim conflicts with the issuer profile headline of 70 minutes and FAQ saying duration is unspecified; do not rely on the course's logistics. Course quality and full coverage were not independently inspected. Verify cohort, price and syllabus before enrolling. | Provider advertises 20 weeks |
+| [structlog documentation](https://www.structlog.org/en/stable/) | Free project documentation. Compare structured event logging and JSON output with the exam's logging objective; this is a library reference, not certification training. | About 1–2 hours for a focused logging exercise (library estimate) |
+| [Learning Python, 6th Edition](https://www.oreilly.com/library/view/learning-python-6th/9781098171292/) | Paid O'Reilly subscription. Broad language reference for OOP, exceptions, descriptors and metaclasses; the public description targets Python 3.12, and it does not claim 32-102 coverage. Use selectively for foundations; it does not cover the new exam's full data-model, logging or collaborative/AI scope. | About 15–25 hours for selected chapters (library estimate) |
+
+### C_BRSOM — SAP Certified - SAP Billing and Revenue Innovation Mgmt. - Subscription Order Management (C_BRSOM)
+
+Resource details from the [C_BRSOM guide](../guides/SAP-C_BRSOM-sap-certified-sap-billing-and-revenue-innovation-mgmt-subscription-order-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP BRIM Implementing Subscription Order Management learning journey](https://learning.sap.com/learning-journeys/sap-billing-and-revenue-innovation-management-brim-implementing-subscription-order-management) — official structured path for implementing subscription order management. The public journey does not give one reliable total duration. Its learning-path prerequisite is not an exam prerequisite; access to course content or a practice system may require SAP sign-in or entitlement.
+- [Implementing SAP Subscription Order Management](https://learning.sap.com/courses/implementing-sap-subscription-order-management) — exact SAP course, intermediate, 15 units; SAP lists **20 hours**. Topics include order capture, subscription contracts and products, contract changes, master agreements, solution quotes and BRIM integrations. The units provide useful depth around the public exam groups but are not an exam-to-unit blueprint.
+- [Discover the capabilities of SAP solutions for QTC Management (Private Cloud) for Solution Architects](https://learning.sap.com/courses/discover-the-capabilities-of-sap-solutions-for-qtc-management-private-cloud-for-solution-architects) — optional broader orientation to quote-to-cash and BRIM; intermediate, 8 units, SAP lists **9 hours**. It is adjacent context, not a C_BRSOM objective map.
+- [Discovering the capabilities of SAP Solutions for QTC Management (Private Cloud) for Business User](https://learning.sap.com/courses/discovering-the-capabilities-of-sap-solutions-for-qtc-management-private-cloud-for-business-user) — beginner orientation listed as prerequisite context by the Learning Journey, not by the C_BRSOM exam page. SAP lists 7 units and **3 hours 58 minutes**; this is path sequencing, not an exam prerequisite.
+- [SAP Certified Associate — C_BRSOM credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-mgmt-subscription-order-management) — authoritative current credential identity, visible topic groups and exam access instructions. SAP states certification attempts require the appropriate Learning Hub entitlement and SAP Universal ID; confirm current options before booking.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+
+No exact public O’Reilly or Pluralsight match surfaced in the bounded catalog search for C_BRSOM or SAP BRIM subscription order management. Account-only or differently titled resources may not appear in public search.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_BRU2C — SAP Certified - SAP Billing and Revenue Innovation Management - Usage to Cash (C_BRU2C)
+
+Resource details from the [C_BRU2C guide](../guides/SAP-C_BRU2C-sap-certified-sap-billing-and-revenue-innovation-management-usage-to-cash.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP BRIM Implementing Usage to Cash learning journey](https://learning.sap.com/learning-journeys/sap-billing-and-revenue-innovation-management-brim-implementing-usage-to-cash) — exact official intermediate journey for integrated Usage to Cash, including Charging, FI-CA, Convergent Invoicing and related processing. [SAP's BRIM knowledge graph](https://developers.sap.com/concepts/brim-implementation-configuration/) lists **37.25 hours**, but individual course-page durations do not reconcile cleanly with that figure. Treat it as separate SAP metadata; do not add the course durations into a claimed journey total. The journey prerequisite is path sequencing, not an exam prerequisite.
+- [Implementing SAP Convergent Charging](https://learning.sap.com/courses/implementing-sap-convergent-charging) — intermediate, 11 units; SAP lists **10 hours 28 minutes**. Supports Charging and rating context. Course detail is broader than the certification page's public topic groups.
+- [Implementing SAP Financial Contract Accounting](https://learning.sap.com/courses/implementing-sap-financial-contract-accounting) — intermediate, 17 units; SAP lists **10 hours 31 minutes**. Useful for master data, FI-CA and document/posting context; these course units are not a detailed exam map.
+- [Implementing SAP Convergent Invoicing](https://learning.sap.com/courses/implementing-sap-convergent-invoicing) — intermediate, 16 units; SAP lists **18 hours**. Useful for billable items, invoicing, FI-CA/CI and postings; do not infer that every unit is examined.
+- [Discover the capabilities of SAP solutions for QTC Management (Private Cloud) for Solution Architects](https://learning.sap.com/courses/discover-the-capabilities-of-sap-solutions-for-qtc-management-private-cloud-for-solution-architects) — optional broader orientation; intermediate, 8 units, SAP lists **9 hours**. Not a C_BRU2C objective map.
+- [Discovering the capabilities of SAP Solutions for QTC Management (Private Cloud) for Business User](https://learning.sap.com/courses/discovering-the-capabilities-of-sap-solutions-for-qtc-management-private-cloud-for-business-user) — beginner orientation listed as prerequisite context by the Learning Journey, not by the C_BRU2C exam page. SAP lists 7 units and **3 hours 58 minutes**; this is path sequencing, not an exam prerequisite.
+- [SAP Certified Associate — C_BRU2C credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-management-usage-to-cash) — authoritative current credential identity, visible topic groups and exam access instructions. SAP states certification attempts require the appropriate Learning Hub entitlement and SAP Universal ID; confirm current options before booking.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+
+No exact public O’Reilly or Pluralsight match surfaced in the bounded catalog search for C_BRU2C or SAP BRIM Usage to Cash. Account-only or differently titled resources may not appear in public search.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_C4H22 — SAP Certified - Implementation Consultant - SAP Engagement Cloud - Emarsys Edition (C_C4H22)
+
+Resource details from the [C_C4H22 guide](../guides/SAP-C_C4H22-sap-certified-implementation-consultant-sap-engagement-cloud-emarsys-edition.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Implementing SAP Engagement Cloud – Emarsys Edition](https://learning.sap.com/learning-journeys/implementing-sap-engagement-cloud-emarsys-edition) — official recommended journey; duration not surfaced. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Getting started with SAP Engagement Cloud – Emarsys Edition](https://learning.sap.com/courses/getting-started-with-sap-engagement-cloud-emarsys-edition) — beginner, 7 units, provider-listed 2h 3m; product foundation, contact data, segmentation, email campaigns, automated journeys and optimization. Foundation resource, not a complete implementation blueprint.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_C4H27 — SAP Certified - Implementation Consultant - SAP Engagement Cloud, enterprise edition (C_C4H27)
+
+Resource details from the [C_C4H27 guide](../guides/SAP-C_C4H27-sap-certified-implementation-consultant-sap-engagement-cloud-enterprise-edition.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Implementing SAP Engagement Cloud, enterprise edition](https://learning.sap.com/learning-journeys/implementing-sap-engagement-cloud-enterprise-edition) — official recommended journey; duration not surfaced. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- The 3h 35m Emarsys Edition integration course is a different edition and is not listed as preparation for this credential.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_C4H47 — SAP Certified - Implementation Consultant - SAP Sales Cloud Version 2 (C_C4H47)
+
+Resource details from the [C_C4H47 guide](../guides/SAP-C_C4H47-sap-certified-implementation-consultant-sap-sales-cloud-version-2.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Implementing SAP Sales Cloud Version 2](https://learning.sap.com/learning-journeys/implementing-sap-sales-cloud-version-2) — official recommended journey; duration not surfaced. **About 2–8 hours** to inspect selected modules; planning estimate only. Basic CRM sales-process knowledge is listed as a learning prerequisite, not exam eligibility.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_C4H56 — SAP Certified - Implementation Consultant - SAP Service Cloud Version 2 (C_C4H56)
+
+Resource details from the [C_C4H56 guide](../guides/SAP-C_C4H56-sap-certified-implementation-consultant-sap-service-cloud-version-2.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP Service Cloud Version 2 – Consultant Course](https://learning.sap.com/courses/sap-service-cloud-version-2-consultant-course) — intermediate, 8 units, provider-listed 7h 4m; implementation start, master data, service objects, case management, configuration, channels and integration. Relevant learning; public page does not confirm exact C_C4H56 mapping. Basic knowledge of Service Cloud v2 on the cloud-native stack is a course prerequisite.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_C4H62 — SAP Certified - Implementation Consultant - SAP Customer Data Cloud (C_C4H62)
+
+Resource details from the [C_C4H62 guide](../guides/SAP-C_C4H62-sap-certified-implementation-consultant-sap-customer-data-cloud.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Implementing SAP Customer Data Cloud](https://learning.sap.com/learning-journeys/implementing-sap-customer-data-cloud) — official recommended journey; duration not surfaced. Credential title says Implementation Consultant while URL slug and page description say Developer; wording conflict remains flagged. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Mastering SAP Customer Identity and Access Management](https://learning.sap.com/courses/mastering-sap-customer-identity-and-access-management) — beginner, 5 units, provider-listed 3h 13m; CDC schemas/console, identity, registration/authentication, security and governance. Foundational supplement, not a complete exam map.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_C4H63 — SAP Certified - Implementation Consultant - SAP Customer Data Platform (C_C4H63)
+
+Resource details from the [C_C4H63 guide](../guides/SAP-C_C4H63-sap-certified-implementation-consultant-sap-customer-data-platform.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Implementing SAP Customer Data Platform](https://learning.sap.com/learning-journeys/implementing-sap-customer-data-platform) — official recommended journey; duration not surfaced. Credential title says Implementation Consultant while page description says Developer skills; preserve this mismatch. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Exploring SAP Customer Data Platform Essentials](https://learning.sap.com/courses/exploring-sap-customer-data-platform-essentials) — beginner, 8 units, provider-listed 4h 58m; console/configuration, ingestion, identity resolution, schemas/events, matching/merging, insights and activation.
+- [SAP Customer Data Platform B2B](https://learning.sap.com/courses/sap-customer-data-platform-b2b) — intermediate, 1 unit, provider-listed 38m; groups, relationships and B2B hierarchies. SAP lists both courses in the implementation journey; neither claims complete exam coverage.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_C4HCX — SAP Certified - Solution Architect - SAP Customer Experience (C_C4HCX)
+
+Resource details from the [C_C4HCX guide](../guides/SAP-C_C4HCX-sap-certified-solution-architect-sap-customer-experience.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Becoming a Certified Solution Architect in SAP Customer Experience](https://learning.sap.com/learning-journeys/becoming-a-certified-solution-architect-in-sap-customer-experience) — official journey; duration not surfaced. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Preparing for the C_C4HCX Certification](https://learning.sap.com/courses/preparing-for-the-c-c4hcx-certification) — intermediate, 1 unit, provider-listed 31m. Maps topics to named learning units and identifies partial coverage/gaps; follow the full map rather than treating this short course as complete preparation. Notes no coding syntax/language/file-format questions.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_CPI — SAP Certified - Integration Developer (C_CPI)
+
+Resource details from the [C_CPI guide](../guides/SAP-C_CPI-sap-certified-integration-developer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Developing with SAP Integration Suite](https://learning.sap.com/learning-journeys/developing-with-sap-integration-suite) — official recommended journey; duration not surfaced. Credential page also lists Exploring SAP BTP and Managing Clean Core as prerequisites. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Introduction to Integration Suite Capabilities](https://www.oreilly.com/library/view/introduction-to-integration/9781484296301/) — Jaspreet Bagga, August 2023, book, 366 pages, provider-listed 12h 56m; subscription access may apply. Broad Integration Suite coverage, but emphasizes capabilities beyond the 91% Business Data Integration domain, so it is a partial supplement, not an exam replacement. No exact Pluralsight route surfaced in bounded search.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
 
 ## AWS
 

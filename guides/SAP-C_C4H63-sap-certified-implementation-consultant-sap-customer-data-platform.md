@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_C4H63 SAP Certified - Implementation Consultant - SAP Customer Data Platform (C_C4H63) Limited Study Companion
@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-22
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-platform).
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP. The page title says Implementation Consultant while its URL slug includes developer. The guide follows the visible page title; verify the exact identity with SAP.
+**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP. The page title says Implementation Consultant while its descriptive paragraph refers to developer skills. The guide follows the visible title and does not treat that paragraph as a detailed exam map.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** Suggested journey “Implementing SAP Customer Data Platform”; System Based, 3h, 63%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** Suggested journey “Implementing SAP Customer Data Platform”; System Based, 3h, 63%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -82,8 +82,10 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-developer-sap-customer-data-platform) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Implementing SAP Customer Data Platform](https://learning.sap.com/learning-journeys/implementing-sap-customer-data-platform) — official recommended journey; duration not surfaced. Credential title says Implementation Consultant while page description says Developer skills; preserve this mismatch. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Exploring SAP Customer Data Platform Essentials](https://learning.sap.com/courses/exploring-sap-customer-data-platform-essentials) — beginner, 8 units, provider-listed 4h 58m; console/configuration, ingestion, identity resolution, schemas/events, matching/merging, insights and activation.
+- [SAP Customer Data Platform B2B](https://learning.sap.com/courses/sap-customer-data-platform-b2b) — intermediate, 1 unit, provider-listed 38m; groups, relationships and B2B hierarchies. SAP lists both courses in the implementation journey; neither claims complete exam coverage.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration and access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

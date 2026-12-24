@@ -50180,7 +50180,8 @@
       "source_type": "official-reference",
       "access_model": "public",
       "supported_exams": [
-        "LFCA"
+        "LFCA",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-10-29",
       "notes": "September 29 LFCA deep review: Targeted conflict state, abort and pre-existing working-change caveat read; two local synthetic conflicts with abort and resolution executed. See docs/research/2026-09-29-lfca-deep-review.md No live infrastructure execution."
@@ -51154,9 +51155,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-08-31",
+      "last_checked": "2026-12-24",
       "supported_exams": [
-        "GH-300"
+        "GH-300",
+        "PCPP1-32-102"
       ]
     },
     {
@@ -51303,9 +51305,10 @@
       "authority_class": 2,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-08-31",
+      "last_checked": "2026-12-24",
       "supported_exams": [
-        "GH-300"
+        "GH-300",
+        "PCPP1-32-102"
       ]
     },
     {
@@ -51689,7 +51692,8 @@
       "supported_exams": [
         "AZ-400",
         "GH-300",
-        "GH-900"
+        "GH-900",
+        "PCPP1-32-102"
       ],
       "notes": "September 28 AZ-400 deep review: Retained contextual reference fetched; full page and linked procedures not exhaustively reread in this pass. Targeted sources below support applied changes. See docs/research/2026-09-28-az-400-deep-review.md No live infrastructure execution."
     },
@@ -83184,11 +83188,12 @@
       "authority_class": 1,
       "source_type": "official-training",
       "access_model": "free-account",
-      "last_checked": "2026-09-29",
+      "last_checked": "2026-12-24",
       "supported_exams": [
-        "PCEP-30-02"
+        "PCEP-30-02",
+        "PCEP-30-03"
       ],
-      "notes": "Free official aligned beginner course with four syllabus modules and 42-hour listed study time. September 29 PCEP-30-02 deep review: Complete public 5167-character landing and four-section syllabus read. Free online self-study, 42 hours at recommended seven hours/week, English/Spanish/Japanese. Lists PCEP-30-01 and PCEP-30-02 alignment, which does not supersede active exam status. Lessons require account and were not entered; course quality/completion not established. See docs/research/2026-09-29-pcep-30-02-deep-review.md No live infrastructure execution."
+      "notes": "Issuer-directed free beginner course; its current public page remains general and does not name PCEP-30-03. The issuer recommends reviewing the new 30-03 scope for additional topics, including file handling and module imports. September 29, 2026 deep review established a 42-hour provider estimate and account-gated lessons; no course interior was accessed."
     },
     {
       "id": "openedg-python-essentials-2",
@@ -83198,11 +83203,12 @@
       "authority_class": 1,
       "source_type": "official-training",
       "access_model": "free-account",
-      "last_checked": "2026-09-29",
+      "last_checked": "2026-12-24",
       "supported_exams": [
-        "PCAP-31-03"
+        "PCAP-31-03",
+        "PCAP-31-04"
       ],
-      "notes": "Free officially aligned intermediate course. Plan approximately 40 to 50 hours including labs and verify the live course details. September 29 PCAP-31-03 deep review: Complete 3876-character public landing read: free intermediate course, four modules, 58 hours and seven/week recommendation; lists both retired 31-02 and 31-03 alignment. PIP, generators and extra os/datetime/time/calendar topics extend beyond the numbered PCAP scope. Old 40–50-hour estimate replaced with provider total. No enrollment, lesson, assessment or account review. See docs/research/2026-09-29-pcap-31-03-deep-review.md No live infrastructure execution."
+      "notes": "Issuer-directed free intermediate course; the current public course page still names PCAP-31-02/03, not PCAP-31-04. Use as a partial language-topic supplement and check testing, debugging, collaboration, and AI objectives separately. Provider lists 58 hours; lessons and assessments were not accessed."
     },
     {
       "id": "openedg-python-testing-101",
@@ -84413,11 +84419,14 @@
       "authority_class": 3,
       "source_type": "third-party-training",
       "access_model": "paid",
-      "last_checked": "2026-09-29",
+      "last_checked": "2026-12-24",
       "supported_exams": [
-        "PCEP-30-02"
+        "PCEP-30-02",
+        "PCEP-30-03",
+        "PCAP-31-04",
+        "PCPP1-32-102"
       ],
-      "notes": "February 2025, 1,172-page, 42h20m comprehensive language reference. Select relevant early chapters; it is broader and deeper than PCEP. September 29 PCEP-30-02 deep review: Direct HTTP403. Prior 42h20m metadata, current edition contents and paid interior not reverified. Selective 15–25 hours is an author planning estimate. See docs/research/2026-09-29-pcep-30-02-deep-review.md No live infrastructure execution."
+      "notes": "Public book page reviewed December 24, 2026. Mark Lutz, Learning Python, 6th Edition; broad Python 3.12 language reference with quizzes and exercises. Paid subscription; no exam-specific PCEP/PCAP/PCPP mapping. Recommend selected chapters only and compare the current issuer syllabus; paid content was not accessed."
     },
     {
       "id": "oreilly-learning-web-design-6",
@@ -87937,11 +87946,11 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PCAP-31-04"
       ],
-      "notes": "Canonical five-section 12/14/18/34/22 syllabus, detailed objectives and March 7, 2022 baseline for the current PCAP-31-03 exam. September 29 PCAP-31-03 deep review: Direct request and objective monitor failed; web open also failed, but indexed public English syllabus content was returned completely and read. Active 31-03, March 7 2022 baseline, all 21 numbered objectives in 5/2/3/6/5 groups. Weights 12/14/18/34/22 and items 6/5/8/12/9 manually compared with retained snapshot. HTML per-item maximum wording differs from PDF cover section raw totals; no inferred equal scoring or successful automated hash comparison. See docs/research/2026-09-29-pcap-31-03-deep-review.md No live infrastructure execution. October 29, 2026 manual issuer page/trail review recorded for Group 15; objective, status, access or learning metadata only as stated in the dated refresh report. November 23: the family URL now serves the successor syllabus. The registered version-specific syllabus is the current blueprint for this older guide. Current PCAP-31-04 blueprint verified on 2026-12-21. Earlier references to this URL may describe the prior edition. Preserve the earlier version-specific exam guide.",
+      "notes": "Current PCAP-31-04 v1.5 exam blueprint, 42 objectives across six sections. The family URL now serves the successor edition; the previous PCAP-31-03 guide must use its version-specific syllabus source. Verified December 24, 2026.",
       "historical_exams": [
         "PCAP-31-03"
       ]
@@ -87982,11 +87991,12 @@
       "authority_class": 1,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-10-29",
+      "last_checked": "2026-12-24",
       "supported_exams": [
-        "PCAP-31-03"
+        "PCAP-31-03",
+        "PCAP-31-04"
       ],
-      "notes": "Current version, delivery, price, languages, validity, prerequisites, retake policy, aligned training and PCAP-31-04 Q3 2026 transition announcement. September 29 PCAP-31-03 deep review: Complete current English credential page read via web reader after direct timeout. Active 31-03, 31-04 still in development with Q3 2026 announcement; no calendar-derived launch. Five-year validity conflicts with Japanese lifetime wording. Exam/channel/pricing/retake metadata are dated; generic PCEP FAQ label is a copy issue. Practice redemption says Learner, unlike public store Test Candidate wording. No booking/account/checkout or salary/job-market marketing adopted. See docs/research/2026-09-29-pcap-31-03-deep-review.md No live infrastructure execution. October 29, 2026 manual issuer page/trail review recorded for Group 15; objective, status, access or learning metadata only as stated in the dated refresh report."
+      "notes": "Current PCAP-31-04 profile reviewed December 24, 2026. Confirms exam identity, 42 questions, 65 minutes, 72% passing score, five-year validity, no formal prerequisite, and TestNow delivery. Links Python Essentials 2 as a learning route and directs candidates to the 31-04 outline and version guide. PCAP-31-03 remains active through November 30, 2027; confirm booking details before purchase."
     },
     {
       "id": "pcap-japanese-credential",
@@ -88459,11 +88469,11 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PCPP1-32-102"
       ],
-      "notes": "Canonical active five-section 35/12/20/18/15 syllabus with 45 objectives/items and March 11, 2022 baseline. September 29 PCPP-32-101 deep review: Complete indexed canonical primary body read, including all 24 numbered objectives and MQC: 12/3/3/4/2 groups, March 11 2022 baseline, active 101, five weights totaling 100% and 45 section items. Intro lists broader coding/scenario/interactive formats than exam page, up to four points per item and normalized score. Direct requests and automated monitor failed with timeout; manual comparison retained the snapshot, not a successful automated hash observation. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. October 29, 2026 manual issuer page/trail review recorded for Group 15; objective, status, access or learning metadata only as stated in the dated refresh report. November 23: the family URL now serves the successor syllabus. The registered version-specific syllabus is the current blueprint for this older guide. Current PCPP1-32-102 blueprint verified on 2026-12-21. Earlier references to this URL may describe the prior edition. Preserve the earlier version-specific exam guide.",
+      "notes": "Current PCPP1-32-102 v1.3 exam blueprint, 33 objectives across seven sections. The family URL now serves the successor edition; the previous PCPP1-32-101 guide must use its version-specific syllabus source. Verified December 24, 2026.",
       "historical_exams": [
         "PCPP-32-101"
       ]
@@ -88504,11 +88514,12 @@
       "authority_class": 1,
       "source_type": "product-documentation",
       "access_model": "public",
-      "last_checked": "2026-09-29",
+      "last_checked": "2026-12-24",
       "supported_exams": [
-        "PCPP-32-101"
+        "PCPP-32-101",
+        "PCPP1-32-102"
       ],
-      "notes": "Current exam/version, announced PCPP-32-102 development, prerequisites, lifetime validity, format, price, delivery, retake and official practice-test status. September 29 PCPP-32-101 deep review: Complete indexed English canonical exam body read: active 101/lifetime versus developing 102/five-year validity with no release date; no formal prerequisite, PCAP recommended; 45 questions, 65+10 minutes, 70%, Python3.x, English, single/multi-select, USD325, Pearson/OnVUE and limited OpenEDG, 15-day failed retake, single-use vouchers and no official practice test. Direct fetch failed. Salary/job marketing was not validated or adopted; no account or booking. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution."
+      "notes": "Current PCPP1-32-102 profile reviewed December 24, 2026. It says available Python Professional courses prepare for prior 32-101. It lists 70 minutes in the headline and exam-information block, while the FAQ says the final blueprint does not specify duration; retain this contradiction. Verify voucher/booking details and use the 32-102 blueprint as scope authority."
     },
     {
       "id": "pcpp1-syllabus-pdf",
@@ -89622,7 +89633,8 @@
       "source_type": "official-reference",
       "access_model": "public",
       "supported_exams": [
-        "PCPP-32-101"
+        "PCPP-32-101",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-09-29",
       "notes": "September 29 PCPP-32-101 deep review: Complete public body and19 aphorisms read. Used as complementary design judgments, not a mechanical checklist. No wholesale quotation. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution."
@@ -89638,7 +89650,8 @@
       "last_checked": "2026-09-29",
       "supported_exams": [
         "PCPP-32-101",
-        "PCAD-31-02"
+        "PCAD-31-02",
+        "PCPP1-32-102"
       ],
       "notes": "Primary docstring convention named by the blueprint. September 29 PCPP-32-101 deep review: Complete public body read including one/multi-line conventions, public contracts and trim example. Workbook docstrings manually considered; no claim every private nested helper has public documentation or every convention was automatically checked. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. September 29 PCAD-31-02 deep review: Selected fresh56–200: attribute/additionaldocstring tail,triplequotes,completeone-line/multiline conventions and partialindentationalgorithm/examples. Earlierdocstringdefinition and finalrest not freshly read; no fullPEPconformance claim. See docs/research/2026-09-29-pcad-31-02-deep-review.md No live infrastructure execution."
     },
@@ -89652,7 +89665,8 @@
       "access_model": "public",
       "last_checked": "2026-09-29",
       "supported_exams": [
-        "PCPP-32-101"
+        "PCPP-32-101",
+        "PCPP1-32-102"
       ],
       "notes": "Primary type-hinting specification used as related modern context, not an invented weighted objective. September 29 PCPP-32-101 deep review: Selected complete abstract/rationale/non-goals/meaning/acceptable type syntax (74-198), runtime/type-checking and arbitrary-argument/default sections (972-1007). Positional-only historical notation only introductory excerpt. Not full PEP or current typing specification. Runtime non-enforcement demonstrated; no complete static checker proof. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution."
     },
@@ -89669,7 +89683,8 @@
         "PCPP-32-101",
         "PCEP-30-02",
         "PCAD-31-02",
-        "PCET-30-01"
+        "PCET-30-01",
+        "PCPP1-32-102"
       ],
       "notes": "Primary coding-style convention named by the blueprint; use its current text while respecting the dated exam scope. September 29 PCEP-30-02 deep review: Selected indentation, tabs/spaces, maximum line length, function/variable naming and constants sections read. Four spaces and naming are style guidance; two-space example actually compiles. Full PEP and linked style materials not audited. See docs/research/2026-09-29-pcep-30-02-deep-review.md No live infrastructure execution. September 29 PCPP-32-101 deep review: All substantive guidance from introduction/consistency through layout, imports, whitespace, comments/docstrings, naming, inheritance/API design, programming recommendations and function/variable annotations read (lines57-1023). Footer/reference links not individually audited. Selected Ruff E4/E7/E9/F/W/E501 with79-character limit passed; not a complete PEP8/257 or type-safety certification. Exact-type tests are an intentional bounded-schema choice. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. September 29 PCAD-31-02 deep review: Selected complete maximum-line-length183–216 with next operator-break introduction217–220 read. Remaining style guide not freshly audited. Selected RuffE4/E7/E9/F/W/E501 at79 passes; not wholePEPconformance. See docs/research/2026-09-29-pcad-31-02-deep-review.md No live infrastructure execution. September 30 PCET-30-01 deep review: Fresh text body is byte-identical to preceding PCAD receipt, SHA-256 a5ce247d913af2064748c506a90471d33f3a991f15930579f22c7948a6ddb834. Reused selected maximum-line-length 183–216 and operator-break opening 217–220 reading. No new whole-PEP audit. Selected Ruff rules at 79 columns passed, not complete style conformance. See docs/research/2026-09-30-pcet-30-01-deep-review.md No live infrastructure execution."
     },
@@ -91366,15 +91381,16 @@
       "id": "pluralsight-python-3-path",
       "title": "Python 3",
       "url": "https://www.pluralsight.com/paths/python-3",
-      "publisher": "OpenEDG Python Institute",
+      "publisher": "Pluralsight",
       "authority_class": 3,
       "source_type": "third-party-training",
       "access_model": "paid",
-      "last_checked": "2026-09-29",
+      "last_checked": "2026-12-24",
       "supported_exams": [
-        "PCAP-31-03"
+        "PCAP-31-03",
+        "PCAP-31-04"
       ],
-      "notes": "Broad Python 3 path rather than an exact PCAP course. Select approximately 12 to 20 hours based on objective gaps. September 29 PCAP-31-03 deep review: Complete 12961-character public path page read: 16 courses, 21 labs and 53 total hours, with public titles/dates/durations and prerequisites. Broad database/API/regex/design-pattern content is not PCAP scope. Original code does not copy course labs; paid interiors/playback not reviewed. Selected 12–20 hours is an author budget. See docs/research/2026-09-29-pcap-31-03-deep-review.md No live infrastructure execution."
+      "notes": "Public Pluralsight path page reviewed December 24, 2026: broad Python 3 subscription path, 4 courses/21 labs and 53h10m listed. It is not an exact PCAP-31-04 course; the sampled public course dates are mostly 2022–25. Paid lessons/labs were not accessed. Select topics and check the current 31-04 outline, especially collaboration and AI."
     },
     {
       "id": "pluralsight-python-essentials",
@@ -91384,11 +91400,12 @@
       "authority_class": 3,
       "source_type": "third-party-training",
       "access_model": "paid",
-      "last_checked": "2026-09-29",
+      "last_checked": "2026-12-24",
       "supported_exams": [
-        "PCEP-30-02"
+        "PCEP-30-02",
+        "PCEP-30-03"
       ],
-      "notes": "46-hour broad path in active production. Select core-language courses and labs rather than consuming the entire path for PCEP. September 29 PCEP-30-02 deep review: Complete 14739-character public landing and listing read. Header 17 courses, 25 labs, 47 hours; includes September 2026 additions and broad advanced topics. Foundations 2h41m, Data Structures 1h56m and Simplifying Python Applications Through Functions and Modules 1h38m total 375 minutes/6h15m. This is catalog arithmetic, not a watched-content or full PCEP alignment claim. No paid course/lab playback, assessment or trial. See docs/research/2026-09-29-pcep-30-02-deep-review.md No live infrastructure execution."
+      "notes": "Public Pluralsight path page reviewed December 24, 2026: broad paid Python path with 17 courses/25 labs and 47 hours listed. Selected fundamentals, collections, functions/modules and file topics can supplement PCEP-30-03, but this is not an exact-code path and no paid content was accessed."
     },
     {
       "id": "pluralsight-query-modify-data-mongodb",
@@ -92563,11 +92580,11 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PCEP-30-03"
       ],
-      "notes": "Issuer scope and assessment. Use product documentation separately for behavior."
+      "notes": "Current PCEP-30-03 v1.5 exam blueprint and assessment. Verified December 24, 2026; use product documentation separately for Python behavior."
     },
     {
       "id": "python-institute-pearson-scheduling",
@@ -92648,10 +92665,11 @@
       "source_type": "official-training",
       "access_model": "public",
       "supported_exams": [
-        "PCPP-32-101"
+        "PCPP-32-101",
+        "PCPP1-32-102"
       ],
-      "last_checked": "2026-09-29",
-      "notes": "September 29 PCPP-32-101 deep review: Direct/web fetch failed; no course body or enrolled content read. Five complete Edube public outlines supply the current observed duration/alignment evidence instead. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution."
+      "last_checked": "2026-12-24",
+      "notes": "Issuer's current course-series page says available Python Professional courses prepare for PCPP1-32-101. The series is a supplementary foundation for 32-102, not complete current-code preparation; use the 32-102 syllabus and candidate guide for gaps. Public course outlines only; no enrolled lesson or assessment content was accessed."
     },
     {
       "id": "python-pvue-policies",
@@ -92722,7 +92740,8 @@
       "source_type": "official-reference",
       "access_model": "public",
       "supported_exams": [
-        "PCPP-32-101"
+        "PCPP-32-101",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-09-29",
       "notes": "September 29 PCPP-32-101 deep review: Complete body read including virtual registration, abstract implementations, innermost decorator placement, update_abstractmethods and legacy decorators. Virtual recognition neither inserts an MRO entry nor injects or enforces the interface on unrelated classes. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution."
@@ -92740,7 +92759,8 @@
         "PCAP-31-03",
         "PCPP-32-101",
         "PCED-30-02",
-        "PCAT-31-01"
+        "PCAT-31-01",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-10-29",
       "notes": "September 29 PCEP-30-02 deep review: Complete compile, input, int, float and print entries read. Fixed string compilation, actual input with simulated stdin and captured prompts, integer truncation and conversion failures exercised. Full built-in catalog not audited; no untrusted code execution. See docs/research/2026-09-29-pcep-30-02-deep-review.md No live infrastructure execution. September 29 PCAP-31-03 deep review: Selected hasattr, isinstance, sorted, map, filter and super entries read completely. Not whole 77893-character reference. Actual lookup errors, lazy consumption and sibling cooperative MRO tested. Version-specific later additions not inferred from unversioned docs. See docs/research/2026-09-29-pcap-31-03-deep-review.md No live infrastructure execution. September 29 PCPP-32-101 deep review: Complete selected classmethod, isinstance/issubclass, property, staticmethod, super and type entries read; vars also read. Incidental range/repr and iter introductions not full entries. Distinguishes3.13 classmethod descriptor change, subclass-aware constructors and MRO behavior. Rest of built-in catalog not audited. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. September 29 PCED-30-02 deep review: Complete selected bool181-189 andround1299-1318 entries read. Restfreshaggregate not audited in thisPCEDreview; earlierPCPP sharednotes retain their own different sections. Localoriginalchecks demonstrate conversions/type distinction and namedaggregationoperations. See docs/research/2026-09-29-pced-30-02-deep-review.md No live infrastructure execution. September 30 PCAT-31-01 deep review: Selected complete classmethod 251–276 and staticmethod 1382–1412, with incidental compile/str openings. Rest unread. Class construction uses actual cls and static normalization uses no bound state; no whole-builtins audit. See docs/research/2026-09-30-pcat-31-01-deep-review.md No live infrastructure execution."
@@ -92785,7 +92805,8 @@
       "access_model": "public",
       "supported_exams": [
         "PCAP-31-03",
-        "PCAT-31-01"
+        "PCAT-31-01",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-10-29",
       "notes": "September 29 PCAP-31-03 deep review: Complete try-statement section read, including except, except-star, else and finally. Guide uses ordinary handlers; exception groups are context only. Normal fall-through excludes return/break/continue. Actual traces and re-raise traceback check executed; no full 56960-character compound-statement audit. See docs/research/2026-09-29-pcap-31-03-deep-review.md No live infrastructure execution. September 30 PCAT-31-01 deep review: Selected complete with statement 347–422 plus match opening through 431; function-definition/decorator evaluation/stacking and defaults opening 789–853; class definition/decorator/shared-attribute discussion 913–963 with final paragraph incomplete. Remaining language reference unread. Successful-entry exit, failed-entry ownership and class/function decorator distinctions exercised. See docs/research/2026-09-30-pcat-31-01-deep-review.md No live infrastructure execution."
@@ -92815,7 +92836,8 @@
       "supported_exams": [
         "PCPP-32-101",
         "PCAD-31-02",
-        "PCAT-31-01"
+        "PCAT-31-01",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-10-29",
       "notes": "September 29 PCPP-32-101 deep review: Complete closing entry read (148-173), with incidental preceding async-context tail. Not full module. Used to separate resource closure from SQLite transaction context. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. September 29 PCAD-31-02 deep review: Complete closing entry148–172 read. Other context-manager helpers/linked references unread for this review. Original connection/sink ownership verified. See docs/research/2026-09-29-pcad-31-02-deep-review.md No live infrastructure execution. September 30 PCAT-31-01 deep review: Selected 35–112 introduction/abstract bases, complete contextmanager 63–106 and async opening. Remaining manual unread. Original generator resource yields once and propagates after finally; no generalized async/contextlib coverage claim. See docs/research/2026-09-30-pcat-31-01-deep-review.md No live infrastructure execution."
@@ -92846,7 +92868,8 @@
       "source_type": "official-reference",
       "access_model": "public",
       "supported_exams": [
-        "PCPP-32-101"
+        "PCPP-32-101",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-09-29",
       "notes": "September 29 PCPP-32-101 deep review: Complete body read including memo/cycles, custom hooks, resource limits,3.13 replace and subclass copy behavior. Exact original shared-graph and cyclic examples executed; no general external-resource cloning guarantee. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution."
@@ -92880,7 +92903,8 @@
       "access_model": "public",
       "supported_exams": [
         "PCPP-32-101",
-        "PCAD-31-02"
+        "PCAD-31-02",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-09-29",
       "notes": "September 29 PCPP-32-101 deep review: Selected complete special-method introduction/new/init; repr/str/bytes/format/rich comparisons/hash/bool/attribute access; class creation/metaclass/namespace/decorators and instance/subclass checks; callable/container and numeric emulation; context-manager enter/exit sections. Generic-class section incidental partial only; __del__, descriptors/slots and remaining aggregate not audited. Mutable equality/hash, NotImplemented and cooperative lookup exercised on finite examples. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. September 29 PCAD-31-02 deep review: Selected objects112–175,complete init1167–1177,rich comparisons1267–1311 and hash1312–1340 partial (continuation unread). Actual identity/alias/equality/NotImplemented/unhashable behavior executed; not full manual. See docs/research/2026-09-29-pcad-31-02-deep-review.md No live infrastructure execution."
@@ -92968,7 +92992,8 @@
       "access_model": "public",
       "supported_exams": [
         "PCEP-30-02",
-        "PCAP-31-03"
+        "PCAP-31-03",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-09-29",
       "notes": "September 29 PCEP-30-02 deep review: Sections 8.1–8.4 read: syntax, runtime exceptions, handling and raising. NameError versus syntax rejection, first matching handler and propagation through function boundaries incorporated. Fixed original snippets executed; linked or later exception-group chapters not adopted. See docs/research/2026-09-29-pcep-30-02-deep-review.md No live infrastructure execution. September 29 PCAP-31-03 deep review: Selected handling, raising, user-defined, cleanup and predefined-cleanup sections read completely. Original hierarchy/control-flow/file-cleanup traces executed. No full 22087-character chapter audit, no adoption of broader exception-group objectives. See docs/research/2026-09-29-pcap-31-03-deep-review.md No live infrastructure execution."
@@ -93026,7 +93051,8 @@
       "access_model": "public",
       "supported_exams": [
         "PCPP-32-101",
-        "PCAT-31-01"
+        "PCAT-31-01",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-10-29",
       "notes": "September 29 PCPP-32-101 deep review: Complete update_wrapper/wraps entries read (517-576), including __wrapped__, annotations and3.12 type-parameter metadata. Partial-object introduction only; remaining aggregate not read. Decorator factory/application/call order verified with original trace code. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. September 30 PCAT-31-01 deep review: Complete selected update_wrapper/wraps contracts 517–577 read, including metadata and __wrapped__; next partial-object opening incidental. Remaining manual unread. Original nested wrapper events, metadata and exception preservation executed. See docs/research/2026-09-30-pcat-31-01-deep-review.md No live infrastructure execution."
@@ -93113,7 +93139,8 @@
       "source_type": "product-documentation",
       "access_model": "public",
       "supported_exams": [
-        "PCAP-31-03"
+        "PCAP-31-03",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-09-29",
       "notes": "September 29 PCAP-31-03 deep review: Complete Reading and Writing Files section7.2 read, including methods and structured-data context. Encoding, newline, EOF, closure and write-count contracts applied. JSON/pickle context read but not added as exam objectives; no full 19739-character chapter audit. See docs/research/2026-09-29-pcap-31-03-deep-review.md No live infrastructure execution."
@@ -93145,7 +93172,8 @@
         "PCPP-32-101",
         "PCES-30-01",
         "PCEA-30-01",
-        "PCEI-30-01"
+        "PCEI-30-01",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-10-29",
       "notes": "September 29 PCPP-32-101 deep review: Complete introduction/examples and Basic Usage (through281), exceptions and interoperability/encoding/non-finite/duplicate names/top-level/limits sections (431-528) read. Encoder/decoder class internals and CLI remainder not audited. Original checks cover tuple/key conversion, strict non-finite encoding, repeated-key default, malformed body and separate schema validation. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. September 30 PCES-30-01 deep review: Selected fresh49–60 warning/intro;160–218 encoderparameters/dumpsopening;274–289 loads anddecoderopening. Restunread. OriginalserializedJSON retainsclosing-scriptsequence;standalonedata only,not scriptembedding protection. See docs/research/2026-09-30-pces-30-01-deep-review.md No live infrastructure execution. September 30 PCEA-30-01 deep review: Freshbody hash matchesPCES;reuse49–60sizewarning/introduction,160–218serialization,274–289loads/decoder. Additionalfresh223–280 orderedpairs/parseconstant/loads read. Originalduplicate-key/nonfinite/schema/bytebound checks;notcompleteparserresource-hardeningproof. See docs/research/2026-09-30-pcea-30-01-deep-review.md No live infrastructure execution. September 30 PCEI-30-01 deep review: FreshbodyhashidenticalPCEA;reuse49–60sizewarning,160–218serialization,223–289decoding. Originalobservationjson.dumpsallow_nanFalse/None->null andprivatereceiptparsing;no newpublicJSONinputloader/diskdatapersistence. See docs/research/2026-09-30-pcei-30-01-deep-review.md No live infrastructure execution."
@@ -93175,7 +93203,8 @@
       "supported_exams": [
         "PCPP-32-101",
         "PCET-30-01",
-        "PCEA-30-01"
+        "PCEA-30-01",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-10-29",
       "notes": "September 29 PCPP-32-101 deep review: Selected logger hierarchy/propagation/handler ownership and setLevel opening (103-182); complete levels/Handler and Formatter through formatStack (352-566); complete LogRecord constructor/getMessage with factory example beginning (632-691). BufferingFormatter and remaining logger/filter/global APIs not fully audited. Original thresholds, interpolation and handler cleanup exercised. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. September 30 PCET-30-01 deep review: Selected 103–233 logger/getLogger/hierarchy/propagate/setLevel/getChild/debug opening with incomplete keyword discussion; 321–411 add/removeHandler/caller/handle/makeRecord/hasHandlers and complete standard-level table, Handler opening only. Rest unread. Isolated five-level capture restores handler/level/propagation; root logger unchanged. See docs/research/2026-09-30-pcet-30-01-deep-review.md No live infrastructure execution. September 30 PCEA-30-01 deep review: Selectedfresh997–1080 completebasicConfigoptions throughhistoryopening read. Restunread. OriginaldedicatedLogger/StreamHandler emitsINFO/ERROR andcloseswithoutrootconfiguration;nofilelogger/debug/warning/critical integration ormonitoringservice. See docs/research/2026-09-30-pcea-30-01-deep-review.md No live infrastructure execution."
@@ -93277,7 +93306,8 @@
       "source_type": "official-reference",
       "access_model": "public",
       "supported_exams": [
-        "PCPP-32-101"
+        "PCPP-32-101",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-09-29",
       "notes": "September 29 PCPP-32-101 deep review: Selected complete introduction/warnings/marshal-JSON comparison/protocols/constants/dump/dumps/load/loads (49-200), what-can-be-pickled and instance reconstruction through __getnewargs_ex__ (355-423). Exception section only partial. Rest of customization/persistence/performance aggregate not audited. Explicit protocol4 and original trusted fixtures only; qualified-name and bypassed-constructor boundaries exercised. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution."
@@ -93378,7 +93408,8 @@
       "supported_exams": [
         "220-1201",
         "PCPP-32-101",
-        "PCES-30-01"
+        "PCES-30-01",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-10-29",
       "notes": "September 28 220-1201 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-28-220-1201-deep-review.md No live infrastructure execution. September 29 PCPP-32-101 deep review: Selected complete create_connection, recv, send/sendall, settimeout/setsockopt/shutdown entries read. Rest of aggregate not audited. Real AF_INET loopback tests use length framing, deliberately capped reads, multiple frames, early EOF, oversize and idle timeout; no TLS/UDP/external service matrix or total-wall-clock promise. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. September 30 PCES-30-01 deep review: Selected fresh526–552 create_connection and create_server opening;933–978 contexts/accept/bind/close/connect opening;1037–1048 blocking/gettimeout/ioctl opening;1298–1309 settimeout. Remainingmanualunread. One ownedloopbacklistener/connection with fixedfourbytes; no scanner/externaltarget/closed-port inference. See docs/research/2026-09-30-pces-30-01-deep-review.md No live infrastructure execution."
@@ -93396,7 +93427,8 @@
         "CV0-004",
         "PCPP-32-101",
         "PCAD-31-02",
-        "PCES-30-01"
+        "PCES-30-01",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-10-29",
       "notes": "September 28 FC0-U71 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-28-fc0-u71-deep-review.md No live infrastructure execution. September 29 CV0-004 deep review: Targeted connection, parameter binding, autocommit and in_transaction API; explicit SQL BEGIN/COMMIT/ROLLBACK used in real local tests. See docs/research/2026-09-29-cv0-004-deep-review.md No live infrastructure execution. September 29 PCPP-32-101 deep review: Selected complete connect options; commit/rollback/close and shortcut execute entries; cursor execute/executemany/executescript/fetchone/fetchmany/fetchall/close and rowcount; placeholder section; connection context manager, URI, row factories, non-UTF8 text and transaction-control explanation. Adapter example intro and backup/extension/dump excerpt incidental only, not relied on. Explicit autocommit=False, rollback after partial batch, close versus transaction context and parameter binding tested. Remaining aggregate not audited. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. September 29 PCAD-31-02 deep review: Complete selected placeholders1307–1350,connection-context semantics1503–1519 and autocommit transaction-control1656–1683 read; rest aggregate not freshly audited. connectTrue→PRAGMA→autocommitFalse,withconrollback,outerclosing,valuebinding and identifierallowlist executed. See docs/research/2026-09-29-pcad-31-02-deep-review.md No live infrastructure execution. September 30 PCES-30-01 deep review: Selected fresh1307–1351 completeparameterbinding subsection; remainderunread. Original fixedin-memoryschema/query,attack-shaped dataargs and explicitclose executed. No real database/authorization proof. See docs/research/2026-09-30-pces-30-01-deep-review.md No live infrastructure execution."
@@ -93529,7 +93561,8 @@
       "supported_exams": [
         "PCEP-30-02",
         "PCAP-31-03",
-        "PCED-30-02"
+        "PCED-30-02",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-09-29",
       "notes": "September 29 PCEP-30-02 deep review: Selected string upper/find/split, dictionary view objects, truth value testing and common sequence operations read. Return types, dynamic views, repetition aliases and slicing inform traces. Full 173181-character reference capture is not a full-document reading claim. See docs/research/2026-09-29-pcep-30-02-deep-review.md No live infrastructure execution. September 29 PCAP-31-03 deep review: Selected complete str entries isalpha, isalnum, isdecimal, isdigit, isnumeric, islower, isupper, isspace, isascii, join, split, strip, find, rfind and index read. Not whole 173181-character built-in types reference. Empty/cased/numeric-classification repairs tested on original strings; no wholeUnicode-standard audit. See docs/research/2026-09-29-pcap-31-03-deep-review.md No live infrastructure execution. September 29 PCED-30-02 deep review: Complete mutablesequence/list/tuple sections808-972,selectedisalpha1321-1332/isdigit1358-1368 descriptions/examples,completestrip1741-1761. Swapcaseintroincidental1762-1768 only. Remaininglargeaggregate includingfullsets/dicts not freshlyaudited; exactoriginaloperations executed rather than claimingallchaptersread. See docs/research/2026-09-29-pced-30-02-deep-review.md No live infrastructure execution."
@@ -93600,17 +93633,20 @@
       "authority_class": 1,
       "source_type": "official-learning-path",
       "access_model": "public",
-      "last_checked": "2026-10-29",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PCAD-31-02",
         "PCAP-31-03",
+        "PCAP-31-04",
         "PCED-30-02",
         "PCEP-30-02",
+        "PCEP-30-03",
         "PCET-30-01",
         "PCPP-32-101",
+        "PCPP1-32-102",
         "PCAT-31-01"
       ],
-      "notes": "Issuer course catalog lists exam-aligned learning paths and provider time estimates. Public metadata only; course interiors and PCAD/PD101 availability discrepancy require separate checks. October 29 PCET listing: PT101 catalog estimate is 20–30 hours, while the PT101 page says four to five weeks; retain both estimates."
+      "notes": "Issuer study-resource hub reviewed December 24, 2026. It links Python Essentials 1/2 and the Python Professional series; the current PCEP/PCAP pages direct learners to their new syllabi for additional objectives, and the current PCPP1 page explicitly says available courses still prepare for 32-101. Public resource metadata only; no course interiors were accessed."
     },
     {
       "id": "quarkus-release-status-oct-2026",
@@ -95753,7 +95789,8 @@
         "200-901",
         "PCPP-32-101",
         "PCAD-31-02",
-        "PCEA-30-01"
+        "PCEA-30-01",
+        "PCPP1-32-102"
       ],
       "last_checked": "2026-10-29",
       "notes": "September 29 200-901 deep review: Selected JSON/status and complete timeout/errors sections read. Successfuldecode not HTTPsuccess; timeout not whole-operation deadline. Exact local Requests2.34.2 workbook executed; no network requests. See docs/research/2026-09-29-200-901-deep-review.md No live infrastructure execution. September 29 PCPP-32-101 deep review: Complete public quickstart body read: all named methods, parameter/form/JSON/body behavior, status/headers/cookies/redirects/timeouts/errors and stream cleanup. JSON parsing does not prove HTTP success;204 has no required JSON body. No private auth or external examples executed. See docs/research/2026-09-29-pcpp-32-101-deep-review.md No live infrastructure execution. September 29 PCAD-31-02 deep review: Selected complete JSONresponse88–103 and timeout/error356–383 sections read; rawresponse104–114 andredirecttail351–355 incidental. Restquickstart not freshly audited. Loopbackstatus/schema/malformedJSON checks use timeouts and disableenvironmentproxyuse for the temporarysession only; no externalAPI. See docs/research/2026-09-29-pcad-31-02-deep-review.md No live infrastructure execution. September 30 PCEA-30-01 deep review: Selectedfresh79–130 JSONversusHTTP/raw/streamdecoding,254–276 status,332–387 redirects/timeouts/exceptions read. Restunread. ActualownedHTTPstatus/type/size/schema cases;noexternalendpoint/TLS/auth/retry/paginationexecution. See docs/research/2026-09-30-pcea-30-01-deep-review.md No live infrastructure execution."
@@ -98879,11 +98916,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_BRSOM"
       ],
-      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+      "notes": "Opened December 24, 2026. Supports credential identity, current public role/topic labels, recommended Learning Journey and published assessment/access metadata. It does not establish undisclosed exam tasks or detailed unit-to-exam coverage; do not use it alone for product behavior."
     },
     {
       "id": "sap-credential-c-bru2c",
@@ -98893,11 +98930,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_BRU2C"
       ],
-      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+      "notes": "Opened December 24, 2026. Supports credential identity, current public role/topic labels, recommended Learning Journey and published assessment/access metadata. It does not establish undisclosed exam tasks or detailed unit-to-exam coverage; do not use it alone for product behavior."
     },
     {
       "id": "sap-credential-c-bw4h",
@@ -98907,11 +98944,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_BW4H"
       ],
-      "notes": "BW/4HANA Data Engineer core skills and mentored project participation. Contract: 69%, one system-based assessment, 3 hours. Entry-level is recommended; it is not a formal prerequisite. No detailed public task map."
+      "notes": "Opened December 24, 2026. Supports credential identity, public weighted groups, assessment model and recommended journey. No detailed public task map; do not infer undisclosed tasks."
     },
     {
       "id": "sap-credential-c-c4h22",
@@ -98921,7 +98958,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_C4H22"
       ],
@@ -98935,7 +98972,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_C4H27"
       ],
@@ -98949,7 +98986,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_C4H47"
       ],
@@ -98963,7 +99000,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_C4H56"
       ],
@@ -98977,7 +99014,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_C4H62"
       ],
@@ -98991,7 +99028,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_C4H63"
       ],
@@ -99005,7 +99042,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_C4HCX"
       ],
@@ -99019,7 +99056,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_CI325"
       ],
@@ -99033,7 +99070,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_CPI"
       ],
@@ -116482,6 +116519,471 @@
         "PEP"
       ],
       "notes": "Public official course description lists instructor-led 3 days, vILT 3 days, and 4.1-hour on-demand with labs. Confirm current version and Academy listing."
+    },
+    {
+      "id": "python-pcap-31-03-31-04-candidate-guide",
+      "title": "PCAP-31-03 vs. PCAP-31-04 Candidate Guide",
+      "url": "https://openedg.org/assets/6aec778f8f52c323184479.pdf",
+      "publisher": "OpenEDG Python Institute",
+      "authority_class": 3,
+      "source_type": "official-guidance",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PCAP-31-04"
+      ],
+      "notes": "Official version comparison for changed PCAP objectives and the still-active 31-03 transition. Use the current 31-04 syllabus for canonical scope."
+    },
+    {
+      "id": "python-pcep-30-02-30-03-candidate-guide",
+      "title": "PCEP-30-02 vs. PCEP-30-03 Candidate Guide",
+      "url": "https://openedg.org/assets/6aec777b9e9e6373633142.pdf",
+      "publisher": "OpenEDG Python Institute",
+      "authority_class": 3,
+      "source_type": "official-guidance",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PCEP-30-03"
+      ],
+      "notes": "Official version comparison identifies the added file handling, CSV and module-import section. Use the current 30-03 syllabus as canonical scope."
+    },
+    {
+      "id": "python-pcpp1-32-101-32-102-candidate-guide",
+      "title": "PCPP1-32-101 vs. PCPP1-32-102 Candidate Guide",
+      "url": "https://pythoninstitute.org/assets/6aedfd1a733a0843034573.pdf",
+      "publisher": "OpenEDG Python Institute",
+      "authority_class": 3,
+      "source_type": "official-guidance",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PCPP1-32-102"
+      ],
+      "notes": "Official comparison for the expanded 32-102 scope and transition from 32-101. Current syllabus remains canonical."
+    },
+    {
+      "id": "modern-age-coders-pcpp1-32-102-course",
+      "title": "PCPP1 Certification Prep (PCPP1-32-102)",
+      "url": "https://learn.modernagecoders.com/courses/pcpp1-python-professional-certification-course",
+      "publisher": "Modern Age Coders",
+      "authority_class": 4,
+      "source_type": "commercial-live-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PCPP1-32-102"
+      ],
+      "notes": "Public landing page advertises a 20-week live mentor course mapped to seven 32-102 sections and projects. Course content and full objective coverage were not independently inspected. Its stated exam duration conflicts with the issuer page, whose headline says 70 minutes while its FAQ says the final blueprint does not specify duration; do not rely on the course's logistics. Verify cohort and price before enrolling."
+    },
+    {
+      "id": "structlog-documentation",
+      "title": "structlog documentation",
+      "url": "https://www.structlog.org/en/stable/",
+      "publisher": "structlog project",
+      "authority_class": 4,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PCPP1-32-102"
+      ],
+      "notes": "Maintained project documentation for a third-party structured-logging library explicitly named in the PCPP1-32-102 objective. This documents library behavior, not exam scope."
+    },
+    {
+      "id": "sap-brim-subscription-order-journey",
+      "title": "SAP BRIM Implementing Subscription Order Management learning journey",
+      "url": "https://learning.sap.com/learning-journeys/sap-billing-and-revenue-innovation-management-brim-implementing-subscription-order-management",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_BRSOM"
+      ],
+      "notes": "Exact official BRIM learning journey for subscription order management. Preparation context and path prerequisites are not exam prerequisites; public page does not provide a single reliable total duration or an exam-to-unit crosswalk. Course content/access may require sign-in or entitlement."
+    },
+    {
+      "id": "sap-brim-subscription-order-course",
+      "title": "Implementing SAP Subscription Order Management",
+      "url": "https://learning.sap.com/courses/implementing-sap-subscription-order-management",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_BRSOM"
+      ],
+      "notes": "Exact official course listing: intermediate, 15 units, provider-listed 20 hours. Its implementation curriculum is relevant to the public C_BRSOM topic groups but does not establish that every unit is examinable. Landing page is public; learning-content entitlement may differ."
+    },
+    {
+      "id": "sap-brim-usage-to-cash-journey",
+      "title": "SAP BRIM Implementing Usage to Cash learning journey",
+      "url": "https://learning.sap.com/learning-journeys/sap-billing-and-revenue-innovation-management-brim-implementing-usage-to-cash",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_BRU2C"
+      ],
+      "notes": "Exact official BRIM Usage to Cash learning journey. Public journey prerequisite is path sequencing, not a credential prerequisite. SAP knowledge-graph metadata says 37.25 hours; this does not reconcile cleanly with individual course-page durations, so do not sum component durations as a verified journey total. Course access may require sign-in or entitlement."
+    },
+    {
+      "id": "sap-qtc-private-cloud-course",
+      "title": "Discover the capabilities of SAP solutions for QTC Management (Private Cloud) for Solution Architects",
+      "url": "https://learning.sap.com/courses/discover-the-capabilities-of-sap-solutions-for-qtc-management-private-cloud-for-solution-architects",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_BRSOM",
+        "C_BRU2C"
+      ],
+      "notes": "Adjacent official quote-to-cash orientation; intermediate, 8 units, provider-listed 9 hours. Broader than either certification's public topic map. The learning journey prerequisite is not an exam prerequisite."
+    },
+    {
+      "id": "sap-brim-implementation-knowledge-graph",
+      "title": "SAP BRIM implementation and configuration knowledge graph",
+      "url": "https://developers.sap.com/concepts/brim-implementation-configuration/",
+      "publisher": "SAP Developers",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_BRU2C"
+      ],
+      "notes": "SAP metadata lists the Usage to Cash journey at 37.25 hours. This is retained as a separate publisher figure because the individual course durations do not reconcile to it straightforwardly; no inferred total is made."
+    },
+    {
+      "id": "sap-brim-convergent-charging-course",
+      "title": "Implementing SAP Convergent Charging",
+      "url": "https://learning.sap.com/courses/implementing-sap-convergent-charging",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_BRU2C"
+      ],
+      "notes": "Intermediate official course, 11 units, provider-listed 10 hours 28 minutes. Relevant to Charging portions of the BRIM journey; detailed course units are not a published C_BRU2C objective map."
+    },
+    {
+      "id": "sap-brim-financial-contract-accounting-course",
+      "title": "Implementing SAP Financial Contract Accounting",
+      "url": "https://learning.sap.com/courses/implementing-sap-financial-contract-accounting",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_BRU2C"
+      ],
+      "notes": "Intermediate official course, 17 units, provider-listed 10 hours 31 minutes. Relevant to master data, documents/postings and FI-CA context; course units are not a detailed exam blueprint."
+    },
+    {
+      "id": "sap-brim-convergent-invoicing-course",
+      "title": "Implementing SAP Convergent Invoicing",
+      "url": "https://learning.sap.com/courses/implementing-sap-convergent-invoicing",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_BRU2C"
+      ],
+      "notes": "Intermediate official course, 16 units, provider-listed 18 hours. Relevant to document/posting and FI-CA/CI context; course units are not a detailed exam blueprint."
+    },
+    {
+      "id": "sap-certification-program-support",
+      "title": "SAP Learning certification program support",
+      "url": "https://learning.sap.com/helpcenter/certification-support/certification-program",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-guidance",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_BRSOM",
+        "C_BRU2C"
+      ],
+      "notes": "SAP program-level certification registration and access guidance; not a credential-specific objective or course map."
+    },
+    {
+      "id": "sap-brim-qtc-business-user-overview-course",
+      "title": "Discovering the capabilities of SAP Solutions for QTC Management (Private Cloud) for Business User",
+      "url": "https://learning.sap.com/courses/discovering-the-capabilities-of-sap-solutions-for-qtc-management-private-cloud-for-business-user",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_BRSOM",
+        "C_BRU2C"
+      ],
+      "notes": "Beginner official BRIM quote-to-cash orientation, 7 units, provider-listed 3 hours 58 minutes, no course prerequisites. SAP lists it as prerequisite context for both implementation journeys; this is learning-path sequencing, not an exam prerequisite. Landing page is public; learning-content entitlement may differ."
+    },
+    {
+      "id": "c-bw4h-g-sap-com-learning-journeys-exploring-sap-bw-4hana",
+      "title": "Exploring SAP BW/4HANA",
+      "url": "https://learning.sap.com/learning-journeys/exploring-sap-bw-4hana",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_BW4H"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4h22-implementing-sap-engagement-cloud-emarsys-edition",
+      "title": "Implementing SAP Engagement Cloud – Emarsys Edition",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-engagement-cloud-emarsys-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4H22"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4h22-started-with-sap-engagement-cloud-emarsys-edition",
+      "title": "Getting started with SAP Engagement Cloud – Emarsys Edition",
+      "url": "https://learning.sap.com/courses/getting-started-with-sap-engagement-cloud-emarsys-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4H22"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4h27-plementing-sap-engagement-cloud-enterprise-edition",
+      "title": "Implementing SAP Engagement Cloud, enterprise edition",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-engagement-cloud-enterprise-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4H27"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4h47-ng-journeys-implementing-sap-sales-cloud-version-2",
+      "title": "Implementing SAP Sales Cloud Version 2",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-sales-cloud-version-2",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4H47"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4h56-rses-sap-service-cloud-version-2-consultant-course",
+      "title": "SAP Service Cloud Version 2 – Consultant Course",
+      "url": "https://learning.sap.com/courses/sap-service-cloud-version-2-consultant-course",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4H56"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4h62-ning-journeys-implementing-sap-customer-data-cloud",
+      "title": "Implementing SAP Customer Data Cloud",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-customer-data-cloud",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4H62"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4h62-tering-sap-customer-identity-and-access-management",
+      "title": "Mastering SAP Customer Identity and Access Management",
+      "url": "https://learning.sap.com/courses/mastering-sap-customer-identity-and-access-management",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4H62"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4h63-g-journeys-implementing-sap-customer-data-platform",
+      "title": "Implementing SAP Customer Data Platform",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-customer-data-platform",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4H63"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4h63-es-exploring-sap-customer-data-platform-essentials",
+      "title": "Exploring SAP Customer Data Platform Essentials",
+      "url": "https://learning.sap.com/courses/exploring-sap-customer-data-platform-essentials",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4H63"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4h63-ing-sap-com-courses-sap-customer-data-platform-b2b",
+      "title": "SAP Customer Data Platform B2B",
+      "url": "https://learning.sap.com/courses/sap-customer-data-platform-b2b",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4H63"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4hcx-fied-solution-architect-in-sap-customer-experience",
+      "title": "Becoming a Certified Solution Architect in SAP Customer Experience journey",
+      "url": "https://learning.sap.com/learning-journeys/becoming-a-certified-solution-architect-in-sap-customer-experience",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4HCX"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4hcx-certification-c479b006-53d7-4d37-80bf-922dab4851f4",
+      "title": "preparation lesson",
+      "url": "https://learning.sap.com/courses/preparing-for-the-c-c4hcx-certification/how-to-prepare-for-the-certification_c479b006-53d7-4d37-80bf-922dab4851f4",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4HCX"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-c4hcx-om-courses-preparing-for-the-c-c4hcx-certification",
+      "title": "Preparing for the C_C4HCX Certification",
+      "url": "https://learning.sap.com/courses/preparing-for-the-c-c4hcx-certification",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_C4HCX"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-ci325-ith-concur-invoice-professional-for-administrators",
+      "title": "Getting Started with Concur Invoice for Administrators, Professional Edition",
+      "url": "https://learning.sap.com/courses/getting-started-with-concur-invoice-professional-for-administrators",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_CI325"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-ci325-ing-started-with-concur-invoice-for-business-users",
+      "title": "Getting Started with Concur Invoice for Business Users",
+      "url": "https://learning.sap.com/courses/getting-started-with-concur-invoice-for-business-users",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_CI325"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-cpi-ing-journeys-developing-with-sap-integration-suite",
+      "title": "Developing with SAP Integration Suite journey",
+      "url": "https://learning.sap.com/learning-journeys/developing-with-sap-integration-suite",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_CPI"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
+    },
+    {
+      "id": "c-cpi-ary-view-introduction-to-integration-9781484296301",
+      "title": "Introduction to Integration Suite Capabilities",
+      "url": "https://www.oreilly.com/library/view/introduction-to-integration/9781484296301/",
+      "publisher": "O’Reilly",
+      "authority_class": 4,
+      "source_type": "commercial-course",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_CPI"
+      ],
+      "notes": "Public landing page checked December 24, 2026. Evaluated as a preparation resource; it does not establish exam scope unless the official credential page explicitly identifies the journey. Check current access, edition, duration and course details before use."
     }
   ]
 }
