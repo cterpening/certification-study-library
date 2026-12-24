@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-TS4CO SAP Certified – SAP S/4HANA Cloud Private Edition, Management Accounting (C_TS4CO) Study Guide
@@ -133,9 +133,14 @@ Create a fictional product with estimated material, labor, machine, and overhead
 
 ## Places to learn
 
-This is a curated starting point, not a complete list. The SAP journey is the primary role-learning route visible in this pass. Its detailed units/runtime were not readable; no close, edition-specific tutorial was verified. The journey links Academy courses TS4F03/TS4F04, but their pages were not opened or independently evaluated here. **VERIFY CURRENT** course access, product edition, cost methods, configuration, and assessment contract.
+This is a curated starting point, not a complete list. The SAP journey is the primary role-learning route visible in this pass. Its detailed units/runtime were not readable; no close, edition-specific tutorial was verified. The related SAP Learning courses below have been checked as specific preparation resources; their broader course scope and prerequisites do not define the exam contract. **VERIFY CURRENT** course access, product edition, cost methods, configuration, and assessment contract.
 
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official C_TS4CO page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-management-accounting-associates) | Public identity, system-based contract, and five weighted groups. | About 20–30 minutes (library estimate to review the contract and map the visible outline). |
 | [Implementing Management Accounting in SAP S/4HANA](https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana) | Public summary covers cost accounting, product costing, profitability, periodic activities, and reporting. Support Accreditation/prior experience are journey guidance; detailed body/runtime showed “Loading.” | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+
+| [Cost Center and Internal Order Accounting in SAP S/4HANA](https://learning.sap.com/courses/cost-center-and-internal-order-accounting-in-sap-s-4hana) | SAP Learning: 16h 3m, 10 units, intermediate. Covers cost-center/internal-order structures, allocations, postings, close, planning, budgets, and reporting. Course prerequisite: Outlining Cost Management and Profitability Analysis in SAP S/4HANA. Broad training for overhead, cost-center, and internal-order groups; not an exam-weight substitute. | 16h 3m (provider). |
+| [Product Cost Planning in SAP S/4HANA](https://learning.sap.com/courses/product-cost-planning-in-sap-s-4hana) | SAP Learning: 18h 6m, 7 units, intermediate. Covers product-cost planning, master data/integration, calculation methods, estimates, configuration, and valuation. Course prerequisites are preparation guidance, not exam eligibility. Broader than the published Product Cost Controlling group. | 18h 6m (provider). |
+| [Cost Object Controlling in SAP S/4HANA](https://learning.sap.com/courses/cost-object-controlling-in-sap-s-4hana) | SAP Learning: 35h 27m, 11 units, intermediate. Covers periodic/order-related make-to-stock, make-to-order and service cost scenarios, analysis, customization, and integration. Long, broader training for product-cost/cost-object study; not an exam map. | 35h 27m (provider). |
+| [Profitability Analysis in SAP S/4HANA](https://learning.sap.com/courses/profitability-analysis-in-sap-s-4hana) | SAP Learning: 17h 57m, 7 units, intermediate. Covers profitability structures/master data, actual value flows, planning, and reporting; SAP lists Private Edition and Enterprise Management. Useful for the published CO-PA group (≤10%), but much broader than its weight. | 17h 57m (provider). |

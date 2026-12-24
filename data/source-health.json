@@ -90122,6 +90122,20 @@
       "error": "Forbidden"
     },
     {
+      "id": "oreilly-s4hana-financial-accounting-configuration",
+      "url": "https://www.oreilly.com/library/view/sap-s-4hana-financial/9781484289570/",
+      "checked_at": "2026-12-24T21:09:25+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/library/view/sap-s-4hana-financial/9781484289570/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "oreilly-s4hana-pp-handbook",
       "url": "https://www.oreilly.com/library/view/handbook-for-sap/9781484285664/",
       "checked_at": "2026-12-24T20:51:04+00:00",
@@ -112224,6 +112238,58 @@
       "error": ""
     },
     {
+      "id": "sap-ts4co-cost-center-internal-order-course",
+      "url": "https://learning.sap.com/courses/cost-center-and-internal-order-accounting-in-sap-s-4hana",
+      "checked_at": "2026-12-24T21:09:25+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/cost-center-and-internal-order-accounting-in-sap-s-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Cost Center and Internal Order Accounting in SAP S/4HANA",
+      "canonical_url": "https://learning.sap.com/courses/cost-center-and-internal-order-accounting-in-sap-s-4hana",
+      "duration_signals": [
+        "1 hr 13 min",
+        "1 hr 20 min",
+        "1 hr 31 min",
+        "1 hr 51 min",
+        "1 hr 55 min",
+        "1 hr 6 min",
+        "16hr 3min",
+        "2 hr 4 min",
+        "2 hr 48 min",
+        "55 min"
+      ],
+      "signal_fingerprint": "d6bfa104d516783483f379259a32d23221c8d199c178c078774d7efddb54d469",
+      "error": ""
+    },
+    {
+      "id": "sap-ts4co-cost-object-controlling-course",
+      "url": "https://learning.sap.com/courses/cost-object-controlling-in-sap-s-4hana",
+      "checked_at": "2026-12-24T21:09:25+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/cost-object-controlling-in-sap-s-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Cost Object Controlling in SAP S/4HANA",
+      "canonical_url": "https://learning.sap.com/courses/cost-object-controlling-in-sap-s-4hana",
+      "duration_signals": [
+        "1 hr",
+        "1 hr 10 min",
+        "1 hr 27 min",
+        "1 hr 30 min",
+        "3 hr 30 min",
+        "3 hr 45 min",
+        "3 hr 5 min",
+        "35hr 27min",
+        "4 hr 15 min",
+        "4 hr 5 min",
+        "5 hr 40 min",
+        "6 hr"
+      ],
+      "signal_fingerprint": "a88068c3aa48cdf47fb33fb4ed3eafbcdc62349298f3c97e4cd4eb1cc5e05b10",
+      "error": ""
+    },
+    {
       "id": "sap-ts4co-learning-journey",
       "url": "https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana",
       "checked_at": "2026-12-22T01:55:09+00:00",
@@ -112252,6 +112318,97 @@
         "3hr"
       ],
       "signal_fingerprint": "2d27aba68e7ed44d7fd9be2f5edfc1133613630be350239415b8e147b909582a",
+      "error": ""
+    },
+    {
+      "id": "sap-ts4co-product-cost-planning-course",
+      "url": "https://learning.sap.com/courses/product-cost-planning-in-sap-s-4hana",
+      "checked_at": "2026-12-24T21:09:25+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/product-cost-planning-in-sap-s-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Product Cost Planning in SAP S/4HANA",
+      "canonical_url": "https://learning.sap.com/courses/product-cost-planning-in-sap-s-4hana",
+      "duration_signals": [
+        "1 hr 45 min",
+        "18hr 6min",
+        "2 hr 25 min",
+        "24 min",
+        "3 hr 12 min",
+        "35 min",
+        "4 hr 24 min",
+        "5 hr 31 min"
+      ],
+      "signal_fingerprint": "8246c98ce2d421b9e5ea7944198eb24dbec2ff1534fc233da8412679944ce13e",
+      "error": ""
+    },
+    {
+      "id": "sap-ts4co-profitability-analysis-course",
+      "url": "https://learning.sap.com/courses/profitability-analysis-in-sap-s-4hana",
+      "checked_at": "2026-12-24T21:09:25+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/profitability-analysis-in-sap-s-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Profitability Analysis in SAP S/4HANA",
+      "canonical_url": "https://learning.sap.com/courses/profitability-analysis-in-sap-s-4hana",
+      "duration_signals": [
+        "1 hr 35 min",
+        "1 hr 39 min",
+        "17hr 57min",
+        "2 hr 18 min",
+        "2 hr 40 min",
+        "3 hr 12 min",
+        "5 hr 43 min",
+        "50 min"
+      ],
+      "signal_fingerprint": "840f2f52b1228a7fd09f98d0b4af0abf0b61f74719e761bb069d01508ca6537c",
+      "error": ""
+    },
+    {
+      "id": "sap-ts4fi-additional-settings-course",
+      "url": "https://learning.sap.com/courses/configuring-additional-settings-in-financial-accounting-in-sap-s-4hana",
+      "checked_at": "2026-12-24T21:09:25+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/configuring-additional-settings-in-financial-accounting-in-sap-s-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Configuring Additional Settings in Financial Accounting in SAP S/",
+      "canonical_url": "https://learning.sap.com/courses/configuring-additional-settings-in-financial-accounting-in-sap-s-4hana",
+      "duration_signals": [
+        "1 hr 34 min",
+        "1 hr 44 min",
+        "14hr 48min",
+        "2 hr 14 min",
+        "2 hr 21 min",
+        "2 hr 22 min",
+        "32 min",
+        "4 hr 1 min"
+      ],
+      "signal_fingerprint": "2a45c49a5303eb3f62ab083e3213e719232f05f4e34195d851d1aef255daa0e1",
+      "error": ""
+    },
+    {
+      "id": "sap-ts4fi-core-customizing-course",
+      "url": "https://learning.sap.com/courses/basics-of-customizing-for-financial-accounting-gl-ap-ar-in-sap-s-4hana",
+      "checked_at": "2026-12-24T21:09:25+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/basics-of-customizing-for-financial-accounting-gl-ap-ar-in-sap-s-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Customizing Core Settings in Financial Accounting in SAP S/4HANA",
+      "canonical_url": "https://learning.sap.com/courses/basics-of-customizing-for-financial-accounting-gl-ap-ar-in-sap-s-4hana",
+      "duration_signals": [
+        "1 hr 28 min",
+        "1 hr 43 min",
+        "1 hr 5 min",
+        "1 hr 55 min",
+        "13hr 28min",
+        "3 hr 13 min",
+        "4 hr 4 min"
+      ],
+      "signal_fingerprint": "138178da80601994e4ba6ebe30d5e79cf481d935e45a2694dab1e01816102521",
       "error": ""
     },
     {

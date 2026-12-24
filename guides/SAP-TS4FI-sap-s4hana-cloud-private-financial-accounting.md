@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-TS4FI SAP Certified – SAP S/4HANA Cloud Private Edition, Financial Accounting (C_TS4FI) Study Guide
@@ -37,7 +37,7 @@ upcoming_change_checked: 2026-12-23
 | Establish a new Company Code | ≤10% | Relate organizational accounting setup to ledgers, currency, controls, and reporting. |
 | General Ledger | ≤10% | Reconcile the central accounting record to subledgers, periods, and supporting evidence. |
 
-The journey summary names organization/master data, General Ledger, Accounts Payable, Accounts Receivable, Asset Accounting, period/year-end close, and reporting. It says course-specific pages describe prior knowledge and recommends Support Accreditation; these are journey/course guidance, not confirmed exam eligibility. Linked instructor-led courses TS4F01/TS4F02 are Academy Part I/II; no course pages/runtime were inspected. Journey detail showed “Loading.” [Implementing Financial Accounting in SAP S/4HANA](https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s-4hana)
+The journey summary names organization/master data, General Ledger, Accounts Payable, Accounts Receivable, Asset Accounting, period/year-end close, and reporting. It says course-specific pages describe prior knowledge and recommends Support Accreditation; these are journey/course guidance, not confirmed exam eligibility. The SAP Learning course entries below were checked for current public runtimes, units, scope, and course prerequisites. Older TS4F01/TS4F02 instructor-led academies are tied to SAP S/4HANA 2023 and are not listed as current exam preparation here. Journey detail showed “Loading.” [Implementing Financial Accounting in SAP S/4HANA](https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s-4hana)
 
 ## Company structure, document types, and general ledger
 
@@ -143,3 +143,7 @@ This is a curated starting point, not a complete list. The SAP journey is the pr
 |---|---|---|
 | [Official C_TS4FI page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-financial-accounting) | Public identity, system-based assessment contract, and nine weighted groups. | About 20–30 minutes (library estimate to review the contract and map the visible outline). |
 | [Implementing Financial Accounting in SAP S/4HANA](https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s-4hana) | Public summary covers org/master data, GL, AP, AR, assets, close, and reporting. Course-specific prerequisites and Support Accreditation are journey guidance, not exam eligibility; detailed units/runtime showed “Loading.” | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+
+| [Customizing Core Settings in Financial Accounting in SAP S/4HANA](https://learning.sap.com/courses/basics-of-customizing-for-financial-accounting-gl-ap-ar-in-sap-s-4hana) | SAP Learning: 13h 28m, 6 units, intermediate. Covers G/L, master data, document/posting controls, and clearing. Course prerequisite courses in Record-to-Report, Payables, and Receivables are learning guidance, not exam eligibility. Broad support for document, G/L, and AP topics. | 13h 28m (provider). |
+| [Configuring Additional Settings in Financial Accounting in SAP S/4HANA](https://learning.sap.com/courses/configuring-additional-settings-in-financial-accounting-in-sap-s-4hana) | SAP Learning: 14h 48m, 7 units, intermediate. Covers customer/vendor payments, dunning, correspondence, special G/L, parked documents, validation/substitution, and archiving. Requires the core FI customizing course; course prerequisite only, not exam eligibility. | 14h 48m (provider). |
+| [SAP S/4HANA Financial Accounting Configuration](https://www.oreilly.com/library/view/sap-s-4hana-financial/9781484289570/) | Andrew Okungbowa, Apress (December 2022), 461 pages; public contents include enterprise structure, document controls, G/L, bank, tax, AP/AR, and ledgers. Paid or subscription access. Dated and broader than C_TS4FI; supplemental reference, not a current Private Edition exam guide. | 8h 58m (O’Reilly estimate). |

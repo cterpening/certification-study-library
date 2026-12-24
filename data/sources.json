@@ -119160,6 +119160,104 @@
         "SAP-SIGBT"
       ],
       "notes": "SAP’s high-level overview identifies the roles of Signavio, LeanIX, Cloud ALM, WalkMe, Tricentis, and Syniti. It supports conceptual toolchain-role distinctions and terminology, not detailed product setup or a published C_SIGBT task map."
+    },
+    {
+      "id": "sap-ts4co-cost-center-internal-order-course",
+      "title": "Cost Center and Internal Order Accounting in SAP S/4HANA",
+      "url": "https://learning.sap.com/courses/cost-center-and-internal-order-accounting-in-sap-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-TS4CO"
+      ],
+      "notes": "SAP Learning lists 16h03m/10 units/intermediate. Covers cost-center/internal-order structures, allocations, postings, close, planning, budgets, reporting. Course prerequisite: Outlining Cost Management and Profitability Analysis in SAP S/4HANA. Broad preparation, not an exam-weight substitute."
+    },
+    {
+      "id": "sap-ts4co-product-cost-planning-course",
+      "title": "Product Cost Planning in SAP S/4HANA",
+      "url": "https://learning.sap.com/courses/product-cost-planning-in-sap-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-TS4CO"
+      ],
+      "notes": "SAP Learning lists 18h06m/7 units/intermediate. Covers product-cost planning, master data/integration, calculation methods, estimates, configuration and valuation. Broader than the published Product Cost Controlling group; course prerequisite is not exam eligibility."
+    },
+    {
+      "id": "sap-ts4co-cost-object-controlling-course",
+      "title": "Cost Object Controlling in SAP S/4HANA",
+      "url": "https://learning.sap.com/courses/cost-object-controlling-in-sap-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-TS4CO"
+      ],
+      "notes": "SAP Learning lists 35h27m/11 units/intermediate. Covers periodic/order-related make-to-stock, make-to-order and service cost scenarios, analysis, customization and integration. Broad and long; not an exam map."
+    },
+    {
+      "id": "sap-ts4co-profitability-analysis-course",
+      "title": "Profitability Analysis in SAP S/4HANA",
+      "url": "https://learning.sap.com/courses/profitability-analysis-in-sap-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-TS4CO"
+      ],
+      "notes": "SAP Learning lists 17h57m/7 units/intermediate; product scope includes Private Edition and Enterprise Management. Covers profitability structures/master data, actual value flows, planning and reporting. Useful context but broader than the public CO-PA exam group (<=10%)."
+    },
+    {
+      "id": "sap-ts4fi-core-customizing-course",
+      "title": "Customizing Core Settings in Financial Accounting in SAP S/4HANA",
+      "url": "https://learning.sap.com/courses/basics-of-customizing-for-financial-accounting-gl-ap-ar-in-sap-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-TS4FI"
+      ],
+      "notes": "SAP Learning lists 13h28m/6 units/intermediate. Covers G/L, master data, document/posting controls and clearing. Prerequisites in Record-to-Report, Payables and Receivables are course guidance, not exam eligibility."
+    },
+    {
+      "id": "sap-ts4fi-additional-settings-course",
+      "title": "Configuring Additional Settings in Financial Accounting in SAP S/4HANA",
+      "url": "https://learning.sap.com/courses/configuring-additional-settings-in-financial-accounting-in-sap-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-TS4FI"
+      ],
+      "notes": "SAP Learning lists 14h48m/7 units/intermediate. Covers payments, dunning, correspondence, special G/L, parked documents, validation/substitution and archiving. Requires the core FI customizing course; course prerequisite only."
+    },
+    {
+      "id": "oreilly-s4hana-financial-accounting-configuration",
+      "title": "SAP S/4HANA Financial Accounting Configuration: Learn Configuration and Development on an S/4 System",
+      "url": "https://www.oreilly.com/library/view/sap-s-4hana-financial/9781484289570/",
+      "publisher": "O’Reilly Media",
+      "authority_class": 4,
+      "source_type": "book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-TS4FI"
+      ],
+      "notes": "Andrew Okungbowa, Apress, December 2022, 461 pages/8h58m. Public contents include enterprise structure, document controls, G/L, bank, tax, AP/AR and ledgers. Dated and broader than current Private Edition exam scope; supplementary only. Full text requires paid/subscription access."
     }
   ]
 }
