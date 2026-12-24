@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL AI Governance (Version 5) Study Guide
@@ -128,8 +128,9 @@ A team wants to use an AI system for customer decisions. Describe organizational
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-ai-governance-version-5-4234) — current identity, public scope and terms. PeopleCert publishes 8 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
-- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+- [QA: ITIL AI Governance (Version 5)](https://www.qa.com/course-catalogue/courses/itil-ai-governance-version-5-itil5aig/?learningMethod=Virtual) — exact ITIL5AIG course, two-day virtual instructor-led, exam included, no prerequisite listed. Its outline names governance, AI risks and controls, the ITIL AI Governance Improvement Model, regulation, accountability and oversight. Commercial; page update date was not shown.
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-ai-governance-version-5-4234) — official 8-hour interactive eLearning and assessment details; training is optional for this extension module.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL Transformation (Version 5) Study Guide
@@ -26,8 +26,8 @@ upcoming_change_checked: 2026-12-23
 | Public topic area | Study focus |
 |---|---|
 | [Transformation concepts and complexity](#topic-1) | Frame transformation in a complex environment with explicit outcomes, constraints and feedback. |
-| [Transformation Model](#topic-2) | Use the issuer’s model layers, stages and steps as a structured route; exact model wording should be checked against current official learning material. |
-| [Patterns and approaches](#topic-3) | Compare transformation patterns and approaches against context, value, readiness and risk. |
+| [Transformation Model](#topic-2) | Use the issuer’s model layers, stages and steps as a structured route. The public summary also calls out measurement and learning; check exact model wording against current official learning material. |
+| [Patterns and approaches](#topic-3) | Compare transformation patterns and approaches against context, value, readiness and risk. The public summary names value-stream mapping, OKRs and the ITIL Maturity Model as examples; use current issuer material for their exact application. |
 | [Governance and alignment](#topic-4) | Connect execution, governance and learning to strategic intent; identify decision owners and evidence for course correction. |
 
 ## Topic 1: Transformation concepts and complexity
@@ -38,13 +38,13 @@ Frame transformation in a complex environment with explicit outcomes, constraint
 
 ## Topic 2: Transformation Model
 
-Use the issuer’s model layers, stages and steps as a structured route; exact model wording should be checked against current official learning material.
+Use the issuer’s model layers, stages and steps as a structured route. The public summary also calls out measurement and learning; check exact model wording against current official learning material.
 
 **Practice:** Map a fictional case to the current issuer Transformation Model using official labels; do not substitute this guide’s generic sequence.
 
 ## Topic 3: Patterns and approaches
 
-Compare transformation patterns and approaches against context, value, readiness and risk.
+Compare transformation patterns and approaches against context, value, readiness and risk. The public summary names value-stream mapping, OKRs and the ITIL Maturity Model as examples; use current issuer material for their exact application.
 
 **Practice:** Compare staged rollout and a broader release against readiness, value, risk and feedback. State a stop condition.
 
@@ -52,7 +52,7 @@ Compare transformation patterns and approaches against context, value, readiness
 
 Connect execution, governance and learning to strategic intent; identify decision owners and evidence for course correction.
 
-**Practice:** A transformation has governance reports but no learning loop. Identify decision owner, feedback signal and next adjustment.
+**Practice:** A transformation has governance reports but no learning loop. Identify decision owner, a measurement signal, how evidence will be synthesized, and the next adjustment. Consider whether a value-stream map, OKR or maturity assessment is relevant; do not treat any one tool as a universal requirement.
 
 > **Related item:** The PeopleCert FAQ provides current route and lifecycle context; it does not expand the public scope map.
 
@@ -88,12 +88,15 @@ A service transformation is behind schedule while reliability is declining. Stat
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173) — current scope and route. **About 10 minutes** to review. **10–12 hours** is published interactive course seat-time, not total preparation.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
-- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
+
+- [PeopleCert ITIL Transformation page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173) — official public scope and 10–12 hours interactive eLearning seat time.
+
+- [Asseco Academy: ITIL Transformation Version 5](https://academy.asseco.pl/en/training/itil-transformation-wersja-5-in-english/) — exact English course listing, three days/24 hours. Verify schedule, prerequisites and exam package.
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173) — official route and interactive eLearning terms.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
 
 **Related context, not exam scope:** [ISO/IEC 20000-1:2018 service-management overview](https://www.iso.org/standard/70636.html) — About 10 minutes; public abstract only.
-**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.

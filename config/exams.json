@@ -7975,9 +7975,9 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-ai-governance-version-5-4234",
       "guide_path": "guides/pc-itil5-aig-itil-ai-governance-version-5.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "See the guide and current PeopleCert page for credential-specific requirements; verify accepted prior ITIL credential, training proof and route before registering."
@@ -7990,9 +7990,9 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-foundation-bridge-version-5-4158",
       "guide_path": "guides/pc-itil5-bridge-itil-foundation-bridge-version-5.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "retirement-announced",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "See the guide and current PeopleCert page for credential-specific requirements; verify accepted prior ITIL credential, training proof and route before registering."
@@ -8005,9 +8005,9 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177",
       "guide_path": "guides/pc-itil5-exp-itil-experience-version-5.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "See the guide and current PeopleCert page for credential-specific requirements; verify accepted prior ITIL credential, training proof and route before registering."
@@ -8020,12 +8020,12 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-managing-professional-transition-version-5-4227",
       "guide_path": "guides/pc-itil5-mpt-itil-managing-professional-transition-version-5.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Restricted to ITIL 4 Managing Professional/Master or ITIL v3 Expert/Master holders; required ATO or official eLearning. Two separate exams and designation route.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PC-ITIL5-PROD",
@@ -8035,9 +8035,9 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179",
       "guide_path": "guides/pc-itil5-prod-itil-product-version-5.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "See the guide and current PeopleCert page for credential-specific requirements; verify accepted prior ITIL credential, training proof and route before registering."
@@ -8050,12 +8050,12 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181",
       "guide_path": "guides/pc-itil5-service-itil-service-version-5.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Any ITIL 4 certification or ITIL Foundation/Bridge (Version 5), plus ATO or official eLearning; proof required.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PC-ITIL5-STRATEGY",
@@ -8065,12 +8065,12 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-strategy-version-5-4175",
       "guide_path": "guides/pc-itil5-strategy-itil-strategy-version-5.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Any ITIL 4 certification or ITIL Foundation/Bridge (Version 5), plus ATO or official eLearning; proof required.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PC-ITIL5-TRANSFORMATION",
@@ -8080,12 +8080,12 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173",
       "guide_path": "guides/pc-itil5-transformation-itil-transformation-version-5.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Any ITIL 4 certification or ITIL Foundation/Bridge (Version 5), plus ATO or official eLearning; proof required.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PC-MOP-FOUNDATION",
@@ -8095,12 +8095,12 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-foundation-2644",
       "guide_path": "guides/pc-mop-foundation-mop-foundation.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "No prerequisite shown; verify current MoP edition and candidate terms.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PC-MOP-PRACTITIONER",
@@ -8110,12 +8110,12 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-practitioner-2646",
       "guide_path": "guides/pc-mop-practitioner-mop-practitioner.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Requires MoP Foundation; verify current candidate terms.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PC-MOR3-FOUNDATION",

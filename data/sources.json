@@ -89227,7 +89227,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-ITIL5-AIG"
       ],
@@ -89241,7 +89241,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-ITIL5-BRIDGE"
       ],
@@ -89255,7 +89255,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-ITIL5-EXP"
       ],
@@ -89269,7 +89269,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-ITIL5-MPT"
       ],
@@ -89283,7 +89283,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-ITIL5-PROD"
       ],
@@ -89297,7 +89297,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-ITIL5-SERVICE"
       ],
@@ -89311,7 +89311,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-ITIL5-STRATEGY"
       ],
@@ -89325,7 +89325,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-ITIL5-TRANSFORMATION"
       ],
@@ -89339,7 +89339,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-MOP-FOUNDATION"
       ],
@@ -89353,7 +89353,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-MOP-PRACTITIONER"
       ],
@@ -115324,6 +115324,246 @@
         "PC-ITIL4-SCM"
       ],
       "notes": "Title is an exact match, but checked page body includes deployment-management topics, outcomes and schedule under the SCM title. Rejected as a study recommendation until provider confirms a corrected current syllabus."
+    },
+    {
+      "id": "pc35-qa-itil5-aig",
+      "title": "ITIL AI Governance (Version 5)",
+      "url": "https://www.qa.com/course-catalogue/courses/itil-ai-governance-version-5-itil5aig/?learningMethod=Virtual",
+      "publisher": "QA",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL5-AIG"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-learningtree-bridge",
+      "title": "ITIL Version 5 Foundation Bridge Training",
+      "url": "https://www.learningtree.com/courses/itil-version-five-foundation-bridge-training/",
+      "publisher": "Learning Tree",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL5-BRIDGE"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-ilx-bridge",
+      "title": "ITIL Foundation Bridge Version 5",
+      "url": "https://www.ilxgroup.com/uk/training/itil/itil-foundation-bridge-version-5",
+      "publisher": "ILX Group",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL5-BRIDGE"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-advisedskills-experience",
+      "title": "ITIL Experience Version 5",
+      "url": "https://advisedskills.com/products/itil-experience-version-5",
+      "publisher": "Advised Skills",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL5-EXP"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-learningtree-mpt",
+      "title": "ITIL Managing Professional Transition Version Five",
+      "url": "https://www.learningtree.com/courses/itil-managing-professional-transition-version-five/",
+      "publisher": "Learning Tree",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL5-MPT"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-learningtree-product",
+      "title": "ITIL Product Version Five Training",
+      "url": "https://www.learningtree.com/courses/itil-product-version-five-training/",
+      "publisher": "Learning Tree",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL5-PROD"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-asseco-service",
+      "title": "ITIL Service Version 5 in English",
+      "url": "https://academy.asseco.pl/en/training/itil-service-wersja-5-in-english/",
+      "publisher": "Asseco Academy",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL5-SERVICE"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-learningtree-strategy",
+      "title": "ITIL Strategy Certification",
+      "url": "https://www.learningtree.co.uk/courses/itil-strategy-certification/",
+      "publisher": "Learning Tree",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL5-STRATEGY"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-ilx-strategy",
+      "title": "ITIL Strategy Version 5",
+      "url": "https://www.ilxgroup.com/usa/training/itil/itil-strategy-version-5",
+      "publisher": "ILX Group",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL5-STRATEGY"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-asseco-transformation",
+      "title": "ITIL Transformation Version 5 in English",
+      "url": "https://academy.asseco.pl/en/training/itil-transformation-wersja-5-in-english/",
+      "publisher": "Asseco Academy",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL5-TRANSFORMATION"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-advisedskills-mop-foundation",
+      "title": "PRINCE2 Portfolio Management Foundation (formerly MoP)",
+      "url": "https://advisedskills.com/products/management-of-portfolios-mop-foundation",
+      "publisher": "Advised Skills",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MOP-FOUNDATION"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-dti-mop-foundation",
+      "title": "MoP Foundation",
+      "url": "https://www.dti.dk/courses/mop-foundation/k91885",
+      "publisher": "DTI / ILX",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MOP-FOUNDATION"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-pmo-mop-foundation",
+      "title": "MoP Foundation Certification",
+      "url": "https://training.houseofpmo.com/certified-pmo-courses/mop-certifications/mop-foundation-certification/",
+      "publisher": "PMO Learning",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MOP-FOUNDATION"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-pmo-mop-practitioner",
+      "title": "MoP Practitioner Certification",
+      "url": "https://training.houseofpmo.com/certified-pmo-courses/mop-certifications/mop-practitioner-certification/",
+      "publisher": "PMO Learning",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MOP-PRACTITIONER"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "pc35-pmpartners-mop-practitioner",
+      "title": "Management of Portfolios Foundation and Practitioner",
+      "url": "https://www.pm-partners.com.au/grouped-course/management-of-portfolios-mop-foundation-and-practitioner/",
+      "publisher": "PM Partners",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MOP-PRACTITIONER"
+      ],
+      "notes": "Public provider listing for a named credential course. Runtime/access/edition claims remain provider-reported; verify current syllabus, prerequisites, accreditation, region and booking terms before purchase."
+    },
+    {
+      "id": "peoplecert-prince2-portfolio-branding-faq",
+      "title": "PeopleCert general FAQ — PRINCE2 Portfolio Management branding transition",
+      "url": "https://www.peoplecert.org/pl/help-and-support/faq/",
+      "publisher": "PeopleCert",
+      "authority_class": 1,
+      "source_type": "official-policy",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MOP-FOUNDATION",
+        "PC-MOP-PRACTITIONER"
+      ],
+      "notes": "PeopleCert FAQ says the portfolio product branding changes to PRINCE2 Portfolio Management while current MoP exam/certificate names remain until a major update; recheck issuer wording."
+    },
+    {
+      "id": "pc35-oreilly-mop-context",
+      "title": "Management of Portfolios, Programmes, and Projects: a practical guide for leaders and decision-makers",
+      "url": "https://www.oreilly.com/library/view/management-of-portfolios/9780113318391/",
+      "publisher": "O’Reilly Media",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MOP-FOUNDATION",
+        "PC-MOP-PRACTITIONER"
+      ],
+      "notes": "December 2022, 180 pages, displayed reading time 6h55m. Includes a MoP chapter and wider framework context; supplemental background, not a current MoP exam syllabus or substitute for official material."
     }
   ]
 }

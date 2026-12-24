@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL Service (Version 5) Study Guide
@@ -88,12 +88,15 @@ A service reports its monthly availability target met, yet customers still exper
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181) — current scope and route. **About 10 minutes** to review. **10–12 hours** is published interactive course seat-time, not total preparation.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
-- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
+
+- [PeopleCert ITIL Service page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181) — official public scope and 10–12 hours interactive eLearning seat time; check current route and package.
+
+- [Asseco Academy: ITIL Service Version 5](https://academy.asseco.pl/en/training/itil-service-wersja-5-in-english/) — exact English course listing, three days/24 teaching hours. Confirm dates, access, prerequisites and exam package with the provider.
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181) — official route and eLearning terms.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
 
 **Related context, not exam scope:** [ISO/IEC 20000-1:2018 service-management overview](https://www.iso.org/standard/70636.html) — About 10 minutes; public abstract only; [Google SRE service-level objectives](https://sre.google/sre-book/service-level-objectives/) — About 20 minutes; engineering context, not issuer objectives.
-**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.

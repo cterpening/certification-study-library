@@ -6,55 +6,85 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # MoP Foundation Study Guide
 
+**Current issuer branding:** PeopleCert is moving portfolio-management product branding under PRINCE2. Its FAQ says the exam and certificate names remain MoP Foundation/Practitioner until a major update; check the issuer page for current branding.
+
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** This internal library key is not an issuer exam code.
 
-**Route:** No prerequisite shown; verify current MoP edition and candidate terms.
+**Route:** PeopleCert lists no prerequisite. The current product page uses PRINCE2 Portfolio Management branding while this guide keeps the MoP Foundation credential key; confirm current edition and candidate terms.
 
 **Current assessment summary:** 50 MCQ, 40 min, closed book, 50%.
 
-**Scope limit:** Public MoP Foundation summary only. ISO 21504 is related portfolio context and does not replace MoP terminology or define its syllabus.
+**Scope limit:** Public MoP Foundation topic summary only; the grouped map below is not a complete weighted syllabus. ISO 21504 is related context and does not replace MoP terminology or define its assessment.
 
 ## Objective map
 
 | Public topic area | Study focus |
 |---|---|
-| [Portfolio concepts and structure](#topic-1) | Explain portfolio purpose, components and governance at an organizational level. |
+| [Portfolio concepts and structure](#topic-1) | Describe portfolio management, the purpose of a portfolio and how its components are considered together. |
 | [Strategic alignment](#topic-2) | Relate portfolio choices to organizational strategy and intended outcomes. |
-| [Prioritization](#topic-3) | Compare initiatives using explicit value, risk, resource and dependency criteria. |
-| [Portfolio oversight](#topic-4) | Explain how portfolio information supports decisions, balancing and review. |
+| [Prioritization](#topic-3) | Compare initiatives using value, risk, resources and dependencies. |
+| [Risk management](#topic-4) | Identify portfolio-level uncertainty and how it can affect strategic outcomes. |
+| [Benefits management](#topic-5) | Describe how intended benefits are identified, tracked and reviewed across the portfolio. |
+| [Governance and compliance](#topic-6) | Explain portfolio decision rights, oversight and relevant compliance responsibilities. |
+| [Portfolio planning and delivery](#topic-7) | Relate portfolio plans, sequencing and delivery oversight to organizational capacity and strategy. |
+| [Change and resource management](#topic-8) | Consider organizational change and shared resource capacity when balancing portfolio components. |
 
 ## Topic 1: Portfolio concepts and structure
 
-Explain portfolio purpose, components and governance at an organizational level.
+Describe portfolio management, the purpose of a portfolio and how its components are considered together.
 
-**Practice:** Compare four initiatives for two available funding slots using strategic contribution, benefits, risk and capacity.
+**Practice:** Explain why several proposals should be assessed as a portfolio rather than as isolated projects.
 
 ## Topic 2: Strategic alignment
 
 Relate portfolio choices to organizational strategy and intended outcomes.
 
-**Practice:** Map one initiative to organizational strategy and state the evidence that supports the alignment.
+**Practice:** Map an initiative to a strategic objective and name evidence that supports the link.
 
 ## Topic 3: Prioritization
 
-Compare initiatives using explicit value, risk, resource and dependency criteria.
+Compare initiatives using value, risk, resources and dependencies.
 
-**Practice:** A dependency makes a high-value initiative infeasible this quarter. Explain prioritization and deferral conditions.
+**Practice:** Only two initiatives can start this quarter. Explain the criteria and trade-offs behind the selection.
 
-## Topic 4: Portfolio oversight
+## Topic 4: Risk management
 
-Explain how portfolio information supports decisions, balancing and review.
+Identify portfolio-level uncertainty and how it can affect strategic outcomes.
 
-**Practice:** Separate portfolio oversight from programme coordination and project scheduling in a simple diagram.
+**Practice:** A shared supplier threatens several initiatives. Record exposure, decision owner and an appropriate response.
 
-> **Related item:** The PeopleCert FAQ provides current route and lifecycle context; it does not expand the public scope map.
+## Topic 5: Benefits management
+
+Describe how intended benefits are identified, tracked and reviewed across the portfolio.
+
+**Practice:** A project reports completion but expected benefits have not appeared. Identify the evidence and owner for follow-up.
+
+## Topic 6: Governance and compliance
+
+Explain portfolio decision rights, oversight and relevant compliance responsibilities.
+
+**Practice:** A proposal has sponsor support but no agreed approval route. Identify the governance decision and required evidence.
+
+## Topic 7: Portfolio planning and delivery
+
+Relate portfolio plans, sequencing and delivery oversight to organizational capacity and strategy.
+
+**Practice:** A dependency moves a key milestone. Explain how the portfolio plan and decision forum should be updated.
+
+## Topic 8: Change and resource management
+
+Consider organizational change and shared resource capacity when balancing portfolio components.
+
+**Practice:** Two initiatives need the same specialists. State the capacity trade-off and how affected stakeholders should be engaged.
+
+> **Related item:** [ISO 21504:2022 portfolio-management overview](https://www.iso.org/standard/82867.html) is public portfolio context and does not define the MoP assessment or expand its scope map.
 
 > **About related items:** A related item supplies useful context and does not expand the public objective map.
 
@@ -88,11 +118,15 @@ An organization has funding for only two of four proposed initiatives. Compare s
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-foundation-2644) — current scope, edition and exam details. **About 10 minutes** to review. No publisher course runtime was found in this review.
-- [PeopleCert credential family](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/mop-4) — distinguish the current family and edition. **About 10 minutes**; family listing does not replace the specific syllabus.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**Related context, not exam scope:** [ISO 21504:2022 portfolio-management overview](https://www.iso.org/standard/82867.html) — About 10 minutes; public abstract only.
-**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+- [PeopleCert MoP Foundation page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-foundation-2644) — authoritative public topic summary, prerequisite and assessment. Current page also uses PRINCE2 Portfolio Management branding.
+
+- [Advised Skills: PRINCE2 Portfolio Management Foundation (formerly MoP)](https://advisedskills.com/products/management-of-portfolios-mop-foundation) — exact Foundation course and MoP Foundation PeopleCert voucher; two days/16 hours, live online or classroom, no prerequisite. The provider page carries the current PRINCE2 Portfolio Management brand; confirm edition and local access.
+- [DTI/ILX: MoP Foundation](https://www.dti.dk/courses/mop-foundation/k91885) — exact accredited self-paced route; official manual, exam and tutor support are listed, with about 12 hours and 365-day access on this regional English/Danish listing.
+- [O’Reilly: Management of Portfolios, Programmes, and Projects](https://www.oreilly.com/library/view/management-of-portfolios/9780113318391/) — 2022 book with a MoP chapter plus MSP, P3O, MoV, M_o_R and PRINCE2 context; displayed reading time is 6h55m, subscription access. Useful background, not a current MoP exam guide or substitute for official materials.
+- [PMO Learning: MoP Foundation](https://training.houseofpmo.com/certified-pmo-courses/mop-certifications/mop-foundation-certification/) — exact three-day course listing with two hours of pre-reading and a PeopleCert exam. Check current availability and package terms.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.

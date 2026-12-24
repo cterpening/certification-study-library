@@ -8486,11 +8486,12 @@ Resource details from the [PC-ITIL5-AIG guide](../guides/pc-itil5-aig-itil-ai-go
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-ai-governance-version-5-4234) — current identity, public scope and terms. PeopleCert publishes 8 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
-- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+- [QA: ITIL AI Governance (Version 5)](https://www.qa.com/course-catalogue/courses/itil-ai-governance-version-5-itil5aig/?learningMethod=Virtual) — exact ITIL5AIG course, two-day virtual instructor-led, exam included, no prerequisite listed. Its outline names governance, AI risks and controls, the ITIL AI Governance Improvement Model, regulation, accountability and oversight. Commercial; page update date was not shown.
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-ai-governance-version-5-4234) — official 8-hour interactive eLearning and assessment details; training is optional for this extension module.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
 
 ### PC-ITIL5-BRIDGE — ITIL Foundation Bridge (Version 5)
 
@@ -8498,11 +8499,15 @@ Resource details from the [PC-ITIL5-BRIDGE guide](../guides/pc-itil5-bridge-itil
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-foundation-bridge-version-5-4158) — current identity, public scope and terms. PeopleCert describes a one-day bridge course and short assessment; verify current eligibility, route and voucher terms.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
-- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+- [PeopleCert Foundation Bridge page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-foundation-bridge-version-5-4158) — authoritative eligibility, assessment and retirement terms; check candidate-specific training-proof wording before booking.
+
+- [Learning Tree: ITIL Version 5 Foundation Bridge](https://www.learningtree.com/courses/itil-version-five-foundation-bridge-training/) — exact one-day live/online course; English and exam voucher are listed. Confirm the candidate’s eligible ITIL 4 credential and regional route before purchase.
+- [ILX: Foundation Bridge Version 5](https://www.ilxgroup.com/uk/training/itil/itil-foundation-bridge-version-5) — exact course listing; runtime and regional access were not established in the checked public page.
+- PeopleCert schedules final retirement of the Bridge module for 31 December 2027; voucher validity dates remain unannounced. Verify availability before booking.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
 
 ### PC-ITIL5-EXP — ITIL Experience (Version 5)
 
@@ -8510,11 +8515,12 @@ Resource details from the [PC-ITIL5-EXP guide](../guides/pc-itil5-exp-itil-exper
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177) — current identity, public scope and terms. PeopleCert publishes 10–12 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
-- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177) — official interactive eLearning, 10–12 hours seat time; this excludes separate study and exam preparation.
+- [Advised Skills: ITIL Experience Version 5](https://advisedskills.com/products/itil-experience-version-5) — exact three-day accredited course listing with exam voucher and eBook. Verify current schedule, prior credential and training-proof requirements.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
 
 ### PC-ITIL5-PROD — ITIL Product (Version 5)
 
@@ -8522,11 +8528,13 @@ Resource details from the [PC-ITIL5-PROD guide](../guides/pc-itil5-prod-itil-pro
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179) — current identity, public scope and terms. PeopleCert publishes 10–12 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
-- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+- [PeopleCert ITIL Product page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179) — official public scope and 10–12 hours interactive eLearning seat time; separate preparation is not included in that figure.
+
+- [Learning Tree: ITIL Product Version Five](https://www.learningtree.com/courses/itil-product-version-five-training/) — exact three-day course listing with exam voucher. Regional delivery and current edition should be confirmed.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
 
 ### PANW-EPM-ENGINEER — Palo Alto Networks Certified Endpoint Privilege Manager Engineer
 
@@ -8769,77 +8777,101 @@ This is a curated starting point, not a complete list.
 
 Resource details from the [PC-ITIL5-MPT guide](../guides/pc-itil5-mpt-itil-managing-professional-transition-version-5.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-managing-professional-transition-version-5-4227) — current scope and route. **About 10 minutes** to review. **20–24 hours** is published interactive course seat-time, not total preparation.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
-- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+- [PeopleCert Managing Professional Transition page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-managing-professional-transition-version-5-4227) — official designation eligibility, two exam components and 20–24 hours interactive course seat time. Components may be scheduled separately and taken in either order.
+
+- [Learning Tree: Managing Professional Transition Version 5](https://www.learningtree.com/courses/itil-managing-professional-transition-version-five/) — exact five-day course listing with two exams. Eligibility is restricted to specified existing ITIL designations; verify it with PeopleCert before enrolling.
+- [PeopleCert official page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-managing-professional-transition-version-5-4227) — official route, two assessments and 20–24 hours interactive eLearning seat time. The two exams can be booked separately and taken in either order.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
 
 ### PC-ITIL5-SERVICE — ITIL Service (Version 5)
 
 Resource details from the [PC-ITIL5-SERVICE guide](../guides/pc-itil5-service-itil-service-version-5.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181) — current scope and route. **About 10 minutes** to review. **10–12 hours** is published interactive course seat-time, not total preparation.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
-- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+- [PeopleCert ITIL Service page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181) — official public scope and 10–12 hours interactive eLearning seat time; check current route and package.
+
+- [Asseco Academy: ITIL Service Version 5](https://academy.asseco.pl/en/training/itil-service-wersja-5-in-english/) — exact English course listing, three days/24 teaching hours. Confirm dates, access, prerequisites and exam package with the provider.
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181) — official route and eLearning terms.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
+
+**Related context, not exam scope:** [ISO/IEC 20000-1:2018 service-management overview](https://www.iso.org/standard/70636.html) — About 10 minutes; public abstract only; [Google SRE service-level objectives](https://sre.google/sre-book/service-level-objectives/) — About 20 minutes; engineering context, not issuer objectives.
 
 ### PC-ITIL5-STRATEGY — ITIL Strategy (Version 5)
 
 Resource details from the [PC-ITIL5-STRATEGY guide](../guides/pc-itil5-strategy-itil-strategy-version-5.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-strategy-version-5-4175) — current scope and route. **About 10 minutes** to review. **10–12 hours** is published interactive course seat-time, not total preparation.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
-- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+- [PeopleCert ITIL Strategy page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-strategy-version-5-4175) — official public scope and 10–12 hours interactive eLearning seat time.
+
+- [Learning Tree: ITIL Strategy Certification](https://www.learningtree.co.uk/courses/itil-strategy-certification/) — exact two-day course listing focused on the Strategy Management Model; check delivery region and current schedule.
+- [ILX: ITIL Strategy Version 5](https://www.ilxgroup.com/usa/training/itil/itil-strategy-version-5) — exact two-day live virtual listing. At the 2026-12-24 check, its eLearning option was pre-order for a January 2027 release, so that option was not yet available.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
+
+**Related context, not exam scope:** [UK Government Orange Book risk principles](https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts) — About 20 minutes; UK Government-specific governance context.
 
 ### PC-ITIL5-TRANSFORMATION — ITIL Transformation (Version 5)
 
 Resource details from the [PC-ITIL5-TRANSFORMATION guide](../guides/pc-itil5-transformation-itil-transformation-version-5.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173) — current scope and route. **About 10 minutes** to review. **10–12 hours** is published interactive course seat-time, not total preparation.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
-- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+- [PeopleCert ITIL Transformation page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173) — official public scope and 10–12 hours interactive eLearning seat time.
+
+- [Asseco Academy: ITIL Transformation Version 5](https://academy.asseco.pl/en/training/itil-transformation-wersja-5-in-english/) — exact English course listing, three days/24 hours. Verify schedule, prerequisites and exam package.
+- [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173) — official route and interactive eLearning terms.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
+
+**Related context, not exam scope:** [ISO/IEC 20000-1:2018 service-management overview](https://www.iso.org/standard/70636.html) — About 10 minutes; public abstract only.
 
 ### PC-MOP-FOUNDATION — MoP Foundation
 
 Resource details from the [PC-MOP-FOUNDATION guide](../guides/pc-mop-foundation-mop-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-foundation-2644) — current scope, edition and exam details. **About 10 minutes** to review. No publisher course runtime was found in this review.
-- [PeopleCert credential family](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/mop-4) — distinguish the current family and edition. **About 10 minutes**; family listing does not replace the specific syllabus.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+- [PeopleCert MoP Foundation page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-foundation-2644) — authoritative public topic summary, prerequisite and assessment. Current page also uses PRINCE2 Portfolio Management branding.
+
+- [Advised Skills: PRINCE2 Portfolio Management Foundation (formerly MoP)](https://advisedskills.com/products/management-of-portfolios-mop-foundation) — exact Foundation course and MoP Foundation PeopleCert voucher; two days/16 hours, live online or classroom, no prerequisite. The provider page carries the current PRINCE2 Portfolio Management brand; confirm edition and local access.
+- [DTI/ILX: MoP Foundation](https://www.dti.dk/courses/mop-foundation/k91885) — exact accredited self-paced route; official manual, exam and tutor support are listed, with about 12 hours and 365-day access on this regional English/Danish listing.
+- [O’Reilly: Management of Portfolios, Programmes, and Projects](https://www.oreilly.com/library/view/management-of-portfolios/9780113318391/) — 2022 book with a MoP chapter plus MSP, P3O, MoV, M_o_R and PRINCE2 context; displayed reading time is 6h55m, subscription access. Useful background, not a current MoP exam guide or substitute for official materials.
+- [PMO Learning: MoP Foundation](https://training.houseofpmo.com/certified-pmo-courses/mop-certifications/mop-foundation-certification/) — exact three-day course listing with two hours of pre-reading and a PeopleCert exam. Check current availability and package terms.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
 
 ### PC-MOP-PRACTITIONER — MoP Practitioner
 
 Resource details from the [PC-MOP-PRACTITIONER guide](../guides/pc-mop-practitioner-mop-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-practitioner-2646) — current scope, edition and exam details. **About 10 minutes** to review. No publisher course runtime was found in this review.
-- [PeopleCert credential family](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/mop-4) — distinguish the current family and edition. **About 10 minutes**; family listing does not replace the specific syllabus.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+- [PeopleCert MoP Practitioner page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-practitioner-2646) — authoritative public topic summary, Foundation prerequisite and exam format. Confirm the correct Practitioner learner kit because one page statement appears to describe Foundation materials.
+
+- [O’Reilly: Management of Portfolios, Programmes, and Projects](https://www.oreilly.com/library/view/management-of-portfolios/9780113318391/) — 2022 book with a MoP chapter plus MSP, P3O, MoV, M_o_R and PRINCE2 context; displayed reading time is 6h55m, subscription access. Useful background, not a current MoP exam guide or substitute for official materials.
+- [PMO Learning: MoP Practitioner](https://training.houseofpmo.com/certified-pmo-courses/mop-certifications/mop-practitioner-certification/) — exact two-day live virtual/in-house course listing, two hours of pre-reading, practice exam and voucher; MoP Foundation required. Confirm whether the manual is included or must be obtained separately.
+- [PM Partners: MoP Foundation and Practitioner](https://www.pm-partners.com.au/grouped-course/management-of-portfolios-mop-foundation-and-practitioner/) — exact Practitioner course route listed as two days with an exam voucher; Australian provider/delivery context, so verify regional availability.
+- PeopleCert’s page uses current PRINCE2 Portfolio Management Practitioner branding while retaining the MoP exam key in this library. Its Practitioner page contains a likely Foundation-material copy error; confirm the correct Practitioner learner kit with the provider.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
 
 ### PC-MOR3-FOUNDATION — M_o_R Foundation (3rd edition)
 

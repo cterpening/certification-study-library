@@ -93182,6 +93182,260 @@
       "error": ""
     },
     {
+      "id": "pc35-advisedskills-experience",
+      "url": "https://advisedskills.com/products/itil-experience-version-5",
+      "checked_at": "2026-12-24T15:16:40+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://advisedskills.com/products/itil-experience-version-5",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "ITIL® Experience (Version 5) Course with Exam",
+      "canonical_url": "https://advisedskills.com/products/itil-experience-version-5",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "ab4ae66ba10d72fc21446e851b6fd9dbfd7718e9db0c1df978ff4dba63184e94",
+      "error": ""
+    },
+    {
+      "id": "pc35-advisedskills-mop-foundation",
+      "url": "https://advisedskills.com/products/management-of-portfolios-mop-foundation",
+      "checked_at": "2026-12-24T15:16:41+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://advisedskills.com/products/management-of-portfolios-mop-foundation",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "PRINCE2® Portfolio Management Foundation Course (formerly MoP®)",
+      "canonical_url": "https://advisedskills.com/products/management-of-portfolios-mop-foundation",
+      "duration_signals": [
+        "40 minutes"
+      ],
+      "signal_fingerprint": "8fed7a2d8de2a2709edc4564013ff5e338b4ee93d6f6a75fb504b3ec5f450238",
+      "error": ""
+    },
+    {
+      "id": "pc35-asseco-service",
+      "url": "https://academy.asseco.pl/en/training/itil-service-wersja-5-in-english/",
+      "checked_at": "2026-12-24T15:16:40+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://academy.asseco.pl/en/training/itil-service-wersja-5-in-english/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "ITIL® Service (wersja 5) in English - Asseco Academy",
+      "canonical_url": "https://academy.asseco.pl/training/itil-service-wersja-5-in-english/",
+      "duration_signals": [
+        "113 minutes",
+        "90 minutes"
+      ],
+      "signal_fingerprint": "d37271a2c885745df6f015d0c606fd1ab332827911a5e8ac9fba9dd29bf379ed",
+      "error": ""
+    },
+    {
+      "id": "pc35-asseco-transformation",
+      "url": "https://academy.asseco.pl/en/training/itil-transformation-wersja-5-in-english/",
+      "checked_at": "2026-12-24T15:16:41+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://academy.asseco.pl/en/training/itil-transformation-wersja-5-in-english/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "ITIL® Transformation (wersja 5) in English - Asseco Academy",
+      "canonical_url": "https://academy.asseco.pl/training/itil-transformation-wersja-5-in-english/",
+      "duration_signals": [
+        "113 minutes",
+        "90 minutes"
+      ],
+      "signal_fingerprint": "7ca7c4b1ff76dc9a07217e773c39872283ba340be7ebd0bd1ffa20da7a2db251",
+      "error": ""
+    },
+    {
+      "id": "pc35-dti-mop-foundation",
+      "url": "https://www.dti.dk/courses/mop-foundation/k91885",
+      "checked_at": "2026-12-24T15:16:41+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.dti.dk/courses/mop-foundation/k91885",
+      "content_type": "text/html; Charset=ISO-8859-1",
+      "page_title": "MoP® Foundation",
+      "canonical_url": "https://www.dti.dk/courses/mop-foundation/k91885",
+      "duration_signals": [
+        "40 minutes",
+        "48 hours",
+        "approximately 12 hours"
+      ],
+      "signal_fingerprint": "a7d4a67842e823c7d471fc4e806d7cf3f946fca4ac28e66e8527f66ca732c3ce",
+      "error": ""
+    },
+    {
+      "id": "pc35-ilx-bridge",
+      "url": "https://www.ilxgroup.com/uk/training/itil/itil-foundation-bridge-version-5",
+      "checked_at": "2026-12-24T15:16:40+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.ilxgroup.com/uk/training/itil/itil-foundation-bridge-version-5",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "ITIL Foundation Bridge Version 5 | Training & Exam",
+      "canonical_url": "https://www.ilxgroup.com/uk/training/itil/itil-foundation-bridge-version-5",
+      "duration_signals": [
+        "30 minutes"
+      ],
+      "signal_fingerprint": "a71de725d26f2c5920c371a2960c64ab907c437fbda4ba05fca70427d78923d3",
+      "error": ""
+    },
+    {
+      "id": "pc35-ilx-strategy",
+      "url": "https://www.ilxgroup.com/usa/training/itil/itil-strategy-version-5",
+      "checked_at": "2026-12-24T15:16:40+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.ilxgroup.com/usa/training/itil/itil-strategy-version-5",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "ITIL® Strategy (Version 5) course",
+      "canonical_url": "https://www.ilxgroup.com/usa/training/itil/itil-strategy-version-5",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "ffeb490b30a0a63a90dcf4626e4f9bb2a49406b12abbdafdcc44694a9e767a52",
+      "error": ""
+    },
+    {
+      "id": "pc35-learningtree-bridge",
+      "url": "https://www.learningtree.com/courses/itil-version-five-foundation-bridge-training/",
+      "checked_at": "2026-12-24T15:16:40+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.learningtree.com/courses/itil-version-five-foundation-bridge-training/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "ITIL® (Version 5) Foundation Bridge Training | Learning Tree",
+      "canonical_url": "https://www.learningtree.com/courses/itil-version-five-foundation-bridge-training/",
+      "duration_signals": [],
+      "signal_fingerprint": "e42fa82a48bc1861d867a2088b33bc70cc5080088b8be2df7f203b564005819a",
+      "error": ""
+    },
+    {
+      "id": "pc35-learningtree-mpt",
+      "url": "https://www.learningtree.com/courses/itil-managing-professional-transition-version-five/",
+      "checked_at": "2026-12-24T15:16:40+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.learningtree.com/courses/itil-managing-professional-transition-version-five/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "ITIL® Managing Professional Transition (Version 5) Certification Training | Learning Tree",
+      "canonical_url": "https://www.learningtree.com/courses/itil-managing-professional-transition-version-five/",
+      "duration_signals": [],
+      "signal_fingerprint": "50622d7ccf177a68be3195a92aa0d190fd08621a9d20c9bb6e800eb6322cd2bd",
+      "error": ""
+    },
+    {
+      "id": "pc35-learningtree-product",
+      "url": "https://www.learningtree.com/courses/itil-product-version-five-training/",
+      "checked_at": "2026-12-24T15:16:40+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.learningtree.com/courses/itil-product-version-five-training/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "ITIL® Product (Version 5) Certification Training | Learning Tree",
+      "canonical_url": "https://www.learningtree.com/courses/itil-product-version-five-training/",
+      "duration_signals": [],
+      "signal_fingerprint": "1022a61b1bb421e46c03a5036a3d147eb8cfa437624543594b786ba4d6524815",
+      "error": ""
+    },
+    {
+      "id": "pc35-learningtree-strategy",
+      "url": "https://www.learningtree.co.uk/courses/itil-strategy-certification/",
+      "checked_at": "2026-12-24T15:16:40+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.learningtree.co.uk/courses/itil-strategy-certification/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "ITIL® Strategy (Version 5) Certification Training | Learning Tree",
+      "canonical_url": "https://www.learningtree.co.uk/courses/itil-strategy-certification/",
+      "duration_signals": [],
+      "signal_fingerprint": "e13c2f5c5e9d1d41c07dbe562e2829c0b7b07b73d5f6bec7180156a151abc5b6",
+      "error": ""
+    },
+    {
+      "id": "pc35-oreilly-mop-context",
+      "url": "https://www.oreilly.com/library/view/management-of-portfolios/9780113318391/",
+      "checked_at": "2026-12-24T15:18:42+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/library/view/management-of-portfolios/9780113318391/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "pc35-pmo-mop-foundation",
+      "url": "https://training.houseofpmo.com/certified-pmo-courses/mop-certifications/mop-foundation-certification/",
+      "checked_at": "2026-12-24T15:16:41+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.houseofpmo.com/certified-pmo-courses/mop-certifications/mop-foundation-certification/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "MoP Foundation Training from PMO Learning - Classroom and Virtual",
+      "canonical_url": "https://training.houseofpmo.com/certified-pmo-courses/mop-certifications/mop-foundation-certification/",
+      "duration_signals": [
+        "2 hours",
+        "40 Minutes",
+        "40 minutes"
+      ],
+      "signal_fingerprint": "f23e262c86102fdc91c2a3b6bd9a23b4d884891905939e44778e94886abc47a3",
+      "error": ""
+    },
+    {
+      "id": "pc35-pmo-mop-practitioner",
+      "url": "https://training.houseofpmo.com/certified-pmo-courses/mop-certifications/mop-practitioner-certification/",
+      "checked_at": "2026-12-24T15:16:41+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.houseofpmo.com/certified-pmo-courses/mop-certifications/mop-practitioner-certification/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "MoP Practitioner Training from PMO Learning - Classroom and Virtual",
+      "canonical_url": "https://training.houseofpmo.com/certified-pmo-courses/mop-certifications/mop-practitioner-certification/",
+      "duration_signals": [
+        "180 minutes",
+        "2 hours",
+        "3 hour"
+      ],
+      "signal_fingerprint": "2fe3e136a923efea11ce0633111512a02653d676fd2b9edea2e4e52dad1cd1d1",
+      "error": ""
+    },
+    {
+      "id": "pc35-pmpartners-mop-practitioner",
+      "url": "https://www.pm-partners.com.au/grouped-course/management-of-portfolios-mop-foundation-and-practitioner/",
+      "checked_at": "2026-12-24T15:16:41+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.pm-partners.com.au/grouped-course/management-of-portfolios-mop-foundation-and-practitioner/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Management of Portfolios (MoP®) Courses | PM Partners",
+      "canonical_url": "https://www.pm-partners.com.au/grouped-course/management-of-portfolios-mop-foundation-and-practitioner/",
+      "duration_signals": [
+        "3 hours",
+        "40 minutes",
+        "72 hours"
+      ],
+      "signal_fingerprint": "74b707e8af688491b93176529af3ca3effeea3df5544e5a19ee37bb0a582adcc",
+      "error": ""
+    },
+    {
+      "id": "pc35-qa-itil5-aig",
+      "url": "https://www.qa.com/course-catalogue/courses/itil-ai-governance-version-5-itil5aig/?learningMethod=Virtual",
+      "checked_at": "2026-12-24T15:16:40+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.qa.com/course-catalogue/courses/itil-ai-governance-version-5-itil5aig/?learningMethod=Virtual",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "ITIL AI Governance (Version 5) (ITIL5AIG)",
+      "canonical_url": "https://www.qa.com/course-catalogue/courses/itil-ai-governance-version-5-itil5aig/",
+      "duration_signals": [],
+      "signal_fingerprint": "1dbb5a186cf2e1b2f452d72f19d5affb977a15992be88793a63554488e92da07",
+      "error": ""
+    },
+    {
       "id": "pcad-31-02-syllabus",
       "url": "https://pythoninstitute.org/pcad-exam-syllabus",
       "checked_at": "2026-10-29T04:23:18+00:00",
@@ -95165,6 +95419,29 @@
         "48 hours"
       ],
       "signal_fingerprint": "c57b52646dc228142c775948aba7080c2a5006a7a3461d21dd461c9d4d6f697d",
+      "error": ""
+    },
+    {
+      "id": "peoplecert-prince2-portfolio-branding-faq",
+      "url": "https://www.peoplecert.org/pl/help-and-support/faq/",
+      "checked_at": "2026-12-24T15:16:41+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.peoplecert.org/pl/help-and-support/faq/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "FAQs | PeopleCert",
+      "canonical_url": "https://www.peoplecert.org/help-and-support/FAQ",
+      "duration_signals": [
+        "15 minutes",
+        "2 hours",
+        "24 hours",
+        "4 hours",
+        "48 hours",
+        "60 minutes",
+        "72 hours",
+        "75 minutes"
+      ],
+      "signal_fingerprint": "a334277686937f273b0a2664c56aa8fc4e74371f62ac0a9b5762532e2577e37c",
       "error": ""
     },
     {

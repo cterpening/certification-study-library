@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL Managing Professional Transition (Version 5) Study Guide
@@ -88,11 +88,13 @@ Transition planning must first verify the candidate’s eligible prior designati
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-managing-professional-transition-version-5-4227) — current scope and route. **About 10 minutes** to review. **20–24 hours** is published interactive course seat-time, not total preparation.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
-- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
+- [PeopleCert Managing Professional Transition page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-managing-professional-transition-version-5-4227) — official designation eligibility, two exam components and 20–24 hours interactive course seat time. Components may be scheduled separately and taken in either order.
+
+- [Learning Tree: Managing Professional Transition Version 5](https://www.learningtree.com/courses/itil-managing-professional-transition-version-five/) — exact five-day course listing with two exams. Eligibility is restricted to specified existing ITIL designations; verify it with PeopleCert before enrolling.
+- [PeopleCert official page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-managing-professional-transition-version-5-4227) — official route, two assessments and 20–24 hours interactive eLearning seat time. The two exams can be booked separately and taken in either order.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.

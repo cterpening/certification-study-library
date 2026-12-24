@@ -6,18 +6,18 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL Foundation Bridge (Version 5) Study Guide
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The linked PeopleCert page is authoritative. This local identifier is not an issuer exam code.
 
-**Route and lifecycle:** Distinct upgrade assessment for holders of eligible ITIL 4 credentials, not the general ITIL Foundation (Version 5) exam. PeopleCert schedules final retirement for 2027-12-31.
+**Route and lifecycle:** Distinct upgrade assessment for holders of eligible ITIL 4 credentials, not the general ITIL Foundation (Version 5) exam. PeopleCert schedules final retirement for 2027-12-31; voucher validity dates are still unannounced.
 
-**Assessment summary:** 20 multiple-choice questions, 30 minutes, closed book, 65%; a one-day bridge route. Retirement is scheduled for 2027-12-31; voucher validity remains unannounced.
+**Assessment summary:** 20 multiple-choice questions, 30 minutes, closed book, 65%; a one-day bridge route. Final retirement is scheduled for 2027-12-31; voucher validity remains unannounced.
 
 **Scope limit:** This is an upgrade assessment for eligible ITIL 4 holders, not the general Foundation (Version 5) exam.
 
@@ -128,8 +128,12 @@ An eligible ITIL 4 holder wants the Version 5 Foundation badge. First verify tha
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-foundation-bridge-version-5-4158) — current identity, public scope and terms. PeopleCert describes a one-day bridge course and short assessment; verify current eligibility, route and voucher terms.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
-- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+- [PeopleCert Foundation Bridge page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-foundation-bridge-version-5-4158) — authoritative eligibility, assessment and retirement terms; check candidate-specific training-proof wording before booking.
+
+- [Learning Tree: ITIL Version 5 Foundation Bridge](https://www.learningtree.com/courses/itil-version-five-foundation-bridge-training/) — exact one-day live/online course; English and exam voucher are listed. Confirm the candidate’s eligible ITIL 4 credential and regional route before purchase.
+- [ILX: Foundation Bridge Version 5](https://www.ilxgroup.com/uk/training/itil/itil-foundation-bridge-version-5) — exact course listing; runtime and regional access were not established in the checked public page.
+- PeopleCert schedules final retirement of the Bridge module for 31 December 2027; voucher validity dates remain unannounced. Verify availability before booking.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.

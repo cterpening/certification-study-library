@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL Strategy (Version 5) Study Guide
@@ -40,7 +40,9 @@ Use the issuer’s strategy development sequence to gather context, interpret it
 
 Connect strategic intent to operating-model choices, organizational capabilities and service outcomes.
 
-**Practice:** A strategy requires a new operating model. Identify capability gaps, dependencies, ownership and how implementation progress links to outcomes.
+The official model also names an implementation cycle: plan, execute, synthesize and reflect. Use these labels for implementation review without inferring additional stages or exam weights.
+
+**Practice:** Plan an implementation, define what evidence to gather during execution, synthesize the result, and reflect on what should change next.
 
 ## Topic 3: Governance, risk and sustainability
 
@@ -88,12 +90,15 @@ A fictional organization plans to add an AI-supported service but has uncertain 
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-strategy-version-5-4175) — current scope and route. **About 10 minutes** to review. **10–12 hours** is published interactive course seat-time, not total preparation.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
-- Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
+
+- [PeopleCert ITIL Strategy page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-strategy-version-5-4175) — official public scope and 10–12 hours interactive eLearning seat time.
+
+- [Learning Tree: ITIL Strategy Certification](https://www.learningtree.co.uk/courses/itil-strategy-certification/) — exact two-day course listing focused on the Strategy Management Model; check delivery region and current schedule.
+- [ILX: ITIL Strategy Version 5](https://www.ilxgroup.com/usa/training/itil/itil-strategy-version-5) — exact two-day live virtual listing. At the 2026-12-24 check, its eLearning option was pre-order for a January 2027 release, so that option was not yet available.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
 
 **Related context, not exam scope:** [UK Government Orange Book risk principles](https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts) — About 20 minutes; UK Government-specific governance context.
-**VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.

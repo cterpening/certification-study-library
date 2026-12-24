@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # ITIL Product (Version 5) Study Guide
@@ -136,8 +136,10 @@ A roadmap prioritizes feature delivery while operations lack observability and c
 
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179) — current identity, public scope and terms. PeopleCert publishes 10–12 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
-- [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
-- Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking provider descriptions and terms; it is not course seat time or study time.
 
-**VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.
+- [PeopleCert ITIL Product page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179) — official public scope and 10–12 hours interactive eLearning seat time; separate preparation is not included in that figure.
+
+- [Learning Tree: ITIL Product Version Five](https://www.learningtree.com/courses/itil-product-version-five-training/) — exact three-day course listing with exam voucher. Regional delivery and current edition should be confirmed.
+
+**VERIFY CURRENT** edition, prerequisite, course availability, assessment, language, training proof and regional terms before booking.
