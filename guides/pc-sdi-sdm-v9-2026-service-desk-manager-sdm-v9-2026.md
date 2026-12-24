@@ -6,20 +6,20 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Service Desk Manager SDM v9 (2026) Study Guide
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** This internal library key is not an issuer exam code.
 
-**Scope limit:** Current manager qualification identity; detailed public objective map not captured. Do not infer topics from SDA or v8.
+**Scope limit:** PeopleCert publishes SDM v9 learning themes for service desk purpose and standards/ethics, customer and employee experience, team leadership, performance and continual improvement, CSFs/KPIs/metrics, and ITSM practice/process/procedure distinctions. These are public themes, not a complete weighted blueprint. Do not import SDA or v8 objectives.
 
-**Route:** Verify current course and evidence route directly.
+**Route:** PeopleCert currently describes a remote exam option up to one year after the course; treat this as course-related timing, not an additional certification prerequisite. **VERIFY CURRENT** course route and timing directly.
 
-**Assessment:** Not captured; verify current issuer terms.
+**Assessment:** PeopleCert currently lists 80 multiple-choice questions, 90 minutes, closed book, English and 65% minimum pass; it also displays a higher-mastery threshold of 70/80 (87%). **VERIFY CURRENT** all terms before booking.
 
 This is a limited guide based on the public issuer summary. It does not claim a complete weighted syllabus. Confirm current terms and obtain the official learner materials before relying on exact exam coverage.
 
@@ -27,16 +27,17 @@ This is a limited guide based on the public issuer summary. It does not claim a 
 
 ## Objective map
 
-| Issuer summary area | Guide focus |
+| Published v9 learning theme | Study focus |
 |---|---|
-| [Manager scope and service outcomes](#topic-1) | The current SDI v9 manager page establishes the credential identity, but the research packet did not capture a public objective map. This guide therefore offers service-desk management context only and must not be treated as a complete v9 syllabus. Start by defining outcomes, service boundaries, customers and governance responsibilities. |
-| [Capacity, skills and workforce decisions](#topic-2) | Capacity planning should connect demand patterns, skill mix, coverage and forecast uncertainty. Separate workload volume from complexity and ensure escalation skills are available during required coverage. Staffing decisions should also account for training, wellbeing and continuity. |
-| [Performance, quality and continual improvement](#topic-3) | A manager should interpret measures as signals, not substitutes for judgment. Define numerator, denominator, exclusions, source and time window. Combine speed, resolution quality, user outcomes and risk; inspect segments so an aggregate does not hide a harmed group. |
-| [Governance, risk and leadership](#topic-4) | Service-desk leaders coordinate service ownership, escalation, knowledge, access and change boundaries. Make decision rights and risk thresholds explicit, and communicate exceptions with evidence. People leadership includes coaching and learning from errors; blame can suppress reporting and weaken service reliability. |
+| [Service desk purpose, scope and standards](#topic-1) | The issuer names service-desk purpose, activities and requirements, industry standards, and service/support ethics. Define service boundaries and responsibilities, and make ethical constraints explicit in decisions. |
+| [Customer and employee experience; team leadership](#topic-2) | Public themes include customer and employee experience and leadership of motivated, resilient, high-performing teams. Balance service outcomes with sustainable workload, clear communication, capability and staff wellbeing. |
+| [Performance, CSFs, KPIs and continual improvement](#topic-3) | The page names management and improvement of performance, continual service improvement, critical success factors, KPIs, metrics and success criteria. Define measures and decision use; review segments and unintended effects rather than optimizing a single number. |
+| [ITSM objectives and practice/process/procedure distinctions](#topic-4) | The issuer distinguishes ITSM objectives, practices, processes and procedures. Explain the purpose of each level and how a repeatable process and local procedures support the intended practice without confusing the terms. |
 
+These are public learning themes, not a complete weighted blueprint. Do not infer exam weights or organizational metric thresholds from the summary.
 ## Topic 1: Manager scope and service outcomes
 
-The current SDI v9 manager page establishes the credential identity, but the research packet did not capture a public objective map. This guide therefore offers service-desk management context only and must not be treated as a complete v9 syllabus. Start by defining outcomes, service boundaries, customers and governance responsibilities.
+PeopleCert’s public themes include the purpose, activities and requirements of a service desk, relevant industry standards, and service/support ethics. Define service boundaries, responsibilities and intended outcomes; identify the applicable standard and make ethical constraints explicit when weighing service choices.
 
 **Worked example and failure mode:** A desk meets response targets while repeat contacts rise. Check the service outcome, metric definitions, case mix and customer feedback before declaring success. A single target can reward fast closure while leaving the underlying issue unresolved.
 
@@ -44,7 +45,7 @@ Practice: pair one operational metric with an outcome or quality check and state
 
 ## Topic 2: Capacity, skills and workforce decisions
 
-Capacity planning should connect demand patterns, skill mix, coverage and forecast uncertainty. Separate workload volume from complexity and ensure escalation skills are available during required coverage. Staffing decisions should also account for training, wellbeing and continuity.
+The issuer names customer and employee experience and leadership for motivated, resilient, high-performing teams. Connect service choices to both user outcomes and staff conditions: skill coverage, clear responsibilities, coaching, workload and continuity. A customer improvement that depends on unsustainable staff effort is not a durable service result.
 
 **Worked example and failure mode:** A queue spikes at month end. Compare arrival patterns, handle-time distribution and specialist demand; test whether schedule changes or self-service would shift work safely. Avoid using average volume alone to remove peak coverage.
 
@@ -52,7 +53,7 @@ Practice: identify demand evidence, skill constraints and one scenario that woul
 
 ## Topic 3: Performance, quality and continual improvement
 
-A manager should interpret measures as signals, not substitutes for judgment. Define numerator, denominator, exclusions, source and time window. Combine speed, resolution quality, user outcomes and risk; inspect segments so an aggregate does not hide a harmed group.
+PeopleCert explicitly names management and improvement of performance, continual service improvement, critical success factors, KPIs, metrics and success criteria. Define each measure’s purpose, numerator, denominator, exclusions, source and time window. Combine speed with resolution quality, customer and employee experience, risk and service outcomes; inspect segments so an aggregate does not hide a harmed group.
 
 **Worked example and failure mode:** First-contact resolution improves after a policy change, but reopened incidents increase. Verify definitions and compare by issue type before attributing the result. Use a small improvement test with an owner and rollback condition.
 
@@ -60,7 +61,7 @@ Practice: create a metric definition and propose a review that catches unintende
 
 ## Topic 4: Governance, risk and leadership
 
-Service-desk leaders coordinate service ownership, escalation, knowledge, access and change boundaries. Make decision rights and risk thresholds explicit, and communicate exceptions with evidence. People leadership includes coaching and learning from errors; blame can suppress reporting and weaken service reliability.
+The public themes distinguish ITSM objectives, practices, processes and procedures. An objective describes an intended result; a practice brings capabilities together; a process organizes linked activities; a procedure gives repeatable steps in a local context. Managers should make ownership and decision boundaries clear and ensure local procedures support the intended practice without treating one organization’s workflow as a universal rule.
 
 **Worked example and failure mode:** A workaround spreads across shifts and bypasses a control. Stop or contain it through the authorized process, assess impact, communicate a safe interim path and review how knowledge was approved. Do not normalize the workaround because it reduces queue time.
 
@@ -74,7 +75,7 @@ A temporary schedule adjustment improves response time but increases repeat cont
 
 Run a time-bounded improvement with an owner, baseline, quality guardrail and review date. Roll back or revise it if repeat contacts, risk or staff load exceed the agreed threshold. Communicate what changed, who is affected and how outcomes will be evaluated.
 
-**Scope boundary:** This is service-desk management context, not a claim about a published v9 objective map. Confirm exact current SDM v9 scope, route, assessment and course evidence with SDI/PeopleCert.
+**Scope boundary:** These sections organize the published SDM v9 learning themes and do not supply a complete syllabus or weights. The worked management case applies those themes to an invented scenario. Verify current scope, assessment, course route and regional terms with PeopleCert.
 
 ## Readiness check
 
@@ -127,13 +128,14 @@ Run a time-bounded improvement with an owner, baseline, quality guardrail and re
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list. Confirm the v9/2026 edition and package terms before purchase.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-manager-sdm-v9-2026-4152) | Public current identity and scope summary. | About 10–15 minutes to review the page; estimate is based on page length, not study time. |
-| Current official learner guide or authorized training route | Paid or access controlled; use for full syllabus and edition terminology. | About 10–15 minutes to inspect package details, based on the public product page, not course runtime. |
+| [Official PeopleCert Service Desk Manager v9 (2026) page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-manager-sdm-v9-2026-4152) | Public current scope and exam summary; official training route is listed. | About 10–15 minutes to inspect; not study time. |
+| [SDI Service Desk Manager v9, SYSOP](https://www.sysop.co.uk/training/courses/sdi-service-desk-manager-v9/) | Paid exact-v9, three-day live virtual course; listing describes materials and exam voucher. Dates and package vary. | Three days, provider-stated. |
+| [Service Desk Manager v9, MindMagine](https://mindmagine.com/education-solutions/it-service-management/sdi-service-desk-manager/) | Paid exact-v9, four-day instructor-led course; cohort availability varies. | Four days, provider-stated. |
 
-No third-party course or lab was validated for this limited guide.
+No exact SDM v9/2026 course, book or path was found in the bounded O’Reilly and Pluralsight searches. Use the official page for current scope and assessment terms.
 
-**VERIFY CURRENT** title, edition, prerequisites, assessment format, training route, languages and regional availability directly with PeopleCert.
+**VERIFY CURRENT** edition, syllabus, course-to-exam timing, delivery and regional availability with PeopleCert and providers.

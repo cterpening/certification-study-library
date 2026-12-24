@@ -92550,6 +92550,68 @@
       "error": ""
     },
     {
+      "id": "pc-pa2-pract-ilearn",
+      "url": "https://www.innovativelearning.eu/products/prince2-agile/prince2-agile-practitioner/91136-prince2-agile-practitioner-version-2-1-year-with-exam.html",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.innovativelearning.eu/products/prince2-agile/prince2-agile-practitioner/91136-prince2-agile-practitioner-version-2-1-year-with-exam.html",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "PRINCE2 Agile® Practitioner (version 2) 1 year with exam online course in English",
+      "canonical_url": "https://www.innovativelearning.eu/products/prince2-agile/prince2-agile-practitioner/91136-prince2-agile-practitioner-version-2-1-year-with-exam.html",
+      "duration_signals": [
+        "150 minutes",
+        "16 hours",
+        "48 hours"
+      ],
+      "signal_fingerprint": "f24b3f150014cf60d9a492e536b2154bd0c6addbc47a94dfd7b064b7054edd29",
+      "error": ""
+    },
+    {
+      "id": "pc-pa2-pract-ilx-rics",
+      "url": "https://academy.rics.org/e-learning/business-skills/project-management-skills/prince2r-agile-practitioner-version-2",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://academy.rics.org/e-learning/business-skills/project-management-skills/prince2r-agile-practitioner-version-2",
+      "content_type": "text/html",
+      "page_title": "",
+      "canonical_url": "https://academy.rics.org/e-learning/business-skills/project-management-skills/prince2r-agile-practitioner-version-2",
+      "duration_signals": [],
+      "signal_fingerprint": "8ed4b2a7ff94a3e61354149d986e166cff50de55f39de5c8fb707e131f38d072",
+      "error": ""
+    },
+    {
+      "id": "pc-pa2-pract-oxford",
+      "url": "https://www.oxfordcollegeofmanagement.com/prince2-agile-courses/prince2-agile-practitioner/",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.oxfordcollegeofmanagement.com/prince2-agile-courses/prince2-agile-practitioner/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "PRINCE2 Agile® Practitioner (Version 2)",
+      "canonical_url": "https://www.oxfordcollegeofmanagement.com/prince2-agile-courses/prince2-agile-practitioner/",
+      "duration_signals": [
+        "2 hours and 30 minutes"
+      ],
+      "signal_fingerprint": "6f2ce1da1eb66e547c92feb67fb28e90ac25fd85220c4bb2d5d1c07d3eff03bf",
+      "error": ""
+    },
+    {
+      "id": "pc-pa2-practical-guide-oreilly",
+      "url": "https://www.oreilly.com/library/view/the-prince2-agile/9781787783355/",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/library/view/the-prince2-agile/9781787783355/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "pc-pc-ecdl-adv-wordprocessing-page",
       "url": "https://www.peoplecert.org/browse-certifications/computer-skills/ECDL-19/advanced-word-processing-2405",
       "checked_at": "2026-12-23T19:06:58+00:00",
@@ -92688,6 +92750,136 @@
         "48 hours"
       ],
       "signal_fingerprint": "65719075f8e562f651b08a8ba0c61a2bf5ab345b52b6cb4f9be2e01072096488",
+      "error": ""
+    },
+    {
+      "id": "pc-sdi-sda-v8-1world",
+      "url": "https://www.1worldtraining.com/course/sdi-service-desk-analyst-sda/",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.1worldtraining.com/course/sdi-service-desk-analyst-sda-course/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "SDI Service Desk Analyst v8 (SDA) | 1WorldTraining.com",
+      "canonical_url": "https://www.1worldtraining.com/course/sdi-service-desk-analyst-sda-course/",
+      "duration_signals": [],
+      "signal_fingerprint": "8a5a4ae7fcbecb566061544131a443e12b2575b8933b056773a6b785c89551c0",
+      "error": ""
+    },
+    {
+      "id": "pc-sdi-sda-v9-sysop",
+      "url": "https://www.sysop.co.uk/training/courses/sdi-service-desk-analyst-v9/",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "error",
+      "http_status": null,
+      "final_url": "https://www.sysop.co.uk/training/courses/sdi-service-desk-analyst-v9/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>"
+    },
+    {
+      "id": "pc-sdi-sda-v9-tka",
+      "url": "https://www.theknowledgeacademy.com/us/courses/sdi-training/",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.theknowledgeacademy.com/us/courses/sdi-training/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "pc-sdi-sdm-v8-1world",
+      "url": "https://www.1worldtraining.com/course/sdi-service-desk-manager-sdm/",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.1worldtraining.com/course/sdi-service-desk-manager-sdm/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "SDI Service Desk Manager v8 (SDM) | 1WorldTraining.com",
+      "canonical_url": "https://www.1worldtraining.com/course/sdi-service-desk-manager-sdm/",
+      "duration_signals": [],
+      "signal_fingerprint": "fff942a14b2515fd991d9a5af4db94a5d4ff9015e2cc95c6f543dd76ccbb3f38",
+      "error": ""
+    },
+    {
+      "id": "pc-sdi-sdm-v8-data4every1",
+      "url": "https://data4every1.com/it-training-courses/",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://data4every1.com/it-training-courses/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "IT Training Courses -",
+      "canonical_url": "https://data4every1.com/it-training-courses/",
+      "duration_signals": [],
+      "signal_fingerprint": "9f998c18e3a27dd64b1c676dd359460a65dd700397d919888fba57b35f70e9e3",
+      "error": ""
+    },
+    {
+      "id": "pc-sdi-sdm-v9-mindmagine",
+      "url": "https://mindmagine.com/education-solutions/it-service-management/sdi-service-desk-manager/",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://mindmagine.com/education-solutions/it-service-management/sdi-service-desk-manager/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "SDI® Service Desk Manager - MindMagine",
+      "canonical_url": "https://mindmagine.com/education-solutions/it-service-management/sdi-service-desk-manager/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "54d7a36ff32d69d5e1172da02c0f76e941f292d5f120f032fdf26c98ef476c2a",
+      "error": ""
+    },
+    {
+      "id": "pc-sdi-sdm-v9-sysop",
+      "url": "https://www.sysop.co.uk/training/courses/sdi-service-desk-manager-v9/",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "error",
+      "http_status": null,
+      "final_url": "https://www.sysop.co.uk/training/courses/sdi-service-desk-manager-v9/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>"
+    },
+    {
+      "id": "pc-trim-courseware-vanharen",
+      "url": "https://www.vanharen.net/store/standards/other/trim/trim",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.vanharen.net/store/standards/other/trim/trim",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "TRIM",
+      "canonical_url": "https://www.vanharen.net/store/standards/other/trim",
+      "duration_signals": [],
+      "signal_fingerprint": "61314415bfc482e7093f047e2cbc6f9f0dca3a1c87e381228305bb13204df4a0",
+      "error": ""
+    },
+    {
+      "id": "pc-trim-model-vanharen",
+      "url": "https://www.vanharen.net/nl/methoden/trim/",
+      "checked_at": "2026-12-24T15:52:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.vanharen.net/nl/methoden/trim/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "TRIM in 3 minutes",
+      "canonical_url": "https://www.vanharen.net/nl/methoden/trim/",
+      "duration_signals": [
+        "3 minutes"
+      ],
+      "signal_fingerprint": "c40b7bd417443184f7e90ff539508b961d903fe2c3b971b322884970abdbfd6d",
       "error": ""
     },
     {

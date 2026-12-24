@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # PRINCE2 Agile Practitioner (Version 2) Study Guide
@@ -17,7 +17,7 @@ upcoming_change_checked: 2026-12-23
 
 **Scope limit:** Apply and tailor PRINCE2 Agile Version 2 tools and techniques to context, uncertainty and value.
 
-**Route:** Verify current eligibility route directly; do not carry Version 1 prerequisites forward.
+**Route:** PeopleCert currently lists either any PRINCE2 Agile Version 1 certification or PRINCE2 Agile Foundation (Version 2) as the prerequisite; results are withheld until proof is provided. **VERIFY CURRENT** this route and evidence requirement before booking.
 
 **Assessment:** 50 MCQ, 150 minutes, open book, 60% (verify current page).
 
@@ -127,13 +127,16 @@ A weekly demo fails to expose a dependency owned by a monthly integration team. 
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list. Provider packages, dates and availability vary; confirm edition and terms before purchase.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-Agile-28/prince2-agile-practitioner-4076) | Public current identity and scope summary. | About 10–15 minutes to review the page; estimate is based on page length, not study time. |
-| Current official learner guide or authorized training route | Paid or access controlled; use for full syllabus and edition terminology. | About 10–15 minutes to inspect package details, based on the public product page, not course runtime. |
+| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-Agile-28/prince2-agile-practitioner-4076) | Public Version 2 scope, exam and prerequisite summary; official learner materials and eLearning are access-controlled. | About 10–15 minutes to inspect the public page; not study time. |
+| [ILX PRINCE2 Agile Practitioner Version 2 via RICS Academy](https://academy.rics.org/e-learning/business-skills/project-management-skills/prince2r-agile-practitioner-version-2) | Paid exact-Version-2 e-learning; listing identifies ILX as an ATO. Public page does not establish runtime or current package details. | Not stated. |
+| [iLEARN PRINCE2 Agile Practitioner Version 2](https://www.innovativelearning.eu/products/prince2-agile/prince2-agile-practitioner/91136-prince2-agile-practitioner-version-2-1-year-with-exam.html) | Paid self-paced exact-Version-2 package; page states one-year access and official materials/exam, with package terms varying. | Not stated. |
+| [Oxford College of Management Version 2 Practitioner](https://www.oxfordcollegeofmanagement.com/prince2-agile-courses/prince2-agile-practitioner/) | Paid two-day classroom or virtual course; confirm cohort and exam package. | Two days, provider-stated. |
+| [O’Reilly: The PRINCE2 Agile Practical Implementation Guide, 2nd edition](https://www.oreilly.com/library/view/the-prince2-agile/9781787783355/) | Paid subscription/book; 2021, 141 pages, provider-stated 2h 6m. Supplementary practical context only; alignment to current Version 2 is unverified. | 2h 6m provider metadata; not exam preparation time. |
 
-No third-party course or lab was validated for this limited guide.
+No exact Version 2 PRINCE2 Agile Practitioner path was found in the bounded Pluralsight search. Use current official materials for the complete Version 2 method and named techniques.
 
-**VERIFY CURRENT** title, edition, prerequisites, assessment format, training route, languages and regional availability directly with PeopleCert.
+**VERIFY CURRENT** prerequisites, proof requirements, assessment terms, training routes and regional availability with PeopleCert and the provider.

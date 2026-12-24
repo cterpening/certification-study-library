@@ -9991,6 +9991,104 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 **VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
 
+### PC-PRINCE2-AGILE-V2-PRACTITIONER — PRINCE2 Agile Practitioner (Version 2)
+
+Resource details from the [PC-PRINCE2-AGILE-V2-PRACTITIONER guide](../guides/pc-prince2-agile-v2-practitioner-prince2-agile-practitioner-version-2.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Provider packages, dates and availability vary; confirm edition and terms before purchase.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-Agile-28/prince2-agile-practitioner-4076) | Public Version 2 scope, exam and prerequisite summary; official learner materials and eLearning are access-controlled. | About 10–15 minutes to inspect the public page; not study time. |
+| [ILX PRINCE2 Agile Practitioner Version 2 via RICS Academy](https://academy.rics.org/e-learning/business-skills/project-management-skills/prince2r-agile-practitioner-version-2) | Paid exact-Version-2 e-learning; listing identifies ILX as an ATO. Public page does not establish runtime or current package details. | Not stated. |
+| [iLEARN PRINCE2 Agile Practitioner Version 2](https://www.innovativelearning.eu/products/prince2-agile/prince2-agile-practitioner/91136-prince2-agile-practitioner-version-2-1-year-with-exam.html) | Paid self-paced exact-Version-2 package; page states one-year access and official materials/exam, with package terms varying. | Not stated. |
+| [Oxford College of Management Version 2 Practitioner](https://www.oxfordcollegeofmanagement.com/prince2-agile-courses/prince2-agile-practitioner/) | Paid two-day classroom or virtual course; confirm cohort and exam package. | Two days, provider-stated. |
+| [O’Reilly: The PRINCE2 Agile Practical Implementation Guide, 2nd edition](https://www.oreilly.com/library/view/the-prince2-agile/9781787783355/) | Paid subscription/book; 2021, 141 pages, provider-stated 2h 6m. Supplementary practical context only; alignment to current Version 2 is unverified. | 2h 6m provider metadata; not exam preparation time. |
+
+No exact Version 2 PRINCE2 Agile Practitioner path was found in the bounded Pluralsight search. Use current official materials for the complete Version 2 method and named techniques.
+
+**VERIFY CURRENT** prerequisites, proof requirements, assessment terms, training routes and regional availability with PeopleCert and the provider.
+
+### PC-SDI-SDA-V8 — Service Desk Analyst v8 (SDA)
+
+Resource details from the [PC-SDI-SDA-V8 guide](../guides/pc-sdi-sda-v8-service-desk-analyst-v8-sda.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Confirm the v8 edition, cohort and exam package before purchase.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert Service Desk Analyst v8 page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-analyst-v8-sda-2953) | Public identity and broad scope; ATO training route and exam booking are listed. | About 10–15 minutes to inspect; not study time. |
+| [Service Desk Analyst v8 e-learning, 1WorldTraining](https://www.1worldtraining.com/course/sdi-service-desk-analyst-sda/) | Paid self-paced video modules, study material and sample material are listed for v8. Confirm access period and exam package with provider. | Not stated. |
+| [SDA Professional Standards v8 (2020), SDI](https://www.servicedeskinstitute.com/wp-content/uploads/2024/08/SDA-Professional-Standards-v8-2020.pdf) | Public v8 standard for role and topic context; it is not a course. | Not stated. |
+
+No exact SDA v8 course or book was found in the bounded O’Reilly and Pluralsight searches. Keep v8 content separate from v9 objectives and exam details.
+
+**VERIFY CURRENT** edition availability, syllabus, candidate route, assessment details and regional terms with PeopleCert.
+
+### PC-SDI-SDA-V9-2026 — Service Desk Analyst SDA v9 (2026)
+
+Resource details from the [PC-SDI-SDA-V9-2026 guide](../guides/pc-sdi-sda-v9-2026-service-desk-analyst-sda-v9-2026.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Confirm the v9/2026 edition and package terms before purchase.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert Service Desk Analyst v9 (2026) page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-analyst-sda-v9-2026-4150) | Public current scope and exam summary; official training route is listed. | About 10–15 minutes to inspect; not study time. |
+| [SDI Service Desk Analyst v9, SYSOP](https://www.sysop.co.uk/training/courses/sdi-service-desk-analyst-v9/) | Paid exact-v9, two-day live instructor-led online course; listing includes current themes such as AI/automation. Cohort schedule varies. | Two days, provider-stated. |
+| [Service Desk Analyst v9 training, The Knowledge Academy US](https://www.theknowledgeacademy.com/us/courses/sdi-training/) | Paid listing gives a three-day instructor-led or 24-hour self-paced option and a v9 syllabus; regional availability varies. Confirm exact course and package. | Provider-stated options; verify current listing. |
+
+No exact SDA v9/2026 course, book or path was found in the bounded O’Reilly and Pluralsight searches. These courses supplement the public themes; the PeopleCert source remains authoritative for scope and exam terms.
+
+**VERIFY CURRENT** edition, syllabus, course-to-exam timing, delivery and regional availability with PeopleCert and providers.
+
+### PC-SDI-SDM-V8 — Service Desk Manager v8 (SDM)
+
+Resource details from the [PC-SDI-SDM-V8 guide](../guides/pc-sdi-sdm-v8-service-desk-manager-v8-sdm.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Confirm the v8 edition, cohort and exam package before purchase.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert Service Desk Manager v8 page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-manager-v8-sdm-2955) | Public identity and broad scope; ATO route and exam booking are listed. | About 10–15 minutes to inspect; not study time. |
+| [Service Desk Manager v8 e-learning, 1WorldTraining](https://www.1worldtraining.com/course/sdi-service-desk-manager-sdm/) | Paid self-paced video modules, study material and sample material are listed for v8. Confirm access period and exam package with provider. | Not stated. |
+| [Service Desk Manager v8, Data4Every1](https://data4every1.com/it-training-courses/) | Paid provider listing states a four-day v8 course and exam-voucher options; dates and package by enquiry. | Four days, provider-stated. |
+
+No exact SDM v8 course or book was found in the bounded O’Reilly and Pluralsight searches. Keep v8 content separate from v9 objectives and exam details.
+
+**VERIFY CURRENT** edition availability, syllabus, candidate route, assessment details and regional terms with PeopleCert.
+
+### PC-SDI-SDM-V9-2026 — Service Desk Manager SDM v9 (2026)
+
+Resource details from the [PC-SDI-SDM-V9-2026 guide](../guides/pc-sdi-sdm-v9-2026-service-desk-manager-sdm-v9-2026.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Confirm the v9/2026 edition and package terms before purchase.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert Service Desk Manager v9 (2026) page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-manager-sdm-v9-2026-4152) | Public current scope and exam summary; official training route is listed. | About 10–15 minutes to inspect; not study time. |
+| [SDI Service Desk Manager v9, SYSOP](https://www.sysop.co.uk/training/courses/sdi-service-desk-manager-v9/) | Paid exact-v9, three-day live virtual course; listing describes materials and exam voucher. Dates and package vary. | Three days, provider-stated. |
+| [Service Desk Manager v9, MindMagine](https://mindmagine.com/education-solutions/it-service-management/sdi-service-desk-manager/) | Paid exact-v9, four-day instructor-led course; cohort availability varies. | Four days, provider-stated. |
+
+No exact SDM v9/2026 course, book or path was found in the bounded O’Reilly and Pluralsight searches. Use the official page for current scope and assessment terms.
+
+**VERIFY CURRENT** edition, syllabus, course-to-exam timing, delivery and regional availability with PeopleCert and providers.
+
+### PC-TRIM-FOUNDATION — TRIM Foundation
+
+Resource details from the [PC-TRIM-FOUNDATION guide](../guides/pc-trim-foundation-trim-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Current course and exam details should be confirmed before purchase.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [PeopleCert TRIM Foundation](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/TRIM-11/trim-foundation-2154) | Public credential identity, model purpose and accredited-training route. The page currently contains conflicting open/closed-book displays; verify directly with PeopleCert. | About 10–15 minutes to inspect; not study time. |
+| [TRIM Foundation courseware, Van Haren](https://www.vanharen.net/store/standards/other/trim/trim) | Specialist courseware catalog; full materials require purchase/access. The sample labels the courseware PeopleCert-approved; current edition and availability need confirmation. | Not stated. |
+| [TRIM: The Rational IT Model, Van Haren](https://www.vanharen.net/nl/methoden/trim/) | Public model overview covering functions, roles, governance, operation, transition, delivery control, relationships and strategy. Supplementary context, not proof of current exam coverage. | About 10–15 minutes to inspect the overview. |
+
+No exact TRIM Foundation course, book or path was found in the bounded O’Reilly and Pluralsight searches. The current PeopleCert page is internally inconsistent on exam book status; the 2017 issuer announcement is historical and must not be treated as the current contract.
+
+**VERIFY CURRENT** current syllabus, prerequisite, exam contract and courseware edition directly with PeopleCert and Van Haren.
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.

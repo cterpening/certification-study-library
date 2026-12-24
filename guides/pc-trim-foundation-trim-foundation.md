@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # TRIM Foundation Study Guide
@@ -17,17 +17,17 @@ upcoming_change_checked: 2026-12-23
 
 **Route:** PeopleCert lists TRIM Foundation as a service-management credential covering the [TRIM model and core principles](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/TRIM-11/trim-foundation-2154). Its current page shows English and closed-book information but omits a complete exam contract.
 
-**Assessment:** The current page omits a complete exam contract. The [2017 PeopleCert announcement](https://www.peoplecert.org/news-and-announcements/2017/TRIM%20The%20Rational%20IT%20Model) gives 20 questions, 45 minutes and 65%; treat these as historical issuer details and VERIFY CURRENT.
+**Assessment:** The current page omits a complete exam contract and contradicts itself on book status. The [2017 PeopleCert announcement](https://www.peoplecert.org/news-and-announcements/2017/TRIM%20The%20Rational%20IT%20Model) gives 20 questions, 45 minutes and 65%; treat these as historical issuer details only, not current terms. **VERIFY CURRENT** all assessment details.
 
-**Scope boundary:** The current public issuer page gives a purpose and topic summary but no detailed objective map or complete current exam contract. This guide is limited to that public summary; verify any newer syllabus or candidate guide with PeopleCert.
+**Scope boundary:** The current public issuer page gives a purpose and topic summary but no detailed objective map or complete current exam contract. Its exam section says closed book while a later booking/modal region displays open book. Treat book status as unresolved and verify with PeopleCert. The topic groupings below are an editorial study organization, not an issuer-published objective map. Verify any newer syllabus or candidate guide with PeopleCert.
 
-## Public topic map
+## Study organization (editorial grouping)
 
-| Public theme | Weight / scope | Study focus |
-| [TRIM model structure](#topic-1) |  Model components and relationships. | A model structure helps teams see responsibilities, service processes and interfaces as one operating system. Use it to identify gaps and duplication rather than copying a diagram without context. |
-| [Core service-management principles](#topic-2) |  TRIM principles for consistent service delivery and improvement. | Service management coordinates people, process, information and technology around user outcomes. Define expected service and feedback before selecting controls. |
-| [Governance, roles and escalation](#topic-3) |  Governance and accountability for coordinated services. | Governance clarifies who can decide, who is accountable and when issues move to another level. Escalation should preserve context and ownership. |
-| [Templates, procedures and continual improvement](#topic-4) |  Documented practice and improvement feedback. | Templates and procedures should make work repeatable while allowing controlled adaptation. Review evidence from service outcomes and revise guidance when it fails. |
+| Editorial study grouping | Study focus |
+| [TRIM model structure](#topic-1) | A model structure helps teams see responsibilities, service processes and interfaces as one operating system. Use it to identify gaps and duplication rather than copying a diagram without context. |
+| [Core service-management principles](#topic-2) | Service management coordinates people, process, information and technology around user outcomes. Define expected service and feedback before selecting controls. |
+| [Governance, roles and escalation](#topic-3) | Governance clarifies who can decide, who is accountable and when issues move to another level. Escalation should preserve context and ownership. |
+| [Templates, procedures and continual improvement](#topic-4) | Templates and procedures should make work repeatable while allowing controlled adaptation. Review evidence from service outcomes and revise guidance when it fails. |
 
 ## Topic 1: TRIM model structure
 
@@ -79,11 +79,14 @@ Explain one scenario, the evidence and trade-off, and what would change your dec
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list. Current course and exam details should be confirmed before purchase.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Current PeopleCert TRIM page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/TRIM-11/trim-foundation-2154) | Public identity and topic summary. | 10–15 minutes to inspect. |
-| [2017 PeopleCert TRIM announcement](https://www.peoplecert.org/news-and-announcements/2017/TRIM%20The%20Rational%20IT%20Model) | Historical issuer assessment details; currentness unconfirmed. | 10 minutes to compare with the present page. |
+| [PeopleCert TRIM Foundation](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/TRIM-11/trim-foundation-2154) | Public credential identity, model purpose and accredited-training route. The page currently contains conflicting open/closed-book displays; verify directly with PeopleCert. | About 10–15 minutes to inspect; not study time. |
+| [TRIM Foundation courseware, Van Haren](https://www.vanharen.net/store/standards/other/trim/trim) | Specialist courseware catalog; full materials require purchase/access. The sample labels the courseware PeopleCert-approved; current edition and availability need confirmation. | Not stated. |
+| [TRIM: The Rational IT Model, Van Haren](https://www.vanharen.net/nl/methoden/trim/) | Public model overview covering functions, roles, governance, operation, transition, delivery control, relationships and strategy. Supplementary context, not proof of current exam coverage. | About 10–15 minutes to inspect the overview. |
 
-**VERIFY CURRENT** scope, eligibility, assessment, language and renewal terms directly with the issuer.
+No exact TRIM Foundation course, book or path was found in the bounded O’Reilly and Pluralsight searches. The current PeopleCert page is internally inconsistent on exam book status; the 2017 issuer announcement is historical and must not be treated as the current contract.
+
+**VERIFY CURRENT** current syllabus, prerequisite, exam contract and courseware edition directly with PeopleCert and Van Haren.

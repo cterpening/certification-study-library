@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Service Desk Analyst v8 (SDA) Study Guide
@@ -81,10 +81,14 @@ Keep the user informed, confirm whether the task works, explain any next action 
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list. Confirm the v8 edition, cohort and exam package before purchase.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-analyst-v8-sda-2953) | Public module/qualification summary; candidate route may vary by location. | About 10–15 minutes for public-page review; estimate is not study time. |
+| [Official PeopleCert Service Desk Analyst v8 page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-analyst-v8-sda-2953) | Public identity and broad scope; ATO training route and exam booking are listed. | About 10–15 minutes to inspect; not study time. |
+| [Service Desk Analyst v8 e-learning, 1WorldTraining](https://www.1worldtraining.com/course/sdi-service-desk-analyst-sda/) | Paid self-paced video modules, study material and sample material are listed for v8. Confirm access period and exam package with provider. | Not stated. |
+| [SDA Professional Standards v8 (2020), SDI](https://www.servicedeskinstitute.com/wp-content/uploads/2024/08/SDA-Professional-Standards-v8-2020.pdf) | Public v8 standard for role and topic context; it is not a course. | Not stated. |
 
-**VERIFY CURRENT** syllabus language/version, edition lifecycle, prerequisite, assessment duration and regional availability directly with PeopleCert.
+No exact SDA v8 course or book was found in the bounded O’Reilly and Pluralsight searches. Keep v8 content separate from v9 objectives and exam details.
+
+**VERIFY CURRENT** edition availability, syllabus, candidate route, assessment details and regional terms with PeopleCert.

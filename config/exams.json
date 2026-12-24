@@ -8275,12 +8275,12 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-Agile-28/prince2-agile-practitioner-4076",
       "guide_path": "guides/pc-prince2-agile-v2-practitioner-prince2-agile-practitioner-version-2.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
-      "study_prerequisites": "Verify current eligibility route directly; do not carry Version 1 prerequisites forward.",
+      "study_prerequisites": "PeopleCert currently lists either any PRINCE2 Agile Version 1 certification or PRINCE2 Agile Foundation (Version 2); proof is required before results are released. Verify current terms before booking.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PC-SDI-SDA-V8",
@@ -8290,12 +8290,12 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-analyst-v8-sda-2953",
       "guide_path": "guides/pc-sdi-sda-v8-service-desk-analyst-v8-sda.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Verify the current module or qualification route and regional terms directly with PeopleCert.",
       "upcoming_change_status": "unverified",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PC-SDI-SDA-V9-2026",
@@ -8305,12 +8305,12 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-analyst-sda-v9-2026-4150",
       "guide_path": "guides/pc-sdi-sda-v9-2026-service-desk-analyst-sda-v9-2026.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Verify current course and evidence route directly.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PC-SDI-SDM-V8",
@@ -8320,12 +8320,12 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-manager-v8-sdm-2955",
       "guide_path": "guides/pc-sdi-sdm-v8-service-desk-manager-v8-sdm.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Verify the current module or qualification route and regional terms directly with PeopleCert.",
       "upcoming_change_status": "unverified",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PC-SDI-SDM-V9-2026",
@@ -8335,12 +8335,12 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-manager-sdm-v9-2026-4152",
       "guide_path": "guides/pc-sdi-sdm-v9-2026-service-desk-manager-sdm-v9-2026.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Verify current course and evidence route directly.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PC-TRIM-FOUNDATION",
@@ -8350,12 +8350,12 @@
       "status": "active",
       "study_guide_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/TRIM-11/trim-foundation-2154",
       "guide_path": "guides/pc-trim-foundation-trim-foundation.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "PeopleCert page describes TRIM (The Rational IT Model), model structure and core service-management practices. It shows English and closed-book information, but current detailed exam contract is incomplete.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "APL",

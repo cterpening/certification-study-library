@@ -115844,6 +115844,188 @@
         "PC-PRINCE2-AGILE-V2-FOUNDATION"
       ],
       "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc-pa2-pract-ilx-rics",
+      "title": "PRINCE2 Agile Practitioner (Version 2)",
+      "url": "https://academy.rics.org/e-learning/business-skills/project-management-skills/prince2r-agile-practitioner-version-2",
+      "publisher": "ILX / RICS Academy",
+      "authority_class": 3,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-PRINCE2-AGILE-V2-PRACTITIONER"
+      ],
+      "notes": "Paid exact-Version-2 e-learning; listing identifies ILX as an Accredited Training Organisation. Public page does not establish runtime or current package details."
+    },
+    {
+      "id": "pc-pa2-pract-ilearn",
+      "title": "PRINCE2 Agile Practitioner (Version 2), 1 year with exam",
+      "url": "https://www.innovativelearning.eu/products/prince2-agile/prince2-agile-practitioner/91136-prince2-agile-practitioner-version-2-1-year-with-exam.html",
+      "publisher": "iLEARN",
+      "authority_class": 3,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-PRINCE2-AGILE-V2-PRACTITIONER"
+      ],
+      "notes": "Paid self-paced exact-Version-2 package; page states one-year access and official materials/exam. Package terms vary; runtime not stated."
+    },
+    {
+      "id": "pc-pa2-pract-oxford",
+      "title": "PRINCE2 Agile Practitioner Version 2",
+      "url": "https://www.oxfordcollegeofmanagement.com/prince2-agile-courses/prince2-agile-practitioner/",
+      "publisher": "Oxford College of Management",
+      "authority_class": 3,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-PRINCE2-AGILE-V2-PRACTITIONER"
+      ],
+      "notes": "Paid exact-Version-2 two-day classroom or virtual course; dates and exam package should be confirmed."
+    },
+    {
+      "id": "pc-pa2-practical-guide-oreilly",
+      "title": "The PRINCE2 Agile Practical Implementation Guide, Second edition",
+      "url": "https://www.oreilly.com/library/view/the-prince2-agile/9781787783355/",
+      "publisher": "IT Governance Publishing / O’Reilly",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-PRINCE2-AGILE-V2-PRACTITIONER"
+      ],
+      "notes": "Paid book/subscription. O’Reilly lists November 2021, 141 pages and 2h 6m. Supplementary context only; alignment to current Version 2 is unproven."
+    },
+    {
+      "id": "pc-sdi-sda-v8-1world",
+      "title": "Service Desk Analyst v8 (SDA) e-learning",
+      "url": "https://www.1worldtraining.com/course/sdi-service-desk-analyst-sda/",
+      "publisher": "1WorldTraining",
+      "authority_class": 3,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-SDI-SDA-V8"
+      ],
+      "notes": "Paid self-paced video modules, study and sample material; listing identifies v8. Confirm access period and exam package."
+    },
+    {
+      "id": "pc-sdi-sda-v9-sysop",
+      "title": "SDI Service Desk Analyst v9",
+      "url": "https://www.sysop.co.uk/training/courses/sdi-service-desk-analyst-v9/",
+      "publisher": "SYSOP",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-SDI-SDA-V9-2026"
+      ],
+      "notes": "Paid exact-v9 two-day live instructor-led online course; provider-stated topics include AI/automation. Cohort schedule varies."
+    },
+    {
+      "id": "pc-sdi-sda-v9-tka",
+      "title": "Service Desk Analyst (SDA) v9 Training",
+      "url": "https://www.theknowledgeacademy.com/us/courses/sdi-training/",
+      "publisher": "The Knowledge Academy",
+      "authority_class": 3,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-SDI-SDA-V9-2026"
+      ],
+      "notes": "Paid provider listing gives a three-day instructor-led or 24-hour self-paced option and v9 syllabus; regional availability varies. Confirm exact package."
+    },
+    {
+      "id": "pc-sdi-sdm-v8-1world",
+      "title": "Service Desk Manager v8 (SDM) e-learning",
+      "url": "https://www.1worldtraining.com/course/sdi-service-desk-manager-sdm/",
+      "publisher": "1WorldTraining",
+      "authority_class": 3,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-SDI-SDM-V8"
+      ],
+      "notes": "Paid self-paced video modules, study and sample material; listing identifies v8. Confirm access period and exam package."
+    },
+    {
+      "id": "pc-sdi-sdm-v8-data4every1",
+      "title": "Service Desk Manager v8",
+      "url": "https://data4every1.com/it-training-courses/",
+      "publisher": "Data4Every1",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-SDI-SDM-V8"
+      ],
+      "notes": "Paid provider listing states a four-day v8 course and exam-voucher options; schedule and package by enquiry."
+    },
+    {
+      "id": "pc-sdi-sdm-v9-sysop",
+      "title": "SDI Service Desk Manager v9",
+      "url": "https://www.sysop.co.uk/training/courses/sdi-service-desk-manager-v9/",
+      "publisher": "SYSOP",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-SDI-SDM-V9-2026"
+      ],
+      "notes": "Paid exact-v9 three-day live virtual course; listing describes materials and exam voucher. Dates and package vary."
+    },
+    {
+      "id": "pc-sdi-sdm-v9-mindmagine",
+      "title": "Service Desk Manager v9",
+      "url": "https://mindmagine.com/education-solutions/it-service-management/sdi-service-desk-manager/",
+      "publisher": "MindMagine",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-SDI-SDM-V9-2026"
+      ],
+      "notes": "Paid exact-v9 four-day instructor-led course; cohort availability varies."
+    },
+    {
+      "id": "pc-trim-courseware-vanharen",
+      "title": "TRIM Foundation Courseware",
+      "url": "https://www.vanharen.net/store/standards/other/trim/trim",
+      "publisher": "Van Haren",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-TRIM-FOUNDATION"
+      ],
+      "notes": "Specialist courseware catalog; full materials require purchase/access. Sample labels the courseware PeopleCert-approved; confirm current edition and availability."
+    },
+    {
+      "id": "pc-trim-model-vanharen",
+      "title": "TRIM: The Rational IT Model",
+      "url": "https://www.vanharen.net/nl/methoden/trim/",
+      "publisher": "Van Haren",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-TRIM-FOUNDATION"
+      ],
+      "notes": "Public model overview covering functions, roles, governance, operation, transition, delivery control, relationships and strategy. Supplementary context, not proof of current exam coverage."
     }
   ]
 }

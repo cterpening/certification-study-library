@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Service Desk Manager v8 (SDM) Study Guide
@@ -81,10 +81,14 @@ Service contracts and internal commitments need clear scope, measurable outcomes
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list. Confirm the v8 edition, cohort and exam package before purchase.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-manager-v8-sdm-2955) | Public module/qualification summary; candidate route may vary by location. | About 10–15 minutes for public-page review; estimate is not study time. |
+| [Official PeopleCert Service Desk Manager v8 page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/SDI-35/service-desk-manager-v8-sdm-2955) | Public identity and broad scope; ATO route and exam booking are listed. | About 10–15 minutes to inspect; not study time. |
+| [Service Desk Manager v8 e-learning, 1WorldTraining](https://www.1worldtraining.com/course/sdi-service-desk-manager-sdm/) | Paid self-paced video modules, study material and sample material are listed for v8. Confirm access period and exam package with provider. | Not stated. |
+| [Service Desk Manager v8, Data4Every1](https://data4every1.com/it-training-courses/) | Paid provider listing states a four-day v8 course and exam-voucher options; dates and package by enquiry. | Four days, provider-stated. |
 
-**VERIFY CURRENT** syllabus language/version, edition lifecycle, prerequisite, assessment duration and regional availability directly with PeopleCert.
+No exact SDM v8 course or book was found in the bounded O’Reilly and Pluralsight searches. Keep v8 content separate from v9 objectives and exam details.
+
+**VERIFY CURRENT** edition availability, syllabus, candidate route, assessment details and regional terms with PeopleCert.
