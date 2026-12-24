@@ -120,6 +120,7 @@ Connect relationship health, service experience and measurable outcomes. Use fee
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
 - [Official issuer page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1) — identity, current route and public scope. **About 20–40 minutes** for a first pass; estimate reflects the visible page and its product details.
+- [ITIL 4 Specialist: Drive Stakeholder Value — PeopleCert official training](https://www.peoplecert.org/en/browse-certifications/it-governance-and-service-management/itil-1/itil-4-specialist-drive-stakeholder-value-2812) — related PeopleCert learning route for customer experience, stakeholder relationships, service levels and improvement. It is broader than this Business Relationship Management practice and does not establish complete exam coverage. The issuer says ITIL 4 extension modules are outside the Version 5 qualification scheme; current booking availability and any transition mapping are **VERIFY CURRENT**. **About 20–30 minutes** to review the public outline (library estimate; course runtime not stated).
 - [PeopleCert ITIL candidate FAQ (course route)](https://www.peoplecert.org/Partners/support/Support-FAQ) — official learning or scope context. **3 days** for the course length stated in the PeopleCert FAQ; provider schedule and access vary.
 
 Check language, regional access, product version and assessment terms directly with the issuer before enrolling.

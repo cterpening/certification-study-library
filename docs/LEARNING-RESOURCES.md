@@ -8116,6 +8116,7 @@ Resource details from the [PC-ITIL4-BRM guide](../guides/pc-itil4-brm-itil-4-spe
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
 - [Official issuer page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1) — identity, current route and public scope. **About 20–40 minutes** for a first pass; estimate reflects the visible page and its product details.
+- [ITIL 4 Specialist: Drive Stakeholder Value — PeopleCert official training](https://www.peoplecert.org/en/browse-certifications/it-governance-and-service-management/itil-1/itil-4-specialist-drive-stakeholder-value-2812) — related PeopleCert learning route for customer experience, stakeholder relationships, service levels and improvement. It is broader than this Business Relationship Management practice and does not establish complete exam coverage. The issuer says ITIL 4 extension modules are outside the Version 5 qualification scheme; current booking availability and any transition mapping are **VERIFY CURRENT**. **About 20–30 minutes** to review the public outline (library estimate; course runtime not stated).
 - [PeopleCert ITIL candidate FAQ (course route)](https://www.peoplecert.org/Partners/support/Support-FAQ) — official learning or scope context. **3 days** for the course length stated in the PeopleCert FAQ; provider schedule and access vary.
 
 Check language, regional access, product version and assessment terms directly with the issuer before enrolling.
@@ -8127,6 +8128,7 @@ Resource details from the [PC-ITIL4-CHANGE guide](../guides/pc-itil4-change-itil
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
 - [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-change-enablement-3794) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [ITIL 4 Specialist: Plan, Implement, and Control — PeopleCert official training](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-plan-implement-and-control-3804) — a combined route explicitly including Change Enablement, Deployment Management, Release Management, Service Configuration Management and IT Asset Management. It is related combined training, not a one-to-one replacement for this practice exam. The issuer says ITIL 4 extension modules are outside the Version 5 qualification scheme; current booking availability and any transition mapping are **VERIFY CURRENT**. **About 20–30 minutes** to review the public outline (library estimate; course runtime not stated).
 - [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
 - PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
 
@@ -8139,6 +8141,7 @@ Resource details from the [PC-ITIL4-CI guide](../guides/pc-itil4-ci-itil-4-pract
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
 - [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-continual-improvement-3871) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [ITIL 4 Specialist: Plan, Implement, and Control — PeopleCert official training](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-plan-implement-and-control-3804) — combined route that includes Continual Improvement alongside four other ITIL practices. It is related combined training, not a one-to-one replacement for this practice exam. The issuer says ITIL 4 extension modules are outside the Version 5 qualification scheme; current booking availability and any transition mapping are **VERIFY CURRENT**. **About 20–30 minutes** to review the public outline (library estimate; course runtime not stated).
 - [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
 - PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
 
@@ -8151,6 +8154,7 @@ Resource details from the [PC-ITIL4-DEPLOY guide](../guides/pc-itil4-deploy-itil
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
 - [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-practitioner-deployment-management-3796) — current practice summary, assessment and eligibility. **About 30–45 minutes** for focused review of the visible page and listed practice areas; this estimate is for the public page only.
+- [ITIL 4 Specialist: Plan, Implement, and Control — PeopleCert official training](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-plan-implement-and-control-3804) — combined route that explicitly includes Deployment Management alongside Change Enablement, Release Management, Service Configuration Management and IT Asset Management. It is related combined training, not a one-to-one replacement for this practice exam. The issuer says ITIL 4 extension modules are outside the Version 5 qualification scheme; current booking availability and any transition mapping are **VERIFY CURRENT**. **About 20–30 minutes** to review the public outline (library estimate; course runtime not stated).
 - [PeopleCert ITIL Version 5 transition FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — planned sunset and bundle route. **About 15–25 minutes** to check the current FAQ and the relevant practice entry; route/dates are volatile.
 - PeopleCert says accredited training or official eLearning is required for these practice exams. Course schedule and access depend on the selected region/provider; obtain the current official training outline and budget its stated duration before study.
 
@@ -8717,10 +8721,13 @@ Resource details from the [PC-ITIL4-CAI guide](../guides/pc-itil4-cai-itil-4-spe
 This is a curated starting point, not a complete list.
 
 - [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-collaborate-assure-and-improve-3875) — current scope and route. **About 10 minutes** to review. **12 hours** is published interactive course seat-time, not total preparation.
+- [ITIL 4 Specialist: Drive Stakeholder Value — PeopleCert official training](https://www.peoplecert.org/en/browse-certifications/it-governance-and-service-management/itil-1/itil-4-specialist-drive-stakeholder-value-2812) — partial adjacent route for customer/stakeholder relationships and improvement. This module is not a substitute for Collaborate, Assure and Improve's combined practice scope. The issuer says ITIL 4 extension modules are outside the Version 5 qualification scheme; current booking availability and any transition mapping are **VERIFY CURRENT**. **About 20–30 minutes** to review the public outline (library estimate; course runtime not stated).
 - [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
 - Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
 - Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
 
+**Related context, not exam scope:** [ISO/IEC 20000-1:2018 service-management overview](https://www.iso.org/standard/70636.html) — About 10 minutes; public abstract only; [Google SRE service-level objectives](https://sre.google/sre-book/service-level-objectives/) — About 20 minutes; engineering context, not issuer objectives.
+**Lifecycle boundary:** PeopleCert says the ITIL 4 extension modules are outside the Version 5 qualification scheme. This legacy course crosswalk is not a Version 5 equivalence; verify current exam and training availability.
 **VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
 
 ### PC-ITIL5-MPT — ITIL Managing Professional Transition (Version 5)
@@ -9791,6 +9798,20 @@ This is a curated starting point, not a complete list.
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-47/peoplecert-lean-iassc-certified-lean-leader-3299) | Public summary; voucher and partner training may be paid. | 10–15 minutes to inspect, not study time. |
+| [ASQ DMAIC overview](https://asq.org/quality-resources/dmaic) | Public supplementary resource, not an IASSC syllabus. | 20–40 minutes. |
+| [Lean Enterprise Institute introduction](https://www.lean.org/the-lean-post/articles/getting-started-with-lean/) | Public supplementary Lean resource, not exam preparation. | 10–20 minutes. |
+
+**VERIFY CURRENT** syllabus, assessment, languages, eligibility and renewal details directly with PeopleCert.
+
+### PC-IASSC-LEAN-PRACTITIONER — IASSC Lean Practitioner
+
+Resource details from the [PC-IASSC-LEAN-PRACTITIONER guide](../guides/pc-iassc-lean-practitioner-iassc-lean-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-47/peoplecert-lean-iassc-certified-lean-practitioner-3301) | Public summary; voucher and partner training may be paid. | 10–15 minutes to inspect, not study time. |
 | [ASQ DMAIC overview](https://asq.org/quality-resources/dmaic) | Public supplementary resource, not an IASSC syllabus. | 20–40 minutes. |
 | [Lean Enterprise Institute introduction](https://www.lean.org/the-lean-post/articles/getting-started-with-lean/) | Public supplementary Lean resource, not exam preparation. | 10–20 minutes. |
 

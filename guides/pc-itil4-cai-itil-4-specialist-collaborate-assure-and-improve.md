@@ -91,9 +91,11 @@ A supplier change causes repeated service-level misses and raises an information
 This is a curated starting point, not a complete list.
 
 - [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-collaborate-assure-and-improve-3875) — current scope and route. **About 10 minutes** to review. **12 hours** is published interactive course seat-time, not total preparation.
+- [ITIL 4 Specialist: Drive Stakeholder Value — PeopleCert official training](https://www.peoplecert.org/en/browse-certifications/it-governance-and-service-management/itil-1/itil-4-specialist-drive-stakeholder-value-2812) — partial adjacent route for customer/stakeholder relationships and improvement. This module is not a substitute for Collaborate, Assure and Improve's combined practice scope. The issuer says ITIL 4 extension modules are outside the Version 5 qualification scheme; current booking availability and any transition mapping are **VERIFY CURRENT**. **About 20–30 minutes** to review the public outline (library estimate; course runtime not stated).
 - [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current transition and sunset. **About 10–15 minutes** for relevant sections; routes/dates can change.
 - Official eBook, learner workbook and mock resources are sold in specified packages or available through an ATO; access differs by route.
 - Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
 
 **Related context, not exam scope:** [ISO/IEC 20000-1:2018 service-management overview](https://www.iso.org/standard/70636.html) — About 10 minutes; public abstract only; [Google SRE service-level objectives](https://sre.google/sre-book/service-level-objectives/) — About 20 minutes; engineering context, not issuer objectives.
+**Lifecycle boundary:** PeopleCert says the ITIL 4 extension modules are outside the Version 5 qualification scheme. This legacy course crosswalk is not a Version 5 equivalence; verify current exam and training availability.
 **VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.

@@ -88972,9 +88972,11 @@
       "access_model": "public",
       "last_checked": "2026-12-23",
       "supported_exams": [
+        "PC-ITIL4-BRM",
+        "PC-ITIL4-CAI",
         "PC-ITIL4-DSV"
       ],
-      "notes": "Public issuer scope and route. This is not a complete weighted objective map."
+      "notes": "Official course and resource-kit route. Directly covers customer experience, stakeholder/service relationships, service level management and improvement; related only to PC-ITIL4-BRM and PC-ITIL4-CAI, not complete coverage of either combined practice exam. PeopleCert says ITIL 4 extension modules are outside the Version 5 scheme; current booking and transition mapping remain unverified."
     },
     {
       "id": "peoplecert-pc-itil4-hvit-scope",
@@ -89056,9 +89058,12 @@
       "access_model": "public",
       "last_checked": "2026-12-23",
       "supported_exams": [
+        "PC-ITIL4-CHANGE",
+        "PC-ITIL4-CI",
+        "PC-ITIL4-DEPLOY",
         "PC-ITIL4-PIC"
       ],
-      "notes": "Public issuer scope and route. This is not a complete weighted objective map."
+      "notes": "Official combined course/resource route explicitly includes Change Enablement, Deployment Management, Release Management, Service Configuration Management and IT Asset Management. Related to these individual practice exams but not a one-to-one replacement. PeopleCert says ITIL 4 extension modules are outside the Version 5 scheme; current booking and transition mapping remain unverified."
     },
     {
       "id": "peoplecert-pc-itil4-prbm-scope",
