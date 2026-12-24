@@ -1,0 +1,30 @@
+Domains & Competencies
+Expand All
+Collapse All
+Core Infrastructure and CNI15%
+Installing and Configuring CNI Plugins
+Managing IPAM and Pod CIDR Allocation
+Using Linux Tools (iptables, ip, tcpdump) for Packet-level Issues
+Troubleshooting Pod Connectivity (DNS, pod-to-pod)
+Configuring Multi-interface Pods
+Service Networking and DNS25%
+Configuring L4 Services
+Understanding kube-proxy and CNI Alternatives
+Customizing coreDNS for Services
+Troubleshooting Service Network Traffic
+Configuring Pod Endpoint Availability
+Managing Traffic with the Gateway API (Gateway, HTTPRoutes)
+Advanced Traffic Management20%
+Optimizing LLM Traffic
+Implementing Routing to Expose Networks
+Configuring Egress Gateways for Cluster Exit Traffic
+Implementing Cross Cluster Service Discovery and Load Balancing
+Network Security and Policy25%
+Securing Traffic with Network Policies
+Implementing Node and Pod Level Encryption
+Managing TLS Certificates for Gateway API
+Implementing Pod-level Authentication and Authorization
+Observability15%
+Analyzing Network Health Using Metrics
+Troubleshooting End to End Network Performance with Tracing
+Auditing Traffic with Logs

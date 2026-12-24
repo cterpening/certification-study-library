@@ -733,8 +733,10 @@ def extract_linux_foundation_objectives(page_html: str) -> str:
     if start is None or end is None:
         raise ValueError("Could not find Linux Foundation domains and competencies")
     selected = lines[start:end]
-    weighted = [line for line in selected if re.search(r"\d+%$", line)]
-    if len(weighted) < 5 or len(selected) < 12:
+    weighted = [line for line in selected if re.search(r"\d+\s*%$", line)]
+    # Several newly published LF/CNCF credentials use four weighted domains.
+    # Keep the completeness floor while accepting that smaller valid exam map.
+    if len(weighted) < 4 or len(selected) < 8:
         raise ValueError("Extracted Linux Foundation objectives were unexpectedly short")
     return "\n".join(selected).strip() + "\n"
 

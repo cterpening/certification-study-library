@@ -1,0 +1,28 @@
+Domains & Competencies
+Expand All
+Collapse All
+Fundamentals of Observability18%
+Telemetry Data
+Semantic Conventions
+Instrumentation
+Analysis and Outcomes
+The OpenTelemetry API and SDK46%
+Data Model
+Composability and Extension
+Configuration
+Signals (Tracing, Metric, Log)
+SDK Pipelines
+Context Propagation
+Agents
+The OpenTelemetry Collector26%
+Configuration
+Deployment
+Scaling
+Pipelines
+Transforming Data
+Maintaining and Debugging Observability Pipelines10%
+Context Propagation
+Debugging Pipelines
+Error Handling
+Schema Management
+A OTCA understands the basic concepts of observability, and how the OpenTelmetry project enables these concepts. They understand the fundamentals of the major components of OpenTelemetry, how they are used, and the best practices for instrumenting cloud-native applications for observability with OpenTelemetry.

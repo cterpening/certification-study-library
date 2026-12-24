@@ -1,0 +1,58 @@
+Domains & Competencies
+Expand All
+Collapse All
+Besu Core Concepts24%
+Blockchain propagation
+Genesis File
+Gas Concept
+Logs and Events
+Hashing, Encryption, and Signing
+Public Network and Chain IDs
+Addresses in Ethereum
+The Blockchain Trilemma
+Nodes
+Public Keys
+Networking26%
+RPC node
+Validator Node
+New node in Blockchain
+Full Synchronization Method
+Node Discovery Mechanisms
+Node Networking Fundamentals
+PoA Consensus Mechanisms
+Trusted Private Network
+Gas Free Mode
+Comparison of all Consensus Mechanisms
+Transactions and Storage14%
+Token Standards
+Roles of a Blockchain Node
+Account State
+Merkle trees
+Account Storage
+World state in Ethereum
+Cryptography10%
+Transaction Signing Mechanisms
+Private Key Management
+Symmetric vs Asymmetric Encryption
+Structured Data Signing
+Elliptic Curve Cryptography
+Permissioning and Privacy10%
+Onchain Permissioning
+Permissioning
+Node vs Account Permissioning
+Use Cases
+Privacy in Blockchain
+Execution Engine and Consensus8%
+Transaction Pool
+EVM architecture
+Block Validation
+Layered Transaction Pool
+Monitoring8%
+Besu Node Monitoring
+High Availability
+Monitoring using Grafana
+Plugins
+A BCP should understand the fundamentals of blockchain technology and have a solid understanding of Besu and EVM-based blockchains. They should have demonstrated an understanding of core concepts spanning both public and private blockchains, storage structures, network protocols, and subsystems. They can design production deployments and have experience monitoring these deployments.
+About the BCP
+Once you pass the exam, be sure to add your new badge to your LinkedIn, LFX, GitHub & other profiles to help you better connect with the open source community and distinguish yourself as certified for prospective employers.
+What comes next? Check out all our Linux, Kubernetes & specialized certifications to continue to build your career profile.

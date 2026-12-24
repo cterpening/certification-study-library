@@ -1,0 +1,41 @@
+Domains & Competencies
+Expand All
+Collapse All
+AI/ML Security Foundations and Threat Modeling16%
+AI Threat Modeling
+AI/ML Lifecycle Security
+Core AI Attack Classes
+Risk-Based Control Selection
+Monitoring, Incident Response, and Governance20%
+AI Asset Identification, Inventory, and Ownership
+AI Incident Response
+AI Monitoring and Telemetry
+Lifecycle Governance and Retirement
+Trustworthy AI Principles
+Secure AI Application, RAG, and Agent Design20%
+Agentic, Tool, and Function-Calling Security
+Prompt Injection and Jailbreaks
+Insecure Output Handling
+Model Denial of Service and Cost Abuse
+Overreliance and Human Oversight
+RAG and Vector Security
+Sensitive Information Disclosure
+Secure Data and Dataset Governance14%
+Data Lineage, Versioning, and Provenance
+Data Privacy, Classification, and Access Controls
+Bias, Quality, and Representativeness
+Dataset Integrity and Poisoning Resistance
+Dataset Licensing and Permitted Use
+Secure MLOps, Deployment, and Supply Chain16%
+AI Supply Chain Security and Bill of Materials (BOM)
+Model Registry and Artifact Integrity Security
+CI/CD and Pipeline Security for AI
+Dependency and Vulnerability Management
+Infrastructure and Orchestration Security
+Secure Model Serving
+Secure Model Development and Evaluation14%
+Model Documentation, Auditability, and Transparency
+Adversarial ML & Robustness Testing
+Model Versioning, Promotion, and Rollback
+Privacy Leakage in Models
+Secure Training Pipeline Practices

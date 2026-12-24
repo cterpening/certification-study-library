@@ -1,0 +1,19 @@
+Domains & Competencies
+Expand All
+Collapse All
+PyTorch Fundamentals38%
+Core Concepts
+Tensors
+Training, Testing, and Using Models
+Device Basics (CPU, CUDA, MPS, etc)
+Model Development20%
+PyTorch Neural Network (NN) Building Blocks
+Performance & Optimization26%
+Precision and Execution Optimization
+Performance Measurement
+Distributed Training
+Data Handling16%
+Datasets
+DataLoaders
+Transforms
+Training Data

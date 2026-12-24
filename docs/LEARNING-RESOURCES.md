@@ -8807,6 +8807,345 @@ This is a curated starting point, not a complete list.
 
 **VERIFY CURRENT** title, edition, prerequisites, assessment format, training route, languages and regional availability directly with PeopleCert.
 
+### BCP — Besu Certified Professional
+
+Resource details from the [BCP guide](../guides/BCP-besu-certified-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [Hyperledger Besu documentation](https://besu.hyperledger.org/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/besu-certified-professional/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### CAPA — Certified Argo Project Associate
+
+Resource details from the [CAPA guide](../guides/CAPA-certified-argo-project-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [Argo Workflows documentation](https://argo-workflows.readthedocs.io/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Argo CD documentation](https://argo-cd.readthedocs.io/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Argo Rollouts documentation](https://argoproj.github.io/argo-rollouts/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Argo Events documentation](https://argoproj.github.io/argo-events/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [DevOps and Workflow Management with Argo (LFS256)](https://training.linuxfoundation.org/training/devops-and-workflow-management-with-argo-lfs256/) | Paid | About 15 hours (publisher announcement) | The public page positions the course as CAPA preparation. Compare its current outline with all exam domains; course interior not reviewed. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/certified-argo-project-associate-capa/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### CBA — Certified Backstage Associate
+
+Resource details from the [CBA guide](../guides/CBA-certified-backstage-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [Backstage software catalog](https://backstage.io/docs/features/software-catalog/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Backstage plugin configuration](https://backstage.io/docs/getting-started/configure-app-with-plugins/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/certified-backstage-associate-cba/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### CCA — Cilium Certified Associate
+
+Resource details from the [CCA guide](../guides/CCA-cilium-certified-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [Cilium introduction](https://docs.cilium.io/en/stable/overview/intro/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Hubble observability](https://docs.cilium.io/en/stable/observability/hubble/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Introduction to Cilium (LFS146)](https://training.linuxfoundation.org/training/introduction-to-cilium-lfs146/) | Free/public | About 26 hours (publisher estimate) | Free course with labs. It covers Cilium but does not claim complete CCA preparation; check kernel, cluster and CNI prerequisites. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/cilium-certified-associate-cca/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### CGOA — Certified GitOps Associate
+
+Resource details from the [CGOA guide](../guides/CGOA-certified-gitops-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [OpenGitOps principles](https://opengitops.dev/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Flux documentation](https://fluxcd.io/flux/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Argo CD documentation](https://argo-cd.readthedocs.io/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/certified-gitops-associate-cgoa/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### CKNE — Certified Kubernetes Network Engineer
+
+Resource details from the [CKNE guide](../guides/CKNE-certified-kubernetes-network-engineer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [Kubernetes services and networking](https://kubernetes.io/docs/concepts/services-networking/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Cilium introduction](https://docs.cilium.io/en/stable/overview/intro/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/certified-kubernetes-network-engineer-ckne/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### CNPA — Certified Cloud Native Platform Engineering Associate
+
+Resource details from the [CNPA guide](../guides/CNPA-certified-cloud-native-platform-engineering-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [CNCF Platforms white paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Kubernetes concepts](https://kubernetes.io/docs/concepts/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [OpenGitOps principles](https://opengitops.dev/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineering-associate-cnpa/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### CNPE — Certified Cloud Native Platform Engineer
+
+Resource details from the [CNPE guide](../guides/CNPE-certified-cloud-native-platform-engineer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [CNCF Platforms white paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Kubernetes concepts](https://kubernetes.io/docs/concepts/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [OpenGitOps principles](https://opengitops.dev/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineer-cnpe/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### CODE — Certified Open Source Developer for Enterprise
+
+Resource details from the [CODE guide](../guides/CODE-certified-open-source-developer-for-enterprise.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [OSI license list](https://opensource.org/licenses/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [SPDX specifications](https://spdx.dev/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [TODO Group guides](https://todogroup.org/guides/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/certified-open-source-developer-for-enterprise-code/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### FCFP — FINOS Certified FDC3 Practitioner
+
+Resource details from the [FCFP guide](../guides/FCFP-finos-certified-fdc3-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [FDC3 documentation](https://fdc3.finos.org/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/finos-certified-fdc3-practitioner/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### FSOSD — FINOS Financial Services Certified Open Source Developer
+
+Resource details from the [FSOSD guide](../guides/FSOSD-finos-financial-services-certified-open-source-developer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [OSI license list](https://opensource.org/licenses/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [SPDX specifications](https://spdx.dev/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [TODO Group guides](https://todogroup.org/guides/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/finos-open-source-developer-fsosd/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### HFCP — Hyperledger Fabric Certified Practitioner
+
+Resource details from the [HFCP guide](../guides/HFCP-hyperledger-fabric-certified-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [Hyperledger Fabric documentation](https://hyperledger-fabric.readthedocs.io/en/latest/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/hyperledger-fabric-certified-practitioner-hfcp/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### ICA — Istio Certified Associate
+
+Resource details from the [ICA guide](../guides/ICA-istio-certified-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [Istio documentation](https://istio.io/latest/docs/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Istio Service Mesh Essentials (LFS245)](https://training.linuxfoundation.org/training/istio-service-mesh-essentials-lfs245/) | Paid | Duration not published | The public page positions the course as ICA preparation and lists labs; a Kubernetes cluster is required. Match course versions to the current exam. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/istio-certified-associate-ica/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### KCA — Kyverno Certified Associate
+
+Resource details from the [KCA guide](../guides/KCA-kyverno-certified-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [Kyverno documentation](https://kyverno.io/docs/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Mastering Kubernetes Security with Kyverno (LFS255)](https://training.linuxfoundation.org/training/mastering-kubernetes-security-with-kyverno-lfs255/) | Paid | About 30–35 hours (publisher estimate) | KCA page recommends the course. The public course page does not promise complete exam alignment; map CLI, policy and management objectives first. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/kyverno-certified-associate-kca/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### KCNA — Kubernetes and Cloud Native Associate
+
+Resource details from the [KCNA guide](../guides/KCNA-kubernetes-and-cloud-native-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [Kubernetes concepts](https://kubernetes.io/docs/concepts/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### KCSA — Kubernetes and Cloud Native Security Associate
+
+Resource details from the [KCSA guide](../guides/KCSA-kubernetes-and-cloud-native-security-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [Kubernetes security concepts](https://kubernetes.io/docs/concepts/security/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Kubernetes Security Essentials (LFS260)](https://training.linuxfoundation.org/training/kubernetes-security-essentials-lfs260/) | Paid | About 26–30 hours (publisher estimate) | The public course targets CKS. It is supplementary for KCSA, not KCSA exam preparation. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### MCPA — Model Context Protocol Associate
+
+Resource details from the [MCPA guide](../guides/MCPA-model-context-protocol-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [MCP specification 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/model-context-protocol-associate-mcpa/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### OSCA — OpenSearch Certified Associate
+
+Resource details from the [OSCA guide](../guides/OSCA-opensearch-certified-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [OpenSearch documentation](https://docs.opensearch.org/latest/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/opensearch-certified-associate/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### OTCA — OpenTelemetry Certified Associate
+
+Resource details from the [OTCA guide](../guides/OTCA-opentelemetry-certified-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [OpenTelemetry components](https://opentelemetry.io/docs/concepts/components/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [OpenTelemetry semantic conventions](https://opentelemetry.io/docs/concepts/semantic-conventions/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Getting Started with OpenTelemetry (LFS148)](https://training.linuxfoundation.org/training/getting-started-with-opentelemetry-lfs148/) | Free/public | About 8–10 hours (publisher estimate) | Free course with labs. Useful for instrumentation and Collector basics; not stated as complete OTCA preparation. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/opentelemetry-certified-associate-otca/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### PCA — Prometheus Certified Associate
+
+Resource details from the [PCA guide](../guides/PCA-prometheus-certified-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [Prometheus documentation](https://prometheus.io/docs/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Monitoring Systems and Services with Prometheus (LFS241)](https://training.linuxfoundation.org/training/monitoring-systems-and-services-with-prometheus-lfs241/) | Paid | About 20–25 hours (publisher estimate) | The public page says it teaches skills also tested by PCA and lists labs; it does not establish complete objective coverage. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/prometheus-certified-associate/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+| [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### PTCA — PyTorch Certified Associate
+
+Resource details from the [PTCA guide](../guides/PTCA-pytorch-certified-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [PyTorch documentation](https://docs.pytorch.org/docs/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [PyTorch tutorials](https://docs.pytorch.org/tutorials/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/pytorch-certified-associate-ptca/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### RVFA — RISC-V Foundational Associate
+
+Resource details from the [RVFA guide](../guides/RVFA-risc-v-foundational-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [RISC-V specifications](https://riscv.org/technical/specifications/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/linux-foundation-risc-v-foundational-associate/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### SAIA — Secure AI Associate
+
+Resource details from the [SAIA guide](../guides/SAIA-secure-ai-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. Choose references that fit your gaps; reading, note-taking, lab setup and review add time beyond the estimates below.
+
+| Resource | Access | Estimated time | Best use and caveat |
+|---|---|---:|---|
+| [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [OWASP AI Security and Privacy Guide](https://genai.owasp.org/llm-top-10/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [MITRE ATLAS](https://atlas.mitre.org/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [Official exam objectives](https://training.linuxfoundation.org/certification/secure-ai-associate-saia/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
+
+Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.

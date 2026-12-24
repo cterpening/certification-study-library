@@ -1093,6 +1093,29 @@ class ObjectiveExtractionTests(unittest.TestCase):
         self.assertIn("Domain Five20%", objectives)
         self.assertIn("Duration of Exam 2 hours", status["skills_versions"])
 
+    def test_extracts_four_domain_linux_foundation_blueprint(self) -> None:
+        body = """
+        <h2>Domains &amp; Competencies</h2>
+        <p>Fundamentals 18%</p><p>Architecture 22%</p>
+        <p>Implementation 34%</p><p>Operations 26%</p>
+        <p>Protocols</p><p>Security</p><p>Testing</p><p>Troubleshooting</p>
+        <h2>Exam Details &amp; Resources</h2>
+        """
+        objectives = monitor.extract_linux_foundation_objectives(body)
+        self.assertIn("Operations 26%", objectives)
+        self.assertIn("Troubleshooting", objectives)
+
+    def test_extracts_spaced_linux_foundation_percentage(self) -> None:
+        body = """
+        <h2>Domains &amp; Competencies</h2>
+        <p>Fundamentals 16%</p><p>Networks 36 %</p>
+        <p>Smart Contracts 24%</p><p>Clients 24%</p>
+        <p>Ledger</p><p>Consensus</p><p>Queries</p><p>Events</p>
+        <h2>Exam Details &amp; Resources</h2>
+        """
+        objectives = monitor.extract_linux_foundation_objectives(body)
+        self.assertIn("Networks 36 %", objectives)
+
     def test_extracts_google_cloud_capabilities_and_beta_status(self) -> None:
         body = """
         <h1>Professional Example Architect</h1>

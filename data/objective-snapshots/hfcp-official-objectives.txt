@@ -1,0 +1,33 @@
+Domains & Competencies
+Expand All
+Collapse All
+Fundamentals of Blockchain16%
+Distributed Ledgers
+Smart Contracts
+Consensus
+Hyperledger Fabric Model
+Business Benefits
+Hyperledger Fabric Networks36 %
+Network Structure
+Transaction Flow
+Ordering Service
+Peers and World State Storage
+Network Creation
+Membership Service Providers
+Maintenance and Operation
+Channel-related Operations
+Design and Deployment of Production Networks
+Smart Contracts24%
+Design and Implementation
+Chaincode Lifecycle
+Reading and Modifying the Ledger State
+Executing Queries on the Ledger
+Private Data and Private Data Collections
+State-based Endorsement Policies
+Client Applications24%
+Gateway Model
+Peer Gateway Service
+Smart Contract Invocation
+Chaincode and Block Eventing
+Offline Signing
+The purpose of the HFCP certification is to provide assurance that HFCPs can effectively demonstrate their understanding of the fundamentals of blockchain technology, the Fabric model and networks, and design production deployments.

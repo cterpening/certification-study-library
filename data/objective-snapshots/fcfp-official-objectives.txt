@@ -1,0 +1,32 @@
+Domains & Competencies
+Expand All
+Collapse All
+Fundamentals20%
+FDC3 and the Fintech Open Source Foundation (FINOS)
+The FDC3 Charter
+FDC3 Personas
+Compliance and Conformance Testing
+Publishing Your Application
+FDC3 Components20%
+Desktop Agents
+Context Data
+Standard Contexts
+Intents
+Apps, App Directory, Records, and Endpoints
+FDC3 Standard API34%
+Channels
+Finding and Raising Intents
+Results
+Opening Apps
+Metadata
+Error Handling
+API Access
+App Instances
+Security10%
+Trust Between Components
+3rd Party App Directories
+Data Loss Prevention
+Interoperability Design16%
+Use Case Scenarios for FDC3
+Good Interop Design Theory
+Unsupported Use Cases

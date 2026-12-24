@@ -1,0 +1,24 @@
+Domains & Competencies
+Expand All
+Collapse All
+Installation, Upgrade & Configuration20%
+Installing Istio with istioctl or Helm
+Installing Istio in Sidecar or Ambient Mode
+Customizing your Istio Installation
+Upgrading Istio (Canary, In-Place)
+Traffic Management35%
+Configuring Ingress and Egress Traffic
+Configuring Routing within a Service Mesh
+Defining Traffic Policies with Destination Rules
+Configuring Traffic Shifting
+Connecting In-Mesh Workloads to External Workloads and Services
+Using Resilience Features (circuit breaking, failover, outlier detection, timeouts, retries)
+Using Fault Injection
+Securing Workloads25%
+Configuring Authorization
+Configuring Authentication (mTLS, JWT)
+Securing Edge Traffic with TLS
+Troubleshooting20%
+Troubleshooting Configuration
+Troubleshooting the Mesh Control Plane
+Troubleshooting the Mesh Data Plane

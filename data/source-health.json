@@ -63896,6 +63896,248 @@
       "error": ""
     },
     {
+      "id": "lf-bcp-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/besu-certified-professional/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/besu-certified-professional/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Besu Certified Professional (BCP) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/besu-certified-professional/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "3d9b17fbfc87ab976685de0dc7450e2d127acc884482a6418bbec6116ffb90be",
+      "error": ""
+    },
+    {
+      "id": "lf-bcp-hyperledger-besu-documentation",
+      "url": "https://besu.hyperledger.org/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://docs.besu-eth.org/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Welcome | Besu documentation",
+      "canonical_url": "https://docs.besu-eth.org/",
+      "duration_signals": [],
+      "signal_fingerprint": "a705742079af0bd5e1c1e07f2f02ca9ba4da255d976efc6d73b73ed8d05f3def",
+      "error": ""
+    },
+    {
+      "id": "lf-capa-argo-cd-documentation",
+      "url": "https://argo-cd.readthedocs.io/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://argo-cd.readthedocs.io/en/stable/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Argo CD - Declarative GitOps CD for Kubernetes",
+      "canonical_url": "https://argo-cd.readthedocs.io/en/stable/",
+      "duration_signals": [
+        "10 minute"
+      ],
+      "signal_fingerprint": "181da5b39cfbfe7226ea2b34b2e270c93d9b2cf084561fe7b423383e501d98c4",
+      "error": ""
+    },
+    {
+      "id": "lf-capa-argo-events-documentation",
+      "url": "https://argoproj.github.io/argo-events/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://argoproj.github.io/argo-events/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Argo Events - The Event-Based Dependency Manager for Kubernetes",
+      "canonical_url": "https://argoproj.github.io/argo-events/",
+      "duration_signals": [],
+      "signal_fingerprint": "3c64a2fdae6fe42b5f7fbe4dee3c8ffe8cc413e128eb5344770e5c08bc87ca71",
+      "error": ""
+    },
+    {
+      "id": "lf-capa-argo-rollouts-documentation",
+      "url": "https://argoproj.github.io/argo-rollouts/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://argoproj.github.io/argo-rollouts/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Argo Rollouts - Kubernetes Progressive Delivery Controller",
+      "canonical_url": "https://argo-rollouts.readthedocs.io/",
+      "duration_signals": [],
+      "signal_fingerprint": "a2954966e9eaf9da5c1d426830494c7662d51c0cf455509e50299467176a8997",
+      "error": ""
+    },
+    {
+      "id": "lf-capa-argo-workflows-documentation",
+      "url": "https://argo-workflows.readthedocs.io/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://argo-workflows.readthedocs.io/en/release-4.1/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Argo Workflows - The workflow engine for Kubernetes",
+      "canonical_url": "https://argo-workflows.readthedocs.io/en/release-4.1/",
+      "duration_signals": [
+        "35 minutes"
+      ],
+      "signal_fingerprint": "987e1a4d5c781b51cca6ff491b1cbc48e6495f75373cd93b0668c2365d7691c7",
+      "error": ""
+    },
+    {
+      "id": "lf-capa-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/certified-argo-project-associate-capa/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/certified-argo-project-associate-capa/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Certified Argo Project Associate (CAPA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/certified-argo-project-associate-capa/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "52de723bcc32509237c640b191a05c05c8e034e7da3132b297618b2d845c0559",
+      "error": ""
+    },
+    {
+      "id": "lf-capa-cncf-certification-curriculum-index",
+      "url": "https://github.com/cncf/curriculum/blob/main/README.md",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://github.com/cncf/curriculum/blob/main/README.md",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "curriculum/README.md at main · cncf/curriculum",
+      "canonical_url": "https://github.com/cncf/curriculum/blob/main/README.md",
+      "duration_signals": [],
+      "signal_fingerprint": "dc8c96861d491f6556a6e5e11fea5e3c4015633e338f3beea55a15ff8bf2af61",
+      "error": ""
+    },
+    {
+      "id": "lf-capa-devops-and-workflow-management-with-argo-lfs256",
+      "url": "https://training.linuxfoundation.org/training/devops-and-workflow-management-with-argo-lfs256/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/training/devops-and-workflow-management-with-argo-lfs256/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "DevOps and Workflow Management with Argo (LFS256) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/training/devops-and-workflow-management-with-argo-lfs256/",
+      "duration_signals": [
+        "16 Hours"
+      ],
+      "signal_fingerprint": "3ae4d0d48b59e46ce28fd1946e2b78440bdfe5c85fafa31540ddb049fb9db6f5",
+      "error": ""
+    },
+    {
+      "id": "lf-cba-backstage-plugin-configuration",
+      "url": "https://backstage.io/docs/getting-started/configure-app-with-plugins/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://backstage.io/docs/getting-started/configure-app-with-plugins/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Configuring App with plugins | Backstage Software Catalog and Developer Platform",
+      "canonical_url": "https://backstage.io/docs/getting-started/configure-app-with-plugins",
+      "duration_signals": [],
+      "signal_fingerprint": "c41ecdc0bef35f450aba88b3af59020bf5175cc437c0f3fa8f09f680188092a4",
+      "error": ""
+    },
+    {
+      "id": "lf-cba-backstage-software-catalog",
+      "url": "https://backstage.io/docs/features/software-catalog/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://backstage.io/docs/features/software-catalog/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Backstage Software Catalog | Backstage Software Catalog and Developer Platform",
+      "canonical_url": "https://backstage.io/docs/features/software-catalog/",
+      "duration_signals": [],
+      "signal_fingerprint": "6378c9e7b8bee4a89b08a1ec34958fee98bce3cb522bd69b1a8998107cbe1b20",
+      "error": ""
+    },
+    {
+      "id": "lf-cba-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/certified-backstage-associate-cba/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/certified-backstage-associate-cba/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Certified Backstage Associate (CBA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/certified-backstage-associate-cba/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "6926fb5c0abe2c4644aac3d4dc5072ad7599aa873391f915eef3762aa7ec30e7",
+      "error": ""
+    },
+    {
+      "id": "lf-cca-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/cilium-certified-associate-cca/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/cilium-certified-associate-cca/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Cilium Certified Associate (CCA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/cilium-certified-associate-cca/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "401897e1e6ff6e6a9e178769f8b0eb98378a0f1dc96967ecdcabc6fc2eba6496",
+      "error": ""
+    },
+    {
+      "id": "lf-cca-cilium-introduction",
+      "url": "https://docs.cilium.io/en/stable/overview/intro/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://docs.cilium.io/en/stable/overview/intro/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Introduction to Cilium & Hubble — Cilium 1.20.6 documentation",
+      "canonical_url": "https://docs.cilium.io/en/stable/overview/intro/",
+      "duration_signals": [
+        "5 minutes"
+      ],
+      "signal_fingerprint": "cb8a0d8dbce458c87411f7faa7c89b3686ea78fc97ee17f3573a078db2d7e52a",
+      "error": ""
+    },
+    {
+      "id": "lf-cca-hubble-observability",
+      "url": "https://docs.cilium.io/en/stable/observability/hubble/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://docs.cilium.io/en/stable/observability/hubble/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Network Observability with Hubble — Cilium 1.20.6 documentation",
+      "canonical_url": "https://docs.cilium.io/en/stable/observability/hubble/",
+      "duration_signals": [],
+      "signal_fingerprint": "1a857a91e3d174b26a2d016a7d2017e4285fb44e03cff7daa65944b7e41a43b2",
+      "error": ""
+    },
+    {
+      "id": "lf-cca-introduction-to-cilium-lfs146",
+      "url": "https://training.linuxfoundation.org/training/introduction-to-cilium-lfs146/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/training/introduction-to-cilium-lfs146/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Introduction to Cilium (LFS146) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/training/introduction-to-cilium-lfs146/",
+      "duration_signals": [
+        "26 Hours"
+      ],
+      "signal_fingerprint": "6559e543f1e930864c943ffab83a4ca2659cadbc86bf96d73e1781aad632c370",
+      "error": ""
+    },
+    {
       "id": "lf-certification-language",
       "url": "https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/language",
       "checked_at": "2026-10-29T04:04:15+00:00",
@@ -63907,6 +64149,50 @@
       "canonical_url": "https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/language",
       "duration_signals": [],
       "signal_fingerprint": "699fc7e18df73085642039d5a371cf0c817bb1641feec00a1677169561349cf9",
+      "error": ""
+    },
+    {
+      "id": "lf-cgoa-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/certified-gitops-associate-cgoa/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/certified-gitops-associate-cgoa/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Certified GitOps Associate (CGOA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/certified-gitops-associate-cgoa/",
+      "duration_signals": [
+        "90 Minutes"
+      ],
+      "signal_fingerprint": "ed371735c0ed5cf6883aee98f8b6de916717a35eb912bcbe4d4e2b936f9d8796",
+      "error": ""
+    },
+    {
+      "id": "lf-cgoa-flux-documentation",
+      "url": "https://fluxcd.io/flux/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://fluxcd.io/flux/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Flux Documentation",
+      "canonical_url": "https://fluxcd.io/flux/",
+      "duration_signals": [],
+      "signal_fingerprint": "c7894b413d3804c03be6c2519ac43754188371867fe21499bf92bd39ab9c6445",
+      "error": ""
+    },
+    {
+      "id": "lf-cgoa-opengitops-principles",
+      "url": "https://opengitops.dev/",
+      "checked_at": "2026-12-23T22:35:05+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://opengitops.dev/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Home",
+      "canonical_url": "https://opengitops.dev/",
+      "duration_signals": [],
+      "signal_fingerprint": "5639f8910e39ff8e3cbd5430e592dd32434560d5da85d62cb7e0759e41f42056",
       "error": ""
     },
     {
@@ -64136,6 +64422,38 @@
       "error": "Forbidden"
     },
     {
+      "id": "lf-ckne-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-network-engineer-ckne/",
+      "checked_at": "2026-12-23T22:35:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/certified-kubernetes-network-engineer-ckne/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Certified Kubernetes Network Engineer (CKNE) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/certified-kubernetes-network-engineer-ckne/",
+      "duration_signals": [
+        "2 Hours",
+        "2 hours",
+        "36 hours"
+      ],
+      "signal_fingerprint": "a787723a38d49bc0ae0faccebcd9be07c54a279a16d557e4ea2d4a7e39ad0044",
+      "error": ""
+    },
+    {
+      "id": "lf-ckne-kubernetes-services-and-networking",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/",
+      "checked_at": "2026-12-23T22:35:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://kubernetes.io/docs/concepts/services-networking/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Services, Load Balancing, and Networking",
+      "canonical_url": "https://kubernetes.io/docs/concepts/services-networking/",
+      "duration_signals": [],
+      "signal_fingerprint": "6d1a8c234631ec05ff007053e63b87fd1edd3f7b992ca665b2b7ae82004001cd",
+      "error": ""
+    },
+    {
       "id": "lf-cks-blueprint",
       "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
       "checked_at": "2026-10-29T03:21:34+00:00",
@@ -64250,6 +64568,326 @@
       "duration_signals": [],
       "signal_fingerprint": "",
       "error": "Forbidden"
+    },
+    {
+      "id": "lf-cnpa-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineering-associate-cnpa/",
+      "checked_at": "2026-12-23T22:35:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineering-associate-cnpa/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Certified Cloud Native Platform Engineering Associate (CNPA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineering-associate-cnpa/",
+      "duration_signals": [
+        "120 minutes"
+      ],
+      "signal_fingerprint": "e967924831b9bda8ad9fe58399506d539caa448fb522caac4b10cd7b57f6dbfc",
+      "error": ""
+    },
+    {
+      "id": "lf-cnpa-cncf-platforms-white-paper",
+      "url": "https://tag-app-delivery.cncf.io/whitepapers/platforms/",
+      "checked_at": "2026-12-23T22:35:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://tag-app-delivery.cncf.io/whitepapers/platforms/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "CNCF Platforms White Paper",
+      "canonical_url": "https://tag-app-delivery.cncf.io/whitepapers/platforms/",
+      "duration_signals": [],
+      "signal_fingerprint": "d07060810c3597909b7454b6b878693e4e2853c40bf7bb1d00a551b4ef1e581e",
+      "error": ""
+    },
+    {
+      "id": "lf-cnpa-kubernetes-concepts",
+      "url": "https://kubernetes.io/docs/concepts/",
+      "checked_at": "2026-12-23T22:35:07+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://kubernetes.io/docs/concepts/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Concepts",
+      "canonical_url": "https://kubernetes.io/docs/concepts/",
+      "duration_signals": [],
+      "signal_fingerprint": "76839c44ebff79f481f4a246d15de076f1223429c57b24ceb2e31e247193e5bf",
+      "error": ""
+    },
+    {
+      "id": "lf-cnpe-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineer-cnpe/",
+      "checked_at": "2026-12-23T22:35:07+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineer-cnpe/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Certified Cloud Native Platform Engineer (CNPE) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineer-cnpe/",
+      "duration_signals": [
+        "2 Hours",
+        "2 hours",
+        "36 hours"
+      ],
+      "signal_fingerprint": "1f843d19fc17c01a622ade23a21e5cc7eefe0aabf96864d95f54c6f2a5696708",
+      "error": ""
+    },
+    {
+      "id": "lf-code-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/certified-open-source-developer-for-enterprise-code/",
+      "checked_at": "2026-12-23T22:35:07+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/certified-open-source-developer-for-enterprise-code/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Certified Open Source Developer for Enterprise (CODE) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/certified-open-source-developer-for-enterprise-code/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "010d02a28ceeb4633084d2445db9803e3c77dbacd9927b904b37409fb409f4e6",
+      "error": ""
+    },
+    {
+      "id": "lf-code-osi-license-list",
+      "url": "https://opensource.org/licenses/",
+      "checked_at": "2026-12-23T22:35:07+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://opensource.org/license",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Licenses – Open Source Initiative",
+      "canonical_url": "https://opensource.org/license",
+      "duration_signals": [],
+      "signal_fingerprint": "0f38869683d5447bc4917771deaa02a4cb85155bd5147c38d9302e568d2fdec2",
+      "error": ""
+    },
+    {
+      "id": "lf-code-spdx-specifications",
+      "url": "https://spdx.dev/",
+      "checked_at": "2026-12-23T22:35:07+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://spdx.dev/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "SPDX – Linux Foundation Projects Site",
+      "canonical_url": "https://spdx.dev/",
+      "duration_signals": [],
+      "signal_fingerprint": "bbb7dfd0e9e7effd504acf6312ed4ff66694fdcea1d70a08ac6525d58f050e60",
+      "error": ""
+    },
+    {
+      "id": "lf-code-todo-group-guides",
+      "url": "https://todogroup.org/guides/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://todogroup.org/resources/guides/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Guides and Resources",
+      "canonical_url": "https://todogroup.org/resources/guides/",
+      "duration_signals": [],
+      "signal_fingerprint": "d8f16855c3d1775ae27ffddc961d8fa607e613bbb06a2b8645d100423e2f62cd",
+      "error": ""
+    },
+    {
+      "id": "lf-fcfp-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/finos-certified-fdc3-practitioner/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/finos-certified-fdc3-practitioner/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "FINOS Certified FDC3 Practitioner (FCFP) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/finos-certified-fdc3-practitioner/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "00af15e3bf7b9b8769b75ef938c980625018dab816140ef3e597831087b7ff99",
+      "error": ""
+    },
+    {
+      "id": "lf-fcfp-fdc3-documentation",
+      "url": "https://fdc3.finos.org/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://fdc3.finos.org/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "FDC3",
+      "canonical_url": "https://fdc3.finos.org/",
+      "duration_signals": [],
+      "signal_fingerprint": "8a1cc32344c96e18c9faae43df024d34e7214dfc2dfb5a13f3fed71b5c0cc67f",
+      "error": ""
+    },
+    {
+      "id": "lf-fsosd-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/finos-open-source-developer-fsosd/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/finos-open-source-developer-fsosd/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "COMING SOON! FINOS Financial Services Certified Open Source Developer (FSOSD)",
+      "canonical_url": "https://training.linuxfoundation.org/certification/finos-open-source-developer-fsosd/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "1db66417e23662b7d0f441b5f0c6cb3a6f894313379df05999b1e46844c9a35b",
+      "error": ""
+    },
+    {
+      "id": "lf-hfcp-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/hyperledger-fabric-certified-practitioner-hfcp/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/hyperledger-fabric-certified-practitioner-hfcp/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Hyperledger Fabric Certified Practitioner (HFCP) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/hyperledger-fabric-certified-practitioner-hfcp/",
+      "duration_signals": [
+        "90 Minutes"
+      ],
+      "signal_fingerprint": "994a1caf335e6fefea6dea1914a7eb80161cbde6164ba4c281c59d65934115f3",
+      "error": ""
+    },
+    {
+      "id": "lf-hfcp-hyperledger-fabric-documentation",
+      "url": "https://hyperledger-fabric.readthedocs.io/en/latest/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://hyperledger-fabric.readthedocs.io/en/latest/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "A Blockchain Platform for the Enterprise — Hyperledger Fabric Docs main documentation",
+      "canonical_url": "https://hyperledger-fabric.readthedocs.io/en/latest/",
+      "duration_signals": [],
+      "signal_fingerprint": "65a02675d3a06c34ea1b1eaeec840030c5d85284a073b209b8868936ca944dfe",
+      "error": ""
+    },
+    {
+      "id": "lf-ica-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/istio-certified-associate-ica/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/istio-certified-associate-ica/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Istio Certified Associate (ICA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/istio-certified-associate-ica/",
+      "duration_signals": [
+        "2 Hours"
+      ],
+      "signal_fingerprint": "15d5cf914c23a14cb6e1b8ae6df6bb97a62801984d2431e1785a883bc49fdd93",
+      "error": ""
+    },
+    {
+      "id": "lf-ica-istio-documentation",
+      "url": "https://istio.io/latest/docs/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://istio.io/latest/docs/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Documentation",
+      "canonical_url": "https://istio.io/latest/docs/",
+      "duration_signals": [],
+      "signal_fingerprint": "9038c0846fc231f51178555a15f0c53ba4199c6a6a7e007843c32d1c93a7ae08",
+      "error": ""
+    },
+    {
+      "id": "lf-ica-istio-service-mesh-essentials-lfs245",
+      "url": "https://training.linuxfoundation.org/training/istio-service-mesh-essentials-lfs245/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/training/istio-service-mesh-essentials-lfs245/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Istio Service Mesh Essentials (LFS245) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/training/istio-service-mesh-essentials-lfs245/",
+      "duration_signals": [
+        "25 Hours"
+      ],
+      "signal_fingerprint": "b112aecf9e2dea84561fea57ae5677907012a6853e794719c0ef588de1b546f0",
+      "error": ""
+    },
+    {
+      "id": "lf-kca-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/kyverno-certified-associate-kca/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/kyverno-certified-associate-kca/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Kyverno Certified Associate (KCA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/kyverno-certified-associate-kca/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "6413fe31cff088e9b22421cb11e3ee9c56b5825957ccf18bc98891bfa2157173",
+      "error": ""
+    },
+    {
+      "id": "lf-kca-kyverno-documentation",
+      "url": "https://kyverno.io/docs/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://kyverno.io/docs/introduction/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Introduction",
+      "canonical_url": "https://kyverno.io/docs/introduction/",
+      "duration_signals": [],
+      "signal_fingerprint": "4d02741c083a7813925f27537c32e17c7e961882a6b50114b95585b0debe62a8",
+      "error": ""
+    },
+    {
+      "id": "lf-kca-mastering-kubernetes-security-with-kyverno-lfs255",
+      "url": "https://training.linuxfoundation.org/training/mastering-kubernetes-security-with-kyverno-lfs255/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/training/mastering-kubernetes-security-with-kyverno-lfs255/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Mastering Kubernetes Security with Kyverno (LFS255) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/training/mastering-kubernetes-security-with-kyverno-lfs255/",
+      "duration_signals": [
+        "35 Hours"
+      ],
+      "signal_fingerprint": "699af346838477436cc9db3c725f320b4cab5f8708f9a8471145d9ff4e4ab88e",
+      "error": ""
+    },
+    {
+      "id": "lf-kcna-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/",
+      "checked_at": "2026-12-23T22:35:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Kubernetes and Cloud Native Associate (KCNA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "aefe76b38e38d032b4d2c81a9c377ade97c77d3f0784bdec3bcd5b6e163f7924",
+      "error": ""
+    },
+    {
+      "id": "lf-kcsa-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/",
+      "checked_at": "2026-12-23T22:35:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Kubernetes Cloud Native Security Associate (KCSA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-security-associate-kcsa/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "0d3a90e22e8b5d32b37e43b157b91dc5546b427a87d7e278966c80b5e05d1d75",
+      "error": ""
     },
     {
       "id": "lf-lfca-2025-change",
@@ -64479,6 +65117,36 @@
       "error": ""
     },
     {
+      "id": "lf-mcpa-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/model-context-protocol-associate-mcpa/",
+      "checked_at": "2026-12-23T22:35:10+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/model-context-protocol-associate-mcpa/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Model Context Protocol Associate (MCPA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/model-context-protocol-associate-mcpa/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "f01ea90422e3222c42e5709340f0cf65e98ea82661e5c2d4a4209189e6c9f351",
+      "error": ""
+    },
+    {
+      "id": "lf-mcpa-mcp-specification-2026-07-28",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "checked_at": "2026-12-23T22:35:10+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Specification - Model Context Protocol",
+      "canonical_url": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "duration_signals": [],
+      "signal_fingerprint": "75c5dbe27ebb19cd6b8b42631c1906c6d728fff34ae19727fd4930cc68006fb8",
+      "error": ""
+    },
+    {
       "id": "lf-multiple-choice-faq",
       "url": "https://docs.linuxfoundation.org/tc-docs/certification/faq-mc",
       "checked_at": "2026-10-29T04:04:15+00:00",
@@ -64494,6 +65162,246 @@
         "90 minutes"
       ],
       "signal_fingerprint": "fd1415682af927f0658e0d2c2691d90ba74d938cf0571d3459535cb88f777fb3",
+      "error": ""
+    },
+    {
+      "id": "lf-osca-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/opensearch-certified-associate/",
+      "checked_at": "2026-12-23T22:35:10+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/opensearch-certified-associate/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "OpenSearch Certified Associate (OSCA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/opensearch-certified-associate/",
+      "duration_signals": [],
+      "signal_fingerprint": "96d500a4e4297128d3d215c81cb9bbf3a1c9b39910ccf6f25cd45b3a289920de",
+      "error": ""
+    },
+    {
+      "id": "lf-osca-opensearch-documentation",
+      "url": "https://docs.opensearch.org/latest/",
+      "checked_at": "2026-12-23T22:35:10+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://docs.opensearch.org/latest/",
+      "content_type": "text/html",
+      "page_title": "OpenSearch documentation",
+      "canonical_url": "https://docs.opensearch.org/latest/",
+      "duration_signals": [],
+      "signal_fingerprint": "121c706e80fadfbd205a0dee77c020f1b8d65673e0e98f88ed50b6d79eaf1d04",
+      "error": ""
+    },
+    {
+      "id": "lf-otca-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/opentelemetry-certified-associate-otca/",
+      "checked_at": "2026-12-23T22:35:10+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/opentelemetry-certified-associate-otca/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "OpenTelemetry Certified Associate (OTCA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/opentelemetry-certified-associate-otca/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "d781d69384b1a94c8e817e9094569d8313069570c5210a3ecb69248ba855c392",
+      "error": ""
+    },
+    {
+      "id": "lf-otca-getting-started-with-opentelemetry-lfs148",
+      "url": "https://training.linuxfoundation.org/training/getting-started-with-opentelemetry-lfs148/",
+      "checked_at": "2026-12-23T22:35:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/training/getting-started-with-opentelemetry-lfs148/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Getting Started with OpenTelemetry (LFS148) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/training/getting-started-with-opentelemetry-lfs148/",
+      "duration_signals": [
+        "10 Hours"
+      ],
+      "signal_fingerprint": "4d35d14a9a2874583b7594ace701e7f170b6322da4803fc0544b3f00aba95d4d",
+      "error": ""
+    },
+    {
+      "id": "lf-otca-opentelemetry-components",
+      "url": "https://opentelemetry.io/docs/concepts/components/",
+      "checked_at": "2026-12-23T22:35:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://opentelemetry.io/docs/concepts/components/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Components",
+      "canonical_url": "https://opentelemetry.io/docs/concepts/components/",
+      "duration_signals": [],
+      "signal_fingerprint": "1eec5236cb8b67842a182e5cb1fb8e1f06ccc83497b8662837867a3329a873bd",
+      "error": ""
+    },
+    {
+      "id": "lf-otca-opentelemetry-semantic-conventions",
+      "url": "https://opentelemetry.io/docs/concepts/semantic-conventions/",
+      "checked_at": "2026-12-23T22:35:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://opentelemetry.io/docs/concepts/semantic-conventions/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Semantic Conventions",
+      "canonical_url": "https://opentelemetry.io/docs/concepts/semantic-conventions/",
+      "duration_signals": [],
+      "signal_fingerprint": "7dc0eeaa1074839f2e0e1e01947b89eaa05cafd396a9e82171c5ee5114a64a12",
+      "error": ""
+    },
+    {
+      "id": "lf-pca-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/prometheus-certified-associate/",
+      "checked_at": "2026-12-23T22:35:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/prometheus-certified-associate/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Prometheus Certified Associate (PCA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/prometheus-certified-associate/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "5185dc54a14856d04bc0c44ca12954f57bb7e6124ca083ab1cf3f5db7defda6c",
+      "error": ""
+    },
+    {
+      "id": "lf-pca-monitoring-systems-and-services-with-prometheus-lfs241",
+      "url": "https://training.linuxfoundation.org/training/monitoring-systems-and-services-with-prometheus-lfs241/",
+      "checked_at": "2026-12-23T22:35:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/training/monitoring-systems-and-services-with-prometheus-lfs241/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Monitoring Systems & Services with Prometheus (LFS241) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/training/monitoring-systems-and-services-with-prometheus-lfs241/",
+      "duration_signals": [
+        "25 Hours"
+      ],
+      "signal_fingerprint": "9ea779bb3ad51b1b15559d75316cc0a203539d4d66b656eb617c667d8cb91b00",
+      "error": ""
+    },
+    {
+      "id": "lf-pca-prometheus-documentation",
+      "url": "https://prometheus.io/docs/",
+      "checked_at": "2026-12-23T22:35:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://prometheus.io/docs/introduction/overview/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Overview | Prometheus",
+      "canonical_url": "https://prometheus.io/docs/introduction/overview/",
+      "duration_signals": [],
+      "signal_fingerprint": "f5911c82ecfdc04ef01e67dee353d28502bcf7465540e8997a9ef43004bbd186",
+      "error": ""
+    },
+    {
+      "id": "lf-ptca-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/pytorch-certified-associate-ptca/",
+      "checked_at": "2026-12-23T22:35:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/pytorch-certified-associate-ptca/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "PyTorch Certified Associate (PTCA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/pytorch-certified-associate-ptca/",
+      "duration_signals": [
+        "120 minutes"
+      ],
+      "signal_fingerprint": "729aeee45154bcb5ab4848104620e0d2e1556773071b7cae19fc3e4bedac3d72",
+      "error": ""
+    },
+    {
+      "id": "lf-ptca-pytorch-documentation",
+      "url": "https://docs.pytorch.org/docs/",
+      "checked_at": "2026-12-23T22:35:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://docs.pytorch.org/docs/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Page Redirection",
+      "canonical_url": "https://docs.pytorch.org/docs/",
+      "duration_signals": [],
+      "signal_fingerprint": "5d40956de5aaf53aa998340f54ddf84e5c2356798baf9d8419c8ae08ea2e79a1",
+      "error": ""
+    },
+    {
+      "id": "lf-ptca-pytorch-tutorials",
+      "url": "https://docs.pytorch.org/tutorials/",
+      "checked_at": "2026-12-23T22:35:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://docs.pytorch.org/tutorials/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Welcome to PyTorch Tutorials — PyTorch Tutorials 2.16.0+cu132 documentation",
+      "canonical_url": "https://docs.pytorch.org/tutorials/index.html",
+      "duration_signals": [
+        "60 Minute"
+      ],
+      "signal_fingerprint": "b6180efe7c8936cc1f918ee853dcbf6bfe8704ec4d29e6e21c5e0a954202d91a",
+      "error": ""
+    },
+    {
+      "id": "lf-rvfa-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/linux-foundation-risc-v-foundational-associate/",
+      "checked_at": "2026-12-23T22:35:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/linux-foundation-risc-v-foundational-associate/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "RISC-V Foundational Associate (RVFA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/linux-foundation-risc-v-foundational-associate/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "c6dbc4051af337bce4bc8bd2e78f53519c383935f37125a61c39082de71d8dc6",
+      "error": ""
+    },
+    {
+      "id": "lf-rvfa-risc-v-specifications",
+      "url": "https://riscv.org/technical/specifications/",
+      "checked_at": "2026-12-23T22:35:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://riscv.org/specifications/ratified/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "RISC-V Ratified Specifications",
+      "canonical_url": "https://riscv.org/specifications/ratified/",
+      "duration_signals": [],
+      "signal_fingerprint": "a8fa16dfaa391f3fdd093219aa793744404d9552bd72770e1829b106d1068712",
+      "error": ""
+    },
+    {
+      "id": "lf-saia-blueprint",
+      "url": "https://training.linuxfoundation.org/certification/secure-ai-associate-saia/",
+      "checked_at": "2026-12-23T22:35:11+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/secure-ai-associate-saia/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Secure AI Associate (SAIA) | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/secure-ai-associate-saia/",
+      "duration_signals": [
+        "90 minutes"
+      ],
+      "signal_fingerprint": "4ddda87a8b08365a3943e27f92b36a2813fd8076f7cfb25800bd06b283360e28",
+      "error": ""
+    },
+    {
+      "id": "lf-saia-owasp-ai-security-and-privacy-guide",
+      "url": "https://genai.owasp.org/llm-top-10/",
+      "checked_at": "2026-12-23T22:36:26+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://genai.owasp.org/llm-top-10/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "LLMRisks Archive",
+      "canonical_url": "https://genai.owasp.org/llm-top-10/",
+      "duration_signals": [],
+      "signal_fingerprint": "c552e4fed02ec2a408cf049f4afa13b82eda547b7e58fb6440c47d7e1bc30142",
       "error": ""
     },
     {

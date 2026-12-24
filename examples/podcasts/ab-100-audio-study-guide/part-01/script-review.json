@@ -5,6 +5,6 @@
   "notes": "Rechecked dependency-only package rebinding after unrelated catalog and source-health updates. Rebuilt package content artifacts, episode script and transcript are unchanged; only manifest input fingerprints changed, and the recording bytes/hash remain unchanged.",
   "reviewed_at": "2026-12-22T15:04:18.018993+00:00",
   "script_sha256": "168828da99049c895882814b112f341893f391c840bcd2912c49a02a85974cfd",
-  "package_manifest_sha256": "5b7c0023cf58716e5486fcfcde972f5049eb847bb11c7664b884fb1336a7ec33",
+  "package_manifest_sha256": "406373d6fd3ffa75425df63ad71e9c84f61283f292b19bb5baaa8e008a76a071",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
 }

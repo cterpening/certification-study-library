@@ -1,0 +1,29 @@
+Domains & Competencies
+Expand All
+Collapse All
+Backstage Development Workflow24%
+Build and run Backstage projects locally
+Understand local development workflows
+Compile a Backstage project with TypeScript
+Download and install dependencies for a Backstage project with NPM/Yarn
+Use Docker to build a container image of a Backstage project
+Backstage Infrastructure22%
+Understand the Backstage framework
+Configure Backstage
+Deploy Backstage to production
+Understand Backstage client-server architecture
+Backstage Catalog22%
+Understand how/why to use Backstage Catalog
+Populate Backstage Catalog
+Using annotations
+Working with manually registered entity locations
+Troubleshooting entity ingestion
+Working with automated ingestion
+Customizing Backstage32%
+Understand frontend versus backend plugins
+Customizing Backstage plugins
+Make changes to React code in Backstage App
+Using Material UI components
+About the CBA
+Once you pass the exam, be sure to add your new badge to your LinkedIn, LFX, GitHub & other profiles to help you better connect with the open source community and distinguish yourself as certified for prospective employers.
+What comes next? Check out all our Linux, Kubernetes & specialized certifications to continue to build your career profile.
