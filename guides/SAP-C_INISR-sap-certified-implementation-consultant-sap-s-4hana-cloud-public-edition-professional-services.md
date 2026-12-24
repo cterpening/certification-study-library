@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_INISR SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Professional Services (C_INISR) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-23
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** One system-based assessment, 3 hours, 62%, English. The public page shows Project Execution (11–20%), Project Billing (11–20%), and Preparation and Project Setup (64%). The last value is printed as exactly 64%, not a range; preserve this anomaly and do not normalize it. Appointment availability remains unknown.
+**Issuer-reported assessment format (page checked December 24, 2026):** One system-based assessment, 3 hours, 62%, English. The public page shows Project Execution (11–20%), Project Billing (11–20%), and Preparation and Project Setup (64%). The last value is printed as exactly 64%, not a range; preserve this anomaly and do not normalize it. Appointment availability remains unknown.
 
 ## Public topic map
 
@@ -92,8 +92,8 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-implementation-consultant-sap-s-4hana-cloud-public-edition-professional-services) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Exploring End-to-End Implementation & Operations SAP Cloud ERP, Professional Services](https://learning.sap.com/learning-journeys/exploring-end-to-end-implementation-operations-sap-cloud-erp-professional-services) — SAP’s exact recommended journey. It covers professional-services project setup/execution, resources, procurement, sales/intercompany and billing. No total duration is displayed; **about 2–8 hours** to inspect selected modules is a planning estimate only. Journey prerequisites include implementing SAP S/4HANA Cloud Public Edition, familiarity with core enterprise processes and basic SAP/cloud navigation; these are path prerequisites, not stated exam eligibility conditions.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

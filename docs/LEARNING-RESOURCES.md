@@ -7588,8 +7588,9 @@ This is a curated starting point, not a complete list of preparation resources.
 
 Resource details from the [C_SAC guide](../guides/SAP-C_SAC-sap-certified-data-analyst-sap-analytics-cloud.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Becoming a Certified Data Analyst in SAP Analytics Cloud](https://learning.sap.com/learning-journeys/becoming-a-certified-data-analyst-in-sap-analytics-cloud) — SAP’s recommended journey; no total duration displayed. Covers navigation, stories, data analysis and planning. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Exploring SAP Analytics Cloud](https://learning.sap.com/courses/exploring-sap-analytics-cloud) — beginner, 8 units, provider-listed 5h 40m. SAP says it builds foundational knowledge relevant to passing C_SAC. Covers navigation, data sources/connections, modeling, stories, planning, augmented analytics and collaboration. Useful foundation; public page does not provide a detailed exam-to-unit map.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 
@@ -7645,8 +7646,9 @@ This is a curated starting point, not a complete list of preparation resources.
 
 Resource details from the [C_IEE2E guide](../guides/SAP-C_IEE2E-sap-certified-implementation-consultant-end-to-end-business-processes-in-sap.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-end-to-end-business-processes-in-sap) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Applying End-to-End Business Processes in SAP](https://learning.sap.com/learning-journeys/applying-end-to-end-business-processes-in-sap-business-suite) — SAP’s exact recommended journey. It covers accounting, HR, purchasing, production, sales and service process integration. Total duration is not displayed. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- SAP lists **Getting Started with Support from SAP** as a journey prerequisite. This is learning-path sequencing, not a C_IEE2E exam prerequisite or objective map; inspect the journey for current course availability and details.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 
@@ -10596,6 +10598,53 @@ This is a curated starting point, not a complete list of preparation resources.
 Resource details from the [C_HRHPC guide](../guides/SAP-C_HRHPC-sap-certified-sap-successfactors-employee-central-payroll.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
 - [Configuring SAP SuccessFactors Employee Central Payroll](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-employee-central-payroll-1) — SAP’s exact recommended journey; no total duration displayed. SAP recommends C_HCMP first as a learning-path prerequisite. The credential page also says consultants implementing Employee Central Payroll are required to hold both C_HCMP and C_HRHPC; keep this role/program rule distinct from exam eligibility. **About 2–8 hours** to inspect selected modules; planning estimate only. The credential page says a next version should be available mid-June 2027; verify current timing.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_IBP — SAP Certified - SAP Integrated Business Planning (C_IBP)
+
+Resource details from the [C_IBP guide](../guides/SAP-C_IBP-sap-certified-sap-integrated-business-planning.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Implementing SAP Integrated Business Planning](https://learning.sap.com/learning-journeys/implementing-sap-integrated-business-planning) — SAP’s exact recommended journey. It points to Exploring Planning Processes in SAP IBP and Exploring the Tools and Features in SAP IBP as learning-path prerequisites; these are not exam eligibility requirements. The journey has no total duration on its public page. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Exploring Planning Processes in SAP IBP](https://learning.sap.com/courses/exploring-planning-processes-in-sap-ibp) — beginner, 2 units, provider-listed 1h 47m; supply-chain process and SAP IBP functional overview.
+- [Exploring the Tools and Features in SAP IBP](https://learning.sap.com/courses/exploring-the-tools-and-features-in-sap-ibp) — beginner, 1 unit, provider-listed 1h 41m; Fiori Launchpad, Excel add-in, Planner Workspaces, KPIs and basic analytics. SAP lists this after the planning-process course. These support the broad path; neither alone is a weighted exam map.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_INISR — SAP Certified - Implementation Consultant - SAP S/4HANA Cloud Public Edition, Professional Services (C_INISR)
+
+Resource details from the [C_INISR guide](../guides/SAP-C_INISR-sap-certified-implementation-consultant-sap-s-4hana-cloud-public-edition-professional-services.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Exploring End-to-End Implementation & Operations SAP Cloud ERP, Professional Services](https://learning.sap.com/learning-journeys/exploring-end-to-end-implementation-operations-sap-cloud-erp-professional-services) — SAP’s exact recommended journey. It covers professional-services project setup/execution, resources, procurement, sales/intercompany and billing. No total duration is displayed; **about 2–8 hours** to inspect selected modules is a planning estimate only. Journey prerequisites include implementing SAP S/4HANA Cloud Public Edition, familiarity with core enterprise processes and basic SAP/cloud navigation; these are path prerequisites, not stated exam eligibility conditions.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_MDG — SAP Certified - SAP Master Data Governance (C_MDG)
+
+Resource details from the [C_MDG guide](../guides/SAP-C_MDG-sap-certified-sap-master-data-governance.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Exploring SAP Master Data Governance](https://learning.sap.com/learning-journeys/exploring-sap-master-data-governance) — SAP’s exact recommended initial-certification journey. It covers MDG purpose/capabilities, deployment options, governance roles and controlled data lifecycle. No total duration is shown; **about 2–8 hours** to inspect selected modules is a planning estimate only. This journey does not establish detailed C_MDG task weights or complete exam coverage.
+- [Stay Certified for SAP Master Data Governance](https://learning.sap.com/learning-journeys/stay-certified-for-sap-master-data-governance) — separate renewal route: 30-minute assessment A_MDG_2610, extending certification 12 months. For current holders maintaining certification; not initial exam preparation.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_SCMES — SAP Certified - Manufacturing Operations and Shopfloor Execution Consultant  (C_SCMES)
+
+Resource details from the [C_SCMES guide](../guides/SAP-C_SCMES-sap-certified-manufacturing-operations-and-shopfloor-execution-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Implementing Manufacturing Operations and Shopfloor Execution](https://learning.sap.com/learning-journeys/implementing-manufacturing-operations-and-shopfloor-execution) — SAP’s exact recommended journey. It covers Digital Manufacturing setup, shop-floor resources, production execution, quality/nonconformance, OEE/Manufacturing Insights and AI-supported decision-making. No total duration is shown; **about 2–8 hours** to inspect selected modules is a planning estimate only. SAP says Joule for Consultants access is expected for the journey’s preparation/configuration work; treat that as a learning-path/tool access condition, not a certification eligibility requirement.
 - [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_SAC SAP Certified - Data Analyst - SAP Analytics Cloud (C_SAC) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-23
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Current public scope check (2026-12-23)
 
@@ -86,8 +86,9 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Becoming a Certified Data Analyst in SAP Analytics Cloud](https://learning.sap.com/learning-journeys/becoming-a-certified-data-analyst-in-sap-analytics-cloud) — SAP’s recommended journey; no total duration displayed. Covers navigation, stories, data analysis and planning. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [Exploring SAP Analytics Cloud](https://learning.sap.com/courses/exploring-sap-analytics-cloud) — beginner, 8 units, provider-listed 5h 40m. SAP says it builds foundational knowledge relevant to passing C_SAC. Covers navigation, data sources/connections, modeling, stories, planning, augmented analytics and collaboration. Useful foundation; public page does not provide a detailed exam-to-unit map.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

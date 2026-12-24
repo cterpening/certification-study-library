@@ -99196,7 +99196,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_IBP"
       ],
@@ -99210,7 +99210,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_IEE2E"
       ],
@@ -99224,7 +99224,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_INISR"
       ],
@@ -99238,7 +99238,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_MDG"
       ],
@@ -99252,7 +99252,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_SAC"
       ],
@@ -99266,7 +99266,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_SCMES"
       ],
@@ -117025,7 +117025,7 @@
       "supported_exams": [
         "C_CT325"
       ],
-      "notes": "SAP journey prerequisite context; beginner, 3 units, 1h05m. Support channel/tool learning, not certification objective coverage."
+      "notes": "SAP journey prerequisite context; beginner, 3 units, 1h05m. Support channel/tool learning, not certification objective coverage. Also a prerequisite listed for the C_IEE2E recommended journey; this is path sequencing, not exam scope."
     },
     {
       "id": "sap-c-dbadm-journey",
@@ -117222,6 +117222,146 @@
         "C_FSM"
       ],
       "notes": "Current Field Service Management mobile Help describes merge-conflict behavior for specified object types. Conflict options vary by object; do not generalize to all mobile flows or integrations."
+    },
+    {
+      "id": "sap-c-ibp-journey",
+      "title": "Implementing SAP Integrated Business Planning",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-integrated-business-planning",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_IBP"
+      ],
+      "notes": "SAP’s recommended journey. Points to Planning Processes in SAP IBP and Tools and Features in SAP IBP as learning-path prerequisites. No total duration displayed."
+    },
+    {
+      "id": "sap-c-ibp-planning-course",
+      "title": "Exploring Planning Processes in SAP IBP",
+      "url": "https://learning.sap.com/courses/exploring-planning-processes-in-sap-ibp",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_IBP"
+      ],
+      "notes": "Beginner, 2 units, 1h47m. Supply-chain process and SAP IBP function overview; journey component, not complete exam map."
+    },
+    {
+      "id": "sap-c-ibp-tools-course",
+      "title": "Exploring the Tools and Features in SAP IBP",
+      "url": "https://learning.sap.com/courses/exploring-the-tools-and-features-in-sap-ibp",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_IBP"
+      ],
+      "notes": "Beginner, 1 unit, 1h41m. Fiori, Excel add-in, Planner Workspaces and basic KPI/analytics. Follow-on to the planning-process course."
+    },
+    {
+      "id": "sap-c-iee2e-journey",
+      "title": "Applying End-to-End Business Processes in SAP",
+      "url": "https://learning.sap.com/learning-journeys/applying-end-to-end-business-processes-in-sap-business-suite",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_IEE2E"
+      ],
+      "notes": "Exact recommended journey. Covers Accounting, HR, Purchasing, Production, Sales and Service process integration. No overall duration displayed."
+    },
+    {
+      "id": "sap-c-inisr-journey",
+      "title": "Exploring End-to-End Implementation & Operations SAP Cloud ERP, Professional Services",
+      "url": "https://learning.sap.com/learning-journeys/exploring-end-to-end-implementation-operations-sap-cloud-erp-professional-services",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_INISR"
+      ],
+      "notes": "Exact recommended journey. Covers project execution/resources, procurement, sales/intercompany and billing. Prerequisites are learning-path preparation context, not automatically exam eligibility."
+    },
+    {
+      "id": "sap-c-mdg-journey",
+      "title": "Exploring SAP Master Data Governance",
+      "url": "https://learning.sap.com/learning-journeys/exploring-sap-master-data-governance",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_MDG"
+      ],
+      "notes": "Exact recommended initial journey. Covers MDG purpose, capabilities/deployment, governance roles and controlled data lifecycle. Does not expose detailed exam task weights."
+    },
+    {
+      "id": "sap-c-mdg-stay-certified",
+      "title": "Stay Certified for SAP Master Data Governance",
+      "url": "https://learning.sap.com/learning-journeys/stay-certified-for-sap-master-data-governance",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_MDG"
+      ],
+      "notes": "Renewal only: A_MDG_2610, 30 minutes, 12-month extension. Not initial exam preparation."
+    },
+    {
+      "id": "sap-c-sac-journey",
+      "title": "Becoming a Certified Data Analyst in SAP Analytics Cloud",
+      "url": "https://learning.sap.com/learning-journeys/becoming-a-certified-data-analyst-in-sap-analytics-cloud",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_SAC"
+      ],
+      "notes": "SAP recommended path; navigation, stories, analysis and planning. No total duration displayed."
+    },
+    {
+      "id": "sap-c-sac-foundations-course",
+      "title": "Exploring SAP Analytics Cloud",
+      "url": "https://learning.sap.com/courses/exploring-sap-analytics-cloud",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_SAC"
+      ],
+      "notes": "Beginner, 8 units, 5h40m. SAP says course is relevant for passing C_SAC. Covers navigation, connections, modeling, stories, planning, augmented analytics and collaboration; no detailed exam crosswalk."
+    },
+    {
+      "id": "sap-c-scmes-journey",
+      "title": "Implementing Manufacturing Operations and Shopfloor Execution",
+      "url": "https://learning.sap.com/learning-journeys/implementing-manufacturing-operations-and-shopfloor-execution",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_SCMES"
+      ],
+      "notes": "SAP-recommended journey. Covers Digital Manufacturing setup, production, quality, OEE/insights and AI. Journey expects Joule for Consultants access for preparation/configuration; not an exam eligibility prerequisite."
     }
   ]
 }
