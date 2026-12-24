@@ -79,10 +79,11 @@ On paper, configure a fictional distributor's process: receive 20 units of an it
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
 
 ## Places to learn
+Estimated **about 15–30 minutes** to inspect the public journey page and choose modules; this is a planning estimate based on page/module review, not an SAP-published course runtime.
+- [SAP recommended Learning Journey: Implementing SAP Business One](https://learning.sap.com/learning-journeys/implementing-sap-business-one) — Journey duration not visible; covers logistics, accounting, implementation and configuration.
+- [Implementing SAP Business One](https://learning.sap.com/courses/implementing-sap-business-one) — **3 hours 19 minutes** / 3 units; no prerequisites. Covers setup, authorizations, customization, queries, alerts, approvals and analytics.
+- [Implementing Customization Tools and Analytics in SAP Business One, Web Client](https://learning.sap.com/courses/implementing-customization-tools-and-analytics-in-sap-business-one-web-client) — **3 hours 25 minutes** / 6 units; no prerequisites. Supplemental Web Client coverage for approvals, customization and analytics.
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-business-one) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
-
-This is a curated starting point, not a complete list of preparation resources.
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.

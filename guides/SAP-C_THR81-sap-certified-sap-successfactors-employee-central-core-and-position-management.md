@@ -17,7 +17,7 @@ upcoming_change_checked: 2026-12-23
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the topic labels below, but not detailed task statements. Use these labels as the current public scope map; do not infer hidden objectives or exam tasks. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core).
 
-**Access and prerequisites — VERIFY CURRENT.** SAP says provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. Verify current eligibility with SAP. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027.
+**Access and prerequisites — VERIFY CURRENT.** SAP says on the [credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core) that provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. The same issuer page says the next version is expected around mid-June 2027; this is a future expectation, not an effective exam change. Recheck the issuer page before relying on either statement.
 
 **Issuer-reported assessment format (page checked December 23, 2026):** System Based, 3h, 59%. SAP publishes Configure HR and Foundation Objects (41–50%), Configure Transactions (21–30%), and Manage Positions (21–30%); detailed task statements are not exposed. Verify the current page before booking.
 
@@ -43,7 +43,7 @@ Separate the business event, effective date, permissions and resulting employee/
 
 ### Manage Positions
 
-Track a position from creation through attributes, reporting relationship, occupancy and change. Distinguish a position update from the employee transaction that fills or changes it; compare effective dates and approval evidence before checking downstream views.
+Track a position from creation through attributes, reporting relationship, occupancy and change. Distinguish a position update from the employee transaction that fills or changes it; compare effective dates and approval evidence before checking downstream views. **Related item:** SAP Help notes that the Position field on Job Information carries the position/incumbent assignment; when Position Management is active, the Position object's Incumbent field should be Not Visible. **VERIFY CURRENT** against your release and configuration before relying on this relationship: [Understanding the Position Object](https://help.sap.com/docs/successfactors-employee-central/implementing-position-management/understanding-position-object).
 
 ## Original practice scenario
 
@@ -79,10 +79,12 @@ Model a position change effective next month and an employee transaction that fi
 | Positions | A term in SAP's public topic label “Manage Positions”; use the linked SAP learning material for the product-specific meaning. |
 
 ## Places to learn
+Estimated **about 15–30 minutes** to inspect the public journey page and choose modules; this is a planning estimate based on page/module review, not an SAP-published course runtime.
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Employee Central Core and Position Management](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-employee-central-core-and-position-management) — Journey covers core and Position Management configuration; it links instructor-led THR81 and THR79 (8 and **5 days**) with some configuration tool access limitations.
+- [SAP SuccessFactors Employee Central Core Academy](https://learning.sap.com/courses/sap-successfactors-employee-central-core-academy) — **9 hours 45 minutes** / 9 units. THR80 is a course prerequisite, not an exam prerequisite.
+- [SAP SuccessFactors Employee Central Position Management Academy](https://learning.sap.com/courses/sap-successfactors-employee-central-position-management-academy) — **9 hours 14 minutes** / 7 units. THR80 and Core Academy are course prerequisites, distinct from exam eligibility.
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
 
-This is a curated starting point, not a complete list of preparation resources.
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.

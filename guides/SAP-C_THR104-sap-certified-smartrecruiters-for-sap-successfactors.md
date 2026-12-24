@@ -71,10 +71,10 @@ Use synthetic requisition SR-5. Trace hiring-manager approval, recruiter setup, 
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
 
 ## Places to learn
+Estimated **about 15–30 minutes** to inspect the public journey page and choose modules; this is a planning estimate based on page/module review, not an SAP-published course runtime.
+- [SAP recommended Learning Journey: Configuring SmartRecruiters for SAP SuccessFactors](https://learning.sap.com/learning-journeys/configuring-smartrecruiters-for-sap-successfactors) — Journey lists no prerequisites; covers core SmartRecruiters configuration.
+- [SmartRecruiters for SAP SuccessFactors Academy](https://learning.sap.com/courses/smartrecruiters-for-sap-successfactors-academy) — **19 hours 26 minutes** / 14 units. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite.
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-smartrecruiters-for-sap-successfactors) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
-
-This is a curated starting point, not a complete list of preparation resources.
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.

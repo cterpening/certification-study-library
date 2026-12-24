@@ -71,14 +71,12 @@ Plan a fictional transformation with discovery, design, implementation, testing,
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
 
 ## Places to learn
+Estimated **about 15–30 minutes** to inspect the public journey page and choose modules; this is a planning estimate based on page/module review, not an SAP-published course runtime.
+- [SAP recommended Learning Journey: Transforming for Success with SAP Cloud ALM](https://learning.sap.com/learning-journeys/transforming-for-success-with-sap-cloud-alm) — Journey duration not surfaced; no prerequisites listed. Covers transformation toolchain, SAP Activate alignment, Cloud ALM operations and transition planning.
+- [Introducing SAP Cloud ALM](https://learning.sap.com/courses/introducing-sap-cloud-alm) — **5 hours 11 minutes** / 6 units.
+- [Implementing with SAP Cloud ALM](https://learning.sap.com/courses/implementing-with-sap-cloud-alm) — **10 hours 40 minutes** / 10 units; basic ALM knowledge is a course prerequisite, not an exam rule.
+- [Onboarding, Setting Up, and Administering SAP Cloud ALM](https://learning.sap.com/courses/onboarding-setting-up-and-administering-sap-cloud-alm) — **2 hours 15 minutes** / 3 units.
 
-- [Initial Transforming for Success with SAP Cloud ALM journey](https://learning.sap.com/learning-journeys/transforming-for-success-with-sap-cloud-alm) — journey duration not surfaced; SAP lists no journey prerequisites.
-- [Introducing SAP Cloud ALM](https://learning.sap.com/courses/introducing-sap-cloud-alm) — **5 hours 11 minutes / 6 units**.
-- [Implementing with SAP Cloud ALM](https://learning.sap.com/courses/implementing-with-sap-cloud-alm) — **10 hours 40 minutes / 10 units**; basic ALM knowledge is a course prerequisite, not an exam rule.
-- [Onboarding, Setting Up, and Administering SAP Cloud ALM](https://learning.sap.com/courses/onboarding-setting-up-and-administering-sap-cloud-alm) — **2 hours 15 minutes / 3 units**.
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-solution-transformation-consultant-with-sap-cloud-alm) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
-
-This is a curated starting point, not a complete list of preparation resources.
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.

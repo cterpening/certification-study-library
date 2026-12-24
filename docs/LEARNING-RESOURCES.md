@@ -10651,6 +10651,121 @@ This is a curated starting point, not a complete list of preparation resources.
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
 
+### C_SEC — SAP Certified - Security Administrator (C_SEC)
+
+Resource details from the [C_SEC guide](../guides/SAP-C_SEC-sap-certified-security-administrator.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Managing User Access and Security of SAP S/4 Hana and SAP S/4HANA Cloud, Public Edition](https://learning.sap.com/learning-journeys/managing-user-access-and-security-of-sap-s-4-hana-and-sap-s-4hana-cloud-public-edition) — Journey: no prerequisites/duration listed. Covers authorization concepts, user access, role design, Fiori authorizations, identity services and troubleshooting.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — about 10–20 minutes to review program-level registration and access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_SIGDA — SAP Certified - Process Data Analyst - SAP Signavio (C_SIGDA)
+
+Resource details from the [C_SIGDA guide](../guides/SAP-C_SIGDA-sap-certified-process-data-analyst-sap-signavio.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Analyzing Business Processes with SAP Signavio Solutions](https://learning.sap.com/learning-journeys/run-business-processes-with-sap-signavio-solutions) — Journey/course: 9h41m, 10 units, no prerequisites. Covers guided analysis and identifying process inefficiencies; not an exam objective map.
+- [Analyzing Business Processes with SAP Signavio Solutions](https://learning.sap.com/courses/analyzing-business-processes-with-sap-signavio-solutions) — 9h41m / 10 units; guided analysis, process mining and process insights; no detailed exam crosswalk.
+
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_SIGPM — SAP Certified - Process Management Consultant - SAP Signavio (C_SIGPM)
+
+Resource details from the [C_SIGPM guide](../guides/SAP-C_SIGPM-sap-certified-process-management-consultant-sap-signavio.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Managing Business Processes with SAP Signavio Solutions](https://learning.sap.com/learning-journeys/managing-business-processes-with-sap-signavio-solutions) — Journey/course: 12h06m / 11 units, no prerequisites. Covers process management, modeling, governance and Signavio capabilities.
+- [Managing Business Processes with SAP Signavio Solutions](https://learning.sap.com/courses/managing-business-processes-with-sap-signavio-solutions) — 12h06m / 11 units; process modeling, design, governance and tools; not a published exam map.
+
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_STC — SAP Certified - Solution Transformation Consultant with SAP Cloud ALM (C_STC)
+
+Resource details from the [C_STC guide](../guides/SAP-C_STC-sap-certified-solution-transformation-consultant-with-sap-cloud-alm.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Transforming for Success with SAP Cloud ALM](https://learning.sap.com/learning-journeys/transforming-for-success-with-sap-cloud-alm) — Journey duration not surfaced; no prerequisites listed. Covers transformation toolchain, SAP Activate alignment, Cloud ALM operations and transition planning.
+- [Introducing SAP Cloud ALM](https://learning.sap.com/courses/introducing-sap-cloud-alm) — 5h11m / 6 units.
+- [Implementing with SAP Cloud ALM](https://learning.sap.com/courses/implementing-with-sap-cloud-alm) — 10h40m / 10 units; basic ALM knowledge is a course prerequisite, not an exam rule.
+- [Onboarding, Setting Up, and Administering SAP Cloud ALM](https://learning.sap.com/courses/onboarding-setting-up-and-administering-sap-cloud-alm) — 2h15m / 3 units.
+
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_TB120 — SAP Certified - SAP Business One (C_TB120)
+
+Resource details from the [C_TB120 guide](../guides/SAP-C_TB120-sap-certified-sap-business-one.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Implementing SAP Business One](https://learning.sap.com/learning-journeys/implementing-sap-business-one) — Journey duration not visible; covers logistics, accounting, implementation and configuration.
+- [Implementing SAP Business One](https://learning.sap.com/courses/implementing-sap-business-one) — 3h19m / 3 units; no prerequisites. Covers setup, authorizations, customization, queries, alerts, approvals and analytics.
+- [Implementing Customization Tools and Analytics in SAP Business One, Web Client](https://learning.sap.com/courses/implementing-customization-tools-and-analytics-in-sap-business-one-web-client) — 3h25m / 6 units; no prerequisites. Supplemental Web Client coverage for approvals, customization and analytics.
+
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_TFG20 — SAP Certified - Implementing SAP Fieldglass (C_TFG20)
+
+Resource details from the [C_TFG20 guide](../guides/SAP-C_TFG20-sap-certified-implementing-sap-fieldglass.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Implementing SAP Fieldglass for Sales and Partner Professionals](https://learning.sap.com/learning-journeys/implementing-sap-fieldglass-for-sales-and-partner-professionals) — Journey lists FG200 – Exploring SAP Fieldglass Administration as a learning-path prerequisite, not an exam eligibility rule.
+- [Implementing SAP Fieldglass](https://learning.sap.com/courses/implementing-sap-fieldglass) — 5h07m / 8 units. Covers implementation lifecycle and SAP Activate phases.
+- [Introducing SAP Fieldglass](https://learning.sap.com/courses/introducing-sap-fieldglass) — 4h24m / 6 units. Foundational product overview; appears in the recommended journey and complementary Fieldglass journeys.
+
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR104 — SAP Certified - SmartRecruiters for SAP SuccessFactors (C_THR104)
+
+Resource details from the [C_THR104 guide](../guides/SAP-C_THR104-sap-certified-smartrecruiters-for-sap-successfactors.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Configuring SmartRecruiters for SAP SuccessFactors](https://learning.sap.com/learning-journeys/configuring-smartrecruiters-for-sap-successfactors) — Journey lists no prerequisites; covers core SmartRecruiters configuration.
+- [SmartRecruiters for SAP SuccessFactors Academy](https://learning.sap.com/courses/smartrecruiters-for-sap-successfactors-academy) — 19h26m / 14 units. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite.
+
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR70 — SAP Certified - SAP Incentive Management (C_THR70)
+
+Resource details from the [C_THR70 guide](../guides/SAP-C_THR70-sap-certified-sap-incentive-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Implementing and Administering SAP Incentive Management](https://learning.sap.com/learning-journeys/implementing-and-administering-sap-incentive-management) — Covers implementation, administration, compensation plans, rules and calculations; journey duration not visible.
+- [Implementing and Administering SAP Incentive Management](https://learning.sap.com/courses/implementing-and-administering-sap-incentive-management) — 10h44m / 8 units; implementation, compensation elements/plans, calculations, payee communication and analytics.
+
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR81 — SAP Certified - SAP SuccessFactors Employee Central Core and Position Management (C_THR81)
+
+Resource details from the [C_THR81 guide](../guides/SAP-C_THR81-sap-certified-sap-successfactors-employee-central-core-and-position-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Employee Central Core and Position Management](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-employee-central-core-and-position-management) — Journey covers core and Position Management configuration; it links instructor-led THR81 and THR79 (8 and 5 days) with some configuration tool access limitations.
+- [SAP SuccessFactors Employee Central Core Academy](https://learning.sap.com/courses/sap-successfactors-employee-central-core-academy) — 9h45m / 9 units. THR80 is a course prerequisite, not an exam prerequisite.
+- [SAP SuccessFactors Employee Central Position Management Academy](https://learning.sap.com/courses/sap-successfactors-employee-central-position-management-academy) — 9h14m / 7 units. THR80 and Core Academy are course prerequisites, distinct from exam eligibility.
+
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR82 — SAP Certified - SAP SuccessFactors Performance and Goals (C_THR82)
+
+Resource details from the [C_THR82 guide](../guides/SAP-C_THR82-sap-certified-sap-successfactors-performance-and-goals.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Performance and Goals](https://learning.sap.com/learning-journeys/configure-sap-successfactors-performance-and-goals) — SAP-recommended configuration journey; duration not visible.
+- [SAP SuccessFactors Performance and Goals Academy](https://learning.sap.com/courses/sap-successfactors-performance-and-goals-academy) — 26h19m / 17 units. Covers goal-plan and form templates, permissions, admin/user tasks, calibration, continuous performance and 360 reviews. THR80 is a course prerequisite, not an exam prerequisite.
+
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.

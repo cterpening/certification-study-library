@@ -17,7 +17,7 @@ upcoming_change_checked: 2026-12-23
 
 **Scope boundary — VERIFY CURRENT.** No weighted task map was visible on the inspected credential page. The study sections below are bounded preparation context from SAP learning resources, not current exam objectives. Do not reuse older/circulated topic labels or weights as exam scope without a current issuer source. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-performance-and-goals).
 
-**Access and prerequisites — VERIFY CURRENT.** SAP says provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. Verify current eligibility with SAP. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027.
+**Access and prerequisites — VERIFY CURRENT.** SAP says on the [credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-performance-and-goals) that provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. The same issuer page says the next version is expected around mid-June 2027; this is a future expectation, not an effective exam change. Recheck the issuer page before relying on either statement.
 
 **Issuer-reported assessment format (page checked December 23, 2026):** No topic map; System Based, 3h, 69%. These details can change; verify the current issuer page before booking.
 
@@ -71,10 +71,11 @@ For a synthetic goal cycle, define one employee goal and a manager-review form. 
 | Review evidence | The status, role and completion evidence needed to understand whether a goal review is finished. |
 
 ## Places to learn
+Estimated **about 15–30 minutes** to inspect the public journey page and choose modules; this is a planning estimate based on page/module review, not an SAP-published course runtime.
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Performance and Goals](https://learning.sap.com/learning-journeys/configure-sap-successfactors-performance-and-goals) — SAP-recommended configuration journey; duration not visible.
+- [SAP SuccessFactors Performance and Goals Academy](https://learning.sap.com/courses/sap-successfactors-performance-and-goals-academy) — **26 hours 19 minutes** / 17 units. Covers goal-plan and form templates, permissions, admin/user tasks, calibration, continuous performance and 360 reviews. THR80 is a course prerequisite, not an exam prerequisite.
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-performance-and-goals) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
 
-This is a curated starting point, not a complete list of preparation resources.
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.

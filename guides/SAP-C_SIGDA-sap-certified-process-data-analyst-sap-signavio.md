@@ -34,7 +34,7 @@ upcoming_change_checked: 2026-12-23
 
 ### Read the event log before interpreting a process
 
-Process analysis starts with an event log whose rows describe activity events. For a small exercise, use a stable case identifier, activity name and event timestamp; inspect whether IDs are missing or duplicated, activity labels vary for the same step, and timestamps are parseable and ordered. These are study checks, not a claim that SAP publishes them as exam objectives. SAP’s [Signavio Process Intelligence user guide](https://help.sap.com/docs/signavio-process-intelligence/user-guide/content-in-sap-signavio-process-intelligence) and [Process Data Management guide](https://help.sap.com/docs/signavio-process-intelligence/user-guide/process-data-management) are the current product references. Exact ingestion and interface behavior should be checked against the current release.
+Process analysis starts with an event log whose rows describe activity events. For a small exercise, use a stable case identifier, activity name and timestamp; SAP’s upload documentation names the mandatory timestamp column [`End Timestamp`](https://help.sap.com/docs/signavio-process-intelligence/user-guide/data-file-types), while `event_time` in this synthetic exercise is only a teaching-field label; inspect whether IDs are missing or duplicated, activity labels vary for the same step, and timestamps are parseable and ordered. These are study checks, not a claim that SAP publishes them as exam objectives. SAP’s [Signavio Process Intelligence user guide](https://help.sap.com/docs/signavio-process-intelligence/user-guide/content-in-sap-signavio-process-intelligence) and [Process Data Management guide](https://help.sap.com/docs/signavio-process-intelligence/user-guide/process-data-management), plus SAP’s [event-log data-file requirements](https://help.sap.com/docs/signavio-process-intelligence/user-guide/data-file-types), are current product references. Exact ingestion and interface behavior should be checked against the current release.
 
 ### Turn a question into a measurable analysis
 
@@ -84,9 +84,8 @@ This is an original analysis exercise using synthetic data, not a recalled exam 
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-process-data-analyst-sap-signavio-1) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Analyzing Business Processes with SAP Signavio Solutions](https://learning.sap.com/courses/analyzing-business-processes-with-sap-signavio-solutions) — **9 hours 41 minutes** / 10 units; guided analysis, process mining and process insights; no detailed exam crosswalk.
 
-This is a curated starting point, not a complete list of preparation resources.
+This is a curated starting point, not a complete list of preparation resources. SAP recommended journeys and their course prerequisites describe preparation; they do not define hidden exam tasks or impose exam eligibility requirements unless the credential page says so.
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
