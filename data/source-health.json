@@ -64440,6 +64440,24 @@
       "error": ""
     },
     {
+      "id": "lf-ckne-certification-pathway",
+      "url": "https://training.linuxfoundation.org/certification/ckne-certification-pathway/",
+      "checked_at": "2026-12-24T01:27:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/ckne-certification-pathway/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "CKNE Certification Pathway | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/ckne-certification-pathway/",
+      "duration_signals": [
+        "120 minutes",
+        "2 hours",
+        "35 Hours"
+      ],
+      "signal_fingerprint": "6047004c7454db135161d8a2d31bd0b473d19f58b01b0cc3ac2cacb896298027",
+      "error": ""
+    },
+    {
       "id": "lf-ckne-kubernetes-services-and-networking",
       "url": "https://kubernetes.io/docs/concepts/services-networking/",
       "checked_at": "2026-12-23T22:35:06+00:00",
@@ -65130,6 +65148,23 @@
         "90 minutes"
       ],
       "signal_fingerprint": "f01ea90422e3222c42e5709340f0cf65e98ea82661e5c2d4a4209189e6c9f351",
+      "error": ""
+    },
+    {
+      "id": "lf-mcpa-certification-pathway",
+      "url": "https://training.linuxfoundation.org/certification/mcpa-certification-pathway/",
+      "checked_at": "2026-12-24T01:27:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.linuxfoundation.org/certification/mcpa-certification-pathway/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "MCPA Certification Pathway | Linux Foundation Education",
+      "canonical_url": "https://training.linuxfoundation.org/certification/mcpa-certification-pathway/",
+      "duration_signals": [
+        "13 Hours",
+        "90 minutes"
+      ],
+      "signal_fingerprint": "02717936378ae93b3e91a153fcb228728140b982817e40738732cdde0b50511a",
       "error": ""
     },
     {
@@ -87926,6 +87961,30 @@
       "duration_signals": [],
       "signal_fingerprint": "",
       "error": "Forbidden"
+    },
+    {
+      "id": "oreilly-cnpa-crash-course",
+      "url": "https://www.oreilly.com/live-events/certified-cloud-native-platform-engineering-associate-cnpa-crash-course/0642572462277/0642572462260/",
+      "checked_at": "2026-12-24T01:27:43+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.oreilly.com/live-events/certified-cloud-native-platform-engineering-associate-cnpa-crash-course/0642572462277/0642572462260/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Certified Cloud Native Platform Engineering Associate (CNPA) Crash Course",
+      "canonical_url": "https://www.oreilly.com/live-events/certified-cloud-native-platform-engineering-associate-cnpa-crash-course/0642572462277/",
+      "duration_signals": [
+        "10 minutes",
+        "120 minutes",
+        "16 minutes",
+        "21 minutes",
+        "22 minutes",
+        "26 minutes",
+        "28 minutes",
+        "31 minutes",
+        "PT3H"
+      ],
+      "signal_fingerprint": "5d34b2ebf6903267ad0c0bb0ec9172d47ba6287eb16f790ce87873867e17bff8",
+      "error": ""
     },
     {
       "id": "oreilly-copilot-studio-step-by-step",

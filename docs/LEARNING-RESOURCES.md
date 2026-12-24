@@ -8895,6 +8895,7 @@ This is a curated starting point, not a complete list or a requirement to consum
 |---|---|---:|---|
 | [Kubernetes services and networking](https://kubernetes.io/docs/concepts/services-networking/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
 | [Cilium introduction](https://docs.cilium.io/en/stable/overview/intro/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [CKNE Certification Pathway](https://training.linuxfoundation.org/certification/ckne-certification-pathway/) | Paid; pathway access is time-limited | 31–35 hours (publisher estimate) | Five self-paced modules with hands-on labs and assignments; the published outline maps directly to the current CKNE domains. The pathway page states 12 months of access. Check current price and enrollment terms. |
 | [Official exam objectives](https://training.linuxfoundation.org/certification/certified-kubernetes-network-engineer-ckne/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
 | [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
 
@@ -8911,6 +8912,7 @@ This is a curated starting point, not a complete list or a requirement to consum
 | [CNCF Platforms white paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
 | [Kubernetes concepts](https://kubernetes.io/docs/concepts/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
 | [OpenGitOps principles](https://opengitops.dev/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [CNPA Crash Course](https://www.oreilly.com/live-events/certified-cloud-native-platform-engineering-associate-cnpa-crash-course/0642572462277/0642572462260/) | O'Reilly subscription or event access; verify current availability | 3 hours (publisher schedule) | Blueprint-wide review of all six domains with 19 independent practice items and a gap-focused study plan. The instructor describes it as review and diagnosis, not a replacement for deeper domain study; event schedule and access can change. |
 | [Official exam objectives](https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineering-associate-cnpa/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
 | [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
 
@@ -9055,7 +9057,8 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 | Resource | Access | Estimated time | Best use and caveat |
 |---|---|---:|---|
-| [MCP specification 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [MCP specification 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) | Public | About 2–4 hours for mapped sections (library estimate) | Official technical reference; focus on the primitives, message flow, security and governance sections mapped in this guide. Recheck the specification version named by the current exam page. |
+| [MCPA Certification Pathway](https://training.linuxfoundation.org/certification/mcpa-certification-pathway/) | Paid; pathway access is time-limited | 12–13 hours (publisher estimate) | Four self-paced modules, practice activities and quizzes spanning all five exam domains. The pathway page states 12 months of course access; check current price and enrollment terms. |
 | [Official exam objectives](https://training.linuxfoundation.org/certification/model-context-protocol-associate-mcpa/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
 
 Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.

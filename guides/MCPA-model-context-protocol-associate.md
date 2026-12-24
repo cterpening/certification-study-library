@@ -144,7 +144,8 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 | Resource | Access | Estimated time | Best use and caveat |
 |---|---|---:|---|
-| [MCP specification 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
+| [MCP specification 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) | Public | About 2–4 hours for mapped sections (library estimate) | Official technical reference; focus on the primitives, message flow, security and governance sections mapped in this guide. Recheck the specification version named by the current exam page. |
+| [MCPA Certification Pathway](https://training.linuxfoundation.org/certification/mcpa-certification-pathway/) | Paid; pathway access is time-limited | 12–13 hours (publisher estimate) | Four self-paced modules, practice activities and quizzes spanning all five exam domains. The pathway page states 12 months of course access; check current price and enrollment terms. |
 | [Official exam objectives](https://training.linuxfoundation.org/certification/model-context-protocol-associate-mcpa/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
 
 Use the central [learning resources catalog](../docs/LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.

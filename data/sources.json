@@ -113848,6 +113848,48 @@
         "ZDTA"
       ],
       "notes": "Public Zscaler PDF. Design guidance only. Validate tenant configuration and available features separately."
+    },
+    {
+      "id": "lf-ckne-certification-pathway",
+      "title": "CKNE Certification Pathway",
+      "url": "https://training.linuxfoundation.org/certification/ckne-certification-pathway/",
+      "publisher": "Linux Foundation / CNCF",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CKNE"
+      ],
+      "notes": "Official self-paced pathway with five modules, hands-on labs and assignments. The public page states 31–35 hours of course material and 12 months of pathway-course access; its outline aligns directly with the published CKNE domains. Current price, enrollment availability and personal or organizational entitlement should be checked before purchase. Page inspected December 23, 2026; course interior and labs were not accessed or executed."
+    },
+    {
+      "id": "lf-mcpa-certification-pathway",
+      "title": "MCPA Certification Pathway",
+      "url": "https://training.linuxfoundation.org/certification/mcpa-certification-pathway/",
+      "publisher": "Linux Foundation / CNCF",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "MCPA"
+      ],
+      "notes": "Official self-paced pathway with four modules, practice activities and quizzes spanning all five published MCPA domains. The public page states 12–13 hours of course material and 12 months of online-course access. Current price, enrollment availability and personal or organizational entitlement should be checked before purchase. Page inspected December 23, 2026; course interior and activities were not accessed or executed."
+    },
+    {
+      "id": "oreilly-cnpa-crash-course",
+      "title": "Certified Cloud Native Platform Engineering Associate (CNPA) Crash Course",
+      "url": "https://www.oreilly.com/live-events/certified-cloud-native-platform-engineering-associate-cnpa-crash-course/0642572462277/0642572462260/",
+      "publisher": "O'Reilly Media (instructor: Benjamin Muschko)",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CNPA"
+      ],
+      "notes": "Public event page presents a three-hour review spanning all six CNPA domains, with 19 independent practice items and a gap-focused study plan. It explicitly positions the session as review/diagnosis, not a replacement for deeper study. O'Reilly subscription or event access may be required; live-event schedule and current availability must be checked. Landing page and published agenda inspected December 23, 2026; no event or protected course content was accessed."
     }
   ]
 }
