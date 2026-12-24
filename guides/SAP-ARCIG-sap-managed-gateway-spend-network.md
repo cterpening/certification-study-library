@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-ARCIG SAP Certified – Implementation Consultant – Managed gateway for spend management and SAP Business Network (C_ARCIG) Study Guide
@@ -82,9 +82,8 @@ The recommended journey lists procurement and finance context, SAP ERP and ABAP 
 
 ## Places to learn
 
-This curated starting point is not a complete list or complete exam coverage. The provider does not publish a total duration for the journey in the public view inspected.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_ARCIG page](https://learning.sap.com/certifications/sap-certified-associate-managed-gateway-for-spend-network) | Public identity, broad role description, two-hour assessment, and 60% pass score. No weighted objective groups. | About 20–40 minutes (library estimate to note the scope and booking questions). |
-| [Administering SAP Integration Suite, managed gateway for spend management and SAP Business Network](https://learning.sap.com/learning-journeys/administering-sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network-1) | Public learning journey on configuration activities and transaction-document configuration. Its prerequisites are journey requirements, not a published C_ARCIG eligibility rule. | About 30–60 minutes (library estimate for the public journey summary and a study-map note; full unit/runtime was not visible). |
+- [Administering SAP Integration Suite, Managed Gateway for Spend Management and SAP Business Network](https://learning.sap.com/learning-journeys/administering-sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network-1) — recommended journey (**about 10–15 minutes** to inspect the public map; journey runtime not surfaced).
+- [SAP Integration Suite, managed gateway for spend management and SAP Business Network overview](https://learning.sap.com/courses/sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network-overview) — **12 units**; no course-total runtime was surfaced (about 45–90 minutes is a page-review estimate, not provider runtime).
+- [Deep-dive into SAP Integration Suite managed gateway for spend management and SAP Business Network](https://learning.sap.com/courses/deep-dive-into-sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network) — **3 hours 40 minutes** / 4 units. SAP ERP procurement, MM/Finance/ABAP and related Ariba/Business Network knowledge are course prerequisites only; they are not exam eligibility requirements.

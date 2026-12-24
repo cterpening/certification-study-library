@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-BAIPA SAP Certified – Solution Architect – SAP Business AI Platform (C_BAIPA) Study Guide
@@ -99,10 +99,7 @@ Use a fictional employee travel-policy question assistant. Create an architectur
 
 ## Places to learn
 
-This curated starting point is not a complete list. The material below supplements the public role description; it does not establish undisclosed exam tasks.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_BAIPA page](https://learning.sap.com/certifications/sap-certified-solution-architect-sap-business-ai-platform) | Public credential identity, role description, and scenario assessment contract. | About 20–30 minutes (library estimate for review and an architecture-role map). |
-| [Becoming an SAP Business AI Platform Solution Architect](https://learning.sap.com/learning-journeys/becoming-an-sap-business-ai-platform-solution-architect) | Public summary; journey prerequisites say none. Full unit list and runtime were not visible. | About 30–45 minutes (library estimate for the summary and a study map; not the provider journey runtime). |
-| [SAP Business AI Platform](https://www.sap.com/products/ai-platform.html) | Public product-positioning overview naming platform areas and pillars. | About 30–45 minutes (library estimate for selected reading and a component-to-need table). |
+- [Becoming an SAP Business AI Platform Solution Architect](https://learning.sap.com/learning-journeys/becoming-an-sap-business-ai-platform-solution-architect) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; runtime not surfaced). The public journey lists no prerequisite; this does not establish exam eligibility.
+- [Exploring SAP Business AI Platform Architecture](https://learning.sap.com/courses/exploring-sap-business-ai-platform-architecture) — **3 hours 42 minutes** / 6 units; advanced architect-role preparation across platform architecture and operations. It is not a detailed exam-domain list.

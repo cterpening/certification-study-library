@@ -5787,52 +5787,40 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 Resource details from the [SAP-AIG guide](../guides/SAP-AIG-sap-generative-ai-developer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This curated starting point is not a complete list. Learning paths and tutorials supplement the published objective map; they do not replace it. **VERIFY CURRENT** model, plan, and region availability.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_AIG page](https://learning.sap.com/certifications/sap-certified-associate-sap-generative-ai-developer) | Public identity, seven weighted groups, and assessment contract. | About 20–30 minutes (library estimate for reading and mapping the public topics). |
-| [Solving Business Problems using SAP's Generative AI Hub](https://learning.sap.com/learning-journeys/solving-business-problems-using-sap-s-generative-ai-hub) | Public summary covers model/workflow concepts, prompts, templates, and grounding; full unit detail/runtime was not visible. | About 30–45 minutes (library estimate for summary and a study map; not the provider journey runtime). |
-| [Generative AI with SAP AI Core mission](https://developers.sap.com/tutorials/mission-generative-ai-with-sap-ai-core) | Public 10-tutorial mission; provider estimate 350 minutes. Hands-on steps require an SAP BTP account and eligible SAP AI Core access; setup may add time. | 350 minutes provider estimate, plus account and environment setup. |
-| [Generative AI Hub prompt tutorial](https://developers.sap.com/tutorials/ai-core-generative-ai?embed=full) | Public tutorial page; the described hands-on path requires an account, authorized client, IDE, and eligible AI Core plan. | About 60–90 minutes (library estimate for selected prompt steps; excludes provisioning). |
+- [Solving Business Problems using SAP's Generative AI Hub](https://learning.sap.com/learning-journeys/solving-business-problems-using-sap-s-generative-ai-hub) — credential-recommended journey (**about 10–15 minutes** to inspect public map; journey runtime not surfaced).
+- [Discovering SAP's Generative AI Hub](https://learning.sap.com/courses/discovering-sap-s-generative-ai-hub) — **1 hour 20 minutes** / 2 units; beginner foundation for hub architecture, AI Core, prompting, orchestration and governance.
+- [Solve your Business Problems Using Prompts and LLMs in SAP Generative AI Hub](https://learning.sap.com/courses/solve-your-business-problems-using-prompts-and-llms-in-sap-generative-ai-hub) — **3 hours 5 minutes** / 4 units. AIG00/Discovering SAP's Generative AI Hub is a course prerequisite, not an exam prerequisite.
+- [Using Advanced AI Techniques with SAP's Generative AI Hub](https://learning.sap.com/courses/using-advance-ai-techniques-with-sap-s-generative-ai-hub) — **40 minutes** / 1 unit; a focused supplement on grounding, embeddings and RAG. The preceding prompts/LLMs course is a course prerequisite.
+- Optional adjacent reading: [Building an Intelligent Enterprise with SAP Business AI](https://www.oreilly.com/library/view/building-an-intelligent/9798868819803/) — **about 10–20 minutes** to inspect the public contents; O'Reilly membership may be required for full access. It covers Generative AI Hub, AI Core, prompt editor and orchestration, but is not an exam course or objective map. Verify current service names.
 
 ### SAP-BAIPA — SAP Certified – Solution Architect – SAP Business AI Platform (C_BAIPA)
 
 Resource details from the [SAP-BAIPA guide](../guides/SAP-BAIPA-sap-business-ai-platform-solution-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This curated starting point is not a complete list. The material below supplements the public role description; it does not establish undisclosed exam tasks.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_BAIPA page](https://learning.sap.com/certifications/sap-certified-solution-architect-sap-business-ai-platform) | Public credential identity, role description, and scenario assessment contract. | About 20–30 minutes (library estimate for review and an architecture-role map). |
-| [Becoming an SAP Business AI Platform Solution Architect](https://learning.sap.com/learning-journeys/becoming-an-sap-business-ai-platform-solution-architect) | Public summary; journey prerequisites say none. Full unit list and runtime were not visible. | About 30–45 minutes (library estimate for the summary and a study map; not the provider journey runtime). |
-| [SAP Business AI Platform](https://www.sap.com/products/ai-platform.html) | Public product-positioning overview naming platform areas and pillars. | About 30–45 minutes (library estimate for selected reading and a component-to-need table). |
+- [Becoming an SAP Business AI Platform Solution Architect](https://learning.sap.com/learning-journeys/becoming-an-sap-business-ai-platform-solution-architect) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; runtime not surfaced). The public journey lists no prerequisite; this does not establish exam eligibility.
+- [Exploring SAP Business AI Platform Architecture](https://learning.sap.com/courses/exploring-sap-business-ai-platform-architecture) — **3 hours 42 minutes** / 6 units; advanced architect-role preparation across platform architecture and operations. It is not a detailed exam-domain list.
 
 ### SAP-BCAIP — SAP Certified – Positioning SAP Business AI Platform (C_BCAIP)
 
 Resource details from the [SAP-BCAIP guide](../guides/SAP-BCAIP-positioning-sap-business-ai-platform.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This curated starting point is not a complete list. Positioning study helps explain public platform cues; it cannot fill an unpublished task list.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_BCAIP page](https://learning.sap.com/certifications/sap-certified-positioning-sap-business-ai-platform-1) | Public identity and scenario assessment contract; no weighted topic list. | About 15–25 minutes (library estimate for reading and noting the scope gap). |
-| [Positioning SAP Business AI Platform](https://learning.sap.com/learning-journeys/positioning-sap-business-ai-platform) | Public journey summary covers the platform pillars, Autonomous Enterprise, and business AI-agent framing. Journey prerequisites link to another course; this is learning-path context, not exam eligibility. | About 20–40 minutes (library estimate for summary and a positioning worksheet; full runtime was not visible). |
-| [SAP Business AI Platform](https://www.sap.com/products/ai-platform.html) | Public product-positioning overview. No distinct positioning-specific hands-on course was verified in this research pass. | About 30–45 minutes (library estimate for selected reading and a claim/evidence worksheet). |
+- [Positioning SAP Business AI Platform](https://learning.sap.com/learning-journeys/positioning-sap-business-ai-platform) — direct public journey (**about 10–15 minutes** to inspect the public map; provider runtime not surfaced). The journey lists Discovering the Autonomous Enterprise as a learning prerequisite, not exam eligibility.
+- The bounded public search did not identify a standalone course with duration/units that could confidently serve as the full credential preparation course. Similar positioning lessons are nested inside other courses; they are not represented here as an exam map.
 
 ### SAP-BCBDC — SAP Certified – SAP Business Data Cloud (C_BCBDC)
 
 Resource details from the [SAP-BCBDC guide](../guides/SAP-BCBDC-sap-business-data-cloud.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This curated starting point is not a complete list. Courses and tutorials supplement the public credential page and do not prove full exam coverage. **VERIFY CURRENT** product access, entitlements, and tutorial versions.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_BCBDC page](https://learning.sap.com/certifications/sap-certified-associate-sap-business-data-cloud) | Public identity, broad role description, and assessment contract. | About 20–30 minutes (library estimate for reading and recording the scope limit). |
-| [Exploring SAP Business Data Cloud](https://learning.sap.com/learning-journeys/exploring-sap-business-data-cloud) | Public summary covers architecture, use cases, BW modernization, data products, and Databricks. Full runtime/unit list was not visible. | About 30–45 minutes (library estimate for the public summary and study map; not the provider journey runtime). |
-| [Introduction to SAP Databricks in SAP Business Data Cloud](https://developers.sap.com/tutorials/teched2025-sapbdc-basic-trial?from=artificial-intelligence) | Public five-step tutorial; provider estimate 45 minutes. Requires an SAP account and BDC trial access. | 45 minutes provider estimate, plus registration and access setup. |
-| [Access and Query a Data Product in SAP HANA Cloud](https://developers.sap.com/tutorials/hana-cloud-data-products-consumption?embed=full) | Public seven-step tutorial; requires BDC and a productive HANA Cloud instance. | 10 minutes provider estimate, excluding service provisioning. |
-| [SAP Business Data Cloud overview](https://www.sap.com/products/data-cloud/what-is-sap-business-data-cloud.html) | Public product overview; positioning language should be verified against specific technical documentation. | About 30–45 minutes (library estimate for selected reading and a claim/evidence worksheet). |
+- [Exploring SAP Business Data Cloud](https://learning.sap.com/learning-journeys/exploring-sap-business-data-cloud) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; runtime not surfaced).
+- [Introducing SAP Business Data Cloud](https://learning.sap.com/courses/introducing-sap-business-data-cloud) — **3 units**. Its lessons show 29, 16 and 23 minutes (68 minutes combined by summing lesson durations; the page did not publish one total course runtime). Basic data and analytics knowledge is a course prerequisite. This is foundational coverage, not an exam-domain map.
 
 ### SAP-BDCDA — SAP Certified – Data Architect – SAP Business Data Cloud (C_BDCDA)
 
@@ -10949,6 +10937,69 @@ Resource details from the [SAP-ADBTP guide](../guides/SAP-ADBTP-sap-certified-sa
 - SAP says the journey includes practice systems for system-based preparation; no system was booked or accessed. Verify current product naming and credential alignment because SAP BTP/Business AI platform labels are evolving. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
 This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
+
+### SAP-ARCIG — SAP Certified – Implementation Consultant – Managed gateway for spend management and SAP Business Network (C_ARCIG)
+
+Resource details from the [SAP-ARCIG guide](../guides/SAP-ARCIG-sap-managed-gateway-spend-network.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
+
+- [Administering SAP Integration Suite, Managed Gateway for Spend Management and SAP Business Network](https://learning.sap.com/learning-journeys/administering-sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network-1) — recommended journey (**about 10–15 minutes** to inspect the public map; journey runtime not surfaced).
+- [SAP Integration Suite, managed gateway for spend management and SAP Business Network overview](https://learning.sap.com/courses/sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network-overview) — **12 units**; no course-total runtime was surfaced (about 45–90 minutes is a page-review estimate, not provider runtime).
+- [Deep-dive into SAP Integration Suite managed gateway for spend management and SAP Business Network](https://learning.sap.com/courses/deep-dive-into-sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network) — **3 hours 40 minutes** / 4 units. SAP ERP procurement, MM/Finance/ABAP and related Ariba/Business Network knowledge are course prerequisites only; they are not exam eligibility requirements.
+
+### SAP-ARCON — SAP Certified – Implementation Consultant – SAP Ariba Contracts (C_ARCON)
+
+Resource details from the [SAP-ARCON guide](../guides/SAP-ARCON-sap-ariba-contracts-implementation-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
+
+- [Implementing SAP Ariba Contracts](https://learning.sap.com/learning-journeys/implementing-sap-ariba-contracts) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; journey runtime not surfaced).
+- [SAP Ariba Contracts Overview](https://learning.sap.com/courses/sap-ariba-contracts-overview) — **58 minutes** / 3 units; beginner introduction included in the journey.
+- [Configuring a new realm in the SAP Source to Contract Suite](https://learning.sap.com/courses/configuring-a-new-realm-in-the-sap-source-to-contract-suite) — **5 hours 16 minutes** / 11 units. This is broader suite and realm administration, not a Contracts-only objective map.
+- Next-Generation SAP Ariba Contracts material is a distinct product/architecture context; verify the credential's target baseline before using it.
+
+### SAP-ARP2P — SAP Certified – Implementation Consultant – SAP Ariba Procurement (C_ARP2P)
+
+Resource details from the [SAP-ARP2P guide](../guides/SAP-ARP2P-sap-ariba-procurement-implementation-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
+
+- [Implementing SAP Ariba Procurement](https://learning.sap.com/learning-journeys/implementing-sap-ariba-procurement) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; journey runtime not surfaced).
+- [SAP Ariba Procurement: Implementation Consulting and Configuration](https://learning.sap.com/courses/sap-ariba-procurement-implementation-consulting-and-configuration) — **1 hour 12 minutes** / 3 units; fit-gap, configuration, UAT and transition to support.
+- [SAP Ariba: Procurement Overview](https://learning.sap.com/courses/sap-ariba-procurement-overview-1) — **3 hours 20 minutes** / 9 units; business-process foundation. Use this exact URL/title because a similarly named shorter variant also appears in search.
+
+### SAP-ARSCC — SAP Certified – Implementation Consultant – SAP Business Network Supply Chain (C_ARSCC)
+
+Resource details from the [SAP-ARSCC guide](../guides/SAP-ARSCC-sap-business-network-supply-chain.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
+
+- [Configuring SAP Business Network Supply Chain Collaboration](https://learning.sap.com/learning-journeys/configuring-sap-business-network-supply-chain-collaboration) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; journey runtime not surfaced).
+- [SAP Ariba Supply Chain Collaboration: Core Configuration and Administration](https://learning.sap.com/courses/sap-ariba-supply-chain-collaboration-core-configuration-and-administration) — **4 hours 24 minutes** / 6 units; core configuration and administration. ARC130 through ARC136 are listed as course prerequisites, not exam eligibility requirements.
+- [SAP Business Network Supply Chain Collaboration: Subcontracting & Multi-tier Collaboration](https://learning.sap.com/courses/sap-business-network-supply-chain-collaboration-subcontracting-multi-tier-collaboration) — **1 hour 49 minutes** / 4 units; narrower supplemental coverage.
+
+### SAP-ARSOR — SAP Certified – Implementation Consultant – SAP Ariba Sourcing (C_ARSOR)
+
+Resource details from the [SAP-ARSOR guide](../guides/SAP-ARSOR-sap-ariba-sourcing-implementation-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
+
+- [Implementing SAP Ariba Sourcing](https://learning.sap.com/learning-journeys/implementing-sap-ariba-sourcing) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; journey runtime not surfaced).
+- [Creating Sourcing Reports within SAP Ariba Guided Sourcing](https://learning.sap.com/courses/creating-sourcing-reports-within-sap-ariba-guided-sourcing) — **49 minutes** / 1 unit; reporting supplement included in the journey.
+- [SAP Ariba Sourcing: Direct Spend Features and Functions](https://learning.sap.com/courses/sap-ariba-sourcing-direct-spend-features-and-functions) — **2 hours 38 minutes** / 3 units; supplemental direct-material sourcing content from a separate introductory journey.
+- [SAP Ariba Strategic Sourcing: System Administration](https://learning.sap.com/courses/sap-ariba-strategic-sourcing-system-administration) — **4 hours 39 minutes** / 8 units; broader administration supplement. These courses are not a full exam map.
+
+### SAP-ARSUM — SAP Certified – Implementation Consultant – SAP Ariba Supplier Management (C_ARSUM)
+
+Resource details from the [SAP-ARSUM guide](../guides/SAP-ARSUM-sap-ariba-supplier-management-implementation-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
+
+- [Implementing SAP Ariba Supplier Management](https://learning.sap.com/learning-journeys/implementing-sap-ariba-supplier-management) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; journey runtime not surfaced).
+- [SAP Ariba Supplier Management: Configuration and Administration](https://learning.sap.com/courses/sap-ariba-supplier-management-configuration-and-administration) — **7 hours 47 minutes** / 7 units; strong role fit, not an exam objective map. No course prerequisite surfaced.
+- [SAP Ariba Creating Reports](https://learning.sap.com/courses/sap-ariba-creating-reports) — **1 hour 5 minutes** / 4 units; supplemental reporting practice.
+- Confirm course edition against the credential product baseline: the materials reference Supplier Lifecycle & Performance classic/new architecture and migration.
 
 ## AWS
 

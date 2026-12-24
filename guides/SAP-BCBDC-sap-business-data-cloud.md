@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-BCBDC SAP Certified – SAP Business Data Cloud (C_BCBDC) Study Guide
@@ -103,12 +103,7 @@ Use a fictional inventory-replenishment scenario. Draw the producer, data produc
 
 ## Places to learn
 
-This curated starting point is not a complete list. Courses and tutorials supplement the public credential page and do not prove full exam coverage. **VERIFY CURRENT** product access, entitlements, and tutorial versions.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_BCBDC page](https://learning.sap.com/certifications/sap-certified-associate-sap-business-data-cloud) | Public identity, broad role description, and assessment contract. | About 20–30 minutes (library estimate for reading and recording the scope limit). |
-| [Exploring SAP Business Data Cloud](https://learning.sap.com/learning-journeys/exploring-sap-business-data-cloud) | Public summary covers architecture, use cases, BW modernization, data products, and Databricks. Full runtime/unit list was not visible. | About 30–45 minutes (library estimate for the public summary and study map; not the provider journey runtime). |
-| [Introduction to SAP Databricks in SAP Business Data Cloud](https://developers.sap.com/tutorials/teched2025-sapbdc-basic-trial?from=artificial-intelligence) | Public five-step tutorial; provider estimate 45 minutes. Requires an SAP account and BDC trial access. | 45 minutes provider estimate, plus registration and access setup. |
-| [Access and Query a Data Product in SAP HANA Cloud](https://developers.sap.com/tutorials/hana-cloud-data-products-consumption?embed=full) | Public seven-step tutorial; requires BDC and a productive HANA Cloud instance. | 10 minutes provider estimate, excluding service provisioning. |
-| [SAP Business Data Cloud overview](https://www.sap.com/products/data-cloud/what-is-sap-business-data-cloud.html) | Public product overview; positioning language should be verified against specific technical documentation. | About 30–45 minutes (library estimate for selected reading and a claim/evidence worksheet). |
+- [Exploring SAP Business Data Cloud](https://learning.sap.com/learning-journeys/exploring-sap-business-data-cloud) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; runtime not surfaced).
+- [Introducing SAP Business Data Cloud](https://learning.sap.com/courses/introducing-sap-business-data-cloud) — **3 units**. Its lessons show 29, 16 and 23 minutes (68 minutes combined by summing lesson durations; the page did not publish one total course runtime). Basic data and analytics knowledge is a course prerequisite. This is foundational coverage, not an exam-domain map.

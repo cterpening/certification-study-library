@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-ARP2P SAP Certified – Implementation Consultant – SAP Ariba Procurement (C_ARP2P) Study Guide
@@ -79,9 +79,8 @@ This is an original design exercise around the public journey topics. It does no
 
 ## Places to learn
 
-This curated starting point is not a complete list or complete exam coverage. The public journey view did not expose its full unit list or a total runtime.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_ARP2P page](https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement) | Public credential identity, broad role description, two-hour assessment, and 60% pass score. No task-level outline. | About 20–40 minutes (library estimate to map the public scope and booking questions). |
-| [Implementing SAP Ariba Procurement](https://learning.sap.com/learning-journeys/implementing-sap-ariba-procurement) | Public journey on architecture, configuration, integration, governance, catalogs, workflows, deployment, and scenario preparation. | About 30–60 minutes (library estimate for the public journey summary and a study-map note; full unit/runtime was not visible). |
+- [Implementing SAP Ariba Procurement](https://learning.sap.com/learning-journeys/implementing-sap-ariba-procurement) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; journey runtime not surfaced).
+- [SAP Ariba Procurement: Implementation Consulting and Configuration](https://learning.sap.com/courses/sap-ariba-procurement-implementation-consulting-and-configuration) — **1 hour 12 minutes** / 3 units; fit-gap, configuration, UAT and transition to support.
+- [SAP Ariba: Procurement Overview](https://learning.sap.com/courses/sap-ariba-procurement-overview-1) — **3 hours 20 minutes** / 9 units; business-process foundation. Use this exact URL/title because a similarly named shorter variant also appears in search.

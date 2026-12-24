@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-AIG SAP Certified – SAP Generative AI Developer (C_AIG) Study Guide
@@ -128,11 +128,10 @@ Choose a fictional business task that uses public or invented data. Write a one-
 
 ## Places to learn
 
-This curated starting point is not a complete list. Learning paths and tutorials supplement the published objective map; they do not replace it. **VERIFY CURRENT** model, plan, and region availability.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_AIG page](https://learning.sap.com/certifications/sap-certified-associate-sap-generative-ai-developer) | Public identity, seven weighted groups, and assessment contract. | About 20–30 minutes (library estimate for reading and mapping the public topics). |
-| [Solving Business Problems using SAP's Generative AI Hub](https://learning.sap.com/learning-journeys/solving-business-problems-using-sap-s-generative-ai-hub) | Public summary covers model/workflow concepts, prompts, templates, and grounding; full unit detail/runtime was not visible. | About 30–45 minutes (library estimate for summary and a study map; not the provider journey runtime). |
-| [Generative AI with SAP AI Core mission](https://developers.sap.com/tutorials/mission-generative-ai-with-sap-ai-core) | Public 10-tutorial mission; provider estimate 350 minutes. Hands-on steps require an SAP BTP account and eligible SAP AI Core access; setup may add time. | 350 minutes provider estimate, plus account and environment setup. |
-| [Generative AI Hub prompt tutorial](https://developers.sap.com/tutorials/ai-core-generative-ai?embed=full) | Public tutorial page; the described hands-on path requires an account, authorized client, IDE, and eligible AI Core plan. | About 60–90 minutes (library estimate for selected prompt steps; excludes provisioning). |
+- [Solving Business Problems using SAP's Generative AI Hub](https://learning.sap.com/learning-journeys/solving-business-problems-using-sap-s-generative-ai-hub) — credential-recommended journey (**about 10–15 minutes** to inspect public map; journey runtime not surfaced).
+- [Discovering SAP's Generative AI Hub](https://learning.sap.com/courses/discovering-sap-s-generative-ai-hub) — **1 hour 20 minutes** / 2 units; beginner foundation for hub architecture, AI Core, prompting, orchestration and governance.
+- [Solve your Business Problems Using Prompts and LLMs in SAP Generative AI Hub](https://learning.sap.com/courses/solve-your-business-problems-using-prompts-and-llms-in-sap-generative-ai-hub) — **3 hours 5 minutes** / 4 units. AIG00/Discovering SAP's Generative AI Hub is a course prerequisite, not an exam prerequisite.
+- [Using Advanced AI Techniques with SAP's Generative AI Hub](https://learning.sap.com/courses/using-advance-ai-techniques-with-sap-s-generative-ai-hub) — **40 minutes** / 1 unit; a focused supplement on grounding, embeddings and RAG. The preceding prompts/LLMs course is a course prerequisite.
+- Optional adjacent reading: [Building an Intelligent Enterprise with SAP Business AI](https://www.oreilly.com/library/view/building-an-intelligent/9798868819803/) — Apress, February 2026, **233 pages / 5 hours 32 minutes**; intermediate to advanced. Its contents include SAP Business AI Foundation, AI Core, AI Launchpad, Generative AI Hub and orchestration. It is relevant background, not an exam course or objective map; O'Reilly membership may be required for full access. Verify current service names.

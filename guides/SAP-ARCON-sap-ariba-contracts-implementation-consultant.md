@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-ARCON SAP Certified – Implementation Consultant – SAP Ariba Contracts (C_ARCON) Study Guide
@@ -78,9 +78,9 @@ This exercise uses the journey's public topic names and original scenario reason
 
 ## Places to learn
 
-This curated starting point is not a complete list or complete exam coverage. The public learning-journey view did not show a provider runtime or complete unit list.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_ARCON page](https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-contracts) | Public credential identity, broad role description, two-hour assessment, and 65% pass score. No weighted task list. | About 20–40 minutes (library estimate to record the public contract and unresolved questions). |
-| [Implementing SAP Ariba Contracts](https://learning.sap.com/learning-journeys/implementing-sap-ariba-contracts) | Public learning journey covering contract workspaces, task approval, document authoring, and system setup. Not proof of complete exam coverage. | About 30–60 minutes (library estimate for the public journey summary and a study-map note; full unit/runtime was not visible). |
+- [Implementing SAP Ariba Contracts](https://learning.sap.com/learning-journeys/implementing-sap-ariba-contracts) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; journey runtime not surfaced).
+- [SAP Ariba Contracts Overview](https://learning.sap.com/courses/sap-ariba-contracts-overview) — **58 minutes** / 3 units; beginner introduction included in the journey.
+- [Configuring a new realm in the SAP Source to Contract Suite](https://learning.sap.com/courses/configuring-a-new-realm-in-the-sap-source-to-contract-suite) — **5 hours 16 minutes** / 11 units. This is broader suite and realm administration, not a Contracts-only objective map.
+- Next-Generation SAP Ariba Contracts material is a distinct product/architecture context; verify the credential's target baseline before using it.

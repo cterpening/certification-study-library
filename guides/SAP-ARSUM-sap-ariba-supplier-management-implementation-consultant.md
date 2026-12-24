@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-ARSUM SAP Certified – Implementation Consultant – SAP Ariba Supplier Management (C_ARSUM) Study Guide
@@ -79,9 +79,9 @@ This is an original planning exercise based on the public journey topics. It doe
 
 ## Places to learn
 
-This curated starting point is not a complete list or complete exam coverage. SAP did not show a total runtime for the public journey.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_ARSUM page](https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management) | Public credential identity, broad role positioning, two-hour assessment, and 60% pass score. No weighted task list. | About 20–40 minutes (library estimate to map the public contract and access questions). |
-| [Implementing SAP Ariba Supplier Management](https://learning.sap.com/learning-journeys/implementing-sap-ariba-supplier-management) | Public journey on supplier information and lifecycle, performance, risk, reporting, setup, and administration. Its “Prerequisites: None” applies to the journey. | About 30–60 minutes (library estimate for the public journey summary and a study-map note; full unit/runtime was not visible). |
+- [Implementing SAP Ariba Supplier Management](https://learning.sap.com/learning-journeys/implementing-sap-ariba-supplier-management) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; journey runtime not surfaced).
+- [SAP Ariba Supplier Management: Configuration and Administration](https://learning.sap.com/courses/sap-ariba-supplier-management-configuration-and-administration) — **7 hours 47 minutes** / 7 units; strong role fit, not an exam objective map. No course prerequisite surfaced.
+- [SAP Ariba Creating Reports](https://learning.sap.com/courses/sap-ariba-creating-reports) — **1 hour 5 minutes** / 4 units; supplemental reporting practice.
+- Confirm course edition against the credential product baseline: the materials reference Supplier Lifecycle & Performance classic/new architecture and migration.

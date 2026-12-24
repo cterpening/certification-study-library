@@ -23091,7 +23091,7 @@
       "http_status": 200,
       "final_url": "https://bugs.launchpad.net/ubuntu/+source/openssh/+bug/2110468",
       "content_type": "text/html;charset=utf-8",
-      "page_title": "Bug #2110468 “hv_sock doesn't work after removing ssh@.service a...” : Bugs : openssh package : Ubuntu",
+      "page_title": "Bug #2110468 “hv_sock doesn't work after removing ssh@.service a...\u201d : Bugs : openssh package : Ubuntu",
       "canonical_url": "https://bugs.launchpad.net/bugs/2110468",
       "duration_signals": [],
       "signal_fingerprint": "14cf9dc6031797e02c25abea60273cce55404677aaa0136ffffbfc28298113ba",
@@ -90115,6 +90115,20 @@
       "error": "Forbidden"
     },
     {
+      "id": "oreilly-sap-business-ai-intelligent-enterprise",
+      "url": "https://www.oreilly.com/library/view/building-an-intelligent/9798868819803/",
+      "checked_at": "2026-12-24T19:45:44+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/library/view/building-an-intelligent/9798868819803/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "oreilly-sc-900-exam-ref",
       "url": "https://www.oreilly.com/library/view/exam-ref-sc-900/9780138363727/",
       "checked_at": "2026-10-28T17:48:27+00:00",
@@ -106567,6 +106581,373 @@
       "canonical_url": "https://learning.sap.com/learning-journeys/administrating-sap-business-ai-platform",
       "duration_signals": [],
       "signal_fingerprint": "e79453c847ee2eadcd10d4632de6d3e36964b73bdc8b525457eda38daba2d376",
+      "error": ""
+    },
+    {
+      "id": "sap-c-aig-advanced-course",
+      "url": "https://learning.sap.com/courses/using-advance-ai-techniques-with-sap-s-generative-ai-hub",
+      "checked_at": "2026-12-24T19:45:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/using-advance-ai-techniques-with-sap-s-generative-ai-hub",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Using Advanced AI Techniques with SAP's Generative AI Hub",
+      "canonical_url": "https://learning.sap.com/courses/using-advance-ai-techniques-with-sap-s-generative-ai-hub",
+      "duration_signals": [
+        "40 min",
+        "40min"
+      ],
+      "signal_fingerprint": "879019cc8427596425f1f63f4d008d799bd7e8f0b375d496db7307b3bcdfb1a8",
+      "error": ""
+    },
+    {
+      "id": "sap-c-aig-discover-course",
+      "url": "https://learning.sap.com/courses/discovering-sap-s-generative-ai-hub",
+      "checked_at": "2026-12-24T19:45:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/discovering-sap-s-generative-ai-hub",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Discovering SAP's Generative AI Hub",
+      "canonical_url": "https://learning.sap.com/courses/discovering-sap-s-generative-ai-hub",
+      "duration_signals": [
+        "1hr 20min",
+        "35 min",
+        "45 min"
+      ],
+      "signal_fingerprint": "879c07655cd451ff727f78de188f0c3db35c1c6f3b571f183c74c733b8e36de1",
+      "error": ""
+    },
+    {
+      "id": "sap-c-aig-prompts-course",
+      "url": "https://learning.sap.com/courses/solve-your-business-problems-using-prompts-and-llms-in-sap-generative-ai-hub",
+      "checked_at": "2026-12-24T19:45:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/solve-your-business-problems-using-prompts-and-llms-in-sap-generative-ai-hub",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Solve your business problems using prompts and LLMs in SAP Genera",
+      "canonical_url": "https://learning.sap.com/courses/solve-your-business-problems-using-prompts-and-llms-in-sap-generative-ai-hub",
+      "duration_signals": [
+        "1 hr",
+        "20 min",
+        "3hr 5min",
+        "50 min",
+        "55 min"
+      ],
+      "signal_fingerprint": "fe964cf32c4cb6ad30d980273206673fb5ad185171e19ee08b99405fda63e70f",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arcig-deepdive-course",
+      "url": "https://learning.sap.com/courses/deep-dive-into-sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network",
+      "checked_at": "2026-12-24T19:45:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/deep-dive-into-sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Deep-dive into SAP Integration Suite managed gateway for spend ma",
+      "canonical_url": "https://learning.sap.com/courses/deep-dive-into-sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network",
+      "duration_signals": [
+        "1 hr",
+        "1 hr 20 min",
+        "30 min",
+        "3hr 40min",
+        "50 min"
+      ],
+      "signal_fingerprint": "4f7d79fe7a184fdae3ac70a229071a28f3126b9c6f1d3dc016e5929eb7d3f290",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arcig-overview-course",
+      "url": "https://learning.sap.com/courses/sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network-overview",
+      "checked_at": "2026-12-24T19:45:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network-overview",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Integration Suite, managed gateway for spend management and S",
+      "canonical_url": "https://learning.sap.com/courses/sap-integration-suite-managed-gateway-for-spend-management-and-sap-business-network-overview",
+      "duration_signals": [
+        "10 min",
+        "12 min",
+        "15 min",
+        "23 min",
+        "4 min",
+        "5 min",
+        "6 min",
+        "7 min",
+        "8 min"
+      ],
+      "signal_fingerprint": "5394aabfee4991f61b040c784cb65e1e9bb0f9509e75d7767d49e29e50dc0eb6",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arcon-overview-course",
+      "url": "https://learning.sap.com/courses/sap-ariba-contracts-overview",
+      "checked_at": "2026-12-24T19:45:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/sap-ariba-contracts-overview",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Ariba Contracts Overview",
+      "canonical_url": "https://learning.sap.com/courses/sap-ariba-contracts-overview",
+      "duration_signals": [
+        "10 min",
+        "22 min",
+        "26 min",
+        "58min"
+      ],
+      "signal_fingerprint": "59797858b11573334865666b5fcbd4352b7c4bcba44edbf4168b121e7f22e3c2",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arcon-realm-course",
+      "url": "https://learning.sap.com/courses/configuring-a-new-realm-in-the-sap-source-to-contract-suite",
+      "checked_at": "2026-12-24T19:45:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/configuring-a-new-realm-in-the-sap-source-to-contract-suite",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Configuring a new realm in the SAP Source to Contract Suite",
+      "canonical_url": "https://learning.sap.com/courses/configuring-a-new-realm-in-the-sap-source-to-contract-suite",
+      "duration_signals": [
+        "1 hr",
+        "10 min",
+        "17 min",
+        "19 min",
+        "20 min",
+        "23 min",
+        "40 min",
+        "50 min",
+        "5hr 16min"
+      ],
+      "signal_fingerprint": "76405cba24286c5c65ba9c58025c24ba44a7f30877dd1a0454dfe1b02fab1c75",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arp2p-implementation-course",
+      "url": "https://learning.sap.com/courses/sap-ariba-procurement-implementation-consulting-and-configuration",
+      "checked_at": "2026-12-24T19:45:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/sap-ariba-procurement-implementation-consulting-and-configuration",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Ariba Procurement: Implementation Consulting and Configuratio",
+      "canonical_url": "https://learning.sap.com/courses/sap-ariba-procurement-implementation-consulting-and-configuration",
+      "duration_signals": [
+        "1hr 12min",
+        "57 min",
+        "7 min",
+        "8 min"
+      ],
+      "signal_fingerprint": "5961679ea3f634dc2b60cd0e209eb392e2bd3080e886e8d2158eff7b54d8eb34",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arp2p-overview-course",
+      "url": "https://learning.sap.com/courses/sap-ariba-procurement-overview-1",
+      "checked_at": "2026-12-24T19:45:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/sap-ariba-procurement-overview-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Ariba: Procurement Overview",
+      "canonical_url": "https://learning.sap.com/courses/sap-ariba-procurement-overview-1",
+      "duration_signals": [
+        "13 min",
+        "18 min",
+        "20 min",
+        "31 min",
+        "34 min",
+        "37 min",
+        "3hr 20min",
+        "7 min"
+      ],
+      "signal_fingerprint": "929282464bd62a77f63965fad8147fff90f5f5f20fe66ab1e7b81804649a5c82",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arscc-core-course",
+      "url": "https://learning.sap.com/courses/sap-ariba-supply-chain-collaboration-core-configuration-and-administration",
+      "checked_at": "2026-12-24T19:45:48+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/sap-ariba-supply-chain-collaboration-core-configuration-and-administration",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Ariba Supply Chain Collaboration: Core Configuration and Admi",
+      "canonical_url": "https://learning.sap.com/courses/sap-ariba-supply-chain-collaboration-core-configuration-and-administration",
+      "duration_signals": [
+        "1 hr 11 min",
+        "1 hr 27 min",
+        "23 min",
+        "38 min",
+        "40 min",
+        "4hr 24min",
+        "5 min"
+      ],
+      "signal_fingerprint": "03dd24f3e93fd0b24ffa561a5c988c6fc950274ce8de2ad0e6fb20b548655ae3",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arscc-multitier-course",
+      "url": "https://learning.sap.com/courses/sap-business-network-supply-chain-collaboration-subcontracting-multi-tier-collaboration",
+      "checked_at": "2026-12-24T19:45:51+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/sap-business-network-supply-chain-collaboration-subcontracting-multi-tier-collaboration",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Business Network Supply Chain Collaboration: Subcontracting &",
+      "canonical_url": "https://learning.sap.com/courses/sap-business-network-supply-chain-collaboration-subcontracting-multi-tier-collaboration",
+      "duration_signals": [
+        "1hr 49min",
+        "2 min",
+        "30 min",
+        "31 min",
+        "46 min"
+      ],
+      "signal_fingerprint": "e9c261aad56b2e6340a777e6cd71e0b86b787bcf9393439123e11c703ca5b3ec",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arsor-admin-course",
+      "url": "https://learning.sap.com/courses/sap-ariba-strategic-sourcing-system-administration",
+      "checked_at": "2026-12-24T19:45:54+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/sap-ariba-strategic-sourcing-system-administration",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Ariba Strategic Sourcing: System Administration",
+      "canonical_url": "https://learning.sap.com/courses/sap-ariba-strategic-sourcing-system-administration",
+      "duration_signals": [
+        "1 hr 1 min",
+        "1 hr 8 min",
+        "30 min",
+        "32 min",
+        "33 min",
+        "42 min",
+        "4hr 39min",
+        "5 min",
+        "8 min"
+      ],
+      "signal_fingerprint": "7c1d213f77f7da6067896436ec4603cd0990098422fd1ab45aefe20967855e1e",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arsor-direct-spend-course",
+      "url": "https://learning.sap.com/courses/sap-ariba-sourcing-direct-spend-features-and-functions",
+      "checked_at": "2026-12-24T19:45:57+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/sap-ariba-sourcing-direct-spend-features-and-functions",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Ariba Sourcing: Direct Spend Features and Functions",
+      "canonical_url": "https://learning.sap.com/courses/sap-ariba-sourcing-direct-spend-features-and-functions",
+      "duration_signals": [
+        "1 hr 41 min",
+        "12 min",
+        "2hr 38min",
+        "45 min"
+      ],
+      "signal_fingerprint": "f01ddf3253795202fdc88129803d120f9734366c777cf4254311a8641492f208",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arsor-reporting-course",
+      "url": "https://learning.sap.com/courses/creating-sourcing-reports-within-sap-ariba-guided-sourcing",
+      "checked_at": "2026-12-24T19:46:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/creating-sourcing-reports-within-sap-ariba-guided-sourcing",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Creating Sourcing Reports within SAP Ariba Guided Sourcing",
+      "canonical_url": "https://learning.sap.com/courses/creating-sourcing-reports-within-sap-ariba-guided-sourcing",
+      "duration_signals": [
+        "49 min",
+        "49min"
+      ],
+      "signal_fingerprint": "b5f046c8f00d0f2818b0117862f77a3a07260aac5369891176d190bd5556280b",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arsum-configuration-course",
+      "url": "https://learning.sap.com/courses/sap-ariba-supplier-management-configuration-and-administration",
+      "checked_at": "2026-12-24T19:46:03+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/sap-ariba-supplier-management-configuration-and-administration",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Ariba Supplier Management: Configuration and Administration",
+      "canonical_url": "https://learning.sap.com/courses/sap-ariba-supplier-management-configuration-and-administration",
+      "duration_signals": [
+        "10 min",
+        "12 min",
+        "2 min",
+        "20 min",
+        "21 min",
+        "5 min",
+        "6 hr 37 min",
+        "7hr 47min"
+      ],
+      "signal_fingerprint": "a0f15756fb42e1f484db53cf25ddf6ef15ad8c02a99d31cf84702c33f2559551",
+      "error": ""
+    },
+    {
+      "id": "sap-c-arsum-reporting-course",
+      "url": "https://learning.sap.com/courses/sap-ariba-creating-reports",
+      "checked_at": "2026-12-24T19:46:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/sap-ariba-creating-reports",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Ariba Creating Reports",
+      "canonical_url": "https://learning.sap.com/courses/sap-ariba-creating-reports",
+      "duration_signals": [
+        "11 min",
+        "16 min",
+        "19 min",
+        "1hr 5min"
+      ],
+      "signal_fingerprint": "fa4c4a04e71a91f616bf5c58c283d88370e8b9e0fd75dda3d849b4e76ab25b2a",
+      "error": ""
+    },
+    {
+      "id": "sap-c-baipa-architecture-course",
+      "url": "https://learning.sap.com/courses/exploring-sap-business-ai-platform-architecture",
+      "checked_at": "2026-12-24T19:46:09+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/exploring-sap-business-ai-platform-architecture",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Exploring SAP Business AI Platform Architecture",
+      "canonical_url": "https://learning.sap.com/courses/exploring-sap-business-ai-platform-architecture",
+      "duration_signals": [
+        "13 min",
+        "31 min",
+        "3hr 42min",
+        "53 min",
+        "59 min"
+      ],
+      "signal_fingerprint": "8976f7bb1f799d259311a35ce6158f3af695cd2843e3c399af2546c707154873",
+      "error": ""
+    },
+    {
+      "id": "sap-c-bcbdc-intro-course",
+      "url": "https://learning.sap.com/courses/introducing-sap-business-data-cloud",
+      "checked_at": "2026-12-24T19:46:12+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/introducing-sap-business-data-cloud",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Introducing SAP Business Data Cloud",
+      "canonical_url": "https://learning.sap.com/courses/introducing-sap-business-data-cloud",
+      "duration_signals": [
+        "16 min",
+        "1hr 8min",
+        "23 min",
+        "29 min"
+      ],
+      "signal_fingerprint": "b76f309cbc9da8ac10377b6cfb4b1b57d6e4b3eedf4e94af565ecf4f1ec9d42a",
       "error": ""
     },
     {

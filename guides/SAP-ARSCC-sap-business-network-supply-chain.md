@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-ARSCC SAP Certified – Implementation Consultant – SAP Business Network Supply Chain (C_ARSCC) Study Guide
@@ -78,9 +78,8 @@ The scenario is a generic collaboration exercise, not a claim that a particular 
 
 ## Places to learn
 
-This curated starting point is not a complete list or complete exam coverage. SAP's public journey view did not expose the unit list or a provider runtime.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_ARSCC page](https://learning.sap.com/certifications/sap-certified-associate-sap-business-network-supply-chain-collaboration) | Public identity, broad role description, two-hour assessment, and 60% pass score. No weighted objective list. | About 20–40 minutes (library estimate for scope and access notes). |
-| [Configuring SAP Business Network Supply Chain Collaboration](https://learning.sap.com/learning-journeys/configuring-sap-business-network-supply-chain-collaboration) | Public journey for configuration and administration of base modules; audience includes consultants and technical/deployment roles. | About 30–60 minutes (library estimate for the public journey summary and a study-map note; full unit/runtime was not visible). |
+- [Configuring SAP Business Network Supply Chain Collaboration](https://learning.sap.com/learning-journeys/configuring-sap-business-network-supply-chain-collaboration) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; journey runtime not surfaced).
+- [SAP Ariba Supply Chain Collaboration: Core Configuration and Administration](https://learning.sap.com/courses/sap-ariba-supply-chain-collaboration-core-configuration-and-administration) — **4 hours 24 minutes** / 6 units; core configuration and administration. ARC130 through ARC136 are listed as course prerequisites, not exam eligibility requirements.
+- [SAP Business Network Supply Chain Collaboration: Subcontracting & Multi-tier Collaboration](https://learning.sap.com/courses/sap-business-network-supply-chain-collaboration-subcontracting-multi-tier-collaboration) — **1 hour 49 minutes** / 4 units; narrower supplemental coverage.

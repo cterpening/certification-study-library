@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-BCAIP SAP Certified – Positioning SAP Business AI Platform (C_BCAIP) Study Guide
@@ -86,10 +86,7 @@ Choose a fictional customer whose service team spends time searching policy docu
 
 ## Places to learn
 
-This curated starting point is not a complete list. Positioning study helps explain public platform cues; it cannot fill an unpublished task list.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_BCAIP page](https://learning.sap.com/certifications/sap-certified-positioning-sap-business-ai-platform-1) | Public identity and scenario assessment contract; no weighted topic list. | About 15–25 minutes (library estimate for reading and noting the scope gap). |
-| [Positioning SAP Business AI Platform](https://learning.sap.com/learning-journeys/positioning-sap-business-ai-platform) | Public journey summary covers the platform pillars, Autonomous Enterprise, and business AI-agent framing. Journey prerequisites link to another course; this is learning-path context, not exam eligibility. | About 20–40 minutes (library estimate for summary and a positioning worksheet; full runtime was not visible). |
-| [SAP Business AI Platform](https://www.sap.com/products/ai-platform.html) | Public product-positioning overview. No distinct positioning-specific hands-on course was verified in this research pass. | About 30–45 minutes (library estimate for selected reading and a claim/evidence worksheet). |
+- [Positioning SAP Business AI Platform](https://learning.sap.com/learning-journeys/positioning-sap-business-ai-platform) — direct public journey (**about 10–15 minutes** to inspect the public map; provider runtime not surfaced). The journey lists Discovering the Autonomous Enterprise as a learning prerequisite, not exam eligibility.
+- The bounded public search did not identify a standalone course with duration/units that could confidently serve as the full credential preparation course. Similar positioning lessons are nested inside other courses; they are not represented here as an exam map.

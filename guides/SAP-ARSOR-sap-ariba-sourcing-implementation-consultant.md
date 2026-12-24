@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-ARSOR SAP Certified – Implementation Consultant – SAP Ariba Sourcing (C_ARSOR) Study Guide
@@ -78,9 +78,9 @@ This is original decision practice based on the journey's topic names, not a cla
 
 ## Places to learn
 
-This curated starting point is not a complete list or complete exam coverage. The public journey page did not show a total runtime.
+This is a curated starting point, not a complete list of preparation resources. Provider resources below support preparation but do not establish undisclosed exam tasks.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_ARSOR page](https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-sourcing) | Public role description, two-hour assessment, and 60% pass score. No weighted objective list. | About 20–40 minutes (library estimate to record the public scope and booking questions). |
-| [Implementing SAP Ariba Sourcing](https://learning.sap.com/learning-journeys/implementing-sap-ariba-sourcing) | Public journey on events/projects, pricing, analysis, reports, and award scenarios; the page says no journey prerequisites. | About 30–60 minutes (library estimate for the public journey summary and a study-map note; full unit/runtime was not visible). |
+- [Implementing SAP Ariba Sourcing](https://learning.sap.com/learning-journeys/implementing-sap-ariba-sourcing) — credential-recommended journey (**about 10–15 minutes** to inspect the public map; journey runtime not surfaced).
+- [Creating Sourcing Reports within SAP Ariba Guided Sourcing](https://learning.sap.com/courses/creating-sourcing-reports-within-sap-ariba-guided-sourcing) — **49 minutes** / 1 unit; reporting supplement included in the journey.
+- [SAP Ariba Sourcing: Direct Spend Features and Functions](https://learning.sap.com/courses/sap-ariba-sourcing-direct-spend-features-and-functions) — **2 hours 38 minutes** / 3 units; supplemental direct-material sourcing content from a separate introductory journey.
+- [SAP Ariba Strategic Sourcing: System Administration](https://learning.sap.com/courses/sap-ariba-strategic-sourcing-system-administration) — **4 hours 39 minutes** / 8 units; broader administration supplement. These courses are not a full exam map.
