@@ -106542,6 +106542,78 @@
       "error": ""
     },
     {
+      "id": "sap-c-fsm-implementation-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-and-managing-sap-field-service-management",
+      "checked_at": "2026-12-24T17:55:15+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-and-managing-sap-field-service-management",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing and Managing SAP Field Service Management",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-and-managing-sap-field-service-management",
+      "duration_signals": [],
+      "signal_fingerprint": "61fee48a589a35ce43c8156708ffe3a7ff9027edc8b5844f47f9436da9d58d46",
+      "error": ""
+    },
+    {
+      "id": "sap-c-fsm-stay-certified",
+      "url": "https://learning.sap.com/learning-journeys/stay-certified-for-sap-field-service-management",
+      "checked_at": "2026-12-24T17:55:15+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/stay-certified-for-sap-field-service-management",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Stay Certified for SAP Field Service Management",
+      "canonical_url": "https://learning.sap.com/learning-journeys/stay-certified-for-sap-field-service-management",
+      "duration_signals": [
+        "30min"
+      ],
+      "signal_fingerprint": "3fd68cd0f50c491f3651c622f8146f13267b8420dba2b69bb9d7b49603c44a69",
+      "error": ""
+    },
+    {
+      "id": "sap-c-hamod-journey",
+      "url": "https://learning.sap.com/learning-journeys/becoming-a-certified-data-engineer-sap-hana-cloud",
+      "checked_at": "2026-12-24T17:55:15+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/becoming-a-certified-data-engineer-sap-hana-cloud",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Becoming a Certified Data Engineer - SAP HANA Cloud",
+      "canonical_url": "https://learning.sap.com/learning-journeys/becoming-a-certified-data-engineer-sap-hana-cloud",
+      "duration_signals": [],
+      "signal_fingerprint": "320a21a7c16c54f80f164027a7108a07007d0f242365c29de9391036b56715ac",
+      "error": ""
+    },
+    {
+      "id": "sap-c-hcmp-journey",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-hcm-payroll-for-s-4hana",
+      "checked_at": "2026-12-24T17:55:15+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/implementing-sap-hcm-payroll-for-s-4hana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing SAP HCM Payroll for S/4HANA",
+      "canonical_url": "https://learning.sap.com/learning-journeys/implementing-sap-hcm-payroll-for-s-4hana",
+      "duration_signals": [],
+      "signal_fingerprint": "2b299b2096e42e99cb223b44d6b384b67cce976b354177e174fbeb9930dab72f",
+      "error": ""
+    },
+    {
+      "id": "sap-c-hrhpc-journey",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-successfactors-employee-central-payroll-1",
+      "checked_at": "2026-12-24T17:55:15+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/configuring-sap-successfactors-employee-central-payroll-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Configuring SAP SuccessFactors Employee Central Payroll",
+      "canonical_url": "https://learning.sap.com/learning-journeys/configuring-sap-successfactors-employee-central-payroll-1",
+      "duration_signals": [],
+      "signal_fingerprint": "cf73add9315f7a6b89fc6ebabdd0a83a4e1e290165527a069c0d646934aa5f72",
+      "error": ""
+    },
+    {
       "id": "sap-c4h32-backoffice-pcm-2211",
       "url": "https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/4f0890f9dbc242dfbd2c5a352d572027/index.html?locale=en-US",
       "checked_at": "2026-12-21T21:55:10+00:00",
@@ -108015,6 +108087,40 @@
       "canonical_url": "https://help.sap.com/docs/SAP_Fieldglass/0f195fe2466b492198877c424b615c18/9dca3f2c23934799944798c97fa2ad9f.html",
       "duration_signals": [],
       "signal_fingerprint": "d812e1816dbaf19f4b0e09f8b9736febf23ef1e70b9e6c00bd09c74c6cecd1be",
+      "error": ""
+    },
+    {
+      "id": "sap-fsm-mobile-merge-conflicts",
+      "url": "https://help.sap.com/docs/SAP_FIELD_SERVICE_MANAGEMENT/fsm_mobile/merge-conflicts.html?locale=en-US&q=activity+summary&state=PRODUCTION&version=Cloud",
+      "checked_at": "2026-12-24T17:55:15+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.sap.com/docs/SAP_FIELD_SERVICE_MANAGEMENT/fsm_mobile/merge-conflicts.html?locale=en-US&q=activity+summary&state=PRODUCTION&version=Cloud",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "SAP Help Portal | SAP Online Help",
+      "canonical_url": "https://help.sap.com/docs/SAP_FIELD_SERVICE_MANAGEMENT/fsm_mobile/merge-conflicts.html?locale=en-US&q=activity+summary&state=PRODUCTION&version=Cloud",
+      "duration_signals": [],
+      "signal_fingerprint": "e9a6fa13338598410c9b0885c6f13aedfdd16e82bb6a5892500f58c87561e706",
+      "error": ""
+    },
+    {
+      "id": "sap-hana-journeys-catalog",
+      "url": "https://learning.sap.com/courses/prd-hc-introduction/learning-journeys-and-certifications_6fcca1cb-cab2-4214-96cf-5c70c8b42e9c",
+      "checked_at": "2026-12-24T17:55:15+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/prd-hc-introduction/learning-journeys-and-certifications_6fcca1cb-cab2-4214-96cf-5c70c8b42e9c",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Learning Journeys and Certifications",
+      "canonical_url": "https://learning.sap.com/courses/prd-hc-introduction/learning-journeys-and-certifications_6fcca1cb-cab2-4214-96cf-5c70c8b42e9c",
+      "duration_signals": [
+        "10 min",
+        "15 min",
+        "20 min",
+        "40 min",
+        "5 min"
+      ],
+      "signal_fingerprint": "11e8dd4f979200c137f5a1930659b67b6f16191812baa2ebda5c4b4a38b0307a",
       "error": ""
     },
     {

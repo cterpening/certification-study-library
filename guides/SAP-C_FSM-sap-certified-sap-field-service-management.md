@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_FSM SAP Certified - SAP Field Service Management (C_FSM) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-23
 
 **Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -42,7 +42,7 @@ Follow assignment, technician acceptance, travel, work, customer confirmation an
 
 ### Handle forms and synchronization exceptions
 
-SmartForms can structure field data collection, but a completed form does not guarantee that every update reached the server. Identify local save/sync state, unresolved conflicts and the record owner before retrying. Avoid creating a duplicate visit or losing a technician's notes. No mobile application or cluster was accessed for this guide.
+SmartForms can structure field data collection, but a completed form does not guarantee that every update reached the server. Check local save/sync state and object type against SAP’s [mobile merge-conflict guidance](https://help.sap.com/docs/SAP_FIELD_SERVICE_MANAGEMENT/fsm_mobile/merge-conflicts.html?locale=en-US&q=activity+summary&state=PRODUCTION&version=Cloud); conflict options vary by object and integration path. Do not assume retry is safe: inspect unresolved conflicts and the current record owner/state first to avoid duplicate visits or lost notes. No mobile application or cluster was accessed for this guide.
 
 ## Original practice scenario
 
@@ -80,8 +80,9 @@ Plan a fictional HVAC repair visit for an asset with a time-bound service agreem
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-field-service-management) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Implementing and Managing SAP Field Service Management](https://learning.sap.com/learning-journeys/implementing-and-managing-sap-field-service-management) — the official recommended journey for implementation consultants and business users. Intermediate; covers web/mobile functionality, master data, administration/configuration, planning/dispatch, SmartForms, mobile tools and support. No total duration is displayed. **About 2–8 hours** to inspect selected modules; planning estimate only, not a provider runtime.
+- [Stay Certified for SAP Field Service Management](https://learning.sap.com/learning-journeys/stay-certified-for-sap-field-service-management) — separate renewal route: 30-minute scenario assessment A_FSM_2610, extends certification 12 months. Not initial C_FSM preparation.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

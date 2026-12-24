@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_HRHPC SAP Certified - SAP SuccessFactors Employee Central Payroll (C_HRHPC) Limited Study Companion
@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-23
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-for-employee-central-payroll).
 
-**Access and prerequisites — VERIFY CURRENT.** SAP says implementing consultants need both C_HCMP and C_HRHPC. Provisioning rights may be limited to registered SAP partners. Verify the current rule and next version with SAP. The issuer says implementing consultants need both C_HCMP and C_HRHPC. The next version is expected around mid-June 2027; verify the date and current version.
+**Access and prerequisites — VERIFY CURRENT.** SAP states that consultants implementing Employee Central Payroll must hold both C_HCMP and C_HRHPC; this role requirement is distinct from eligibility to sit either exam. The recommended journey says it is recommended to be certified in HCM Payroll before starting the ECP path, a learning-sequence recommendation rather than an exam prerequisite. Provisioning rights may be limited to registered SAP partners. SAP expects a next exam version around mid-June 2027; verify current access, date and version.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -34,7 +34,7 @@ upcoming_change_checked: 2026-12-23
 
 ### Follow employee and payroll data to a result
 
-Map employee/job and payroll-relevant inputs that must be present before preparing a payroll period. Then trace the result and its status through the payroll process and monitoring evidence. A data-replication success does not prove a correct payroll result, and a payroll result does not prove that the accounting hand-off reconciled. The course page found in research is marked ES and has Spanish-named units, so verify language fit before planning around it.
+Map employee/job and payroll-relevant inputs that must be present before preparing a payroll period. Then trace the result and its status through the payroll process and monitoring evidence. A data-replication success does not prove a correct payroll result, and a payroll result does not prove that the accounting hand-off reconciled. SAP’s recommended English-language journey is linked in Places to learn; check current course language and access details before scheduling study time.
 
 ### Handle rejected and retroactive changes
 
@@ -74,8 +74,8 @@ Draw an employee/job-data replication path into payroll, then an accounting hand
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-for-employee-central-payroll) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Configuring SAP SuccessFactors Employee Central Payroll](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-employee-central-payroll-1) — SAP’s exact recommended journey; no total duration displayed. SAP recommends C_HCMP first as a learning-path prerequisite. The credential page also says consultants implementing Employee Central Payroll are required to hold both C_HCMP and C_HRHPC; keep this role/program rule distinct from exam eligibility. **About 2–8 hours** to inspect selected modules; planning estimate only. The credential page says a next version should be available mid-June 2027; verify current timing.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

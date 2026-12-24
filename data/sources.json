@@ -99140,7 +99140,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_FSM"
       ],
@@ -99154,7 +99154,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_HAMOD"
       ],
@@ -99168,7 +99168,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_HCMP"
       ],
@@ -99182,7 +99182,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_HRHPC"
       ],
@@ -117124,6 +117124,104 @@
         "C_FIOAD"
       ],
       "notes": "Exact journey linked from the current C_FIOAD credential page. Intermediate; no total duration shown. Describes landscape configuration, deployment, app activation, gateway, security, transport, troubleshooting and monitoring. Preparation content, not detailed exam tasks."
+    },
+    {
+      "id": "sap-c-fsm-implementation-journey",
+      "title": "Implementing and Managing SAP Field Service Management",
+      "url": "https://learning.sap.com/learning-journeys/implementing-and-managing-sap-field-service-management",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_FSM"
+      ],
+      "notes": "SAP-recommended implementation journey. Intermediate; web/mobile, master data, configuration, planning/dispatch, SmartForms and support. No total duration displayed."
+    },
+    {
+      "id": "sap-c-fsm-stay-certified",
+      "title": "Stay Certified for SAP Field Service Management",
+      "url": "https://learning.sap.com/learning-journeys/stay-certified-for-sap-field-service-management",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_FSM"
+      ],
+      "notes": "Renewal only: A_FSM_2610, 30-minute scenario assessment, 12-month extension. Not initial exam preparation."
+    },
+    {
+      "id": "sap-c-hamod-journey",
+      "title": "Becoming a Certified Data Engineer - SAP HANA Cloud",
+      "url": "https://learning.sap.com/learning-journeys/becoming-a-certified-data-engineer-sap-hana-cloud",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_HAMOD"
+      ],
+      "notes": "Exact recommended journey. Covers data modeling, provisioning, transformation/replication, remote sources and virtual tables. No duration shown; learning-path prerequisites are not exam prerequisites."
+    },
+    {
+      "id": "sap-hana-journeys-catalog",
+      "title": "Learning Journeys and Certifications — SAP HANA Cloud",
+      "url": "https://learning.sap.com/courses/prd-hc-introduction/learning-journeys-and-certifications_6fcca1cb-cab2-4214-96cf-5c70c8b42e9c",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_HAMOD"
+      ],
+      "notes": "SAP catalog page identifies Developing Data Models with SAP HANA Cloud (HC300) and Provisioning Data to SAP HANA (HAHC55) as learning journeys for C_HAMOD-related data modeling/provisioning. No unit crosswalk or complete exam coverage claim."
+    },
+    {
+      "id": "sap-c-hcmp-journey",
+      "title": "Implementing SAP HCM Payroll for S/4HANA",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-hcm-payroll-for-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_HCMP"
+      ],
+      "notes": "SAP-recommended credential preparation journey. Covers solution scope, master data, payroll process and implementation; no total duration displayed."
+    },
+    {
+      "id": "sap-c-hrhpc-journey",
+      "title": "Configuring SAP SuccessFactors Employee Central Payroll",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-successfactors-employee-central-payroll-1",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_HRHPC"
+      ],
+      "notes": "SAP-recommended journey; no duration displayed. SAP recommends C_HCMP first as a journey prerequisite. Keep separate from exam eligibility and the issuer’s consultant credential requirement."
+    },
+    {
+      "id": "sap-fsm-mobile-merge-conflicts",
+      "title": "SAP Field Service Management mobile merge conflicts",
+      "url": "https://help.sap.com/docs/SAP_FIELD_SERVICE_MANAGEMENT/fsm_mobile/merge-conflicts.html?locale=en-US&q=activity+summary&state=PRODUCTION&version=Cloud",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_FSM"
+      ],
+      "notes": "Current Field Service Management mobile Help describes merge-conflict behavior for specified object types. Conflict options vary by object; do not generalize to all mobile flows or integrations."
     }
   ]
 }

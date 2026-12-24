@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_HAMOD SAP Certified - Data Engineer - SAP HANA (C_HAMOD) Limited Study Companion
@@ -88,8 +88,9 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-data-engineer-sap-hana) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Becoming a Certified Data Engineer – SAP HANA Cloud](https://learning.sap.com/learning-journeys/becoming-a-certified-data-engineer-sap-hana-cloud) — exact SAP-recommended journey. It covers SAP HANA Cloud data modeling, provisioning, replication and remote sources/virtual tables. No total duration is displayed. **About 2–8 hours** to inspect selected modules; planning estimate only. SAP lists Exploring SAP BTP and Developing Data Models with SAP HANA Cloud as learning-path prerequisites; these are not stated as exam eligibility requirements. SAP also recommends a hands-on practice system, whose entitlement/access should be checked with SAP.
+- SAP’s HANA Cloud learning catalog also names **Developing Data Models with SAP HANA Cloud (HC300)** and **Provisioning Data to SAP HANA (HAHC55)** as related journeys for the C_HAMOD data-modeling/provisioning preparation path. They supplement the exact recommended journey; no total runtime or objective-to-unit map is published on the catalog page.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 

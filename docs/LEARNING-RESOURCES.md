@@ -7610,8 +7610,9 @@ This is a curated starting point, not a complete list of preparation resources.
 
 Resource details from the [C_HAMOD guide](../guides/SAP-C_HAMOD-sap-certified-data-engineer-sap-hana.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-data-engineer-sap-hana) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Becoming a Certified Data Engineer – SAP HANA Cloud](https://learning.sap.com/learning-journeys/becoming-a-certified-data-engineer-sap-hana-cloud) — exact SAP-recommended journey. It covers SAP HANA Cloud data modeling, provisioning, replication and remote sources/virtual tables. No total duration is displayed. **About 2–8 hours** to inspect selected modules; planning estimate only. SAP lists Exploring SAP BTP and Developing Data Models with SAP HANA Cloud as learning-path prerequisites; these are not stated as exam eligibility requirements. SAP also recommends a hands-on practice system, whose entitlement/access should be checked with SAP.
+- SAP’s HANA Cloud learning catalog also names **Developing Data Models with SAP HANA Cloud (HC300)** and **Provisioning Data to SAP HANA (HAHC55)** as related journeys for the C_HAMOD data-modeling/provisioning preparation path. They supplement the exact recommended journey; no total runtime or objective-to-unit map is published on the catalog page.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
 
@@ -10561,6 +10562,40 @@ Resource details from the [C_FIORD guide](../guides/SAP-C_FIORD-sap-certified-sa
 
 - [Developing SAPUI5 Applications](https://learning.sap.com/learning-journeys/developing-sapui5-applications) — SAP’s recommended developer journey; total duration is not displayed. It covers Fiori elements, views/controllers, models/data binding, localization, components, and adapting/extending apps. Learning prerequisites and journey topics are preparation context, not C_FIORD objectives. **About 2–8 hours** to inspect selected modules; planning estimate only.
 - [SAPUI5 documentation](https://ui5.sap.com/) — use the SDK documentation for the SAPUI5 release and OData version supported by the application; the documentation root is not a credential-specific exam map.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_FSM — SAP Certified - SAP Field Service Management (C_FSM)
+
+Resource details from the [C_FSM guide](../guides/SAP-C_FSM-sap-certified-sap-field-service-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Implementing and Managing SAP Field Service Management](https://learning.sap.com/learning-journeys/implementing-and-managing-sap-field-service-management) — the official recommended journey for implementation consultants and business users. Intermediate; covers web/mobile functionality, master data, administration/configuration, planning/dispatch, SmartForms, mobile tools and support. No total duration is displayed. **About 2–8 hours** to inspect selected modules; planning estimate only, not a provider runtime.
+- [Stay Certified for SAP Field Service Management](https://learning.sap.com/learning-journeys/stay-certified-for-sap-field-service-management) — separate renewal route: 30-minute scenario assessment A_FSM_2610, extends certification 12 months. Not initial C_FSM preparation.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_HCMP — SAP Certified - SAP HCM Payroll for SAP S/4HANA (C_HCMP)
+
+Resource details from the [C_HCMP guide](../guides/SAP-C_HCMP-sap-certified-sap-hcm-payroll-for-sap-s-4hana.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Implementing SAP HCM Payroll for S/4HANA](https://learning.sap.com/learning-journeys/implementing-sap-hcm-payroll-for-s-4hana) — SAP’s exact recommended journey for this credential. It covers HCM scope/components, master data, payroll processing and implementation. The journey states no prerequisite and no total duration; those are journey details, not exam prerequisites or a study-time promise. **About 2–8 hours** to inspect selected modules; planning estimate only.
+- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
+
+This is a curated starting point, not a complete list of preparation resources.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_HRHPC — SAP Certified - SAP SuccessFactors Employee Central Payroll (C_HRHPC)
+
+Resource details from the [C_HRHPC guide](../guides/SAP-C_HRHPC-sap-certified-sap-successfactors-employee-central-payroll.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Configuring SAP SuccessFactors Employee Central Payroll](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-employee-central-payroll-1) — SAP’s exact recommended journey; no total duration displayed. SAP recommends C_HCMP first as a learning-path prerequisite. The credential page also says consultants implementing Employee Central Payroll are required to hold both C_HCMP and C_HRHPC; keep this role/program rule distinct from exam eligibility. **About 2–8 hours** to inspect selected modules; planning estimate only. The credential page says a next version should be available mid-June 2027; verify current timing.
 - [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review program-level registration/access guidance; estimate based on the short support page.
 
 This is a curated starting point, not a complete list of preparation resources.
