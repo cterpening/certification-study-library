@@ -8424,11 +8424,11 @@
     },
     {
       "id": "anthropic-ccao-f-claude-certified-associate-foundations-77f2fb09",
-      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
-      "checked_at": "2026-12-21T11:01:35+00:00",
+      "url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf",
+      "checked_at": "2026-12-24T02:41:59+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "final_url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf",
       "content_type": "application/pdf",
       "page_title": "",
       "canonical_url": "",
@@ -8438,11 +8438,11 @@
     },
     {
       "id": "anthropic-ccar-f-claude-certified-architect-foundations-f173f383",
-      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf",
-      "checked_at": "2026-12-21T11:01:35+00:00",
+      "url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf",
+      "checked_at": "2026-12-24T02:41:59+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "final_url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf",
       "content_type": "application/pdf",
       "page_title": "",
       "canonical_url": "",
@@ -8452,11 +8452,11 @@
     },
     {
       "id": "anthropic-ccar-p-claude-certified-architect-professional-6d7a7da5",
-      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf",
-      "checked_at": "2026-12-21T11:01:35+00:00",
+      "url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf",
+      "checked_at": "2026-12-24T02:41:59+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf",
+      "final_url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf",
       "content_type": "application/pdf",
       "page_title": "",
       "canonical_url": "",
@@ -8466,11 +8466,11 @@
     },
     {
       "id": "anthropic-ccdv-f-claude-certified-developer-foundations-127342d5",
-      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf",
-      "checked_at": "2026-12-21T11:01:35+00:00",
+      "url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf",
+      "checked_at": "2026-12-24T02:41:59+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "final_url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf",
       "content_type": "application/pdf",
       "page_title": "",
       "canonical_url": "",
@@ -8830,6 +8830,23 @@
       "canonical_url": "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification",
       "duration_signals": [],
       "signal_fingerprint": "27d155d6e491ef0ac0cd6908bb3ba7dde9fc4b6cd9d107e5d88fef1001070786",
+      "error": ""
+    },
+    {
+      "id": "anthropic-partner-academy-exam-prep-route",
+      "url": "https://www.pearsonvue.com/us/en/anthropic.html",
+      "checked_at": "2026-12-24T02:41:59+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.pearsonvue.com/us/en/anthropic.html",
+      "content_type": "text/html",
+      "page_title": "Claude Certification Program | AI, Machine Learning & LLM Development",
+      "canonical_url": "https://www.pearsonvue.com/us/en/anthropic.html",
+      "duration_signals": [
+        "1 hour",
+        "48 hours"
+      ],
+      "signal_fingerprint": "7142656c3e4f63b91e18636eeab6fab0be2bf2facd8f7276290b624b1cb24764",
       "error": ""
     },
     {
@@ -55630,6 +55647,20 @@
       "error": ""
     },
     {
+      "id": "gitlab-ci-fundamentals-learning-path-2026",
+      "url": "https://university.gitlab.com/learning-paths/gitlab-ci-fundamentals-e4le",
+      "checked_at": "2026-12-24T03:08:39+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://university.gitlab.com/learning-paths/gitlab-ci-fundamentals-e4le",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "GitLab University",
+      "canonical_url": "https://university.gitlab.com/learning-paths/gitlab-ci-fundamentals-e4le",
+      "duration_signals": [],
+      "signal_fingerprint": "e8b7d29ee6bf02942876a5784316a2f0b9d8155aa2f1e370d624955a3c655cb2",
+      "error": ""
+    },
+    {
       "id": "gitlab-create-a-complex-pipeline-2a45d3f9",
       "url": "https://docs.gitlab.com/ci/quick_start/tutorial/",
       "checked_at": "2026-12-21T13:27:30+00:00",
@@ -55714,6 +55745,20 @@
       "error": ""
     },
     {
+      "id": "gitlab-duo-building-custom-agents-course-2026",
+      "url": "https://university.gitlab.com/courses/building-custom-agents",
+      "checked_at": "2026-12-24T03:08:39+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://university.gitlab.com/courses/building-custom-agents",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "GitLab University",
+      "canonical_url": "https://university.gitlab.com/courses/building-custom-agents",
+      "duration_signals": [],
+      "signal_fingerprint": "b55fe5db4a46a38ce3ba9dd13499a83ed3185064b1bcb4f277641387487b69db",
+      "error": ""
+    },
+    {
       "id": "gitlab-epics-53c27b7f",
       "url": "https://docs.gitlab.com/user/group/epics/",
       "checked_at": "2026-12-23T08:39:24+00:00",
@@ -55739,6 +55784,20 @@
       "canonical_url": "https://docs.gitlab.com/user/duo_agent_platform/flows/",
       "duration_signals": [],
       "signal_fingerprint": "55db9e7a9a5e4d1cfae2758e6a080eef2ef409b2a2a38318ea8fb75f0b0a2f89",
+      "error": ""
+    },
+    {
+      "id": "gitlab-fundamentals-course-2026",
+      "url": "https://university.gitlab.com/courses/gitlab-with-git-fundamentals",
+      "checked_at": "2026-12-24T03:08:39+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://university.gitlab.com/courses/gitlab-with-git-fundamentals",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "GitLab University",
+      "canonical_url": "https://university.gitlab.com/courses/gitlab-with-git-fundamentals",
+      "duration_signals": [],
+      "signal_fingerprint": "6da408a2ea61ab06a8d04fe02489ef000f8d4a2c36a447c0c19f4796b3789cb2",
       "error": ""
     },
     {
@@ -55938,6 +55997,20 @@
       "error": ""
     },
     {
+      "id": "gitlab-introduction-security-scanners-course-2026",
+      "url": "https://university.gitlab.com/courses/introduction-to-security-scanners",
+      "checked_at": "2026-12-24T03:08:39+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://university.gitlab.com/courses/introduction-to-security-scanners",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "GitLab University",
+      "canonical_url": "https://university.gitlab.com/courses/introduction-to-security-scanners",
+      "duration_signals": [],
+      "signal_fingerprint": "698fea95586f4de51db891970acce01429106ef6892e104c361364fa05a89c87",
+      "error": ""
+    },
+    {
       "id": "gitlab-introduction-to-gitlab-duo-agent-platform-co-5582ce8d",
       "url": "https://university.gitlab.com/courses/introduction-to-gitlab-duo-agent-platform",
       "checked_at": "2026-12-23T08:39:25+00:00",
@@ -56047,6 +56120,20 @@
       "canonical_url": "https://university.gitlab.com/courses/gitlab-certified-migration-services-specialist-certification-exam",
       "duration_signals": [],
       "signal_fingerprint": "302530445098ddbcae02645f8f0aace94175fdf462fff374be2434d815d4ac5a",
+      "error": ""
+    },
+    {
+      "id": "gitlab-migration-services-engineer-handbook-2026",
+      "url": "https://handbook.gitlab.com/handbook/customer-experience/professional-services-engineering/gitlab-certified-migration-services-engineer/",
+      "checked_at": "2026-12-24T03:08:39+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://handbook.gitlab.com/handbook/customer-experience/professional-services-engineering/gitlab-certified-migration-services-engineer/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "GitLab Certified Migration Services Engineer",
+      "canonical_url": "https://handbook.gitlab.com/handbook/customer-experience/professional-services-engineering/gitlab-certified-migration-services-engineer/",
+      "duration_signals": [],
+      "signal_fingerprint": "28c85e6771cc52ff91e9ca84e26630dd8ee601d0e74e066a7e5ff388141ecbed",
       "error": ""
     },
     {
@@ -88330,6 +88417,28 @@
       "error": "Forbidden"
     },
     {
+      "id": "oreilly-ccar-f-foundations-crash-course",
+      "url": "https://www.oreilly.com/live-events/claude-certified-architect-foundations-exam-prep-a-two-hour-crash-course/0642572438319/",
+      "checked_at": "2026-12-24T02:41:59+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.oreilly.com/live-events/claude-certified-architect-foundations-exam-prep-a-two-hour-crash-course/0642572438319/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Claude Certified Architect – Foundations Exam Prep: A Two-Hour Crash Course",
+      "canonical_url": "https://www.oreilly.com/live-events/claude-certified-architect-foundations-exam-prep-a-two-hour-crash-course/0642572438319/",
+      "duration_signals": [
+        "10 minutes",
+        "120 minutes",
+        "20 minutes",
+        "25 minutes",
+        "30 minutes",
+        "35 minutes",
+        "PT2H"
+      ],
+      "signal_fingerprint": "4b32459704997de21e953ecbe2bf947ccf077f972565d142850c7a8775cfe57f",
+      "error": ""
+    },
+    {
       "id": "oreilly-cczt-mindset-unlocked-2026",
       "url": "https://www.oreilly.com/videos/cczt-mindset-unlocked/9781808082610/",
       "checked_at": "2026-12-24T02:23:44+00:00",
@@ -88392,6 +88501,20 @@
       "status": "blocked",
       "http_status": 403,
       "final_url": "https://www.oreilly.com/videos/certified-information-security/0642572021955/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "oreilly-claude-certified-architect-study-guide-2026",
+      "url": "https://www.oreilly.com/library/view/the-claude-certified/9781808828133/",
+      "checked_at": "2026-12-24T02:41:59+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/library/view/the-claude-certified/9781808828133/",
       "content_type": "",
       "page_title": "",
       "canonical_url": "",

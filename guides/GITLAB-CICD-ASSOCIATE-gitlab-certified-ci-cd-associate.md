@@ -18,29 +18,33 @@ upcoming_change_checked: 2026-12-21
 > **About related items:** Callouts with the `Related item:` prefix provide context beyond the published objective map. They do not add an exam objective.
 
 
-**Scope evidence limitation.** The issuer's course page returned a JavaScript shell in the captured check. The topic list below comes from dated indexed issuer text; direct current exam objectives and a complete blueprint were not available. Topic detail in this guide is product-learning context, not a claim about undisclosed exam items.
+## Official weighted domain map
 
-## Published topic map
+The current issuer page lists seven weighted domains and a non-exhaustive topic outline. Each row links to the study section that teaches that area; some broad existing sections support more than one domain.
 
-| Indexed issuer topic | Detailed outline |
-|---|---|
-| [YAML, variables, artifacts and caches](#domain-1) | Topic title found; detailed IDs, weights, and full objectives not exposed in the saved issuer text. |
-| [Runner management and executors](#domain-2) | Topic title found; detailed IDs, weights, and full objectives not exposed in the saved issuer text. |
-| [Container and package registries](#domain-3) | Topic title found; detailed IDs, weights, and full objectives not exposed in the saved issuer text. |
-| [Security reporting in pipelines](#domain-4) | Topic title found; detailed IDs, weights, and full objectives not exposed in the saved issuer text. |
-| [Failure diagnosis and performance](#domain-5) | Topic title found; detailed IDs, weights, and full objectives not exposed in the saved issuer text. |
+| Official exam domain | Weight | Guide coverage |
+|---|---:|---|
+| YAML Configuration | 22% | [YAML, variables, artifacts and caches](#domain-1) |
+| Pipeline Development | 18% | [Failure diagnosis and performance](#domain-5) and YAML examples above |
+| CI/CD Fundamentals | 18% | [YAML, variables, artifacts and caches](#domain-1) and runner workflow below |
+| Troubleshooting and Optimization | 14% | [Failure diagnosis and performance](#domain-5) |
+| Container and Package Management | 12% | [Container and package registries](#domain-3) |
+| Security Integration | 8% | [Security reporting in pipelines](#domain-4) |
+| Runner Configuration | 8% | [Runner management and executors](#domain-2) |
 
-**Issuer page:** [GitLab Certified CI/CD Associate course listing](https://university.gitlab.com/courses/gitlab-certified-cicd-associate). **VERIFY CURRENT** award name, active booking, prerequisites, assessment format, and current threshold with GitLab. Dated indexed issuer text reported 50 questions, 75 minutes, and two attempts within 14 days, while legacy text conflicts on a passing threshold. Those details remain unconfirmed.
+**Issuer page:** [GitLab Certified CI/CD Associate](https://university.gitlab.com/courses/gitlab-certified-cicd-associate). It currently states 50 multiple-choice/multiple-response items, 75 minutes, online unproctored delivery, no formal prerequisites, and a 75% passing score. Verify current purchase/access terms before scheduling.
 
-## YAML, variables, artifacts and caches {#domain-1}
+## YAML Configuration {#domain-1}
 
 [Issuer topic: YAML, variables, artifacts and caches](https://university.gitlab.com/courses/gitlab-certified-cicd-associate)
 
 ### Published evidence
 
-The indexed issuer summary names YAML, variables, artifacts, and caches. It exposes no detailed objective IDs or weights.
+The official weighted map assigns YAML Configuration 22%. The issuer’s non-exhaustive topic list names variables, artifacts, caches, syntax, and related configuration controls.
 
 ### Study model
+
+**Official domain coverage:** YAML Configuration (22%) includes syntax, variables, artifacts, and cache strategy. CI/CD Fundamentals (18%) covers the purpose and lifecycle role of continuous integration and delivery; Pipeline Development (18%) is a distinct domain covering how jobs and dependencies turn configuration into a working pipeline.
 
 Model a pipeline as configured jobs connected by stage and dependency rules. Read variables as inputs whose scope and precedence matter; use protected or masked settings for secrets and avoid printing sensitive values. A cache speeds reuse of dependencies; an artifact carries output to later jobs or people. Choose deliberately: a stale cache is not a verified build output, and an artifact is not automatically a durable release store. The current YAML reference describes `artifacts`, `cache`, `needs`, and variables. **VERIFY CURRENT:** exact syntax, defaults, and supported keys can change with the GitLab version. [CI/CD YAML syntax reference](https://docs.gitlab.com/ci/yaml/).
 
@@ -52,13 +56,13 @@ Model a pipeline as configured jobs connected by stage and dependency rules. Rea
 
 **Reasoning:** A cache is a reuse optimization and can contain data from a prior run. Use job artifacts or a versioned registry/package to identify the output produced by the current pipeline.
 
-## Runner management and executors {#domain-2}
+## Runner Configuration {#domain-2}
 
 [Issuer topic: Runner management and executors](https://university.gitlab.com/courses/gitlab-certified-cicd-associate)
 
 ### Published evidence
 
-The indexed issuer summary names runner management and executors. Exact runner types and tested commands are not exposed by the captured listing.
+Runner Configuration is a separate 8% domain. The issuer’s non-exhaustive skills mention runner installation, management, and executors; use current Runner documentation to verify version-specific setup.
 
 ### Study model
 
@@ -72,13 +76,13 @@ A runner is an execution agent that must match a job's tags, runner type, status
 
 **Reasoning:** A pending job has not started executing. Inspect matching runner tags, eligibility, status, capacity, and job log state before troubleshooting commands.
 
-## Container and package registries {#domain-3}
+## Container and Package Management {#domain-3}
 
 [Issuer topic: Container and package registries](https://university.gitlab.com/courses/gitlab-certified-cicd-associate)
 
 ### Published evidence
 
-The indexed issuer summary names container and package registries. It does not provide supported formats, credentials, or tested publishing workflows.
+Container and Package Management is a separate 12% domain. The public skills name GitLab’s integrated container and package registries; exact supported formats and entitlements depend on the current GitLab version and tier.
 
 ### Study model
 
@@ -92,13 +96,13 @@ A container registry stores container images; a package registry stores versione
 
 **Reasoning:** A registry/package is a versioned distribution location for outputs consumed beyond one pipeline; a job artifact is associated with a specific job and its retention/access rules.
 
-## Security reporting in pipelines {#domain-4}
+## Security Integration {#domain-4}
 
 [Issuer topic: Security reporting in pipelines](https://university.gitlab.com/courses/gitlab-certified-cicd-associate)
 
 ### Published evidence
 
-The indexed issuer summary names security reporting in pipelines. It gives no scanner matrix or tier-specific subobjectives.
+Security Integration is an 8% domain. The current issuer topic list includes security scanning implementation and vulnerability-report interpretation; available scanners vary by plan/version.
 
 ### Study model
 
@@ -112,15 +116,17 @@ Separate scan execution from report publication and result ingestion. A job can 
 
 **Reasoning:** It may mean the scanner did not run, failed, produced an invalid/missing artifact, or its findings were not ingested. It does not prove the project has no findings.
 
-## Failure diagnosis and performance {#domain-5}
+## Troubleshooting and Optimization {#domain-5}
 
 [Issuer topic: Failure diagnosis and performance](https://university.gitlab.com/courses/gitlab-certified-cicd-associate)
 
 ### Published evidence
 
-The indexed issuer summary names failure diagnosis and performance. Detailed thresholds and failure categories are not exposed in the captured exam listing.
+The official exam map assigns this area 14%. Its listed subjects include diagnosis and performance practices for reliable pipelines.
 
 ### Study model
+
+**Pipeline Development (18%)** is a separate objective area. Build the pipeline from stages and jobs, express prerequisites with dependency edges, and use DAG structure to let independent work run in parallel. Evaluate reusable includes/components and parent-child pipelines when they reduce duplication without hiding required security checks. Use rules to make event/ref-specific behavior explicit. These concepts should be understood alongside, but not collapsed into, YAML syntax.
 
 Classify a pipeline issue by phase: configuration rejected, job excluded by rules, job pending without a matching runner, command started and failed, artifact transfer failed, or dependency graph blocked. Each phase has different evidence. Use explicit job dependencies when the pipeline is a directed acyclic graph; independent work can run in parallel when prerequisites allow. Rules are evaluated before jobs execute, so output produced by a job cannot retroactively decide earlier job inclusion. Compare push and merge-request events when a pipeline appears twice. For performance, inspect critical-path jobs, runner wait time, repeated downloads, cache hit behavior, and oversized artifact transfer. [Pipeline architecture](https://docs.gitlab.com/ci/pipelines/pipeline_architectures/) and [job rules](https://docs.gitlab.com/ci/jobs/job_rules/).
 
@@ -140,11 +146,13 @@ Use a disposable project and synthetic data only. Trace one change from source/c
 
 ## Readiness checklist
 
-- [ ] [YAML, variables, artifacts and caches](#domain-1) — explain one correct configuration choice, one failure mode, and one evidence limit.
-- [ ] [Runner management and executors](#domain-2) — explain one correct configuration choice, one failure mode, and one evidence limit.
-- [ ] [Container and package registries](#domain-3) — explain one correct configuration choice, one failure mode, and one evidence limit.
-- [ ] [Security reporting in pipelines](#domain-4) — explain one correct configuration choice, one failure mode, and one evidence limit.
-- [ ] [Failure diagnosis and performance](#domain-5) — explain one correct configuration choice, one failure mode, and one evidence limit.
+- [ ] [YAML Configuration (22%)](#domain-1) — distinguish variable, artifact, and cache behavior and identify safe variable scope.
+- [ ] [Pipeline Development (18%)](#domain-5) — trace stages/jobs/dependencies and explain when parallel or child pipelines are appropriate.
+- [ ] [CI/CD Fundamentals (18%)](#domain-1) — explain the lifecycle purpose and evidence boundary of a pipeline.
+- [ ] [Troubleshooting and Optimization (14%)](#domain-5) — identify the failed phase and use evidence before changing configuration.
+- [ ] [Container and Package Management (12%)](#domain-3) — trace a versioned artifact from build to registry and deployment.
+- [ ] [Security Integration (8%)](#domain-4) — distinguish scan execution, report publication, and finding ingestion.
+- [ ] [Runner Configuration (8%)](#domain-2) — diagnose runner matching, tags, status, capacity, and executor boundaries.
 
 ## Key terms and phrases
 
@@ -201,7 +209,8 @@ Use a disposable project and synthetic data only. Trace one change from source/c
 
 | Resource | Access | Estimated time |
 |---|---|---:|
-| [Issuer course listing](https://university.gitlab.com/courses/gitlab-certified-cicd-associate) | Public issuer page; direct listing rendered a JavaScript shell in this check. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |
+| [Issuer course listing](https://university.gitlab.com/courses/gitlab-certified-cicd-associate) | Current public weighted exam map and exam terms; registration and assessment remain separate from course access. | About 20–35 minutes to annotate scope (library estimate) |
+| [GitLab CI Fundamentals Learning Path](https://university.gitlab.com/learning-paths/gitlab-ci-fundamentals-e4le) | Official self-paced path; GitLab University registration/access may be required. Five current modules cover CI, runners, reusable pipelines, complex pipelines, and registries. | 185 minutes publisher-listed for those modules (60 + 18 + 45 + 31 + 31); add notes and hands-on setup time. |
 | [GitLab CI/CD YAML syntax reference](https://docs.gitlab.com/ci/yaml/) | Public GitLab Docs. Select the sections matching variables, artifacts, and caches. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |
 | [GitLab runners](https://docs.gitlab.com/ci/runners/) | Public GitLab Docs. Use an authorized disposable runner only for hands-on work. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |
 | [GitLab container registry](https://docs.gitlab.com/user/packages/container_registry/) | Public GitLab Docs. Authentication and visibility depend on project settings. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |

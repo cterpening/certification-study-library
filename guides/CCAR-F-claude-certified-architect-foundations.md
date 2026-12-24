@@ -1,7 +1,7 @@
 ---
 exam_code: CCAR-F
 vendor_id: anthropic
-official_blueprint: https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf
+official_blueprint: https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
@@ -13,7 +13,7 @@ upcoming_change_checked: 2026-12-21
 
 # CCAR-F Claude Certified Architect – Foundations Study Guide
 
-> **Independent AI-assisted resource — Published draft.** The [Official CCAR-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf) is authoritative. This review uses the public edition available on December 21, 2026. Examples and checks are original practice.
+> **Independent AI-assisted resource — Published draft.** The [Official CCAR-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf) is authoritative. This guide uses v1.1, effective November 2026, as the current public exam edition. Examples and checks are original practice.
 
 **Partner access required.** [Partner FAQ](https://anthropic-partners.skilljar.com/page/faq-certifications) · [Registration](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) · [Additional practice and access details](../docs/partner-ai/anthropic-claude-certified-architect-foundations.md)
 
@@ -21,25 +21,25 @@ The domain weights follow the public PDF. For appointment details use the partne
 
 **Preparation** — 18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply. No exam-specific requirement confirmed
 
-**VERIFY CURRENT.** Pearson through Partner Academy SSO, 120 minutes, 135 minute appointment, USD 125, 60 questions, scaled pass 720 of 100–1,000. No scored split confirmed. Exam booking not tested. Four scenarios from six per guide. [Official CCAR-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf)
+**VERIFY CURRENT.** Pearson through Partner Academy SSO, 120 minutes, 135 minute appointment, USD 125, 60 questions, scaled pass 720 of 100–1,000. No scored split confirmed. Exam booking not tested. Four scenarios from six per guide. [Official CCAR-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf)
 
 > **About related items:** Supporting concepts help you work through an example. They do not add objectives to the official outline.
 
 ## Objective map
 
-Study the decision in each section, predict the failure and then use the worked check to test your reasoning. The weights below come from the [Official CCAR-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf). A dash means no weight was available. The practice numbering is local to this guide.
+Study the decision in each section, predict the failure and then use the worked check to test your reasoning. The weights below come from the [Official CCAR-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf). A dash means no weight was available. The practice numbering is local to this guide.
 
 | Domain | Published weight | Topics |
 |---|---|---|
-| [Agentic Architecture & Orchestration](#domain-1) | 27% | 1 |
-| [Tool Design & MCP Integration](#domain-2) | 18% | 1 |
-| [Claude Code Configuration & Workflows](#domain-3) | 20% | 1 |
-| [Prompt Engineering & Structured Output](#domain-4) | 20% | 1 |
-| [Context Management & Reliability](#domain-5) | 15% | 1 |
+| [Agentic Architecture & Orchestration](#domain-1) | 27% | Workflow/agent choice, orchestration, state and failure boundaries. |
+| [Tool Design & MCP Integration](#domain-2) | 18% | Tool contracts, permissions, MCP servers and integration reliability. |
+| [Claude Code Configuration & Workflows](#domain-3) | 20% | Settings, permissions, extensions and repeatable coding workflows. |
+| [Prompt Engineering & Structured Output](#domain-4) | 20% | Prompt patterns, constraints, schemas and validation. |
+| [Context Management & Reliability](#domain-5) | 15% | Context lifecycle, retrieval, long-task continuity and recovery. |
 
 ## Agentic Architecture & Orchestration {#domain-1}
 
-[Official CCAR-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf)
+[Official CCAR-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf)
 
 ### 1 · Agentic Architecture & Orchestration {#practice-1}
 
@@ -59,7 +59,7 @@ A coordinator can decompose uncertain work and delegate subtasks. A fixed workfl
 
 ## Tool Design & MCP Integration {#domain-2}
 
-[Official CCAR-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf)
+[Official CCAR-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf)
 
 ### 2 · Tool Design & MCP Integration {#practice-2}
 
@@ -77,7 +77,7 @@ A useful tool contract explains the action, required inputs, authorization conte
 
 ## Claude Code Configuration & Workflows {#domain-3}
 
-[Official CCAR-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf)
+[Official CCAR-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf)
 
 ### 3 · Claude Code Configuration & Workflows {#practice-3}
 
@@ -96,7 +96,7 @@ Project instructions describe intended work, while permission rules determine ho
 
 ## Prompt Engineering & Structured Output {#domain-4}
 
-[Official CCAR-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf)
+[Official CCAR-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf)
 
 ### 4 · Prompt Engineering & Structured Output {#practice-4}
 
@@ -115,7 +115,7 @@ A response contract governs shape. Source grounding and business rules govern me
 
 ## Context Management & Reliability {#domain-5}
 
-[Official CCAR-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf)
+[Official CCAR-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf)
 
 ### 5 · Context Management & Reliability {#practice-5}
 
@@ -183,7 +183,10 @@ This curated starting point is not a complete list. Choose one resource to fill 
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Official CCAR-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Official CCAR-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Official Partner Academy exam-preparation courses](https://www.pearsonvue.com/us/en/anthropic.html) | Self-paced prep is listed in Anthropic Partner Academy for Claude Partner Network members; exact outline and learner entitlement require partner sign-in. | No public course duration or item-level outline is available. Check alignment with the current CCAR-F guide. |
+| [CCAR-F two-hour exam-prep crash course](https://www.oreilly.com/live-events/claude-certified-architect-foundations-exam-prep-a-two-hour-crash-course/0642572438319/) | O'Reilly Live Event listing by Lucas Soares. It names CCAR-F and the current five domains; verify schedule/replay availability and membership. Public course description only; lessons were not viewed. | 2 hours, publisher-listed. |
+| [The Claude Certified Architect Study Guide](https://www.oreilly.com/library/view/the-claude-certified/9781808828133/) | O'Reilly membership required. November 2026 book; its CCAR-F section maps to the five published domains. Use the official guide for scope and verify current platform behavior. Book interior was not inspected. | 13 hours reading time, publisher-listed; 516 pages. |
 | [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | Public Claude Academy course. Account for progress. Map a request across retrieval, model and tool boundaries. Track the source of each output and define a safe stopping condition. Live API practice may incur charges. Confirm the current API version. | 9 hours (Academy estimate) |
 | [Claude Platform 101](https://academy.claude.com/courses/claude-platform-101) | Public Claude Academy course. Account for progress. Draw a tool loop, justify a model choice and define when to stop or ask for approval. The Academy course does not confer partner certification. | 1.5 hours (Academy estimate) |
 | [Anthropic guide to building effective agents](https://www.anthropic.com/research/building-effective-agents) | Public first-party reading. No live calls needed for this exercise. Compare deterministic routing with an agent that selects its next step. Specify when extra autonomy would justify additional cost and oversight. Architecture guidance. Recheck available models and integration behavior. | About 30–50 minutes for reading and a paper exercise (library estimate) |

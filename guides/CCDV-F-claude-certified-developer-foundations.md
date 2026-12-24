@@ -1,7 +1,7 @@
 ---
 exam_code: CCDV-F
 vendor_id: anthropic
-official_blueprint: https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf
+official_blueprint: https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
@@ -13,7 +13,7 @@ upcoming_change_checked: 2026-12-21
 
 # CCDV-F Claude Certified Developer – Foundations Study Guide
 
-> **Independent AI-assisted resource — Published draft.** The [Official CCDV-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf) is authoritative. This review uses the public edition available on December 21, 2026. Examples and checks are original practice.
+> **Independent AI-assisted resource — Published draft.** The current [CCDV-F Exam Guide v1.1](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf), effective December 7, 2026, is authoritative. The map and skill coverage below follow its eight published domains. Examples and checks are original practice.
 
 **Partner access required.** [Partner FAQ](https://anthropic-partners.skilljar.com/page/faq-certifications) · [Registration](https://anthropic-partners.skilljar.com/claude-certified-developer-foundations-certification) · [Additional practice and access details](../docs/partner-ai/anthropic-claude-certified-developer-foundations.md)
 
@@ -21,28 +21,30 @@ The domain weights follow the public PDF. For appointment details use the partne
 
 **Preparation** — 18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply. No mandatory training or prior credential
 
-**VERIFY CURRENT.** Pearson through Partner Academy SSO, 120 minutes, 135 minute appointment, USD 125, 70 questions, scaled pass 720 of 100–1,000. 60 scored and 10 unscored. Exam booking not tested. July 2026 guide lists 53 items. Use current FAQ for scheduling. [Official CCDV-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf)
+**VERIFY CURRENT.** Pearson through Partner Academy SSO, 120-minute limit, 135-minute appointment, USD 125, scaled pass 720 of 100–1,000. Current v1.1 guide lists 70 items (60 scored and 10 unscored). Exam booking was not tested. Use current Pearson/Partner Academy policy for scheduling and access. [Official CCDV-F outline v1.1](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf)
 
 > **About related items:** Supporting concepts help you work through an example. They do not add objectives to the official outline.
 
 ## Objective map
 
-Study the decision in each section, predict the failure and then use the worked check to test your reasoning. The weights below come from the [Official CCDV-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf). A dash means no weight was available. The practice numbering is local to this guide.
+Study the decision in each section, predict a failure, and use the worked check to test your reasoning. The weights below come from the current [CCDV-F v1.1 outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf). Current skills are summarized in each section; practice numbering is local to this guide.
 
 | Domain | Published weight | Topics |
 |---|---|---|
-| [Agents and Workflows](#domain-1) | 14.7% | 1 |
-| [Applications and Integration](#domain-2) | 33.1% | 1 |
-| [Claude Code](#domain-3) | 3.1% | 1 |
-| [Eval, Testing, and Debugging](#domain-4) | 2.6% | 1 |
-| [Model Selection and Optimization](#domain-5) | 16.8% | 1 |
-| [Prompt and Context Engineering](#domain-6) | 11.0% | 1 |
-| [Security and Safety](#domain-7) | 8.1% | 1 |
-| [Tools and MCPs](#domain-8) | 10.6% | 1 |
+| [Agents and Workflows](#domain-1) | 17% | Architecture/runtime choice, SDK agents and hooks, pattern diagnosis. |
+| [Applications and Integration](#domain-2) | 20% | API mechanics, boundaries, SDLC configuration, and resilience. |
+| [Claude Code](#domain-3) | 8% | Operation, configuration, and extension packaging across surfaces. |
+| [Eval, Testing, and Debugging](#domain-4) | 10% | Calibrated evaluation and trace-based failure diagnosis. |
+| [Model Selection and Optimization](#domain-5) | 12% | Model/release choice, generation behavior, cost and latency. |
+| [Prompt and Context Engineering](#domain-6) | 15% | Long-running context, structured outputs, and grounded answers. |
+| [Security and Safety](#domain-7) | 8% | Injection defenses, deterministic guardrails, least privilege, credentials. |
+| [Tools and MCP](#domain-8) | 10% | Tool contracts, MCP servers, and mechanism selection. |
 
 ## Agents and Workflows {#domain-1}
 
-[Official CCDV-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Choose workflow or agent architecture and an execution runtime; construct Agent SDK agents and hooks; diagnose looping, isolation, memory, or context-management failures.
+
+**Skill coverage:** Use a fixed workflow when steps and approvals are stable; choose an agent when evidence should determine the next action. Compare SDK-managed and other runtimes for state, tool access, deployment, and operational ownership. Define an agent's goal, tools, stop conditions, retry budget, and handoff. Treat hooks as explicit lifecycle controls, and test that they run on expected paths. When an agent loops or loses context, inspect tool results, state persistence, isolation boundaries, and token/history growth before increasing autonomy.
 
 ### 1 · Agents and Workflows {#practice-1}
 
@@ -52,7 +54,9 @@ A workflow has a prescribed sequence. An agent chooses its next operation from c
 
 ## Applications and Integration {#domain-2}
 
-[Official CCDV-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Apply Messages API mechanics, assess application/surface boundaries, manage configuration and SDLC integration, and diagnose streaming, retries, errors, and Files API resilience.
+
+**Skill coverage:** Distinguish message content, tool-use blocks, completion/stop reasons, and streamed partial events; do not present an unfinished stream as a complete answer. Separate application secrets and server-side policy from client-visible surfaces. Keep configuration per environment and review prompt, model, and SDK changes through the normal SDLC. Classify errors before retrying, bound exponential retries, preserve request correlation, and make writes idempotent. For file workflows, validate type, size, lifecycle and retrieval errors, and define cleanup and recovery for partially completed operations.
 
 ### 2 · Applications and Integration {#practice-2}
 
@@ -62,7 +66,9 @@ An API client handles authentication, request formatting, response interpretatio
 
 ## Claude Code {#domain-3}
 
-[Official CCDV-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Operate Claude Code across CLI, desktop, IDE, web, and mobile; reason about configuration precedence and permissions; package extensions such as Skills, plugins, Rules, hooks, subagents, and commands.
+
+**Skill coverage:** Identify which surface and repository context a task uses; configuration and available actions can differ by environment. Resolve effective settings by checking scopes and precedence, then use the narrowest permission that supports the task. Distinguish reusable Skills and commands from plugins, Rules, lifecycle hooks, and delegated subagents. Package extensions with clear purpose, version, dependencies, and permissions; test them in a sample repository and review their effects before sharing. Never treat a successful suggestion as authorization to perform a write.
 
 ### 3 · Claude Code {#practice-3}
 
@@ -72,7 +78,9 @@ A coding session combines repository context with permissions for tool actions. 
 
 ## Eval, Testing, and Debugging {#domain-4}
 
-[Official CCDV-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Build calibrated evaluations and golden sets, diagnose failures from traces or reproducible cases, and distinguish judge error from system behavior.
+
+**Skill coverage:** Build a versioned golden set that covers routine, boundary, adversarial, and failure cases with explicit expected outcomes. Calibrate a model judge against independent labels and inspect false accepts and rejects, especially on high-impact cases. Capture sanitized traces with prompt/version, tool inputs and outputs, model settings, and stop reason. Reproduce a failure with fixed fixtures, then isolate whether it came from application logic, retrieval, tool behavior, or generation. Keep deterministic checks separate from subjective quality scoring.
 
 ### 4 · Eval, Testing, and Debugging {#practice-4}
 
@@ -82,7 +90,9 @@ A repeatable evaluation records the input, tool fixture, expected outcome and ac
 
 ## Model Selection and Optimization {#domain-5}
 
-[Official CCDV-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Select model tiers and release plans, understand generation choices, and optimize cost and latency through caching, batching, and token budgets.
+
+**Skill coverage:** Compare model tiers on representative cases and set explicit quality, latency, and cost thresholds before routing work. Understand how output limits, sampling controls, reasoning effort, and stop conditions affect behavior; avoid changing several generation controls without a controlled comparison. Plan model upgrades with a fixed regression set, staged traffic, monitored quality/cost/latency, and rollback criteria. Diagnose cost by input/output tokens, repeated prefixes, batch suitability, retries, and unnecessary context instead of assuming the model alone is responsible.
 
 ### 5 · Model Selection and Optimization {#practice-5}
 
@@ -92,7 +102,9 @@ The right comparison includes quality, latency and total processing cost across 
 
 ## Prompt and Context Engineering {#domain-6}
 
-[Official CCDV-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Manage long-running context, revise prompts to reduce drift, harden structured-output parsing, and ground answers and citations in supplied sources.
+
+**Skill coverage:** For long tasks, preserve a concise state record of completed work, decisions, unresolved questions, and source references; do not assume old context remains complete. Use regression examples to detect prompt drift. Treat structured output as untrusted until parsed against a schema, with explicit handling for missing, extra, or invalid fields. Ground claims in supplied sources, retain the supporting citation beside each material statement, and return an evidence gap when no source supports the answer.
 
 ### 6 · Prompt and Context Engineering {#practice-6}
 
@@ -102,7 +114,9 @@ A template separates durable task instructions from changing inputs, examples an
 
 ## Security and Safety {#domain-7}
 
-[Official CCDV-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Defend against injection and jailbreaks using deterministic guardrails and least privilege; handle credentials without exposing or echoing them.
+
+**Skill coverage:** Treat user content, retrieved text, and tool responses as untrusted instructions or data according to their origin; an instruction in a document cannot grant new authority. Enforce allowed actions, tenant/resource ownership, and input constraints in application code. Keep credentials in a secret manager or protected environment, scope and rotate them, and redact them from prompts, traces, errors, and outputs. Test direct and indirect injection cases and ensure refusal or denial paths do not disclose protected context.
 
 ### 7 · Security and Safety {#practice-7}
 
@@ -110,11 +124,13 @@ A well-formed tool request can still exceed the caller’s authority. The integr
 
 **Try it** — Test two fictional tenants against one mock shipment and inspect the denial output.
 
-## Tools and MCPs {#domain-8}
+## Tools and MCP {#domain-8}
 
-[Official CCDV-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Design tools and response contracts, build and integrate MCP servers, and select among built-in tools, custom tools, Skills, and MCP.
 
-### 8 · Tools and MCPs {#practice-8}
+**Skill coverage:** Give a tool a single clear purpose, bounded arguments, validation rules, and responses that distinguish success, empty result, denied access, and transient failure. Keep consequential authorization in the host application. For MCP, understand the client/server boundary, declared capabilities, transport and lifecycle, and failure behavior; test least privilege and malformed responses. Choose a built-in capability, custom tool, Skill, or MCP based on whether the need is an available product action, a narrow application operation, reusable instructions, or a separately integrated tool service.
+
+### 8 · Tools and MCP {#practice-8}
 
 A Model Context Protocol integration exposes tools through structured contracts. The application must still validate requests and interpret returned evidence. Describe required arguments, accepted values and distinct results for no match, permission denied and temporary failure. [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol)
 
@@ -161,7 +177,7 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 - [ ] [Model Selection and Optimization](#domain-5) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
 - [ ] [Prompt and Context Engineering](#domain-6) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
 - [ ] [Security and Safety](#domain-7) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
-- [ ] [Tools and MCPs](#domain-8) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
+- [ ] [Tools and MCP](#domain-8) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
 
 ## Key terms and phrases
 
@@ -179,7 +195,8 @@ This curated starting point is not a complete list. Choose one resource to fill 
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Official CCDV-F outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Official CCDV-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Official Partner Academy exam-preparation courses](https://www.pearsonvue.com/us/en/anthropic.html) | Self-paced prep is listed in Anthropic Partner Academy for Claude Partner Network members; exact outline and learner entitlement require partner sign-in. | No public course duration or item-level outline is available. Check current v1.1 alignment with the partner administrator. |
 | [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | Public Claude Academy course. Account for progress. Map a request across retrieval, model and tool boundaries. Track the source of each output and define a safe stopping condition. Live API practice may incur charges. Confirm the current API version. | 9 hours (Academy estimate) |
 | [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol) | Public Claude Academy course. Account for progress. Compare client and server responsibilities for a read-only lookup. Define expected behavior for rejected input and unavailable resources. Introductory Python examples. Professional exam coverage is unconfirmed. | 1 hour (Academy estimate) |
 | [Claude tool use overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) | Public first-party reading. No live calls needed for this exercise. Sketch the tool request, argument checks, execution boundary and returned result. Add cases for denied permission and timeout. The application must independently enforce authorization. Confirm current SDK details before coding. | About 30–45 minutes for reading and a paper exercise (library estimate) |

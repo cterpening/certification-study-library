@@ -1,10 +1,15 @@
-Saved issuer indexed scope; direct page returned a JavaScript shell.
-GitLab Certified CI/CD Associate
-No formal prerequisites. Training recommended.
-Online unproctored in English. 50 multiple-choice or multiple-response questions, 75 minutes, two attempts within 14 days.
-YAML, variables, artifacts and caches
-Runner management and executors
-Container and package registries
-Security reporting in pipelines
-Failure diagnosis and performance
-Direct pages require JavaScript. No weights. Legacy overview says 80% on each component, support FAQ says 75% and legacy transition January 31 2026. Verify current exam terms.
+GitLab Certified CI/CD Associate — current issuer page manually checked 2026-12-23.
+Current published outline (weights total 100%):
+1. YAML Configuration — 22%
+2. Pipeline Development — 18%
+3. CI/CD Fundamentals — 18%
+4. Troubleshooting and Optimization — 14%
+5. Container and Package Management — 12%
+6. Security Integration — 8%
+7. Runner Configuration — 8%
+
+The page's non-exhaustive topic list includes .gitlab-ci.yml syntax; stages and jobs; dependencies/needs and DAGs; YAML keywords; predefined/custom/file/protected/masked variables; artifacts and cache; rules, retries and timeouts; Docker images/services; runner types/executors/installation/tags/concurrency; parent-child pipelines and includes; image/package registries and dependency proxy; security templates/reports; debugging, validation, parallel execution and optimization.
+
+Current public exam terms shown: no formal prerequisites; written online unproctored assessment in English; 50 multiple-choice or multiple-response items; 75 minutes; 75% passing score; two attempts within a 14-day registration window. Recheck current purchase, access and scheduling terms.
+
+Manual transcription/paraphrase of current official exam-page content, not automated extraction. Prior dated five-topic indexed snapshot is preserved in archive/2cd8e0b3524679cb8b1247ebf9df07ca28bfd88fbaf9868c43640b2e1291e5e7.txt.

@@ -104,8 +104,9 @@ A fictional team is updating a deployment script. Ask the learner to create a se
 
 This curated list is incomplete; it is not a complete list of preparation resources.
 
+- [GitLab certifications and Git Associate overview](https://university.gitlab.com/pages/certifications) — current public issuer catalog still lists Git Associate and recommends it as a first credential, but this pass found no current standalone exam product page or dedicated course listing. Current purchasability is unverified. Allow about 15–25 minutes to inspect the current route and compare it with account-visible registration (library estimate).
 - [GitLab Docs: Use Git](https://docs.gitlab.com/topics/git/) — current product learning; **about 30–60 minutes** to review the basic operations sections (library estimate; GitLab publishes no duration).
 - [GitLab Docs: make your first commit](https://docs.gitlab.com/tutorials/make_first_git_commit/) — **about 20–40 minutes** to work through (library estimate); requires local Git and GitLab access.
-- [GitLab Certified Fundamentals instructor-led course](https://university.gitlab.com/courses/gitlab-with-git-fundamentals) — adjacent material only; the current indexed schedule showed past January 2026 sessions and did not establish a current class or Git Associate exam mapping. No reliable current consumption-time estimate or session is listed.
+- [GitLab Fundamentals course](https://university.gitlab.com/courses/gitlab-with-git-fundamentals) — adjacent foundation only. Its Git Fundamentals module covers concepts, commands, local workflow and practice, but the public description does not establish a dedicated, current Git Associate course or full objective match. No reliable total course duration was exposed; verify current self-paced availability and access.
 
 **Review status:** review-required. No exam registration, purchase, GitLab project or lab was accessed.

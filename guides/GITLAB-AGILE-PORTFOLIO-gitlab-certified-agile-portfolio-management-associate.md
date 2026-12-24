@@ -136,7 +136,7 @@ This curated list is a starting point, not a complete list or a requirement to c
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official exam page](https://university.gitlab.com/courses/gitlab-certified-agile-portfolio-management-associate) | Task map, weights and current exam route. | About 30–45 minutes to annotate the published scope (library estimate). |
-| [Agile Portfolio Management self-paced path](https://university.gitlab.com/learning-paths/agile-portfolio-management) | Official learning route; sign-in/access and duration can vary. It is not the exam blueprint. | About 1–1.5 hours for linked learning and a paper exercise; library estimate, since no stable total was confirmed. |
+| [Agile Portfolio Management self-paced path](https://university.gitlab.com/learning-paths/agile-portfolio-management) | Official path; register for GitLab University access. Its three required modules cover Plan stage, organization structure, and work tracking. It supports, but does not replace, the weighted exam outline. | 129 minutes published across the listed modules (15 + 52 + 62 minutes); add time for notes and a paper exercise. |
 | [GitLab groups and permissions](https://docs.gitlab.com/user/group/) | First-party product documentation; feature tiers and role details vary. | About 30–45 minutes to review hierarchy and access cases (library estimate). |
 | [Agile sprint tutorial](https://docs.gitlab.com/tutorials/agile_sprint/) | First-party tutorial; some group/epic features need eligible tiers. | About 1–2 hours for reading and a disposable-project exercise (library estimate). |
 

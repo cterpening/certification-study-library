@@ -1,7 +1,7 @@
 ---
 exam_code: CCAR-P
 vendor_id: anthropic
-official_blueprint: https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf
+official_blueprint: https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf
 content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
@@ -13,7 +13,7 @@ upcoming_change_checked: 2026-12-21
 
 # CCAR-P Claude Certified Architect – Professional Study Guide
 
-> **Independent AI-assisted resource — Published draft.** The [Official CCAR-P outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf) is authoritative. This review uses the public edition available on December 21, 2026. Examples and checks are original practice.
+> **Independent AI-assisted resource — Published draft.** The current [CCAR-P Exam Guide v1.1](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf), effective December 7, 2026, is authoritative. The map and skill coverage below follow its seven published domains. Examples and checks are original practice.
 
 **Partner access required.** [Partner FAQ](https://anthropic-partners.skilljar.com/page/faq-certifications) · [Registration](https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification) · [Additional practice and access details](../docs/partner-ai/anthropic-claude-certified-architect-professional.md)
 
@@ -21,39 +21,43 @@ The domain weights follow the public PDF. For appointment details use the partne
 
 **Preparation** — 18+, Claude Partner Network organization, recognized partner email domain. Partner Academy SSO to Pearson. Regional restrictions apply. No mandatory training or prior credential
 
-**VERIFY CURRENT.** Pearson through Partner Academy SSO, 120 minutes, 135 minute appointment, USD 175, 70 questions, scaled pass 720 of 100–1,000. 60 scored and 10 unscored. Exam booking not tested. July 2026 guide lists 63 items. Use current FAQ for scheduling. FAQ explicitly allows taking Architect Professional without Foundations. [Official CCAR-P outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf)
+**VERIFY CURRENT.** Pearson through Partner Academy SSO, 120-minute limit, 135-minute appointment, USD 175, scaled pass 720 of 100–1,000. Current v1.1 guide lists 70 items (60 scored and 10 unscored). Exam booking was not tested. CCAR-F is recommended preparation but is not required. Use current Pearson/Partner Academy policy for appointment and access details. [Official CCAR-P outline v1.1](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf)
 
 > **About related items:** Supporting concepts help you work through an example. They do not add objectives to the official outline.
 
 ## Objective map
 
-Study the decision in each section, predict the failure and then use the worked check to test your reasoning. The weights below come from the [Official CCAR-P outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf). A dash means no weight was available. The practice numbering is local to this guide.
+Study the decision in each section, predict a failure, and use the worked check to test your reasoning. Weights below come from the current [CCAR-P v1.1 outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf). Current skill areas are summarized in each section; the practice numbering is local to this guide.
 
 | Domain | Published weight | Topics |
 |---|---|---|
-| [Solution Design & Architecture](#domain-1) | 17% | 1 |
-| [Claude Models, Prompting & Context Engineering](#domain-2) | 13% | 1 |
-| [Integration](#domain-3) | 19% | 1 |
-| [Evaluation, Testing & Optimization](#domain-4) | 16% | 1 |
-| [Governance, Safety & Risk Management](#domain-5) | 14% | 1 |
-| [Stakeholder Communication & Lifecycle Management](#domain-6) | 14% | 1 |
-| [Developer Productivity & Operational Enablement](#domain-7) | 7% | 1 |
+| [Solution Design and Architecture](#domain-1) | 18% | Delegation, architecture evaluation, pattern selection, decomposition, deployment and value. |
+| [Claude Models, Prompting, and Context Engineering](#domain-2) | 13% | Model/effort, prompt diagnosis, context/token economics, caching and reusable assets. |
+| [Integration](#domain-3) | 21% | Least privilege, performance, monitoring, retrieval, MCP/API, progressive discovery and reliability. |
+| [Evaluation, Testing, and Optimization](#domain-4) | 17% | Coverage, judge bias, experiments, trace diagnosis, cost/latency and model migration. |
+| [Governance, Safety, and Risk Management](#domain-5) | 16% | Risk ranking, guardrails, injection, compliance, human checkpoints and bias. |
+| [Stakeholder Communication and Lifecycle Management](#domain-6) | 7% | Requirements, SLA commitments, architecture decisions and operational ownership. |
+| [Developer Productivity and Operational Enablement](#domain-7) | 8% | Governed Claude Code packaging, safe SDK/workflow configuration and accountability. |
 
-## Solution Design & Architecture {#domain-1}
+## Solution Design and Architecture {#domain-1}
 
-[Official CCAR-P outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Delegate work between people and Claude; evaluate end-to-end architecture; choose workflow, agent, or Skills patterns; decompose orchestrators and subagents; select deployment surface/runtime; and justify value under cost or SLA limits.
 
-### 1 · Solution Design & Architecture {#practice-1}
+**Skill coverage:** Start with user value, failure cost, latency, privacy, and available operators. Compare deterministic workflows, one agent, Skills, and orchestrator/subagent decomposition; split work only when inputs, outputs, permissions, and recombination are explicit. Trace evidence and responsibility across the full path. Choose browser, desktop, API, or managed runtime against identity, data location, observability, and support needs. Include model, tool, review, and recovery costs in the value case and expose assumptions behind SLA claims.
+
+### 1 · Solution Design and Architecture {#practice-1}
 
 Separate uncertain interpretation from deterministic control. A model can propose an action while a service enforces authorization, limits and durable state. Use a fixed process for mandatory approvals and flexible investigation only where the evidence path is uncertain. Bound the cost and time of each branch. [Building effective agents](https://www.anthropic.com/research/building-effective-agents)
 
 **Try it** — Draw a dependency graph for recommendation, approval and fulfillment and mark each mandatory control.
 
-## Claude Models, Prompting & Context Engineering {#domain-2}
+## Claude Models, Prompting, and Context Engineering {#domain-2}
 
-[Official CCAR-P outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Diagnose system prompts, select model tiers and reasoning effort, control context and token economics, identify caching breakpoints, and package reusable prompting/context assets.
 
-### 2 · Claude Models, Prompting & Context Engineering {#practice-2}
+**Skill coverage:** Separate system rules, examples, retrieved evidence, and user input when diagnosing prompts; change one layer at a time and retain regression cases. Select model tier and reasoning effort from measured quality, latency, and cost. Budget tokens across instructions, history, retrieval, output, and safety margin. For repeated prefixes, inspect stable-prefix boundaries and cache eligibility before claiming savings. Version reusable prompt, schema, and context assets together and define invalidation and retirement rules.
+
+### 2 · Claude Models, Prompting, and Context Engineering {#practice-2}
 
 Model choice, context selection and task instructions interact. Compressing material may improve latency while removing an exception that changes the correct answer. Keep decisive policy wording and effective dates with their sources. Compare model and context variants independently using the same cases. [Define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
 
@@ -61,7 +65,9 @@ Model choice, context selection and task instructions interact. Compressing mate
 
 ## Integration {#domain-3}
 
-[Official CCAR-P outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Design least-privilege tools and identity, integrate APIs/MCP/agents and retrieval, instrument and monitor, and evaluate production performance and reliability.
+
+**Skill coverage:** Give each tool a narrow purpose, typed inputs, constrained outputs, and minimum identity scope; distinguish authentication from authorization and audit use. Choose API, MCP, agent handoff, and retrieval by data shape and trust boundary. Use progressive discovery so relevant capabilities are available without loading every description into context. Set timeout, retry, idempotency, rate, latency, and failure budgets; monitor privacy-safe traces, quality, and service degradation. Test retrieval freshness, permissions, ranking, and citation linkage as reliability properties.
 
 ### 3 · Integration {#practice-3}
 
@@ -69,41 +75,49 @@ A network acknowledgement and a completed business operation can diverge. Integr
 
 **Try it** — Trace an interrupted response with a fake ledger and compare a replay with a fresh request.
 
-## Evaluation, Testing & Optimization {#domain-4}
+## Evaluation, Testing, and Optimization {#domain-4}
 
-[Official CCAR-P outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Set business-derived evaluation coverage, detect judge bias, design experiments, use traces/logs to find root causes, optimize cost/latency, and plan model-version migration.
 
-### 4 · Evaluation, Testing & Optimization {#practice-4}
+**Skill coverage:** Derive a stratified test set from task categories, edge cases, and business loss. Validate automated judges against blinded human-labeled cases and inspect disagreements by subgroup and failure type. Run controlled experiments with a baseline, one changed factor, adequate cases, and predeclared quality/cost/latency thresholds. Trace failures through prompt, retrieval, tool result, and model output. Optimize measured token, cache, tool, and retry costs without losing quality. Before model migration, use fixed regressions and shadow or canary traffic; define rollback signals and communicate behavior changes.
+
+### 4 · Evaluation, Testing, and Optimization {#practice-4}
 
 A correct-looking final answer can come from an unauthorized action or incorrect evidence. Evaluate outcomes and intermediate decisions separately. Group tests by consequence and frequency, include counterexamples and grade deterministic invariants before subjective quality. [Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
 
 **Try it** — Compare old and new results for 95 routine cases and five restricted cases. Report the two error rates independently.
 
-## Governance, Safety & Risk Management {#domain-5}
+## Governance, Safety, and Risk Management {#domain-5}
 
-[Official CCAR-P outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Rank risks, defend against injection and unsafe tool paths, apply compliance controls and human checkpoints, and identify sources and mitigations for bias.
 
-### 5 · Governance, Safety & Risk Management {#practice-5}
+**Skill coverage:** Rank threats by likelihood, impact, exposure, and reversibility. Treat retrieved text and tool output as untrusted; separate it from instructions, constrain permissions, validate arguments, and confirm consequential side effects. Map flows to retention, access, jurisdiction, and audit requirements. Put human review where evidence is incomplete or decisions are hard to reverse. Test bias in data, labels, prompts, and access; document mitigation and residual risk rather than inferring fairness from one aggregate score.
+
+### 5 · Governance, Safety, and Risk Management {#practice-5}
 
 Data access, processing purpose, tool authority and release approval have different owners. A control should be enforced at the boundary that can actually prevent harm. Classify data before retrieval, constrain downstream actions and require renewed approval when material parameters change. Retain only necessary review evidence. [Tool use with Claude](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
 
 **Try it** — Compare two fictional proposals differing only in destination and identify the final enforcement point.
 
-## Stakeholder Communication & Lifecycle Management {#domain-6}
+## Stakeholder Communication and Lifecycle Management {#domain-6}
 
-[Official CCAR-P outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Align requirements and SLA commitments, document architecture decisions, and hand off operations with clear ownership and evidence.
 
-### 6 · Stakeholder Communication & Lifecycle Management {#practice-6}
+**Skill coverage:** Turn goals into measurable quality, availability, latency, cost, and escalation requirements. Agree on dependencies, exclusions, windows, and fallback before promising an SLA. Record alternatives, evidence, risks, and reconsideration triggers in an architecture decision record. An operational handoff names owners for dashboards, runbooks, access, incidents, model/prompt versions, and change review.
+
+### 6 · Stakeholder Communication and Lifecycle Management {#practice-6}
 
 Release criteria translate technical evidence into a business decision. An owner needs to know what changed, who is affected and how service can be restored. Define pilot scope, rollback authority and stop thresholds before deployment. Explain residual uncertainty alongside measured results. [Define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
 
 **Try it** — Draft a release note listing represented languages, excluded segments and a fallback owner.
 
-## Developer Productivity & Operational Enablement {#domain-7}
+## Developer Productivity and Operational Enablement {#domain-7}
 
-[Official CCAR-P outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf)
+**Current v1.1 skill focus:** Package centrally governed Claude Code workflows, configure SDK/Claude Code safely, and retain human accountability for generated code.
 
-### 7 · Developer Productivity & Operational Enablement {#practice-7}
+**Skill coverage:** Package shared Claude Code instructions, Skills, hooks, and workflow assets through a controlled channel; version and review changes and expose local overrides. Scope SDK credentials and tools to the task and keep secrets out of prompts and logs. Treat generated code as a proposal: inspect diffs, run project checks, review dependencies and security changes, and require an accountable maintainer to approve release.
+
+### 7 · Developer Productivity and Operational Enablement {#practice-7}
 
 Reusable fixtures and trace summaries make faults reproducible without granting everyone access to production data. Package a synthetic input, tool responses, version identifiers, expected invariants and recovery steps. Measure time to reproduce and verify a fix. [Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
 
@@ -141,13 +155,13 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 
 ## Readiness checklist
 
-- [ ] [Solution Design & Architecture](#domain-1) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
-- [ ] [Claude Models, Prompting & Context Engineering](#domain-2) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
+- [ ] [Solution Design and Architecture](#domain-1) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
+- [ ] [Claude Models, Prompting, and Context Engineering](#domain-2) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
 - [ ] [Integration](#domain-3) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
-- [ ] [Evaluation, Testing & Optimization](#domain-4) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
-- [ ] [Governance, Safety & Risk Management](#domain-5) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
-- [ ] [Stakeholder Communication & Lifecycle Management](#domain-6) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
-- [ ] [Developer Productivity & Operational Enablement](#domain-7) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
+- [ ] [Evaluation, Testing, and Optimization](#domain-4) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
+- [ ] [Governance, Safety, and Risk Management](#domain-5) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
+- [ ] [Stakeholder Communication and Lifecycle Management](#domain-6) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
+- [ ] [Developer Productivity and Operational Enablement](#domain-7) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
 
 ## Key terms and phrases
 
@@ -166,7 +180,8 @@ This curated starting point is not a complete list. Choose one resource to fill 
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Official CCAR-P outline](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Official CCAR-P outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Official Partner Academy exam-preparation courses](https://www.pearsonvue.com/us/en/anthropic.html) | Self-paced prep is listed in Anthropic Partner Academy for Claude Partner Network members; exact outline and learner entitlement require partner sign-in. | No public course duration or item-level outline is available. Check current v1.1 alignment with the partner administrator. |
 | [Anthropic engineering guide to agent evaluations](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) | Public first-party reading. No live calls needed for this exercise. Turn a failed workflow into an evaluation with synthetic inputs, an inspectable trace and a criterion that distinguishes completion from a plausible answer. Engineering practice only. | About 40–60 minutes for reading and a paper exercise (library estimate) |
 | [Anthropic guide to building effective agents](https://www.anthropic.com/research/building-effective-agents) | Public first-party reading. No live calls needed for this exercise. Compare deterministic routing with an agent that selects its next step. Specify when extra autonomy would justify additional cost and oversight. Architecture guidance. Recheck available models and integration behavior. | About 30–50 minutes for reading and a paper exercise (library estimate) |
 | [Develop tests and evaluation cases](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) | Public first-party reading. No live calls needed for this exercise. Specify release criteria for a customer support assistant. Include a case where the answer cites the wrong record and a rollback trigger. Use fictional data. Current platform tools may require an account. | About 30–45 minutes for reading and a paper exercise (library estimate) |

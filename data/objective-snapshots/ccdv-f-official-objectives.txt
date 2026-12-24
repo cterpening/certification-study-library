@@ -1,1 +1,12 @@
-Document Claude 4147d71f1e437f23e8636492c2dee2f407ac561376cbdf56d079d79a20c1bd30
+Exam code: CCDV-F
+Source: https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf
+Version 1.1, effective 2026-12-07. Manual objective transcription from the current official PDF because the automated monitor reports Unknown exam guide format for this Claude PDF.
+1. Agents and Workflows — 17%: workflow/agent runtime choice; Agent SDK agents and hooks; agent-pattern diagnosis.
+2. Applications and Integration — 20%: Messages API; application/surface boundaries; configuration/SDLC; integration resilience.
+3. Claude Code — 8%: operate across surfaces; configuration/permissions; package Skills, plugins, Rules, hooks, subagents and commands.
+4. Eval, Testing, and Debugging — 10%: calibrated evaluations and golden sets; trace-based diagnosis.
+5. Model Selection and Optimization — 12%: model/release choice; generation mechanics; cost and latency optimization.
+6. Prompt and Context Engineering — 15%: long-running context; prompt revision; structured-output parsing; grounded answers/citations.
+7. Security and Safety — 8%: injection/jailbreak defenses; deterministic guardrails; least privilege; credential handling.
+8. Tools and MCP — 10%: tool/response contracts; MCP servers; mechanism selection among built-in tools, custom tools, Skills and MCP.
+Total: 100%.

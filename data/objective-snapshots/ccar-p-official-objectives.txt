@@ -1,1 +1,11 @@
-Document Claude c4223b67ca1e58f530fa4e9e8c043007e21a4f0031a3b385d396050764761b2a
+Exam code: CCAR-P
+Source: https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf
+Version 1.1, effective 2026-12-07. Manual objective transcription from the current official PDF because the automated monitor reports Unknown exam guide format for this Claude PDF.
+1. Solution Design and Architecture — 18%: task delegation; end-to-end architecture evaluation; pattern selection; orchestrator/subagent decomposition; value-based decisions; deployment surface and runtime selection.
+2. Claude Models, Prompting, and Context Engineering — 13%: model and effort; system prompt diagnosis; prompt techniques; context/token economics; caching; reusable packaging; reasoning and context lifecycle.
+3. Integration — 21%: least-privilege tools; identity and auth; performance; instrumentation; retrieval; MCP/API/agent integration; discovery; production reliability.
+4. Evaluation, Testing, and Optimization — 17%: evaluation coverage and criteria; judge bias; experiment design; trace/log diagnosis; cost/latency; model-version migration.
+5. Governance, Safety, and Risk Management — 16%: guardrails; injection surfaces; risk ranking; human checkpoints; compliance; bias sources and mitigations.
+6. Stakeholder Communication and Lifecycle Management — 7%: SLA and requirements commitments; architecture decision records; operational handoff.
+7. Developer Productivity and Operational Enablement — 8%: package/distribute Claude Code workflows; configure SDK/Claude Code safely; human accountability for generated code.
+Total: 100%.

@@ -1,10 +1,21 @@
-Saved issuer indexed scope; direct page returned a JavaScript shell.
-GitLab Certified Security Associate
-No formal prerequisites. Training recommended.
-Online unproctored in English. 50 multiple-choice or multiple-response questions, 75 minutes, two attempts within 14 days.
-Defensive control coverage in CI/CD
-Policy and approval governance
-Remediation tracking
-Early security review
-License compliance and dependency risk
-Direct pages require JavaScript. No weights. Legacy overview says 80% on each component, support FAQ says 75% and legacy transition January 31 2026. Verify current exam terms. Body also uses Security Essentials Associate. Confirm award wording.
+GitLab Certified Security Associate — current issuer page manually checked 2026-12-23.
+The current page heading says Certified Security Associate; its body identifies the exam as Certified GitLab Security Essentials Associate. Preserve this issuer wording difference and verify current catalog naming.
+
+Current published outline (weights total 100%):
+1. SAST — 16%
+2. Security Policies — 12%
+3. Container Scanning — 10%
+4. DAST — 10%
+5. Dependency Scanning — 10%
+6. Secret Detection — 10%
+7. IaC Scanning — 8%
+8. License Compliance — 8%
+9. Merge Request Approval Policies — 8%
+10. DevSecOps Lifecycle — 4%
+11. API Security Testing — 4%
+
+The public, non-exhaustive skills include SAST configuration/rule tuning and triage; current/history secret scanning, custom patterns and rotation/revocation; authenticated DAST; dependency scanning and SBOM; container scanning/policies; IaC analysis; API fuzzing for REST/GraphQL; license policy; security/scan execution/approval policies; vulnerability workflow and lifecycle controls.
+
+Current public exam terms shown: no formal prerequisites; written online unproctored assessment in English; 50 multiple-choice or multiple-response items; 75 minutes; 75% passing score; two attempts within a 14-day registration window. Recheck current purchase, access and scheduling terms.
+
+Manual transcription/paraphrase of current official exam-page content, not automated extraction. Prior broad five-topic indexed snapshot is preserved in archive/gitlab-security-associate-300f10b57ac14f0a778f73a38a6db229a6bcd89471d972528ff7ede7d2be918c.txt.

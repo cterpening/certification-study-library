@@ -8064,59 +8064,59 @@
     },
     {
       "id": "anthropic-ccao-f-claude-certified-associate-foundations-77f2fb09",
-      "title": "CCAO-F Claude Certified Associate – Foundations",
-      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "title": "CCAO-F Claude Certified Associate – Foundations Exam Guide v1.1 (effective 2026-12-07)",
+      "url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf",
       "publisher": "Anthropic",
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-23",
       "supported_exams": [
         "CCAO-F"
       ],
-      "notes": "Issuer exam PDF. Reconcile delivery with current partner FAQ."
+      "notes": "Current official exam guide v1.1 effective 2026-12-07. This issuer guide defines the current domain/weight map and exam contract; it may change without notice."
     },
     {
       "id": "anthropic-ccar-f-claude-certified-architect-foundations-f173f383",
-      "title": "CCAR-F Claude Certified Architect – Foundations",
-      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "title": "CCAR-F Claude Certified Architect – Foundations Exam Guide v1.1 (effective 2026-11)",
+      "url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf",
       "publisher": "Anthropic",
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-23",
       "supported_exams": [
         "CCAR-F"
       ],
-      "notes": "Issuer exam PDF. Reconcile delivery with current partner FAQ."
+      "notes": "Current official exam guide v1.1 effective November 2026. This issuer guide defines the current five-domain map and exam contract; it may change without notice."
     },
     {
       "id": "anthropic-ccar-p-claude-certified-architect-professional-6d7a7da5",
-      "title": "CCAR-P Claude Certified Architect – Professional",
-      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542810%2FClaude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf",
+      "title": "CCAR-P Claude Certified Architect – Professional Exam Guide v1.1 (effective 2026-12-07)",
+      "url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf",
       "publisher": "Anthropic",
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-23",
       "supported_exams": [
         "CCAR-P"
       ],
-      "notes": "Issuer exam PDF. Reconcile delivery with current partner FAQ."
+      "notes": "Current official exam guide v1.1 effective 2026-12-07. This issuer guide defines the current domain/weight map and exam contract; it may change without notice."
     },
     {
       "id": "anthropic-ccdv-f-claude-certified-developer-foundations-127342d5",
-      "title": "CCDV-F Claude Certified Developer – Foundations",
-      "url": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf",
+      "title": "CCDV-F Claude Certified Developer – Foundations Exam Guide v1.1 (effective 2026-12-07)",
+      "url": "https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf",
       "publisher": "Anthropic",
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-23",
       "supported_exams": [
         "CCDV-F"
       ],
-      "notes": "Issuer exam PDF. Reconcile delivery with current partner FAQ."
+      "notes": "Current official exam guide v1.1 effective 2026-12-07. This issuer guide defines the current domain/weight map and exam contract; it may change without notice."
     },
     {
       "id": "anthropic-ccdv-p-agent-sdk-cookbook-2026",
@@ -114386,6 +114386,113 @@
         "F5-CA-NGINX"
       ],
       "notes": "F5 lists 10 hours, eight modules and hands-on labs; current NGINX prep page points to this course. Built from OSS exam blueprints; NGINX Plus is outside scope. Course badge is F5 Accredited Administrator NGINX, separate from four-exam F5-CA-NGINX. Portal login required; contents not inspected."
+    },
+    {
+      "id": "anthropic-partner-academy-exam-prep-route",
+      "title": "Anthropic Partner Academy Claude certification exam-preparation route",
+      "url": "https://www.pearsonvue.com/us/en/anthropic.html",
+      "publisher": "Anthropic / Pearson VUE",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "partner-restricted",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCAO-F",
+        "CCAR-F",
+        "CCAR-P",
+        "CCDV-F",
+        "CCDV-P"
+      ],
+      "notes": "Public Pearson VUE program page says self-paced exam preparation is available in Anthropic Partner Academy for Claude Partner Network members. Individual course outlines, durations and learner entitlements are gated; verify with partner administrator."
+    },
+    {
+      "id": "oreilly-ccar-f-foundations-crash-course",
+      "title": "Claude Certified Architect – Foundations Exam Prep: A Two-Hour Crash Course",
+      "url": "https://www.oreilly.com/live-events/claude-certified-architect-foundations-exam-prep-a-two-hour-crash-course/0642572438319/",
+      "publisher": "Lucas Soares via O'Reilly",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCAR-F"
+      ],
+      "notes": "Public O'Reilly Live Event outline names CCAR-F and the current five domains; publisher lists two hours. Verify current schedule/replay availability and membership; course interior was not viewed."
+    },
+    {
+      "id": "oreilly-claude-certified-architect-study-guide-2026",
+      "title": "The Claude Certified Architect Study Guide",
+      "url": "https://www.oreilly.com/library/view/the-claude-certified/9781808828133/",
+      "publisher": "Daniel Vaughan via O'Reilly",
+      "authority_class": 4,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCAR-F",
+        "CCAR-P"
+      ],
+      "notes": "Publisher lists November 2026 publication, 516 pages and 13-hour reading time. Public description maps a section to CCAR-F and also has CCAR-P material; use the official versioned exam guide as scope authority. Book interior was not accessed."
+    },
+    {
+      "id": "gitlab-ci-fundamentals-learning-path-2026",
+      "title": "GitLab CI Fundamentals Learning Path",
+      "url": "https://university.gitlab.com/learning-paths/gitlab-ci-fundamentals-e4le",
+      "publisher": "GitLab University",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": ["GITLAB-CICD-ASSOCIATE"],
+      "notes": "Official self-paced route. The five current listed modules are 60, 18, 45, 31 and 31 minutes (185 minutes total); GitLab account registration/access may be required. It is learning support, not the weighted exam blueprint."
+    },
+    {
+      "id": "gitlab-duo-building-custom-agents-course-2026",
+      "title": "Building Custom Agents",
+      "url": "https://university.gitlab.com/courses/building-custom-agents",
+      "publisher": "GitLab University",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": ["GITLAB-DUO-AGENT-PLATFORM"],
+      "notes": "Publisher lists 22 minutes including optional labs. Covers custom-agent workflow selection, prompts/tools, visibility, and least-privilege/security basics; it does not supply the unavailable detailed exam rubric. Registration required and course interior not inspected."
+    },
+    {
+      "id": "gitlab-introduction-security-scanners-course-2026",
+      "title": "Introduction to Security Scanners",
+      "url": "https://university.gitlab.com/courses/introduction-to-security-scanners",
+      "publisher": "GitLab University",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": ["GITLAB-SECURITY-ASSOCIATE"],
+      "notes": "Publisher lists 56 minutes including optional labs and up to 60-day access after registration. Covers SAST, dependency, container, IaC, DAST, and API security scanners; assumes GitLab Fundamentals and CI/CD knowledge. Supplement the complete 11-domain exam map with the official security path and docs."
+    },
+    {
+      "id": "gitlab-fundamentals-course-2026",
+      "title": "GitLab Fundamentals",
+      "url": "https://university.gitlab.com/courses/gitlab-with-git-fundamentals",
+      "publisher": "GitLab University",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": ["GITLAB-FUNDAMENTALS", "GITLAB-GIT-ASSOCIATE"],
+      "notes": "Official GitLab learning route. It supports the Fundamentals Associate path and has an adjacent Git Fundamentals module useful to Git Associate learners. Its public description does not establish a standalone Git Associate course or complete exam-domain alignment; verify current self-paced access."
+    },
+    {
+      "id": "gitlab-migration-services-engineer-handbook-2026",
+      "title": "GitLab Certified Migration Services Engineer process",
+      "url": "https://handbook.gitlab.com/handbook/customer-experience/professional-services-engineering/gitlab-certified-migration-services-engineer/",
+      "publisher": "GitLab Handbook",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "partner-restricted",
+      "last_checked": "2026-12-23",
+      "supported_exams": ["GITLAB-MIGRATION-SERVICES"],
+      "notes": "Describes an experiential route for GitLab team members and selected GitLab Certified Services Partners, including Congregate onboarding, migration shadowing, and supervised engagement. Not open public self-study; exact current candidate eligibility should be confirmed with the relevant manager or partner representative."
     }
   ]
 }

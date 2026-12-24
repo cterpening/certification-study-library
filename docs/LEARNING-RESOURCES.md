@@ -6747,7 +6747,7 @@ This curated list is a starting point, not a complete list or a requirement to c
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official exam page](https://university.gitlab.com/courses/gitlab-certified-agile-portfolio-management-associate) | Task map, weights and current exam route. | About 30–45 minutes to annotate the published scope (library estimate). |
-| [Agile Portfolio Management self-paced path](https://university.gitlab.com/learning-paths/agile-portfolio-management) | Official learning route; sign-in/access and duration can vary. It is not the exam blueprint. | About 1–1.5 hours for linked learning and a paper exercise; library estimate, since no stable total was confirmed. |
+| [Agile Portfolio Management self-paced path](https://university.gitlab.com/learning-paths/agile-portfolio-management) | Official path; register for GitLab University access. Its three required modules cover Plan stage, organization structure, and work tracking. It supports, but does not replace, the weighted exam outline. | 129 minutes published across the listed modules (15 + 52 + 62 minutes); add time for notes and a paper exercise. |
 | [GitLab groups and permissions](https://docs.gitlab.com/user/group/) | First-party product documentation; feature tiers and role details vary. | About 30–45 minutes to review hierarchy and access cases (library estimate). |
 | [Agile sprint tutorial](https://docs.gitlab.com/tutorials/agile_sprint/) | First-party tutorial; some group/epic features need eligible tiers. | About 1–2 hours for reading and a disposable-project exercise (library estimate). |
 
@@ -6762,7 +6762,8 @@ This list is a starting point, not a complete list or a requirement to consume e
 | Resource | Access | Estimated time |
 |---|---|---|
 | [GitLab certification page](https://university.gitlab.com/pages/certifications) | Current public purpose summary; detailed objective weights were not exposed. | About 20–30 minutes to annotate the summary and gap (library estimate). |
-| [Introduction course](https://university.gitlab.com/courses/introduction-to-gitlab-duo-agent-platform) | Official self-paced learning route; publisher states 35 minutes including lab. Course outcomes do not define exam scope. | 35 minutes published; reserve 45–60 minutes for lab/notes if access permits. |
+| [Introduction to GitLab Duo Agent Platform](https://university.gitlab.com/courses/introduction-to-gitlab-duo-agent-platform) | Official self-paced course; GitLab registration required. Its course page lists 35 minutes including a lab, while the newer catalog and developer learning path list 49 minutes for the course. Treat this duration conflict as unresolved. This is contextual instruction, not an exam blueprint. | 35–49 minutes publisher listed, depending on the page; allow extra time to try the practice task. |
+| [Building Custom Agents](https://university.gitlab.com/courses/building-custom-agents) | Official self-paced course; registration required. Covers prompt, tools, visibility, and least-privilege design for custom agents. This does not establish the full certification scope. | 22 minutes including optional labs (publisher estimate); lab time may vary. |
 | [Duo Agent Platform documentation](https://docs.gitlab.com/user/duo_agent_platform/) | First-party product behavior; plan, model, offering and release limits apply. | About 45–75 minutes for overview, agent/flow and session sections (library estimate). |
 | [MCP documentation](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/) | First-party client/server and access-control explanation; feature state is version-sensitive. | About 25–40 minutes to trace roles and note experimental boundaries (library estimate). |
 
@@ -7631,9 +7632,10 @@ Resource details from the [GITLAB-GIT-ASSOCIATE guide](../guides/GITLAB-GIT-ASSO
 
 This curated list is incomplete; it is not a complete list of preparation resources.
 
+- [GitLab certifications and Git Associate overview](https://university.gitlab.com/pages/certifications) — current public issuer catalog still lists Git Associate and recommends it as a first credential, but this pass found no current standalone exam product page or dedicated course listing. Current purchasability is unverified. Allow about 15–25 minutes to inspect the current route and compare it with account-visible registration (library estimate).
 - [GitLab Docs: Use Git](https://docs.gitlab.com/topics/git/) — current product learning; **about 30–60 minutes** to review the basic operations sections (library estimate; GitLab publishes no duration).
 - [GitLab Docs: make your first commit](https://docs.gitlab.com/tutorials/make_first_git_commit/) — **about 20–40 minutes** to work through (library estimate); requires local Git and GitLab access.
-- [GitLab Certified Fundamentals instructor-led course](https://university.gitlab.com/courses/gitlab-with-git-fundamentals) — adjacent material only; the current indexed schedule showed past January 2026 sessions and did not establish a current class or Git Associate exam mapping. No reliable current consumption-time estimate or session is listed.
+- [GitLab Fundamentals course](https://university.gitlab.com/courses/gitlab-with-git-fundamentals) — adjacent foundation only. Its Git Fundamentals module covers concepts, commands, local workflow and practice, but the public description does not establish a dedicated, current Git Associate course or full objective match. No reliable total course duration was exposed; verify current self-paced availability and access.
 
 **Review status:** review-required. No exam registration, purchase, GitLab project or lab was accessed.
 
@@ -7643,7 +7645,8 @@ Resource details from the [GITLAB-MIGRATION-SERVICES guide](../guides/GITLAB-MIG
 
 This curated list is incomplete; it is not a complete list of preparation resources.
 
-- [PSE partner learning path](https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1) — **24–40 hours** is the aggregate partner path estimate across multiple components.
+- [PSE partner learning path](https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1) — The path includes the Migration Services component exam; **24–40 hours** is an aggregate program estimate and **2–3 hours** is the estimated exam-component time, not the duration of an open public course. Eligibility is restricted to GitLab staff and selected GitLab Certified Services Partners.
+- [GitLab Certified Migration Services Engineer process](https://handbook.gitlab.com/handbook/customer-experience/professional-services-engineering/gitlab-certified-migration-services-engineer/) — Restricted, experiential certification route with supervised customer work and Congregate onboarding; it is not public self-study or a general course. Review with an eligible GitLab manager or partner representative. No reliable independent study duration is published.
 - [Project export/import docs](https://docs.gitlab.com/user/project/settings/import_export/) — **about 30–60 minutes** to review the relevant constraints (library estimate; GitLab publishes no duration). This is not Congregate training.
 
 **Review status:** review-required; partner-only audience. No partner access, migration, exam or lab was performed.
@@ -7654,7 +7657,7 @@ Resource details from the [GITLAB-IMPLEMENTATION-SERVICES guide](../guides/GITLA
 
 This curated list is incomplete; it is not a complete list of preparation resources.
 
-- [PSE partner learning path](https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1) — **24–40 hours** is the aggregate partner path estimate across multiple components, not this component exam.
+- [PSE partner learning path](https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1) — Authorized GitLab partners only. The path estimates **24–40 hours** across multiple components and lists **2–3 hours** for the hands-on certification exam components; neither estimate is a standalone implementation study-course duration.
 - [Installation methods](https://docs.gitlab.com/install/install_methods/) and [reference architectures](https://docs.gitlab.com/administration/reference_architectures/) — **about 1–2 hours** to compare selected sections (library estimate; GitLab publishes no course duration).
 
 **Review status:** review-required; partner-only audience. No GitLab deployment, partner training, exam, lab or customer environment was accessed.
@@ -9431,6 +9434,102 @@ This curated starting point is not a complete list. Choose one resource to fill 
 | [F5 Certified! BIG-IP Administrator Accelerator](https://education.f5.com/courses/1241) | Paid self-directed F5 training; portal login required. Five core lessons include hands-on labs and map to F5CAB1–F5CAB5. Completing it earns the F5 Accredited Administrator badge, not the full five-exam F5-CA-BIGIP certification. | 19 hours 19 minutes, F5 course listing (another official overview rounds to 19 hours). |
 | [BIG-IP lab — Networking, pools and virtual servers](https://clouddocs.f5.com/training/community/adc/html/class7/modules/module01.html) | Public documentation. Hands-on work requires an authorized environment. Draw the VLANs and services that connect clients to a backend pool. Distinguish client-facing addresses from individual pool members. Community lab instructions assume a prepared topology. Confirm release and environment access. | About 45–75 minutes for reading and a paper exercise (library estimate) |
 | [BIG-IP lab — Configure virtual servers and pools](https://clouddocs.f5.com/training/community/adc/html/class1/module1/lab1.html) | Public documentation. Hands-on work requires an authorized environment. Follow the web application example and predict how a round-robin pool distributes independent requests. Describe what would change if a member became unavailable. Historical lab references an instructor-provided environment. It does not establish current access or full coverage of all five exams. | About 40–60 minutes for reading and a paper exercise (library estimate) |
+
+### CCAO-F — Claude Certified Associate – Foundations
+
+Resource details from the [CCAO-F guide](../guides/CCAO-F-claude-certified-associate-foundations.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official CCAO-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Official Partner Academy exam-preparation courses](https://www.pearsonvue.com/us/en/anthropic.html) | Self-paced prep is listed in Anthropic Partner Academy for Claude Partner Network members; exact outline and learner entitlement require partner sign-in. | No public course duration or item-level outline is available. Check current v1.1 alignment with the partner administrator. |
+| [AI Fluency framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | Public Claude Academy course. Account for progress. Use the 4D framework to decide which parts of a weekly report to delegate and who verifies the data. Course completion does not establish partner eligibility. | 4 hours (Academy estimate) |
+| [Prompt templates and variables](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompt-templates-and-variables) | Public first-party reading. No live calls needed for this exercise. Compare two reports generated from the same template with different fictional source records. Flag any statement unsupported by that record. The API examples illustrate reusable prompts. Product interfaces may differ. | About 25–40 minutes for reading and a paper exercise (library estimate) |
+
+### CCAR-F — Claude Certified Architect – Foundations
+
+Resource details from the [CCAR-F guide](../guides/CCAR-F-claude-certified-architect-foundations.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official CCAR-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Official Partner Academy exam-preparation courses](https://www.pearsonvue.com/us/en/anthropic.html) | Self-paced prep is listed in Anthropic Partner Academy for Claude Partner Network members; exact outline and learner entitlement require partner sign-in. | No public course duration or item-level outline is available. Check alignment with the current CCAR-F guide. |
+| [CCAR-F two-hour exam-prep crash course](https://www.oreilly.com/live-events/claude-certified-architect-foundations-exam-prep-a-two-hour-crash-course/0642572438319/) | O'Reilly Live Event listing by Lucas Soares. It names CCAR-F and the current five domains; verify schedule/replay availability and membership. Public course description only; lessons were not viewed. | 2 hours, publisher-listed. |
+| [The Claude Certified Architect Study Guide](https://www.oreilly.com/library/view/the-claude-certified/9781808828133/) | O'Reilly membership required. November 2026 book; its CCAR-F section maps to the five published domains. Use the official guide for scope and verify current platform behavior. Book interior was not inspected. | 13 hours reading time, publisher-listed; 516 pages. |
+| [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | Public Claude Academy course. Account for progress. Map a request across retrieval, model and tool boundaries. Track the source of each output and define a safe stopping condition. Live API practice may incur charges. Confirm the current API version. | 9 hours (Academy estimate) |
+| [Claude Platform 101](https://academy.claude.com/courses/claude-platform-101) | Public Claude Academy course. Account for progress. Draw a tool loop, justify a model choice and define when to stop or ask for approval. The Academy course does not confer partner certification. | 1.5 hours (Academy estimate) |
+| [Anthropic guide to building effective agents](https://www.anthropic.com/research/building-effective-agents) | Public first-party reading. No live calls needed for this exercise. Compare deterministic routing with an agent that selects its next step. Specify when extra autonomy would justify additional cost and oversight. Architecture guidance. Recheck available models and integration behavior. | About 30–50 minutes for reading and a paper exercise (library estimate) |
+
+### CCAR-P — Claude Certified Architect – Professional
+
+Resource details from the [CCAR-P guide](../guides/CCAR-P-claude-certified-architect-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official CCAR-P outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Official Partner Academy exam-preparation courses](https://www.pearsonvue.com/us/en/anthropic.html) | Self-paced prep is listed in Anthropic Partner Academy for Claude Partner Network members; exact outline and learner entitlement require partner sign-in. | No public course duration or item-level outline is available. Check current v1.1 alignment with the partner administrator. |
+| [Anthropic engineering guide to agent evaluations](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) | Public first-party reading. No live calls needed for this exercise. Turn a failed workflow into an evaluation with synthetic inputs, an inspectable trace and a criterion that distinguishes completion from a plausible answer. Engineering practice only. | About 40–60 minutes for reading and a paper exercise (library estimate) |
+| [Anthropic guide to building effective agents](https://www.anthropic.com/research/building-effective-agents) | Public first-party reading. No live calls needed for this exercise. Compare deterministic routing with an agent that selects its next step. Specify when extra autonomy would justify additional cost and oversight. Architecture guidance. Recheck available models and integration behavior. | About 30–50 minutes for reading and a paper exercise (library estimate) |
+| [Develop tests and evaluation cases](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) | Public first-party reading. No live calls needed for this exercise. Specify release criteria for a customer support assistant. Include a case where the answer cites the wrong record and a rollback trigger. Use fictional data. Current platform tools may require an account. | About 30–45 minutes for reading and a paper exercise (library estimate) |
+
+### CCDV-F — Claude Certified Developer – Foundations
+
+Resource details from the [CCDV-F guide](../guides/CCDV-F-claude-certified-developer-foundations.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official CCDV-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Official Partner Academy exam-preparation courses](https://www.pearsonvue.com/us/en/anthropic.html) | Self-paced prep is listed in Anthropic Partner Academy for Claude Partner Network members; exact outline and learner entitlement require partner sign-in. | No public course duration or item-level outline is available. Check current v1.1 alignment with the partner administrator. |
+| [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | Public Claude Academy course. Account for progress. Map a request across retrieval, model and tool boundaries. Track the source of each output and define a safe stopping condition. Live API practice may incur charges. Confirm the current API version. | 9 hours (Academy estimate) |
+| [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol) | Public Claude Academy course. Account for progress. Compare client and server responsibilities for a read-only lookup. Define expected behavior for rejected input and unavailable resources. Introductory Python examples. Professional exam coverage is unconfirmed. | 1 hour (Academy estimate) |
+| [Claude tool use overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) | Public first-party reading. No live calls needed for this exercise. Sketch the tool request, argument checks, execution boundary and returned result. Add cases for denied permission and timeout. The application must independently enforce authorization. Confirm current SDK details before coding. | About 30–45 minutes for reading and a paper exercise (library estimate) |
+
+### CCDV-P — Claude Certified Developer – Professional
+
+Resource details from the [CCDV-P guide](../guides/CCDV-P-claude-certified-developer-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list and is not a requirement to consume every resource. Use synthetic data, inspect permissions before any live integration, and check current versions, access and timing. The exam guide supplies domain-level skills; technical references and courses do not establish hidden exam tasks.
+
+| Resource | Access | Estimated time |
+|---|---|---:|
+| [CCDV-P Exam Guide, v1.0](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf) | Public issuer PDF. Read the domain skill descriptions and exam contract first. Do not treat its sample items as study material copied into this guide. | About 30–45 minutes to review the scope (library estimate). |
+| [Official Partner Academy exam-preparation courses](https://www.pearsonvue.com/us/en/anthropic.html) | Self-paced prep is listed in Anthropic Partner Academy for Claude Partner Network members; exact outline and learner entitlement require partner sign-in. | No public course duration or item-level outline is available. |
+| [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | Public Claude Academy course route, listed in the existing course reference as 9 hours. It supports API, retrieval, tools, agents and MCP. Account progress and live API access are separate; live use can incur charges. Course page and runtime were not reopened in this research pass. | About 8–10 hours (library estimate based on the prior 9-hour listing; verify current). |
+| [Anthropic Agent SDK cookbook](https://github.com/anthropics/claude-cookbooks/blob/main/claude_agent_sdk/README.md) | Public maintained repository index with examples for subagents, durable work, observability and scheduled/code review. The notebooks were not inspected or run; pin a commit and use a disposable project. No publisher runtime was found. | About 2–4 hours to inspect the README and selected recipes (library estimate; setup and execution extra). |
+
+The public course/reference material provides a starting point, not complete coverage of SLO design, online experimentation, cost forecasting or enterprise fleet governance. Use the cited first-party technical documentation in each domain to fill specific gaps. **VERIFY CURRENT:** beta services, API versions, model behavior, prices, access, platform differences and course listings.
+
+### GITLAB-CICD-ASSOCIATE — GitLab Certified CI/CD Associate
+
+Resource details from the [GITLAB-CICD-ASSOCIATE guide](../guides/GITLAB-CICD-ASSOCIATE-gitlab-certified-ci-cd-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+| Resource | Access | Estimated time |
+|---|---|---:|
+| [Issuer course listing](https://university.gitlab.com/courses/gitlab-certified-cicd-associate) | Current public weighted exam map and exam terms; registration and assessment remain separate from course access. | About 20–35 minutes to annotate scope (library estimate) |
+| [GitLab CI Fundamentals Learning Path](https://university.gitlab.com/learning-paths/gitlab-ci-fundamentals-e4le) | Official self-paced path; GitLab University registration/access may be required. Five current modules cover CI, runners, reusable pipelines, complex pipelines, and registries. | 185 minutes publisher-listed for those modules (60 + 18 + 45 + 31 + 31); add notes and hands-on setup time. |
+| [GitLab CI/CD YAML syntax reference](https://docs.gitlab.com/ci/yaml/) | Public GitLab Docs. Select the sections matching variables, artifacts, and caches. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |
+| [GitLab runners](https://docs.gitlab.com/ci/runners/) | Public GitLab Docs. Use an authorized disposable runner only for hands-on work. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |
+| [GitLab container registry](https://docs.gitlab.com/user/packages/container_registry/) | Public GitLab Docs. Authentication and visibility depend on project settings. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |
+
+### GITLAB-SECURITY-ASSOCIATE — GitLab Certified Security Associate
+
+Resource details from the [GITLAB-SECURITY-ASSOCIATE guide](../guides/GITLAB-SECURITY-ASSOCIATE-gitlab-certified-security-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+| Resource | Access | Estimated time |
+|---|---|---:|
+| [Issuer course listing](https://university.gitlab.com/courses/gitlab-certified-security-associate) | Current public weighted map and a non-exhaustive scanner/policy outline; course title and exam description use slightly different credential wording. | About 20–35 minutes to annotate the 11 domains and note any unfamiliar controls (library estimate) |
+| [Introduction to Security Scanners](https://university.gitlab.com/courses/introduction-to-security-scanners) | Official self-paced course covering SAST, dependency, container, IaC, DAST, and API scanning. GitLab University registration required; the publisher assumes GitLab Fundamentals and CI/CD knowledge. | 56 minutes, including optional labs (publisher estimate); lab time varies. Course is not the full weighted exam path. |
+| [Application security testing](https://docs.gitlab.com/user/application_security/) | Public GitLab Docs. Select controls relevant to your version and deployment. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |
+| [Security policies](https://docs.gitlab.com/user/application_security/policies/) | Public GitLab Docs. Some policy types depend on GitLab tier. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |
+| [Dependency scanning](https://docs.gitlab.com/user/application_security/dependency_scanning/) | Public GitLab Docs. Confirm current tier and scanning method. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |
 
 ## AWS
 

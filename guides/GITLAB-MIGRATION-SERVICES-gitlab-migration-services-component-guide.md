@@ -86,7 +86,8 @@ No public source reviewed here provides the Congregate task sequence, scale limi
 
 This curated list is incomplete; it is not a complete list of preparation resources.
 
-- [PSE partner learning path](https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1) — **24–40 hours** is the aggregate partner path estimate across multiple components.
+- [PSE partner learning path](https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1) — The path includes the Migration Services component exam; **24–40 hours** is an aggregate program estimate and **2–3 hours** is the estimated exam-component time, not the duration of an open public course. Eligibility is restricted to GitLab staff and selected GitLab Certified Services Partners.
+- [GitLab Certified Migration Services Engineer process](https://handbook.gitlab.com/handbook/customer-experience/professional-services-engineering/gitlab-certified-migration-services-engineer/) — Restricted, experiential certification route with supervised customer work and Congregate onboarding; it is not public self-study or a general course. Review with an eligible GitLab manager or partner representative. No reliable independent study duration is published.
 - [Project export/import docs](https://docs.gitlab.com/user/project/settings/import_export/) — **about 30–60 minutes** to review the relevant constraints (library estimate; GitLab publishes no duration). This is not Congregate training.
 
 **Review status:** review-required; partner-only audience. No partner access, migration, exam or lab was performed.

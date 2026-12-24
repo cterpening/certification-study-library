@@ -1,1 +1,10 @@
-Document Claude 802ab4128ad11a64d84a3514a624b5262eb096e669a319ee0f0abc209969d36e
+Exam code: CCAO-F
+Source: https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf
+Version 1.1, effective 2026-12-07. Manual objective transcription from the current official PDF because the automated monitor reports Unknown exam guide format for this Claude PDF.
+1. Task Definition and Prompting — 15%: prompt construction; task decomposition and sequencing; prompt diagnosis and iteration.
+2. Output Evaluation and Quality Control — 20%: output evaluation and fitness for purpose; hallucination detection and verification; review depth and escalation; output adaptation and format selection.
+3. Capability, Model, and Context Selection — 15%: capability selection; model and effort selection; context and memory strategy.
+4. Workflow Design and Integration — 18%: end-to-end workflow and deliverable design; human/Claude delegation boundaries; repeatable workflow maintenance; communicating capability limits.
+5. Configuration and Knowledge Management — 15%: Project configuration; connectors and knowledge; persistent instructions; configuration degradation and troubleshooting.
+6. Responsible Use, Data Protection, and Governance — 17%: use-case appropriateness; data sensitivity and protection; policy, ethics, responsible use and diligence.
+Total: 100%.

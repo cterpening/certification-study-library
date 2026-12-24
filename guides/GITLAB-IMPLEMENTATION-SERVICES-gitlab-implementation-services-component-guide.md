@@ -89,7 +89,7 @@ The private hands-on task rubric, supported exam release, exact secure-install s
 
 This curated list is incomplete; it is not a complete list of preparation resources.
 
-- [PSE partner learning path](https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1) — **24–40 hours** is the aggregate partner path estimate across multiple components, not this component exam.
+- [PSE partner learning path](https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path-c1b1) — Authorized GitLab partners only. The path estimates **24–40 hours** across multiple components and lists **2–3 hours** for the hands-on certification exam components; neither estimate is a standalone implementation study-course duration.
 - [Installation methods](https://docs.gitlab.com/install/install_methods/) and [reference architectures](https://docs.gitlab.com/administration/reference_architectures/) — **about 1–2 hours** to compare selected sections (library estimate; GitLab publishes no course duration).
 
 **Review status:** review-required; partner-only audience. No GitLab deployment, partner training, exam, lab or customer environment was accessed.

@@ -643,7 +643,13 @@ def find_first_lab(markdown: str) -> tuple[str, str] | None:
         if not match or not re.search(r"\b(?:lab|exercise)\b", match.group(1), re.I):
             continue
         title = match.group(1).strip()
-        item = (title, markdown_slug(title))
+        explicit_anchor = re.search(r"\s+\{#([A-Za-z0-9_.:-]+)\}\s*$", title)
+        if explicit_anchor:
+            anchor = explicit_anchor.group(1)
+            title = title[: explicit_anchor.start()].rstrip()
+        else:
+            anchor = markdown_slug(title)
+        item = (title, anchor)
         if re.search(r"\b(?:lab|exercise)\s+\d+", title, re.I):
             return item
         fallback = fallback or item
