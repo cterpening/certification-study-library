@@ -106,6 +106,7 @@ Record your reasoning, assumptions and evidence before consulting the explanatio
 This curated list is not a complete list of preparation resources.
 
 - [Four-exam NGINX blueprint](https://techdocs.f5.com/dam/f5/kb/global/solutions/k29900360/NGINX%20Certification%20Blueprint.pdf) — **about 2–4 hours** to map all components (library estimate; no provider study duration). Each component’s 30-minute listing is exam time, not course time.
+- [F5 Certified! NGINX Administrator Accelerator](https://education.f5.com/courses/1139) — F5's paid, self-directed course with eight modules and hands-on labs, built from the current NGINX exam blueprints. It targets NGINX Open Source Software, not NGINX Plus. Course completion earns an F5 Accredited Administrator NGINX badge; it does not replace the four required exams for F5-CA-NGINX. **10 hours**, F5-listed; portal login required.
 - [NGINX Open Source docs](https://nginx.org/en/docs/) — **about 1–2 hours** for selected HTTP/core sections (library estimate).
 
 **VERIFY CURRENT** product releases, component prerequisites, course access and exam scheduling with F5 before relying on volatile details.

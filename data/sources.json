@@ -114232,6 +114232,160 @@
         "CCP-V"
       ],
       "notes": "Citrix authorized training provider course page; issuer exam guide names CVAD-301. Five-day instructor-led/virtual instructor-led training with labs. Provider recommends prior CVAD-201 and platform foundations; verify schedule, price, current exam eligibility and product version."
+    },
+    {
+      "id": "elastic-data-analysis-kibana-analyst",
+      "title": "Data Analysis with Kibana",
+      "url": "https://www.elastic.co/training/data-analysis-with-kibana",
+      "publisher": "Elastic",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "ELASTIC-CERTIFIED-ANALYST"
+      ],
+      "notes": "Elastic-recommended course for the Certified Analyst exam. Instructor-led duration is listed as 24 hours; account and purchase/subscription or schedule access apply. A self-paced plan is linked, but its total time is not public. Course contents were not inspected."
+    },
+    {
+      "id": "elastic-elasticsearch-engineer-course-2026",
+      "title": "Elasticsearch Engineer",
+      "url": "https://www.elastic.co/training/elasticsearch-engineer",
+      "publisher": "Elastic",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "ELASTIC-CERTIFIED-ENGINEER"
+      ],
+      "notes": "Elastic-recommended current course. Public duration conflict: course page lists 24 hours/four days while current Elastic FAQ lists updated course as 32 hours/four days. Confirm the enrolled version and access terms; contents were not inspected."
+    },
+    {
+      "id": "elastic-observability-engineer-course",
+      "title": "Elastic Observability Engineer",
+      "url": "https://www.elastic.co/training/elastic-observability-engineer",
+      "publisher": "Elastic",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "ELASTIC-CERTIFIED-OBSERVABILITY-ENGINEER"
+      ],
+      "notes": "Elastic-recommended course, listed at 24 hours/four days. Account and paid enrollment/subscription or scheduled delivery apply. A self-paced plan is linked without public total duration; contents were not inspected."
+    },
+    {
+      "id": "elastic-security-for-siem-course",
+      "title": "Elastic Security for SIEM",
+      "url": "https://www.elastic.co/training/elastic-security-for-siem",
+      "publisher": "Elastic",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "ELASTIC-CERTIFIED-SIEM-ANALYST"
+      ],
+      "notes": "Elastic-recommended 24-hour course for SIEM Analyst 8.15; some course lessons include labs. Paid enrollment/subscription and Elastic account apply. The exam is cognitive rather than performance-based; course/lab interiors were not inspected."
+    },
+    {
+      "id": "oreilly-elastic-stack-monitoring-packt-2026",
+      "title": "Elastic Stack Monitoring",
+      "url": "https://www.oreilly.com/videos/elastic-stack-monitoring/9781808089855/9781808089855-video2_1/",
+      "publisher": "Packt via O'Reilly",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "ELASTIC-CERTIFIED-OBSERVABILITY-ENGINEER"
+      ],
+      "notes": "O'Reilly listing shows 8h 59m and May 2026 publication. Broad observability context only; no current Elastic exam version or complete objective mapping stated. Membership required; course contents were not inspected."
+    },
+    {
+      "id": "dell-vxrail-operate-on-demand-package",
+      "title": "Dell VxRail Operate On Demand package",
+      "url": "https://learning.dell.com/content/dell/en-us/home/store/search.html?field=1&x=vxrail",
+      "publisher": "Dell Technologies",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "D-VXR-OE-02"
+      ],
+      "notes": "Dell listing says package prepares learners for VxRail Operate certification exams and shows 2,350 training credits. Public listing does not expose contents, aggregate duration or D-VXR-OE-02 v3-specific mapping; verify current package and regional access."
+    },
+    {
+      "id": "dell-vxrail-80-administration-course",
+      "title": "VxRail 8.0.XXX Administration (ESCPXD06622)",
+      "url": "https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESCPXD06622%26mod%3DOn+Demand+Class",
+      "publisher": "Dell Technologies",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "D-VXR-OE-02"
+      ],
+      "notes": "Dell course record lists 9 hours and current VxRail 8.0.XXX administration. It is supplemental, not explicitly mapped to D-VXR-OE-02; observed country selection showed no offering. Verify access and edition."
+    },
+    {
+      "id": "dell-cybersecurity-zero-trust-journey",
+      "title": "Dell Cybersecurity Training and Certification: Implement Zero Trust journey",
+      "url": "https://learning.dell.com/content/dell/en-us/home/training/cybersecurity.html",
+      "publisher": "Dell Technologies",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "D-ZT-DS-01"
+      ],
+      "notes": "Current Dell page links an Implement Zero Trust learning step to the Zero Trust Design Proven Professional certification. Public page does not expose a component list, duration, enrollment terms or explicit D-ZT-DS-01 version map."
+    },
+    {
+      "id": "oreilly-cczt-mindset-unlocked-2026",
+      "title": "CCZT Mindset Unlocked — Zero Trust Architecture Mastery",
+      "url": "https://www.oreilly.com/videos/cczt-mindset-unlocked/9781808082610/",
+      "publisher": "Packt via O'Reilly",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "D-ZT-DS-01"
+      ],
+      "notes": "Optional Zero Trust foundation only; course targets a CCZT badge, not Dell certification. O'Reilly page has 5h36m in its header and 4h in overview; no Dell objective mapping. Membership required and course interior not inspected."
+    },
+    {
+      "id": "f5-bigip-administrator-accelerator",
+      "title": "F5 Certified! BIG-IP Administrator Accelerator",
+      "url": "https://education.f5.com/courses/1241",
+      "publisher": "F5",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "F5-CA-BIGIP"
+      ],
+      "notes": "F5 course page lists 19h19m and five core lessons with hands-on labs; official prep resources map it to F5CAB1–F5CAB5. Completion badge is F5 Accredited Administrator, not full F5-CA-BIGIP credential. Portal login required; interiors/labs not inspected."
+    },
+    {
+      "id": "f5-nginx-administrator-accelerator",
+      "title": "F5 Certified! NGINX Administrator Accelerator",
+      "url": "https://education.f5.com/courses/1139",
+      "publisher": "F5",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "F5-CA-NGINX"
+      ],
+      "notes": "F5 lists 10 hours, eight modules and hands-on labs; current NGINX prep page points to this course. Built from OSS exam blueprints; NGINX Plus is outside scope. Course badge is F5 Accredited Administrator NGINX, separate from four-exam F5-CA-NGINX. Portal login required; contents not inspected."
     }
   ]
 }

@@ -127,6 +127,7 @@ Use synthetic, fictional or vendor sample data only. Record a baseline, one boun
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
 - [Official credential/objective page](https://www.elastic.co/training/elastic-certified-siem-analyst-exam) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Elastic Security for SIEM](https://www.elastic.co/training/elastic-security-for-siem) — Elastic's recommended 24-hour course for the 8.15 SIEM Analyst exam. It covers Stack/Fleet/Agent, ECS, Discover, dashboards, Security App and threat hunting; some lessons include labs. Elastic account and paid enrollment/subscription apply. The self-paced plan has no published total time; course contents and labs were not inspected.
 - [Elastic Security documentation](https://www.elastic.co/guide/en/security/current/getting-started.html) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
 
 Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.

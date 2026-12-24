@@ -35927,6 +35927,20 @@
       "error": "Forbidden"
     },
     {
+      "id": "dell-cybersecurity-zero-trust-journey",
+      "url": "https://learning.dell.com/content/dell/en-us/home/training/cybersecurity.html",
+      "checked_at": "2026-12-24T02:23:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.dell.com/content/dell/en-us/home/training/cybersecurity.html",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "Cyber Security & Data Protection Training | Dell Learning",
+      "canonical_url": "https://learning.dell.com/content/dell/en-us/home/training/cybersecurity.html",
+      "duration_signals": [],
+      "signal_fingerprint": "8e2c45e152abb1e5d768c199814a2884dc9b423090b21cdfce1001763b90639c",
+      "error": ""
+    },
+    {
       "id": "dell-d-dp-ds-01-official-exam-blueprint",
       "url": "https://learning.dell.com/content/dam/dell-emc/documents/en-us/DellPowerProtectSolutionsDesign_ExamDescription.pdf",
       "checked_at": "2026-12-23T03:53:32+00:00",
@@ -36667,6 +36681,34 @@
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "dell-vxrail-80-administration-course",
+      "url": "https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESCPXD06622%26mod%3DOn+Demand+Class",
+      "checked_at": "2026-12-24T02:23:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESCPXD06622%26mod%3DOn+Demand+Class",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "Course Details New | Dell Learning",
+      "canonical_url": "https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESCPXD06622%26mod%3DOn+Demand+Class",
+      "duration_signals": [],
+      "signal_fingerprint": "eab09bc78b38609d161adf343215260cd56950e2a4830145519070cc349f61bb",
+      "error": ""
+    },
+    {
+      "id": "dell-vxrail-operate-on-demand-package",
+      "url": "https://learning.dell.com/content/dell/en-us/home/store/search.html?field=1&x=vxrail",
+      "checked_at": "2026-12-24T02:23:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.dell.com/content/dell/en-us/home/store/search.html?field=1&x=vxrail",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "Search | Dell Learning",
+      "canonical_url": "https://learning.dell.com/content/dell/en-us/home/store/search.html?field=1&x=vxrail",
+      "duration_signals": [],
+      "signal_fingerprint": "86a8f16fd12e52c267ac9d8e70c905d36bb109cf8c2333a86a73b3b65c4bc249",
       "error": ""
     },
     {
@@ -42978,6 +43020,20 @@
       "error": ""
     },
     {
+      "id": "elastic-data-analysis-kibana-analyst",
+      "url": "https://www.elastic.co/training/data-analysis-with-kibana",
+      "checked_at": "2026-12-24T02:21:10+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.elastic.co/training/data-analysis-with-kibana",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Data Analysis with Kibana",
+      "canonical_url": "https://www.elastic.co/",
+      "duration_signals": [],
+      "signal_fingerprint": "8f488744458a0f328dd7c694677eaa677d5ff945d8cc3656342dd97bf034b309",
+      "error": ""
+    },
+    {
       "id": "elastic-detection-docs",
       "url": "https://www.elastic.co/guide/en/security/current/detection-engine-overview.html",
       "checked_at": "2026-12-23T18:54:35+00:00",
@@ -43048,6 +43104,20 @@
       "error": ""
     },
     {
+      "id": "elastic-elasticsearch-engineer-course-2026",
+      "url": "https://www.elastic.co/training/elasticsearch-engineer",
+      "checked_at": "2026-12-24T02:21:10+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.elastic.co/training/elasticsearch-engineer",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Elasticsearch Engineer",
+      "canonical_url": "https://www.elastic.co/",
+      "duration_signals": [],
+      "signal_fingerprint": "325b60bec7c51b365c85f0e00df25a922e3d0ade1348b1e6847cb1bbf7458a73",
+      "error": ""
+    },
+    {
       "id": "elastic-elasticsearch-explicit-mapping-b163f8c9",
       "url": "https://www.elastic.co/docs/manage-data/data-store/mapping/explicit-mapping",
       "checked_at": "2026-12-21T11:15:48+00:00",
@@ -43104,6 +43174,20 @@
       "error": ""
     },
     {
+      "id": "elastic-observability-engineer-course",
+      "url": "https://www.elastic.co/training/elastic-observability-engineer",
+      "checked_at": "2026-12-24T02:21:10+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.elastic.co/training/elastic-observability-engineer",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Elastic Observability Engineer",
+      "canonical_url": "https://www.elastic.co/",
+      "duration_signals": [],
+      "signal_fingerprint": "cdbf4be48fbb1307fce3e95099f890400e20d4f0afa5a38e7ade542462a50733",
+      "error": ""
+    },
+    {
       "id": "elastic-quickstart-for-vector-and-full-text-search-11fd8968",
       "url": "https://www.elastic.co/docs/solutions/search/get-started/quickstarts",
       "checked_at": "2026-12-21T11:15:48+00:00",
@@ -43115,6 +43199,20 @@
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "elastic-security-for-siem-course",
+      "url": "https://www.elastic.co/training/elastic-security-for-siem",
+      "checked_at": "2026-12-24T02:21:10+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.elastic.co/training/elastic-security-for-siem",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Elastic Security for SIEM",
+      "canonical_url": "https://www.elastic.co/",
+      "duration_signals": [],
+      "signal_fingerprint": "7f9a07a3c3e6cf639ea110198778ff4d2689a04553d998959296a63fa344c6ce",
       "error": ""
     },
     {
@@ -45186,6 +45284,22 @@
       "error": ""
     },
     {
+      "id": "f5-bigip-administrator-accelerator",
+      "url": "https://education.f5.com/courses/1241",
+      "checked_at": "2026-12-24T02:24:33+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://education.f5.com/courses/1241",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "F5 | Education Services Portal | F5 Certified! BIG-IP Administrator Accelerator",
+      "canonical_url": "https://education.f5.com/courses/1241",
+      "duration_signals": [
+        "19 hours 19 minutes"
+      ],
+      "signal_fingerprint": "6a4a4d533defa172852891162a100d71e937b7fbe325de101abf35ed2ea64dd3",
+      "error": ""
+    },
+    {
       "id": "f5-dns-302-blueprint-2026",
       "url": "https://techdocs.f5.com/dam/f5/kb/global/solutions/k29900360/302_-_BIG-IP_DNS_Specialist.pdf",
       "checked_at": "2026-12-23T12:57:15+00:00",
@@ -45448,6 +45562,22 @@
       "canonical_url": "https://techdocs.f5.com/404.html",
       "duration_signals": [],
       "signal_fingerprint": "8a1df0b6f672d5f80d10678c6fa937fff37103bacdea1ec5f6474c531ab08ad2",
+      "error": ""
+    },
+    {
+      "id": "f5-nginx-administrator-accelerator",
+      "url": "https://education.f5.com/courses/1139",
+      "checked_at": "2026-12-24T02:24:33+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://education.f5.com/courses/1139",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "F5 | Education Services Portal | F5 Certified! NGINX Administrator Accelerator",
+      "canonical_url": "https://education.f5.com/courses/1139",
+      "duration_signals": [
+        "10 hours"
+      ],
+      "signal_fingerprint": "2fa9747549b3b9b7025d8652c39570b2b1687c8013e2d701392c70597b487baa",
       "error": ""
     },
     {
@@ -88200,6 +88330,20 @@
       "error": "Forbidden"
     },
     {
+      "id": "oreilly-cczt-mindset-unlocked-2026",
+      "url": "https://www.oreilly.com/videos/cczt-mindset-unlocked/9781808082610/",
+      "checked_at": "2026-12-24T02:23:44+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/videos/cczt-mindset-unlocked/9781808082610/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "oreilly-certification-practice-tests",
       "url": "https://www.oreilly.com/products/certification-prep.html",
       "checked_at": "2026-10-29T02:18:25+00:00",
@@ -88392,6 +88536,20 @@
       "status": "blocked",
       "http_status": 403,
       "final_url": "https://www.oreilly.com/library/view/effective-c/9781098144778/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "oreilly-elastic-stack-monitoring-packt-2026",
+      "url": "https://www.oreilly.com/videos/elastic-stack-monitoring/9781808089855/9781808089855-video2_1/",
+      "checked_at": "2026-12-24T02:21:10+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/videos/elastic-stack-monitoring/9781808089855/9781808089855-video2_1/",
       "content_type": "",
       "page_title": "",
       "canonical_url": "",

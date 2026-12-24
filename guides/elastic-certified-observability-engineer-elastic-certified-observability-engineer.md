@@ -127,6 +127,8 @@ Use synthetic, fictional or vendor sample data only. Record a baseline, one boun
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
 - [Official credential/objective page](https://www.elastic.co/training/elastic-certified-observability-engineer-exam) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Elastic Observability Engineer](https://www.elastic.co/training/elastic-observability-engineer) — Elastic's recommended course, covering logs, metrics, APM/RUM, uptime, processing, alerting and data management. Elastic lists 24 hours/four days; account and paid enrollment/subscription or scheduled delivery may be required. The page links self-paced training, whose total time is not published. Course contents were not inspected.
+- [Elastic Stack Monitoring video course](https://www.oreilly.com/videos/elastic-stack-monitoring/9781808089855/9781808089855-video2_1/) — Packt course on O'Reilly, listed at 8 hours 59 minutes and dated May 2026. It is broad observability context, not mapped to the current Elastic exam version or a complete objective set. O'Reilly access requires membership; course contents were not inspected.
 - [Elastic Observability documentation](https://www.elastic.co/guide/en/observability/current/observability-introduction.html) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
 
 Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.

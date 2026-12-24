@@ -7314,10 +7314,12 @@ Resource details from the [D-VXR-OE-02 guide](../guides/d-vxr-oe-02-dell-vxrail-
 
 This curated starting point is not a complete list or a requirement to consume every resource.
 
-- [Dell D-VXR-OE-02 exam page](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-VXR-OE-02) — about 20–35 minutes to map the current weighted objectives and distinguish them from -01; estimate based on page review.
-- [Dell VxRail documentation index](https://www.dell.com/support/product-details/en-us/product/vxrail-appliance-series/resources/manuals) — about 45–75 minutes to identify the exact administration guide and support matrix; estimate based on navigation and focused reading. Procedures vary by release and may require account access.
-- [Dell VxRail 8.x Administration Guide](https://www.dell.com/support/manuals/en-us/vxrail-software/vxrail-8.x_admin_guide/configure-telemetry-settings-from-vxrail-manager?guid=guid-4ef13dda-2195-4889-9c7e-74b1686acd9f&lang=en-us) — about 60–90 minutes for selected monitoring and lifecycle sections; estimated reading time. Verify whether the learner's release uses the same behavior.
-- [VxRail Administration course](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ES124CPX00078%26mod%3DVirtual+Class) — Dell lists 24 hours with labs and simulations; this course was mapped to predecessor D-VXR-OE-01, not confirmed for -02. Account/paid access and applicability require verification.
+- **Estimated time: about 20–35 minutes** (guide estimate) — [Dell D-VXR-OE-02 exam page](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-VXR-OE-02) — about 20–35 minutes to map the current weighted objectives and distinguish them from -01; estimate based on page review.
+- **Estimated time: not published** — [Dell VxRail Operate On Demand package](https://learning.dell.com/content/dell/en-us/home/store/search.html?field=1&x=vxrail) — listing says it prepares learners for VxRail Operate certification exams and shows 2,350 training credits, but does not expose package components, total duration or a D-VXR-OE-02 v3 map. Verify contents, country availability and entitlement with Dell Learning before treating it as a study plan.
+- **Estimated time: 9 hours** (Dell-listed course runtime) — [VxRail 8.0.XXX Administration (ESCPXD06622)](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ESCPXD06622%26mod%3DOn+Demand+Class) — current-product supplementary learning for administration, expansion, monitoring, availability and troubleshooting. Dell's observed course record showed no offering in the selected country and did not state D-VXR-OE-02 alignment; confirm eligibility and availability.
+- **Estimated time: about 45–75 minutes** (guide estimate) — [Dell VxRail documentation index](https://www.dell.com/support/product-details/en-us/product/vxrail-appliance-series/resources/manuals) — about 45–75 minutes to identify the exact administration guide and support matrix; estimate based on navigation and focused reading. Procedures vary by release and may require account access.
+- **Estimated time: about 60–90 minutes** (guide estimate) — [Dell VxRail 8.x Administration Guide](https://www.dell.com/support/manuals/en-us/vxrail-software/vxrail-8.x_admin_guide/configure-telemetry-settings-from-vxrail-manager?guid=guid-4ef13dda-2195-4889-9c7e-74b1686acd9f&lang=en-us) — about 60–90 minutes for selected monitoring and lifecycle sections; estimated reading time. Verify whether the learner's release uses the same behavior.
+- **Estimated time: 24 hours** (historical Dell listing) — [VxRail Administration course](https://learning.dell.com/content/dell/en-us/home/store/search/course-details.html?courseID=ES124CPX00078%26mod%3DVirtual+Class) — predecessor-era course mapped to retired D-VXR-OE-01, not confirmed for current -02. Keep only as dated background if available; do not use it as the primary current route. Verify account, region and product-version fit.
 
 **VERIFY CURRENT:** Course alignment, VxRail/vSAN version support, API behavior, telemetry, firmware, network matrix, service entitlement and replacement procedures.
 
@@ -7359,11 +7361,13 @@ Resource details from the [D-ZT-DS-01 guide](../guides/d-zt-ds-01-dell-zero-trus
 
 This curated starting point is not a complete list or a requirement to consume every resource.
 
-- [Dell D-ZT-DS-01 exam page](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-ZT-DS-01) — about 20–35 minutes to map the ten weights and -01 boundary; estimate from the public page.
-- [NIST SP 800-207: Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final) — about 60–90 minutes to read core principles and architecture models; estimate. It supports general concepts, not Dell-specific scope or products.
-- [NIST SP 800-207A](https://csrc.nist.gov/pubs/sp/800/207/a/final) — about 45–75 minutes for cloud-native application access concepts; estimated and supplemental.
-- [CISA Zero Trust Maturity Model v2.0](https://www.cisa.gov/sites/default/files/2023-04/CISA_Zero_Trust_Maturity_Model_Version_2_508c.pdf) — about 60–90 minutes, estimated, to compare pillars and maturity stages. CISA frames the model for federal agencies; use as guidance, not as a Dell blueprint.
-- [Dell PowerProtect Zero Trust architecture article](https://www.dell.com/en-us/infohub/articles/dell-powerprotect-data-domain-cybersecurity-framework-and-zero-trust-architecture) — about 20–35 minutes, estimated; one product-specific design example with release-dependent behavior.
+- **Estimated time: about 20–35 minutes** (guide estimate) — [Dell D-ZT-DS-01 exam page](https://learning.dell.com/content/dell/en-us/home/certification-overview/available-exams.html?exam=D-ZT-DS-01) — about 20–35 minutes to map the ten weights and -01 boundary; estimate from the public page.
+- **Estimated time: not published** — [Dell Cybersecurity Training and Certification learning journey](https://learning.dell.com/content/dell/en-us/home/training/cybersecurity.html) — Dell's current page links an “Implement Zero Trust” learning step to the Zero Trust Design Proven Professional certification. The public page does not expose course components, total time, enrollment terms or a current D-ZT-DS-01 map; check the authenticated catalog and use official exam objectives for scope.
+- **Estimated time: 4 hours in the overview; 5 hours 36 minutes in the course header** (O'Reilly listing conflict) — [CCZT Mindset Unlocked — Zero Trust Architecture Mastery](https://www.oreilly.com/videos/cczt-mindset-unlocked/9781808082610/) — optional third-party Zero Trust foundation covering architecture, governance, planning and implementation. It is tied to a CCZT badge, not Dell's credential, and does not address Dell products or prove D-ZT-DS-01 coverage. O'Reilly membership required; verify the current runtime.
+- **Estimated time: about 60–90 minutes** (guide estimate) — [NIST SP 800-207: Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final) — about 60–90 minutes to read core principles and architecture models; estimate. It supports general concepts, not Dell-specific scope or products.
+- **Estimated time: about 45–75 minutes** (guide estimate) — [NIST SP 800-207A](https://csrc.nist.gov/pubs/sp/800/207/a/final) — about 45–75 minutes for cloud-native application access concepts; estimated and supplemental.
+- **Estimated time: about 60–90 minutes** (guide estimate) — [CISA Zero Trust Maturity Model v2.0](https://www.cisa.gov/sites/default/files/2023-04/CISA_Zero_Trust_Maturity_Model_Version_2_508c.pdf) — about 60–90 minutes, estimated, to compare pillars and maturity stages. CISA frames the model for federal agencies; use as guidance, not as a Dell blueprint.
+- **Estimated time: about 20–35 minutes** (guide estimate) — [Dell PowerProtect Zero Trust architecture article](https://www.dell.com/en-us/infohub/articles/dell-powerprotect-data-domain-cybersecurity-framework-and-zero-trust-architecture) — about 20–35 minutes, estimated; one product-specific design example with release-dependent behavior.
 
 **VERIFY CURRENT:** Identity products, AI threats and safeguards, cloud controls, service support, legal obligations and Dell product examples.
 
@@ -7675,6 +7679,7 @@ Resource details from the [F5-CA-NGINX guide](../guides/f5-ca-nginx.md#places-to
 This curated list is not a complete list of preparation resources.
 
 - [Four-exam NGINX blueprint](https://techdocs.f5.com/dam/f5/kb/global/solutions/k29900360/NGINX%20Certification%20Blueprint.pdf) — **about 2–4 hours** to map all components (library estimate; no provider study duration). Each component’s 30-minute listing is exam time, not course time.
+- [F5 Certified! NGINX Administrator Accelerator](https://education.f5.com/courses/1139) — F5's paid, self-directed course with eight modules and hands-on labs, built from the current NGINX exam blueprints. It targets NGINX Open Source Software, not NGINX Plus. Course completion earns an F5 Accredited Administrator NGINX badge; it does not replace the four required exams for F5-CA-NGINX. **10 hours**, F5-listed; portal login required.
 - [NGINX Open Source docs](https://nginx.org/en/docs/) — **about 1–2 hours** for selected HTTP/core sections (library estimate).
 
 **VERIFY CURRENT** product releases, component prerequisites, course access and exam scheduling with F5 before relying on volatile details.
@@ -7789,6 +7794,7 @@ Resource details from the [ELASTIC-CERTIFIED-ANALYST guide](../guides/elastic-ce
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
 - [Official credential/objective page](https://www.elastic.co/training/elastic-certified-analyst-exam) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Data Analysis with Kibana](https://www.elastic.co/training/data-analysis-with-kibana) — Elastic's recommended course for this exam, covering search, visualization, dashboards, maps, alerts, anomaly detection and data management. Elastic lists 24 hours for the instructor-led course; account plus purchase/subscription and schedule access apply. The page also links self-paced training, whose total time is not published. Course contents were not inspected.
 - [Kibana Discover documentation](https://www.elastic.co/guide/en/kibana/current/discover.html) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
 
 Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
@@ -7800,6 +7806,8 @@ Resource details from the [ELASTIC-CERTIFIED-OBSERVABILITY-ENGINEER guide](../gu
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
 - [Official credential/objective page](https://www.elastic.co/training/elastic-certified-observability-engineer-exam) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Elastic Observability Engineer](https://www.elastic.co/training/elastic-observability-engineer) — Elastic's recommended course, covering logs, metrics, APM/RUM, uptime, processing, alerting and data management. Elastic lists 24 hours/four days; account and paid enrollment/subscription or scheduled delivery may be required. The page links self-paced training, whose total time is not published. Course contents were not inspected.
+- [Elastic Stack Monitoring video course](https://www.oreilly.com/videos/elastic-stack-monitoring/9781808089855/9781808089855-video2_1/) — Packt course on O'Reilly, listed at 8 hours 59 minutes and dated May 2026. It is broad observability context, not mapped to the current Elastic exam version or a complete objective set. O'Reilly access requires membership; course contents were not inspected.
 - [Elastic Observability documentation](https://www.elastic.co/guide/en/observability/current/observability-introduction.html) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
 
 Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
@@ -7811,6 +7819,7 @@ Resource details from the [ELASTIC-CERTIFIED-SIEM-ANALYST guide](../guides/elast
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
 - [Official credential/objective page](https://www.elastic.co/training/elastic-certified-siem-analyst-exam) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Elastic Security for SIEM](https://www.elastic.co/training/elastic-security-for-siem) — Elastic's recommended 24-hour course for the 8.15 SIEM Analyst exam. It covers Stack/Fleet/Agent, ECS, Discover, dashboards, Security App and threat hunting; some lessons include labs. Elastic account and paid enrollment/subscription apply. The self-paced plan has no published total time; course contents and labs were not inspected.
 - [Elastic Security documentation](https://www.elastic.co/guide/en/security/current/getting-started.html) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
 
 Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
@@ -9396,6 +9405,32 @@ The exam guide recommends CVAD-301, 2402 LTSR. Confirm the actual syllabus befor
 | [Citrix Administrator Academy — monitoring and optimizing HDX](https://www.pluralsight.com/paths/citrix-administrator-academy) | Older supplementary Pluralsight content. Current access may require subscription or Citrix entitlement. The exam guide names CVAD-301 2402 LTSR as the direct current course; these 2023–24 modules may use earlier interfaces and are not a version-current replacement. | 1 h 6 min + 56 min video (provider; exercises excluded). |
 
 **Eligibility check:** The current exam guide says CCA-V is required before CCP-V; confirm the live booking rules because exam terms can change. Course attendance does not establish credential eligibility.
+
+### ELASTIC-CERTIFIED-ENGINEER — Elastic Certified Engineer
+
+Resource details from the [ELASTIC-CERTIFIED-ENGINEER guide](../guides/ELASTIC-CERTIFIED-ENGINEER-elastic-certified-engineer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official ELASTIC-CERTIFIED-ENGINEER scope](https://www.elastic.co/training/elastic-certified-engineer-exam) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Elasticsearch Engineer](https://www.elastic.co/training/elasticsearch-engineer) | Elastic's recommended course and linked self-paced plan. Account and paid enrollment/subscription or scheduled delivery may be required. Check the current version and plan access. | **Duration conflict:** the course page lists 24 hours/four days; Elastic's current training FAQ says the updated version is 32 hours/four days. Confirm the enrolled course edition with Elastic. |
+| [Quickstart for vector and full-text search](https://www.elastic.co/docs/solutions/search/get-started/quickstarts) | Public tutorial. A hosted project may require an account and incur charges. Compare the results of a sample query using full-text and vector search. Explain when an exact term matters more than semantic similarity. The tutorial includes broader search features. Confirm availability in the target release. | Under 10 minutes after setup (provider) |
+| [Elasticsearch explicit mapping](https://www.elastic.co/docs/manage-data/data-store/mapping/explicit-mapping) | Public documentation. Hands-on work requires an authorized environment. Choose field types for a timestamp, a description and an identifier. Predict how dynamic mapping might differ and identify how to inspect the actual definitions. Check syntax against the Elasticsearch release used for practice. | About 25–40 minutes for selected reading and a paper exercise (library estimate) |
+
+### F5-CA-BIGIP — F5 Certified Administrator, BIG-IP (five-exam pathway)
+
+Resource details from the [F5-CA-BIGIP guide](../guides/F5-CA-BIGIP-f5-certified-administrator-big-ip-five-exam-pathway.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official F5-CA-BIGIP scope](https://support.education.f5.com/hc/en-us/articles/37607208476059-What-is-the-F5-Certified-Administrator-BIG-IP-F5-CA-BIG-IP-certification) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [F5 Certified! BIG-IP Administrator Accelerator](https://education.f5.com/courses/1241) | Paid self-directed F5 training; portal login required. Five core lessons include hands-on labs and map to F5CAB1–F5CAB5. Completing it earns the F5 Accredited Administrator badge, not the full five-exam F5-CA-BIGIP certification. | 19 hours 19 minutes, F5 course listing (another official overview rounds to 19 hours). |
+| [BIG-IP lab — Networking, pools and virtual servers](https://clouddocs.f5.com/training/community/adc/html/class7/modules/module01.html) | Public documentation. Hands-on work requires an authorized environment. Draw the VLANs and services that connect clients to a backend pool. Distinguish client-facing addresses from individual pool members. Community lab instructions assume a prepared topology. Confirm release and environment access. | About 45–75 minutes for reading and a paper exercise (library estimate) |
+| [BIG-IP lab — Configure virtual servers and pools](https://clouddocs.f5.com/training/community/adc/html/class1/module1/lab1.html) | Public documentation. Hands-on work requires an authorized environment. Follow the web application example and predict how a round-robin pool distributes independent requests. Describe what would change if a member became unavailable. Historical lab references an instructor-provided environment. It does not establish current access or full coverage of all five exams. | About 40–60 minutes for reading and a paper exercise (library estimate) |
 
 ## AWS
 

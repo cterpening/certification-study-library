@@ -103,6 +103,7 @@ Use synthetic, fictional or vendor sample data only. Record a baseline, one boun
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
 - [Official credential/objective page](https://www.elastic.co/training/elastic-certified-analyst-exam) — authoritative scope and current details. **About 20–40 minutes** to review with the outline.
+- [Data Analysis with Kibana](https://www.elastic.co/training/data-analysis-with-kibana) — Elastic's recommended course for this exam, covering search, visualization, dashboards, maps, alerts, anomaly detection and data management. Elastic lists 24 hours for the instructor-led course; account plus purchase/subscription and schedule access apply. The page also links self-paced training, whose total time is not published. Course contents were not inspected.
 - [Kibana Discover documentation](https://www.elastic.co/guide/en/kibana/current/discover.html) — supplemental public documentation or learning. **About 1–2 hours** for relevant sections; estimate depends on prior experience.
 
 Current product versions, account/plan access and assessment terms can change. Follow the linked source and verify before practice.
