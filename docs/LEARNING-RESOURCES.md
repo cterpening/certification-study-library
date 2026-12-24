@@ -8877,49 +8877,68 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 Resource details from the [PC-MOR3-FOUNDATION guide](../guides/pc-mor3-foundation-m-o-r-foundation-3rd-edition.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-foundation-3rd-edition-774) — current scope, edition and exam details. **About 10 minutes** to review. No publisher course runtime was found in this review.
-- [PeopleCert credential family](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3) — distinguish the current family and edition. **About 10 minutes**; family listing does not replace the specific syllabus.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
 
+- [Zindiak: M_o_R V3 Foundation](https://www.zindiak.co.uk/products/m_o_r%C2%AE-v3-foundation-accredited-elearning-by-zindiak) — exact third-edition course with official eBook and exam voucher; provider advertises 14 hours total and lifetime access. Paid; verify current voucher/package terms.
+- [NILC: PRINCE2 Risk Management Foundation (M_o_R 3)](https://www.nilc.co.uk/courses/project-management/mor-management-of-risk-training/mor-foundation/) — exact M_o_R 3 route, advertised three days, eBook/exam and live or self-paced options. Current training-brand wording differs from the exam title; confirm the M_o_R 3 exam selection.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
+
+PeopleCert is transitioning some risk-management course branding to PRINCE2 Risk Management. Keep the M_o_R edition explicit and verify the exact exam at enrollment.
+
+**Related context, not exam scope:** [ISO 31000:2018 public overview](https://www.iso.org/standard/31000) — About 10 minutes; public abstract only.
 **VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
 
 ### PC-MOR3-PRACTITIONER — M_o_R Practitioner
 
 Resource details from the [PC-MOR3-PRACTITIONER guide](../guides/pc-mor3-practitioner-m-o-r-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-practitioner-776) — current scope, edition and exam details. **About 10 minutes** to review. No publisher course runtime was found in this review.
-- [PeopleCert credential family](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3) — distinguish the current family and edition. **About 10 minutes**; family listing does not replace the specific syllabus.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
 
+- [NILC: PRINCE2 Risk Management Practitioner (M_o_R 3)](https://www.nilc.co.uk/courses/project-management/mor-management-of-risk-training/mor-practitioner/) — exact third-edition course, advertised two days plus pre-course learning, official eBook and live/self-paced delivery. M_o_R Foundation (3rd edition) prerequisite; verify the current exam name and provider route.
+- [PeopleCert M_o_R Practitioner (3rd edition)](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-practitioner-776) — official current edition, prerequisite and exam reference.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
+
+PeopleCert is transitioning some risk-management course branding to PRINCE2 Risk Management. Keep the M_o_R edition explicit and verify the exact exam at enrollment.
+
+**Related context, not exam scope:** [ISO 31000:2018 public overview](https://www.iso.org/standard/31000) — About 10 minutes; public abstract only.
 **VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
 
 ### PC-MOR4-PRACTITIONER — M_o_R 4 Practitioner
 
 Resource details from the [PC-MOR4-PRACTITIONER guide](../guides/pc-mor4-practitioner-m-o-r-4-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-4-practitioner-3303) — current scope, edition and exam details. **About 10 minutes** to review. Published interactive course runtime is 10–12 hours; seat-time only.
-- [PeopleCert credential family](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3) — distinguish the current family and edition. **About 10 minutes**; family listing does not replace the specific syllabus.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
 
+- [Zindiak: M_o_R 4 Practitioner](https://zindiak.learnworlds.com/course/m-o-r-4-practitioner) — exact fourth-edition course with official eBook/materials and PeopleCert voucher; provider advertises five hours of video and 12 hours total study. Paid; confirm current package.
+- [Mentorix: Management of Risk 4 Practitioner](https://mentorix.dk/en/courses/management-of-risk-4-practitioner/) — exact M_o_R 4 course; provider advertises 4h07 of video plus 10–12 hours of eLearning. Verify current edition and access before purchase.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
+
+PeopleCert is transitioning some risk-management course branding to PRINCE2 Risk Management. Keep the M_o_R edition explicit and verify the exact exam at enrollment.
+
+**Related context, not exam scope:** [ISO 31000:2018 public overview](https://www.iso.org/standard/31000) — About 10 minutes; public abstract only; [UK Government Orange Book risk principles](https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts) — About 20 minutes; UK Government-specific context.
 **VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.
 
 ### PC-PRINCE2-7-FOUNDATION — PRINCE2 Project Management Foundation (Version 7)
 
 Resource details from the [PC-PRINCE2-7-FOUNDATION guide](../guides/pc-prince2-7-foundation-prince2-project-management-foundation-version-7.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2-7-foundation-3579) — current identity and published summary. About 10–15 minutes to review; public page only.
-- Use the current official learner guide or authorized training route for complete syllabus details; detailed materials may be paid or access controlled.
-- No third-party course or lab was validated for this limited guide.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
 
-**VERIFY CURRENT** title, edition, prerequisites, assessment format, training route, languages and regional availability directly with PeopleCert.
+- [PeopleCert-approved Pluralsight PRINCE2 certification route](https://help.pluralsight.com/hc/en-us/articles/24394198020244-PRINCE2-certification) — the Foundation Version 7 set covers Introduction, Practices and Processes; publisher runtimes total 6h19m (2h24m, 2h01m and 1h54m). Subscription/add-on and exam voucher terms apply; the cited module updates are from 2024.
+- [Advised Skills: PRINCE2 7 Foundation](https://www.advisedskills.com/project-management/prince2-7-foundation) — exact PeopleCert-accredited course; provider advertises three-day instructor-led or nine-hour eLearning options. Confirm current availability and package.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
 
 ### BCP — Besu Certified Professional
 
@@ -9883,6 +9902,94 @@ This is a curated starting point, not a complete list.
 | [Lean Enterprise Institute introduction](https://www.lean.org/the-lean-post/articles/getting-started-with-lean/) | Public supplementary Lean resource, not exam preparation. | 10–20 minutes. |
 
 **VERIFY CURRENT** syllabus, assessment, languages, eligibility and renewal details directly with PeopleCert.
+
+### PC-MSP5-FOUNDATION — MSP Foundation (5th Edition)
+
+Resource details from the [PC-MSP5-FOUNDATION guide](../guides/pc-msp5-foundation-msp-foundation-5th-edition.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
+
+- [iLEARN: MSP Foundation](https://www.innovativelearning.eu/products/msp/msp-foundation.html) — exact MSP Foundation course, provider advertises three days of classroom/distance learning and PeopleCert accreditation. Paid; confirm current delivery and package.
+- [PeopleCert MSP Foundation (5th edition)](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MSP-6/msp-foundation-5th-edition-2930) — official credential/edition reference; no course runtime was published on the page checked.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
+
+PeopleCert’s portfolio branding transition may place MSP courses under PRINCE2 Programme Management; the linked route and exam edition must still say MSP 5th edition.
+
+### PC-MSP5-PRACTITIONER — MSP Practitioner (5th Edition)
+
+Resource details from the [PC-MSP5-PRACTITIONER guide](../guides/pc-msp5-practitioner-msp-practitioner-5th-edition.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
+
+- [iLEARN: MSP Practitioner](https://www.innovativelearning.eu/products/msp/msp-practitioner.html) — exact fifth-edition route, provider advertises two classroom days and 30-day or one-year eLearning access; MSP Foundation 5th edition is the current listed prerequisite.
+- [Polychor Academy: MSP Practitioner Self Paced](https://polychor-academy.com/msp-practitioner-self-paced/) — exact self-paced course listing with official eLearning, eBook/materials and exam; provider advertises 10–12 hours. Paid; confirm package and access window.
+- [Training ByteSize: MSP Practitioner Course & Exam](https://www.trainingbytesize.com/product/msp-practitioner/) — exact PeopleCert-accredited two-day online/virtual/classroom route; provider lists six-month online access. Verify the fifth-edition exam and local terms.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
+
+PeopleCert’s portfolio branding transition may place MSP courses under PRINCE2 Programme Management; the linked route and exam edition must still say MSP 5th edition.
+
+### PC-P3O-FOUNDATION — P3O Foundation
+
+Resource details from the [PC-P3O-FOUNDATION guide](../guides/pc-p3o-foundation-p3o-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
+
+- [House of PMO / PMO Learning: P3O Foundation](https://training.houseofpmo.com/certified-pmo-courses/p3o-certifications/p3o-foundation-certification/) — exact course, provider advertises three days, two hours of pre-reading, exam and P3O manual; no prerequisite listed.
+- [PRINCE2.com: P3O Foundation training](https://www.prince2.com/uk/training/prince2-project-programme-portfolio-office-management/foundation?modality=live-virtual-classroom) — official training route. Runtime and regional schedule were not established in this review; confirm current availability.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
+
+PeopleCert’s product branding may use PRINCE2 Project, Programme and Portfolio Office Management. The `P3O-7` URL segment does not establish a numbered edition.
+
+### PC-P3O-PRACTITIONER — P3O Practitioner
+
+Resource details from the [PC-P3O-PRACTITIONER guide](../guides/pc-p3o-practitioner-p3o-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
+
+- [House of PMO / PMO Learning: P3O Practitioner](https://training.houseofpmo.com/certified-pmo-courses/p3o-certifications/p3o-practitioner-certification/) — exact Practitioner route; provider FAQ lists two days, pre-reading and exam/voucher context. P3O Foundation is required.
+- [ILX Australia: P3O Practitioner](https://www.ilxgroup.com/aus/training/prince2-project-programme-portfolio-office-management/practitioner) — exact accredited course listing; public runtime was not established here. Check region and package terms.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
+
+PeopleCert’s product branding may use PRINCE2 Project, Programme and Portfolio Office Management. The `P3O-7` URL segment does not establish a numbered edition.
+
+### PC-PRINCE2-7-PRACTITIONER — PRINCE2 Project Management Practitioner (Version 7)
+
+Resource details from the [PC-PRINCE2-7-PRACTITIONER guide](../guides/pc-prince2-7-practitioner-prince2-project-management-practitioner-version-7.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
+
+- [PeopleCert-approved Pluralsight PRINCE2 certification route](https://help.pluralsight.com/hc/en-us/articles/24394198020244-PRINCE2-certification) — the Practitioner Version 7 set contains seven practice modules; publisher-listed runtimes total 10h31m. Subscription/add-on and voucher terms apply; listed module updates are from 2024.
+- [Advised Skills: PRINCE2 7 Practitioner](https://www.advisedskills.com/project-management/prince2-7-practitioner) — exact accredited course; provider advertises two days or eight-hour eLearning and an exam package. Verify which prior credentials qualify before booking.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
+
+### PC-PRINCE2-AGILE-V2-FOUNDATION — PRINCE2 Agile Foundation (Version 2)
+
+Resource details from the [PC-PRINCE2-AGILE-V2-FOUNDATION guide](../guides/pc-prince2-agile-v2-foundation-prince2-agile-foundation-version-2.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every item.
+
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
+
+- [Pluralsight: PRINCE2 Agile Foundation (Version 2)](https://www.pluralsight.com/paths/prince2r-agile-foundation) — exact five-course path, publisher advertises eight hours plus a practice exam; recent course updates surfaced in September 2026. Subscription/add-on may be required for the full exam-voucher route.
+- [PeopleCert PRINCE2 Agile Foundation (Version 2)](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-Agile-28/prince2-agile-foundation-4074) — official credential and training route; page advertises nine hours of interactive content.
+- [B2B Learning: PRINCE2 Agile Foundation Version 2](https://www.b2blearning.eu/en/module/enetproducttopdf/view?id_product=226) — exact eLearning listing, provider advertises nine hours, one-year access and exam. Verify current package terms.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
 
 ## AWS
 

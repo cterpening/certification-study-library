@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # M_o_R 4 Practitioner Study Guide
@@ -88,11 +88,16 @@ A supplier outage threatens a critical service. Frame the context and risk crite
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-- [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-4-practitioner-3303) — current scope, edition and exam details. **About 10 minutes** to review. Published interactive course runtime is 10–12 hours; seat-time only.
-- [PeopleCert credential family](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3) — distinguish the current family and edition. **About 10 minutes**; family listing does not replace the specific syllabus.
-- Use the current official learner guide for exact terminology and complete syllabus; paid materials are not reproduced here.
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
+
+- [Zindiak: M_o_R 4 Practitioner](https://zindiak.learnworlds.com/course/m-o-r-4-practitioner) — exact fourth-edition course with official eBook/materials and PeopleCert voucher; provider advertises five hours of video and 12 hours total study. Paid; confirm current package.
+- [Mentorix: Management of Risk 4 Practitioner](https://mentorix.dk/en/courses/management-of-risk-4-practitioner/) — exact M_o_R 4 course; provider advertises 4h07 of video plus 10–12 hours of eLearning. Verify current edition and access before purchase.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
+
+PeopleCert’s staged product branding may label some training PRINCE2 Risk Management. The issuer says existing exam and certificate names remain M_o_R until a major update. This guide targets M_o_R 4 Practitioner; verify the course is for that exact exam.
 
 **Related context, not exam scope:** [ISO 31000:2018 public overview](https://www.iso.org/standard/31000) — About 10 minutes; public abstract only; [UK Government Orange Book risk principles](https://www.gov.uk/government/publications/orange-book/the-orange-book-management-of-risk-principles-and-concepts) — About 20 minutes; UK Government-specific context.
 **VERIFY CURRENT** edition, prerequisite, assessment, language, training proof and regional availability directly with PeopleCert.

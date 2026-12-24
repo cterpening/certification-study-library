@@ -89367,7 +89367,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-MOR3-FOUNDATION"
       ],
@@ -89381,7 +89381,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-MOR3-PRACTITIONER"
       ],
@@ -89395,7 +89395,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-MOR4-PRACTITIONER"
       ],
@@ -89409,7 +89409,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-MSP5-FOUNDATION"
       ],
@@ -89423,7 +89423,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-MSP5-PRACTITIONER"
       ],
@@ -89437,7 +89437,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-P3O-FOUNDATION"
       ],
@@ -89451,7 +89451,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-P3O-PRACTITIONER"
       ],
@@ -89465,7 +89465,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-PRINCE2-7-FOUNDATION"
       ],
@@ -89479,7 +89479,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-PRINCE2-7-PRACTITIONER"
       ],
@@ -89493,7 +89493,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PC-PRINCE2-AGILE-V2-FOUNDATION"
       ],
@@ -115564,6 +115564,286 @@
         "PC-MOP-PRACTITIONER"
       ],
       "notes": "December 2022, 180 pages, displayed reading time 6h55m. Includes a MoP chapter and wider framework context; supplemental background, not a current MoP exam syllabus or substitute for official material."
+    },
+    {
+      "id": "pc36-zindiak-mor3-foundation",
+      "title": "M_o_R V3 Foundation (Online Training, Exam and eBook)",
+      "url": "https://www.zindiak.co.uk/products/m_o_r%C2%AE-v3-foundation-accredited-elearning-by-zindiak",
+      "publisher": "Zindiak",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MOR3-FOUNDATION"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-nilc-mor3-foundation",
+      "title": "PRINCE2 Risk Management Foundation (M_o_R 3)",
+      "url": "https://www.nilc.co.uk/courses/project-management/mor-management-of-risk-training/mor-foundation/",
+      "publisher": "NILC",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MOR3-FOUNDATION"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-nilc-mor3-practitioner",
+      "title": "PRINCE2 Risk Management Practitioner (M_o_R 3)",
+      "url": "https://www.nilc.co.uk/courses/project-management/mor-management-of-risk-training/mor-practitioner/",
+      "publisher": "NILC",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MOR3-PRACTITIONER"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-zindiak-mor4-practitioner",
+      "title": "M_o_R 4 Practitioner",
+      "url": "https://zindiak.learnworlds.com/course/m-o-r-4-practitioner",
+      "publisher": "Zindiak",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MOR4-PRACTITIONER"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-mentorix-mor4-practitioner",
+      "title": "Management of Risk 4 Practitioner",
+      "url": "https://mentorix.dk/en/courses/management-of-risk-4-practitioner/",
+      "publisher": "Mentorix",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MOR4-PRACTITIONER"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-ilearn-msp-foundation",
+      "title": "MSP Foundation",
+      "url": "https://www.innovativelearning.eu/products/msp/msp-foundation.html",
+      "publisher": "iLEARN / Innovative Learning",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MSP5-FOUNDATION"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-ilearn-msp-practitioner",
+      "title": "MSP Practitioner",
+      "url": "https://www.innovativelearning.eu/products/msp/msp-practitioner.html",
+      "publisher": "iLEARN / Innovative Learning",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MSP5-PRACTITIONER"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-polychor-msp-practitioner",
+      "title": "MSP Practitioner Self Paced",
+      "url": "https://polychor-academy.com/msp-practitioner-self-paced/",
+      "publisher": "Polychor Academy",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MSP5-PRACTITIONER"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-trainingbytesize-msp-practitioner",
+      "title": "MSP Practitioner Course & Exam",
+      "url": "https://www.trainingbytesize.com/product/msp-practitioner/",
+      "publisher": "Training ByteSize",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-MSP5-PRACTITIONER"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-pmo-p3o-foundation",
+      "title": "P3O Foundation Certification",
+      "url": "https://training.houseofpmo.com/certified-pmo-courses/p3o-certifications/p3o-foundation-certification/",
+      "publisher": "House of PMO / PMO Learning",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-P3O-FOUNDATION"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-prince2com-p3o-foundation",
+      "title": "P3O Foundation Training",
+      "url": "https://www.prince2.com/uk/training/prince2-project-programme-portfolio-office-management/foundation?modality=live-virtual-classroom",
+      "publisher": "PRINCE2.com / PeopleCert",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-P3O-FOUNDATION"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-pmo-p3o-practitioner",
+      "title": "P3O Practitioner Certification",
+      "url": "https://training.houseofpmo.com/certified-pmo-courses/p3o-certifications/p3o-practitioner-certification/",
+      "publisher": "House of PMO / PMO Learning",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-P3O-PRACTITIONER"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-ilx-p3o-practitioner",
+      "title": "P3O Practitioner",
+      "url": "https://www.ilxgroup.com/aus/training/prince2-project-programme-portfolio-office-management/practitioner",
+      "publisher": "ILX Group",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-P3O-PRACTITIONER"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-pluralsight-prince2-catalog",
+      "title": "PRINCE2 certification learning path and add-on",
+      "url": "https://help.pluralsight.com/hc/en-us/articles/24394198020244-PRINCE2-certification",
+      "publisher": "Pluralsight",
+      "authority_class": 2,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-PRINCE2-7-FOUNDATION"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-pluralsight-prince2-processes",
+      "title": "Processes: PRINCE2 7 Foundation",
+      "url": "https://www.pluralsight.com/courses/processes-prince2-7-foundation",
+      "publisher": "Pluralsight",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-PRINCE2-7-FOUNDATION"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-advisedskills-prince2-foundation",
+      "title": "PRINCE2 7 Foundation",
+      "url": "https://www.advisedskills.com/project-management/prince2-7-foundation",
+      "publisher": "Advised Skills",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-PRINCE2-7-FOUNDATION"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-advisedskills-prince2-practitioner",
+      "title": "PRINCE2 7 Practitioner",
+      "url": "https://www.advisedskills.com/project-management/prince2-7-practitioner",
+      "publisher": "Advised Skills",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-PRINCE2-7-PRACTITIONER"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-trainingbytesize-prince2-practitioner",
+      "title": "PRINCE2 Practitioner Course",
+      "url": "https://www.trainingbytesize.com/product/prince2-practitioner-course/?platform=online",
+      "publisher": "Training ByteSize",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-PRINCE2-7-PRACTITIONER"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-pluralsight-prince2-agile",
+      "title": "PRINCE2 Agile Foundation",
+      "url": "https://www.pluralsight.com/paths/prince2r-agile-foundation",
+      "publisher": "Pluralsight",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-PRINCE2-AGILE-V2-FOUNDATION"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
+    },
+    {
+      "id": "pc36-b2b-prince2-agile",
+      "title": "PRINCE2 Agile Foundation Version 2",
+      "url": "https://www.b2blearning.eu/en/module/enetproducttopdf/view?id_product=226",
+      "publisher": "B2B Learning",
+      "authority_class": 2,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-PRINCE2-AGILE-V2-FOUNDATION"
+      ],
+      "notes": "Exact course/credential-level listing checked in public research. Provider-reported runtime, course scope and package terms are not independently guaranteed; verify current edition, access, region, prerequisites, accreditation and exam terms before booking."
     }
   ]
 }

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # P3O Practitioner Study Guide
@@ -87,11 +87,13 @@ A programme or office reports progress, but the outcome or decision quality is w
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/P3O-7/p3o-practitioner-800) | Public scope and candidate information. | About 10–15 minutes to review the page; estimate is based on public-page inspection, not study time. |
-| Current official learner guide / authorized training | May be paid or access controlled; use for full edition-specific syllabus. | About 10–15 minutes to inspect package details; estimate is based on the public product page, not course runtime. |
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
 
-**VERIFY CURRENT** edition, prerequisite, assessment, training and regional terms directly with PeopleCert.
+- [House of PMO / PMO Learning: P3O Practitioner](https://training.houseofpmo.com/certified-pmo-courses/p3o-certifications/p3o-practitioner-certification/) — exact Practitioner route; provider FAQ lists two days, pre-reading and exam/voucher context. P3O Foundation is required.
+- [ILX Australia: P3O Practitioner](https://www.ilxgroup.com/aus/training/prince2-project-programme-portfolio-office-management/practitioner) — exact accredited course listing; public runtime was not established here. Check region and package terms.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
+
+PeopleCert’s staged product branding may use PRINCE2 Project, Programme and Portfolio Office Management for related training. The current credential remains P3O Practitioner; `P3O-7` in the URL does not establish a numbered edition.

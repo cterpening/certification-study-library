@@ -93436,6 +93436,346 @@
       "error": ""
     },
     {
+      "id": "pc36-advisedskills-prince2-foundation",
+      "url": "https://www.advisedskills.com/project-management/prince2-7-foundation",
+      "checked_at": "2026-12-24T15:35:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://advisedskills.com/products/prince2-7-foundation",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "PRINCE2® Project Management Foundation (Version 7) Course",
+      "canonical_url": "https://advisedskills.com/products/prince2-7-foundation",
+      "duration_signals": [
+        "60 minutes",
+        "9 hours"
+      ],
+      "signal_fingerprint": "2ae063b72ef3ac966df36afc3e713242b9c403642dc96997354319426ebbc5a7",
+      "error": ""
+    },
+    {
+      "id": "pc36-advisedskills-prince2-practitioner",
+      "url": "https://www.advisedskills.com/project-management/prince2-7-practitioner",
+      "checked_at": "2026-12-24T15:35:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://advisedskills.com/products/prince2-7-practitioner",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "PRINCE2® Project Management Practitioner (Version 7) Course",
+      "canonical_url": "https://advisedskills.com/products/prince2-7-practitioner",
+      "duration_signals": [
+        "150 minutes",
+        "8 hours"
+      ],
+      "signal_fingerprint": "eb6af9cafad8a975e8bea54dd4a8c384ec6a05249e673a53bf36502d88fcc755",
+      "error": ""
+    },
+    {
+      "id": "pc36-b2b-prince2-agile",
+      "url": "https://www.b2blearning.eu/en/module/enetproducttopdf/view?id_product=226",
+      "checked_at": "2026-12-24T15:35:46+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.b2blearning.eu/en/module/enetproducttopdf/view?id_product=226",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "pc36-ilearn-msp-foundation",
+      "url": "https://www.innovativelearning.eu/products/msp/msp-foundation.html",
+      "checked_at": "2026-12-24T15:35:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.innovativelearning.eu/products/msp/msp-foundation.html",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "MSP Foundation (Programme Management) training courses and certification",
+      "canonical_url": "https://www.innovativelearning.eu/products/msp/msp-foundation.html",
+      "duration_signals": [
+        "24 hours",
+        "48 hours",
+        "60 minutes"
+      ],
+      "signal_fingerprint": "2f4180be9f24b8f61931883deeca5b7b970b179ecff608cbb5d76ed0d8af52be",
+      "error": ""
+    },
+    {
+      "id": "pc36-ilearn-msp-practitioner",
+      "url": "https://www.innovativelearning.eu/products/msp/msp-practitioner.html",
+      "checked_at": "2026-12-24T15:35:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.innovativelearning.eu/products/msp/msp-practitioner.html",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "MSP Practitioner (Programme Management) training courses and certification",
+      "canonical_url": "https://www.innovativelearning.eu/products/msp/msp-practitioner.html",
+      "duration_signals": [
+        "24 hours",
+        "48 hours"
+      ],
+      "signal_fingerprint": "f7a1c4ddccb6a1bfd038220251ad131e45d5fe12cfd1c91486c8776011809729",
+      "error": ""
+    },
+    {
+      "id": "pc36-ilx-p3o-practitioner",
+      "url": "https://www.ilxgroup.com/aus/training/prince2-project-programme-portfolio-office-management/practitioner",
+      "checked_at": "2026-12-24T15:35:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.ilxgroup.com/aus/training/prince2-project-programme-portfolio-office-management/practitioner",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "P3O Practitioner Training",
+      "canonical_url": "https://www.ilxgroup.com/aus/training/prince2-project-programme-portfolio-office-management/practitioner",
+      "duration_signals": [
+        "150 minutes"
+      ],
+      "signal_fingerprint": "557b47095b4044966038ba2a510daf061a32d225dfa6ec08d4f20e424e2b6c89",
+      "error": ""
+    },
+    {
+      "id": "pc36-mentorix-mor4-practitioner",
+      "url": "https://mentorix.dk/en/courses/management-of-risk-4-practitioner/",
+      "checked_at": "2026-12-24T15:35:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://mentorix.dk/en/courses/management-of-risk-4-practitioner/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Management of Risk (M_o_R®) 4 Practitioner | Online Course | Mentorix",
+      "canonical_url": "https://mentorix.dk/en/courses/management-of-risk-4-practitioner/",
+      "duration_signals": [
+        "12 hours",
+        "135 minutes",
+        "4 hours 7 min",
+        "4 hours 7 minutes",
+        "40 hours"
+      ],
+      "signal_fingerprint": "d6c697f9fcbd97b304004de6f1d6f4c7630866cb28c767947841b2b976cc40a4",
+      "error": ""
+    },
+    {
+      "id": "pc36-nilc-mor3-foundation",
+      "url": "https://www.nilc.co.uk/courses/project-management/mor-management-of-risk-training/mor-foundation/",
+      "checked_at": "2026-12-24T15:35:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.nilc.co.uk/courses/project-management/mor-management-of-risk-training/mor-foundation/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Management of Risk Foundation (M_o_R®) 3rd Edition (PRINCE2 Risk Management)",
+      "canonical_url": "https://www.nilc.co.uk/courses/project-management/mor-management-of-risk-training/mor-foundation/",
+      "duration_signals": [
+        "60 minutes"
+      ],
+      "signal_fingerprint": "412534924a5f4974524ac1ff7163fefb6ef6e2f7d518366675383adaa9231008",
+      "error": ""
+    },
+    {
+      "id": "pc36-nilc-mor3-practitioner",
+      "url": "https://www.nilc.co.uk/courses/project-management/mor-management-of-risk-training/mor-practitioner/",
+      "checked_at": "2026-12-24T15:35:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.nilc.co.uk/courses/project-management/mor-management-of-risk-training/mor-practitioner/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Management of Risk Practitioner (M_o_R®) Version 4 (PRINCE2 Risk Management)",
+      "canonical_url": "https://www.nilc.co.uk/courses/project-management/mor-management-of-risk-training/mor-practitioner/",
+      "duration_signals": [
+        "180 minutes"
+      ],
+      "signal_fingerprint": "1699f09daf64c88ce74ea8b2f76e256c615594751b2ba31ce74618c93d2a3e28",
+      "error": ""
+    },
+    {
+      "id": "pc36-pluralsight-prince2-agile",
+      "url": "https://www.pluralsight.com/paths/prince2r-agile-foundation",
+      "checked_at": "2026-12-24T15:35:46+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.pluralsight.com/paths/prince2r-agile-foundation",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "PRINCE2® Agile Foundation",
+      "canonical_url": "https://www.pluralsight.com/paths/prince2r-agile-foundation",
+      "duration_signals": [],
+      "signal_fingerprint": "39362ea3f9ad27064e847cce4a8a7ea4c3e781562e1656a09ca6cb76d0a9028d",
+      "error": ""
+    },
+    {
+      "id": "pc36-pluralsight-prince2-catalog",
+      "url": "https://help.pluralsight.com/hc/en-us/articles/24394198020244-PRINCE2-certification",
+      "checked_at": "2026-12-24T15:35:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.pluralsight.com/hc/en-us/articles/24394198020244-PRINCE2-certification",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "PRINCE2® certification",
+      "canonical_url": "https://help.pluralsight.com/hc/en-us/articles/24394198020244-PRINCE2-certification",
+      "duration_signals": [],
+      "signal_fingerprint": "7265f96442900f066a1f14157d2360dc03d4ad0cb77cedb26cf310bfd8ddfb7f",
+      "error": ""
+    },
+    {
+      "id": "pc36-pluralsight-prince2-processes",
+      "url": "https://www.pluralsight.com/courses/processes-prince2-7-foundation",
+      "checked_at": "2026-12-24T15:35:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.pluralsight.com/courses/processes-prince2-7-foundation",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "PRINCE2® 7 Foundation: Processes",
+      "canonical_url": "https://www.pluralsight.com/courses/processes-prince2-7-foundation",
+      "duration_signals": [],
+      "signal_fingerprint": "b4f1a9a860ce4c4c25d46e93ad571f81d6ccdc24dd5a54375b8b6d91c5b8bc45",
+      "error": ""
+    },
+    {
+      "id": "pc36-pmo-p3o-foundation",
+      "url": "https://training.houseofpmo.com/certified-pmo-courses/p3o-certifications/p3o-foundation-certification/",
+      "checked_at": "2026-12-24T15:35:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.houseofpmo.com/certified-pmo-courses/p3o-certifications/p3o-foundation-certification/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "P3O Foundation Training from PMO Learning - Classroom and Virtual",
+      "canonical_url": "https://training.houseofpmo.com/certified-pmo-courses/p3o-certifications/p3o-foundation-certification/",
+      "duration_signals": [
+        "1 hour",
+        "2 hours",
+        "60 minutes"
+      ],
+      "signal_fingerprint": "da98ad8e70a4d918d94f9b97d82a99ff1068907c1ede88fe1aaf3b950bf2751b",
+      "error": ""
+    },
+    {
+      "id": "pc36-pmo-p3o-practitioner",
+      "url": "https://training.houseofpmo.com/certified-pmo-courses/p3o-certifications/p3o-practitioner-certification/",
+      "checked_at": "2026-12-24T15:35:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://training.houseofpmo.com/certified-pmo-courses/p3o-certifications/p3o-practitioner-certification/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "P3O Practitioner Training from PMO Learning - Classroom and Virtual",
+      "canonical_url": "https://training.houseofpmo.com/certified-pmo-courses/p3o-certifications/p3o-practitioner-certification/",
+      "duration_signals": [
+        "2 hour 30 minutes",
+        "2 hours"
+      ],
+      "signal_fingerprint": "bd3bdbd2d186ba076f9c81781e77a053e82537edb902a14ef7ae8387f038a29e",
+      "error": ""
+    },
+    {
+      "id": "pc36-polychor-msp-practitioner",
+      "url": "https://polychor-academy.com/msp-practitioner-self-paced/",
+      "checked_at": "2026-12-24T15:35:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://polychor-academy.com/msp-practitioner-self-paced/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "MSP Practitioner 5th edition | Self-Paced eLearning",
+      "canonical_url": "https://polychor-academy.com/msp-practitioner-self-paced/",
+      "duration_signals": [
+        "12 hours",
+        "150 minutes"
+      ],
+      "signal_fingerprint": "43f4a2a5365a89f40e47cf8d39d74183d03f0c8cd53d2e6afd3d7295f1ed07ab",
+      "error": ""
+    },
+    {
+      "id": "pc36-prince2com-p3o-foundation",
+      "url": "https://www.prince2.com/uk/training/prince2-project-programme-portfolio-office-management/foundation?modality=live-virtual-classroom",
+      "checked_at": "2026-12-24T15:35:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.prince2.com/usa/training/prince2-project-programme-portfolio-office-management/foundation?modality=live-virtual-classroom",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "P3O® Foundation Training Course",
+      "canonical_url": "https://www.prince2.com/usa/training/prince2-project-programme-portfolio-office-management/foundation",
+      "duration_signals": [
+        "18 hours",
+        "75 minutes"
+      ],
+      "signal_fingerprint": "a341b2aafb1a8ce974c4e9b607c42ef0eb955c95bd77de00bb5a65ea4e99d0a8",
+      "error": ""
+    },
+    {
+      "id": "pc36-trainingbytesize-msp-practitioner",
+      "url": "https://www.trainingbytesize.com/product/msp-practitioner/",
+      "checked_at": "2026-12-24T15:35:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.trainingbytesize.com/product/msp-practitioner/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "PRINCE2® Programme Management (MSP®) Practitioner Course",
+      "canonical_url": "https://www.trainingbytesize.com/product/msp-practitioner/",
+      "duration_signals": [
+        "10 hours",
+        "15 hours",
+        "15 minutes",
+        "2 hours 30 minutes",
+        "2hrs 30mins",
+        "48 hours"
+      ],
+      "signal_fingerprint": "7ebdca2341ae63506a2da37a1a29da8eaeb348647ec1f451fc497501c0d0f0b8",
+      "error": ""
+    },
+    {
+      "id": "pc36-trainingbytesize-prince2-practitioner",
+      "url": "https://www.trainingbytesize.com/product/prince2-practitioner-course/?platform=online",
+      "checked_at": "2026-12-24T15:35:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.trainingbytesize.com/product/prince2-practitioner-course/?platform=online",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "PRINCE2® Practitioner Course UK (PRINCE2 7) | Online, Virtual & Classroom | Exam Included | PeopleCert Accredited | Training ByteSize",
+      "canonical_url": "https://www.trainingbytesize.com/product/prince2-practitioner-course/",
+      "duration_signals": [
+        "15 hours",
+        "15 minutes",
+        "150 minutes",
+        "2.5 hours",
+        "2hrs 30mins"
+      ],
+      "signal_fingerprint": "311dc4c4cd5d1042fbfbe2f4ac36a8fecba39d8a88412af74362ff4211e40c92",
+      "error": ""
+    },
+    {
+      "id": "pc36-zindiak-mor3-foundation",
+      "url": "https://www.zindiak.co.uk/products/m_o_r%C2%AE-v3-foundation-accredited-elearning-by-zindiak",
+      "checked_at": "2026-12-24T15:35:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.zindiak.co.uk/products/m_o_r%C2%AE-v3-foundation-accredited-elearning-by-zindiak",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "M_o_R® 3 Foundation accredited eLearning by Zindiak",
+      "canonical_url": "https://www.zindiak.co.uk/products/m_o_r%c2%ae-v3-foundation-accredited-elearning-by-zindiak",
+      "duration_signals": [
+        "14 hours",
+        "24 hours",
+        "390 mins",
+        "60 minutes"
+      ],
+      "signal_fingerprint": "e0c7443f0b8107fc5cfb3dcb7546bb7287526700af53913cdd331454bf118823",
+      "error": ""
+    },
+    {
+      "id": "pc36-zindiak-mor4-practitioner",
+      "url": "https://zindiak.learnworlds.com/course/m-o-r-4-practitioner",
+      "checked_at": "2026-12-24T15:35:44+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://zindiak.learnworlds.com/course/m-o-r-4-practitioner",
+      "content_type": "text/html;charset=UTF-8",
+      "page_title": "M_o_R® 4 - Management of Risk Practitioner",
+      "canonical_url": "https://zindiak.learnworlds.com/course/m-o-r-4-practitioner",
+      "duration_signals": [
+        "12 hours",
+        "2 hours 15 minutes",
+        "5 hours"
+      ],
+      "signal_fingerprint": "722cf836bf11c2a7f7e081a95692c03c6d3bb226f9d0f980817f03e984bd3d33",
+      "error": ""
+    },
+    {
       "id": "pcad-31-02-syllabus",
       "url": "https://pythoninstitute.org/pcad-exam-syllabus",
       "checked_at": "2026-10-29T04:23:18+00:00",

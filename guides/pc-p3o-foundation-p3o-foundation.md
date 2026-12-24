@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # P3O Foundation Study Guide
@@ -87,11 +87,13 @@ A programme or office reports progress, but the outcome or decision quality is w
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/P3O-7/p3o-foundation-798) | Public scope and candidate information. | About 10–15 minutes to review the page; estimate is based on public-page inspection, not study time. |
-| Current official learner guide / authorized training | May be paid or access controlled; use for full edition-specific syllabus. | About 10–15 minutes to inspect package details; estimate is based on the public product page, not course runtime. |
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
 
-**VERIFY CURRENT** edition, prerequisite, assessment, training and regional terms directly with PeopleCert.
+- [House of PMO / PMO Learning: P3O Foundation](https://training.houseofpmo.com/certified-pmo-courses/p3o-certifications/p3o-foundation-certification/) — exact course, provider advertises three days, two hours of pre-reading, exam and P3O manual; no prerequisite listed.
+- [PRINCE2.com: P3O Foundation training](https://www.prince2.com/uk/training/prince2-project-programme-portfolio-office-management/foundation?modality=live-virtual-classroom) — official training route. Runtime and regional schedule were not established in this review; confirm current availability.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
+
+PeopleCert’s staged product branding may use PRINCE2 Project, Programme and Portfolio Office Management for related training. The current credential remains P3O Foundation; `P3O-7` in the URL does not establish a numbered edition.

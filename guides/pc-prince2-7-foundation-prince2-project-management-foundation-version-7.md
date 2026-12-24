@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # PRINCE2 Project Management Foundation (Version 7) Study Guide
@@ -117,13 +117,11 @@ Practice: distinguish a measured sustainability result from a forecast and state
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2-7-foundation-3579) | Public current identity and scope summary. | About 10–15 minutes to review the page; estimate is based on page length, not study time. |
-| Current official learner guide or authorized training route | Paid or access controlled; use for full syllabus and edition terminology. | About 10–15 minutes to inspect package details, based on the public product page, not course runtime. |
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
 
-No third-party course or lab was validated for this limited guide.
+- [PeopleCert-approved Pluralsight PRINCE2 certification route](https://help.pluralsight.com/hc/en-us/articles/24394198020244-PRINCE2-certification) — the Foundation Version 7 set covers Introduction, Practices and Processes; publisher runtimes total 6h19m (2h24m, 2h01m and 1h54m). Subscription/add-on and exam voucher terms apply; the cited module updates are from 2024.
+- [Advised Skills: PRINCE2 7 Foundation](https://www.advisedskills.com/project-management/prince2-7-foundation) — exact PeopleCert-accredited course; provider advertises three-day instructor-led or nine-hour eLearning options. Confirm current availability and package.
 
-**VERIFY CURRENT** title, edition, prerequisites, assessment format, training route, languages and regional availability directly with PeopleCert.
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.

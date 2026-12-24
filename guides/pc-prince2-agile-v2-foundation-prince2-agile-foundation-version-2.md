@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # PRINCE2 Agile Foundation (Version 2) Study Guide
@@ -127,13 +127,12 @@ Track more than work completed: review user task success, unresolved accessibili
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-Agile-28/prince2-agile-foundation-4074) | Public current identity and scope summary. | About 10–15 minutes to review the page; estimate is based on page length, not study time. |
-| Current official learner guide or authorized training route | Paid or access controlled; use for full syllabus and edition terminology. | About 10–15 minutes to inspect package details, based on the public product page, not course runtime. |
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
 
-No third-party course or lab was validated for this limited guide.
+- [Pluralsight: PRINCE2 Agile Foundation (Version 2)](https://www.pluralsight.com/paths/prince2r-agile-foundation) — exact five-course path, publisher advertises eight hours plus a practice exam; recent course updates surfaced in September 2026. Subscription/add-on may be required for the full exam-voucher route.
+- [PeopleCert PRINCE2 Agile Foundation (Version 2)](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-Agile-28/prince2-agile-foundation-4074) — official credential and training route; page advertises nine hours of interactive content.
+- [B2B Learning: PRINCE2 Agile Foundation Version 2](https://www.b2blearning.eu/en/module/enetproducttopdf/view?id_product=226) — exact eLearning listing, provider advertises nine hours, one-year access and exam. Verify current package terms.
 
-**VERIFY CURRENT** title, edition, prerequisites, assessment format, training route, languages and regional availability directly with PeopleCert.
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.

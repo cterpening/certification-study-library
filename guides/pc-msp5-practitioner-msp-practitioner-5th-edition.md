@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # MSP Practitioner (5th Edition) Study Guide
@@ -87,11 +87,14 @@ A programme or office reports progress, but the outcome or decision quality is w
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list or a requirement to consume every item.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MSP-6/msp-practitioner-5th-edition-2932) | Public scope and candidate information. | About 10–15 minutes to review the page; estimate is based on public-page inspection, not study time. |
-| Current official learner guide / authorized training | May be paid or access controlled; use for full edition-specific syllabus. | About 10–15 minutes to inspect package details; estimate is based on the public product page, not course runtime. |
+- **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
 
-**VERIFY CURRENT** edition, prerequisite, assessment, training and regional terms directly with PeopleCert.
+- [iLEARN: MSP Practitioner](https://www.innovativelearning.eu/products/msp/msp-practitioner.html) — exact fifth-edition route, provider advertises two classroom days and 30-day or one-year eLearning access; MSP Foundation 5th edition is the current listed prerequisite.
+- [Polychor Academy: MSP Practitioner Self Paced](https://polychor-academy.com/msp-practitioner-self-paced/) — exact self-paced course listing with official eLearning, eBook/materials and exam; provider advertises 10–12 hours. Paid; confirm package and access window.
+- [Training ByteSize: MSP Practitioner Course & Exam](https://www.trainingbytesize.com/product/msp-practitioner/) — exact PeopleCert-accredited two-day online/virtual/classroom route; provider lists six-month online access. Verify the fifth-edition exam and local terms.
+
+**VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
+
+PeopleCert’s staged product branding may place some training under PRINCE2 Programme Management. The current exam/certificate remains MSP Practitioner (5th edition); verify that the course targets that edition.
