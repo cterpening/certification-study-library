@@ -21,6 +21,6 @@ Scoped source-health check covered 12 accepted new sources: 12 reachable, 0 bloc
 
 ## Validation and review state
 
-Affected guides remain `review-required`. Repository validation and the full unit suite passed (319 tests, 4 skipped). Scoped source health passed 12/12. The strict site build and generated-site validation are pending completion for this batch.
+Affected guides remain `review-required`. Repository validation and the full unit suite passed (319 tests, 4 skipped). Scoped source health passed 12/12. The strict MkDocs build completed with the repository’s existing unlisted-page warnings; generated-site validation passed.
 
 A separate fresh-context AI reviewer read all seven guides at the supplied exact hashes. The review found the newly added learning links and their scope/access/time caveats generally appropriate. It also found broader pre-existing limits in these intentionally limited topic outlines: objective treatment is brief, several key-term tables use repeated generic vocabulary and lack links to teaching passages, and the DevSecOps claims need stronger adjacent evidence. The reviewer's check binding each guide to a canonical objective-snapshot hash was blocked because this batch has no exact snapshot files for these local PeopleCert guide IDs. These content-depth and snapshot-binding findings remain open; no full guide-quality pass is claimed. The guides stay review-required, and a follow-up depth/evidence pass is still needed. No human/community review or live product/lab execution is claimed.
