@@ -955,7 +955,11 @@ def render_homepage(
         grouped[str(exam["vendor_id"])].append(exam)
 
     track_cards: list[str] = []
-    for vendor_record in visible_vendors(exams, vendors):
+    nav_vendors = sorted(
+        visible_vendors(exams, vendors),
+        key=lambda vendor_record: str(vendor_record["name"]).casefold(),
+    )
+    for vendor_record in nav_vendors:
         vendor_id = str(vendor_record["id"])
         vendor_exams = grouped.get(vendor_id, [])
         label = str(vendor_record["name"])
@@ -1080,7 +1084,11 @@ def render_catalog(
         grouped[str(exam["vendor_id"])].append(exam)
 
     sections: list[str] = []
-    for vendor_record in visible_vendors(exams, vendors):
+    nav_vendors = sorted(
+        visible_vendors(exams, vendors),
+        key=lambda vendor_record: str(vendor_record["name"]).casefold(),
+    )
+    for vendor_record in nav_vendors:
         vendor_id = str(vendor_record["id"])
         vendor = str(vendor_record["name"])
         groups = render_exam_groups(
@@ -1344,7 +1352,11 @@ def render_nav(
         "      - Browse all: exams/index.md",
     ]
 
-    for vendor_record in visible_vendors(exams, vendors):
+    nav_vendors = sorted(
+        visible_vendors(exams, vendors),
+        key=lambda vendor_record: str(vendor_record["name"]).casefold(),
+    )
+    for vendor_record in nav_vendors:
         vendor_id = str(vendor_record["id"])
         lines.append(
             f"      - {yaml_string(str(vendor_record['name']))}: exams/{vendor_id}.md"
