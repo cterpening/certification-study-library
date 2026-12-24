@@ -129,6 +129,7 @@ This is a curated starting point, not a complete list.
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-Six-Sigma-43/peoplecert-lean-six-sigma-iassc-certified-green-belt-icgb-3117) | Public summary; voucher and partner training may be paid. | 10–15 minutes to inspect, not study time. |
+| [IASSC Lean Six Sigma Body of Knowledge](https://orders.iassc.org/lean-six-sigma-body-of-knowledge/) | Official publications distinguish Black, Green and Yellow Belt topic sets, including DMAIC and supporting methods. Purchase/access may be required. It is a topic reference, not a course or a substitute for current issuer terms. | About 1–2 hours to review the relevant Green Belt sections (library estimate; not course runtime). |
 | [ASQ DMAIC overview](https://asq.org/quality-resources/dmaic) | Public supplementary resource, not an IASSC syllabus. | 20–40 minutes. |
 | [Lean Enterprise Institute introduction](https://www.lean.org/the-lean-post/articles/getting-started-with-lean/) | Public supplementary Lean resource, not exam preparation. | 10–20 minutes. |
 

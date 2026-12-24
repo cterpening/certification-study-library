@@ -8104,6 +8104,8 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 - [Official issuer page](https://www.peoplecert.org/browse-certifications/computer-skills/ECDL-19/advanced-word-processing-2405) — identity, current route and public scope. **About 20–40 minutes** for a first pass; estimate reflects the visible page and its product details.
 - [ECDL Advanced Word Processing syllabus (Greek, version 3.0)](https://www.peoplecert.org/-/media/ecdlmedia/ecdl-document/syllabi_022026/ecdl-advanced-profile/ecdl-advanced-word-processing-syllabus-el.ash) — official learning or scope context. **About 30–90 minutes** for the relevant sections; estimate is for focused reading and varies by topic.
+- [ICDL Application Essentials](https://icdl.org/digital-student/application-essentials/) and [syllabus v1.0](https://icdl.org/wp-content/uploads/2024/01/ICDL-Application-Essentials-Syllabus-1.0.pdf) — current broader document-creation and formatting context. This is not an advanced word-processing course and does not establish equivalence to the ECDL Advanced syllabus. **About 30–45 minutes** to review the public syllabus (library estimate; course runtime not stated).
+- [Microsoft Support: Try it with templates](https://support.microsoft.com/en-gb/office/foundations-experiences/try-it-with-templates?nochrome=true) — free guided Word and PowerPoint template practice across Microsoft 365 and older releases. It is brief basic practice, not comprehensive advanced Word preparation. **About 30–60 minutes** to complete one selected walkthrough (library estimate).
 
 Check language, regional access, product version and assessment terms directly with the issuer before enrolling.
 
@@ -9662,6 +9664,137 @@ This curated starting point is not a complete list. **VERIFY CURRENT** access, v
 | [Official NCP-BC 7.5 objectives and NBCA course](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-business-continuity) | Public issuer page. NBCA is recommended; current enrollment model and duration were not verified. | About 30–45 minutes to map the objectives and draft a tabletop (library estimate). |
 | [Nutanix Business Continuity Administration (NBCA)](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-business-continuity-administration) | Official course page explicitly lists NCP-BC as related. Covers BCDR requirements, snapshots/recovery points, DR orchestration, hybrid/multicloud recovery, and BCDR operations/troubleshooting. It does not replace release-matched docs or product practice. | 16 hours self-paced (provider listing). |
 | [Nutanix product documentation](https://portal.nutanix.com/page/documents/list) | Official docs index. Match BCDR, networking, storage and backup documentation to current releases; some content may require portal access. | About 25–45 minutes for one objective's docs (library estimate; excludes lab time). |
+
+### PC-DS-DATA-ANALYST — PeopleCert Data Science Data Analyst
+
+Resource details from the [PC-DS-DATA-ANALYST guide](../guides/pc-ds-data-analyst-peoplecert-data-science-data-analyst.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/Data-Science/PeopleCert-Data-Science-53/peoplecert-data-science-data-analyst-3568) | Public current identity and scope summary. | About 10–15 minutes to review the page; estimate is based on page length, not study time. |
+| Current official learner guide or authorized training route | Paid or access controlled; use for full syllabus and edition terminology. | About 10–15 minutes to inspect package details, based on the public product page, not course runtime. |
+
+No third-party course or lab was validated for this limited guide.
+
+**VERIFY CURRENT** title, edition, prerequisites, assessment format, training route, languages and regional availability directly with PeopleCert.
+
+### PC-DS-FOUNDATION — PeopleCert Data Science Foundation
+
+Resource details from the [PC-DS-FOUNDATION guide](../guides/pc-ds-foundation-peoplecert-data-science-foundation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/Data-Science/PeopleCert-Data-Science-53/peoplecert-data-science-foundation-3566) | Public current identity and scope summary. | About 10–15 minutes to review the page; estimate is based on page length, not study time. |
+| Current official learner guide or authorized training route | Paid or access controlled; use for full syllabus and edition terminology. | About 10–15 minutes to inspect package details, based on the public product page, not course runtime. |
+
+No third-party course or lab was validated for this limited guide.
+
+**VERIFY CURRENT** title, edition, prerequisites, assessment format, training route, languages and regional availability directly with PeopleCert.
+
+### PC-ECDL-COMPUTER-ESSENTIALS — ECDL Computer Essentials
+
+Resource details from the [PC-ECDL-COMPUTER-ESSENTIALS guide](../guides/pc-ecdl-computer-essentials-ecdl-computer-essentials.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/computer-skills/ECDL-19/ecdl-computer-essentials-2377) | Public module/qualification summary; candidate route may vary by location. | About 10–15 minutes for public-page review; estimate is not study time. |
+| [Linked ECDL Computer Essentials syllabus (edition 1.0, 2012; Greek PDF)](https://www.peoplecert.org/-/media/peoplecert/files/ecdl-sylabus/ecdl-icdl-computer-essentials-syllabus.pdf) | Public issuer-linked material; syllabus language/version or v8 lifecycle may need regional confirmation. | About 20–30 minutes to inspect the scope and compare it to the guide; estimate is based on the short public summary, not course runtime. |
+
+**VERIFY CURRENT** syllabus language/version, edition lifecycle, prerequisite, assessment duration and regional availability directly with PeopleCert.
+
+### PC-ECDL-PRESENTATION — ECDL Presentation
+
+Resource details from the [PC-ECDL-PRESENTATION guide](../guides/pc-ecdl-presentation-ecdl-presentation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/computer-skills/ECDL-19/presentation-2385) | Public module/qualification summary; candidate route may vary by location. | About 10–15 minutes for public-page review; estimate is not study time. |
+| [ICDL Application Essentials](https://icdl.org/digital-student/application-essentials/) and [syllabus v1.0](https://icdl.org/wp-content/uploads/2024/01/ICDL-Application-Essentials-Syllabus-1.0.pdf) | Current ICDL overview with document and presentation outcomes. It is broader/newer than this ECDL module and does not establish version equivalence. | About 30–45 minutes to review the public syllabus and mark relevant topics (library estimate; course runtime not stated). |
+| [Microsoft 365 Foundations: Word, Excel & PowerPoint](https://www.coursera.org/learn/microsoft-365-foundations-word-excel-powerpoint) | Third-party beginner course with document and presentation practice; includes Excel and is not an ICDL course. | About 3 hours (Coursera listing; access, credential and subscription terms may vary). |
+| [Linked ECDL Presentation syllabus (version 6.0, September 2017; Greek PDF)](https://www.peoplecert.org/-/media/ecdlmedia/ecdl-document/syllabi_022026/ecdl-standard-profile/ecdl_icdl_presentation_syllabus.ash) | Public issuer-linked material; syllabus language/version or v8 lifecycle may need regional confirmation. | About 20–30 minutes to inspect the scope and compare it to the guide; estimate is based on the short public summary, not course runtime. |
+
+**VERIFY CURRENT** syllabus language/version, edition lifecycle, prerequisite, assessment duration and regional availability directly with PeopleCert.
+
+### PC-IASSC-ICBB — IASSC Certified Black Belt (ICBB)
+
+Resource details from the [PC-IASSC-ICBB guide](../guides/pc-iassc-icbb-iassc-certified-black-belt-icbb.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-Six-Sigma-43/peoplecert-lean-six-sigma-iassc-certified-black-belt-icbb-3119) | Public summary; voucher and partner training may be paid. | 10–15 minutes to inspect, not study time. |
+| [IASSC Lean Six Sigma Body of Knowledge](https://orders.iassc.org/lean-six-sigma-body-of-knowledge/) | Official publications distinguish Black, Green and Yellow Belt topic sets, including DMAIC and supporting methods. Purchase/access may be required. It is a topic reference, not a course or a substitute for current issuer terms. | About 1–2 hours to review the relevant Black Belt sections (library estimate; not course runtime). |
+| [ASQ DMAIC overview](https://asq.org/quality-resources/dmaic) | Public supplementary resource, not an IASSC syllabus. | 20–40 minutes. |
+| [Lean Enterprise Institute introduction](https://www.lean.org/the-lean-post/articles/getting-started-with-lean/) | Public supplementary Lean resource, not exam preparation. | 10–20 minutes. |
+
+**VERIFY CURRENT** syllabus, assessment, languages, eligibility and renewal details directly with PeopleCert.
+
+### PC-IASSC-ICGB — IASSC Certified Green Belt (ICGB)
+
+Resource details from the [PC-IASSC-ICGB guide](../guides/pc-iassc-icgb-iassc-certified-green-belt-icgb.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-Six-Sigma-43/peoplecert-lean-six-sigma-iassc-certified-green-belt-icgb-3117) | Public summary; voucher and partner training may be paid. | 10–15 minutes to inspect, not study time. |
+| [IASSC Lean Six Sigma Body of Knowledge](https://orders.iassc.org/lean-six-sigma-body-of-knowledge/) | Official publications distinguish Black, Green and Yellow Belt topic sets, including DMAIC and supporting methods. Purchase/access may be required. It is a topic reference, not a course or a substitute for current issuer terms. | About 1–2 hours to review the relevant Green Belt sections (library estimate; not course runtime). |
+| [ASQ DMAIC overview](https://asq.org/quality-resources/dmaic) | Public supplementary resource, not an IASSC syllabus. | 20–40 minutes. |
+| [Lean Enterprise Institute introduction](https://www.lean.org/the-lean-post/articles/getting-started-with-lean/) | Public supplementary Lean resource, not exam preparation. | 10–20 minutes. |
+
+**VERIFY CURRENT** syllabus, assessment, languages, eligibility and renewal details directly with PeopleCert.
+
+### PC-IASSC-ICYB — IASSC Certified Yellow Belt (ICYB)
+
+Resource details from the [PC-IASSC-ICYB guide](../guides/pc-iassc-icyb-iassc-certified-yellow-belt-icyb.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-Six-Sigma-43/peoplecert-lean-six-sigma-iassc-certified-yellow-belt-icyb-3111) | Public summary; voucher and partner training may be paid. | 10–15 minutes to inspect, not study time. |
+| [IASSC Lean Six Sigma Body of Knowledge](https://orders.iassc.org/lean-six-sigma-body-of-knowledge/) | Official publications distinguish Black, Green and Yellow Belt topic sets, including DMAIC and supporting methods. Purchase/access may be required. It is a topic reference, not a course or a substitute for current issuer terms. | About 1–2 hours to review the relevant Yellow Belt sections (library estimate; not course runtime). |
+| [ASQ DMAIC overview](https://asq.org/quality-resources/dmaic) | Public supplementary resource, not an IASSC syllabus. | 20–40 minutes. |
+| [Lean Enterprise Institute introduction](https://www.lean.org/the-lean-post/articles/getting-started-with-lean/) | Public supplementary Lean resource, not exam preparation. | 10–20 minutes. |
+
+**VERIFY CURRENT** syllabus, assessment, languages, eligibility and renewal details directly with PeopleCert.
+
+### PC-IASSC-LEAN-EXPERT — IASSC Lean Expert
+
+Resource details from the [PC-IASSC-LEAN-EXPERT guide](../guides/pc-iassc-lean-expert-iassc-lean-expert.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-47/peoplecert-lean-iassc-certified-lean-expert-3297) | Public summary; voucher and partner training may be paid. | 10–15 minutes to inspect, not study time. |
+| [ASQ DMAIC overview](https://asq.org/quality-resources/dmaic) | Public supplementary resource, not an IASSC syllabus. | 20–40 minutes. |
+| [Lean Enterprise Institute introduction](https://www.lean.org/the-lean-post/articles/getting-started-with-lean/) | Public supplementary Lean resource, not exam preparation. | 10–20 minutes. |
+
+**VERIFY CURRENT** syllabus, assessment, languages, eligibility and renewal details directly with PeopleCert.
+
+### PC-IASSC-LEAN-LEADER — IASSC Lean Leader
+
+Resource details from the [PC-IASSC-LEAN-LEADER guide](../guides/pc-iassc-lean-leader-iassc-lean-leader.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official PeopleCert credential page](https://www.peoplecert.org/browse-certifications/Lean-Six-Sigma/IASSC-Lean-47/peoplecert-lean-iassc-certified-lean-leader-3299) | Public summary; voucher and partner training may be paid. | 10–15 minutes to inspect, not study time. |
+| [ASQ DMAIC overview](https://asq.org/quality-resources/dmaic) | Public supplementary resource, not an IASSC syllabus. | 20–40 minutes. |
+| [Lean Enterprise Institute introduction](https://www.lean.org/the-lean-post/articles/getting-started-with-lean/) | Public supplementary Lean resource, not exam preparation. | 10–20 minutes. |
+
+**VERIFY CURRENT** syllabus, assessment, languages, eligibility and renewal details directly with PeopleCert.
 
 ## AWS
 

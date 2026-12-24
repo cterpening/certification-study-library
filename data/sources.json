@@ -115050,6 +115050,65 @@
         "LIB-PC-SRE-PRACTITIONER"
       ],
       "notes": "Project guidance on metric and alert design; selected operations context, not full exam syllabus."
+    },
+    {
+      "id": "pc31-iassc-lean-six-sigma-bok",
+      "title": "IASSC Lean Six Sigma Body of Knowledge publications",
+      "url": "https://orders.iassc.org/lean-six-sigma-body-of-knowledge/",
+      "publisher": "IASSC / PeopleCert",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-IASSC-ICBB",
+        "PC-IASSC-ICGB",
+        "PC-IASSC-ICYB"
+      ],
+      "notes": "Official BOK publications distinguish Black, Green and Yellow Belt topic sets, including DMAIC and supporting methods. Purchase/access may be required; this is a scope/topic reference, not a course."
+    },
+    {
+      "id": "pc31-icdl-application-essentials",
+      "title": "ICDL Application Essentials overview and syllabus",
+      "url": "https://icdl.org/digital-student/application-essentials/",
+      "publisher": "ICDL Global",
+      "authority_class": 1,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ECDL-ADV-WORDPROCESSING",
+        "PC-ECDL-PRESENTATION"
+      ],
+      "notes": "Current broader application outcomes include document and presentation work; not an advanced Word course and not established as equivalent to legacy ECDL module editions. Linked public syllabus is v1.0 (2024)."
+    },
+    {
+      "id": "pc31-coursera-m365-foundations",
+      "title": "Microsoft 365 Foundations: Word, Excel & PowerPoint",
+      "url": "https://www.coursera.org/learn/microsoft-365-foundations-word-excel-powerpoint",
+      "publisher": "Coursera / Keith Gibson",
+      "authority_class": 3,
+      "source_type": "commercial-course",
+      "access_model": "free-account",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ECDL-PRESENTATION"
+      ],
+      "notes": "Public listing says four modules/about three hours and includes beginner Word and presentation practice. Broad Microsoft 365 course, not ICDL/ECDL prep; access, certificate and subscription terms may vary."
+    },
+    {
+      "id": "pc31-microsoft-templates-practice",
+      "title": "Microsoft Support: Try it with templates",
+      "url": "https://support.microsoft.com/en-gb/office/foundations-experiences/try-it-with-templates?nochrome=true",
+      "publisher": "Microsoft",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ECDL-ADV-WORDPROCESSING"
+      ],
+      "notes": "Free guided Word and PowerPoint template walkthroughs across multiple Office versions. Brief basic app practice, not comprehensive advanced Word or ECDL-specific preparation."
     }
   ]
 }
