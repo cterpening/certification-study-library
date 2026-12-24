@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Nutanix Certified Master – Multicloud Infrastructure Study Guide
@@ -96,6 +96,6 @@ This curated list is a starting point, not a complete list or a requirement to u
 |---|---|---|
 | [Official NCM-MCI page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-ncm-mci) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
 | [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Prism-Central-Guide-vpc_7_6%3Aportal-full-page-view-html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
-| [Official learning resource](https://www.nutanix.com/support-services/training-certification/training/nutanix-multicloud-infrastructure-design) | Official Nutanix Multicloud Infrastructure Design course route; enrollment, schedule and duration depend on region/account. Not a substitute for the NCM-MCI live lab or an exact exam map. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+| [Advanced Administration & Performance Management (AAPM)](https://www.nutanix.com/support-services/training-certification/training/advanced-administration-and-performance-management-aapm) | Official course page explicitly lists NCM-MCI as related. Self-paced online or instructor-led with labs; instructor-led includes an exam voucher. It is a related course, not a guarantee of complete 7.5 live-lab coverage. | 20 hours self-paced or 4 days instructor-led (provider listing). |
 
 **Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.

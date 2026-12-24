@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Nutanix Certified Professional – Cloud Integration – AWS Study Guide
@@ -89,6 +89,6 @@ This curated list is a starting point, not a complete list or a requirement to u
 |---|---|---|
 | [Official NCP-CI-AWS page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-aws) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
 | [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Clusters-AWS%3Aaws-clusters-aws-requirements-c.html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
-| [Official learning resource](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-aws-administration-nc2a-aws) | Official NC2 AWS Administration course page states 16-hour self-paced training; paid seat and region. Course detail references older 6.7 exam content, so do not treat it as exact 6.10 alignment. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+| [NC2 on AWS Administration (NC2A-AWS)](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-aws-administration-nc2a-aws) | Official course page lists 16-hour self-paced training and lab demonstrations; the current 6.10 blueprint recommends this course. The course page's audience text still names 6.7, so preserve the edition mismatch; course is directly recommended but not complete objective proof. | 16 hours self-paced (provider listing), plus about 20–40 minutes to review access and prerequisites (library estimate). |
 
 **Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.

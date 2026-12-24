@@ -6593,7 +6593,7 @@ This curated list is a starting point, not a complete list or a requirement to u
 |---|---|---|
 | [Official NCM-MCI page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-ncm-mci) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
 | [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Prism-Central-Guide-vpc_7_6%3Aportal-full-page-view-html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
-| [Official learning resource](https://www.nutanix.com/support-services/training-certification/training/nutanix-multicloud-infrastructure-design) | Official Nutanix Multicloud Infrastructure Design course route; enrollment, schedule and duration depend on region/account. Not a substitute for the NCM-MCI live lab or an exact exam map. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+| [Advanced Administration & Performance Management (AAPM)](https://www.nutanix.com/support-services/training-certification/training/advanced-administration-and-performance-management-aapm) | Official course page explicitly lists NCM-MCI as related. Self-paced online or instructor-led with labs; instructor-led includes an exam voucher. It is a related course, not a guarantee of complete 7.5 live-lab coverage. | 20 hours self-paced or 4 days instructor-led (provider listing). |
 
 **Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
 
@@ -6606,8 +6606,8 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NCP-CN page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-native) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
-| [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_17%3Atop-get-started-nkp-t.html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
-| [Official learning resource](https://www.nutanix.com/en_gb/support-services/training-certification/training/course-details-nutanix-kubernetes-platform-administration) | Official NKP Administration course page; access, format, duration and current release are not established here. It recommends Kubernetes familiarity; course topics do not expand exam scope. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+| [NKP 2.18 cluster status documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_18%3Atop-cluster-statuses-r.html) | Current product-version context, not an NCP-CN exam map or proof of exam release alignment. Check exact release and cluster/provider support. | About 30–60 minutes for the cited topic (library estimate). |
+| [Nutanix Kubernetes Platform Administration (NKPA)](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-kubernetes-platform-administration) | Official course page explicitly lists NCP-CN as related. Self-paced or instructor-led with labs/voucher; course is NKP-specific and does not replace general Kubernetes prerequisite knowledge or the exam objective map. | 24 hours self-paced or 3 days instructor-led (provider listing). |
 
 **Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
 
@@ -6677,7 +6677,7 @@ This curated list is a starting point, not a complete list or a requirement to u
 |---|---|---|
 | [Official NCP-CI-AWS page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-aws) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
 | [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Clusters-AWS%3Aaws-clusters-aws-requirements-c.html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
-| [Official learning resource](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-aws-administration-nc2a-aws) | Official NC2 AWS Administration course page states 16-hour self-paced training; paid seat and region. Course detail references older 6.7 exam content, so do not treat it as exact 6.10 alignment. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+| [NC2 on AWS Administration (NC2A-AWS)](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-aws-administration-nc2a-aws) | Official course page lists 16-hour self-paced training and lab demonstrations; the current 6.10 blueprint recommends this course. The course page's audience text still names 6.7, so preserve the edition mismatch; course is directly recommended but not complete objective proof. | 16 hours self-paced (provider listing), plus about 20–40 minutes to review access and prerequisites (library estimate). |
 
 **Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
 
@@ -6691,7 +6691,7 @@ This curated list is a starting point, not a complete list or a requirement to u
 |---|---|---|
 | [Official NCP-CI-AZURE page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-azure) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
 | [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Cloud-Clusters-Azure%3Anc2-clusters-azure-regions-c.html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
-| [Official learning resource](https://www.nutanix.com/en_au/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-azure-administration-nc2a-azure) | Official NC2 Azure course; seat-based regional delivery. Stable duration was not confirmed. The course page references older 6.7 content, not proof of 6.10 alignment. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+| [NC2 on Azure Administration (NC2A-Azure)](https://www.nutanix.com/en_sg/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-azure-administration-nc2a-azure) | Official course page lists 16 hours and targets the older 6.7 exam. Current NCP-CI-AZURE 6.10 alignment was not verified in the opened blueprint set; treat as adjacent NC2 Azure platform training, not current exact exam prep. | 16 hours (provider listing); schedule and regional seat availability vary. |
 
 **Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.
 
@@ -9616,6 +9616,44 @@ This is a curated starting point, not a complete list or a requirement to consum
 | [AI Infrastructure skills path](https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/ai-infrastructure/) | Advanced role path with Kubernetes, Trident, AI Control Plane/DataOps and ONTAP automation courses. Course registration and schedule vary; the path is not labeled as an NS0-901 exam route. | Most listed instructor-led courses are 2 days (provider listings); select only relevant modules and confirm current versions/schedule. |
 | [AI On-Prem Deployment, Sander van Vugt](https://www.oreilly.com/videos/ai-on-prem-deployment/9780135894217/) | O'Reilly membership or separate InformIT purchase. The 4h 50m course covers GenAI/LLMs, Linux and GPU/CPU inference, inference servers, RAG and Kubernetes labs. Optional complementary infrastructure practice for AI lifecycle and hardware/software architecture; it is not NetApp-specific or mapped as complete NS0-901 exam preparation. Course and labs were not accessed. | 4h 50m (O'Reilly listing). |
 | [AI Data Engine documentation](https://docs.netapp.com/us-en/ai-data-engine/index.html) | Public, current product docs; architecture/deployment availability can vary. | About 30–60 minutes for overview and architecture sections (library estimate). |
+
+### NCA — Nutanix Certified Associate
+
+Resource details from the [NCA guide](../guides/NCA-nutanix-certified-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. **VERIFY CURRENT** access, versions and durations.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCA objectives and NHCF link](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-associate) | Public issuer page; NHCF is recommended preparation, not stated as mandatory. Current enrollment terms were not verified. | About 20–40 minutes to mark unfamiliar objectives (library estimate). |
+| [Nutanix Hybrid Cloud Fundamentals (NHCF)](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-hybrid-cloud-fundamentals) | Official course page lists NCA as related. Self-paced or instructor-led with guided labs; the instructor-led option includes a voucher. Course page states 16 hours self-paced, while Nutanix University overview lists 14h 35m. | 16 hours self-paced or 2 days instructor-led (course page; duration differs on University overview). |
+| [NCA Exam Prep (6.10)](https://www.nutanix.com/support-services/training-certification/training/course-details-nca-exam-prep) | Official but legacy-edition prep: course page describes NCA 6.10, two months' online access, 50+ practice questions with explanations, and a voucher. The guide covers NCA 7.5; do not assume this question set or map matches 7.5. | 1 day instructor-led; online consumption runtime not stated. |
+| [Nutanix product documentation](https://portal.nutanix.com/page/documents/list) | Official documentation index. Select documentation matching the current exam and product release; some documents may require portal access. | About 20–40 minutes for one selected objective (library estimate; excludes lab time). |
+
+### NCP-AI — Nutanix Certified Professional – Artificial Intelligence (NCP-AI)
+
+Resource details from the [NCP-AI guide](../guides/NCP-AI-nutanix-certified-professional-artificial-intelligence.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. **VERIFY CURRENT** access, versions and duration.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCP-AI 7.5 page and blueprint](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-artificial-intelligence) | Public issuer scope and recommended NAIA course link. Current course access and detailed time were not verified. | About 30–45 minutes to map the objectives (library estimate). |
+| [Nutanix Enterprise AI Administration (NAIA)](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-enterprise-artificial-intelligence-administration) | Official course page lists NCP-AI as related and describes NAI 2.3 administration with videos and simulated activities. Directly related to install/configure/operate/troubleshoot work, but not mapped as complete NCP-AI 7.5 coverage; the beta and standard-exam availability remain unresolved. | 12 hours self-paced (provider listing). |
+| [NAI 2.8 model import documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Enterprise-AI-v2_8%3Atop-nai-import-model-hf-t.html) | Current product-version context for import states, endpoint deployment and diagnostics; it does not establish that the 7.5 exam expects NAI 2.8. | About 20–40 minutes for the cited topic (library estimate). |
+| [Nutanix product documentation](https://portal.nutanix.com/page/documents/list) | Official docs index; select the NAI and underlying platform versions that match the exam. Some content may require portal access. | About 25–45 minutes for one objective's docs (library estimate; excludes lab time). |
+
+### NCP-BC — Nutanix Certified Professional – Business Continuity (NCP-BC)
+
+Resource details from the [NCP-BC guide](../guides/NCP-BC-nutanix-certified-professional-business-continuity.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. **VERIFY CURRENT** access, versions and durations.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official NCP-BC 7.5 objectives and NBCA course](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-business-continuity) | Public issuer page. NBCA is recommended; current enrollment model and duration were not verified. | About 30–45 minutes to map the objectives and draft a tabletop (library estimate). |
+| [Nutanix Business Continuity Administration (NBCA)](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-business-continuity-administration) | Official course page explicitly lists NCP-BC as related. Covers BCDR requirements, snapshots/recovery points, DR orchestration, hybrid/multicloud recovery, and BCDR operations/troubleshooting. It does not replace release-matched docs or product practice. | 16 hours self-paced (provider listing). |
+| [Nutanix product documentation](https://portal.nutanix.com/page/documents/list) | Official docs index. Match BCDR, networking, storage and backup documentation to current releases; some content may require portal access. | About 25–45 minutes for one objective's docs (library estimate; excludes lab time). |
 
 ## AWS
 

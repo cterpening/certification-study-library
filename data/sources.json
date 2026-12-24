@@ -76381,18 +76381,18 @@
       "notes": "September 29 CLP-12-01 deep review: Complete 17,742-character May 21, 2026 body read: register positions, shadow space, variadic FP duplication, aggregate/register rules, FP controls and jump behavior. ABI by-reference wording does not alter C by-value semantics. Vendor setjmp initializer and destructor-unwind details not adopted as portable ISO rules. See docs/research/2026-09-29-clp-12-01-deep-review.md No live infrastructure execution."
     },
     {
-      "id": "ncm-mci-learning-resource",
-      "title": "NCM-MCI learning resource",
-      "url": "https://www.nutanix.com/support-services/training-certification/training/nutanix-multicloud-infrastructure-design",
+      "id": "ncm-mci-aapm-learning-resource",
+      "title": "NCM-MCI AAPM learning resource",
+      "url": "https://www.nutanix.com/support-services/training-certification/training/advanced-administration-and-performance-management-aapm",
       "publisher": "Nutanix",
       "authority_class": 1,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "NCM-MCI"
       ],
-      "notes": "Official training/program page used for resource identity/access context; enrollment/duration limits are stated in guide."
+      "notes": "Official AAPM course page explicitly lists NCM-MCI as related. Lists 20-hour self-paced or 4-day instructor-led with labs and voucher; not complete 7.5 live-lab alignment."
     },
     {
       "id": "ncm-mci-official-exam",
@@ -76430,11 +76430,11 @@
       "authority_class": 1,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "NCP-CI-AWS"
       ],
-      "notes": "Official training/program page used for resource identity/access context; enrollment/duration limits are stated in guide."
+      "notes": "Official NC2A-AWS course page lists 16-hour self-paced training. Current NCP-CI-AWS 6.10 blueprint recommends it while course audience text still says 6.7; related route, not proof of complete 6.10 coverage."
     },
     {
       "id": "ncp-ci-aws-official-exam",
@@ -76467,16 +76467,16 @@
     {
       "id": "ncp-ci-azure-learning-resource",
       "title": "NCP-CI-Azure learning resource",
-      "url": "https://www.nutanix.com/en_au/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-azure-administration-nc2a-azure",
+      "url": "https://www.nutanix.com/en_sg/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-azure-administration-nc2a-azure",
       "publisher": "Nutanix",
       "authority_class": 1,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "NCP-CI-AZURE"
       ],
-      "notes": "Official training/program page used for resource identity/access context; enrollment/duration limits are stated in guide."
+      "notes": "Official NC2A-Azure course page lists 16 hours and references 6.7; current 6.10 alignment was not established. Adjacent platform training, not exact current exam prep."
     },
     {
       "id": "ncp-ci-azure-official-exam",
@@ -76514,11 +76514,11 @@
       "authority_class": 1,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "NCP-CN"
       ],
-      "notes": "Official training/program page used for resource identity/access context; enrollment/duration limits are stated in guide."
+      "notes": "Official NKPA course page lists NCP-CN as related and 24-hour self-paced or 3-day instructor-led with labs and voucher; course is related training, not complete objective proof."
     },
     {
       "id": "ncp-cn-official-exam",
@@ -76537,16 +76537,16 @@
     {
       "id": "ncp-cn-technical-context",
       "title": "NCP-CN technical context",
-      "url": "https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_17%3Atop-get-started-nkp-t.html",
+      "url": "https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_18%3Atop-cluster-statuses-r.html",
       "publisher": "Nutanix",
       "authority_class": 1,
       "source_type": "official-documentation",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "NCP-CN"
       ],
-      "notes": "First-party technical context only, not exam scope; release/version limitations are stated in guide."
+      "notes": "NKP 2.18 cluster-status topic, current product context only; exam/version alignment is not implied."
     },
     {
       "id": "ncp-db-learning-resource",
@@ -114812,6 +114812,76 @@
         "NS0-950"
       ],
       "notes": "Issuer video page explicitly describes practice questions, test tips and guidance. Public page did not expose runtime or detailed agenda; treat as exam-prep orientation and use the current official domain map as scope authority."
+    },
+    {
+      "id": "nca-nhcf-course",
+      "title": "Nutanix Hybrid Cloud Fundamentals (NHCF)",
+      "url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-hybrid-cloud-fundamentals",
+      "publisher": "Nutanix",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "NCA"
+      ],
+      "notes": "Official course page lists NCA as related; 16h self-paced or 2-day instructor-led with labs/voucher. University overview differs at 14h35."
+    },
+    {
+      "id": "nca-exam-prep-610",
+      "title": "NCA Exam Prep 6.10",
+      "url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nca-exam-prep",
+      "publisher": "Nutanix",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "NCA"
+      ],
+      "notes": "Legacy NCA 6.10 course with 50+ practice questions; current guide is 7.5. Do not infer current objective alignment."
+    },
+    {
+      "id": "ncp-ai-naia-course",
+      "title": "Nutanix Enterprise AI Administration (NAIA)",
+      "url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-enterprise-artificial-intelligence-administration",
+      "publisher": "Nutanix",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "NCP-AI"
+      ],
+      "notes": "Official course lists NCP-AI related; 12h self-paced, software level NAI 2.3. Useful related training, not complete 7.5 objective coverage."
+    },
+    {
+      "id": "ncp-ai-nai-28-model-import",
+      "title": "NAI 2.8 model import documentation",
+      "url": "https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Enterprise-AI-v2_8%3Atop-nai-import-model-hf-t.html",
+      "publisher": "Nutanix",
+      "authority_class": 1,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "NCP-AI"
+      ],
+      "notes": "Current product-version context for model import; does not establish NAI 2.8 as exam baseline."
+    },
+    {
+      "id": "ncp-bc-nbca-course",
+      "title": "Nutanix Business Continuity Administration (NBCA)",
+      "url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-business-continuity-administration",
+      "publisher": "Nutanix",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "NCP-BC"
+      ],
+      "notes": "Official course lists NCP-BC related; 16h self-paced. Scope includes BCDR requirements, recovery points, orchestration and operations."
     }
   ]
 }

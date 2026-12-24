@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Nutanix Certified Professional – Cloud Native Study Guide
@@ -67,7 +67,7 @@ Scenario: a fictional platform team cannot pull an image after preparing an NKP 
 
 ## Technical context
 
-The [official technical documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_17%3Atop-get-started-nkp-t.html) supports one product-context area; it does not establish the exam map. Release, licensing, topology, provider region and integrations can change. **VERIFY CURRENT** against the relevant support matrix and release notes. Official NKP Administration course page; access, format, duration and current release are not established here. It recommends Kubernetes familiarity; course topics do not expand exam scope.
+The [NKP 2.18 technical documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_18%3Atop-cluster-statuses-r.html) supports current product-context study; it does not establish the exam map or the expected product baseline for NCP-CN 7.5. Release, licensing, topology, provider region and integrations can change. **VERIFY CURRENT** against the relevant support matrix and release notes. Detach and delete have different lifecycle effects; confirm the target release's documented behavior before acting rather than assuming either outcome.
 
 ## Key terms and phrases
 
@@ -88,7 +88,7 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NCP-CN page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-native) | Public issuer scope and exam/program route. Some booking details may need sign-in. | About 30–45 minutes (library estimate) to annotate its current scope and terms. |
-| [Official product documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_17%3Atop-get-started-nkp-t.html) | First-party product context; version and access may vary. It is not a blueprint. | About 30–60 minutes (library estimate) to read the relevant topic and record dependencies. |
-| [Official learning resource](https://www.nutanix.com/en_gb/support-services/training-certification/training/course-details-nutanix-kubernetes-platform-administration) | Official NKP Administration course page; access, format, duration and current release are not established here. It recommends Kubernetes familiarity; course topics do not expand exam scope. | About 20–40 minutes (library estimate) to review public course outline and access notes; course runtime is not counted here. |
+| [NKP 2.18 cluster status documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_18%3Atop-cluster-statuses-r.html) | Current product-version context, not an NCP-CN exam map or proof of exam release alignment. Check exact release and cluster/provider support. | About 30–60 minutes for the cited topic (library estimate). |
+| [Nutanix Kubernetes Platform Administration (NKPA)](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-kubernetes-platform-administration) | Official course page explicitly lists NCP-CN as related. Self-paced or instructor-led with labs/voucher; course is NKP-specific and does not replace general Kubernetes prerequisite knowledge or the exam objective map. | 24 hours self-paced or 3 days instructor-led (provider listing). |
 
 **Scope gap:** This is a limited review-required guide. Public pages do not expose private candidate materials or prove readiness, current regional appointment capacity, or complete product-version alignment. No recalled or live exam questions are used.

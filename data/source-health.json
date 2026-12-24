@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/source-health.schema.json",
   "schema_version": 1,
-  "generated_on": "2026-12-23",
+  "generated_on": "2026-12-24",
   "sources": [
     {
       "id": "1z0-1067-26-blueprint",
@@ -80570,17 +80570,49 @@
       "error": ""
     },
     {
-      "id": "ncm-mci-learning-resource",
-      "url": "https://www.nutanix.com/support-services/training-certification/training/nutanix-multicloud-infrastructure-design",
-      "checked_at": "2026-12-23T07:45:38+00:00",
+      "id": "nca-exam-prep-610",
+      "url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nca-exam-prep",
+      "checked_at": "2026-12-24T13:47:12+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://www.nutanix.com/support-services/training-certification/training/nutanix-multicloud-infrastructure-design",
+      "final_url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nca-exam-prep",
       "content_type": "text/html;charset=utf-8",
-      "page_title": "Nutanix Multicloud Infrastructure Design (NMCID)",
-      "canonical_url": "https://www.nutanix.com/support-services/training-certification/training/nutanix-multicloud-infrastructure-design",
+      "page_title": "Nutanix Certified Associate (NCA) Exam Prep",
+      "canonical_url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nca-exam-prep",
       "duration_signals": [],
-      "signal_fingerprint": "705c5e5156f5f6b31c8a919388ae0b8c97c38866b793033bd6c24b5679b372da",
+      "signal_fingerprint": "34abd5929844e49216be56604dc552187f26a4f80d8b1ebda42a7ceec76d1e88",
+      "error": ""
+    },
+    {
+      "id": "nca-nhcf-course",
+      "url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-hybrid-cloud-fundamentals",
+      "checked_at": "2026-12-24T13:47:12+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-hybrid-cloud-fundamentals",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "Nutanix Hybrid Cloud Fundamentals (NHCF)",
+      "canonical_url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-hybrid-cloud-fundamentals",
+      "duration_signals": [
+        "16 hours"
+      ],
+      "signal_fingerprint": "10bf1c663545649fcfbaff29e1ba84c7c41e7da0415a3020d7e60c633efc9871",
+      "error": ""
+    },
+    {
+      "id": "ncm-mci-aapm-learning-resource",
+      "url": "https://www.nutanix.com/support-services/training-certification/training/advanced-administration-and-performance-management-aapm",
+      "checked_at": "2026-12-24T13:47:12+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.nutanix.com/support-services/training-certification/training/advanced-administration-and-performance-management-aapm",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "Advanced Administration & Performance Management (AAPM)",
+      "canonical_url": "https://www.nutanix.com/support-services/training-certification/training/advanced-administration-and-performance-management-aapm",
+      "duration_signals": [
+        "20 hours"
+      ],
+      "signal_fingerprint": "38a170aa2b648ed32542082612bd11667494c831fbb9ffe177832ecf54a21a26",
       "error": ""
     },
     {
@@ -80614,9 +80646,55 @@
       "error": ""
     },
     {
+      "id": "ncp-ai-nai-28-model-import",
+      "url": "https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Enterprise-AI-v2_8%3Atop-nai-import-model-hf-t.html",
+      "checked_at": "2026-12-24T13:47:12+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Enterprise-AI-v2_8%3Atop-nai-import-model-hf-t.html",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Nutanix Support & Insights",
+      "canonical_url": "https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Enterprise-AI-v2_8%3Atop-nai-import-model-hf-t.html",
+      "duration_signals": [],
+      "signal_fingerprint": "6bc2325ff22e717d50ba2ce829af0fa50790fe9cc6f448e1d1851a21dd1cd32f",
+      "error": ""
+    },
+    {
+      "id": "ncp-ai-naia-course",
+      "url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-enterprise-artificial-intelligence-administration",
+      "checked_at": "2026-12-24T13:47:12+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-enterprise-artificial-intelligence-administration",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "Nutanix Enterprise AI Administration (NAIA)",
+      "canonical_url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-enterprise-artificial-intelligence-administration",
+      "duration_signals": [
+        "12 hours"
+      ],
+      "signal_fingerprint": "725e2b8c4f535a9b82cb6feee506c5de0b432b77c9f380d15682c91822915143",
+      "error": ""
+    },
+    {
+      "id": "ncp-bc-nbca-course",
+      "url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-business-continuity-administration",
+      "checked_at": "2026-12-24T13:47:12+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-business-continuity-administration",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "Nutanix Business Continuity Administration (NBCA)",
+      "canonical_url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-business-continuity-administration",
+      "duration_signals": [
+        "16 hours"
+      ],
+      "signal_fingerprint": "e20d77bf64c8fd1054dfae556e0d6f097e825d3cb5a4608846c24e34856612c2",
+      "error": ""
+    },
+    {
       "id": "ncp-ci-aws-learning-resource",
       "url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-aws-administration-nc2a-aws",
-      "checked_at": "2026-12-23T07:45:39+00:00",
+      "checked_at": "2026-12-24T13:47:12+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-aws-administration-nc2a-aws",
@@ -80661,18 +80739,18 @@
     },
     {
       "id": "ncp-ci-azure-learning-resource",
-      "url": "https://www.nutanix.com/en_au/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-azure-administration-nc2a-azure",
-      "checked_at": "2026-12-23T07:45:40+00:00",
+      "url": "https://www.nutanix.com/en_sg/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-azure-administration-nc2a-azure",
+      "checked_at": "2026-12-24T13:47:12+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://www.nutanix.com/en_au/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-azure-administration-nc2a-azure",
+      "final_url": "https://www.nutanix.com/en_sg/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-azure-administration-nc2a-azure",
       "content_type": "text/html;charset=utf-8",
       "page_title": "Nutanix Cloud Clusters on Azure Administration (NC2A-Azure)",
-      "canonical_url": "https://www.nutanix.com/en_au/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-azure-administration-nc2a-azure",
+      "canonical_url": "https://www.nutanix.com/en_sg/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-azure-administration-nc2a-azure",
       "duration_signals": [
         "16 hours"
       ],
-      "signal_fingerprint": "8433afc6dcad9aa3e0ece948559f915adb7fa8b43a5c2331189074500d4e7568",
+      "signal_fingerprint": "9c2c7870fdf9579d5808c5c1078929773698a6824339a265e4f215fe2c500184",
       "error": ""
     },
     {
@@ -80708,7 +80786,7 @@
     {
       "id": "ncp-cn-learning-resource",
       "url": "https://www.nutanix.com/en_gb/support-services/training-certification/training/course-details-nutanix-kubernetes-platform-administration",
-      "checked_at": "2026-12-23T07:45:39+00:00",
+      "checked_at": "2026-12-24T13:47:12+00:00",
       "status": "ok",
       "http_status": 200,
       "final_url": "https://www.nutanix.com/en_gb/support-services/training-certification/training/course-details-nutanix-kubernetes-platform-administration",
@@ -80739,16 +80817,16 @@
     },
     {
       "id": "ncp-cn-technical-context",
-      "url": "https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_17%3Atop-get-started-nkp-t.html",
-      "checked_at": "2026-12-23T07:45:38+00:00",
+      "url": "https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_18%3Atop-cluster-statuses-r.html",
+      "checked_at": "2026-12-24T13:47:12+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_17%3Atop-get-started-nkp-t.html",
+      "final_url": "https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_18%3Atop-cluster-statuses-r.html",
       "content_type": "text/html; charset=UTF-8",
       "page_title": "Nutanix Support & Insights",
-      "canonical_url": "https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_17%3Atop-get-started-nkp-t.html",
+      "canonical_url": "https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_18%3Atop-cluster-statuses-r.html",
       "duration_signals": [],
-      "signal_fingerprint": "b9b0a52c10b3bea38b6cd0af816c00595793d9d8b4dcbd41202e44a5f12faed7",
+      "signal_fingerprint": "14a8e60644adda4fcbd3765e4097d868f4cc01a87543f709a9b3fa4228d95740",
       "error": ""
     },
     {

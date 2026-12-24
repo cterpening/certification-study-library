@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-24
 ---
 
 # NCP-AI Nutanix Certified Professional – Artificial Intelligence Study Guide
@@ -17,7 +17,7 @@ upcoming_change_checked: 2026-12-22
 
 > **About related items:** Kubernetes, Linux and cloud fundamentals provide preparation context; they do not add objectives beyond the issuer's outline.
 
-The page describes NCP-AI 7.5 as installation, configuration, optimization and troubleshooting of Nutanix Enterprise AI (NAI), including integration of GenAI applications and agents. Its five knowledge sections are listed below. The page currently lists 75 multiple-choice questions and 120 minutes; check exam terms before booking. The suggested NAIA course is not stated as mandatory. The page has a metadata defect: its “Get Certified” product link points to Nutanix Database Service even though the title, body and objectives identify NCP-AI. Treat that as a page defect, not a change in exam identity.
+The page describes NCP-AI 7.5 as installation, configuration, optimization and troubleshooting of Nutanix Enterprise AI (NAI), including integration of GenAI applications and agents. Its five knowledge sections are listed below. The page currently lists 75 multiple-choice questions and 120 minutes. A beta announcement reported registration full/closed; this review did not confirm that standard 7.5 booking is open, so verify availability before booking. The suggested NAIA course is not stated as mandatory. The page has a metadata defect: its “Get Certified” product link points to Nutanix Database Service even though the title, body and objectives identify NCP-AI. Treat that as a page defect, not a change in exam identity.
 
 ## Objective map and practice prompts
 
@@ -31,7 +31,7 @@ The page describes NCP-AI 7.5 as installation, configuration, optimization and t
 
 ## Safe learning sequence
 
-Use the [issuer objectives](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-artificial-intelligence) to define scope, then select current release-matched NAI and Kubernetes documentation. Treat the suggested [Nutanix Enterprise AI Administration course](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-artificial-intelligence) as a learning route, not proof that every objective is covered. The visible course association does not establish current access terms or duration.
+Use the [issuer objectives](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-artificial-intelligence) to define scope, then select current release-matched NAI and Kubernetes documentation. Treat the suggested [Nutanix Enterprise AI Administration course](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-enterprise-artificial-intelligence-administration) as related learning, not proof that every 7.5 objective is covered. The public course page names NAI 2.3; verify the course baseline and access against the product version expected for the exam.
 
 **Known gap:** product versions, GPU and Kubernetes prerequisites, model availability, endpoint behavior, metrics and platform limits are release-sensitive. This guide does not supply verified commands or expected product results. Test implementation claims only in an authorized, disposable environment and record the software versions and observations.
 
@@ -69,6 +69,8 @@ This curated starting point is not a complete list. **VERIFY CURRENT** access, v
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NCP-AI 7.5 page and blueprint](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-artificial-intelligence) | Public issuer scope and recommended NAIA course link. Current course access and detailed time were not verified. | About 30–45 minutes to map the objectives (library estimate). |
+| [Nutanix Enterprise AI Administration (NAIA)](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-enterprise-artificial-intelligence-administration) | Official course page lists NCP-AI as related and describes NAI 2.3 administration with videos and simulated activities. Directly related to install/configure/operate/troubleshoot work, but not mapped as complete NCP-AI 7.5 coverage; the beta and standard-exam availability remain unresolved. | 12 hours self-paced (provider listing). |
+| [NAI 2.8 model import documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Enterprise-AI-v2_8%3Atop-nai-import-model-hf-t.html) | Current product-version context for import states, endpoint deployment and diagnostics; it does not establish that the 7.5 exam expects NAI 2.8. | About 20–40 minutes for the cited topic (library estimate). |
 | [Nutanix product documentation](https://portal.nutanix.com/page/documents/list) | Official docs index; select the NAI and underlying platform versions that match the exam. Some content may require portal access. | About 25–45 minutes for one objective's docs (library estimate; excludes lab time). |
 
 ## Readiness checklist

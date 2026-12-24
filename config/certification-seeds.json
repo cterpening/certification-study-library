@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/certification-seed-catalog.schema.json",
   "schema_version": 1,
-  "lifecycle_as_of": "2026-12-23",
+  "lifecycle_as_of": "2026-12-24",
   "catalog_sources": [
     {
       "id": "github-published-guides",
@@ -8945,7 +8945,7 @@
         "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-22",
+        "checked_on": "2026-12-24",
         "source_urls": [
           "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-associate",
           "https://www.nutanix.com/support-services/training-certification/certifications"
@@ -8972,7 +8972,7 @@
         "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-23",
+        "checked_on": "2026-12-24",
         "source_urls": [
           "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-ncm-mci"
         ],
@@ -8984,7 +8984,7 @@
       "exam_code": "NCP-AI",
       "title": "Nutanix Certified Professional – Artificial Intelligence (NCP-AI)",
       "official_url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-artificial-intelligence",
-      "status": "active",
+      "status": "availability-unverified",
       "source_id": "nutanix-intake",
       "reference": {
         "section": "references",
@@ -8997,12 +8997,12 @@
         "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-22",
+        "checked_on": "2026-12-24",
         "source_urls": [
           "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-artificial-intelligence",
           "https://www.nutanix.com/support-services/training-certification/certifications"
         ],
-        "notes": "Issuer page exposes the current 7.5 objective list and Take the Exam route. Exam-page badge/product art has a mismatch for this credential; see the dated gap-fill audit."
+        "notes": "The 7.5 page and objectives are public; beta registration was reported full/closed, while standard availability was not confirmed. Do not infer GA from a generic exam route; verify current booking."
       }
     },
     {
@@ -9023,7 +9023,7 @@
         "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-22",
+        "checked_on": "2026-12-24",
         "source_urls": [
           "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-business-continuity",
           "https://www.nutanix.com/support-services/training-certification/certifications"
@@ -9050,7 +9050,7 @@
         "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-23",
+        "checked_on": "2026-12-24",
         "source_urls": [
           "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-aws"
         ],
@@ -9076,7 +9076,7 @@
         "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-23",
+        "checked_on": "2026-12-24",
         "source_urls": [
           "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-azure"
         ],
@@ -9102,7 +9102,7 @@
         "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-23",
+        "checked_on": "2026-12-24",
         "source_urls": [
           "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-native"
         ],

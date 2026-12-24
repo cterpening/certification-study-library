@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-24
 ---
 
 # NCP-BC Nutanix Certified Professional – Business Continuity Study Guide
@@ -71,6 +71,7 @@ This curated starting point is not a complete list. **VERIFY CURRENT** access, v
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NCP-BC 7.5 objectives and NBCA course](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-business-continuity) | Public issuer page. NBCA is recommended; current enrollment model and duration were not verified. | About 30–45 minutes to map the objectives and draft a tabletop (library estimate). |
+| [Nutanix Business Continuity Administration (NBCA)](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-business-continuity-administration) | Official course page explicitly lists NCP-BC as related. Covers BCDR requirements, snapshots/recovery points, DR orchestration, hybrid/multicloud recovery, and BCDR operations/troubleshooting. It does not replace release-matched docs or product practice. | 16 hours self-paced (provider listing). |
 | [Nutanix product documentation](https://portal.nutanix.com/page/documents/list) | Official docs index. Match BCDR, networking, storage and backup documentation to current releases; some content may require portal access. | About 25–45 minutes for one objective's docs (library estimate; excludes lab time). |
 
 ## Readiness checklist

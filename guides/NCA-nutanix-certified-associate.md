@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-22
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-22
+upcoming_change_checked: 2026-12-24
 ---
 
 # NCA Nutanix Certified Associate Study Guide
@@ -71,6 +71,8 @@ This curated starting point is not a complete list. **VERIFY CURRENT** access, v
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NCA objectives and NHCF link](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-associate) | Public issuer page; NHCF is recommended preparation, not stated as mandatory. Current enrollment terms were not verified. | About 20–40 minutes to mark unfamiliar objectives (library estimate). |
+| [Nutanix Hybrid Cloud Fundamentals (NHCF)](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-hybrid-cloud-fundamentals) | Official course page lists NCA as related. Self-paced or instructor-led with guided labs; the instructor-led option includes a voucher. Course page states 16 hours self-paced, while Nutanix University overview lists 14h 35m. | 16 hours self-paced or 2 days instructor-led (course page; duration differs on University overview). |
+| [NCA Exam Prep (6.10)](https://www.nutanix.com/support-services/training-certification/training/course-details-nca-exam-prep) | Official but legacy-edition prep: course page describes NCA 6.10, two months' online access, 50+ practice questions with explanations, and a voucher. The guide covers NCA 7.5; do not assume this question set or map matches 7.5. | 1 day instructor-led; online consumption runtime not stated. |
 | [Nutanix product documentation](https://portal.nutanix.com/page/documents/list) | Official documentation index. Select documentation matching the current exam and product release; some documents may require portal access. | About 20–40 minutes for one selected objective (library estimate; excludes lab time). |
 
 ## Readiness checklist
