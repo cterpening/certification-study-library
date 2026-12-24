@@ -8167,7 +8167,9 @@ Resource details from the [PC-ITIL4-FOUNDATION guide](../guides/pc-itil4-foundat
 This is a curated starting point, not a complete list or a requirement to consume every item.
 
 - [Official issuer page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565) — identity, current route and public scope. **About 20–40 minutes** for a first pass; estimate reflects the visible page and its product details.
-- [PeopleCert official ITIL 4 Foundation eLearning](https://www.peoplecert.org/news-and-announcements/2024/ITIL-Official-eLearning) — official learning or scope context. **9 hours** for PeopleCert’s published Foundation eLearning duration; access/package terms vary.
+- [PeopleCert official ITIL 4 Foundation eLearning](https://www.peoplecert.org/news-and-announcements/2024/ITIL-Official-eLearning) — official self-paced eLearning route with interactive modules, quizzes and knowledge checks. The cited public announcement does not state a course runtime; access/package terms vary.
+- [Pluralsight ITIL 4 Foundation path](https://www.pluralsight.com/paths/itilr-4-foundation) — named ITIL 4 Foundation learning path with an optional exam-prep add-on. Content is not mapped here objective by objective, and the surfaced course dates to 2020; verify current course access and edition before relying on it. Course runtime was not established. **About 20–30 minutes** to inspect the public path outline (library estimate; not course runtime).
+- [Coursera ITIL 4 Foundation specialization](https://www.coursera.org/specializations/itil-foundation) — explicitly targets ITIL 4 Foundation. The public listing did not expose an edition date or complete objective map; this is not the separate ITIL Version 5 course. Access and workload depend on the selected Coursera route. **About 20–30 minutes** to review the public outline (library estimate; not course runtime).
 
 Check language, regional access, product version and assessment terms directly with the issuer before enrolling.
 
@@ -8417,6 +8419,8 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 - [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-high-velocity-it-2814) — current identity, public scope and terms. PeopleCert publishes 8–10 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
 - [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
+- [Advised Skills ITIL 4 Specialist: High Velocity IT](https://www.advisedskills.com/it-service-management/itil-4-specialist-high-velocity-it) — named instructor-led/online course with a three-day duration and topics including rapid delivery, Agile/Lean, cloud and automation. Provider description does not prove complete objective coverage; verify availability, edition and schedule. **3 days** (provider listing).
+- [Google SRE Workbook](https://sre.google/workbook/) — free selected chapters on SLOs, incident response, toil and postmortems can add operational context for high-velocity delivery and resilience. It uses an SRE operating model and is not an ITIL exam course. **About 3–5 hours** for selected chapters (library estimate).
 - Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
 
 **VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.

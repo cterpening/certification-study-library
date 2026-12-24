@@ -92941,6 +92941,73 @@
       "error": ""
     },
     {
+      "id": "pc33-advised-skills-itil4-hvit",
+      "url": "https://www.advisedskills.com/it-service-management/itil-4-specialist-high-velocity-it",
+      "checked_at": "2026-12-24T14:40:30+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://advisedskills.com/products/itil-4-specialist-high-velocity-it",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "ITIL® 4 Specialist Course - High Velocity IT",
+      "canonical_url": "https://advisedskills.com/products/itil-4-specialist-high-velocity-it",
+      "duration_signals": [
+        "24 hours",
+        "90 minutes"
+      ],
+      "signal_fingerprint": "310fcf04e000d02e57043152df2fca548d02917303fd4fd8566ccaaea39c6e66",
+      "error": ""
+    },
+    {
+      "id": "pc33-coursera-itil4-foundation",
+      "url": "https://www.coursera.org/specializations/itil-foundation",
+      "checked_at": "2026-12-24T14:40:30+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.coursera.org/specializations/itil-foundation",
+      "content_type": "text/html",
+      "page_title": "ITIL 4 Foundation",
+      "canonical_url": "https://www.coursera.org/specializations/itil-foundation",
+      "duration_signals": [
+        "10 hours",
+        "3 hours",
+        "4 hours",
+        "5 hours",
+        "P1M"
+      ],
+      "signal_fingerprint": "9e440c818ef09c32e6331bd5d0920a6ca7d3bc60af7bdda2113815bb3ef46e7a",
+      "error": ""
+    },
+    {
+      "id": "pc33-hvit-google-sre-workbook",
+      "url": "https://sre.google/workbook/",
+      "checked_at": "2026-12-24T14:40:30+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://sre.google/",
+      "content_type": "text/html",
+      "page_title": "Google SRE - Site Reliability engineering",
+      "canonical_url": "https://sre.google/",
+      "duration_signals": [
+        "PT4M53S"
+      ],
+      "signal_fingerprint": "df51a02062f7d45e84e29196ae7dcd880273917544fd58c41f1056dac5ca93d8",
+      "error": ""
+    },
+    {
+      "id": "pc33-pluralsight-itil4-foundation",
+      "url": "https://www.pluralsight.com/paths/itilr-4-foundation",
+      "checked_at": "2026-12-24T14:40:30+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.pluralsight.com/paths/itilr-4-foundation",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "ITIL® 4 Foundation",
+      "canonical_url": "https://www.pluralsight.com/paths/itilr-4-foundation",
+      "duration_signals": [],
+      "signal_fingerprint": "5e7875ffdf4da418797b37f16c30f6820a0b56209652a32241b22a81e1bbb0b7",
+      "error": ""
+    },
+    {
       "id": "pcad-31-02-syllabus",
       "url": "https://pythoninstitute.org/pcad-exam-syllabus",
       "checked_at": "2026-10-29T04:23:18+00:00",

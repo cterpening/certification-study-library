@@ -130,6 +130,8 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 - [Official PeopleCert page](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-specialist-high-velocity-it-2814) — current identity, public scope and terms. PeopleCert publishes 8–10 hours for interactive eLearning; this is course seat-time only, not total study time. Access/package terms vary.
 - [PeopleCert ITIL FAQ](https://www.peoplecert.org/help-and-support/faq-itil) — current qualification routes, sunset and transition notes. **About 15–25 minutes** to check the relevant sections; dates and routes are volatile.
+- [Advised Skills ITIL 4 Specialist: High Velocity IT](https://www.advisedskills.com/it-service-management/itil-4-specialist-high-velocity-it) — named instructor-led/online course with a three-day duration and topics including rapid delivery, Agile/Lean, cloud and automation. Provider description does not prove complete objective coverage; verify availability, edition and schedule. **3 days** (provider listing).
+- [Google SRE Workbook](https://sre.google/workbook/) — free selected chapters on SLOs, incident response, toil and postmortems can add operational context for high-velocity delivery and resilience. It uses an SRE operating model and is not an ITIL exam course. **About 3–5 hours** for selected chapters (library estimate).
 - Official learner guides, eBooks and practice resources are supplied through the issuer’s stated purchase, membership or accredited-training route. Access differs by product; no protected content is reproduced.
 
 **VERIFY CURRENT** format, prerequisites, language, training proof, voucher validity and region directly with PeopleCert.

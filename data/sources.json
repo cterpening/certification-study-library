@@ -87799,7 +87799,7 @@
         "PC-ITIL4-FOUNDATION",
         "PC-ITIL4-ITAM"
       ],
-      "notes": "Supports only the scope, identity or learning-context claims noted in the review-required guide. Current route and version must be verified."
+      "notes": "Official self-paced ITIL 4 Foundation eLearning route with interactive modules and checks; the cited 2024 public announcement does not state a course runtime. Current route/version and package access must be verified."
     },
     {
       "id": "pc-pc-itil4-foundation-scope",
@@ -115114,6 +115114,62 @@
         "PC-ECDL-ADV-WORDPROCESSING"
       ],
       "notes": "Free guided Word and PowerPoint template walkthroughs across multiple Office versions. Brief basic app practice, not comprehensive advanced Word or ECDL-specific preparation."
+    },
+    {
+      "id": "pc33-pluralsight-itil4-foundation",
+      "title": "Pluralsight ITIL 4 Foundation learning path",
+      "url": "https://www.pluralsight.com/paths/itilr-4-foundation",
+      "publisher": "Pluralsight",
+      "authority_class": 3,
+      "source_type": "commercial-learning-path",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-FOUNDATION"
+      ],
+      "notes": "Named ITIL 4 Foundation path with exam-prep add-on. Surfaced component course dated 2020; runtime not established. Verify current access and edition; no objective-by-objective coverage claim."
+    },
+    {
+      "id": "pc33-coursera-itil4-foundation",
+      "title": "ITIL 4 Foundation specialization",
+      "url": "https://www.coursera.org/specializations/itil-foundation",
+      "publisher": "Coursera",
+      "authority_class": 3,
+      "source_type": "commercial-course",
+      "access_model": "free-account",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-FOUNDATION"
+      ],
+      "notes": "Public listing explicitly targets ITIL 4 Foundation. Edition date, complete objective map and workload were not surfaced. Distinguish from the separate ITIL Version 5 course; access/certificate terms vary."
+    },
+    {
+      "id": "pc33-advised-skills-itil4-hvit",
+      "title": "Advised Skills ITIL 4 Specialist: High Velocity IT",
+      "url": "https://www.advisedskills.com/it-service-management/itil-4-specialist-high-velocity-it",
+      "publisher": "Advised Skills",
+      "authority_class": 3,
+      "source_type": "commercial-live-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-HVIT"
+      ],
+      "notes": "Named instructor-led/online course with provider-listed three-day duration and topics including rapid delivery, Agile/Lean, cloud and automation. Public provider description does not establish complete objective coverage; verify edition and schedule."
+    },
+    {
+      "id": "pc33-hvit-google-sre-workbook",
+      "title": "Google SRE Workbook",
+      "url": "https://sre.google/workbook/",
+      "publisher": "Google",
+      "authority_class": 3,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PC-ITIL4-HVIT"
+      ],
+      "notes": "Selected chapters on SLOs, incident response, toil and postmortems are adjacent operational context. SRE framing is not ITIL exam prep or a full HVIT objective map."
     }
   ]
 }
