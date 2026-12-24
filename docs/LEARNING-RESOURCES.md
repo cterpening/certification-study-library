@@ -5731,13 +5731,15 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 Resource details from the [NS0-165 guide](../guides/NS0-165-netapp-certified-data-administrator-ontap.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list or a requirement to consume every resource. The two product links below are selected references from the earlier research packet and were not reopened during this conversion. Check their release applicability before following procedures.
+This is a curated starting point, not a complete list or a requirement to consume every resource. The volume and SVM procedures below were retained from earlier research and were not reopened in this review. The S3 and performance pages were opened on December 21, 2026 for the bounded citations above. Check release applicability before following procedures.
 
 | Resource | Access | Estimated time |
 |---|---|---:|
 | [NetApp ONTAP Data Administrator certification page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/) | Public issuer page; current code and assessment terms remain to be confirmed. | 15–25 minutes (library estimate). |
 | [Add a volume with ONTAP System Manager](https://docs.netapp.com/us-en/ontap/task_admin_add_a_volume.html) | Public documentation; hands-on work requires an authorized environment. | 20–35 minutes for selected reading and a paper exercise (library estimate). |
 | [Manage and monitor storage VMs with System Manager](https://docs.netapp.com/us-en/ontap/task-svm-admin-dashboard-sm.html) | Public documentation; dashboard starts with ONTAP 9.19.1 in the captured reference. | 20–30 minutes for selected reading and a paper exercise (library estimate). |
+| [ONTAP S3 multiprotocol support](https://docs.netapp.com/us-en/ontap/s3-multiprotocol/index.html) | Public documentation; the cited limits apply to the documented S3 NAS-bucket configuration. | 25–40 minutes for selected reading and a paper exercise (library estimate). |
+| [Active IQ Unified Manager performance inventory](https://docs.netapp.com/us-en/active-iq-unified-manager-918/performance-checker/performance-view-all.html) | Public documentation for Unified Manager 9.18; use as a measurement and inventory reference. | 20–35 minutes for selected reading and a paper exercise (library estimate). |
 
 ### D-PSTE-DY-00 — Dell PowerStore 5.x Deploy
 
@@ -6565,6 +6567,8 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NS0-176 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/flexpod-implementation-administration-specialist/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [NS0-176 official practice exam](https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-176-PRACTICE/story.html) | NetApp Learning Center practice assessment for this exact code. It is a readiness aid, not a substitute for the public domain map or a guarantee of current question coverage. Login/access may be required. | NetApp does not publish a reliable runtime on the public listing; allow about 30–60 minutes for selected practice and rationale review (library estimate). |
+| [FlexPod Fundamentals course](https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRHW-WBM-FPFUND) | Broad official product foundation. The public page does not map it to NS0-176 or establish complete implementation/admin coverage. NetApp account access may be required; use only to fill a product-foundation gap. | Runtime not published in the checked listing; allow about 1–2 hours to inspect selected course topics (library estimate, not course duration). |
 | [Official product documentation](https://docs.netapp.com/us-en/flexpod/fp-def/dc-tech-spec_solution_overview.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
 
 **Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
@@ -9530,6 +9534,50 @@ Resource details from the [GITLAB-SECURITY-ASSOCIATE guide](../guides/GITLAB-SEC
 | [Application security testing](https://docs.gitlab.com/user/application_security/) | Public GitLab Docs. Select controls relevant to your version and deployment. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |
 | [Security policies](https://docs.gitlab.com/user/application_security/policies/) | Public GitLab Docs. Some policy types depend on GitLab tier. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |
 | [Dependency scanning](https://docs.gitlab.com/user/application_security/dependency_scanning/) | Public GitLab Docs. Confirm current tier and scanning method. | About 20–35 minutes for selected reading and a paper exercise (library estimate) |
+
+### NS0-005 — NetApp Certified Technology Solutions Professional
+
+Resource details from the [NS0-005 guide](../guides/NS0-005-netapp-certified-technology-solutions-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. The issuer page is the exam scope source; the product links are technical references, not evidence of exam weighting.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Technology Solutions Professional exam page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/certified-technology-solutions/) | Public issuer scope, weights and registration link. | About 20–30 minutes for a first pass (library estimate). |
+| [Hybrid Cloud Generalist learning path](https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/hybrid-cloud-generalist/) | Official broad product-learning route across ONTAP, E-Series, StorageGRID, and BlueXP. The path currently lists NS0-NCTSP for its certification exam, not NS0-005; treat as background learning only until NetApp confirms any relationship. | 1 hour for its ONTAP fundamentals module and 2 hours for the separately listed NS0-NCTSP exam; neither time maps to NS0-005 preparation. |
+| [NetApp product documentation portal](https://docs.netapp.com/) | Public entry point; choose release-specific ONTAP, SANtricity or StorageGRID documentation. | About 30–60 minutes to compare selected product overviews (library estimate). |
+| [NetApp Certified Technology Solutions prep video](https://www.netapp.com/video/noVHr1gPSks/netapp-certified-technology-solutions-professional/) | **Do not treat as verified exam preparation:** page body describes SAN implementation exam prep, conflicting with NS0-005's Technology Solutions title. | Not recommended until NetApp resolves the mismatch. |
+
+### NS0-015 — NetApp Certified Implementation Engineer MetroCluster Specialist
+
+Resource details from the [NS0-015 guide](../guides/ns0-015-netapp-certified-implementation-engineer-metrocluster-specialist-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. Times are library reading estimates where the issuer has not published a duration.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [NetApp issuer catalog/detail](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/metrocluster-specialist/) | Current credential identity and published task families; code/scope mismatch is noted above. | About 20–30 minutes to annotate the source boundary (library estimate). |
+| [NetApp practice page](https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-015-PRACTICE/story.html) | Official practice assessment; it is not a source for resolving the NS0-014/NS0-015 conflict. | About 45–75 minutes to review the public material (library estimate). |
+| [NetApp product documentation](https://docs.netapp.com/us-en/ontap-metrocluster/) | Current product docs; select release-matched procedures. | About 45–75 minutes to locate relevant sections (library estimate). |
+
+**Unresolved gap:** Unconfirmed — validation needed: the current catalog and practice page use NS0-015, while the detail page says the required implementation exam is NS0-014. Do not call the codes aliases. The following task map is published on the detail page but its alignment to NS0-015 is unresolved. No NetApp system, exam or lab was accessed.
+
+### NS0-077 — NetApp Certified StorageGRID Administrator
+
+Resource details from the [NS0-077 guide](../guides/ns0-077-netapp-certified-storagegrid-administrator-study-guide.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. Times are library reading estimates where the issuer has not published a duration.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [NetApp issuer catalog/detail](https://www.netapp.com/insight/certification/) | Current credential identity; code/scope mismatch is noted above where applicable. | About 20–30 minutes to annotate the source boundary (library estimate). |
+| [StorageGRID Administration learning path](https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/storagegrid-administration/) | Official role-learning path; it sequences Introduction, Fundamentals, Administration, and troubleshooting training. The path is useful StorageGRID learning, but no public NS0-077 objective map was found, so do not treat it as a verified exam blueprint. Registration/account access may be required. | Its required/selected components list 10 minutes for Introduction, 1 hour for Fundamentals, 3 days / 36 training units for Administration, and 2 hours for Troubleshooting Essentials; choose components by your gap. |
+| [StorageGRID Administration 12.0 course](https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-ILT-SGWSADM) | Instructor-led course updated for StorageGRID 12.0; covers Grid Manager, node management/monitoring, ILM, S3 buckets, and tenants. Course scope is product learning, not proof of NS0-077 topic weights. Account/registration and partner/region availability vary. | 3 days / 36 training units (publisher-listed). |
+| [StorageGRID Fundamentals](https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBT-SGWSFUND) | Free web-based NetApp course, with account/login required. The course lists Introduction to StorageGRID as a prerequisite. It supports product foundations but is not an exam outline. | 1 hour (publisher-listed). |
+| [Introduction to StorageGRID](https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBM-INTSG) | Free web-based first-party introductory course; NetApp learning account may be required. Useful prerequisite to Fundamentals, not an NS0-077 blueprint. | 10 minutes (publisher-listed). |
+| [NetApp product documentation](https://docs.netapp.com/us-en/storagegrid/) | Current product docs; select release-matched procedures. | About 45–75 minutes to locate relevant sections (library estimate). |
+
+**Unresolved gap:** No public NS0-077 exam objective map was located. The StorageGRID Administration course is learning evidence, not an exam blueprint. No NetApp system, exam or lab was accessed.
 
 ## AWS
 

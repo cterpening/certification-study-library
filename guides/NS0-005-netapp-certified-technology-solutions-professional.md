@@ -76,6 +76,7 @@ This is a curated starting point, not a complete list or a requirement to consum
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Technology Solutions Professional exam page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/certified-technology-solutions/) | Public issuer scope, weights and registration link. | About 20–30 minutes for a first pass (library estimate). |
+| [Hybrid Cloud Generalist learning path](https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/hybrid-cloud-generalist/) | Official broad product-learning route across ONTAP, E-Series, StorageGRID, and BlueXP. The path currently lists NS0-NCTSP for its certification exam, not NS0-005; treat as background learning only until NetApp confirms any relationship. | 1 hour for its ONTAP fundamentals module and 2 hours for the separately listed NS0-NCTSP exam; neither time maps to NS0-005 preparation. |
 | [NetApp product documentation portal](https://docs.netapp.com/) | Public entry point; choose release-specific ONTAP, SANtricity or StorageGRID documentation. | About 30–60 minutes to compare selected product overviews (library estimate). |
 | [NetApp Certified Technology Solutions prep video](https://www.netapp.com/video/noVHr1gPSks/netapp-certified-technology-solutions-professional/) | **Do not treat as verified exam preparation:** page body describes SAN implementation exam prep, conflicting with NS0-005's Technology Solutions title. | Not recommended until NetApp resolves the mismatch. |
 

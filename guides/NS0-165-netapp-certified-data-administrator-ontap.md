@@ -54,7 +54,7 @@ Compare hardware limits, service quotas, and upgrade ownership across two deploy
 
 ### Core ONTAP
 
-The captured domain label includes cluster availability and storage virtual machines. Use NetApp's [System Manager SVM dashboard procedure](https://docs.netapp.com/us-en/ontap/task-svm-admin-dashboard-sm.html) as a release-specific starting point for SVM management. **VERIFY CURRENT:** the source captured here does not establish the complete high-availability or failover procedure.
+The captured domain label includes cluster availability and storage virtual machines. The System Manager SVM dashboard starts with ONTAP 9.19.1 and requires an eligible administrator role/permission set; it is not available in every release or to every account. Use NetApp's [SVM dashboard procedure](https://docs.netapp.com/us-en/ontap/task-svm-admin-dashboard-sm.html) as a release-specific starting point. **VERIFY CURRENT:** the source captured here does not establish the complete high-availability or failover procedure.
 
 Map a client request to a data interface, SVM, protocol, and volume. Why could healthy controllers coexist with an inaccessible file service?
 

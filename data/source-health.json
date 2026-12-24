@@ -81152,6 +81152,20 @@
       "error": "Forbidden"
     },
     {
+      "id": "netapp-flexpod-fundamentals-course-2026",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRHW-WBM-FPFUND",
+      "checked_at": "2026-12-24T03:28:08+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRHW-WBM-FPFUND",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "netapp-https-docs-netapp-com-us-en-ontap-metrocluster",
       "url": "https://docs.netapp.com/us-en/ontap-metrocluster/",
       "checked_at": "2026-12-23T09:29:07+00:00",
@@ -81194,6 +81208,20 @@
       "error": ""
     },
     {
+      "id": "netapp-hybrid-cloud-generalist-learning-path-2026",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/hybrid-cloud-generalist/",
+      "checked_at": "2026-12-24T03:28:08+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/hybrid-cloud-generalist/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "netapp-insight-2026-certification-table",
       "url": "https://www.netapp.com/insight/certification/",
       "checked_at": "2026-12-21T19:38:27+00:00",
@@ -81220,6 +81248,20 @@
       "duration_signals": [],
       "signal_fingerprint": "",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1032)>"
+    },
+    {
+      "id": "netapp-ns0-176-official-practice-2026",
+      "url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-176-PRACTICE/story.html",
+      "checked_at": "2026-12-24T03:28:08+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-176-PRACTICE/story.html",
+      "content_type": "text/html",
+      "page_title": "FlexPod Implementation and Admin Specialist Practice Exam (NS0-176)",
+      "canonical_url": "https://learningcenter.netapp.com/content/public/production/extra/certification/NS0-176-PRACTICE/story.html",
+      "duration_signals": [],
+      "signal_fingerprint": "44f31f06e7474a5e8b08cf0a530a80bef92f1f620ff60ca4022c88402bcbf44a",
+      "error": ""
     },
     {
       "id": "netapp-ontap-add-volume",
@@ -81360,6 +81402,48 @@
       "duration_signals": [],
       "signal_fingerprint": "a18ae93da40e4dff7dd299a703cbf0a232ea898ae2cd064b20b361e456dc9741",
       "error": ""
+    },
+    {
+      "id": "netapp-storagegrid-administration-learning-path-2026",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/storagegrid-administration/",
+      "checked_at": "2026-12-24T03:28:08+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/storagegrid-administration/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "netapp-storagegrid-fundamentals-course-2026",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBT-SGWSFUND",
+      "checked_at": "2026-12-24T03:28:08+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBT-SGWSFUND",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "netapp-storagegrid-introduction-course-2026",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBM-INTSG",
+      "checked_at": "2026-12-24T03:28:08+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBM-INTSG",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
     },
     {
       "id": "netapp-technology-solutions-exam-2026",
