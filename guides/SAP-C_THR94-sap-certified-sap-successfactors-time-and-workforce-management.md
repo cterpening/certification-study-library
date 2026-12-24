@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_THR94 SAP Certified - SAP SuccessFactors Time and Workforce Management (C_THR94) Limited Study Companion
@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-23
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management).
 
-**Access and prerequisites — VERIFY CURRENT.** SAP says provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. Verify current eligibility with SAP. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027.
+**Access and prerequisites — VERIFY CURRENT.** SAP says on the [credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management) that only registered SAP partner consultants receive provisioning rights after certification. This is a solution-access restriction, not an exam eligibility condition. The same issuer page says the next version is expected around mid-June 2027; this is a future forecast, not an effective exam change. Recheck the issuer page before relying on these details.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -72,9 +72,10 @@ For a synthetic worker, record a scheduled shift, a missing clock-out and a subm
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Time and Workforce Management](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-time-and-workforce-management) — **about 10–15 minutes** to inspect the public journey map; this is a page-review estimate, not an SAP-published journey runtime.
+- [SAP SuccessFactors Time and Workforce Management Academy](https://learning.sap.com/courses/sap-successfactors-time-and-workforce-management-academy) — **10 hours 5 minutes / 17 units**. THR80 Platform Introduction Academy and THR81 Employee Central Core are course/learning-path prerequisites, not exam prerequisites. Covers Time Off, accounts/accruals, timesheets and employee-time configuration.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
 
-This is a curated starting point, not a complete list of preparation resources.
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.

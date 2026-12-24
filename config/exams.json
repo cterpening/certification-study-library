@@ -6030,7 +6030,7 @@
       "upcoming_change_checked": "2026-12-23",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
-      "study_prerequisites": "Six to twelve months of relevant experience is described; associate accreditations are suggestions. The issuer page wording varies between “Support Engineer ONTAP” and “Certified Support Engineer.”"
+      "study_prerequisites": "Six to twelve months of relevant experience is described; associate accreditations are suggestions. The issuer page wording varies between “Support Engineer ONTAP\u201d and “Certified Support Engineer.\u201d"
     },
     {
       "code": "NS0-305",
@@ -9565,9 +9565,9 @@
       "status": "active",
       "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-transformation-agent-led-toolchain",
       "guide_path": "guides/SAP-C_SIGVT-sap-rise-transformation-agent-led-toolchain.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "No formal prerequisite was visible in the inspected public credential page; verify current eligibility, access and booking with SAP."
@@ -9685,9 +9685,9 @@
       "status": "active",
       "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-recruiter-experience",
       "guide_path": "guides/SAP-C_THR83-sap-certified-sap-successfactors-recruiting-recruiter-experience.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "scheduled",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027."
@@ -9700,9 +9700,9 @@
       "status": "active",
       "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-candidate-experience",
       "guide_path": "guides/SAP-C_THR84-sap-certified-sap-successfactors-recruiting-candidate-experience.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "scheduled",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027."
@@ -9715,9 +9715,9 @@
       "status": "active",
       "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management",
       "guide_path": "guides/SAP-C_THR85-sap-certified-sap-successfactors-succession-management.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "scheduled",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027."
@@ -9730,9 +9730,9 @@
       "status": "active",
       "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-compensation",
       "guide_path": "guides/SAP-C_THR86-sap-certified-sap-successfactors-compensation.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "scheduled",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027."
@@ -9745,9 +9745,9 @@
       "status": "active",
       "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-variable-pay",
       "guide_path": "guides/SAP-C_THR87-sap-certified-sap-successfactors-variable-pay.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "scheduled",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027."
@@ -9760,9 +9760,9 @@
       "status": "active",
       "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-learning-management",
       "guide_path": "guides/SAP-C_THR88-sap-certified-sap-successfactors-learning.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "scheduled",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027."
@@ -9775,9 +9775,9 @@
       "status": "active",
       "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-people-analytics-reporting",
       "guide_path": "guides/SAP-C_THR92-sap-certified-sap-successfactors-platform-reporting.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "scheduled",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "The current page title is SAP SuccessFactors Platform: Reporting. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027."
@@ -9790,9 +9790,9 @@
       "status": "active",
       "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management",
       "guide_path": "guides/SAP-C_THR94-sap-certified-sap-successfactors-time-and-workforce-management.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "scheduled",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027."
@@ -9805,9 +9805,9 @@
       "status": "active",
       "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning",
       "guide_path": "guides/SAP-C_THR95-sap-certified-sap-successfactors-career-development-planning.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "scheduled",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027."
@@ -10185,7 +10185,7 @@
       "upcoming_change_checked": "2026-12-23",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
-      "study_prerequisites": "No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. “Discovering SAP” is journey guidance only."
+      "study_prerequisites": "No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. “Discovering SAP\u201d is journey guidance only."
     },
     {
       "code": "SAP-BDCDA",

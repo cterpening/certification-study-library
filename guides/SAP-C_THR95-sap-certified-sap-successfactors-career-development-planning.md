@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_THR95 SAP Certified - SAP SuccessFactors Career Development Planning (C_THR95) Limited Study Companion
@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-23
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning).
 
-**Access and prerequisites — VERIFY CURRENT.** SAP says provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. Verify current eligibility with SAP. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027.
+**Access and prerequisites — VERIFY CURRENT.** SAP says on the [credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning) that only registered SAP partner consultants receive provisioning rights after certification. This is a solution-access restriction, not an exam eligibility condition. The same issuer page says the next version is expected around mid-June 2027; this is a future forecast, not an effective exam change. Recheck the issuer page before relying on these details.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -74,9 +74,11 @@ Use synthetic employee Ari with a target role of team lead. List three target co
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Career Development Planning](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-career-development-planning) — **about 10–15 minutes** to inspect the public journey map; this is a page-review estimate, not an SAP-published journey runtime.
+- [SAP SuccessFactors Career Development Planning Academy](https://learning.sap.com/courses/sap-successfactors-career-development-planning-academy) — **10 hours 5 minutes / 8 units**. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Themes include goal plans, job architecture, career worksheets, opportunity marketplace, learning activities and mentoring.
+- [SAP SuccessFactors Talent: Volume 2 — Succession and Development](https://www.oreilly.com/library/view/sap-successfactors-talent/9781484269954/html/510611_1_En_2_Chapter.xhtml) — **8 hours 49 minutes** / 436 pages; optional, broad 2021 context for succession/career development, not a current UI guide or exam map. Full text requires O’Reilly membership.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
 
-This is a curated starting point, not a complete list of preparation resources.
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.

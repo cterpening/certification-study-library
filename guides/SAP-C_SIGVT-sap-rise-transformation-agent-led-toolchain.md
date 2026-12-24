@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_SIGVT SAP Certified – RISE with SAP Transformation: Agent-Led Toolchain Limited Study Companion
@@ -62,8 +62,8 @@ No product environment, integration or lab was executed for this guide. The scen
 
 ## Places to learn
 
-- [SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-transformation-agent-led-toolchain) — authoritative for the current public credential description and assessment contract.
-- [Official SAP Learning Journey](https://learning.sap.com/learning-journeys/navigating-rise-with-sap-transformations-leveraging-the-agent-led-toolchain) and its [1 hour 40 minute course](https://learning.sap.com/courses/navigating-rise-with-sap-transformations-leveraging-the-agent-led-toolchain) — **1 hour 40 minutes** for the course; journey duration was not surfaced. The learning resource list is not a complete list of available preparation, and neither resource is a substitute for the credential page.
-- [SAP Help Portal](https://help.sap.com/) — locate current product-specific documentation for each tool and verify names, release, access and integration before relying on technical claims.
+- [SAP recommended Learning Journey: Navigating RISE with SAP Transformations Leveraging the Agent-Led Toolchain](https://learning.sap.com/learning-journeys/navigating-rise-with-sap-transformations-leveraging-the-agent-led-toolchain) — Journey runtime is not listed; about 10–15 minutes to inspect its module map (page-review estimate).
+- [Navigating RISE with SAP Transformations Leveraging the Agent-Led Toolchain](https://learning.sap.com/courses/navigating-rise-with-sap-transformations-leveraging-the-agent-led-toolchain) — **1 hour 40 minutes / 6 units**. The course focuses on LeanIX, Signavio and Cloud ALM in a three-sprint case, narrower than the credential page’s full tool list. Journey/course prerequisites include LeanIX and Signavio learning and the Solution Transformation Consultant credential; access was not tested, and these are not C_SIGVT exam prerequisites.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-transformation-agent-led-toolchain) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
 
-**Known gaps:** the learning-resource list is incomplete. No weighted blueprint, detailed task statements, exam booking check, or tool integration execution was available in this review. Keep the page review-required until those gaps are addressed.
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.

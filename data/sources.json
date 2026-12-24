@@ -41368,7 +41368,7 @@
       "supported_exams": [
         "FBSP"
       ],
-      "notes": "Canonical official FlashBlade Storage Professional study guide URL, corrected from the prior path with a duplicated “flashbl” segment. Use it for preparation notes, with current objective-map source as scope authority."
+      "notes": "Canonical official FlashBlade Storage Professional study guide URL, corrected from the prior path with a duplicated “flashbl\u201d segment. Use it for preparation notes, with current objective-map source as scope authority."
     },
     {
       "id": "everpure-fbss-objectives",
@@ -98355,7 +98355,7 @@
       "supported_exams": [
         "SAP-BCSSS"
       ],
-      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 60% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. “Discovering SAP” is journey guidance only."
+      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 60% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. “Discovering SAP\u201d is journey guidance only."
     },
     {
       "id": "sap-bcsss-learning-journey",
@@ -98369,7 +98369,7 @@
       "supported_exams": [
         "SAP-BCSSS"
       ],
-      "notes": "Journey summary inspected December 21, 2026: AI-First/Suite-First, solution/industry value propositions, customer challenges, and use cases. “Discovering SAP” is a journey prerequisite only, not exam eligibility. No task-level exam outline was published."
+      "notes": "Journey summary inspected December 21, 2026: AI-First/Suite-First, solution/industry value propositions, customer challenges, and use cases. “Discovering SAP\u201d is a journey prerequisite only, not exam eligibility. No task-level exam outline was published."
     },
     {
       "id": "sap-bdc-databricks-ai-samples",
@@ -99088,7 +99088,7 @@
       "supported_exams": [
         "C_CT325"
       ],
-      "notes": "SAP Concur Travel configuration and management. Contract: 60%, one scenario-based assessment, 2 hours. “Legacy” is issuer title wording, not confirmed retirement or replacement. The newly found “new Concur Travel” journey may not cover the legacy exam. No detailed public task map."
+      "notes": "SAP Concur Travel configuration and management. Contract: 60%, one scenario-based assessment, 2 hours. “Legacy\u201d is issuer title wording, not confirmed retirement or replacement. The newly found “new Concur Travel\u201d journey may not cover the legacy exam. No detailed public task map."
     },
     {
       "id": "sap-credential-c-dbadm",
@@ -99256,7 +99256,7 @@
       "supported_exams": [
         "C_SAC"
       ],
-      "notes": "SAP Analytics Cloud Data Analyst profile. Contract: 60%, one scenario-based assessment, 2 hours. “Exploring SAP Analytics Cloud” is recommended beginner preparation, not a formal prerequisite. No detailed public task map."
+      "notes": "SAP Analytics Cloud Data Analyst profile. Contract: 60%, one scenario-based assessment, 2 hours. “Exploring SAP Analytics Cloud\u201d is recommended beginner preparation, not a formal prerequisite. No detailed public task map."
     },
     {
       "id": "sap-credential-c-scmes",
@@ -99322,11 +99322,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_SIGVT"
       ],
-      "notes": "Checked December 23, 2026. Supports credential identity, assessment contract, named tool list and broad public ability statement only. No weighted task map or booking status was verified; product/package claims require current product documentation."
+      "notes": "Opened December 24, 2026. Supports current credential identity and page-visible assessment format, role/topic labels, recommended SAP Learning Journey, and any issuer-published future-version/provisioning note. It does not establish booking availability or disclose unlisted exam tasks; do not use it alone for product behavior."
     },
     {
       "id": "sap-credential-c-stc",
@@ -99434,11 +99434,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_THR83"
       ],
-      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+      "notes": "Opened December 24, 2026. Supports current credential identity and page-visible assessment format, role/topic labels, recommended SAP Learning Journey, and any issuer-published future-version/provisioning note. It does not establish booking availability or disclose unlisted exam tasks; do not use it alone for product behavior."
     },
     {
       "id": "sap-credential-c-thr84",
@@ -99448,11 +99448,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_THR84"
       ],
-      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+      "notes": "Opened December 24, 2026. Supports current credential identity and page-visible assessment format, role/topic labels, recommended SAP Learning Journey, and any issuer-published future-version/provisioning note. It does not establish booking availability or disclose unlisted exam tasks; do not use it alone for product behavior."
     },
     {
       "id": "sap-credential-c-thr85",
@@ -99462,11 +99462,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_THR85"
       ],
-      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+      "notes": "Opened December 24, 2026. Current page visibly lists System Based, 3h, 58%; four weighted exam-topic groups (nomination settings/permissions 21–30%, People Profile and Talent Search 11–20%, Talent Pools 11–20%, Succession Org Chart 41–50%); registered SAP partner consultants receive post-certification provisioning rights; next version expected mid-June 2027. The page does not disclose detailed tasks or establish individual booking availability."
     },
     {
       "id": "sap-credential-c-thr86",
@@ -99476,11 +99476,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_THR86"
       ],
-      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+      "notes": "Opened December 24, 2026. Supports current credential identity and page-visible assessment format, role/topic labels, recommended SAP Learning Journey, and any issuer-published future-version/provisioning note. It does not establish booking availability or disclose unlisted exam tasks; do not use it alone for product behavior."
     },
     {
       "id": "sap-credential-c-thr87",
@@ -99490,11 +99490,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_THR87"
       ],
-      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+      "notes": "Opened December 24, 2026. Supports current credential identity and page-visible assessment format, role/topic labels, recommended SAP Learning Journey, and any issuer-published future-version/provisioning note. It does not establish booking availability or disclose unlisted exam tasks; do not use it alone for product behavior."
     },
     {
       "id": "sap-credential-c-thr88",
@@ -99504,11 +99504,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_THR88"
       ],
-      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+      "notes": "Opened December 24, 2026. Supports current credential identity and page-visible assessment format, role/topic labels, recommended SAP Learning Journey, and any issuer-published future-version/provisioning note. It does not establish booking availability or disclose unlisted exam tasks; do not use it alone for product behavior."
     },
     {
       "id": "sap-credential-c-thr92",
@@ -99518,11 +99518,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_THR92"
       ],
-      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+      "notes": "Opened December 24, 2026. Supports current credential identity and page-visible assessment format, role/topic labels, recommended SAP Learning Journey, and any issuer-published future-version/provisioning note. It does not establish booking availability or disclose unlisted exam tasks; do not use it alone for product behavior."
     },
     {
       "id": "sap-credential-c-thr94",
@@ -99532,11 +99532,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_THR94"
       ],
-      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+      "notes": "Opened December 24, 2026. Supports current credential identity and page-visible assessment format, role/topic labels, recommended SAP Learning Journey, and any issuer-published future-version/provisioning note. It does not establish booking availability or disclose unlisted exam tasks; do not use it alone for product behavior."
     },
     {
       "id": "sap-credential-c-thr95",
@@ -99546,11 +99546,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_THR95"
       ],
-      "notes": "Opened December 22, 2026. Supports credential identity and only the public role/topic labels and recommended Learning Journey visible on this page. It does not establish booking availability or undisclosed exam tasks; do not use it alone for product behavior."
+      "notes": "Opened December 24, 2026. Supports current credential identity and page-visible assessment format, role/topic labels, recommended SAP Learning Journey, and any issuer-published future-version/provisioning note. It does not establish booking availability or disclose unlisted exam tasks; do not use it alone for product behavior."
     },
     {
       "id": "sap-credential-c-thr97",
@@ -99956,7 +99956,7 @@
       "supported_exams": [
         "SAP-LIXEA"
       ],
-      "notes": "Enterprise Architecture Consultant with SAP LeanIX; the title display omits “Associate” although About text names SAP Certified Associate. Contract: 60%, one scenario-based assessment, 2 hours. No weighted public objective map or formal prerequisite."
+      "notes": "Enterprise Architecture Consultant with SAP LeanIX; the title display omits “Associate\u201d although About text names SAP Certified Associate. Contract: 60%, one scenario-based assessment, 2 hours. No weighted public objective map or formal prerequisite."
     },
     {
       "id": "sap-ocm-credential",
@@ -100044,7 +100044,7 @@
       "supported_exams": [
         "SAP-S43"
       ],
-      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
+      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
     },
     {
       "id": "sap-s43-maintenance-rap-archive",
@@ -100114,7 +100114,7 @@
       "supported_exams": [
         "SAP-S4CCO"
       ],
-      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements."
     },
     {
       "id": "sap-s4cco-official-scope",
@@ -100170,7 +100170,7 @@
       "supported_exams": [
         "SAP-S4CFI"
       ],
-      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements."
     },
     {
       "id": "sap-s4cfi-official-scope",
@@ -100212,7 +100212,7 @@
       "supported_exams": [
         "SAP-S4CON"
       ],
-      "notes": "Journey summary inspected December 21, 2026: administrator conversion and SAP system upgrade. ADM100, ADM110, and ADM325 listed as learning/course prerequisites, not exam eligibility. Detailed journey body/runtime showed “Loading.”"
+      "notes": "Journey summary inspected December 21, 2026: administrator conversion and SAP system upgrade. ADM100, ADM110, and ADM325 listed as learning/course prerequisites, not exam eligibility. Detailed journey body/runtime showed “Loading.\u201d"
     },
     {
       "id": "sap-s4cpb-cbc-project-experience-2025",
@@ -100240,7 +100240,7 @@
       "supported_exams": [
         "SAP-S4CPB"
       ],
-      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements."
     },
     {
       "id": "sap-s4cpb-official-scope",
@@ -100282,7 +100282,7 @@
       "supported_exams": [
         "SAP-S4CPE"
       ],
-      "notes": "Journey summary inspected December 21, 2026: team/landscape, users, fit-to-standard, configuration, Fiori, extensibility, integration, migration, and testing. Support Accreditation is journey guidance, not confirmed exam eligibility. Detailed journey body/runtime showed “Loading.”"
+      "notes": "Journey summary inspected December 21, 2026: team/landscape, users, fit-to-standard, configuration, Fiori, extensibility, integration, migration, and testing. Support Accreditation is journey guidance, not confirmed exam eligibility. Detailed journey body/runtime showed “Loading.\u201d"
     },
     {
       "id": "sap-s4cpr-learning-journey",
@@ -100296,7 +100296,7 @@
       "supported_exams": [
         "SAP-S4CPR"
       ],
-      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements."
     },
     {
       "id": "sap-s4cpr-official-scope",
@@ -100338,7 +100338,7 @@
       "supported_exams": [
         "SAP-S4CS"
       ],
-      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements."
     },
     {
       "id": "sap-s4cs-official-scope",
@@ -100452,7 +100452,7 @@
       "supported_exams": [
         "SAP-S4PM"
       ],
-      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
+      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
     },
     {
       "id": "sap-s4pm-official-scope",
@@ -100494,7 +100494,7 @@
       "supported_exams": [
         "SAP-S4PM2"
       ],
-      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
+      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
     },
     {
       "id": "sap-s4pm2-official-scope",
@@ -116420,7 +116420,7 @@
         "FASS",
         "FBIS"
       ],
-      "notes": "Official v3.12 catalog lists course modalities and hands-on labs; ILT/vILT duration notation is ambiguous (“2 days (6 hours)”). On-demand access requires eligible Skill Explore/Advantage; confirm contact hours and package."
+      "notes": "Official v3.12 catalog lists course modalities and hands-on labs; ILT/vILT duration notation is ambiguous (“2 days (6 hours)\u201d). On-demand access requires eligible Skill Explore/Advantage; confirm contact hours and package."
     },
     {
       "id": "everpure-fbss-study-resources",
@@ -117656,6 +117656,344 @@
         "C_THR82"
       ],
       "notes": "26h19m / 17 units. Covers goal-plan and form templates, permissions, admin/user tasks, calibration, continuous performance and 360 reviews. THR80 is a course prerequisite, not an exam prerequisite. Public page checked December 24, 2026; enrollment/access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr85-succession-object-permissions",
+      "title": "Setting Object-Level Permissions",
+      "url": "https://help.sap.com/docs/successfactors-succession-and-development/implementing-and-managing-succession/setting-object-level-permissions?locale=en-US",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR85"
+      ],
+      "notes": "Current SAP Help reference surfaced in a bounded guide review. Supports the practical distinction between Succession Management object permissions and nomination access. Not evidence for undisclosed exam task detail; exact UI behavior is release- and configuration-dependent."
+    },
+    {
+      "id": "sap-c-thr85-talent-pool-nomination-permissions",
+      "title": "Managing Talent Pool Nomination Permissions",
+      "url": "https://help.sap.com/docs/successfactors-succession-and-development/implementing-and-managing-succession/managing-talent-pool-nomination-permissions",
+      "publisher": "SAP",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR85"
+      ],
+      "notes": "Current SAP Help reference surfaced in a bounded guide review. Supports the practical relationship among nomination permissions, pool visibility/object permissions and target population configuration. Not an exam blueprint; exact behavior must be checked against the tenant release and role setup."
+    },
+    {
+      "id": "sap-c-sigvt-journey",
+      "title": "Navigating RISE with SAP Transformations Leveraging the Agent-Led Toolchain",
+      "url": "https://learning.sap.com/learning-journeys/navigating-rise-with-sap-transformations-leveraging-the-agent-led-toolchain",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_SIGVT"
+      ],
+      "notes": "Journey runtime is not listed; about 10–15 minutes to inspect its module map (page-review estimate). Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-sigvt-course",
+      "title": "Navigating RISE with SAP Transformations Leveraging the Agent-Led Toolchain",
+      "url": "https://learning.sap.com/courses/navigating-rise-with-sap-transformations-leveraging-the-agent-led-toolchain",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_SIGVT"
+      ],
+      "notes": "1 hour 40 minutes / 6 units. The course focuses on LeanIX, Signavio and Cloud ALM in a three-sprint case, narrower than the credential page’s full tool list. Journey/course prerequisites include LeanIX and Signavio learning and the Solution Transformation Consultant credential; access was not tested, and these are not C_SIGVT exam prerequisites. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr83-journey",
+      "title": "Configuring SAP SuccessFactors Recruiting: Recruiter Experience",
+      "url": "https://learning.sap.com/learning-journeys/configure-sap-successfactors-recruiting-recruiter-experience",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR83"
+      ],
+      "notes": "About 10–15 minutes to inspect the public journey map; this is a page-review estimate, not the journey runtime. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr83-course",
+      "title": "SAP SuccessFactors Recruiting: Recruiter Experience Academy",
+      "url": "https://learning.sap.com/courses/sap-successfactors-recruiting-recruiter-experience-academy",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR83"
+      ],
+      "notes": "16 hours 53 minutes / 10 units. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Course themes include requisitions, candidate profiles/applications, advertising, screening, offers, notifications and maintenance. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr84-journey",
+      "title": "Configuring SAP SuccessFactors Recruiting: Candidate Experience",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-successfactors-recruiting-candidate-experience",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR84"
+      ],
+      "notes": "About 10–15 minutes to inspect the public journey map; this is a page-review estimate, not the journey runtime. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr84-course",
+      "title": "SAP SuccessFactors Recruiting: Candidate Experience Academy",
+      "url": "https://learning.sap.com/courses/sap-successfactors-recruiting-candidate-experience-academy",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR84"
+      ],
+      "notes": "17 hours 17 minutes / 10 units. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Covers Career Site Builder, integrations, candidate engagement and source reporting. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr85-journey",
+      "title": "Configuring SAP SuccessFactors Succession Management",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-successfactors-succession-management",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR85"
+      ],
+      "notes": "About 10–15 minutes to inspect the public journey map; this is a page-review estimate, not the journey runtime. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr85-course",
+      "title": "SAP SuccessFactors Succession Management Academy",
+      "url": "https://learning.sap.com/courses/sap-successfactors-succession-management-academy",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR85"
+      ],
+      "notes": "10 hours 17 minutes / 11 units. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Relevant succession-management preparation; the reviewed public description does not establish a unit-by-unit match to SAP's four weighted groups or define exam tasks. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr86-journey",
+      "title": "Configuring SAP SuccessFactors Compensation",
+      "url": "https://learning.sap.com/learning-journeys/configure-sap-successfactors-compensation",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR86"
+      ],
+      "notes": "About 10–15 minutes to inspect the public journey map; this is a page-review estimate, not the journey runtime. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr86-course",
+      "title": "SAP SuccessFactors Compensation Academy",
+      "url": "https://learning.sap.com/courses/sap-successfactors-compensation-academy",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR86"
+      ],
+      "notes": "5 hours 24 minutes / 7 units. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Covers plans/worksheets, budgets, eligibility/guidelines, Employee Central data, reports and statements; no detailed exam map was found. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr87-journey",
+      "title": "Configuring SAP SuccessFactors Variable Pay",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-successfactors-variable-pay",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR87"
+      ],
+      "notes": "About 10–15 minutes to inspect the public journey map; this is a page-review estimate, not the journey runtime. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr87-course",
+      "title": "SAP SuccessFactors Variable Pay Academy",
+      "url": "https://learning.sap.com/courses/sap-successfactors-variable-pay-academy",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR87"
+      ],
+      "notes": "5 hours 7 minutes / 7 units. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Covers bonus plans/forms, employee data, advanced features and Employee Central integration. Keep Variable Pay distinct from C_THR86 Compensation. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr88-journey",
+      "title": "Configuring SAP SuccessFactors Learning",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-successfactors-learning",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR88"
+      ],
+      "notes": "About 10–15 minutes to inspect the public journey map; this is a page-review estimate, not the journey runtime. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr88-course",
+      "title": "SAP SuccessFactors Learning Academy",
+      "url": "https://learning.sap.com/courses/sap-successfactors-learning-academy",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR88"
+      ],
+      "notes": "13 hours 18 minutes / 22 units. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Covers LMS administration, content, programs, access, tracking and reporting. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr92-journey",
+      "title": "Configuring SAP SuccessFactors People Analytics",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-successfactors-people-analytics",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR92"
+      ],
+      "notes": "About 10–15 minutes to inspect the public journey map; this is a page-review estimate, not the journey runtime. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr92-course",
+      "title": "SAP SuccessFactors Platform Reporting Academy",
+      "url": "https://learning.sap.com/courses/sap-successfactors-platform-reporting-academy",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR92"
+      ],
+      "notes": "14 hours 57 minutes / 9 units. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. The course/journey title is Platform Reporting / People Analytics, not the exact credential label; its Report Center, Story/Table/Canvas and dashboard themes are strong role preparation, not a detailed exam map. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr94-journey",
+      "title": "Configuring SAP SuccessFactors Time and Workforce Management",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-successfactors-time-and-workforce-management",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR94"
+      ],
+      "notes": "About 10–15 minutes to inspect the public journey map; this is a page-review estimate, not the journey runtime. SAP sequences Employee Central Core before Time and Workforce Management. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr94-course",
+      "title": "SAP SuccessFactors Time and Workforce Management Academy",
+      "url": "https://learning.sap.com/courses/sap-successfactors-time-and-workforce-management-academy",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR94"
+      ],
+      "notes": "10 hours 5 minutes / 17 units. THR80 Platform Introduction Academy and THR81 Employee Central Core are course/learning-path prerequisites, not exam prerequisites. Covers Time Off, accounts/accruals, timesheets and employee-time configuration. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr95-journey",
+      "title": "Configuring SAP SuccessFactors Career Development Planning",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-successfactors-career-development-planning",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR95"
+      ],
+      "notes": "About 10–15 minutes to inspect the public journey map; this is a page-review estimate, not the journey runtime. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "sap-c-thr95-course",
+      "title": "SAP SuccessFactors Career Development Planning Academy",
+      "url": "https://learning.sap.com/courses/sap-successfactors-career-development-planning-academy",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR95"
+      ],
+      "notes": "10 hours 5 minutes / 8 units. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Themes include goal plans, job architecture, career worksheets, opportunity marketplace, learning activities and mentoring. Public course/journey page checked December 24, 2026; access may require SAP account or subscription."
+    },
+    {
+      "id": "oreilly-successfactors-recruiting-integration",
+      "title": "Innovative SAP SuccessFactors Recruiting: A Guide to Creating Custom Integration and Automation",
+      "url": "https://www.oreilly.com/library/view/innovative-sap-successfactors/9781484274255/",
+      "publisher": "Apress",
+      "authority_class": 4,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR83",
+        "C_THR84"
+      ],
+      "notes": "Apress, November 2021, 369 pages, 7h05m, intermediate/advanced. Broad recruiting integration and automation background, including candidate attraction/engagement, RPA, Integration Center, OData, assessments, checks and offer rules. Old and integration-weighted; optional adjacent reading, not current exam preparation or complete scope. Full access may require O’Reilly subscription."
+    },
+    {
+      "id": "oreilly-successfactors-talent-volume-2",
+      "title": "SAP SuccessFactors Talent: Volume 2: A Complete Guide to Configuration, Administration, and Best Practices: Succession and Development",
+      "url": "https://www.oreilly.com/library/view/sap-successfactors-talent/9781484269954/html/510611_1_En_2_Chapter.xhtml",
+      "publisher": "Apress",
+      "authority_class": 4,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR85",
+        "C_THR95"
+      ],
+      "notes": "Apress, April 2021, 436 pages, 8h49m, intermediate/advanced. Includes succession, 9-box/talent review, succession configuration, career worksheet, development and mentoring. Broad and dated; optional context only, validate current UI in SAP Academy. Full text requires O’Reilly membership."
     }
   ]
 }

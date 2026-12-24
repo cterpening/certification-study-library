@@ -10766,6 +10766,128 @@ This is a curated starting point, not a complete list of preparation resources. 
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
 
+### C_SIGVT — SAP Certified - RISE with SAP Transformation - Agent-Led Toolchain (C_SIGVT)
+
+Resource details from the [C_SIGVT guide](../guides/SAP-C_SIGVT-sap-rise-transformation-agent-led-toolchain.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Navigating RISE with SAP Transformations Leveraging the Agent-Led Toolchain](https://learning.sap.com/learning-journeys/navigating-rise-with-sap-transformations-leveraging-the-agent-led-toolchain) — Journey runtime is not listed; about 10–15 minutes to inspect its module map (page-review estimate).
+- [Navigating RISE with SAP Transformations Leveraging the Agent-Led Toolchain](https://learning.sap.com/courses/navigating-rise-with-sap-transformations-leveraging-the-agent-led-toolchain) — **1 hour 40 minutes / 6 units**. The course focuses on LeanIX, Signavio and Cloud ALM in a three-sprint case, narrower than the credential page’s full tool list. Journey/course prerequisites include LeanIX and Signavio learning and the Solution Transformation Consultant credential; access was not tested, and these are not C_SIGVT exam prerequisites.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-transformation-agent-led-toolchain) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
+
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
+
+### C_THR83 — SAP Certified - SAP SuccessFactors Recruiting: Recruiter Experience (C_THR83)
+
+Resource details from the [C_THR83 guide](../guides/SAP-C_THR83-sap-certified-sap-successfactors-recruiting-recruiter-experience.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Recruiting: Recruiter Experience](https://learning.sap.com/learning-journeys/configure-sap-successfactors-recruiting-recruiter-experience) — **about 10–15 minutes** to inspect the public journey map; this is a page-review estimate, not an SAP-published journey runtime.
+- [SAP SuccessFactors Recruiting: Recruiter Experience Academy](https://learning.sap.com/courses/sap-successfactors-recruiting-recruiter-experience-academy) — **16 hours 53 minutes / 10 units**. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Course themes include requisitions, candidate profiles/applications, advertising, screening, offers, notifications and maintenance.
+- [Innovative SAP SuccessFactors Recruiting: A Guide to Creating Custom Integration and Automation](https://www.oreilly.com/library/view/innovative-sap-successfactors/9781484274255/) — **7 hours 5 minutes** / 369 pages; optional, older (2021) integration/automation background. It is not a current exam-prep map; validate product details in SAP documentation. Full access may require an O’Reilly subscription.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-recruiter-experience) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
+
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR84 — SAP Certified - SAP SuccessFactors Recruiting: Candidate Experience (C_THR84)
+
+Resource details from the [C_THR84 guide](../guides/SAP-C_THR84-sap-certified-sap-successfactors-recruiting-candidate-experience.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Recruiting: Candidate Experience](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-recruiting-candidate-experience) — **about 10–15 minutes** to inspect the public journey map; this is a page-review estimate, not an SAP-published journey runtime.
+- [SAP SuccessFactors Recruiting: Candidate Experience Academy](https://learning.sap.com/courses/sap-successfactors-recruiting-candidate-experience-academy) — **17 hours 17 minutes / 10 units**. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Covers Career Site Builder, integrations, candidate engagement and source reporting.
+- [Innovative SAP SuccessFactors Recruiting: A Guide to Creating Custom Integration and Automation](https://www.oreilly.com/library/view/innovative-sap-successfactors/9781484274255/) — **7 hours 5 minutes** / 369 pages; optional, older (2021) integration/automation background. It is not a current exam-prep map; validate product details in SAP documentation. Full access may require an O’Reilly subscription.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-recruiting-candidate-experience) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
+
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR85 — SAP Certified - SAP SuccessFactors Succession Management (C_THR85)
+
+Resource details from the [C_THR85 guide](../guides/SAP-C_THR85-sap-certified-sap-successfactors-succession-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Succession Management](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-succession-management) — **about 10–15 minutes** to inspect the public journey map; this is a page-review estimate, not an SAP-published journey runtime.
+- [SAP SuccessFactors Succession Management Academy](https://learning.sap.com/courses/sap-successfactors-succession-management-academy) — **10 hours 17 minutes / 11 units**. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. The Academy is relevant succession-management preparation; the available course description does not establish a unit-by-unit match to SAP's four weighted groups. Course coverage does not define exam tasks.
+- [SAP SuccessFactors Talent: Volume 2 — Succession and Development](https://www.oreilly.com/library/view/sap-successfactors-talent/9781484269954/html/510611_1_En_2_Chapter.xhtml) — **8 hours 49 minutes** / 436 pages; optional, broad 2021 context for succession/career development, not a current UI guide or exam map. Full text requires O’Reilly membership.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
+
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR86 — SAP Certified - SAP SuccessFactors Compensation (C_THR86)
+
+Resource details from the [C_THR86 guide](../guides/SAP-C_THR86-sap-certified-sap-successfactors-compensation.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Compensation](https://learning.sap.com/learning-journeys/configure-sap-successfactors-compensation) — **about 10–15 minutes** to inspect the public journey map; this is a page-review estimate, not an SAP-published journey runtime.
+- [SAP SuccessFactors Compensation Academy](https://learning.sap.com/courses/sap-successfactors-compensation-academy) — **5 hours 24 minutes / 7 units**. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Covers plans/worksheets, budgets, eligibility/guidelines, Employee Central data, reports and statements; no detailed exam map was found.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-compensation) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
+
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR87 — SAP Certified - SAP SuccessFactors Variable Pay (C_THR87)
+
+Resource details from the [C_THR87 guide](../guides/SAP-C_THR87-sap-certified-sap-successfactors-variable-pay.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Variable Pay](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-variable-pay) — **about 10–15 minutes** to inspect the public journey map; this is a page-review estimate, not an SAP-published journey runtime.
+- [SAP SuccessFactors Variable Pay Academy](https://learning.sap.com/courses/sap-successfactors-variable-pay-academy) — **5 hours 7 minutes / 7 units**. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Covers bonus plans/forms, employee data, advanced features and Employee Central integration. Keep Variable Pay distinct from C_THR86 Compensation.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-variable-pay) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
+
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR88 — SAP Certified - SAP SuccessFactors Learning (C_THR88)
+
+Resource details from the [C_THR88 guide](../guides/SAP-C_THR88-sap-certified-sap-successfactors-learning.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Learning](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-learning) — **about 10–15 minutes** to inspect the public journey map; this is a page-review estimate, not an SAP-published journey runtime.
+- [SAP SuccessFactors Learning Academy](https://learning.sap.com/courses/sap-successfactors-learning-academy) — **13 hours 18 minutes / 22 units**. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Covers LMS administration, content, programs, access, tracking and reporting.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-learning-management) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
+
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR92 — SAP Certified - SAP SuccessFactors Platform: Reporting (C_THR92)
+
+Resource details from the [C_THR92 guide](../guides/SAP-C_THR92-sap-certified-sap-successfactors-platform-reporting.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors People Analytics](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-people-analytics) — **about 10–15 minutes** to inspect the public journey map; this is a page-review estimate, not an SAP-published journey runtime.
+- [SAP SuccessFactors Platform Reporting Academy](https://learning.sap.com/courses/sap-successfactors-platform-reporting-academy) — **14 hours 57 minutes / 9 units**. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. The course/journey title is Platform Reporting / People Analytics, not the exact credential label; its Report Center, Story/Table/Canvas and dashboard themes are strong role preparation, not a detailed exam map.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-people-analytics-reporting) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
+
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR94 — SAP Certified - SAP SuccessFactors Time and Workforce Management (C_THR94)
+
+Resource details from the [C_THR94 guide](../guides/SAP-C_THR94-sap-certified-sap-successfactors-time-and-workforce-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Time and Workforce Management](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-time-and-workforce-management) — **about 10–15 minutes** to inspect the public journey map; this is a page-review estimate, not an SAP-published journey runtime.
+- [SAP SuccessFactors Time and Workforce Management Academy](https://learning.sap.com/courses/sap-successfactors-time-and-workforce-management-academy) — **10 hours 5 minutes / 17 units**. THR80 Platform Introduction Academy and THR81 Employee Central Core are course/learning-path prerequisites, not exam prerequisites. Covers Time Off, accounts/accruals, timesheets and employee-time configuration.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
+
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR95 — SAP Certified - SAP SuccessFactors Career Development Planning (C_THR95)
+
+Resource details from the [C_THR95 guide](../guides/SAP-C_THR95-sap-certified-sap-successfactors-career-development-planning.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [SAP recommended Learning Journey: Configuring SAP SuccessFactors Career Development Planning](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-career-development-planning) — **about 10–15 minutes** to inspect the public journey map; this is a page-review estimate, not an SAP-published journey runtime.
+- [SAP SuccessFactors Career Development Planning Academy](https://learning.sap.com/courses/sap-successfactors-career-development-planning-academy) — **10 hours 5 minutes / 8 units**. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. Themes include goal plans, job architecture, career worksheets, opportunity marketplace, learning activities and mentoring.
+- [SAP SuccessFactors Talent: Volume 2 — Succession and Development](https://www.oreilly.com/library/view/sap-successfactors-talent/9781484269954/html/510611_1_En_2_Chapter.xhtml) — **8 hours 49 minutes** / 436 pages; optional, broad 2021 context for succession/career development, not a current UI guide or exam map. Full text requires O’Reilly membership.
+- [Official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning) — **about 10–15 minutes** to verify the current visible scope, version/access notes and assessment contract; estimate based on the short public page, not a course runtime.
+
+This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
 ## AWS
 
 AWS learning does not need to mean consuming every available course. Start from the current official exam guide, use one structured explanation route if needed, reproduce the important decisions in a controlled account, then use original or reputable practice questions to locate gaps. AWS service behavior, consoles, prices, support entitlements, and training catalogs change; recheck first-party documentation before scheduling or spending money.
