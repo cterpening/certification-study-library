@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # P_C4H34 SAP Certified - Developer - SAP Commerce Cloud (P_C4H34) Limited Study Companion
@@ -119,9 +119,12 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-professional-developer-sap-commerce-cloud) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Implementing SAP Commerce Cloud](https://learning.sap.com/learning-journeys/implementing-sap-commerce-cloud) — recommended journey (about 10–15 minutes to inspect the public summary; runtime not surfaced) with technical development and hands-on practice. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Exploring the Technical Essentials of SAP Commerce Cloud](https://learning.sap.com/courses/exploring-the-technical-essentials-of-sap-commerce-cloud) — **7 hours 53 minutes** / 9 units; intermediate Java, J2EE concepts/patterns and Spring are course prerequisites.
+- [Setting Up and Deploying SAP Commerce Cloud](https://learning.sap.com/courses/setting-up-and-deploying-sap-commerce-cloud) — **4 hours 40 minutes** / 3 units; technical deployment and extension context.
+- [SAP Commerce Cloud Trails](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/c7eda9f7e7104dd3b476f0de6f987a66) — first-party self-study trails for developer concepts and rule-engine modules; no provider runtime published (about 30–60 minutes is a library estimate to inspect the trails). SAP separately states three years of practical Commerce Cloud experience for the credential. Do not conflate that issuer requirement with course prerequisites. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
-This is a curated starting point, not a complete list of preparation resources.
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
+
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.

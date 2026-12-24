@@ -6120,25 +6120,21 @@ This is a curated starting point, not a complete list. The official credential/j
 
 Resource details from the [SAP-ACT guide](../guides/SAP-ACT-sap-activate-project-manager.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+- [Discovering SAP Activate - Implementation Tools and Methodology](https://learning.sap.com/learning-journeys/discovering-sap-activate-implementation-tools-and-methodology) — recommended journey (about 10–15 minutes to inspect the public summary; journey runtime not surfaced); no prerequisite surfaced. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Discovering SAP Activate - Implementation Tools and Methodology](https://learning.sap.com/courses/discovering-sap-activate-implementation-tools-and-methodology) — **9 hours 25 minutes** / 7 units, intermediate; methodology, Cloud ALM, workstreams and transition paths. Preparation, not an objective map.
+- Optional older context: [Manage Your SAP Projects with SAP Activate](https://www.oreilly.com/library/view/manage-your-sap/9781788470360/), Packt 2017, **204 pages / 5 hours 7 minutes**. Some tool and method references may be dated; subscription may be required. Prefer current SAP material.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_ACT credential page](https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
-| [Discovering SAP Activate - Implementation Tools and Methodology](https://learning.sap.com/learning-journeys/discovering-sap-activate-implementation-tools-and-methodology) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
-| [SAP Activate methodology overview](https://www.sap.com/products/erp/activate-methodology.html) | Official high-level phase overview; it does not provide this exam’s objective map or an edition-specific roadmap. | About 10–15 minutes (library estimate to read the overview and note its scope limits; no provider runtime is recorded). |
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
 
 ### SAP-ACTAI — SAP Certified – Project Manager – SAP Activate for Agile Implementation Management
 
 Resource details from the [SAP-ACTAI guide](../guides/SAP-ACTAI-sap-activate-agile-project-manager.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+- [Discovering SAP Activate - Agile Project Delivery](https://learning.sap.com/learning-journeys/discovering-sap-activate-agile-project-delivery) — recommended journey (about 10–15 minutes to inspect the public summary; runtime not surfaced) for agile delivery in SAP projects. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Discovering SAP Activate - Agile Project Delivery](https://learning.sap.com/courses/discovering-sap-activate-agile-project-delivery) — **5 hours 40 minutes** / 6 units, advanced; no prerequisite surfaced. Covers Agile/Scrum, scaling, backlog, iterative builds, release planning, sprints and testing. Course scope is preparation, not an exam objective map.
+- The broader SAP Activate implementation tools course is supplementary; do not merge the C_ACT and E_ACTAI credential scopes. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official E_ACTAI credential page](https://learning.sap.com/certifications/sap-certified-specialist-project-manager-sap-activate-for-agile-implementation-management-1) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
-| [Discovering SAP Activate - Agile Project Delivery](https://learning.sap.com/learning-journeys/discovering-sap-activate-agile-project-delivery) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
-| [SAP Activate methodology overview](https://www.sap.com/products/erp/activate-methodology.html) | Official high-level phase overview; it does not provide this exam’s objective map or an edition-specific roadmap. | About 10–15 minutes (library estimate to read the overview and note its scope limits; no provider runtime is recorded). |
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
 
 ### SAP-BCBTM — SAP Certified – Positioning Business Transformation Management Solutions
 
@@ -7430,14 +7426,11 @@ This curated starting point is not a complete list or a requirement to consume e
 
 Resource details from the [SAP-ABAPX guide](../guides/SAP-ABAPX-sap-abap-clean-core-extensibility-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This curated starting point is not a complete list. It supports product learning, not confirmation of exam scope. **VERIFY CURRENT** versions, course outline, and practice-system access.
+- [Developing Clean Extensions for SAP S/4HANA Cloud](https://learning.sap.com/learning-journeys/developing-abap-extensibility-for-sap-s-4hana) — credential-recommended journey (about 10–15 minutes to inspect the public summary; journey runtime not surfaced) for clean-core extension approaches. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Practicing Clean Core Extensibility for SAP S/4HANA Cloud](https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud) — the public course page currently reports **4 hours 53 minutes** / 6 units. The guide previously captured 7 hours 58 minutes / 5 units; the current public display was updated here, but recheck if a learner view still differs. Managing Clean Core for SAP S/4HANA Cloud is a course prerequisite; ABAP and CDS knowledge are recommended.
+- Course themes include key-user, ABAP Cloud/developer and side-by-side extensibility. They are role preparation, not a detailed exam-task map. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [C_ABAPX credential page](https://learning.sap.com/certifications/sap-certified-abap-clean-core-extensibility-architect) | Official route; opened December 23; identity, contract, and role-level scope are visible, but there is no weighted objective map or revision date. | About 20–40 minutes (library estimate if the page becomes readable). |
-| [Practicing Clean Core Extensibility for SAP S/4HANA Cloud](https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud?source=text-Global-Sapcommunity-prdteng-BTP) | Strong conceptual course match. The opened page showed 7 hr 58 min/5 units while SAP's search index showed 4 hr 53 min/6 units; prerequisite is Managing Clean Core for SAP S/4HANA Cloud. Resolve the duration conflict in the learner view. | Conflicting provider/index totals; no single duration asserted. |
-| [ABAP Cloud Development Model](https://help.sap.com/docs/ABAP_Cloud/49f2f38ba2bd4f1cb8e0fd76d5a5f0d7/96b5eb63ee9d4bd18bbd4ba496e45e7f.html?locale=en-US&state=PRODUCTION&version=latest) | Official product concepts; not exam scope. | About 1–2 hours (library estimate for selected sections). |
-| [ABAP RAP](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?version=sap_btp) | SAP Help Portal product model. | About 1–2 hours (library estimate for architecture notes). |
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
 
 ### SAP-LIXAI — SAP Certified – AI-Native Enterprise Architecture Consultant – SAP LeanIX (C_LIXAI)
 
@@ -7480,14 +7473,14 @@ This curated starting point is not a complete list and does not prove exam cover
 
 Resource details from the [SAP-ABAPD guide](../guides/SAP-ABAPD-sap-backend-developer-abap-cloud-beta.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This curated starting point is not a complete list. Learning resources do not prove beta exam coverage or booking availability.
+- [Acquiring Core ABAP Skills](https://learning.sap.com/learning-journeys/acquiring-core-abap-skills) — credential-recommended journey (about 10–15 minutes to inspect the public summary; provider total duration not surfaced). **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Learning Basic ABAP Programming](https://learning.sap.com/courses/basic-abap-programming) — **17 hours 29 minutes** / 8 units; elementary knowledge of a modern programming language is expected. Covers core ABAP, OO, ABAP SQL and basic RAP.
+- [Building Transactional Apps with the ABAP RESTful Application Programming Model](https://learning.sap.com/courses/building-transactional-apps-with-the-abap-restful-application-programming-model) — **8 units**; English runtime was not surfaced (about 45–90 minutes is a library estimate to inspect the course outline, not provider runtime). Requires OO ABAP, modern expression syntax and CDS/data modeling; hands-on use needs a booked practice system and local Eclipse/ADT. **About 45–90 minutes** is a library estimate to inspect the public course details; provider runtime was not surfaced.
+- These courses are preparation for the visible ABAP/data-model and RAP themes, not a complete beta task list. The assessment is explicitly beta and system-based; current registration and booking availability were not tested. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_ABAPD page](https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud) | Beta identity, three weighted groups, and stated system-based contract; no beta end date or task-level list. | About 20–40 minutes (library estimate to review the public scope and booking questions). |
-| [Acquiring Core ABAP Skills](https://learning.sap.com/learning-journeys/acquiring-core-abap-skills?listPosition=1&searchId=6206bac9-1825-4086-8b45-d5eb8fb4d4af) | SAP journey for ABAP, RAP, Clean Core, and Joule orientation. Provider does not publish total duration; check learner view. | About 8–16 hours (library planning estimate; provider total not published). |
-| [Building Transactional Apps with ABAP RAP](https://learning.sap.com/courses/building-transactional-apps-with-the-abap-restful-application-programming-model) | Advanced course; prerequisite knowledge includes object-oriented ABAP, modern syntax, and CDS/data modeling. | 20 hr 22 min (provider). |
-| [ABAP RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?version=sap_btp) | SAP Help Portal product model, not an exam task list. | About 1–2 hours (library estimate for selected model and service sections). |
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
+
+Access, map currency, and any linked-system eligibility should be rechecked with SAP before booking or practicing.
 
 ### SAP-CPE — SAP Certified – Backend Developer – SAP Cloud Application Programming Model (C_CPE)
 
@@ -7635,10 +7628,13 @@ This is a curated starting point, not a complete list of preparation resources.
 
 Resource details from the [P_C4H34 guide](../guides/SAP-P_C4H34-sap-certified-developer-sap-commerce-cloud.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-professional-developer-sap-commerce-cloud) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Implementing SAP Commerce Cloud](https://learning.sap.com/learning-journeys/implementing-sap-commerce-cloud) — recommended journey (about 10–15 minutes to inspect the public summary; runtime not surfaced) with technical development and hands-on practice. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Exploring the Technical Essentials of SAP Commerce Cloud](https://learning.sap.com/courses/exploring-the-technical-essentials-of-sap-commerce-cloud) — **7 hours 53 minutes** / 9 units; intermediate Java, J2EE concepts/patterns and Spring are course prerequisites.
+- [Setting Up and Deploying SAP Commerce Cloud](https://learning.sap.com/courses/setting-up-and-deploying-sap-commerce-cloud) — **4 hours 40 minutes** / 3 units; technical deployment and extension context.
+- [SAP Commerce Cloud Trails](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/c7eda9f7e7104dd3b476f0de6f987a66) — first-party self-study trails for developer concepts and rule-engine modules; no provider runtime published (about 30–60 minutes is a library estimate to inspect the trails). SAP separately states three years of practical Commerce Cloud experience for the credential. Do not conflate that issuer requirement with course prerequisites. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
-This is a curated starting point, not a complete list of preparation resources.
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
+
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
 
@@ -10887,6 +10883,72 @@ Resource details from the [C_THR95 guide](../guides/SAP-C_THR95-sap-certified-sa
 This is a curated starting point, not a complete list of preparation resources. Academy/journey prerequisites are training sequence conditions, not exam eligibility rules unless SAP explicitly says otherwise. Course content is not evidence of hidden exam tasks.
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_THR97 — SAP Certified - SAP SuccessFactors Onboarding (C_THR97)
+
+Resource details from the [C_THR97 guide](../guides/SAP-C_THR97-sap-certified-sap-successfactors-onboarding.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Configuring SAP SuccessFactors Onboarding](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-onboarding) — SAP-recommended Learning Journey; its Employee Central Core dependency is a learning-path prerequisite, not an exam eligibility rule. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [SAP SuccessFactors Onboarding Academy](https://learning.sap.com/courses/sap-successfactors-onboarding-academy) — **12 hours 2 minutes** / 20 units. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. The course covers onboarding configuration and workflows; unit content is preparation, not a detailed exam map.
+- SAP says a Learning subscription provides practice-system access. No practice system was booked or accessed. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
+
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### C_WME — SAP Certified - WalkMe Digital Adoption Consultant (C_WME)
+
+Resource details from the [C_WME guide](../guides/SAP-C_WME-sap-certified-walkme-digital-adoption-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Starting your Digital Adoption Journey with WalkMe](https://learning.sap.com/learning-journeys/starting-your-digital-adoption-journey-with-walkme) — recommended SAP journey (about 10–15 minutes to inspect its public summary; journey runtime not surfaced). **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [WalkMe Fundamentals](https://learning.sap.com/courses/starting-your-digital-adoption-journey-walkme-fundamentals) — **27 minutes** / 1 unit; no course prerequisite surfaced.
+- [Getting Started with Building WalkMe Solutions](https://learning.sap.com/courses/getting-started-with-building-walkme-solutions) — **10 hours 7 minutes** / 15 units; WalkMe Fundamentals is a course prerequisite.
+- [Advancing your Skills in Building WalkMe Solutions](https://learning.sap.com/courses/advancing-your-skills-in-building-walkme-solutions) — **12 hours 11 minutes** / 11 units; the earlier two courses are prerequisites. Training sequence only, not exam eligibility.
+
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
+
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### E_BW4HE — SAP Certified - SAP BW/4HANA Delta (E_BW4HE)
+
+Resource details from the [E_BW4HE guide](../guides/SAP-E_BW4HE-sap-certified-sap-bw-4hana-delta.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Upskilling from SAP BW Classic to SAP BW/4HANA](https://learning.sap.com/learning-journeys/upskilling-from-sap-bw-classic-to-sap-bw-4hana) — the recommended journey (about 10–15 minutes to inspect the public summary; journey runtime not surfaced) for BW/4HANA transition and Delta preparation. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Upgrading Your SAP BW Skills to SAP BW/4HANA](https://learning.sap.com/courses/upgrading-your-sap-bw-skills-to-sap-bw-4hana) — **8 units**; SAP did not display a total runtime in the inspected public result (about 45–90 minutes is a library estimate to review the course outline, not provider runtime). Its migration, modeling, process-chain, ODP and data-tiering themes are preparation for the three public weighted groups, not a substitute for the exam map. **About 45–90 minutes** is a library estimate to inspect the public course details; provider runtime was not surfaced.
+- SAP lists prior SAP BW skills as a journey/training prerequisite; no formal exam prerequisite was confirmed. The journey advertises practice-system access for system-based preparation; access was not tested. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
+
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### P_SAPEA — SAP Certified - SAP Enterprise Architect (P_SAPEA)
+
+Resource details from the [P_SAPEA guide](../guides/SAP-P_SAPEA-sap-certified-sap-enterprise-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Becoming an SAP Enterprise Architect](https://learning.sap.com/learning-journeys/becoming-an-sap-enterprise-architect) — recommended journey (about 10–15 minutes to inspect its public summary; provider duration not surfaced); SAP lists TOGAF foundation knowledge (preferably certified) plus business and IT strategy/architecture knowledge as preparation. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Intelligent Enterprise - Architecture Fundamentals](https://learning.sap.com/courses/intelligent-enterprise-architecture-fundamentals) — **9 hours 10 minutes** / 7 units; strong role preparation, not a detailed exam-task map.
+- [Discovering SAP Enterprise Architecture](https://learning.sap.com/learning-journeys/discovering-sap-enterprise-architecture) and [Introducing Enterprise Architecture Frameworks](https://learning.sap.com/courses/introducing-enterprise-architecture-frameworks) — optional introductory alternative; course is **3 hours 45 minutes** / 4 units with no prerequisite surfaced.
+- The credential page currently links a 2023 exam guide revised through October 25, 2024. It labels the PDF public but its final disclaimer calls it confidential/proprietary. The guide records only the four short topic labels and weight ranges, and leaves current map applicability unresolved. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
+
+Access, map currency, and any linked-system eligibility should be rechecked with SAP before booking or practicing.
+
+
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+
+### SAP-ADBTP — SAP Certified – SAP Business AI Platform Administrator (C_ADBTP)
+
+Resource details from the [SAP-ADBTP guide](../guides/SAP-ADBTP-sap-certified-sap-business-ai-platform-administrator-c-adbtp.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+- [Administrating SAP Business AI Platform](https://learning.sap.com/learning-journeys/administrating-sap-business-ai-platform) — credential-recommended journey (about 10–15 minutes to inspect the public summary; runtime not surfaced); SAP lists Exploring SAP Business Technology Platform as a course/learning-path prerequisite, not exam eligibility. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Operating SAP Business AI Platform](https://learning.sap.com/courses/operating-sap-business-ai-platform) — **17 hours 39 minutes** / 9 units, intermediate; account structure, runtime, identity/access, setup, connectivity, observability and cost/usage. This is operational preparation, not an exam task map.
+- SAP says the journey includes practice systems for system-based preparation; no system was booked or accessed. Verify current product naming and credential alignment because SAP BTP/Business AI platform labels are evolving. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
 
 ## AWS
 

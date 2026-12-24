@@ -97739,16 +97739,16 @@
     {
       "id": "sap-abapd-core-skills-journey",
       "title": "Acquiring Core ABAP Skills",
-      "url": "https://learning.sap.com/learning-journeys/acquiring-core-abap-skills?listPosition=1&searchId=6206bac9-1825-4086-8b45-d5eb8fb4d4af",
+      "url": "https://learning.sap.com/learning-journeys/acquiring-core-abap-skills",
       "publisher": "SAP",
       "authority_class": 3,
-      "source_type": "official-learning-path",
+      "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-ABAPD"
       ],
-      "notes": "Preparation journey for core ABAP, RAP, Clean Core, and Joule orientation. Does not define the beta exam tasks or booking access."
+      "notes": "SAP credential-recommended journey for ABAP, RAP, Clean Core and Joule orientation. Preparation, not a detailed beta exam task map."
     },
     {
       "id": "sap-abapd-credential-2026-12-23",
@@ -97758,7 +97758,7 @@
       "authority_class": 1,
       "source_type": "credential-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-ABAPD"
       ],
@@ -97772,7 +97772,7 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-ABAPD"
       ],
@@ -97786,11 +97786,11 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-ABAPD"
       ],
-      "notes": "Provider lists 20 hr 22 min and prerequisites in object-oriented ABAP, modern syntax, and CDS/data modeling. Course is not proof of complete beta coverage."
+      "notes": "8 units; English runtime not surfaced in the current public result. Prerequisites include object-oriented ABAP, modern expression syntax and CDS/data modeling. Hands-on exercises require practice-system booking and local Eclipse/ADT; course preparation is not a detailed exam map."
     },
     {
       "id": "sap-abapx-clean-core-learning-course",
@@ -97800,11 +97800,11 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-ABAPX"
       ],
-      "notes": "Strong product-course match but not exam evidence. Opened page showed 7 hr 58 min/5 units while SAP search index showed 4 hr 53 min/6 units; prerequisite Managing Clean Core for SAP S/4HANA Cloud. Resolve duration in learner view."
+      "notes": "Current public course page checked December 24, 2026, shows 4 hours 53 minutes / 6 units. The guide previously captured 7 hours 58 minutes / 5 units; recheck the learner view if that discrepancy remains. Managing Clean Core for SAP S/4HANA Cloud is a course prerequisite; ABAP/CDS knowledge is recommended. Preparation is not a detailed exam task map."
     },
     {
       "id": "sap-abapx-credential-2026-12-23",
@@ -97814,7 +97814,7 @@
       "authority_class": 1,
       "source_type": "credential-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-ABAPX"
       ],
@@ -97828,7 +97828,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-ABAPX"
       ],
@@ -97842,7 +97842,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-ACT"
       ],
@@ -97870,7 +97870,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-ACTAI"
       ],
@@ -99560,7 +99560,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_THR97"
       ],
@@ -99574,7 +99574,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "C_WME"
       ],
@@ -99588,7 +99588,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "E_BW4HE"
       ],
@@ -99602,7 +99602,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "P_C4H34"
       ],
@@ -99616,7 +99616,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "P_SAPEA"
       ],
@@ -100560,7 +100560,7 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-ADBTP"
       ],
@@ -100644,11 +100644,11 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-ADBTP"
       ],
-      "notes": "Public SAP Learning lesson. Hands-on administration requires a suitable environment. Check the account model and available identity providers before applying the example."
+      "notes": "11-minute SAP Learning lesson within the BTP Fundamentals Level 2 course. Includes account/directory/subaccount administration. Hands-on use depends on an entitled environment."
     },
     {
       "id": "sap-sap-learning-governing-services-21dfcbc7",
@@ -100658,11 +100658,11 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-ADBTP"
       ],
-      "notes": "Public SAP Learning lesson. Practical access depends on entitlements. A lesson does not confer access to the assessment environment. Verify service-specific capabilities."
+      "notes": "25-minute lesson titled Governing Services within the 17h39m Operating SAP Business AI Platform course. Practical access depends on entitlements; this lesson does not establish assessment-environment equivalence."
     },
     {
       "id": "sap-sigbt-credential-2026-12-23",
@@ -117994,6 +117994,384 @@
         "C_THR95"
       ],
       "notes": "Apress, April 2021, 436 pages, 8h49m, intermediate/advanced. Includes succession, 9-box/talent review, succession configuration, career worksheet, development and mentoring. Broad and dated; optional context only, validate current UI in SAP Academy. Full text requires O’Reilly membership."
+    },
+    {
+      "id": "oreilly-sap-activate-projects",
+      "title": "Manage Your SAP Projects with SAP Activate",
+      "url": "https://www.oreilly.com/library/view/manage-your-sap/9781788470360/",
+      "publisher": "O'Reilly / Packt",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-ACT"
+      ],
+      "notes": "Packt, October 2017, 204 pages / 5h07m. Optional historical/adjacent context; may be dated and may require subscription. Not current exam prep."
+    },
+    {
+      "id": "sap-c-abapd-basic-course",
+      "title": "Learning Basic ABAP Programming",
+      "url": "https://learning.sap.com/courses/basic-abap-programming",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-ABAPD"
+      ],
+      "notes": "17h29m / 8 units. Elementary modern programming knowledge expected. Covers ABAP fundamentals, OO, SQL and simple RAP."
+    },
+    {
+      "id": "sap-c-abapx-journey",
+      "title": "Developing Clean Extensions for SAP S/4HANA Cloud",
+      "url": "https://learning.sap.com/learning-journeys/developing-abap-extensibility-for-sap-s-4hana",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-ABAPX"
+      ],
+      "notes": "Credential-recommended clean-core/extensibility journey."
+    },
+    {
+      "id": "sap-c-act-course",
+      "title": "Discovering SAP Activate - Implementation Tools and Methodology",
+      "url": "https://learning.sap.com/courses/discovering-sap-activate-implementation-tools-and-methodology",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-ACT"
+      ],
+      "notes": "9h25m / 7 units, intermediate. Preparation, not a detailed exam map."
+    },
+    {
+      "id": "sap-c-adbtp-course",
+      "title": "Operating SAP Business AI Platform",
+      "url": "https://learning.sap.com/courses/operating-sap-business-ai-platform",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-ADBTP"
+      ],
+      "notes": "17h39m / 9 units, intermediate. Practice systems are advertised in the journey but were not booked or accessed; course is preparation, not exam-environment equivalence."
+    },
+    {
+      "id": "sap-c-adbtp-journey",
+      "title": "Administrating SAP Business AI Platform",
+      "url": "https://learning.sap.com/learning-journeys/administrating-sap-business-ai-platform",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-ADBTP"
+      ],
+      "notes": "Recommended journey; Exploring SAP Business Technology Platform is a training-path prerequisite, not exam eligibility."
+    },
+    {
+      "id": "sap-c-thr97-course",
+      "title": "SAP SuccessFactors Onboarding Academy",
+      "url": "https://learning.sap.com/courses/sap-successfactors-onboarding-academy",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR97"
+      ],
+      "notes": "12h02m / 20 units. THR80 Platform Introduction Academy is a course prerequisite, not exam eligibility. Course themes are preparation, not a detailed objective map."
+    },
+    {
+      "id": "sap-c-thr97-journey",
+      "title": "Configuring SAP SuccessFactors Onboarding",
+      "url": "https://learning.sap.com/learning-journeys/configuring-sap-successfactors-onboarding",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR97"
+      ],
+      "notes": "Recommended SAP journey. Employee Central Core is a learning-path prerequisite, not exam eligibility."
+    },
+    {
+      "id": "sap-c-thr97-no-show-doc",
+      "title": "Triggering No-Show for New Hire",
+      "url": "https://help.sap.com/docs/successfactors-onboarding/implementing-onboarding/triggering-no-show-for-new-hire",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR97"
+      ],
+      "notes": "SAP Help describes a configured and permission-dependent pre-hire no-show cancellation path. Distinguish it from restart recovery; verify tenant/release behavior."
+    },
+    {
+      "id": "sap-c-thr97-restart-doc",
+      "title": "Restarting Onboarding Process",
+      "url": "https://help.sap.com/docs/SAP_SUCCESSFACTORS_ONBOARDING/8aa1d20dc4ce44f6b41c352a6700e8d2/8f517dba54a54adb8f46dda8b80e52b8.html",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_THR97"
+      ],
+      "notes": "SAP Help context for restart recovery; behavior is release/configuration sensitive."
+    },
+    {
+      "id": "sap-c-wme-advancing",
+      "title": "Advancing your Skills in Building WalkMe Solutions",
+      "url": "https://learning.sap.com/courses/advancing-your-skills-in-building-walkme-solutions",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_WME"
+      ],
+      "notes": "12h11m / 11 units; prior WalkMe courses are course prerequisites."
+    },
+    {
+      "id": "sap-c-wme-building",
+      "title": "Getting Started with Building WalkMe Solutions",
+      "url": "https://learning.sap.com/courses/getting-started-with-building-walkme-solutions",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_WME"
+      ],
+      "notes": "10h07m / 15 units; WalkMe Fundamentals is a course prerequisite."
+    },
+    {
+      "id": "sap-c-wme-fundamentals",
+      "title": "WalkMe Fundamentals",
+      "url": "https://learning.sap.com/courses/starting-your-digital-adoption-journey-walkme-fundamentals",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_WME"
+      ],
+      "notes": "27m / 1 unit; no prerequisite surfaced."
+    },
+    {
+      "id": "sap-c-wme-journey",
+      "title": "Starting your Digital Adoption Journey with WalkMe",
+      "url": "https://learning.sap.com/learning-journeys/starting-your-digital-adoption-journey-with-walkme",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "C_WME"
+      ],
+      "notes": "Journey total runtime not surfaced; role preparation, not a detailed exam objective map."
+    },
+    {
+      "id": "sap-e-actai-course",
+      "title": "Discovering SAP Activate - Agile Project Delivery",
+      "url": "https://learning.sap.com/courses/discovering-sap-activate-agile-project-delivery",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-ACTAI"
+      ],
+      "notes": "5h40m / 6 units, advanced; no prerequisite surfaced. Preparation context, not an exam objective map."
+    },
+    {
+      "id": "sap-e-bw4he-course",
+      "title": "Upgrading Your SAP BW Skills to SAP BW/4HANA",
+      "url": "https://learning.sap.com/courses/upgrading-your-sap-bw-skills-to-sap-bw-4hana",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "E_BW4HE"
+      ],
+      "notes": "8 units, no total runtime surfaced. Covers migration, modeling, process chains, ODP and data tiering; preparation, not a substitute for the public weighted exam map."
+    },
+    {
+      "id": "sap-e-bw4he-journey",
+      "title": "Upskilling from SAP BW Classic to SAP BW/4HANA",
+      "url": "https://learning.sap.com/learning-journeys/upskilling-from-sap-bw-classic-to-sap-bw-4hana",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "E_BW4HE"
+      ],
+      "notes": "SAP-recommended BW/4HANA transition journey; prior SAP BW skills are a training prerequisite."
+    },
+    {
+      "id": "sap-e-bw4he-renewal",
+      "title": "Stay Certified for SAP BW/4HANA Delta",
+      "url": "https://learning.sap.com/learning-journeys/stay-certified-for-sap-bw-4hana-delta",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "E_BW4HE"
+      ],
+      "notes": "Renewal-only journey: 30m, A_BW4HE_2610 / 12-month validity; not initial exam preparation."
+    },
+    {
+      "id": "sap-p-c4h34-deploy-course",
+      "title": "Setting Up and Deploying SAP Commerce Cloud",
+      "url": "https://learning.sap.com/courses/setting-up-and-deploying-sap-commerce-cloud",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "P_C4H34"
+      ],
+      "notes": "4h40m / 3 units. Extension, configuration and deployment preparation."
+    },
+    {
+      "id": "sap-p-c4h34-journey",
+      "title": "Implementing SAP Commerce Cloud",
+      "url": "https://learning.sap.com/learning-journeys/implementing-sap-commerce-cloud",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "P_C4H34"
+      ],
+      "notes": "Developer-focused journey with hands-on practice; Java/J2EE/Spring course prerequisites remain separate from issuer-stated experience requirement."
+    },
+    {
+      "id": "sap-p-c4h34-technical-course",
+      "title": "Exploring the Technical Essentials of SAP Commerce Cloud",
+      "url": "https://learning.sap.com/courses/exploring-the-technical-essentials-of-sap-commerce-cloud",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "P_C4H34"
+      ],
+      "notes": "7h53m / 9 units. Java, J2EE and Spring knowledge are course prerequisites."
+    },
+    {
+      "id": "sap-p-c4h34-trails",
+      "title": "SAP Commerce Cloud Trails",
+      "url": "https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/c7eda9f7e7104dd3b476f0de6f987a66",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "P_C4H34"
+      ],
+      "notes": "First-party self-study trails for developer concepts and custom rule-engine modules; no runtime published."
+    },
+    {
+      "id": "sap-p-sapea-course",
+      "title": "Intelligent Enterprise - Architecture Fundamentals",
+      "url": "https://learning.sap.com/courses/intelligent-enterprise-architecture-fundamentals",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "P_SAPEA"
+      ],
+      "notes": "9h10m / 7 units. Strong role preparation, not a detailed objective map."
+    },
+    {
+      "id": "sap-p-sapea-exam-guide-2023",
+      "title": "SAP Enterprise Architect 2023 exam guide (linked from current credential page)",
+      "url": "https://cdn.training.sap.com/cdn/pdf/P_SAPEA_2023_Exam_Guide.pdf",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "P_SAPEA"
+      ],
+      "notes": "Current credential page links this 2023 PDF; revision log ends October 25, 2024. Cover says PUBLIC while final disclaimer calls the material confidential/proprietary. Guide preserves only short topic labels and weight ranges; current applicability remains unresolved."
+    },
+    {
+      "id": "sap-p-sapea-intro-course",
+      "title": "Introducing Enterprise Architecture Frameworks",
+      "url": "https://learning.sap.com/courses/introducing-enterprise-architecture-frameworks",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "P_SAPEA"
+      ],
+      "notes": "3h45m / 4 units; no prerequisite surfaced. Introductory role context, not a detailed exam map."
+    },
+    {
+      "id": "sap-p-sapea-intro-journey",
+      "title": "Discovering SAP Enterprise Architecture",
+      "url": "https://learning.sap.com/learning-journeys/discovering-sap-enterprise-architecture",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "P_SAPEA"
+      ],
+      "notes": "Optional introductory alternative to the credential-recommended journey."
+    },
+    {
+      "id": "sap-p-sapea-journey",
+      "title": "Becoming an SAP Enterprise Architect",
+      "url": "https://learning.sap.com/learning-journeys/becoming-an-sap-enterprise-architect",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "P_SAPEA"
+      ],
+      "notes": "SAP-recommended journey. TOGAF foundation and business/IT strategy/architecture knowledge are preparation criteria, not confirmed exam gates."
     }
   ]
 }

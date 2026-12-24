@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_WME SAP Certified - WalkMe Digital Adoption Consultant (C_WME) Limited Study Companion
@@ -72,13 +72,12 @@ Users abandon a fictional expense submission when they miss one required step. S
 
 ## Places to learn
 
-- [Starting your Digital Adoption Journey with WalkMe](https://learning.sap.com/learning-journeys/starting-your-digital-adoption-journey-with-walkme) — journey total duration not surfaced.
-- [WalkMe Fundamentals](https://learning.sap.com/courses/starting-your-digital-adoption-journey-walkme-fundamentals) — **27 minutes / 1 unit**; no prerequisite.
-- [Getting Started with Building WalkMe Solutions](https://learning.sap.com/courses/getting-started-with-building-walkme-solutions) — **10 hours 7 minutes / 15 units**; Fundamentals is a course prerequisite.
-- [Advancing your Skills in Building WalkMe Solutions](https://learning.sap.com/courses/advancing-your-skills-in-building-walkme-solutions) — **12 hours 11 minutes**; earlier courses are prerequisites.
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-certified-associate-walkme-digital-adoption-consultant) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Starting your Digital Adoption Journey with WalkMe](https://learning.sap.com/learning-journeys/starting-your-digital-adoption-journey-with-walkme) — recommended SAP journey (about 10–15 minutes to inspect its public summary; journey runtime not surfaced). **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [WalkMe Fundamentals](https://learning.sap.com/courses/starting-your-digital-adoption-journey-walkme-fundamentals) — **27 minutes** / 1 unit; no course prerequisite surfaced.
+- [Getting Started with Building WalkMe Solutions](https://learning.sap.com/courses/getting-started-with-building-walkme-solutions) — **10 hours 7 minutes** / 15 units; WalkMe Fundamentals is a course prerequisite.
+- [Advancing your Skills in Building WalkMe Solutions](https://learning.sap.com/courses/advancing-your-skills-in-building-walkme-solutions) — **12 hours 11 minutes** / 11 units; the earlier two courses are prerequisites. Training sequence only, not exam eligibility.
 
-This is a curated starting point, not a complete list of preparation resources.
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
+
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.

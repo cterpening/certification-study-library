@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-ABAPD SAP Certified – Backend Developer – ABAP Cloud (Beta Version) Study Guide
@@ -79,12 +79,11 @@ The captured SAP learning-feed description references Joule for code generation,
 
 ## Places to learn
 
-This curated starting point is not a complete list. Learning resources do not prove beta exam coverage or booking availability.
+- [Acquiring Core ABAP Skills](https://learning.sap.com/learning-journeys/acquiring-core-abap-skills) — credential-recommended journey (about 10–15 minutes to inspect the public summary; provider total duration not surfaced). **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Learning Basic ABAP Programming](https://learning.sap.com/courses/basic-abap-programming) — **17 hours 29 minutes** / 8 units; elementary knowledge of a modern programming language is expected. Covers core ABAP, OO, ABAP SQL and basic RAP.
+- [Building Transactional Apps with the ABAP RESTful Application Programming Model](https://learning.sap.com/courses/building-transactional-apps-with-the-abap-restful-application-programming-model) — **8 units**; English runtime was not surfaced (about 45–90 minutes is a library estimate to inspect the course outline, not provider runtime). Requires OO ABAP, modern expression syntax and CDS/data modeling; hands-on use needs a booked practice system and local Eclipse/ADT. **About 45–90 minutes** is a library estimate to inspect the public course details; provider runtime was not surfaced.
+- These courses are preparation for the visible ABAP/data-model and RAP themes, not a complete beta task list. The assessment is explicitly beta and system-based; current registration and booking availability were not tested. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_ABAPD page](https://learning.sap.com/certifications/sap-certified-associate-back-end-developer-abap-cloud) | Beta identity, three weighted groups, and stated system-based contract; no beta end date or task-level list. | About 20–40 minutes (library estimate to review the public scope and booking questions). |
-| [Acquiring Core ABAP Skills](https://learning.sap.com/learning-journeys/acquiring-core-abap-skills?listPosition=1&searchId=6206bac9-1825-4086-8b45-d5eb8fb4d4af) | SAP journey for ABAP, RAP, Clean Core, and Joule orientation. Provider does not publish total duration; check learner view. | About 8–16 hours (library planning estimate; provider total not published). |
-| [Building Transactional Apps with ABAP RAP](https://learning.sap.com/courses/building-transactional-apps-with-the-abap-restful-application-programming-model) | Advanced course; prerequisite knowledge includes object-oriented ABAP, modern syntax, and CDS/data modeling. | 20 hr 22 min (provider). |
-| [ABAP RAP documentation](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?version=sap_btp) | SAP Help Portal product model, not an exam task list. | About 1–2 hours (library estimate for selected model and service sections). |
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
 
+Access, map currency, and any linked-system eligibility should be rechecked with SAP before booking or practicing.

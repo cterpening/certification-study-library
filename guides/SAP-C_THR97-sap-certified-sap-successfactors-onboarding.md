@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: scheduled
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # C_THR97 SAP Certified - SAP SuccessFactors Onboarding (C_THR97) Limited Study Companion
@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-23
 
 **Access and prerequisites — VERIFY CURRENT.** SAP says provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. Verify current eligibility with SAP. SAP limits provisioning rights to registered partner consultants and says the next version is expected around mid-June 2027.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 24, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -38,7 +38,7 @@ Before starting an onboarding workflow, check the hire event, person data, respo
 
 ### Handle a restart or no-show
 
-Make each status change traceable. If a new hire does not start or a form/signature is incomplete, identify which step is blocked, who owns it, what data should be retained and which downstream integration/report needs confirmation. Legacy onboarding materials and product behavior are release-dependent; verify current documentation before using exact statuses or UI paths.
+Make each status change traceable. SAP documents a [no-show path](https://help.sap.com/docs/successfactors-onboarding/implementing-onboarding/triggering-no-show-for-new-hire) for an eligible pre-hire cancellation; whether it is available depends on configuration and permissions. Keep that distinct from [restart recovery](https://help.sap.com/docs/SAP_SUCCESSFACTORS_ONBOARDING/8aa1d20dc4ce44f6b41c352a6700e8d2/8f517dba54a54adb8f46dda8b80e52b8.html) after an onboarding process has begun. Identify who owns the transition, what data is retained and which downstream integration/report needs confirmation. Verify current state and UI behavior in SAP documentation before applying exact steps.
 
 ## Original practice scenario
 
@@ -72,9 +72,11 @@ Use synthetic new hire Lee. Trace the hire event through form completion, e-sign
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-onboarding) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Configuring SAP SuccessFactors Onboarding](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-onboarding) — SAP-recommended Learning Journey; its Employee Central Core dependency is a learning-path prerequisite, not an exam eligibility rule. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [SAP SuccessFactors Onboarding Academy](https://learning.sap.com/courses/sap-successfactors-onboarding-academy) — **12 hours 2 minutes** / 20 units. THR80 Platform Introduction Academy is a course prerequisite, not an exam prerequisite. The course covers onboarding configuration and workflows; unit content is preparation, not a detailed exam map.
+- SAP says a Learning subscription provides practice-system access. No practice system was booked or accessed. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
-This is a curated starting point, not a complete list of preparation resources.
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
+
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.

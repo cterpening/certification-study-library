@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # P_SAPEA SAP Certified - SAP Enterprise Architect (P_SAPEA) Limited Study Companion
@@ -86,9 +86,14 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Becoming an SAP Enterprise Architect](https://learning.sap.com/learning-journeys/becoming-an-sap-enterprise-architect) — recommended journey (about 10–15 minutes to inspect its public summary; provider duration not surfaced); SAP lists TOGAF foundation knowledge (preferably certified) plus business and IT strategy/architecture knowledge as preparation. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Intelligent Enterprise - Architecture Fundamentals](https://learning.sap.com/courses/intelligent-enterprise-architecture-fundamentals) — **9 hours 10 minutes** / 7 units; strong role preparation, not a detailed exam-task map.
+- [Discovering SAP Enterprise Architecture](https://learning.sap.com/learning-journeys/discovering-sap-enterprise-architecture) and [Introducing Enterprise Architecture Frameworks](https://learning.sap.com/courses/introducing-enterprise-architecture-frameworks) — optional introductory alternative; course is **3 hours 45 minutes** / 4 units with no prerequisite surfaced.
+- The credential page currently links a 2023 exam guide revised through October 25, 2024. It labels the PDF public but its final disclaimer calls it confidential/proprietary. The guide records only the four short topic labels and weight ranges, and leaves current map applicability unresolved. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
-This is a curated starting point, not a complete list of preparation resources.
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
+
+Access, map currency, and any linked-system eligibility should be rechecked with SAP before booking or practicing.
+
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.

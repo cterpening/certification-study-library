@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-ACT SAP Certified – Project Manager – SAP Activate (C_ACT) Study Guide
@@ -140,10 +140,8 @@ The journey prerequisite “None” is learning-path metadata, not a formal exam
 
 ## Places to learn
 
-This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+- [Discovering SAP Activate - Implementation Tools and Methodology](https://learning.sap.com/learning-journeys/discovering-sap-activate-implementation-tools-and-methodology) — recommended journey (about 10–15 minutes to inspect the public summary; journey runtime not surfaced); no prerequisite surfaced. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Discovering SAP Activate - Implementation Tools and Methodology](https://learning.sap.com/courses/discovering-sap-activate-implementation-tools-and-methodology) — **9 hours 25 minutes** / 7 units, intermediate; methodology, Cloud ALM, workstreams and transition paths. Preparation, not an objective map.
+- Optional older context: [Manage Your SAP Projects with SAP Activate](https://www.oreilly.com/library/view/manage-your-sap/9781788470360/), Packt 2017, **204 pages / 5 hours 7 minutes**. Some tool and method references may be dated; subscription may be required. Prefer current SAP material.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official C_ACT credential page](https://learning.sap.com/certifications/sap-certified-associate-project-manager-sap-activate-1) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
-| [Discovering SAP Activate - Implementation Tools and Methodology](https://learning.sap.com/learning-journeys/discovering-sap-activate-implementation-tools-and-methodology) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
-| [SAP Activate methodology overview](https://www.sap.com/products/erp/activate-methodology.html) | Official high-level phase overview; it does not provide this exam’s objective map or an edition-specific roadmap. | About 10–15 minutes (library estimate to read the overview and note its scope limits; no provider runtime is recorded). |
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-ABAPX SAP Certified – ABAP Clean Core Extensibility Architect (C_ABAPX) Study Guide
@@ -98,12 +98,8 @@ The useful design question is whether each dependency is released for the intend
 
 ## Places to learn
 
-This curated starting point is not a complete list. It supports product learning, not confirmation of exam scope. **VERIFY CURRENT** versions, course outline, and practice-system access.
+- [Developing Clean Extensions for SAP S/4HANA Cloud](https://learning.sap.com/learning-journeys/developing-abap-extensibility-for-sap-s-4hana) — credential-recommended journey (about 10–15 minutes to inspect the public summary; journey runtime not surfaced) for clean-core extension approaches. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Practicing Clean Core Extensibility for SAP S/4HANA Cloud](https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud) — the public course page currently reports **4 hours 53 minutes** / 6 units. The guide previously captured 7 hours 58 minutes / 5 units; the current public display was updated here, but recheck if a learner view still differs. Managing Clean Core for SAP S/4HANA Cloud is a course prerequisite; ABAP and CDS knowledge are recommended.
+- Course themes include key-user, ABAP Cloud/developer and side-by-side extensibility. They are role preparation, not a detailed exam-task map. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [C_ABAPX credential page](https://learning.sap.com/certifications/sap-certified-abap-clean-core-extensibility-architect) | Opened December 23; identity, contract, and role-level scope are visible, but no weighted objective map or revision date. | About 20–40 minutes (library estimate). |
-| [Practicing Clean Core Extensibility for SAP S/4HANA Cloud](https://learning.sap.com/courses/practicing-clean-core-extensibility-for-sap-s-4hana-cloud?source=text-Global-Sapcommunity-prdteng-BTP) | Strong conceptual course match. The directly opened page showed 7 hr 58 min/5 units; an older search result showed 4 hr 53 min/6 units. Treat the directly opened page as the current visible figure, but recheck the learner view because the discrepancy remains unresolved. Prerequisite: Managing Clean Core for SAP S/4HANA Cloud. | Conflicting provider/index totals; no single duration asserted. |
-| [ABAP Cloud Development Model](https://help.sap.com/docs/ABAP_Cloud/49f2f38ba2bd4f1cb8e0fd76d5a5f0d7/96b5eb63ee9d4bd18bbd4ba496e45e7f.html?locale=en-US&state=PRODUCTION&version=latest) | Official product concepts; not exam scope. | About 1–2 hours (library estimate for selected sections). |
-| [ABAP RAP](https://help.sap.com/docs/abap-cloud/abap-rap/abap-restful-application-programming-model?version=sap_btp) | SAP Help Portal product model. | About 1–2 hours (library estimate for architecture notes). |
-
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.

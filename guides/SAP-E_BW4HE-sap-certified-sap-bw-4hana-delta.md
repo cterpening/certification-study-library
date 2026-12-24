@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # E_BW4HE SAP Certified - SAP BW/4HANA Delta (E_BW4HE) Limited Study Companion
@@ -92,9 +92,11 @@ On paper, model a BW/4HANA data flow from source to report and introduce one lat
 
 ## Places to learn
 
-- [Official SAP credential page and its recommended Learning Journey](https://learning.sap.com/certifications/sap-certified-specialist-sap-bw-4hana-delta) — **about 2–8 hours** to inspect selected modules and take notes; this generic planning estimate for the learner is not based on a reviewed module list and is not an SAP-published course duration; actual time may vary. SAP Learning Hub, account, or partner restrictions may apply.
-- [SAP Learning certification support](https://learning.sap.com/helpcenter/certification-support/certification-program) — **about 10–20 minutes** to review the program-level registration and access guidance; estimate based on the short support page, not a credential course duration.
+- [Upskilling from SAP BW Classic to SAP BW/4HANA](https://learning.sap.com/learning-journeys/upskilling-from-sap-bw-classic-to-sap-bw-4hana) — the recommended journey (about 10–15 minutes to inspect the public summary; journey runtime not surfaced) for BW/4HANA transition and Delta preparation. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Upgrading Your SAP BW Skills to SAP BW/4HANA](https://learning.sap.com/courses/upgrading-your-sap-bw-skills-to-sap-bw-4hana) — **8 units**; SAP did not display a total runtime in the inspected public result (about 45–90 minutes is a library estimate to review the course outline, not provider runtime). Its migration, modeling, process-chain, ODP and data-tiering themes are preparation for the three public weighted groups, not a substitute for the exam map. **About 45–90 minutes** is a library estimate to inspect the public course details; provider runtime was not surfaced.
+- SAP lists prior SAP BW skills as a journey/training prerequisite; no formal exam prerequisite was confirmed. The journey advertises practice-system access for system-based preparation; access was not tested. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
-This is a curated starting point, not a complete list of preparation resources.
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
+
 
 **Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.

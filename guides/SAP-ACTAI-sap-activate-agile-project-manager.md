@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-ACTAI SAP Certified – Project Manager – SAP Activate for Agile Implementation Management (E_ACTAI) Study Guide
@@ -140,10 +140,8 @@ No visible journey prerequisite section does not establish exam eligibility.
 
 ## Places to learn
 
-This is a curated starting point, not a complete list. The credential page is the source for the displayed contract and broad description. The journey is suggested preparation and may not reveal detailed objective groups.
+- [Discovering SAP Activate - Agile Project Delivery](https://learning.sap.com/learning-journeys/discovering-sap-activate-agile-project-delivery) — recommended journey (about 10–15 minutes to inspect the public summary; runtime not surfaced) for agile delivery in SAP projects. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Discovering SAP Activate - Agile Project Delivery](https://learning.sap.com/courses/discovering-sap-activate-agile-project-delivery) — **5 hours 40 minutes** / 6 units, advanced; no prerequisite surfaced. Covers Agile/Scrum, scaling, backlog, iterative builds, release planning, sprints and testing. Course scope is preparation, not an exam objective map.
+- The broader SAP Activate implementation tools course is supplementary; do not merge the C_ACT and E_ACTAI credential scopes. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official E_ACTAI credential page](https://learning.sap.com/certifications/sap-certified-specialist-project-manager-sap-activate-for-agile-implementation-management-1) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
-| [Discovering SAP Activate - Agile Project Delivery](https://learning.sap.com/learning-journeys/discovering-sap-activate-agile-project-delivery) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
-| [SAP Activate methodology overview](https://www.sap.com/products/erp/activate-methodology.html) | Official high-level phase overview; it does not provide this exam’s objective map or an edition-specific roadmap. | About 10–15 minutes (library estimate to read the overview and note its scope limits; no provider runtime is recorded). |
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.

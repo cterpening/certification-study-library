@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: ai-generated-draft
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-ADBTP SAP Certified – SAP Business AI Platform Administrator (C_ADBTP) Study Guide
@@ -208,10 +208,8 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 
 ## Places to learn
 
-This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+- [Administrating SAP Business AI Platform](https://learning.sap.com/learning-journeys/administrating-sap-business-ai-platform) — credential-recommended journey (about 10–15 minutes to inspect the public summary; runtime not surfaced); SAP lists Exploring SAP Business Technology Platform as a course/learning-path prerequisite, not exam eligibility. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Operating SAP Business AI Platform](https://learning.sap.com/courses/operating-sap-business-ai-platform) — **17 hours 39 minutes** / 9 units, intermediate; account structure, runtime, identity/access, setup, connectivity, observability and cost/usage. This is operational preparation, not an exam task map.
+- SAP says the journey includes practice systems for system-based preparation; no system was booked or accessed. Verify current product naming and credential alignment because SAP BTP/Business AI platform labels are evolving. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
-| Resource | Access | Estimated time |
-|---|---|---|
-| [Official SAP-ADBTP scope](https://learning.sap.com/certifications/sap-certified-associate-sap-business-ai-platform-administrator) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
-| [SAP Learning — Administering global accounts, directories and subaccounts](https://learning.sap.com/courses/sap-btp-fundamentals-level-2-administration-security-extensibility-data-to-value/administering-global-accounts-directories-and-subaccounts) | Public SAP Learning lesson. Hands-on administration requires a suitable environment. Compare platform and business users. Draw the scope of a role collection for a subaccount administrator. Check the account model and available identity providers before applying the example. | 11 minutes (provider) |
-| [SAP Learning — Governing services](https://learning.sap.com/courses/operating-sap-business-ai-platform/governing-services_d7e39988-ebf8-4d7e-8fef-a8ec3e01d79d) | Public SAP Learning lesson. Practical access depends on entitlements. Separate centrally managed SAP BTP cockpit tasks from service-specific configuration. Name the responsible team for each step. A lesson does not confer access to the assessment environment. Verify service-specific capabilities. | 25 minutes (provider) |
+This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
