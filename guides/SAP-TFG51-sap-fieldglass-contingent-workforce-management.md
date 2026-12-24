@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-TFG51 SAP Certified – Administrator – SAP Fieldglass Contingent Workforce Management (C_TFG51) Study Guide
@@ -91,4 +91,5 @@ This curated starting point is not a complete list and does not prove exam cover
 | [Official C_TFG51 page](https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-contingent-workforce-management) | Issuer identity and broad role description; no task-level objective list. | About 20–40 minutes (library estimate to map role cues and access questions). |
 | [Discovering SAP Fieldglass Contingent Workforce Management](https://learning.sap.com/learning-journeys/discovering-sap-fieldglass-contingent-workforce-management-1) | Exact product-area journey covering job postings, hiring, worker management, analytics, and evaluation. SAP Support Accreditation is listed as a prerequisite; tenant access is not stated. | About 4–8 hours (library estimate; provider total not published). |
 | [Hiring Temp Workers](https://help.sap.com/docs/SAP_Fieldglass/3b75472dc6104b0e8224345605250b54/637f74bc63c14321a1ee942982a8709a.html) | Official workflow reference; SAP notes company variation. | About 30–60 minutes (library estimate for process notes). |
-
+| [Procuring Contingent Workers Using SAP Fieldglass](https://learning.sap.com/courses/procuring-contingent-workers-using-sap-fieldglass) | SAP Learning public summary: 3h 29m, 7 units, intermediate. Covers job postings, supplier distribution, candidates, work orders, worker activity, time/expense, and invoices. Basic Fieldglass knowledge and Introducing SAP Fieldglass are course prerequisites, not confirmed exam eligibility. | 3h 29m (provider). |
+| [Maintaining the Contingent Module in SAP Fieldglass](https://learning.sap.com/courses/maintaining-the-contingent-module-in-sap-fieldglass) | SAP Learning public summary: 2h 2m, 3 units, intermediate. Configuration/admin topics include job-posting templates, rates/rules, work orders, time/expense, and invoicing. Course prerequisites are separate from exam eligibility. | 2h 2m (provider). |

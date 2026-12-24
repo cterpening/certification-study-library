@@ -119033,6 +119033,133 @@
         "SAP-S4CON"
       ],
       "notes": "Apress, April 2022, 382 pages/6h17m. Intermediate-to-advanced reading on ECC conversion planning, CVI, SUM preparation and project tasks. Historical product baseline; do not use as a current runbook. Prefer current official 2025 and SUM SP25 documentation. Full text requires O’Reilly access."
+    },
+    {
+      "id": "oreilly-s4hana-epc-projects-handbook",
+      "title": "The SAP S/4HANA Handbook for EPC Projects",
+      "url": "https://www.oreilly.com/library/view/the-sap-s-4hana/9798868814662/",
+      "publisher": "O’Reilly Media",
+      "authority_class": 4,
+      "source_type": "book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-S4PM2",
+        "SAP-TS412"
+      ],
+      "notes": "Sohail Ahmed, Apress, July 2025, 409 pages/7h22m. Public contents include EPC project planning/control, S/4HANA Project System and EPPM. Industry-specific and spans adjacent products; supplementary context, not a current SAP Activate, Cloud ALM, C_S4PM2, or C_TS412 guide. Full text requires paid/subscription access."
+    },
+    {
+      "id": "oreilly-s4hana-pp-handbook",
+      "title": "Handbook for SAP PP in S/4HANA: Production Planning and Execution in SAP S/4HANA",
+      "url": "https://www.oreilly.com/library/view/handbook-for-sap/9781484285664/",
+      "publisher": "O’Reilly Media",
+      "authority_class": 4,
+      "source_type": "book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-TS422"
+      ],
+      "notes": "Himanshu Goel, Apress, September 2022, 478 pages/9h28m. Public contents include PP master data, demand, MRP, capacity, manufacturing models, PP/DS, and execution. Dated and release-specific; supplementary only, with current SAP Help and the weighted exam map primary. Full text requires paid/subscription access."
+    },
+    {
+      "id": "sap-s4pm2-private-implementation-course",
+      "title": "Implementing SAP S/4HANA Cloud Private Edition",
+      "url": "https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-private-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-S4PM2"
+      ],
+      "notes": "SAP Learning lists 12h10m/12 units/intermediate. Covers landscapes, setup, fit-to-standard, configuration, Fiori, extensibility, integration, migration, and testing. S4CP01 is a course prerequisite. Useful implementation foundation but does not cover all Activate, Cloud ALM, OCM, or RISE role outcomes and is not a confirmed exam map."
+    },
+    {
+      "id": "sap-tfg51-maintaining-contingent-course",
+      "title": "Maintaining the Contingent Module in SAP Fieldglass",
+      "url": "https://learning.sap.com/courses/maintaining-the-contingent-module-in-sap-fieldglass",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-TFG51"
+      ],
+      "notes": "SAP Learning lists 2h02m/3 units/intermediate. Covers contingent transaction administration and job-posting templates, rates/rules, work orders, time/expense, and invoicing. Course prerequisites are separate from exam eligibility."
+    },
+    {
+      "id": "sap-tfg51-procuring-contingent-course",
+      "title": "Procuring Contingent Workers Using SAP Fieldglass",
+      "url": "https://learning.sap.com/courses/procuring-contingent-workers-using-sap-fieldglass",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-TFG51"
+      ],
+      "notes": "SAP Learning lists 3h29m/7 units/intermediate. Covers job postings, suppliers, candidates, work orders, worker activity, time/expense, and invoices. Course prerequisites include basic Fieldglass knowledge and Introducing SAP Fieldglass; not exam eligibility."
+    },
+    {
+      "id": "sap-tfg61-maintaining-services-course",
+      "title": "Maintaining the Services Module in SAP Fieldglass",
+      "url": "https://learning.sap.com/courses/maintaining-the-services-module-in-sap-fieldglass",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-TFG61"
+      ],
+      "notes": "SAP Learning lists 3h17m/5 units/intermediate. Covers SOW templates/types, supplier classifications, clause/approval libraries, worker roles, fees/events, invoice adjustments, bids, and consolidated invoices. Course prerequisites are separate from exam eligibility."
+    },
+    {
+      "id": "sap-tfg61-procuring-services-course",
+      "title": "Procuring Services Using SAP Fieldglass",
+      "url": "https://learning.sap.com/courses/procuring-services-using-sap-fieldglass",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-TFG61"
+      ],
+      "notes": "SAP Learning lists 3h06m/6 units/intermediate. Covers SOWs, suppliers/templates, clauses, milestones/fees/roles, approvals, onboarding, time/expense, invoices, and closeout. Course prerequisites are separate from exam eligibility."
+    },
+    {
+      "id": "sap-sigbt-walkme-onboarding-course",
+      "title": "Cloud Onboarding for WalkMe",
+      "url": "https://learning.sap.com/courses/cloud-onboarding-for-walkme",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-SIGBT"
+      ],
+      "notes": "SAP Learning lists 1h53m/4 units/beginner/no prerequisite. WalkMe customer onboarding, access/support, release cycles, enablement, cutover, and monitoring. Implementation onboarding context only; not a C_SIGBT exam map."
+    },
+    {
+      "id": "sap-sigbt-agent-led-toolchain-overview",
+      "title": "SAP ERP Transformation with Agent-Led Toolchain",
+      "url": "https://help.sap.com/docs/erp-transformation-with-itc/btm/sap-erp-transformation-with-integrated-toolchain",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-SIGBT"
+      ],
+      "notes": "SAP’s high-level overview identifies the roles of Signavio, LeanIX, Cloud ALM, WalkMe, Tricentis, and Syniti. It supports conceptual toolchain-role distinctions and terminology, not detailed product setup or a published C_SIGBT task map."
     }
   ]
 }

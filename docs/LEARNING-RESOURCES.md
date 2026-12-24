@@ -5995,6 +5995,8 @@ This curated starting point is not a complete list. The official journey is the 
 | [SAP Activate methodology overview](https://www.sap.com/products/erp/activate-methodology.html) | Public high-level overview; does not provide an edition-specific roadmap. | About 30–45 minutes (library estimate to map phase names to a project decision log). |
 | [SAP S/4HANA Cloud Private Edition 2025 Feature Scope Description](https://help.sap.com/doc/9f8b1e91e4a442499364d2b49c8d4bdb/2025/en-US/FSD_CLOUD_PE_2025_latest.pdf) | Public version 3.1 dated December 2, 2026; product scope only. Some features have separate license requirements. | About 60–90 minutes (library estimate for relevant scope sections). |
 | [SAP TechEd 2026 TM265 workshop](https://github.com/SAP-samples/teched2026-TM265) | Public materials; environment credentials are supplied by session speakers. README says ~100 minutes while agenda totals 90 minutes. Not an evergreen roadmap or self-service hands-on lab. | 90–100 minutes (conflicting repository agenda/README estimates; no tenant setup included). |
+| [Implementing SAP S/4HANA Cloud Private Edition](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-private-edition) | SAP Learning public course listing: 12h 10m, 12 units, intermediate. Covers implementation landscapes, setup, fit-to-standard, configuration, Fiori, extensibility, integration, migration, and testing. S4CP01 is a course prerequisite; journey/course preparation is not confirmed exam eligibility and does not cover all Activate, Cloud ALM, OCM, or RISE role outcomes. | 12h 10m (provider). |
+| [The SAP S/4HANA Handbook for EPC Projects](https://www.oreilly.com/library/view/the-sap-s-4hana/9798868814662/) | Apress (July 2025), 409 pages; EPC/EC&O-oriented context across project systems and EPPM. Paid or subscription access. Supplementary project planning/control material, not an Activate, Cloud ALM, or C_S4PM2 exam guide. | 7h 22m (O’Reilly estimate). |
 
 ### SAP-S4EWM — SAP Certified – SAP S/4HANA Cloud Private Edition, Extended Warehouse Management
 
@@ -6012,12 +6014,12 @@ This curated starting point is not a complete list. The SAP Learning journey is 
 
 Resource details from the [SAP-S4TM guide](../guides/SAP-S4TM-sap-s4hana-cloud-private-transportation-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete resource list. SAP’s public journey is the primary learning route visible in this pass. SAP did not expose its detailed units/runtime or C_S4TM task-level objectives, and no independent hands-on tutorial was verified. **VERIFY CURRENT** the credential contract, language options, edition, product behavior, integration, and access terms.
+This is a curated starting point, not a complete list. SAP’s public journey is the primary learning route visible in this pass. SAP did not expose its detailed units/runtime or C_S4TM task-level objectives, and no independent hands-on tutorial was verified. **VERIFY CURRENT** the credential contract, language options, edition, product behavior, integration, and access terms.
 
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official C_S4TM page](https://learning.sap.com/certifications/sap-certified-associate-transportation-management-in-sap-s-4hana) | Public identity, two-hour scenario-based assessment, 60% pass score, and format-dependent language information. No weighted/task outline was visible. | About 20–30 minutes (library estimate to read the contract and record the published scope gap). |
-| [Implementing Transportation Management in SAP S/4HANA Cloud](https://learning.sap.com/learning-journeys/implementing-transportation-management-in-sap-s-4hana-cloud) | Public summary covers TM fundamentals, planning, freight order management, and settlement; detailed journey body showed “Loading.” Support Accreditation is a journey prerequisite, not confirmed exam eligibility. | About 1–2 hours (library estimate for the visible summary and this guide’s objective-bound paper exercise; not provider runtime). |
+| [Implementing Transportation Management in SAP S/4HANA Cloud](https://learning.sap.com/learning-journeys/implementing-transportation-management-in-sap-s-4hana-cloud) | Public summary covers TM fundamentals, planning, freight order management, and settlement; detailed journey body showed “Loading.” Support Accreditation is a journey prerequisite, not confirmed exam eligibility. | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were not available). |
 | [SAP S/4HANA Cloud Private Edition 2025 Feature Scope Description](https://help.sap.com/doc/9f8b1e91e4a442499364d2b49c8d4bdb/2025/en-US/FSD_CLOUD_PE_2025_latest.pdf) | Public, dated version 3.1/FPS02 product scope. It is not an exam blueprint or current configuration procedure. | About 60–90 minutes (library estimate for selected transportation and integration sections). |
 
 ### SAP-TS412 — SAP Certified – SAP S/4HANA Project Systems
@@ -6030,6 +6032,7 @@ This is a curated starting point, not a complete list. The SAP journey is the pr
 |---|---|---|
 | [Official C_TS412 page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems) | Public identity, system-based contract, and three weighted groups. No exam route or separate eligibility requirement was inspected. | About 20–30 minutes (library estimate to review the page and map its visible outline). |
 | [Implementing SAP S/4HANA EPPM Project System (PS)](https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-eppm-project-system-ps) | Public journey summary covers investment/logistics projects, planning, execution, integration, and period-end concepts. Its recommended experience is a journey prerequisite, not confirmed exam eligibility; detailed body showed “Loading.” | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+| [The SAP S/4HANA Handbook for EPC Projects](https://www.oreilly.com/library/view/the-sap-s-4hana/9798868814662/) | Apress (July 2025), 409 pages; public contents include S/4HANA Project System and EPPM/project-management chapters. EPC/EC&O-industry scope and multiple adjacent products limit its fit. Paid or subscription access; supplementary, not a C_TS412 exam guide. | 7h 22m (O’Reilly estimate). |
 
 ### SAP-TS422 — SAP Certified – SAP S/4HANA Cloud Private Edition, Production Planning and Manufacturing
 
@@ -6041,6 +6044,7 @@ This is a curated starting point, not a complete list. The SAP journey is the pr
 |---|---|---|
 | [Official C_TS422 page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing) | Public identity, three-hour system-based contract, and four weighted groups; execution is listed at 60%. | About 20–30 minutes (library estimate to review the contract and map the visible groups). |
 | [Implementing Manufacturing in SAP S/4HANA Cloud Private Edition](https://learning.sap.com/learning-journeys/implementing-manufacturing-in-sap-s-4hana-cloud-private-edition) | Public summary names master data, planning, MRP/capacity, manufacturing modes, scheduling, and order lifecycle. Support Accreditation is a journey prerequisite, not confirmed exam eligibility; detailed body showed “Loading.” | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+| [Handbook for SAP PP in S/4HANA: Production Planning and Execution in SAP S/4HANA](https://www.oreilly.com/library/view/handbook-for-sap/9781484285664/) | Apress (September 2022), 478 pages; public contents cover PP master data, demand, MRP, capacity, manufacturing models, PP/DS, and execution. Paid or subscription access. Dated release-specific context; keep current SAP Help and the published weighted map primary. | 9h 28m (O’Reilly estimate). |
 
 ### SAP-TS452 — SAP Certified – SAP S/4HANA Cloud Private Edition, Sourcing and Procurement
 
@@ -7495,6 +7499,8 @@ This curated starting point is not a complete list and does not prove exam cover
 | [Official C_TFG51 page](https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-contingent-workforce-management) | Issuer identity and broad role description; no task-level objective list. | About 20–40 minutes (library estimate to map role cues and access questions). |
 | [Discovering SAP Fieldglass Contingent Workforce Management](https://learning.sap.com/learning-journeys/discovering-sap-fieldglass-contingent-workforce-management-1) | Exact product-area journey covering job postings, hiring, worker management, analytics, and evaluation. SAP Support Accreditation is listed as a prerequisite; tenant access is not stated. | About 4–8 hours (library estimate; provider total not published). |
 | [Hiring Temp Workers](https://help.sap.com/docs/SAP_Fieldglass/3b75472dc6104b0e8224345605250b54/637f74bc63c14321a1ee942982a8709a.html) | Official workflow reference; SAP notes company variation. | About 30–60 minutes (library estimate for process notes). |
+| [Procuring Contingent Workers Using SAP Fieldglass](https://learning.sap.com/courses/procuring-contingent-workers-using-sap-fieldglass) | SAP Learning public summary: 3h 29m, 7 units, intermediate. Covers job postings, supplier distribution, candidates, work orders, worker activity, time/expense, and invoices. Basic Fieldglass knowledge and Introducing SAP Fieldglass are course prerequisites, not confirmed exam eligibility. | 3h 29m (provider). |
+| [Maintaining the Contingent Module in SAP Fieldglass](https://learning.sap.com/courses/maintaining-the-contingent-module-in-sap-fieldglass) | SAP Learning public summary: 2h 2m, 3 units, intermediate. Configuration/admin topics include job-posting templates, rates/rules, work orders, time/expense, and invoicing. Course prerequisites are separate from exam eligibility. | 2h 2m (provider). |
 
 ### SAP-TFG61 — SAP Certified – Administrator – SAP Fieldglass Services Procurement (C_TFG61)
 
@@ -7507,6 +7513,8 @@ This curated starting point is not a complete list and does not prove exam cover
 | [Official C_TFG61 page](https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-services-procurement) | Issuer identity and broad scope; no weighted task outline. | About 20–40 minutes (library estimate). |
 | [Discovering SAP Fieldglass Services Procurement](https://learning.sap.com/learning-journeys/discovering-sap-fieldglass-services-procurement-1) | Exact product-area journey covering SOWs and SOW workers. SAP Support Accreditation is listed; tenant access is separate. | About 4–8 hours (library estimate; provider total not published). |
 | [SAP Fieldglass Statements of Work](https://help.sap.com/docs/SAP_Fieldglass/83ee364ad6f849fc82ad6e5dd1bef38a/28598019c7e644a2aa0bd1e04166ab81.html) | Official SOW product reference for workflow concepts. | About 30–60 minutes (library estimate for a workflow map). |
+| [Procuring Services Using SAP Fieldglass](https://learning.sap.com/courses/procuring-services-using-sap-fieldglass) | SAP Learning public summary: 3h 6m, 6 units, intermediate. Covers SOW creation, suppliers/templates, clauses, milestones/fees/roles, approvals, onboarding, time/expense, invoicing, and closeout. Basic Fieldglass knowledge and Introducing SAP Fieldglass are course prerequisites, not confirmed exam eligibility. | 3h 6m (provider). |
+| [Maintaining the Services Module in SAP Fieldglass](https://learning.sap.com/courses/maintaining-the-services-module-in-sap-fieldglass) | SAP Learning public summary: 3h 17m, 5 units, intermediate. Covers SOW templates/types, supplier classifications, clause and approval libraries, worker roles, fees/events, invoice adjustments, bids, and consolidated invoices. Course prerequisites are separate from exam eligibility. | 3h 17m (provider). |
 
 ### SAP-ABAPD — SAP Certified – Backend Developer – ABAP Cloud (Beta Version) (C_ABAPD)
 
@@ -7546,7 +7554,7 @@ This curated starting point is not a complete list. Pick a resource for a specif
 
 Resource details from the [SAP-SIGBT guide](../guides/SAP-SIGBT-sap-business-transformation-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This curated starting point is not a complete list. The broad SAP scope description and learning resources do not establish full exam coverage.
+This curated starting point is not a complete list. WalkMe and Syniti have bounded SAP-supported role context but no detailed workflow instruction here; Tricentis mechanics are also unverified. The broad SAP scope description and learning resources do not establish full exam coverage.
 
 | Resource | Access | Estimated time |
 |---|---|---|
@@ -7555,6 +7563,8 @@ This curated starting point is not a complete list. The broad SAP scope descript
 | [Exploring Business Transformation Tools and Methodology](https://learning.sap.com/courses/exploring-business-transformation-tools-and-methodology) | SAP course overview of transformation-methodology and product interplay; not deep Tricentis, LeanIX, or Cloud ALM product training. | 2 hr 59 min (provider). |
 | [Signavio and Cloud ALM Integration](https://help.sap.com/docs/erp-transformation-with-itc/btm/sap-signavio-and-sap-cloud-alm-integration) | Current product responsibility and sync-boundary reference. | About 30–60 minutes (library estimate for a handoff diagram). |
 | [SAP Cloud ALM Implementation Feature Scope](https://help.sap.com/docs/cloud-alm/feature-scope-description/implementation) | Official scope for Cloud ALM implementation capabilities. | About 1–2 hours (library estimate for selected process/task sections). |
+| [Cloud Onboarding for WalkMe](https://learning.sap.com/courses/cloud-onboarding-for-walkme) | SAP Learning course for new WalkMe customers: 1h 53m, 4 units, beginner, no listed prerequisite. Covers customer onboarding, instance/access support, release cycles, enablement, cutover, and monitoring. This is WalkMe implementation onboarding, not C_SIGBT exam coverage. | 1h 53m (provider). |
+| [SAP ERP Transformation with Agent-Led Toolchain](https://help.sap.com/docs/erp-transformation-with-itc/btm/sap-erp-transformation-with-integrated-toolchain) | Official SAP overview identifies the roles of Signavio, LeanIX, Cloud ALM, WalkMe, Tricentis, and Syniti in a transformation. High-level product context; it does not publish C_SIGBT objectives or detailed setup steps. | About 20–30 minutes (library estimate). |
 
 ### SAP-C4H32 — SAP Certified – Business User – SAP Commerce Cloud (C_C4H32)
 

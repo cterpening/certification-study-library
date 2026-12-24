@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-TFG61 SAP Certified – Administrator – SAP Fieldglass Services Procurement (C_TFG61) Study Guide
@@ -92,4 +92,5 @@ This curated starting point is not a complete list and does not prove exam cover
 | [Official C_TFG61 page](https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-services-procurement) | Issuer identity and broad scope; no weighted task outline. | About 20–40 minutes (library estimate). |
 | [Discovering SAP Fieldglass Services Procurement](https://learning.sap.com/learning-journeys/discovering-sap-fieldglass-services-procurement-1) | Exact product-area journey covering SOWs and SOW workers. SAP Support Accreditation is listed; tenant access is separate. | About 4–8 hours (library estimate; provider total not published). |
 | [SAP Fieldglass Statements of Work](https://help.sap.com/docs/SAP_Fieldglass/83ee364ad6f849fc82ad6e5dd1bef38a/28598019c7e644a2aa0bd1e04166ab81.html) | Official SOW product reference for workflow concepts. | About 30–60 minutes (library estimate for a workflow map). |
-
+| [Procuring Services Using SAP Fieldglass](https://learning.sap.com/courses/procuring-services-using-sap-fieldglass) | SAP Learning public summary: 3h 6m, 6 units, intermediate. Covers SOW creation, suppliers/templates, clauses, milestones/fees/roles, approvals, onboarding, time/expense, invoicing, and closeout. Basic Fieldglass knowledge and Introducing SAP Fieldglass are course prerequisites, not confirmed exam eligibility. | 3h 6m (provider). |
+| [Maintaining the Services Module in SAP Fieldglass](https://learning.sap.com/courses/maintaining-the-services-module-in-sap-fieldglass) | SAP Learning public summary: 3h 17m, 5 units, intermediate. Covers SOW templates/types, supplier classifications, clause and approval libraries, worker roles, fees/events, invoice adjustments, bids, and consolidated invoices. Course prerequisites are separate from exam eligibility. | 3h 17m (provider). |

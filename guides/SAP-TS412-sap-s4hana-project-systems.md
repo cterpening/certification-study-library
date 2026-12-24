@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-TS412 SAP Certified – SAP S/4HANA Project Systems (C_TS412) Study Guide
@@ -129,3 +129,4 @@ This is a curated starting point, not a complete list. The SAP journey is the pr
 |---|---|---|
 | [Official C_TS412 page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-project-systems) | Public identity, system-based contract, and three weighted groups. No exam route or separate eligibility requirement was inspected. | About 20–30 minutes (library estimate to review the page and map its visible outline). |
 | [Implementing SAP S/4HANA EPPM Project System (PS)](https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-eppm-project-system-ps) | Public journey summary covers investment/logistics projects, planning, execution, integration, and period-end concepts. Its recommended experience is a journey prerequisite, not confirmed exam eligibility; detailed body showed “Loading.” | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+| [The SAP S/4HANA Handbook for EPC Projects](https://www.oreilly.com/library/view/the-sap-s-4hana/9798868814662/) | Apress (July 2025), 409 pages; public contents include S/4HANA Project System and EPPM/project-management chapters. EPC/EC&O-industry scope and multiple adjacent products limit its fit. Paid or subscription access; supplementary, not a C_TS412 exam guide. | 7h 22m (O’Reilly estimate). |

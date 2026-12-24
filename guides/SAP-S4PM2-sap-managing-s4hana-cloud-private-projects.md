@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-S4PM2 SAP Certified – Managing SAP S/4HANA Cloud Private Edition Projects (C_S4PM2) Study Guide
@@ -131,3 +131,5 @@ This curated starting point is not a complete list. The official journey is the 
 | [SAP Activate methodology overview](https://www.sap.com/products/erp/activate-methodology.html) | Public high-level overview; does not provide an edition-specific roadmap. | About 30–45 minutes (library estimate to map phase names to a project decision log). |
 | [SAP S/4HANA Cloud Private Edition 2025 Feature Scope Description](https://help.sap.com/doc/9f8b1e91e4a442499364d2b49c8d4bdb/2025/en-US/FSD_CLOUD_PE_2025_latest.pdf) | Public version 3.1 dated December 2, 2026; product scope only. Some features have separate license requirements. | About 60–90 minutes (library estimate for relevant scope sections). |
 | [SAP TechEd 2026 TM265 workshop](https://github.com/SAP-samples/teched2026-TM265) | Public materials; environment credentials are supplied by session speakers. README says ~100 minutes while agenda totals 90 minutes. Not an evergreen roadmap or self-service hands-on lab. | 90–100 minutes (conflicting repository agenda/README estimates; no tenant setup included). |
+| [Implementing SAP S/4HANA Cloud Private Edition](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-private-edition) | SAP Learning public course listing: 12h 10m, 12 units, intermediate. Covers implementation landscapes, setup, fit-to-standard, configuration, Fiori, extensibility, integration, migration, and testing. S4CP01 is a course prerequisite; journey/course preparation is not confirmed exam eligibility and does not cover all Activate, Cloud ALM, OCM, or RISE role outcomes. | 12h 10m (provider). |
+| [The SAP S/4HANA Handbook for EPC Projects](https://www.oreilly.com/library/view/the-sap-s-4hana/9798868814662/) | Apress (July 2025), 409 pages; EPC/EC&O-oriented context across project systems and EPPM. Paid or subscription access. Supplementary project planning/control material, not an Activate, Cloud ALM, or C_S4PM2 exam guide. | 7h 22m (O’Reilly estimate). |

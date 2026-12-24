@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-TS422 SAP Certified – SAP S/4HANA Cloud Private Edition, Production Planning and Manufacturing (C_TS422) Study Guide
@@ -129,3 +129,4 @@ This is a curated starting point, not a complete list. The SAP journey is the pr
 |---|---|---|
 | [Official C_TS422 page](https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-production-planning-and-manufacturing) | Public identity, three-hour system-based contract, and four weighted groups; execution is listed at 60%. | About 20–30 minutes (library estimate to review the contract and map the visible groups). |
 | [Implementing Manufacturing in SAP S/4HANA Cloud Private Edition](https://learning.sap.com/learning-journeys/implementing-manufacturing-in-sap-s-4hana-cloud-private-edition) | Public summary names master data, planning, MRP/capacity, manufacturing modes, scheduling, and order lifecycle. Support Accreditation is a journey prerequisite, not confirmed exam eligibility; detailed body showed “Loading.” | About 10–15 minutes (library estimate to read the visible summary; provider runtime and detailed units were unavailable). |
+| [Handbook for SAP PP in S/4HANA: Production Planning and Execution in SAP S/4HANA](https://www.oreilly.com/library/view/handbook-for-sap/9781484285664/) | Apress (September 2022), 478 pages; public contents cover PP master data, demand, MRP, capacity, manufacturing models, PP/DS, and execution. Paid or subscription access. Dated release-specific context; keep current SAP Help and the published weighted map primary. | 9h 28m (O’Reilly estimate). |

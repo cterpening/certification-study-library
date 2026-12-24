@@ -90108,6 +90108,34 @@
       "error": "Forbidden"
     },
     {
+      "id": "oreilly-s4hana-epc-projects-handbook",
+      "url": "https://www.oreilly.com/library/view/the-sap-s-4hana/9798868814662/",
+      "checked_at": "2026-12-24T20:51:04+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/library/view/the-sap-s-4hana/9798868814662/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "oreilly-s4hana-pp-handbook",
+      "url": "https://www.oreilly.com/library/view/handbook-for-sap/9781484285664/",
+      "checked_at": "2026-12-24T20:51:04+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/library/view/handbook-for-sap/9781484285664/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "oreilly-salesforce-developer-i-certification",
       "url": "https://www.oreilly.com/library/view/salesforce-developer-i/9798868803000/",
       "checked_at": "2026-10-29T04:23:05+00:00",
@@ -111451,6 +111479,32 @@
       "error": ""
     },
     {
+      "id": "sap-s4pm2-private-implementation-course",
+      "url": "https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-private-edition",
+      "checked_at": "2026-12-24T20:51:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-private-edition",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Implementing SAP S/4HANA Cloud Private Edition",
+      "canonical_url": "https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-private-edition",
+      "duration_signals": [
+        "1 hr 25 min",
+        "1 hr 30 min",
+        "1 hr 35 min",
+        "1 hr 5 min",
+        "12hr 10min",
+        "2 hr 20 min",
+        "20 min",
+        "25 min",
+        "40 min",
+        "45 min",
+        "50 min"
+      ],
+      "signal_fingerprint": "5c697c0a79c8b4c3ccb8abdba53d23212ba371293e1b5f19a377cb0a3ee358c2",
+      "error": ""
+    },
+    {
       "id": "sap-s4pm2-teched2026-tm265-workshop",
       "url": "https://github.com/SAP-samples/teched2026-TM265",
       "checked_at": "2026-12-22T00:50:43+00:00",
@@ -111645,6 +111699,20 @@
       "error": ""
     },
     {
+      "id": "sap-sigbt-agent-led-toolchain-overview",
+      "url": "https://help.sap.com/docs/erp-transformation-with-itc/btm/sap-erp-transformation-with-integrated-toolchain",
+      "checked_at": "2026-12-24T20:54:58+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.sap.com/docs/erp-transformation-with-itc/btm/sap-erp-transformation-with-integrated-toolchain",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "SAP Help Portal | SAP Online Help",
+      "canonical_url": "https://help.sap.com/docs/erp-transformation-with-itc/btm/sap-erp-transformation-with-integrated-toolchain",
+      "duration_signals": [],
+      "signal_fingerprint": "cdcc1ce209b0dda08cede3e6c6cf11c2cf77d80494690f8cf6e6a5d2844c68ae",
+      "error": ""
+    },
+    {
       "id": "sap-sigbt-credential-2026-12-23",
       "url": "https://learning.sap.com/certifications/sap-certified-associate-business-transformation-consultant",
       "checked_at": "2026-12-23T12:03:30+00:00",
@@ -111740,6 +111808,26 @@
       "error": ""
     },
     {
+      "id": "sap-sigbt-walkme-onboarding-course",
+      "url": "https://learning.sap.com/courses/cloud-onboarding-for-walkme",
+      "checked_at": "2026-12-24T20:54:58+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/cloud-onboarding-for-walkme",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Cloud Onboarding for WalkMe",
+      "canonical_url": "https://learning.sap.com/courses/cloud-onboarding-for-walkme",
+      "duration_signals": [
+        "10 min",
+        "1hr 53min",
+        "24 min",
+        "26 min",
+        "53 min"
+      ],
+      "signal_fingerprint": "219064f87e4de380db72c6c489f91dbf9e9278d331cf9aa681fe4ddb65c28d99",
+      "error": ""
+    },
+    {
       "id": "sap-signavio-cloud-alm-integration",
       "url": "https://help.sap.com/docs/erp-transformation-with-itc/btm/sap-signavio-and-sap-cloud-alm-integration",
       "checked_at": "2026-12-21T21:56:53+00:00",
@@ -111832,6 +111920,25 @@
       "error": ""
     },
     {
+      "id": "sap-tfg51-maintaining-contingent-course",
+      "url": "https://learning.sap.com/courses/maintaining-the-contingent-module-in-sap-fieldglass",
+      "checked_at": "2026-12-24T20:51:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/maintaining-the-contingent-module-in-sap-fieldglass",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Maintaining the Contingent Module in SAP Fieldglass",
+      "canonical_url": "https://learning.sap.com/courses/maintaining-the-contingent-module-in-sap-fieldglass",
+      "duration_signals": [
+        "16 min",
+        "2hr 2min",
+        "47 min",
+        "59 min"
+      ],
+      "signal_fingerprint": "714dfe419a6f94edb4492ba7a3031286214660924b7406c8a2d745d8e1dd383c",
+      "error": ""
+    },
+    {
       "id": "sap-tfg51-official-scope",
       "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-contingent-workforce-management",
       "checked_at": "2026-12-21T21:56:07+00:00",
@@ -111846,6 +111953,28 @@
         "2hr"
       ],
       "signal_fingerprint": "5dc809de67a95d4dfa544ade9e2d0299d6006d2bece516a4d245436c56cc4d06",
+      "error": ""
+    },
+    {
+      "id": "sap-tfg51-procuring-contingent-course",
+      "url": "https://learning.sap.com/courses/procuring-contingent-workers-using-sap-fieldglass",
+      "checked_at": "2026-12-24T20:51:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/procuring-contingent-workers-using-sap-fieldglass",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Procuring Contingent Workers Using SAP Fieldglass",
+      "canonical_url": "https://learning.sap.com/courses/procuring-contingent-workers-using-sap-fieldglass",
+      "duration_signals": [
+        "1 hr 25 min",
+        "16 min",
+        "26 min",
+        "29 min",
+        "35 min",
+        "3hr 29min",
+        "9 min"
+      ],
+      "signal_fingerprint": "9260943a51889e9ab6aa36379d6b623a1d96b818170c7e812064e923a3bc5102",
       "error": ""
     },
     {
@@ -111880,6 +112009,27 @@
       "error": ""
     },
     {
+      "id": "sap-tfg61-maintaining-services-course",
+      "url": "https://learning.sap.com/courses/maintaining-the-services-module-in-sap-fieldglass",
+      "checked_at": "2026-12-24T20:51:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/maintaining-the-services-module-in-sap-fieldglass",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Maintaining the Services Module in SAP Fieldglass",
+      "canonical_url": "https://learning.sap.com/courses/maintaining-the-services-module-in-sap-fieldglass",
+      "duration_signals": [
+        "21 min",
+        "27 min",
+        "3hr 17min",
+        "47 min",
+        "50 min",
+        "52 min"
+      ],
+      "signal_fingerprint": "621b3820b0f6d77be93f60eabe9c879ffc2bc3d6e4fb3ed598226a69665b15de",
+      "error": ""
+    },
+    {
       "id": "sap-tfg61-official-scope",
       "url": "https://learning.sap.com/certifications/sap-certified-associate-sap-fieldglass-services-procurement",
       "checked_at": "2026-12-21T21:56:22+00:00",
@@ -111894,6 +112044,28 @@
         "2hr"
       ],
       "signal_fingerprint": "4870ac016557516535df7c8f5e90f9ff2390b04863b89afdea9dfd7f572f086e",
+      "error": ""
+    },
+    {
+      "id": "sap-tfg61-procuring-services-course",
+      "url": "https://learning.sap.com/courses/procuring-services-using-sap-fieldglass",
+      "checked_at": "2026-12-24T20:51:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/procuring-services-using-sap-fieldglass",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Procuring Services Using SAP Fieldglass",
+      "canonical_url": "https://learning.sap.com/courses/procuring-services-using-sap-fieldglass",
+      "duration_signals": [
+        "1 hr 30 min",
+        "10 min",
+        "14 min",
+        "27 min",
+        "37 min",
+        "3hr 6min",
+        "8 min"
+      ],
+      "signal_fingerprint": "09535f5ad11f7260ac0728578b9d2e4fdb36b33389988fdd30db6e303c47c243",
       "error": ""
     },
     {
