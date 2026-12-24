@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Risk Management Professional (PMI-RMP) Study Guide
@@ -128,11 +128,16 @@ Choose a scenario and explain the domain, evidence, assumption, decision and fol
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list. Older books may not match the current ECO.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [PMI-RMP authorized prep course](https://www.pmi.org/shop/us/p-/elearning/pmi-risk-management-professional-%28pmi-rmp%29-exam-prep-course/el170) | Paid PMI course; product page describes ECO alignment and 30 education hours. Verify current access. | about 30 hours of course; about 15 minutes to compare course outline with ECO. |
-| [PMI-RMP practice exam](https://www.pmi.org/shop/us/p-/elearning/pmi-on-demand-authorized-pmi-rmp-exam-prep/el198) | Paid practice resource; PMI product page describes latest-outline alignment. | Use current product duration; otherwise 30–60 minutes for one block and review. |
+| [PMI-RMP Exam Prep Course](https://www.pmi.org/shop/us/p-/elearning/pmi-risk-management-professional-%28pmi-rmp%29-exam-prep-course/el170) | PMI paid on-demand course; PMI says it is ECO-aligned and satisfies the 30 risk-education hours. This is an official route, not a required or exclusive course. | 30 hours, PMI-stated. |
+| [PMI-RMP Practice Exam](https://www.pmi.org/shop/us/p-/elearning/pmi-on-demand-authorized-pmi-rmp-exam-prep/el198) | Paid PMI practice resource; current product page lists explanations and 3-hour duration. | 3 hours, PMI-stated. |
+| [PMI-RMP Study Hall](https://www.pmi.org/shop/us/p-/digital-product/pmi-risk-management-professional-%28pmi-rmp%29-pmi-study-hall%E2%80%af-/dp021) | Paid PMI digital product; current listing describes three months’ access, lessons, videos, flashcards, learning plan and one full/three mini exams. | Three-month access; self-paced. |
+| [Mastering the PMI-RMP Exam](https://www.oreilly.com/library/view/mastering-the-pmi/9781000797947/) | Paid/subscription book by Klaus Nielsen (2022; 342 pages); maps to an earlier outline and may be aging against the current ECO. Supplementary; verify coverage. | 7h 43m, O’Reilly metadata. |
+| [Risk Management Professional Cert Guide](https://www.oreilly.com/library/view/risk-management-professional/9780138324438/) | Paid/subscription Pearson book by Carl Pritchard (2023; 448 pages). Exact exam-title fit, but current ECO mapping is not established. Supplementary. | 10h 55m, O’Reilly metadata. |
 
-**VERIFY CURRENT** ECO version, eligibility, assessment, language, application and renewal terms directly with PMI.
+No exact Pluralsight PMI-RMP path or Sander van Vugt match was found. Use the current ECO for scope; PMI says no single text or review course is endorsed as the sole preparation route.
+
+**VERIFY CURRENT** prices, product availability, ECO alignment and access directly with PMI and publishers.

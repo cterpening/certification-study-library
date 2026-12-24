@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Professional in Business Analysis (PMI-PBA) Study Guide
@@ -127,11 +127,12 @@ Choose a scenario and explain the domain, evidence, assumption, decision and fol
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list. The currently linked PMI ECO has a 2013 copyright date, so current domain alignment remains unresolved.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [PMI-PBA Exam Prep — International Institute for Learning](https://ccrs.pmi.org/search/course/572591) | PMI CCRS lists an English, live in-person 35-hour course with PMI Guide to Business Analysis content, exam tutorial, module quizzes and scenario questions. Check provider dates, venue and current enrollment before relying on availability. | 35 contact hours as listed; about 15 minutes to inspect catalog details and compare scope with the ECO. |
-| [PMI-PBA credential page and linked ECO](https://www.pmi.org/certifications/business-analysis-pba) | Public current format, eligibility and domains. Linked ECO carries a 2013 copyright date; currency remains unresolved. | About 15 minutes to compare page and downloadable outline. |
+| [Business Analysis for Project Teams (PMI-PBA), Pluralsight](https://www.pluralsight.com/paths/business-analysis-pmi-pba) | Paid subscription/trial path with three courses. Pluralsight says it aligns with PMI’s Standard for Business Analysis and may satisfy part, not all, of the 35 education hours. It does not establish complete coverage of a current ECO. | 6h 22m total, provider metadata; course dates 2024–2025. |
+| [PMI-PBA Exam Prep, IIL in PMI CCRS](https://ccrs.pmi.org/search/course/572591) | Provider live course listed in PMI CCRS; catalog states 35 contact hours, tutorial, quizzes and scenarios. Verify provider dates and current ECO alignment; a catalog listing is not PMI-authored training. | 35 contact hours, provider listing. |
+| [PMI-PBA credential page and linked ECO](https://www.pmi.org/certifications/business-analysis-pba) | Official current exam/eligibility page; the downloadable outline’s 2013 copyright date leaves version currency unresolved. | About 15 minutes to inspect the public page and date caveat. |
 
-**VERIFY CURRENT** ECO version, eligibility, assessment, language, application and renewal terms directly with PMI.
+No exact current O’Reilly PMI-PBA course was found. **VERIFY CURRENT** ECO version and provider course alignment directly with PMI and the provider; neither course resolves the public-outline date gap.

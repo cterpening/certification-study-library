@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified Cyber Resilience Professional Study Guide
@@ -92,8 +92,9 @@ This is a curated starting point, not a complete list of worthwhile resources. P
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Everpure CRP study guide](https://support.everpuredata.com/r/certifications/crp-study-guide-2) | Public issuer guide; its version statement and recommendations are noted above. | About 45–90 minutes to annotate (library estimate; issuer runtime not stated). |
-| [CRP exam objectives and resources](https://support.everpuredata.com/r/certifications/crp-exam-objectives-and-commonly-referenced-documentation-1) | Public issuer objective and product-reference table. Avoid the linked sample-question pages. | About 60–90 minutes to compare the three weighted domains with this guide (library estimate). |
+| [Everpure CRP study guide](https://support.everpuredata.com/r/certifications/crp-study-guide-2) | Public issuer guide; its release statement and recommended experience are noted above. | About 45–90 minutes to annotate (library estimate; issuer runtime not stated). |
+| [CRP exam objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/crp-exam-objectives-and-commonly-referenced-documentation-1) | Public issuer objective and product-reference table. Avoid the linked sample-question pages. | About 60–90 minutes to compare the three weighted domains with this guide (library estimate). |
+| [Study Resources for CRP Certification](https://support.everpuredata.com/r/certifications/crp-introduction-1?contentId=e1OnUuXY803DsNpaTTxtqQ) | Official page recommends Cyber Resilience Professional Prep course options in Everpure Academy. Course titles and details require a signed-in academy account; the page gives no public runtime or schedule. It also points to knowledge articles, community best practices and webinars. | Not stated for the gated courses; public page review about 10–15 minutes. |
 | [Everpure data protection documentation](https://support.everpuredata.com/p/data-protection) | First-party product documentation; select the exact product/release and account entitlement. | About 45–90 minutes to locate relevant sections (library estimate). |
 
-**Unresolved limits:** The issuer objective page can change; exam logistics and regional availability were not tested. The practices above are original study exercises, not validated product procedures. Check the current issuer guide and product documentation before relying on a version-sensitive detail.
+**Unresolved limits:** The issuer objective page can change; the academy’s course titles, audience eligibility, runtimes, exam bundling and regional availability are not public on the linked resource page and were not tested. The practices above are original study exercises, not validated product procedures. Check the current issuer guide and product documentation before relying on a version-sensitive detail.

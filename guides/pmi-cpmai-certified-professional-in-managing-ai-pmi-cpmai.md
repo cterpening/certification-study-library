@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Certified Professional in Managing AI (PMI-CPMAI) Study Guide
@@ -136,11 +136,13 @@ Choose a scenario and explain the domain, evidence, assumption, decision and fol
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list. This credential and its course are distinct from the retired CPMAI v7 exam route.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [PMI-CPMAI official preparation course](https://www.pmi.org/certifications/ai-project-management-cpmai) | PMI states the current credential requires its 21-hour course. Bundle and access details may change. | about 21 hours of course; about 15 minutes to compare page with 2025 ECO. |
-| [PMI-CPMAI credential page and 2025 ECO](https://www.pmi.org/certifications/ai-project-management-cpmai) | Current PMI page and linked 2025 outline, distinct from older CPMAI v7. Confirm current transition and appointment terms. | About 15 minutes for public page and outline summary. |
+| [PMI-CPMAI Exam Prep Course and 2025 ECO](https://www.pmi.org/certifications/ai-project-management-cpmai) | PMI’s paid self-paced 21-hour course; PMI says course completion is required to sit for the exam. The course uses six methodology phases, case studies and scenario exercises. Bundle/access terms can change. | 21 hours, PMI-stated. |
+| [PMI-CPMAI Practice Exam](https://www.pmi.org/shop/tb/p-/elearning/pmi-certified-professional-in-managing-ai-pmi-cpmai-practice-exam/el201) | Separate paid PMI self-paced resource; PMI lists three hours, explanations and ECO alignment. Complements but does not replace the prep course. | 3 hours, PMI-stated. |
 
-**VERIFY CURRENT** ECO version, eligibility, assessment, language, application and renewal terms directly with PMI.
+No exact O’Reilly, Pluralsight or Sander van Vugt PMI-CPMAI course was found. Generic AI project courses do not establish coverage of PMI’s methodology.
+
+**VERIFY CURRENT** course requirement, bundle, exam scheduling window and access terms directly with PMI.

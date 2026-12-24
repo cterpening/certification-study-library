@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # PMO Certified Professional (PMI-PMOCP) Study Guide
@@ -140,7 +140,8 @@ This is a curated starting point, not a complete list.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [PMI-PMOCP official prep course](https://www.pmi.org/shop/us/p-/elearning/pmi-pmo-certified-professional-pmi-pmocp-exam-prep-course/el175) | PMI self-paced course; product page says it fulfills the 10-hour PMO education requirement. Paid access and availability vary. | about 10 hours of course; about 15 minutes to compare scope with ECO. |
-| [PMI-PMOCP credential page and ECO](https://www.pmi.org/certifications/pmo-certified-professional-pmi-pmocp) | Current credential summary and linked outline; detailed products may require sign-in or purchase. | About 15 minutes to inspect route, exam and domain scope. |
+| [PMI-PMOCP Exam Prep Course](https://www.pmi.org/shop/us/p-/elearning/pmi-pmo-certified-professional-pmi-pmocp-exam-prep-course/el175) | PMI paid self-paced course; PMI says it satisfies the 10-hour PMO education requirement. Topics include customer needs/value proposition, tailoring services, onboarding, enhancement and value measurement. | 10 hours, PMI-stated. |
+| [PMO Global Alliance preparation hub](https://pmoga.pmi.org/certification/preparation) | Official PMI/PMO Global Alliance preparation page with course and contextual study resources. Use the current ECO for exam weighting. | Not stated. |
+| [PMBOK Guide, Eighth Edition: PMO appendix](https://www.oreilly.com/library/view/a-guide-to/9781628258301/appendix02.xhtml) | PMI-owned paid/member-access reference material on PMOs; supplementary context, not PMOCP syllabus confirmation. | Not stated. |
 
-**VERIFY CURRENT** ECO version, eligibility, assessment, language, application and renewal terms directly with PMI.
+No exact PMOCP Pluralsight or Sander van Vugt resource was found. **VERIFY CURRENT** course package, eligibility, exam and regional access directly with PMI.

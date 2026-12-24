@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # PMI Construction Professional (PMI-CP) Study Guide
@@ -90,10 +90,13 @@ Choose one scenario above. Explain which domain it tests, what evidence supports
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list. The four foundational PMI modules are required before application; advanced courses shown on the page are optional post-credential development.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Current PMI credential page and ECO link](https://www.pmi.org/certifications/construction) | Public summary; downloadable outline and preparation materials may require account or membership. | About 15–30 minutes to review page and domain map; estimate is public-page inspection, not study time. |
+| [PMI Construction Professional credential and course catalog](https://www.pmi.org/certifications/construction) | Official paid self-paced or authorized-partner route. Required modules: Project Communications, Interface Management, Scope & Change Order Management, and Contract & Risk Management. | PMI credential page says 6–10 hours per module. Several individual PMI shop pages currently say 14 course hours, so the published durations conflict; do not total them. |
+| [PMI-CP ECO and exam details](https://www.pmi.org/certifications/construction) | Same official page provides current domains, eligibility and exam contract. Keep the four-module requirement distinct from optional advanced learning. | About 20–30 minutes to compare requirements and objective areas (library estimate). |
 
-**VERIFY CURRENT** ECO version/effective date, eligibility, panel/application route, exam format, languages and renewal terms directly with PMI.
+No exact O’Reilly or Pluralsight PMI-CP course was found. Confirm current module package, duration and regional delivery before planning study time.
+
+**VERIFY CURRENT** required modules, experience eligibility, course duration conflict, assessment and regional availability directly with PMI.

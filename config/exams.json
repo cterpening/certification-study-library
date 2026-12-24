@@ -8425,12 +8425,12 @@
       "status": "active",
       "study_guide_url": "https://www.pmi.org/certifications/program-management-pgmp",
       "guide_path": "guides/pgmp-program-management-professional-pgmp.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Eligibility requires substantial project/program experience by one of PMI’s education paths; successful panel assessment precedes exam scheduling. Verify current set and application criteria.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PMI-ACP",
@@ -8440,12 +8440,12 @@
       "status": "active",
       "study_guide_url": "https://www.pmi.org/certifications/agile-acp",
       "guide_path": "guides/pmi-acp-agile-certified-practitioner-pmi-acp.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Secondary degree, current agile experience/education route, and 21 hours of agile training. Multiple qualifying experience routes exist; verify the current March 2026 ECO and application page.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PMI-CP",
@@ -8455,12 +8455,12 @@
       "status": "active",
       "study_guide_url": "https://www.pmi.org/certifications/construction",
       "guide_path": "guides/pmi-cp-pmi-construction-professional-pmi-cp.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Current PMI page requires four course modules and three years of recent construction/built-environment project experience. Verify current eligibility and course route.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PMI-CPMAI",
@@ -8470,12 +8470,12 @@
       "status": "active",
       "study_guide_url": "https://www.pmi.org/certifications/ai-project-management-cpmai",
       "guide_path": "guides/pmi-cpmai-certified-professional-in-managing-ai-pmi-cpmai.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Complete PMI’s required 21-hour CPMAI exam-prep course; no prior experience requirement was observed on the current page. Verify current bundle and route.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PMI-PBA",
@@ -8485,12 +8485,12 @@
       "status": "active",
       "study_guide_url": "https://www.pmi.org/certifications/business-analysis-pba",
       "guide_path": "guides/pmi-pba-professional-in-business-analysis-pmi-pba.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Education-dependent business-analysis experience routes; verify exact current application requirements with PMI.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PMI-PMOCP",
@@ -8500,12 +8500,12 @@
       "status": "active",
       "study_guide_url": "https://www.pmi.org/certifications/pmo-certified-professional-pmi-pmocp",
       "guide_path": "guides/pmi-pmocp-pmo-certified-professional-pmi-pmocp.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Secondary degree plus project-related experience, or active PMP, plus 10 hours PMO education per current page. Verify current eligibility.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PMI-RMP",
@@ -8515,12 +8515,12 @@
       "status": "active",
       "study_guide_url": "https://www.pmi.org/certifications/risk-management-rmp",
       "guide_path": "guides/pmi-rmp-risk-management-professional-pmi-rmp.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Education-dependent experience and risk-management education routes; use current PMI application page for exact qualifications.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PMI-SP",
@@ -8530,12 +8530,12 @@
       "status": "active",
       "study_guide_url": "https://www.pmi.org/certifications/scheduling-sp",
       "guide_path": "guides/pmi-sp-scheduling-professional-pmi-sp.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Education-dependent project-scheduling experience routes; current PMI-SP page lists three alternatives. Verify route before applying.",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PMP",
@@ -8545,9 +8545,9 @@
       "status": "active",
       "study_guide_url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/pmp/pmp-examination-content-outline.pdf?rev=b8e1618215b74dfc926f5b406567f072",
       "guide_path": "guides/PMP-pmi-project-management-professional.md",
-      "blueprint_last_checked": "2026-12-21",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-21",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "The 2026 PMP outline defines education-specific project-leadership experience routes plus 35 hours of project-management education or an active CAPM. Check the current route and training rules with PMI before applying."
@@ -8560,9 +8560,9 @@
       "status": "active",
       "study_guide_url": "https://support.everpuredata.com/r/certifications/crp-exam-objectives-and-commonly-referenced-documentation-1",
       "guide_path": "guides/CRP-everpure-certified-cyber-resilience-professional.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "unverified",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "The issuer recommends 3+ years of relevant cyber-resilience industry experience and 2+ years of Everpure experience. This is recommended experience, not a formal prerequisite."

@@ -91720,11 +91720,11 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "PMP"
       ],
-      "notes": "Official 2026 outline. Research confirmed the three domains, weights, task count, and exam contract. The retained text capture did not preserve the 26 task headings; the guide records that mapping gap."
+      "notes": "Official 2026 outline captured on Dec. 21, 2026. PMI’s current certification page now links a July 2026 ECO; retain this exact earlier link for historical review evidence, not as the latest source."
     },
     {
       "id": "portswigger-web-security-academy",
@@ -116026,6 +116026,244 @@
         "PC-TRIM-FOUNDATION"
       ],
       "notes": "Public model overview covering functions, roles, governance, operation, transition, delivery control, relationships and strategy. Supplementary context, not proof of current exam coverage."
+    },
+    {
+      "id": "everpure-crp-study-resources",
+      "title": "Study Resources for CRP Certification",
+      "url": "https://support.everpuredata.com/r/certifications/crp-introduction-1?contentId=e1OnUuXY803DsNpaTTxtqQ",
+      "publisher": "Everpure",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "CRP"
+      ],
+      "notes": "Public official page points candidates to Cyber Resilience Professional Prep course options in Everpure Academy, which require a signed-in customer, partner, or employee account. It also points to product knowledge articles, community best practices and webinars. Course-specific runtime, current titles, audience eligibility and exam bundling are not public here."
+    },
+    {
+      "id": "pmi-pgmp-iil-ccrs",
+      "title": "PgMP Exam Prep",
+      "url": "https://ccrs.pmi.org/search/course/572590",
+      "publisher": "International Institute for Learning via PMI CCRS",
+      "authority_class": 3,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PGMP"
+      ],
+      "notes": "On-demand provider course listed in PMI CCRS; 21 PDUs, current Standard/ECO distinction content and 90-day sample exam stated in public listing. Runtime and price are not stated; confirm schedule/package."
+    },
+    {
+      "id": "pmi-pgmp-pluralsight",
+      "title": "PgMP Certification Path",
+      "url": "https://www.pluralsight.com/paths/pgmpr-exam-prep",
+      "publisher": "Pluralsight",
+      "authority_class": 3,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PGMP"
+      ],
+      "notes": "Six-course path, 9h 51m provider metadata; individual courses date 2017–2018. Supplementary only; current ECO/Standard alignment unverified."
+    },
+    {
+      "id": "pmi-pgmp-oreilly-2020",
+      "title": "Program Management Professional (PgMP) Exam Prep Course",
+      "url": "https://www.oreilly.com/videos/program-management-professional/9781801078368/",
+      "publisher": "O’Reilly / iZenBridge",
+      "authority_class": 3,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PGMP"
+      ],
+      "notes": "Exact credential-title video course, approximately eight hours by provider metadata; 2020-era material and current ECO/Standard alignment unverified. Supplementary only."
+    },
+    {
+      "id": "pmi-acp-eco-2026",
+      "title": "PMI Agile Certified Practitioner (PMI-ACP) Examination Content Outline, March 2026",
+      "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/agile-certified-exam-outline.pdf",
+      "publisher": "Project Management Institute",
+      "authority_class": 1,
+      "source_type": "exam-blueprint",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMI-ACP"
+      ],
+      "notes": "Current public PMI-ACP ECO dated March 2026; domains are Mindset, Leadership, Product and Delivery."
+    },
+    {
+      "id": "pmi-cpmai-practice-exam",
+      "title": "PMI Certified Professional in Managing AI (PMI-CPMAI) Practice Exam",
+      "url": "https://www.pmi.org/shop/tb/p-/elearning/pmi-certified-professional-in-managing-ai-pmi-cpmai-practice-exam/el201",
+      "publisher": "Project Management Institute",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMI-CPMAI"
+      ],
+      "notes": "Separate PMI practice resource; PMI lists three hours and ECO alignment. Confirm current package and access."
+    },
+    {
+      "id": "pmi-pba-pluralsight",
+      "title": "Business Analysis for Project Teams (PMI-PBA) Path",
+      "url": "https://www.pluralsight.com/paths/business-analysis-pmi-pba",
+      "publisher": "Pluralsight",
+      "authority_class": 3,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMI-PBA"
+      ],
+      "notes": "Three courses, 6h 22m provider metadata, course dates 2024–2025. Pluralsight says it may satisfy part, not all, of the 35-hour education requirement; full current ECO alignment is unproven."
+    },
+    {
+      "id": "pmi-pmocp-prep-hub",
+      "title": "PMO Global Alliance Certification Preparation",
+      "url": "https://pmoga.pmi.org/certification/preparation",
+      "publisher": "PMO Global Alliance / PMI",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMI-PMOCP"
+      ],
+      "notes": "Official preparation page lists the PMI-PMOCP course and contextual study resources; use the current ECO for exam weighting."
+    },
+    {
+      "id": "pmi-pmbok8-pmo-appendix",
+      "title": "A Guide to the Project Management Body of Knowledge (PMBOK Guide), Eighth Edition, Appendix: PMOs",
+      "url": "https://www.oreilly.com/library/view/a-guide-to/9781628258301/appendix02.xhtml",
+      "publisher": "Project Management Institute / O’Reilly",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMI-PMOCP"
+      ],
+      "notes": "PMI-owned paid/member-access reference section on PMOs; useful supplementary context, not confirmation of PMI-PMOCP syllabus coverage."
+    },
+    {
+      "id": "pmi-rmp-study-hall",
+      "title": "PMI-RMP Study Hall",
+      "url": "https://www.pmi.org/shop/us/p-/digital-product/pmi-risk-management-professional-%28pmi-rmp%29-pmi-study-hall%E2%80%af-/dp021",
+      "publisher": "Project Management Institute",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMI-RMP"
+      ],
+      "notes": "Current product listing describes three months’ access, one full and three mini exams, extra questions, lessons, videos, flashcards and a learning plan; confirm access/terms."
+    },
+    {
+      "id": "pmi-rmp-oreilly-nielsen",
+      "title": "Mastering the PMI-RMP Exam",
+      "url": "https://www.oreilly.com/library/view/mastering-the-pmi/9781000797947/",
+      "publisher": "Klaus Nielsen / Productivity Press / O’Reilly",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMI-RMP"
+      ],
+      "notes": "December 2022; 342 pages; O’Reilly duration 7h 43m. Maps to an earlier outline and may be aging against the current ECO; supplementary only."
+    },
+    {
+      "id": "pmi-rmp-oreilly-pritchard",
+      "title": "Risk Management Professional Cert Guide",
+      "url": "https://www.oreilly.com/library/view/risk-management-professional/9780138324438/",
+      "publisher": "Carl Pritchard / Pearson / O’Reilly",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMI-RMP"
+      ],
+      "notes": "May 2023; 448 pages; O’Reilly duration 10h 55m. Exact exam-title fit but current ECO alignment is not established; supplementary only."
+    },
+    {
+      "id": "pmi-sp-fau-prep",
+      "title": "Scheduling Professional Exam Preparation",
+      "url": "https://www.fau.edu/business/programs/executive-education/project-management/pmi-sp-schedule-professional-exam-prep/",
+      "publisher": "Florida Atlantic University Executive Education",
+      "authority_class": 3,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMI-SP"
+      ],
+      "notes": "Online self-paced course with a three-month completion window, current-ECO references, practice exams and instructor support; provider lists 30 hours/PDUs. Confirm enrollment and terms."
+    },
+    {
+      "id": "pmi-sp-scheduling-standard-3e",
+      "title": "Practice Standard for Scheduling, Third Edition",
+      "url": "https://www.pmi.org/standards/scheduling-third-edition",
+      "publisher": "Project Management Institute",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMI-SP"
+      ],
+      "notes": "Official supplemental scheduling reference, published 2019 and PMBOK 6-era; it does not replace the PMI-SP ECO."
+    },
+    {
+      "id": "pmp-prep-el326",
+      "title": "Project Management Professional (PMP) Exam Prep Course",
+      "url": "https://www.pmi.org/shop/us/p-/elearning/project-management-professional-pmp-exam-prep-course/el326",
+      "publisher": "Project Management Institute",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMP"
+      ],
+      "notes": "PMI paid on-demand 35-hour course stated aligned to the July 2026 PMP ECO and education eligibility; verify the volatile live-training rule effective Dec. 1, 2026."
+    },
+    {
+      "id": "pmp-cert-guide-2e-oreilly",
+      "title": "Project Management Professional (PMP) Cert Guide, 2nd Edition",
+      "url": "https://www.oreilly.com/library/view/project-management-professional/9780135969946/",
+      "publisher": "Pearson / O’Reilly",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMP"
+      ],
+      "notes": "Publisher listing references PMP 2026 ECO and PMBOK Guide 8. Confirm publication/update metadata and fit for intended exam date."
+    },
+    {
+      "id": "pmp-official-certification-page",
+      "title": "Project Management Professional (PMP) Certification",
+      "url": "https://www.pmi.org/certifications/project-management-pmp/",
+      "publisher": "Project Management Institute",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PMP"
+      ],
+      "notes": "Current official credential page with exam, eligibility and preparation routes; volatile course-hour rules and access should be rechecked."
     }
   ]
 }

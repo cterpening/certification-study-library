@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # Project Management Professional (PMP) Study Guide
@@ -161,10 +161,13 @@ Before an exam attempt, explain why a decision fits the project's constraints, w
 
 ## Places to learn
 
-The list below is a curated starting point, not a complete list or a requirement to consume every resource. Training eligibility and the current exam outline are **VERIFY CURRENT** with PMI.
+The list below is a curated starting point, not a complete list or a requirement to consume every resource. **VERIFY CURRENT** training eligibility, ECO and access directly with PMI.
 
 | Resource | Access | Estimated time |
-|---|---|---:|
-| [PMP 2026 Exam Content Outline](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/pmp/pmp-examination-content-outline.pdf?rev=b8e1618215b74dfc926f5b406567f072) | Public official PDF; use it for the task headings, weights, and contract. | 25–40 minutes for selected reading and a paper exercise (library estimate). |
-| [PMI KICKOFF](https://www.pmi.org/learning/free-online-courses/) | Free PMI course listing; sign-in may be required. Do not assume it grants PMP application hours. | 45 minutes (provider estimate). |
-| [PMBOK Guide, Eighth Edition overview](https://www.pmi.org/standards/pmbok) | Public overview; full guide access depends on purchase or membership. | 25–40 minutes for selected reading and a paper exercise (library estimate). |
+|---|---|---|
+| [PMI PMP certification page and July 2026 ECO link](https://www.pmi.org/certifications/project-management-pmp/) | Public official outline for the exam in effect July 9, 2026. Use it for task headings, weights and exam contract. | About 25–40 minutes for selected reading and a paper exercise (library estimate). |
+| [PMP Exam Prep Course, PMI](https://www.pmi.org/shop/us/p-/elearning/project-management-professional-pmp-exam-prep-course/el326) | PMI paid on-demand course; PMI says it aligns with the 2026 ECO and satisfies 35 education hours. From Dec. 1, 2026, live instructor-led hours count only through specified PMI-authorized/accredited routes; self-paced acceptance is subject to PMI criteria. Confirm current rule and course package. | 35 hours, PMI-stated. |
+| [Project Management Professional (PMP) Cert Guide, 2nd Edition](https://www.oreilly.com/library/view/project-management-professional/9780135969946/) | Paid purchase/subscription. Publisher listing references the PMP 2026 ECO and PMBOK Guide 8; verify current publication/update metadata and fit for your exam date. | Not stated on the checked page. |
+| [PMI Study Hall, practice exam and PMBOK Guide overview](https://www.pmi.org/certifications/project-management-pmp/) | Official preparation options and reference route; access and pricing vary. | Not stated. |
+
+PMI KICKOFF is introductory project learning and does not replace the ECO-aligned 35-hour route. **VERIFY CURRENT** course-hour eligibility and exam schedule directly with PMI.

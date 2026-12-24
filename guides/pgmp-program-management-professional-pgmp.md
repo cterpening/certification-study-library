@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Program Management Professional (PgMP) Study Guide
@@ -99,10 +99,13 @@ Choose one scenario above. Explain which domain it tests, what evidence supports
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list. Provider schedules and course access may change.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Current PMI credential page and ECO link](https://www.pmi.org/certifications/program-management-pgmp) | Public summary; downloadable outline and preparation materials may require account or membership. | About 15–30 minutes to review page and domain map; estimate is public-page inspection, not study time. |
+| [PgMP Exam Prep, International Institute for Learning (IIL), PMI CCRS](https://ccrs.pmi.org/search/course/572590) | Provider course listed in PMI’s CCRS catalog; on-demand, English and 21 PDUs are shown. It describes current Standard/ECO distinctions and a 90-day online sample exam. Public catalog does not state video runtime or price. | 21 PDUs listed; runtime not stated. |
+| [Official PMI PgMP credential page and ECO](https://www.pmi.org/certifications/program-management-pgmp) | Public current domains and linked outline. PMI’s page labels the 11% domain “Business Alignment,” while the linked March 2024 ECO and current guide label it “Benefits Management.” Reconcile this before using a domain crosswalk. | About 15–30 minutes to review public page and map; not study time. |
+| [Pluralsight PgMP certification path](https://www.pluralsight.com/paths/pgmpr-exam-prep) | Paid subscription/trial; six courses, 9h 51m. Courses date from 2017–2018, so treat as supplementary and verify alignment to the current ECO/Standard. | 9h 51m provider metadata; older content. |
+| [O’Reilly PgMP Exam Prep Course](https://www.oreilly.com/videos/program-management-professional/9781801078368/) | Paid subscription; exact credential title, but 2020-era material and current-ECO alignment unverified. Supplementary only. | About 8 hours, provider metadata. |
 
-**VERIFY CURRENT** ECO version/effective date, eligibility, panel/application route, exam format, languages and renewal terms directly with PMI.
+PMI’s reference-material notice says no single resource is required or endorsed. Use the current ECO and standard as the scope authority. **VERIFY CURRENT** course availability and the domain-label discrepancy before relying on a study crosswalk.

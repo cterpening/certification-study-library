@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Agile Certified Practitioner (PMI-ACP) Study Guide
@@ -118,11 +118,14 @@ Choose a scenario and explain the domain, evidence, assumption, decision and fol
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list. Course access and exam eligibility terms can change.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [PMI Authorized PMI-ACP Exam Prep Course](https://www.pmi.org/shop/tb/p-/elearning/pmi-agile-certified-practitioner-pmi-acp-exam-prep-course/el109) | PMI self-paced course; issuer says it aligns to the ECO and satisfies 21 training hours. Paid access terms vary. | about 21 hours of course; about 15 minutes to compare its outline with the ECO. |
-| [PMI-ACP preparation options](https://www.pmi.org/certifications/agile-acp/exam-prep) | Official course, Study Hall and practice exam options; price/access vary. | About 15 minutes to compare scope and access. |
+| [PMI-ACP Exam Prep Course](https://www.pmi.org/shop/p-/elearning/pmi-agile-certified-practitioner-pmi-acp-exam-prep-course/el109) | PMI self-paced, paid course; PMI says it aligns to the March 2026 ECO and satisfies 21 formal-training hours. Its current domains are Mindset, Leadership, Product and Delivery. | 21 hours, PMI-stated. |
+| [PMI-ACP Study Hall and practice exam options](https://www.pmi.org/certifications/agile-acp/exam-prep) | Official PMI practice resources; paid/access terms vary. Use alongside the March 2026 ECO. | Not stated; confirm current package. |
+| [PMI-ACP March 2026 ECO](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/agile-certified-exam-outline.pdf) | Public official outline; current domain names and objectives. | About 30–45 minutes for selected reading (library estimate). |
 
-**VERIFY CURRENT** ECO version, eligibility, assessment, language, application and renewal terms directly with PMI.
+No exact current Sander van Vugt match was found. Older Pluralsight and O’Reilly resources use unverified earlier alignment; do not use their claimed education-hour totals as current PMI eligibility evidence.
+
+**VERIFY CURRENT** ECO version, training-hour eligibility, assessment, language and regional course access directly with PMI.

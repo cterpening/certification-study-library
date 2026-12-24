@@ -5706,13 +5706,16 @@ This is a curated starting point and not a complete list. Pick the resources tha
 
 Resource details from the [PMP guide](../guides/PMP-pmi-project-management-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-The list below is a curated starting point, not a complete list or a requirement to consume every resource. Training eligibility and the current exam outline are **VERIFY CURRENT** with PMI.
+The list below is a curated starting point, not a complete list or a requirement to consume every resource. **VERIFY CURRENT** training eligibility, ECO and access directly with PMI.
 
 | Resource | Access | Estimated time |
-|---|---|---:|
-| [PMP 2026 Exam Content Outline](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/pmp/pmp-examination-content-outline.pdf?rev=b8e1618215b74dfc926f5b406567f072) | Public official PDF; use it for the task headings, weights, and contract. | 25–40 minutes for selected reading and a paper exercise (library estimate). |
-| [PMI KICKOFF](https://www.pmi.org/learning/free-online-courses/) | Free PMI course listing; sign-in may be required. Do not assume it grants PMP application hours. | 45 minutes (provider estimate). |
-| [PMBOK Guide, Eighth Edition overview](https://www.pmi.org/standards/pmbok) | Public overview; full guide access depends on purchase or membership. | 25–40 minutes for selected reading and a paper exercise (library estimate). |
+|---|---|---|
+| [PMI PMP certification page and July 2026 ECO link](https://www.pmi.org/certifications/project-management-pmp/) | Public official outline for the exam in effect July 9, 2026. Use it for task headings, weights and exam contract. | About 25–40 minutes for selected reading and a paper exercise (library estimate). |
+| [PMP Exam Prep Course, PMI](https://www.pmi.org/shop/us/p-/elearning/project-management-professional-pmp-exam-prep-course/el326) | PMI paid on-demand course; PMI says it aligns with the 2026 ECO and satisfies 35 education hours. From Dec. 1, 2026, live instructor-led hours count only through specified PMI-authorized/accredited routes; self-paced acceptance is subject to PMI criteria. Confirm current rule and course package. | 35 hours, PMI-stated. |
+| [Project Management Professional (PMP) Cert Guide, 2nd Edition](https://www.oreilly.com/library/view/project-management-professional/9780135969946/) | Paid purchase/subscription. Publisher listing references the PMP 2026 ECO and PMBOK Guide 8; verify current publication/update metadata and fit for your exam date. | Not stated on the checked page. |
+| [PMI Study Hall, practice exam and PMBOK Guide overview](https://www.pmi.org/certifications/project-management-pmp/) | Official preparation options and reference route; access and pricing vary. | Not stated. |
+
+PMI KICKOFF is introductory project learning and does not replace the ECO-aligned 35-hour route. **VERIFY CURRENT** course-hour eligibility and exam schedule directly with PMI.
 
 ### LCAE — LangChain Certified Agent Engineer (LCAE)
 
@@ -7081,11 +7084,12 @@ This is a curated starting point, not a complete list of worthwhile resources. P
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Everpure CRP study guide](https://support.everpuredata.com/r/certifications/crp-study-guide-2) | Public issuer guide; its version statement and recommendations are noted above. | About 45–90 minutes to annotate (library estimate; issuer runtime not stated). |
-| [CRP exam objectives and resources](https://support.everpuredata.com/r/certifications/crp-exam-objectives-and-commonly-referenced-documentation-1) | Public issuer objective and product-reference table. Avoid the linked sample-question pages. | About 60–90 minutes to compare the three weighted domains with this guide (library estimate). |
+| [Everpure CRP study guide](https://support.everpuredata.com/r/certifications/crp-study-guide-2) | Public issuer guide; its release statement and recommended experience are noted above. | About 45–90 minutes to annotate (library estimate; issuer runtime not stated). |
+| [CRP exam objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/crp-exam-objectives-and-commonly-referenced-documentation-1) | Public issuer objective and product-reference table. Avoid the linked sample-question pages. | About 60–90 minutes to compare the three weighted domains with this guide (library estimate). |
+| [Study Resources for CRP Certification](https://support.everpuredata.com/r/certifications/crp-introduction-1?contentId=e1OnUuXY803DsNpaTTxtqQ) | Official page recommends Cyber Resilience Professional Prep course options in Everpure Academy. Course titles and details require a signed-in academy account; the page gives no public runtime or schedule. It also points to knowledge articles, community best practices and webinars. | Not stated for the gated courses; public page review about 10–15 minutes. |
 | [Everpure data protection documentation](https://support.everpuredata.com/p/data-protection) | First-party product documentation; select the exact product/release and account entitlement. | About 45–90 minutes to locate relevant sections (library estimate). |
 
-**Unresolved limits:** The issuer objective page can change; exam logistics and regional availability were not tested. The practices above are original study exercises, not validated product procedures. Check the current issuer guide and product documentation before relying on a version-sensitive detail.
+**Unresolved limits:** The issuer objective page can change; the academy’s course titles, audience eligibility, runtimes, exam bundling and regional availability are not public on the linked resource page and were not tested. The practices above are original study exercises, not validated product procedures. Check the current issuer guide and product documentation before relying on a version-sensitive detail.
 
 ### DSA — Everpure Certified Data Storage Associate
 
@@ -10088,6 +10092,129 @@ This is a curated starting point, not a complete list. Current course and exam d
 No exact TRIM Foundation course, book or path was found in the bounded O’Reilly and Pluralsight searches. The current PeopleCert page is internally inconsistent on exam book status; the 2017 issuer announcement is historical and must not be treated as the current contract.
 
 **VERIFY CURRENT** current syllabus, prerequisite, exam contract and courseware edition directly with PeopleCert and Van Haren.
+
+### PGMP — Program Management Professional (PgMP)
+
+Resource details from the [PGMP guide](../guides/pgmp-program-management-professional-pgmp.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Provider schedules and course access may change.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [PgMP Exam Prep, International Institute for Learning (IIL), PMI CCRS](https://ccrs.pmi.org/search/course/572590) | Provider course listed in PMI’s CCRS catalog; on-demand, English and 21 PDUs are shown. It describes current Standard/ECO distinctions and a 90-day online sample exam. Public catalog does not state video runtime or price. | 21 PDUs listed; runtime not stated. |
+| [Official PMI PgMP credential page and ECO](https://www.pmi.org/certifications/program-management-pgmp) | Public current domains and linked outline. PMI’s page labels the 11% domain “Business Alignment,” while the linked March 2024 ECO and current guide label it “Benefits Management.” Reconcile this before using a domain crosswalk. | About 15–30 minutes to review public page and map; not study time. |
+| [Pluralsight PgMP certification path](https://www.pluralsight.com/paths/pgmpr-exam-prep) | Paid subscription/trial; six courses, 9h 51m. Courses date from 2017–2018, so treat as supplementary and verify alignment to the current ECO/Standard. | 9h 51m provider metadata; older content. |
+| [O’Reilly PgMP Exam Prep Course](https://www.oreilly.com/videos/program-management-professional/9781801078368/) | Paid subscription; exact credential title, but 2020-era material and current-ECO alignment unverified. Supplementary only. | About 8 hours, provider metadata. |
+
+PMI’s reference-material notice says no single resource is required or endorsed. Use the current ECO and standard as the scope authority. **VERIFY CURRENT** course availability and the domain-label discrepancy before relying on a study crosswalk.
+
+### PMI-ACP — Agile Certified Practitioner (PMI-ACP)
+
+Resource details from the [PMI-ACP guide](../guides/pmi-acp-agile-certified-practitioner-pmi-acp.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Course access and exam eligibility terms can change.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [PMI-ACP Exam Prep Course](https://www.pmi.org/shop/p-/elearning/pmi-agile-certified-practitioner-pmi-acp-exam-prep-course/el109) | PMI self-paced, paid course; PMI says it aligns to the March 2026 ECO and satisfies 21 formal-training hours. Its current domains are Mindset, Leadership, Product and Delivery. | 21 hours, PMI-stated. |
+| [PMI-ACP Study Hall and practice exam options](https://www.pmi.org/certifications/agile-acp/exam-prep) | Official PMI practice resources; paid/access terms vary. Use alongside the March 2026 ECO. | Not stated; confirm current package. |
+| [PMI-ACP March 2026 ECO](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/agile-certified-exam-outline.pdf) | Public official outline; current domain names and objectives. | About 30–45 minutes for selected reading (library estimate). |
+
+No exact current Sander van Vugt match was found. Older Pluralsight and O’Reilly resources use unverified earlier alignment; do not use their claimed education-hour totals as current PMI eligibility evidence.
+
+**VERIFY CURRENT** ECO version, training-hour eligibility, assessment, language and regional course access directly with PMI.
+
+### PMI-CP — PMI Construction Professional (PMI-CP)
+
+Resource details from the [PMI-CP guide](../guides/pmi-cp-pmi-construction-professional-pmi-cp.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The four foundational PMI modules are required before application; advanced courses shown on the page are optional post-credential development.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [PMI Construction Professional credential and course catalog](https://www.pmi.org/certifications/construction) | Official paid self-paced or authorized-partner route. Required modules: Project Communications, Interface Management, Scope & Change Order Management, and Contract & Risk Management. | PMI credential page says 6–10 hours per module. Several individual PMI shop pages currently say 14 course hours, so the published durations conflict; do not total them. |
+| [PMI-CP ECO and exam details](https://www.pmi.org/certifications/construction) | Same official page provides current domains, eligibility and exam contract. Keep the four-module requirement distinct from optional advanced learning. | About 20–30 minutes to compare requirements and objective areas (library estimate). |
+
+No exact O’Reilly or Pluralsight PMI-CP course was found. Confirm current module package, duration and regional delivery before planning study time.
+
+**VERIFY CURRENT** required modules, experience eligibility, course duration conflict, assessment and regional availability directly with PMI.
+
+### PMI-CPMAI — Certified Professional in Managing AI (PMI-CPMAI)
+
+Resource details from the [PMI-CPMAI guide](../guides/pmi-cpmai-certified-professional-in-managing-ai-pmi-cpmai.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. This credential and its course are distinct from the retired CPMAI v7 exam route.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [PMI-CPMAI Exam Prep Course and 2025 ECO](https://www.pmi.org/certifications/ai-project-management-cpmai) | PMI’s paid self-paced 21-hour course; PMI says course completion is required to sit for the exam. The course uses six methodology phases, case studies and scenario exercises. Bundle/access terms can change. | 21 hours, PMI-stated. |
+| [PMI-CPMAI Practice Exam](https://www.pmi.org/shop/tb/p-/elearning/pmi-certified-professional-in-managing-ai-pmi-cpmai-practice-exam/el201) | Separate paid PMI self-paced resource; PMI lists three hours, explanations and ECO alignment. Complements but does not replace the prep course. | 3 hours, PMI-stated. |
+
+No exact O’Reilly, Pluralsight or Sander van Vugt PMI-CPMAI course was found. Generic AI project courses do not establish coverage of PMI’s methodology.
+
+**VERIFY CURRENT** course requirement, bundle, exam scheduling window and access terms directly with PMI.
+
+### PMI-PBA — Professional in Business Analysis (PMI-PBA)
+
+Resource details from the [PMI-PBA guide](../guides/pmi-pba-professional-in-business-analysis-pmi-pba.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The currently linked PMI ECO has a 2013 copyright date, so current domain alignment remains unresolved.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Business Analysis for Project Teams (PMI-PBA), Pluralsight](https://www.pluralsight.com/paths/business-analysis-pmi-pba) | Paid subscription/trial path with three courses. Pluralsight says it aligns with PMI’s Standard for Business Analysis and may satisfy part, not all, of the 35 education hours. It does not establish complete coverage of a current ECO. | 6h 22m total, provider metadata; course dates 2024–2025. |
+| [PMI-PBA Exam Prep, IIL in PMI CCRS](https://ccrs.pmi.org/search/course/572591) | Provider live course listed in PMI CCRS; catalog states 35 contact hours, tutorial, quizzes and scenarios. Verify provider dates and current ECO alignment; a catalog listing is not PMI-authored training. | 35 contact hours, provider listing. |
+| [PMI-PBA credential page and linked ECO](https://www.pmi.org/certifications/business-analysis-pba) | Official current exam/eligibility page; the downloadable outline’s 2013 copyright date leaves version currency unresolved. | About 15 minutes to inspect the public page and date caveat. |
+
+No exact current O’Reilly PMI-PBA course was found. **VERIFY CURRENT** ECO version and provider course alignment directly with PMI and the provider; neither course resolves the public-outline date gap.
+
+### PMI-PMOCP — PMO Certified Professional (PMI-PMOCP)
+
+Resource details from the [PMI-PMOCP guide](../guides/pmi-pmocp-pmo-certified-professional-pmi-pmocp.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [PMI-PMOCP Exam Prep Course](https://www.pmi.org/shop/us/p-/elearning/pmi-pmo-certified-professional-pmi-pmocp-exam-prep-course/el175) | PMI paid self-paced course; PMI says it satisfies the 10-hour PMO education requirement. Topics include customer needs/value proposition, tailoring services, onboarding, enhancement and value measurement. | 10 hours, PMI-stated. |
+| [PMO Global Alliance preparation hub](https://pmoga.pmi.org/certification/preparation) | Official PMI/PMO Global Alliance preparation page with course and contextual study resources. Use the current ECO for exam weighting. | Not stated. |
+| [PMBOK Guide, Eighth Edition: PMO appendix](https://www.oreilly.com/library/view/a-guide-to/9781628258301/appendix02.xhtml) | PMI-owned paid/member-access reference material on PMOs; supplementary context, not PMOCP syllabus confirmation. | Not stated. |
+
+No exact PMOCP Pluralsight or Sander van Vugt resource was found. **VERIFY CURRENT** course package, eligibility, exam and regional access directly with PMI.
+
+### PMI-RMP — Risk Management Professional (PMI-RMP)
+
+Resource details from the [PMI-RMP guide](../guides/pmi-rmp-risk-management-professional-pmi-rmp.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Older books may not match the current ECO.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [PMI-RMP Exam Prep Course](https://www.pmi.org/shop/us/p-/elearning/pmi-risk-management-professional-%28pmi-rmp%29-exam-prep-course/el170) | PMI paid on-demand course; PMI says it is ECO-aligned and satisfies the 30 risk-education hours. This is an official route, not a required or exclusive course. | 30 hours, PMI-stated. |
+| [PMI-RMP Practice Exam](https://www.pmi.org/shop/us/p-/elearning/pmi-on-demand-authorized-pmi-rmp-exam-prep/el198) | Paid PMI practice resource; current product page lists explanations and 3-hour duration. | 3 hours, PMI-stated. |
+| [PMI-RMP Study Hall](https://www.pmi.org/shop/us/p-/digital-product/pmi-risk-management-professional-%28pmi-rmp%29-pmi-study-hall%E2%80%af-/dp021) | Paid PMI digital product; current listing describes three months’ access, lessons, videos, flashcards, learning plan and one full/three mini exams. | Three-month access; self-paced. |
+| [Mastering the PMI-RMP Exam](https://www.oreilly.com/library/view/mastering-the-pmi/9781000797947/) | Paid/subscription book by Klaus Nielsen (2022; 342 pages); maps to an earlier outline and may be aging against the current ECO. Supplementary; verify coverage. | 7h 43m, O’Reilly metadata. |
+| [Risk Management Professional Cert Guide](https://www.oreilly.com/library/view/risk-management-professional/9780138324438/) | Paid/subscription Pearson book by Carl Pritchard (2023; 448 pages). Exact exam-title fit, but current ECO mapping is not established. Supplementary. | 10h 55m, O’Reilly metadata. |
+
+No exact Pluralsight PMI-RMP path or Sander van Vugt match was found. Use the current ECO for scope; PMI says no single text or review course is endorsed as the sole preparation route.
+
+**VERIFY CURRENT** prices, product availability, ECO alignment and access directly with PMI and publishers.
+
+### PMI-SP — Scheduling Professional (PMI-SP)
+
+Resource details from the [PMI-SP guide](../guides/pmi-sp-scheduling-professional-pmi-sp.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Course access and outline currency need direct confirmation.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [PMI-SP Exam Preparation, Florida Atlantic University](https://www.fau.edu/business/programs/executive-education/project-management/pmi-sp-schedule-professional-exam-prep/) | Paid online self-paced course with a three-month completion window; FAU lists current-ECO references, assignments, practice exams and instructor support. | 30 hours/PDUs, provider-stated. |
+| [PMI Practice Standard for Scheduling, Third Edition](https://www.pmi.org/standards/scheduling-third-edition) | Official supplemental reference; the 2019 third edition is useful for scheduling methods but is PMBOK 6-era and does not replace the ECO. | About 30–45 minutes to inspect the public summary/contents (library estimate). |
+| [PMI-SP credential page and linked ECO](https://www.pmi.org/certifications/scheduling-sp) | Official current domains and exam information; linked outline appears dated 2012, so its revision currency is unclear. | About 15 minutes to inspect page and linked outline. |
+
+No exact Pluralsight PMI-SP path or Sander van Vugt match was found. Avoid older five-day provider courses explicitly based on PMBOK 6 unless the provider confirms current ECO alignment.
+
+**VERIFY CURRENT** ECO, course availability, enrollment dates, assessment and regional terms directly with PMI and FAU.
 
 ## AWS
 

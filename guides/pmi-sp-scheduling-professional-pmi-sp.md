@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Scheduling Professional (PMI-SP) Study Guide
@@ -127,11 +127,14 @@ Choose a scenario and explain the domain, evidence, assumption, decision and fol
 
 ## Places to learn
 
-This is a curated starting point, not a complete list.
+This is a curated starting point, not a complete list. Course access and outline currency need direct confirmation.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [PMI Practice Standard for Scheduling, Third Edition](https://www.pmi.org/standards/scheduling-third-edition) | PMI study reference and practice guide; member access may be included, other terms vary. Supplements, but does not replace, the ECO. | About 30–45 minutes to inspect public summary and contents. |
-| [PMI-SP credential page and linked ECO](https://www.pmi.org/certifications/scheduling-sp) | Current domains, exam contract, eligibility and download link for ECO; PDF target may change. | About 15 minutes to inspect page and outline. |
+| [PMI-SP Exam Preparation, Florida Atlantic University](https://www.fau.edu/business/programs/executive-education/project-management/pmi-sp-schedule-professional-exam-prep/) | Paid online self-paced course with a three-month completion window; FAU lists current-ECO references, assignments, practice exams and instructor support. | 30 hours/PDUs, provider-stated. |
+| [PMI Practice Standard for Scheduling, Third Edition](https://www.pmi.org/standards/scheduling-third-edition) | Official supplemental reference; the 2019 third edition is useful for scheduling methods but is PMBOK 6-era and does not replace the ECO. | About 30–45 minutes to inspect the public summary/contents (library estimate). |
+| [PMI-SP credential page and linked ECO](https://www.pmi.org/certifications/scheduling-sp) | Official current domains and exam information; linked outline appears dated 2012, so its revision currency is unclear. | About 15 minutes to inspect page and linked outline. |
 
-**VERIFY CURRENT** ECO version, eligibility, assessment, language, application and renewal terms directly with PMI.
+No exact Pluralsight PMI-SP path or Sander van Vugt match was found. Avoid older five-day provider courses explicitly based on PMBOK 6 unless the provider confirms current ECO alignment.
+
+**VERIFY CURRENT** ECO, course availability, enrollment dates, assessment and regional terms directly with PMI and FAU.
