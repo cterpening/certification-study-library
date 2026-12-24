@@ -7243,6 +7243,7 @@ This is a curated starting point, not a complete list or a requirement to consum
 - [HPE7-A08 exam page](https://certification-learning.hpe.com/tr/datasheet/exam/HPE7-A08?version=2) — **about 45–75 minutes** to review current weighted scope and exam details (library estimate).
 - [ACP-Switch credential page](https://certification-learning.hpe.com/tr/datasheet/certification/ACP-Switch?version=1) — **about 15–25 minutes** to confirm credential name and requirements (library estimate).
 - [Implementing AOS-CX Switching Rev. 24.31](https://certification-learning.hpe.com/tr/datacard/Course/0001208243) — five-day course with required labs; **about 60–90 minutes** to compare its training outline with the exam page (library estimate).
+- [CBT Nuggets: HPE Aruba Networking Certified Professional — Switching (HPE7-A08)](https://www.cbtnuggets.com/it-training/aruba/hpe7-a08) — **about 26 hours** (provider estimate; 30 skills and 129 videos). The provider page says it was updated October 2025 and lists a matching HPE7-A08 course. Treat it as supplementary, compare its outline with HPE’s current weighted exam guide, and verify current subscription/access terms; its release mapping is not stated.
 - [AOS-CX 10.16 technical documentation](https://arubanetworking.hpe.com/techdocs/AOS-CX/10.16/) — **about 45–90 minutes** to follow current release-specific references (library estimate); not an exam version claim.
 
 **Study state:** Review required. No switch, Central tenant or lab was accessed.
@@ -8896,6 +8897,7 @@ This is a curated starting point, not a complete list or a requirement to consum
 | [Kubernetes services and networking](https://kubernetes.io/docs/concepts/services-networking/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
 | [Cilium introduction](https://docs.cilium.io/en/stable/overview/intro/) | Public | No publisher duration stated | Official technical reference; select relevant mapped pages. Product versions and feature maturity can change. |
 | [CKNE Certification Pathway](https://training.linuxfoundation.org/certification/ckne-certification-pathway/) | Paid; pathway access is time-limited | 31–35 hours (publisher estimate) | Five self-paced modules with hands-on labs and assignments; the published outline maps directly to the current CKNE domains. The pathway page states 12 months of access. Check current price and enrollment terms. |
+| [Certified Kubernetes Administrator (CKA), 4th Edition video course by Sander van Vugt](https://www.oreilly.com/videos/certified-kubernetes-administrator/9780135375129/) | O'Reilly membership or purchase from Pearson IT Certification | O'Reilly lists 10h 6m; [Sander's course page](https://www.sandervanvugt.com/course/certified-kubernetes-administrator-cka-video-course/) and the [Pearson seller page](https://www.informit.com/store/certified-kubernetes-administrator-cka-4th-edition-9780135375105) list 7h. This duration conflict needs checking against the active edition/listing. | Optional CKA-level administration foundation for candidates who need it before CKNE. It covers cluster setup, workloads, services/networking, storage and troubleshooting; it is not CKNE-specific. The provider says learners should already know Kubernetes at CKAD level and need to provide a three-VM Ubuntu Server lab. |
 | [Official exam objectives](https://training.linuxfoundation.org/certification/certified-kubernetes-network-engineer-ckne/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
 | [CNCF public curriculum index](https://github.com/cncf/curriculum/blob/main/README.md) | Public | About 1–2 hours to locate and map (library estimate) | Objective aid, not a tutorial; use the current Linux Foundation exam page if details differ. |
 
@@ -9148,6 +9150,141 @@ This is a curated starting point, not a complete list or a requirement to consum
 | [Official exam objectives](https://training.linuxfoundation.org/certification/secure-ai-associate-saia/) | Public | About 1–2 hours to map (library estimate) | Defines the exam scope baseline; it is not a complete course. |
 
 Use the central [learning resources catalog](LEARNING-RESOURCES.md) for shared routes. This page has no **Sources + objectives checked** or community-review status.
+
+### CCCS — CrowdStrike Certified Cloud Specialist
+
+Resource details from the [CCCS guide](../guides/CCCS-crowdstrike-certified-cloud-specialist.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. The exam guide is the scope source; the supplements do not fill an unavailable objective map.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official CCCS exam guide](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/cccs-certification-exam-guide.pdf) — CrowdStrike issuer PDF (February 2026) | Public. Current objective headings/ranges are recorded above; no weights are published. | About 30–60 minutes for a first pass (planning estimate; no publisher duration exposed). |
+| [Falcon Certification Program](https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/) and [FAQ](https://www.crowdstrike.com/en-us/crowdstrike-university/faq/) — CrowdStrike pages checked December 22, 2026 | Public. Credential status, registration and training terms; no technical how-to. | About 10–15 minutes (planning estimate). |
+| [Falcon cloud/CIEM overview](https://www.crowdstrike.com/en-us/platform/cloud-security/ciem/) | public, high-level overview; no account-onboarding or provider permission procedure. | About 15–30 minutes for selected sections (estimate; no publisher duration exposed). |
+| [CLOUD 223 — Identifying Risks in Your Cloud Environment with CSPM](https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-cloud-223-course-syllabus/) | CrowdStrike University access; instructor-led enrollment requires eligible training credits or subscription. | 1 day / 8 hours (publisher estimate) | CSPM configuration, asset inventory, findings, attack indicators and remediation workflows. Useful for CSPM objectives; not complete CCCS preparation. |
+| [CLOUD 271 — Securing a Runtime Environment with Falcon Cloud Security](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; check current account entitlement and course availability. | 1 day / 8 hours (publisher estimate) | Runtime protection for cloud workloads and containers. Complements CLOUD 223; neither course alone covers the full exam. |
+
+The September 2026 [CrowdStrike University Training Catalog](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) lists these course hours. **VERIFY CURRENT** account entitlement, training-credit terms and schedule with the issuer; course access does not establish complete exam coverage.
+
+### CCFA — CrowdStrike Certified Falcon Administrator
+
+Resource details from the [CCFA guide](../guides/CCFA-crowdstrike-certified-falcon-administrator.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official CCFA scope](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfa-certification-guide.pdf) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [FALCON 200 — Falcon Platform for Administrators](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; instructor-led enrollment requires eligible training credits or subscription. | 1 day / 8 hours (publisher estimate) |
+| [Falcon Administrator learning path](https://www.crowdstrike.com/en-us/resources/infographics/falcon-administrator-learning-path/) | Public CrowdStrike overview. Full training access may require sign-in. Turn the listed responsibilities into a study checklist for user permissions, sensor deployment, prevention policy and administrative reporting. Overview only. Confirm the current learning sequence in CrowdStrike University. | About 15–25 minutes for reading and a paper exercise (library estimate) |
+
+The September 2026 [CrowdStrike University Training Catalog](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) lists FALCON 200 at 8 hours. The previously linked 2023 syllabus is historical. **VERIFY CURRENT** account entitlement, course schedule and training-credit terms; this class supplements the exam guide and does not establish complete coverage.
+
+### CCFH — CrowdStrike Certified Falcon Hunter
+
+Resource details from the [CCFH guide](../guides/CCFH-crowdstrike-certified-falcon-hunter.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. The exam guide is the scope source; the supplements do not fill an unavailable objective map.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official CCFH exam guide](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccfh-certification-exam-guide.pdf) — CrowdStrike issuer PDF (July 2026) | Public. Current objective headings/ranges are recorded above; no weights are published. | About 30–60 minutes for a first pass (planning estimate; no publisher duration exposed). |
+| [Falcon Certification Program](https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/) and [FAQ](https://www.crowdstrike.com/en-us/crowdstrike-university/faq/) — CrowdStrike pages checked December 22, 2026 | Public. Credential status, registration and training terms; no technical how-to. | About 10–15 minutes (planning estimate). |
+| [CrowdStrike investigation workflow](https://developer.crowdstrike.com/accomplish/investigate-threats/) | public first-party investigation concepts; does not establish current CQL syntax or tenant fields. | About 15–30 minutes for selected sections (estimate; no publisher duration exposed). |
+| [FALCON 202 — Investigating and Querying Event Data with Falcon EDR](https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-202-course-syllabus/) | CrowdStrike University access; instructor-led enrollment requires eligible training credits or subscription. | 1 day / 8 hours (publisher estimate) | Hands-on investigation, CQL, event correlation, reports and hunting hypotheses. Prior Falcon familiarity and investigation experience are expected; FALCON 201 or equivalent is a prerequisite. |
+| [FALCON 302 — Advanced Threat Hunting with Falcon](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; check prerequisites, credits and schedule. | 3 days / 24 hours (publisher estimate) | Optional advanced hunting depth; not required for every candidate and not a substitute for the current exam guide. |
+
+The September 2026 [CrowdStrike University Training Catalog](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) lists these course hours. **VERIFY CURRENT** account entitlement, prerequisites, training-credit terms and schedule; the courses are supplementary and do not establish complete exam coverage.
+
+### CCFP — CrowdStrike Certified Falcon Practitioner
+
+Resource details from the [CCFP guide](../guides/CCFP-crowdstrike-certified-falcon-practitioner.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. The exam guide is the scope source; the supplements do not fill an unavailable objective map.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official CCFP exam guide](https://assets.crowdstrike.com/is/content/crowdstrikeinc/ccfp-certification-exam-guidepdf) — CrowdStrike issuer PDF (July 2026) | Public. Four current domain headings recorded; detailed subtopic wording still needs line-by-line comparison. No weights were located. | About 30–60 minutes for a first pass (planning estimate; no publisher duration exposed). |
+| [Falcon Certification Program](https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/) and [FAQ](https://www.crowdstrike.com/en-us/crowdstrike-university/faq/) — CrowdStrike pages checked December 22, 2026 | Public. Credential status, registration and training terms; no technical how-to. | About 10–15 minutes (planning estimate). |
+| [CrowdStrike endpoint security overview](https://www.crowdstrike.com/en-us/platform/endpoint-security/) | public, high-level product context only; not detailed console instructions. | About 15–30 minutes for selected sections (estimate; no publisher duration exposed). |
+
+No current CCFP-specific training route was verified. The [CrowdStrike program page](https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/) still lists CCFP, while the September 2026 [program guide](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/cfcp-certification-guide.pdf) has no CCFP section. Keep this credential and its preparation path **VERIFY CURRENT** with CrowdStrike; do not treat general Falcon fundamentals as CCFP-mapped training.
+
+### CCFR — CrowdStrike Certified Falcon Responder
+
+Resource details from the [CCFR guide](../guides/CCFR-crowdstrike-certified-falcon-responder.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. The exam guide is the scope source; the supplements do not fill an unavailable objective map.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official CCFR exam guide](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CCFR_CertificationGuide.pdf) — CrowdStrike issuer PDF (September 2026) | Public. Current objective headings/ranges are recorded above; no weights are published. | About 30–60 minutes for a first pass (planning estimate; no publisher duration exposed). |
+| [Falcon Certification Program](https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/) and [FAQ](https://www.crowdstrike.com/en-us/crowdstrike-university/faq/) — CrowdStrike pages checked December 22, 2026 | Public. Credential status, registration and training terms; no technical how-to. | About 10–15 minutes (planning estimate). |
+| [CrowdStrike investigation workflow](https://developer.crowdstrike.com/accomplish/investigate-threats/) | public first-party investigation concepts; tenant procedures and RTR permissions vary. | About 15–30 minutes for selected sections (estimate; no publisher duration exposed). |
+| [FALCON 201 — Intermediate Falcon Platform for Responders](https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-201-course-syllabus/) | CrowdStrike University access; instructor-led enrollment requires eligible training credits or subscription. | 1 day / 8 hours (publisher estimate) | Detection triage, alert investigation and event search; match procedures to the learner's authorized tenant and role. |
+| [FALCON 240 — Investigating and Mitigating Threats with Real Time Response](https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-240-course-syllabus/) | CrowdStrike University access; check current credits and lab entitlement. | 1 day / 8 hours (publisher estimate) | Real Time Response investigation and remediation practice. Course and lab access are separate from public documentation. |
+
+The September 2026 [CrowdStrike University Training Catalog](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) lists these course hours. **VERIFY CURRENT** account entitlement, training-credit terms, schedule and lab access; the courses supplement the exam guide.
+
+### CCIS — CrowdStrike Certified Identity Specialist
+
+Resource details from the [CCIS guide](../guides/CCIS-crowdstrike-certified-identity-specialist.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. The exam guide is the scope source; the supplements do not fill an unavailable objective map.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official CCIS exam guide](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/Guide-_-CSU-Exam-Guide-CrowdStrike-Certified-Cloud-Specialist-CCIS_new.pdf) — CrowdStrike issuer PDF (March 2026) | Public. Current objective headings/ranges are recorded above; no weights are published. | About 30–60 minutes for a first pass (planning estimate; no publisher duration exposed). |
+| [Falcon Certification Program](https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/) and [FAQ](https://www.crowdstrike.com/en-us/crowdstrike-university/faq/) — CrowdStrike pages checked December 22, 2026 | Public. Credential status, registration and training terms; no technical how-to. | About 10–15 minutes (planning estimate). |
+| [Falcon Identity Threat Protection datasheet (February 2024)](https://www.crowdstrike.com/wp-content/uploads/2024/02/crowdstrike-falcon-identity-threat-protection-data-sheet.pdf) | public but dated product-family context; not current UI or entitlement instructions. | About 15–30 minutes for selected sections (estimate; no publisher duration exposed). |
+
+| [IDP 270 — Identity Protection](https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-idp-270-course-syllabus/) | CrowdStrike University access; instructor-led enrollment requires eligible training credits or subscription. | 1 day / 8 hours (publisher estimate) | Domain posture, policy controls, integrations, workflows, hunting and reporting. A strong supplement, not complete CCIS coverage. |
+| [IDP 170 — Falcon Identity Protection Fundamentals](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | Self-paced eLearning; included with CrowdStrike University access. | 1 hour (publisher estimate) | Optional foundation on behavior analytics, identity threats, Zero Trust and multifactor authentication; not complete exam preparation. |
+
+The September 2026 [CrowdStrike University Training Catalog](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) lists these course hours. **VERIFY CURRENT** account entitlement, training-credit terms and schedule; course access does not establish complete exam coverage.
+
+### CCSA — CrowdStrike Certified SIEM Analyst
+
+Resource details from the [CCSA guide](../guides/CCSA-crowdstrike-certified-siem-analyst.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. The exam guide is the scope source; the supplements do not fill an unavailable objective map.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official CCSA exam guide](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/crowdstrike-university-ccsa-certification-exam-guide.pdf) — CrowdStrike issuer PDF (January 2026) | Public. Current objective headings/ranges are recorded above; no weights are published. | About 30–60 minutes for a first pass (planning estimate; no publisher duration exposed). |
+| [Falcon Certification Program](https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/) and [FAQ](https://www.crowdstrike.com/en-us/crowdstrike-university/faq/) — CrowdStrike pages checked December 22, 2026 | Public. Credential status, registration and training terms; no technical how-to. | About 10–15 minutes (planning estimate). |
+| [Falcon Next-Gen SIEM developer overview](https://developer.crowdstrike.com/ngsiem/overview/) | public technical concepts; not full exam/course coverage. | About 15–30 minutes for selected sections (estimate; no publisher duration exposed). |
+| [Falcon Next-Gen SIEM FAQ](https://www.crowdstrike.com/en-us/blog/falcon-next-gen-siem-top-faqs/) | public product FAQ; not a configuration manual. | About 15–30 minutes for selected sections (estimate; no publisher duration exposed). |
+
+| [CQL 101 — CrowdStrike Query Language Fundamentals 1](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; confirm current availability. | 20 minutes (publisher estimate) | Optional short introduction to query-language vocabulary. |
+| [CQL 102 — CrowdStrike Query Language Fundamentals 2](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; confirm current availability. | 1 hour (publisher estimate) | Short query foundation; pair with current product documentation and the exam guide. |
+| [SIEM 211 — Incident Response and Investigation in Falcon Next-Gen SIEM](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; instructor-led enrollment requires eligible training credits or subscription. | 1 day / 8 hours (publisher estimate) | Incident investigation and response. Useful supplementary training for CCSA; does not cover all objectives alone. |
+| [SIEM 220 — Building Detection Rules and Dashboards in Falcon Next-Gen SIEM](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; instructor-led enrollment requires eligible training credits or subscription. | 1 day / 8 hours (publisher estimate) | Detection content, dashboards and reporting workflows. |
+| [CQL 201 — Designing and Optimizing CQL Queries](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; check current prerequisites and availability. | 1 day / 8 hours (publisher estimate) | Optional advanced query depth; not required for every CCSA candidate. |
+
+The September 2026 [CrowdStrike University Training Catalog](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) lists these course hours. **VERIFY CURRENT** account entitlement, training-credit terms and schedule; these courses supplement the exam guide and technical documentation.
+
+### CCSE — CrowdStrike Certified SIEM Engineer
+
+Resource details from the [CCSE guide](../guides/CCSE-crowdstrike-certified-siem-engineer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume everything. The exam guide is the scope source; the supplements do not fill an unavailable objective map.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official CCSE exam guide](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/ccse-certification-exam-guide.pdf) — CrowdStrike issuer PDF (February 2026) | Public. Current objective headings/ranges are recorded above; no weights are published. | About 30–60 minutes for a first pass (planning estimate; no publisher duration exposed). |
+| [Falcon Certification Program](https://www.crowdstrike.com/en-us/crowdstrike-university/crowdstrike-falcon-certification-program/) and [FAQ](https://www.crowdstrike.com/en-us/crowdstrike-university/faq/) — CrowdStrike pages checked December 22, 2026 | Public. Credential status, registration and training terms; no technical how-to. | About 10–15 minutes (planning estimate). |
+| [Falcon Next-Gen SIEM developer overview](https://developer.crowdstrike.com/ngsiem/overview/) | public technical concepts; tenant permissions and plans vary. | About 15–30 minutes for selected sections (estimate; no publisher duration exposed). |
+| [CrowdStrike Parsing Standard](https://developer.crowdstrike.com/docs/ng-siem/cps-standard/) | public versioned parser reference; verify target version. | About 15–30 minutes for selected sections (estimate; no publisher duration exposed). |
+| [CPS version reference](https://developer.crowdstrike.com/ngsiem/cps/versions/) | version list; not exam scope. | About 15–30 minutes for selected sections (estimate; no publisher duration exposed). |
+
+| [SIEM 200 — Administering and Optimizing Falcon Next-Gen SIEM](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; instructor-led enrollment requires eligible training credits or subscription. | 1 day / 8 hours (publisher estimate) | Role-based access, connectors, collectors, parser management and troubleshooting. |
+| [SIEM 210 — Onboarding and Managing Data Sources in Falcon Next-Gen SIEM](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; instructor-led enrollment requires eligible training credits or subscription. | 1 day / 8 hours (publisher estimate) | Data onboarding, connectors, CPS parsing and monitoring. |
+| [SIEM 220 — Building Detection Rules and Dashboards in Falcon Next-Gen SIEM](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; instructor-led enrollment requires eligible training credits or subscription. | 1 day / 8 hours (publisher estimate) | Correlation rules and dashboards; pair with the current exam map. |
+| [CQL 201 — Designing and Optimizing CQL Queries](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; check current prerequisites and availability. | 1 day / 8 hours (publisher estimate) | Optional query optimization depth; not the full CCSE route. |
+
+The September 2026 [CrowdStrike University Training Catalog](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) lists these course hours. **VERIFY CURRENT** account entitlement, training-credit terms and schedule; the courses supplement the exam guide and do not establish complete technical coverage.
 
 ## AWS
 

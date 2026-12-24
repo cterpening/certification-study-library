@@ -119,6 +119,7 @@ This is a curated starting point, not a complete list or a requirement to consum
 - [HPE7-A08 exam page](https://certification-learning.hpe.com/tr/datasheet/exam/HPE7-A08?version=2) — **about 45–75 minutes** to review current weighted scope and exam details (library estimate).
 - [ACP-Switch credential page](https://certification-learning.hpe.com/tr/datasheet/certification/ACP-Switch?version=1) — **about 15–25 minutes** to confirm credential name and requirements (library estimate).
 - [Implementing AOS-CX Switching Rev. 24.31](https://certification-learning.hpe.com/tr/datacard/Course/0001208243) — five-day course with required labs; **about 60–90 minutes** to compare its training outline with the exam page (library estimate).
+- [CBT Nuggets: HPE Aruba Networking Certified Professional — Switching (HPE7-A08)](https://www.cbtnuggets.com/it-training/aruba/hpe7-a08) — **about 26 hours** (provider estimate; 30 skills and 129 videos). The provider page says it was updated October 2025 and lists a matching HPE7-A08 course. Treat it as supplementary, compare its outline with HPE’s current weighted exam guide, and verify current subscription/access terms; its release mapping is not stated.
 - [AOS-CX 10.16 technical documentation](https://arubanetworking.hpe.com/techdocs/AOS-CX/10.16/) — **about 45–90 minutes** to follow current release-specific references (library estimate); not an exam version claim.
 
 **Study state:** Review required. No switch, Central tenant or lab was accessed.

@@ -27579,6 +27579,25 @@
       "error": ""
     },
     {
+      "id": "cbtnuggets-hpe7-a08-switching",
+      "url": "https://www.cbtnuggets.com/it-training/aruba/hpe7-a08",
+      "checked_at": "2026-12-24T01:35:42+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.cbtnuggets.com/it-training/aruba/hpe7-a08",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "HPE Aruba Switching Professional (HPE7-A08) Training | CBT Nuggets",
+      "canonical_url": "https://www.cbtnuggets.com/it-training/aruba/hpe7-a08",
+      "duration_signals": [
+        "50 minutes",
+        "about 26 hours",
+        "PT1H",
+        "PT26H"
+      ],
+      "signal_fingerprint": "a3cee90efe1243d04dfdab775bffa015fea1416752e2479fe7a0b9fc511bbbac",
+      "error": ""
+    },
+    {
       "id": "ccna-etherchannel-config-guide",
       "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/etherchannel/etherchannel-configuration-guide/etherchannels.html",
       "checked_at": "2026-10-29T03:12:12+00:00",
@@ -32207,6 +32226,20 @@
       "error": ""
     },
     {
+      "id": "crowdstrike-cloud-223-course-syllabus-2026",
+      "url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-cloud-223-course-syllabus/",
+      "checked_at": "2026-12-24T01:43:51+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-cloud-223-course-syllabus/",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "CrowdStrike University CLOUD 223: Course Syllabus",
+      "canonical_url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-cloud-223-course-syllabus/",
+      "duration_signals": [],
+      "signal_fingerprint": "137c63f89a65c9c71c8a02752acd06a32b4fe13f3a3d8e9c39d70f3bc40e4efd",
+      "error": ""
+    },
+    {
       "id": "crowdstrike-cps-standard",
       "url": "https://developer.crowdstrike.com/docs/ng-siem/cps-standard/",
       "checked_at": "2026-12-23T02:18:14+00:00",
@@ -32277,6 +32310,48 @@
       "error": ""
     },
     {
+      "id": "crowdstrike-falcon-201-syllabus-2026",
+      "url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-201-course-syllabus/",
+      "checked_at": "2026-12-24T01:43:51+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-201-course-syllabus/",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "CrowdStrike University FALCON 201 Course Syllabus",
+      "canonical_url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-201-course-syllabus/",
+      "duration_signals": [],
+      "signal_fingerprint": "c7834a159e3516bd31f32ee8039b541f2d16a56c011a6a391e6c64d570415ddf",
+      "error": ""
+    },
+    {
+      "id": "crowdstrike-falcon-202-syllabus-2026",
+      "url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-202-course-syllabus/",
+      "checked_at": "2026-12-24T01:43:51+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-202-course-syllabus/",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "CrowdStrike University FALCON 202 Course Syllabus",
+      "canonical_url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-202-course-syllabus/",
+      "duration_signals": [],
+      "signal_fingerprint": "402ac4369f39a0c05260cb80eef30ac4c0c01c2fce58e97142bcc1967b6c22c0",
+      "error": ""
+    },
+    {
+      "id": "crowdstrike-falcon-240-syllabus-2026",
+      "url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-240-course-syllabus/",
+      "checked_at": "2026-12-24T01:43:51+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-240-course-syllabus/",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "CrowdStrike University FALCON 240: Course Syllabus",
+      "canonical_url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-240-course-syllabus/",
+      "duration_signals": [],
+      "signal_fingerprint": "1eca351ef1406f3e534073811c400689569c2f48222ca73bbe7f687916fab5fb",
+      "error": ""
+    },
+    {
       "id": "crowdstrike-falcon-administrator-learning-path-73c20b82",
       "url": "https://www.crowdstrike.com/en-us/resources/infographics/falcon-administrator-learning-path/",
       "checked_at": "2026-12-21T11:14:06+00:00",
@@ -32340,6 +32415,20 @@
       "error": ""
     },
     {
+      "id": "crowdstrike-idp-270-syllabus-2026",
+      "url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-idp-270-course-syllabus/",
+      "checked_at": "2026-12-24T01:43:51+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-idp-270-course-syllabus/",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "CrowdStrike University IDP 270: Course Syllabus",
+      "canonical_url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-idp-270-course-syllabus/",
+      "duration_signals": [],
+      "signal_fingerprint": "ef317353bcc7f93aaba352a868dc91764ade0e4e61985dfbcfc50dd85fd92179",
+      "error": ""
+    },
+    {
       "id": "crowdstrike-investigate-threats",
       "url": "https://developer.crowdstrike.com/accomplish/investigate-threats/",
       "checked_at": "2026-12-23T02:18:14+00:00",
@@ -32381,6 +32470,20 @@
       "canonical_url": "https://developer.crowdstrike.com/ngsiem/overview/",
       "duration_signals": [],
       "signal_fingerprint": "f61029d038eb5edb91b078dc942d69967405d784493badc3264553bb6b74b65b",
+      "error": ""
+    },
+    {
+      "id": "crowdstrike-university-training-catalog-2026-09",
+      "url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf",
+      "checked_at": "2026-12-24T01:43:51+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
       "error": ""
     },
     {
@@ -60366,6 +60469,23 @@
         "7 hours"
       ],
       "signal_fingerprint": "57888d107aeae639030d5cfdb4d9f8491ee74594c5096c96f6cba99956307e87",
+      "error": ""
+    },
+    {
+      "id": "informit-sander-cka-video-4e",
+      "url": "https://www.informit.com/store/certified-kubernetes-administrator-cka-4th-edition-9780135375105",
+      "checked_at": "2026-12-24T01:52:30+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.informit.com/store/certified-kubernetes-administrator-cka-4th-edition-9780135375105",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Certified Kubernetes Administrator (CKA), 4th Edition (Video Course) | InformIT",
+      "canonical_url": "https://www.pearsonitcertification.com/store/certified-kubernetes-administrator-cka-4th-edition-9780135375105",
+      "duration_signals": [
+        "6 Hours",
+        "7 hours"
+      ],
+      "signal_fingerprint": "ac72801a1f13ab0752b35b796616448b5b193c1466d3079cd0f63e910c0326a0",
       "error": ""
     },
     {
@@ -88586,6 +88706,20 @@
       "error": "Forbidden"
     },
     {
+      "id": "oreilly-sander-cka-video-4e",
+      "url": "https://www.oreilly.com/videos/certified-kubernetes-administrator/9780135375129/",
+      "checked_at": "2026-12-24T01:52:30+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/videos/certified-kubernetes-administrator/9780135375129/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "oreilly-sc-900-exam-ref",
       "url": "https://www.oreilly.com/library/view/exam-ref-sc-900/9780138363727/",
       "checked_at": "2026-10-28T17:48:27+00:00",
@@ -101719,6 +101853,22 @@
         "24 hours"
       ],
       "signal_fingerprint": "6ee932427ce1d730629e20f4506790872d69e80a8c98a1961d3b5fcdbc3d87cf",
+      "error": ""
+    },
+    {
+      "id": "sander-cka-video-course-4e",
+      "url": "https://www.sandervanvugt.com/course/certified-kubernetes-administrator-cka-video-course/",
+      "checked_at": "2026-12-24T01:52:30+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.sandervanvugt.com/course/certified-kubernetes-administrator-cka-video-course/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Certified Kubernetes Administrator CKA Video Course, 4th Edition Sander van Vugt",
+      "canonical_url": "https://www.sandervanvugt.com/course/certified-kubernetes-administrator-cka-video-course/",
+      "duration_signals": [
+        "7 Hours"
+      ],
+      "signal_fingerprint": "a60f17466df4ca484bd26fbdfd58ea328e5038ceae8bbaf737df43c71583d737",
       "error": ""
     },
     {

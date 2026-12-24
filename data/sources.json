@@ -113890,6 +113890,152 @@
         "CNPA"
       ],
       "notes": "Public event page presents a three-hour review spanning all six CNPA domains, with 19 independent practice items and a gap-focused study plan. It explicitly positions the session as review/diagnosis, not a replacement for deeper study. O'Reilly subscription or event access may be required; live-event schedule and current availability must be checked. Landing page and published agenda inspected December 23, 2026; no event or protected course content was accessed."
+    },
+    {
+      "id": "cbtnuggets-hpe7-a08-switching",
+      "title": "HPE Aruba Networking Certified Professional — Switching (HPE7-A08) training",
+      "url": "https://www.cbtnuggets.com/it-training/aruba/hpe7-a08",
+      "publisher": "CBT Nuggets (course instructor: John McGovern)",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "HPE7-A08"
+      ],
+      "notes": "Public course page explicitly names HPE7-A08 and describes wired switching with Aruba Central/CLI, VLANs, Layer 2/3 configuration, routing, QoS and switch security. It lists 30 skills, 129 videos and a 26-hour total; the page says updated October 2025. Release mapping is not stated, so compare with HPE's current weighted exam guide before use. Subscription/access terms can change. Landing page inspected December 23, 2026; course videos and labs were not accessed or executed; the separately listed practice exam was not evaluated."
+    },
+    {
+      "id": "crowdstrike-university-training-catalog-2026-09",
+      "title": "CrowdStrike University Training Catalog — September 2026",
+      "url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf",
+      "publisher": "CrowdStrike University",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCCS",
+        "CCFA",
+        "CCFH",
+        "CCFR",
+        "CCIS",
+        "CCSA",
+        "CCSE"
+      ],
+      "notes": "Public issuer catalog last updated September 28, 2026. It lists role-aligned official course names and publisher durations: CLOUD 223 Identifying Risks in Your Cloud Environment with CSPM (8h), CLOUD 271 Securing a Runtime Environment with Falcon Cloud Security (8h), FALCON 200/201/202 (8h each), FALCON 302 (24h), FALCON 240 (8h), IDP 170 (1h), IDP 270 (8h), CQL 101 CrowdStrike Query Language Fundamentals 1 (20m), CQL 102 CrowdStrike Query Language Fundamentals 2 (1h), CQL 201 Designing and Optimizing CQL Queries (8h), SIEM 200 Administering and Optimizing Falcon Next-Gen SIEM (8h), SIEM 210 Onboarding and Managing Data Sources in Falcon Next-Gen SIEM (8h), SIEM 211 Incident Response and Investigation in Falcon Next-Gen SIEM (8h), and SIEM 220 Building Detection Rules and Dashboards in Falcon Next-Gen SIEM (8h). These support learning-route metadata, not exam scope or complete objective coverage. Eligible organizations with active Falcon subscription and Customer Center/platform access can use CrowdStrike University; instructor-led/on-demand courses require training credits or eligible Flex for Services subscription. On-demand course/lab access lasts 30 days. Verify current access, terms and schedule. Catalog page inspected December 23, 2026; no course interior or lab was accessed or executed."
+    },
+    {
+      "id": "crowdstrike-cloud-223-course-syllabus-2026",
+      "title": "CLOUD 223 — Cloud Security Posture Management course syllabus",
+      "url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-cloud-223-course-syllabus/",
+      "publisher": "CrowdStrike University",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCCS"
+      ],
+      "notes": "Public course syllabus supports the course's described CSPM configuration, inventory, findings and remediation topics. It is a training outline, not a complete CCCS objective map or evidence of product behavior. Course enrollment and hands-on lab access require eligible CrowdStrike University access. Syllabus page inspected December 23, 2026; course/lab not accessed or executed."
+    },
+    {
+      "id": "crowdstrike-falcon-202-syllabus-2026",
+      "title": "FALCON 202 — Investigating and Querying Event Data with Falcon EDR course syllabus",
+      "url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-202-course-syllabus/",
+      "publisher": "CrowdStrike University",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCFH"
+      ],
+      "notes": "Public course syllabus supports investigation, CQL, event correlation and hunting-hypothesis topics. FALCON 202 requires prior Falcon familiarity/investigation experience and FALCON 201 or equivalent. Training content is supplementary and not a complete CCFH objective map. Course enrollment/labs require eligible CrowdStrike University access. Syllabus inspected December 23, 2026; no course or lab execution."
+    },
+    {
+      "id": "crowdstrike-falcon-201-syllabus-2026",
+      "title": "FALCON 201 — Intermediate Falcon Platform for Responders course syllabus",
+      "url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-201-course-syllabus/",
+      "publisher": "CrowdStrike University",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCFR"
+      ],
+      "notes": "Public course syllabus supports responder triage, detection investigation and event search. It is supplemental training, not a complete CCFR objective map. Enrollment and lab access require eligible CrowdStrike University access. Syllabus inspected December 23, 2026; course/lab not accessed or executed."
+    },
+    {
+      "id": "crowdstrike-falcon-240-syllabus-2026",
+      "title": "FALCON 240 — Investigating and Mitigating Threats with Real Time Response course syllabus",
+      "url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-falcon-240-course-syllabus/",
+      "publisher": "CrowdStrike University",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCFR"
+      ],
+      "notes": "Public course syllabus supports authorized Real Time Response investigation/remediation learning. It does not establish tenant permissions or a complete CCFR objective map. Enrollment and lab access require eligible CrowdStrike University access. Syllabus inspected December 23, 2026; course/lab not accessed or executed."
+    },
+    {
+      "id": "crowdstrike-idp-270-syllabus-2026",
+      "title": "IDP 270 — Identity Protection course syllabus",
+      "url": "https://www.crowdstrike.com/en-us/resources/data-sheets/crowdstrike-university-idp-270-course-syllabus/",
+      "publisher": "CrowdStrike University",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCIS"
+      ],
+      "notes": "Public course syllabus supports identity protection posture, policy controls, integrations, workflows, hunting and reporting. It is supplementary and not complete CCIS objective coverage. Enrollment and lab access require eligible CrowdStrike University access. Syllabus inspected December 23, 2026; course/lab not accessed or executed."
+    },
+    {
+      "id": "oreilly-sander-cka-video-4e",
+      "title": "Certified Kubernetes Administrator (CKA), 4th Edition [Video]",
+      "url": "https://www.oreilly.com/videos/certified-kubernetes-administrator/9780135375129/",
+      "publisher": "Pearson IT Certification (author: Sander van Vugt; O'Reilly Learning distribution)",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CKNE"
+      ],
+      "notes": "O'Reilly's public course page dates the 4th edition to February 2025 and lists a runtime of 10h 6m, modules on cluster architecture/setup, workload/scheduling, services/networking, storage and troubleshooting, and hands-on labs/sample exam. It states CKAD-level Kubernetes knowledge is assumed and lab work requires learner-provided three Ubuntu Server VMs. Sander's own course page and Pearson's InformIT seller page list 7 hours, so public runtime metadata conflicts; see the linked Pearson listing in the guide. Use only as optional CKA-level administration foundation for CKNE, not as CKNE-specific or complete exam prep. Course and labs were not accessed or executed."
+    },
+    {
+      "id": "informit-sander-cka-video-4e",
+      "title": "Certified Kubernetes Administrator (CKA), 4th Edition Video Course — Pearson listing",
+      "url": "https://www.informit.com/store/certified-kubernetes-administrator-cka-4th-edition-9780135375105",
+      "publisher": "Pearson IT Certification / InformIT",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CKNE"
+      ],
+      "notes": "Pearson's public seller page, published March 7, 2025, describes the same Sander van Vugt CKA fourth-edition video course and states 7 hours, conflicting with O'Reilly's 10h 6m listing. It describes CKA rather than CKNE training; the guide uses this only to transparently show the runtime discrepancy and optional administration-foundation role. No purchase or video access."
+    },
+    {
+      "id": "sander-cka-video-course-4e",
+      "title": "Certified Kubernetes Administrator CKA Video Course, 4th Edition — Sander van Vugt",
+      "url": "https://www.sandervanvugt.com/course/certified-kubernetes-administrator-cka-video-course/",
+      "publisher": "Sander van Vugt / Pearson IT Certification",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CKNE"
+      ],
+      "notes": "Course creator's public page identifies the CKA video course as its fourth edition, lists 7 hours, describes cluster architecture, workloads/scheduling, services/networking, storage, troubleshooting and sample exams, and says it is available through Pearson and O'Reilly. O'Reilly lists 10h 6m for the same course and Pearson's InformIT seller page lists 7h; the guide records this conflict. Its CKA objective coverage is optional Kubernetes-administration foundation for CKNE, not CKNE-specific or complete exam preparation. Page inspected December 23, 2026; course content was not accessed."
     }
   ]
 }
