@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-S4CON SAP Certified – SAP S/4HANA Conversion and SAP System Upgrade (E_S4CON) Study Guide
@@ -139,3 +139,4 @@ This is a curated starting point, not a complete list. The official journey and 
 | [Upgrade Guide for SAP S/4HANA Cloud Private Edition 2025](https://help.sap.com/doc/49908826699d4fcab6fe550bed34ac8f/2025/en-US/UPGR_PE2025.pdf#page=7) | Public version 3.0 dated October 7, 2026; only for named Private Edition source/2025 target levels and states SAP ECS executes the technical SUM part. Required companion docs apply. | About 45–60 minutes (library estimate for selected planning/responsibility sections). |
 | [Upgrade Guide for SAP S/4HANA 2025](https://help.sap.com/doc/760ce610a2af4174a329d2d8315378e2/2025/en-US/UPGR_OP2025.pdf#page=11) | Public on-premise 2025 target guide; do not apply its technical steps to Private Edition. | About 45–60 minutes (library estimate for selected comparison sections). |
 | [Conversion to SAP S/4HANA or SAP BW/4HANA using SUM 2.0 SP25](https://help.sap.com/doc/08e459b0d229498fb74efe4b64d34163/convsum20.25/en-US/cg_s4hana_sum2_unix.pdf#page=8) | Public version 1.0 dated February 9, 2026; ABAP systems on UNIX/Linux, with source/target and companion SUM/DMO guides required. | About 60–90 minutes (library estimate for selected scope/prerequisite sections). |
+| [SAP S/4HANA Conversion: A Guide to Executing and Simplifying Your Conversion](https://www.oreilly.com/library/view/sap-s-4hana-conversion/9781484280911/html/Cover.xhtml) | Optional intermediate-to-advanced reading on ECC conversion planning, CVI, SUM preparation and conversion project tasks. Published April 2022; do not use its release-era procedures as current runbooks. Follow the linked SAP 2025 and SUM SP25 documentation for version/platform-specific operations. Full text requires O’Reilly access. | 382 pages / 6 hours 17 minutes (provider). |

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-LIXEA SAP Certified – Enterprise Architecture Consultant – SAP LeanIX (C_LIXEA) Study Guide
@@ -101,3 +101,5 @@ This curated starting point is not a complete list. The journey offers broad ent
 |---|---|---|
 | [Official C_LIXEA page](https://learning.sap.com/certifications/sap-certified-associate-enterprise-architecture-consultant-sap-leanix) | Public identity, role description, and assessment contract. | About 20–30 minutes (library estimate for reviewing the contract and scope limit). |
 | [Learning to Use LeanIX for Successful Enterprise Architecture](https://learning.sap.com/learning-journeys/learning-to-use-the-leanix-tool-for-successful-enterprise-architecture) | Public summary covers the named LeanIX and enterprise-architecture topics; no journey prerequisite was listed. Full runtime was not visible. | About 30–45 minutes (library estimate for the public summary and a portfolio worksheet; not provider journey runtime). |
+| [Learning to Use SAP LeanIX for Successful Enterprise Architecture](https://learning.sap.com/courses/learning-to-use-sap-leanix-for-successful-enterprise-architecture) | SAP beginner course with no listed prerequisites; covers navigation, fact sheets, data import, reports and application portfolio assessment. This is a specific product-learning route, not a complete exam objective map. | 2 hours 42 minutes / 5 units (provider). |
+| [Stay Certified for Enterprise Architecture Consultant – SAP LeanIX](https://learning.sap.com/learning-journeys/stay-certified-for-enterprise-architecture-consultant-sap-leanix) | Renewal assessment route only. Assessment code A_LIXEA_2610; SAP lists 30 minutes and 12-month certificate extension. | 30 minutes (provider). |

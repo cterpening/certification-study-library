@@ -99784,7 +99784,7 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-LCNC"
       ],
@@ -99896,7 +99896,7 @@
       "authority_class": 1,
       "source_type": "credential-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-LIXAI"
       ],
@@ -99924,7 +99924,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-LIXAI"
       ],
@@ -99952,7 +99952,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-LIXEA"
       ],
@@ -99966,7 +99966,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-OCM"
       ],
@@ -99994,7 +99994,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-RISME"
       ],
@@ -100082,7 +100082,7 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-S43"
       ],
@@ -100124,7 +100124,7 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-S4CCO"
       ],
@@ -100180,7 +100180,7 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-S4CFI"
       ],
@@ -100194,7 +100194,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-S4CON"
       ],
@@ -100250,7 +100250,7 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-S4CPB"
       ],
@@ -118821,6 +118821,218 @@
         "SAP-JSD"
       ],
       "notes": "Parent SAP course includes a Joule Studio setup lesson. The lesson describes optional provisioning and a SAP Business AI Platform consumption account; this setup context does not establish learner exam-performance environment entitlement. The lesson deep link returned 404 in automated health checking, so the maintained URL is the indexed parent course page."
+    },
+    {
+      "id": "sap-lcnc-e2e-build-course",
+      "title": "Experiencing End-To-End SAP Build",
+      "url": "https://learning.sap.com/courses/experiencing-end-to-end-sap-build",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-LCNC"
+      ],
+      "notes": "SAP lists 1h47m/2 units and describes low-code end-to-end preparation. Its components include legacy Joule Studio Classic Edition. Course prerequisites are separate SAP Build learning journeys; exercise access depends on the needed SAP services/entitlement. It is broader than the current published Process Automation (100%) objective and does not replace the official exam page."
+    },
+    {
+      "id": "sap-lixai-agentic-ea-course",
+      "title": "Driving Agentic Enterprise Architecture Leveraging the SAP LeanIX MCP Server",
+      "url": "https://learning.sap.com/courses/driving-agentic-enterprise-architecture-leveraging-the-sap-leanix-mcp-server",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-LIXAI"
+      ],
+      "notes": "SAP lists 57m/3 units, intermediate. Covers MCP architecture/tools, assistants, agentic workflows and AI skills. Course prerequisites include Learning to Use LeanIX and basic fact-sheet/APM familiarity; hands-on needs an AI assistant, LeanIX MCP access, OAuth/API-key configuration. Product route, not weighted exam map."
+    },
+    {
+      "id": "sap-lixai-stay-certified-course",
+      "title": "Stay Certified – AI-Native Enterprise Architecture Consultant – SAP LeanIX",
+      "url": "https://learning.sap.com/courses/ai-native-enterprise-architecture-consultant-sap-leanix",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-LIXAI"
+      ],
+      "notes": "Renewal-only course, 2h04m/5 units. SAP lists holding the C_LIXAI certification as a prerequisite; not initial preparation."
+    },
+    {
+      "id": "sap-lixea-core-course",
+      "title": "Learning to Use SAP LeanIX for Successful Enterprise Architecture",
+      "url": "https://learning.sap.com/courses/learning-to-use-sap-leanix-for-successful-enterprise-architecture",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-LIXEA"
+      ],
+      "notes": "SAP lists beginner, 2h42m/5 units and no prerequisites. Covers navigation, fact sheets, data management, reports and portfolio assessment. Useful product learning, not a full exam map."
+    },
+    {
+      "id": "sap-lixea-stay-certified",
+      "title": "Stay Certified for Enterprise Architecture Consultant – SAP LeanIX",
+      "url": "https://learning.sap.com/learning-journeys/stay-certified-for-enterprise-architecture-consultant-sap-leanix",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-LIXEA"
+      ],
+      "notes": "Renewal-only route; assessment A_LIXEA_2610, 30m and 12-month extension. Not initial certification preparation."
+    },
+    {
+      "id": "sap-ocm-cloud-course",
+      "title": "Discover Organizational Change Management in SAP Cloud Projects",
+      "url": "https://learning.sap.com/courses/discover-organizational-change-management-in-sap-cloud-projects",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-OCM"
+      ],
+      "notes": "SAP lists beginner, 3h30m/3 units, for project leads/change managers. Course prerequisite: basic project-management knowledge, preferably SAP implementation context; not exam eligibility. Appears in the Managing the People Side of SAP Cloud Projects journey."
+    },
+    {
+      "id": "pluralsight-it-ocm",
+      "title": "Managing IT: Organizational Change Management",
+      "url": "https://www.pluralsight.com/courses/managing-it-organizational-change-management",
+      "publisher": "Pluralsight",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-OCM"
+      ],
+      "notes": "General IT OCM context, 1h23m, last updated 2025-04-14. Covers roles, resistance and people transitions; not SAP-specific and not a replacement for SAP’s cloud-project OCM course or exam map."
+    },
+    {
+      "id": "oreilly-implementing-s4hana-ocm",
+      "title": "Implementing SAP S/4HANA: A Framework for Planning and Executing SAP S/4HANA Projects",
+      "url": "https://www.oreilly.com/library/view/implementing-sap-s-4hana/9781484245200/",
+      "publisher": "O'Reilly Media",
+      "authority_class": 4,
+      "source_type": "book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-OCM"
+      ],
+      "notes": "Apress, September 2019, 238 pages/4h03m. Optional historical S/4HANA project/OCM context, predating the current SAP Cloud Projects OCM framework; not current SAP methodology guidance. Full text requires O’Reilly access."
+    },
+    {
+      "id": "oreilly-rise-sustainable-enterprise",
+      "title": "RISE with SAP towards a Sustainable Enterprise",
+      "url": "https://www.oreilly.com/library/view/rise-with-sap/9781801812740/",
+      "publisher": "O'Reilly Media",
+      "authority_class": 4,
+      "source_type": "book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-RISME"
+      ],
+      "notes": "Packt, February 2023, 466 pages/14h12m. Broad decision-maker/architecture context covering RISE, transition choices, operating models and implementation. Product editions and responsibilities may have changed; use current SAP methodology sources for delivery decisions. Full text requires O’Reilly access."
+    },
+    {
+      "id": "sap-s43-asset-process-course",
+      "title": "Exploring Business Processes in SAP S/4HANA Asset Management",
+      "url": "https://learning.sap.com/courses/exploring-business-processes-in-sap-s-4hana-asset-management",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-S43"
+      ],
+      "notes": "SAP lists intermediate, 9h55m/9 units; covers technical objects, maintenance processing, corrective/emergency/preventive maintenance, mobile maintenance and analytics. Recommended prerequisite Discovering SAP Enterprise Asset Management. Appears in the Private Edition implementation journey; confirm language/edition fit and separate from the exam objective map."
+    },
+    {
+      "id": "sap-s43-stay-certified-course",
+      "title": "Stay Certified – SAP S/4HANA Cloud Private Edition, Asset Management",
+      "url": "https://learning.sap.com/courses/sap-s-4hana-cloud-private-edition-asset-management",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-S43"
+      ],
+      "notes": "Renewal-only course, intermediate, 32m/1 unit; requires already holding the C_S43 credential. Not initial preparation."
+    },
+    {
+      "id": "sap-s4-public-implementation-course",
+      "title": "Implementing SAP S/4HANA Cloud Public Edition",
+      "url": "https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-S4CCO",
+        "SAP-S4CFI",
+        "SAP-S4CPB"
+      ],
+      "notes": "SAP lists intermediate, 8h26m/12 units; covers implementation team, landscapes, authorization, fit-to-standard, CBC, Fiori, extensibility, integrations, migration and testing. Course prerequisite: Exploring SAP Cloud ERP. Shared implementation foundation, not a substitute for each credential’s weighted map."
+    },
+    {
+      "id": "sap-s4cco-business-process-course",
+      "title": "Applying Business Processes in Management Accounting and Profitability Analysis",
+      "url": "https://learning.sap.com/courses/applying-business-processes-in-management-accounting-and-profitability-analysis",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-S4CCO"
+      ],
+      "notes": "SAP lists beginner, 4h26m/8 units. Functional process course for business users/consultants covering overhead, product/project cost, close, profitability and revenue recognition. Useful context, not a configuration blueprint."
+    },
+    {
+      "id": "sap-s4cfi-asset-accounting-course",
+      "title": "Explaining Asset Accounting Processes",
+      "url": "https://learning.sap.com/courses/asset-accounting-processes",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-S4CFI"
+      ],
+      "notes": "SAP lists beginner, 9h55m/4 units. Covers asset master data, transactions, assets under construction and depreciation; SAP describes relevance across Public Cloud, Private Cloud and on-premise. Course prerequisite: Outlining the Financial Accounting Overview. Partial C_S4CFI topic support, not full exam coverage."
+    },
+    {
+      "id": "oreilly-s4hana-conversion-guide",
+      "title": "SAP S/4HANA Conversion: A Guide to Executing and Simplifying Your Conversion",
+      "url": "https://www.oreilly.com/library/view/sap-s-4hana-conversion/9781484280911/html/Cover.xhtml",
+      "publisher": "O'Reilly Media",
+      "authority_class": 4,
+      "source_type": "book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-S4CON"
+      ],
+      "notes": "Apress, April 2022, 382 pages/6h17m. Intermediate-to-advanced reading on ECC conversion planning, CVI, SUM preparation and project tasks. Historical product baseline; do not use as a current runbook. Prefer current official 2025 and SUM SP25 documentation. Full text requires O’Reilly access."
     }
   ]
 }

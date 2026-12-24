@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-OCM SAP Certified – Organizational Change Management (C_OCM) Study Guide
@@ -143,3 +143,6 @@ This is a curated starting point, not a complete list. The credential page is th
 |---|---|---|
 | [Official C_OCM credential page](https://learning.sap.com/certifications/sap-certified-associate-organizational-change-management) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
 | [Managing the People Side of SAP Cloud Projects](https://learning.sap.com/learning-journeys/managing-the-people-side-of-sap-cloud-projects) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
+| [Discover Organizational Change Management in SAP Cloud Projects](https://learning.sap.com/courses/discover-organizational-change-management-in-sap-cloud-projects) | SAP beginner course for project leads and change managers. Covers people-related cloud-project challenges and SAP’s OCM approach. Course prerequisite: basic project-management knowledge, preferably SAP implementation context; that is not exam eligibility. | 3 hours 30 minutes / 3 units (provider). |
+| [Managing IT: Organizational Change Management](https://www.pluralsight.com/courses/managing-it-organizational-change-management) | Pluralsight’s general IT change-management course covers roles, resistance and people transitions. It is not SAP-specific and does not teach SAP’s cloud-project OCM framework or map the C_OCM assessment. | 1 hour 23 minutes (provider; last updated April 14, 2025). |
+| [Implementing SAP S/4HANA: A Framework for Planning and Executing SAP S/4HANA Projects](https://www.oreilly.com/library/view/implementing-sap-s-4hana/9781484245200/) | Optional historical context for S/4HANA project planning and organizational change; published September 2019. It predates the current SAP Cloud Projects OCM course and should not be used as current framework guidance. Full text requires O’Reilly access. | 238 pages / 4 hours 3 minutes (provider). |

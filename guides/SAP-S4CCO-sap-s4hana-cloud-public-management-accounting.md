@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-S4CCO SAP Certified – Implementation Consultant – SAP S/4HANA Cloud Public Edition, Management Accounting (C_S4CCO) Study Guide
@@ -142,3 +142,5 @@ This curated starting point is not a complete list. The official journey is the 
 | [Official C_S4CCO page](https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-management-accounting) | Public identity, contract, and eight weighted groups. | About 20–30 minutes (library estimate to read and map the visible outline). |
 | [Implementing Management Accounting in SAP S/4HANA Cloud](https://learning.sap.com/learning-journeys/implementing-management-accounting-in-sap-s-4hana-cloud) | Official role journey; the public summary covers accounting, allocations, settlement, and product costing. Unit details/runtime showed “Loading” in the reviewed page. | About 1–2 hours (library estimate for a first pass through the visible journey summary and objective map; not provider runtime). |
 | [Automate Budget Variance Management for Cost Centers with a Custom Joule Agent](https://developers.sap.com/tutorials/budget-variance-agent) | Optional narrow practice. Requires Joule Studio and S/4HANA Cloud financial-planning data; SAP labels the lab pre-release, educational, and potentially unstable. | 20 minutes (provider estimate); tenant setup adds time. |
+| [Implementing SAP S/4HANA Cloud Public Edition](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition) | Shared implementation-foundation course covering landscapes, authorization, fit-to-standard, CBC, Fiori, integration, migration and testing. It is broader than Management Accounting; use the C_S4CCO weighted topics and its dedicated journey for exam scope. Course prerequisite: Exploring SAP Cloud ERP. | 8 hours 26 minutes / 12 units (provider). |
+| [Applying Business Processes in Management Accounting and Profitability Analysis](https://learning.sap.com/courses/applying-business-processes-in-management-accounting-and-profitability-analysis) | Beginner process course for business users and consultants, covering overhead/product/project costs, close, profitability and revenue recognition. Useful functional context; it is not a C_S4CCO configuration blueprint. | 4 hours 26 minutes / 8 units (provider). |

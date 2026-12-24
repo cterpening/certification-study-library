@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-S43 SAP Certified – Implementation Consultant for SAP S/4HANA Cloud Private Edition, Asset Management (C_S43) Study Guide
@@ -138,3 +138,5 @@ This curated starting point is not a complete list. The SAP journey is the prima
 | [SAP S/4HANA Cloud Private Edition 2025 Feature Scope Description](https://help.sap.com/doc/9f8b1e91e4a442499364d2b49c8d4bdb/2025/en-US/FSD_CLOUD_PE_2025_latest.pdf) | Public, dated product-scope PDF (version 3.1 dated December 2, 2026; references 2025 FPS02). Not an exam blueprint; some features need separate licenses. | About 60–90 minutes (library estimate for selected Asset Management scope sections). |
 | [SAP Build Extensibility Scenario: Display Products for Maintenance Task List Operations](https://github.com/SAP-archive/abap-platform-rap-products-for-maintenance-operations) | Optional archived Public Edition RAP/Fiori code sample; not a current Private Edition functional course. Requires a compatible SAP environment and developer setup. | About 45–90 minutes (library estimate to inspect code/readme; live setup varies). |
 | [SAP-samples maintenance event integration](https://github.com/SAP-samples/btp-aws-monitron) | Optional complex SAP BTP/AWS integration sample; needs customer-owned SAP and AWS services. Its README does not establish applicability to the C_S43 Private Edition configuration or required license/service mix. Branch is mutable; not required or a broad maintenance course. | About 2–4 hours (library estimate to understand architecture; provisioning may add substantial time). |
+| [Exploring Business Processes in SAP S/4HANA Asset Management](https://learning.sap.com/courses/exploring-business-processes-in-sap-s-4hana-asset-management) | SAP intermediate course on technical objects, maintenance processing, corrective/emergency/preventive work, mobile maintenance and analytics. It appears in the Private Edition implementation journey and is a broad process match; confirm language and edition fit before hands-on study. Recommended prerequisite: Discovering SAP Enterprise Asset Management. | 9 hours 55 minutes / 9 units (provider). |
+| [Stay Certified – SAP S/4HANA Cloud Private Edition, Asset Management](https://learning.sap.com/courses/sap-s-4hana-cloud-private-edition-asset-management) | Renewal course only; SAP lists already holding the credential as a prerequisite. It does not replace initial preparation. | 32 minutes / 1 unit (provider). |

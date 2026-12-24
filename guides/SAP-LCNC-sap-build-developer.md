@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-LCNC SAP Certified – SAP Build Developer (C_LCNC) Study Guide
@@ -99,3 +99,4 @@ This curated starting point is not a complete list. The official weighted topic 
 | [Official C_LCNC page](https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build) | Public one-topic objective, assessment contract, and successor announcement. | About 20–30 minutes (library estimate for recording the current/successor distinction and mapping Process Automation). |
 | [Developing with SAP Build](https://learning.sap.com/learning-journeys/developing-with-sap-build-from-apps-to-automation) | Public summary covers automation with APIs, Work Zone access, and KPIs; journey prerequisites are not exam eligibility. Full runtime was not visible. | About 30–45 minutes (library estimate for summary and process map; not provider journey runtime). |
 | [Create SAP Build App to Trigger Workflow](https://developers.sap.com/tutorials/build-apps-workflow-trigger) | Public eight-step tutorial, updated August 2026; requires configured SAP Build services, a service key, and destination. | 25 minutes provider estimate, plus setup and access. |
+| [Experiencing End-To-End SAP Build](https://learning.sap.com/courses/experiencing-end-to-end-sap-build) | SAP course marked beginner, 2 units and 1 hour 47 minutes. It integrates SAP Build Process Automation, Work Zone and Joule Studio Classic Edition. The page lists Creating Processes and Automations with SAP Build Process Automation and Designing SAP Build Work Zone as learning prerequisites. Product naming and legacy Joule Studio material are not an updated exam map; follow tenant entitlement guidance for exercises. | 1 hour 47 minutes (provider). |

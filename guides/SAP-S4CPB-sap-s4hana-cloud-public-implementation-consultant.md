@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-S4CPB SAP Certified – Implementation Consultant – SAP S/4HANA Cloud Public Edition (C_S4CPB) Study Guide
@@ -132,3 +132,4 @@ This curated starting point is not a complete list. The official journey support
 | [Official C_S4CPB page](https://learning.sap.com/certifications/sap-certified-associate-implementation-consultant-sap-s-4hana-cloud-public-edition-1) | Public identity, contract, and four weighted groups. | About 20–30 minutes (library estimate to read and map the visible outline). |
 | [Implementing SAP S/4HANA Cloud Public Edition](https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-public-edition) | Public summary covers landscape, authorization, fit-to-standard, CBC, Fiori, integration, migration, and testing; unit details/runtime showed “Loading.” | About 1–2 hours (library estimate for first-pass summary and map; not provider runtime). |
 | [SAP Central Business Configuration project experience](https://help.sap.com/doc/c38e987da8cf471f8888d703938f2ef1/SHIP3.0/en-US/SAPCentralBusinessConfiguration_ProjectExperience_en-US.pdf?mYjeYVRkz=ZyGmjVZNV) | Public PDF dated September 2025; useful for project-workflow orientation, with current availability and procedures to recheck. | About 45–60 minutes (library estimate for the relevant configuration-project sections). |
+| [Implementing SAP S/4HANA Cloud Public Edition](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition) | Exact shared implementation-foundation course for Public Edition deployment, landscape, authorizations, fit-to-standard, CBC, Fiori, extensibility, integration, migration and automated testing. It is useful role preparation; preserve the credential’s own weighted objective map. Course prerequisite: Exploring SAP Cloud ERP. | 8 hours 26 minutes / 12 units (provider). |

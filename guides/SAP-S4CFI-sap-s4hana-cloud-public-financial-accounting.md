@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-S4CFI SAP Certified – Implementation Consultant – SAP S/4HANA Cloud Public Edition, Financial Accounting (C_S4CFI) Study Guide
@@ -141,3 +141,5 @@ This curated starting point is not a complete list. The SAP journey is the prima
 | [Implementing Financial Accounting in SAP S/4HANA Cloud](https://learning.sap.com/learning-journeys/implementing-financial-accounting-in-sap-s4hana-cloud) | Official journey summary includes GL, AP/AR, assets, close, and reporting; unit details/runtime showed “Loading.” | About 1–2 hours (library estimate for a first pass through the visible summary and objective map; not provider runtime). |
 | [Automate Balance Confirmation Workflows in Financial Accounting with a Custom Joule Agent](https://developers.sap.com/tutorials/balance-confirmation-agent/) | Narrow customer/vendor reconciliation example. Requires BTP Joule Studio and live S/4HANA Cloud data; SAP labels the lab pre-release, educational, and potentially unstable. | 30 minutes (provider estimate); tenant setup adds time. |
 | [Create an Extension for a Standard Agent](https://developers.sap.com/tutorials/create-agent-extension?from=agent-extension-create-an-extension-for-a-standard-agent) | Journal-entry proposal example; requires Joule Studio and a configured Financial Closing Assistant. SAP notes the lab is pre-release and the lab user cannot deploy extensions. | 20 minutes (provider estimate); provisioning and setup add time. |
+| [Implementing SAP S/4HANA Cloud Public Edition](https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition) | Shared implementation-foundation course covering landscapes, authorization, fit-to-standard, CBC, Fiori, integration, migration and testing. It is not a Financial Accounting course and does not replace the C_S4CFI weighted topics. Course prerequisite: Exploring SAP Cloud ERP. | 8 hours 26 minutes / 12 units (provider). |
+| [Explaining Asset Accounting Processes](https://learning.sap.com/courses/asset-accounting-processes) | SAP beginner course on asset master data, transactions, assets under construction and depreciation. SAP describes it as relevant across Public Cloud, Private Cloud and on-premise deployments; it covers only part of C_S4CFI’s Financial Accounting map. Course prerequisite: Outlining the Financial Accounting Overview. | 9 hours 55 minutes / 4 units (provider). |

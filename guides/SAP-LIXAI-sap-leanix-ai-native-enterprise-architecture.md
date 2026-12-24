@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-LIXAI SAP Certified – AI-Native Enterprise Architecture Consultant – SAP LeanIX (C_LIXAI) Study Guide
@@ -102,4 +102,6 @@ This curated starting point is not a complete list. The learning journey is prep
 | [Mastering AI-Native Enterprise Architecture with SAP LeanIX](https://learning.sap.com/learning-journeys/mastering-ai-native-enterprise-architecture-with-sap-leanix) | Product/role learning path covering assistant, MCP, governance, Hub, and AI landscape. Prerequisite: LeanIX foundation journey and working LeanIX APM knowledge. Tenant access is separate. | About 8–12 hours (library estimate for the journey and notes; provider total not published). |
 | [SAP LeanIX AI Features](https://help.sap.com/docs/LEANIX/72d375467c1e4dcb872dfa2998b6328d/ai-features-overview?locale=en-US&state=PRODUCTION&version=CLOUD) | Current LeanIX CLOUD product overview; availability depends on workspace and subscription. | About 1–2 hours (library estimate for selected feature and access sections). |
 | [LeanIX MCP Server permissions](https://help.sap.com/docs/LEANIX/72d375467c1e4dcb872dfa2998b6328d/bbad8c66a1814f7185482a62a3bd11c3.html?locale=en-US&q=mcp&state=PRODUCTION&version=CLOUD) | Permission boundary and tool access reference. | About 30–60 minutes (library estimate for a permission matrix). |
+| [Driving Agentic Enterprise Architecture Leveraging the SAP LeanIX MCP Server](https://learning.sap.com/courses/driving-agentic-enterprise-architecture-leveraging-the-sap-leanix-mcp-server) | SAP course, intermediate, 3 units. Covers MCP architecture/tools, connecting an AI assistant, creating an AI skill, and agentic EA workflows. Course prerequisites include the LeanIX foundation course and basic fact-sheet/APM familiarity; hands-on work requires an assistant and LeanIX MCP instance with OAuth or API-key setup. This supports the public role description, not a weighted exam map. | 57 minutes (provider). |
+| [Stay Certified – AI-Native Enterprise Architecture Consultant – SAP LeanIX](https://learning.sap.com/courses/ai-native-enterprise-architecture-consultant-sap-leanix) | Renewal course only; requires already holding C_LIXAI and is not initial certification preparation. | 2 hours 4 minutes / 5 units (provider). |
 

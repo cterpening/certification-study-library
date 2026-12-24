@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-RISME SAP Certified – RISE with SAP Methodology and Experience (C_RISME) Study Guide
@@ -137,3 +137,4 @@ This is a curated starting point, not a complete list. The credential page is th
 |---|---|---|
 | [Official C_RISME credential page](https://learning.sap.com/certifications/sap-certified-associate-rise-with-sap-methodology-and-experience) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
 | [RISE with SAP Methodology and Experience](https://learning.sap.com/learning-journeys/rise-with-sap-methodology-and-experience) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
+| [RISE with SAP towards a Sustainable Enterprise](https://www.oreilly.com/library/view/rise-with-sap/9781801812740/) | Optional broad decision-maker and architecture context on RISE, implementation choices, operating models and S/4HANA transition. Published February 2023; service editions and responsibilities may have changed since publication. Use current SAP methodology sources for delivery decisions; this book is not an exam map. Full text requires O’Reilly access. | 466 pages / 14 hours 12 minutes (provider). |
