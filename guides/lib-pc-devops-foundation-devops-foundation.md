@@ -116,6 +116,8 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devops-foundation-2457) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.org/-/media/aca28f7694e5488094737a3042a09772.ashx) — scope reference. **About 20–40 minutes** to read and annotate.
+- [PeopleCert DevOps Foundation course description, version 3.6.1 (July 2026)](https://www.peoplecert.org/en/browse-certifications/devops/DevOps-13/-/media/b001c4b9a1f6445595f1d7ffb5f87715.ashx) — current official course outline for core vocabulary, principles, CI/CD, testing, security, and the Three Ways. The public course description does not establish a course runtime or learner access. **About 30–45 minutes** to review the outline (library estimate; not course runtime).
+- [ILX Group DevOps Foundation](https://www.ilxgroup.com/usa/training/devops-essentials/devops-foundation) — named PeopleCert-accredited course; the provider lists a two-day duration. Public summary is broad and does not map every current objective. **2 days** (provider listing; confirm schedule, access and edition at enrollment).
 - [Supplementary reference](https://dora.dev/guides/dora-metrics/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.

@@ -7916,7 +7916,7 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/continuous-testing-foundation-3786) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.org/-/media/folders-reorganized/pdfs/devops-blueprints/Continuous-Testing-Foundation-Blueprint.pdf) — scope reference. **About 20–40 minutes** to read and annotate.
-- [Supplementary reference](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/continuous-testing-foundation-3786) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+- [Deployment Pipeline](https://martinfowler.com/bliki/DeploymentPipeline.html) — free Fowler article on pipeline stages, fast feedback, and building progressive confidence. It is general software-delivery context, not a PeopleCert exam course or current tool manual. **About 10–20 minutes** (library estimate for the article).
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
 
@@ -7928,6 +7928,8 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devops-foundation-2457) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.org/-/media/aca28f7694e5488094737a3042a09772.ashx) — scope reference. **About 20–40 minutes** to read and annotate.
+- [PeopleCert DevOps Foundation course description, version 3.6.1 (July 2026)](https://www.peoplecert.org/en/browse-certifications/devops/DevOps-13/-/media/b001c4b9a1f6445595f1d7ffb5f87715.ashx) — current official course outline for core vocabulary, principles, CI/CD, testing, security, and the Three Ways. The public course description does not establish a course runtime or learner access. **About 30–45 minutes** to review the outline (library estimate; not course runtime).
+- [ILX Group DevOps Foundation](https://www.ilxgroup.com/usa/training/devops-essentials/devops-foundation) — named PeopleCert-accredited course; the provider lists a two-day duration. Public summary is broad and does not map every current objective. **2 days** (provider listing; confirm schedule, access and edition at enrollment).
 - [Supplementary reference](https://dora.dev/guides/dora-metrics/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
@@ -7953,6 +7955,7 @@ This is a curated starting point, not a complete list or a requirement to consum
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devsecops-foundation-3778) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.org/-/media/01D77A1AFFA74617A7CC6607AF1DD87A.ashx) — scope reference. **About 20–40 minutes** to read and annotate.
 - [Supplementary reference](https://csrc.nist.gov/pubs/sp/800/218/final) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+- [OWASP DevSecOps Guideline](https://owasp.org/projects/devsecops-guideline) — free community guidance on secure delivery pipelines and lifecycle controls. This is a living project, not PeopleCert exam preparation; use its current linked project material and check tool versions before trying implementation steps. **About 30–60 minutes** for an overview (library estimate).
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
 
@@ -7965,6 +7968,8 @@ This is a curated starting point, not a complete list or a requirement to consum
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devsecops-practitioner-v11-4090) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.jp/doc/DOI_DSO_PRT_Syllabus_EN_v1_1.pdf) — scope reference. **About 20–40 minutes** to read and annotate.
 - [Supplementary reference](https://csrc.nist.gov/pubs/sp/800/218/final) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+- [PeopleCert DevSecOps Practitioner course description](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/-/media/a880103c327848609fa3befcb7f84a64.ashx) — official course outline covering foundations, metrics, architecture, infrastructure, pipelines, observability and experimentation. The public page does not state runtime or confirm full mapping to the v1.1 blueprint. **About 30–45 minutes** to review the outline (library estimate; not course runtime).
+- [Global Knowledge DevSecOps Practitioner](https://authoring.globalknowledge.com/en-gb/courses/devops/devops_tools/devsop/p) — named instructor-led course with an exam route; foundational DevSecOps background is recommended. Schedule, access and current edition depend on provider enrollment. **About 30–45 minutes** to review the public outline (library estimate; excludes course and exam).
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
 
@@ -7976,7 +7981,8 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/observability-foundation-v11-4127) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.org/-/media/folders-reorganized/pdfs/devops-blueprints/Observability-Foundation-Blueprint.pdf) — scope reference. **About 20–40 minutes** to read and annotate.
-- [Supplementary reference](https://opentelemetry.io/docs/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+- [OpenTelemetry zero-code instrumentation](https://opentelemetry.io/docs/concepts/instrumentation/zero-code/) — free project documentation for automatic instrumentation and its limits; language and implementation support varies. It is not a complete observability course. **About 30–45 minutes** for the selected topic (library estimate).
+- [Prometheus Getting Started](https://prometheus.io/docs/prometheus/latest/getting_started/) — free official project documentation for metrics scraping, queries and rules. It covers one metrics system, not the full signals or vendor-neutral exam scope; software versions move. **About 30–60 minutes** for the selected sections (library estimate).
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
 
@@ -7989,6 +7995,7 @@ This is a curated starting point, not a complete list or a requirement to consum
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/sre-foundation-3782) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.org/-/media/folders-reorganized/pdfs/devops-blueprints/sre-foundation-blueprint.pdf) — scope reference. **About 20–40 minutes** to read and annotate.
 - [Supplementary reference](https://sre.google/workbook/table-of-contents/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+- [Prometheus First Steps](https://prometheus.io/docs/introduction/first_steps/) and [alerting tutorial](https://prometheus.io/docs/tutorials/alerting_based_on_metrics/) — free project documentation for metrics, queries and alert rules. These are tool-specific examples, not a complete SRE method or SLO curriculum; commands and release behavior can change. **About 30–60 minutes** for the selected sections (library estimate).
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
 
@@ -8001,6 +8008,7 @@ This is a curated starting point, not a complete list or a requirement to consum
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/sre-practitioner-3784) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.org/-/media/EE3086F231C44222A64E00237FFF9690.ashx) — scope reference. **About 20–40 minutes** to read and annotate.
 - [Supplementary reference](https://sre.google/workbook/table-of-contents/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+- [OpenTelemetry instrumentation concepts](https://opentelemetry.io/docs/concepts/instrumentation/) and [Prometheus practices](https://prometheus.io/docs/practices/the_zen/) — free first-party project guidance on instrumentation and metric/alert design. These are selected operational topics, not full Practitioner syllabus coverage; verify implementation details against the target versions. **About 30–45 minutes** for the selected pages (library estimate).
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
 

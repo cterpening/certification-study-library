@@ -133,5 +133,6 @@ This is a curated starting point, not a complete list or a requirement to consum
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devsecops-foundation-3778) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.org/-/media/01D77A1AFFA74617A7CC6607AF1DD87A.ashx) — scope reference. **About 20–40 minutes** to read and annotate.
 - [Supplementary reference](https://csrc.nist.gov/pubs/sp/800/218/final) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+- [OWASP DevSecOps Guideline](https://owasp.org/projects/devsecops-guideline) — free community guidance on secure delivery pipelines and lifecycle controls. This is a living project, not PeopleCert exam preparation; use its current linked project material and check tool versions before trying implementation steps. **About 30–60 minutes** for an overview (library estimate).
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.

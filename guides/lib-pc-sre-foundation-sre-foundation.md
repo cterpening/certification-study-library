@@ -133,5 +133,6 @@ This is a curated starting point, not a complete list or a requirement to consum
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/sre-foundation-3782) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.org/-/media/folders-reorganized/pdfs/devops-blueprints/sre-foundation-blueprint.pdf) — scope reference. **About 20–40 minutes** to read and annotate.
 - [Supplementary reference](https://sre.google/workbook/table-of-contents/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+- [Prometheus First Steps](https://prometheus.io/docs/introduction/first_steps/) and [alerting tutorial](https://prometheus.io/docs/tutorials/alerting_based_on_metrics/) — free project documentation for metrics, queries and alert rules. These are tool-specific examples, not a complete SRE method or SLO curriculum; commands and release behavior can change. **About 30–60 minutes** for the selected sections (library estimate).
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.

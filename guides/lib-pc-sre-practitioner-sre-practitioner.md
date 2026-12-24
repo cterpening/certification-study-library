@@ -135,5 +135,6 @@ This is a curated starting point, not a complete list or a requirement to consum
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/sre-practitioner-3784) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.org/-/media/EE3086F231C44222A64E00237FFF9690.ashx) — scope reference. **About 20–40 minutes** to read and annotate.
 - [Supplementary reference](https://sre.google/workbook/table-of-contents/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+- [OpenTelemetry instrumentation concepts](https://opentelemetry.io/docs/concepts/instrumentation/) and [Prometheus practices](https://prometheus.io/docs/practices/the_zen/) — free first-party project guidance on instrumentation and metric/alert design. These are selected operational topics, not full Practitioner syllabus coverage; verify implementation details against the target versions. **About 30–45 minutes** for the selected pages (library estimate).
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.

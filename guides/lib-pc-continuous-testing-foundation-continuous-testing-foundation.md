@@ -128,6 +128,6 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/continuous-testing-foundation-3786) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.org/-/media/folders-reorganized/pdfs/devops-blueprints/Continuous-Testing-Foundation-Blueprint.pdf) — scope reference. **About 20–40 minutes** to read and annotate.
-- [Supplementary reference](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/continuous-testing-foundation-3786) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+- [Deployment Pipeline](https://martinfowler.com/bliki/DeploymentPipeline.html) — free Fowler article on pipeline stages, fast feedback, and building progressive confidence. It is general software-delivery context, not a PeopleCert exam course or current tool manual. **About 10–20 minutes** (library estimate for the article).
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.

@@ -114882,6 +114882,174 @@
         "NCP-BC"
       ],
       "notes": "Official course lists NCP-BC related; 16h self-paced. Scope includes BCDR requirements, recovery points, orchestration and operations."
+    },
+    {
+      "id": "pc30-ct-deployment-pipeline",
+      "title": "Continuous Testing Foundation learning context: Deployment Pipeline",
+      "url": "https://martinfowler.com/bliki/DeploymentPipeline.html",
+      "publisher": "martinfowler.com",
+      "authority_class": 2,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "LIB-PC-CONTINUOUS-TESTING-FOUNDATION"
+      ],
+      "notes": "Fowler article on pipeline stages and fast feedback; general software-delivery context, not PeopleCert exam prep or a current tool manual."
+    },
+    {
+      "id": "pc30-devops-foundation-course-description",
+      "title": "PeopleCert DevOps Foundation course description v3.6.1",
+      "url": "https://www.peoplecert.org/en/browse-certifications/devops/DevOps-13/-/media/b001c4b9a1f6445595f1d7ffb5f87715.ashx",
+      "publisher": "PeopleCert",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "LIB-PC-DEVOPS-FOUNDATION"
+      ],
+      "notes": "Official course outline version 3.6.1, dated July 2026; includes core vocabulary, principles, CI/CD, testing and security. Public file does not establish full course runtime or learner access."
+    },
+    {
+      "id": "pc30-devops-foundation-ilx",
+      "title": "ILX Group DevOps Foundation training",
+      "url": "https://www.ilxgroup.com/usa/training/devops-essentials/devops-foundation",
+      "publisher": "ILX Group",
+      "authority_class": 3,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "LIB-PC-DEVOPS-FOUNDATION"
+      ],
+      "notes": "Named PeopleCert-accredited course; provider lists two days. Public summary is broad and does not map every current objective; verify edition, schedule and access at enrollment."
+    },
+    {
+      "id": "pc30-devsecops-foundation-owasp",
+      "title": "OWASP DevSecOps Guideline",
+      "url": "https://owasp.org/projects/devsecops-guideline",
+      "publisher": "OWASP",
+      "authority_class": 3,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "LIB-PC-DEVSECOPS-FOUNDATION"
+      ],
+      "notes": "Community project guidance on secure delivery pipelines and lifecycle controls. Living project; not exam scope or PeopleCert course. Check linked project material and tool versions."
+    },
+    {
+      "id": "pc30-devsecops-practitioner-course-description",
+      "title": "PeopleCert DevSecOps Practitioner course description",
+      "url": "https://www.peoplecert.org/browse-certifications/devops/DevOps-13/-/media/a880103c327848609fa3befcb7f84a64.ashx",
+      "publisher": "PeopleCert",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "LIB-PC-DEVSECOPS-PRACTITIONER-V11"
+      ],
+      "notes": "Official outline covers foundations, metrics, architecture, infrastructure, pipelines, observability and experimentation; page does not state runtime or fully confirm v1.1 mapping."
+    },
+    {
+      "id": "pc30-devsecops-practitioner-global-knowledge",
+      "title": "Global Knowledge DevSecOps Practitioner",
+      "url": "https://authoring.globalknowledge.com/en-gb/courses/devops/devops_tools/devsop/p",
+      "publisher": "Global Knowledge",
+      "authority_class": 3,
+      "source_type": "commercial-live-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "LIB-PC-DEVSECOPS-PRACTITIONER-V11"
+      ],
+      "notes": "Named instructor-led DevSecOps Practitioner course with exam route; foundation background recommended. Current schedule, access and exact edition require enrollment check."
+    },
+    {
+      "id": "pc30-observability-otel-zero-code",
+      "title": "OpenTelemetry zero-code instrumentation",
+      "url": "https://opentelemetry.io/docs/concepts/instrumentation/zero-code/",
+      "publisher": "OpenTelemetry",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "LIB-PC-OBSERVABILITY-FOUNDATION-V11"
+      ],
+      "notes": "Project documentation on automatic instrumentation and limits; language and implementation support vary. One observability topic, not complete exam coverage."
+    },
+    {
+      "id": "pc30-observability-prometheus-getting-started",
+      "title": "Prometheus Getting Started",
+      "url": "https://prometheus.io/docs/prometheus/latest/getting_started/",
+      "publisher": "Prometheus",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "LIB-PC-OBSERVABILITY-FOUNDATION-V11"
+      ],
+      "notes": "Project documentation for metrics scraping, queries and rules. Metrics-focused product context, not full multi-signal exam scope; latest docs and software versions change."
+    },
+    {
+      "id": "pc30-sre-foundation-prometheus-first-steps",
+      "title": "Prometheus First Steps",
+      "url": "https://prometheus.io/docs/introduction/first_steps/",
+      "publisher": "Prometheus",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "LIB-PC-SRE-FOUNDATION"
+      ],
+      "notes": "Project documentation for local metrics setup and queries; tool-specific supplement, not an SRE method or complete SLO curriculum."
+    },
+    {
+      "id": "pc30-sre-foundation-prometheus-alerting",
+      "title": "Prometheus alerting based on metrics tutorial",
+      "url": "https://prometheus.io/docs/tutorials/alerting_based_on_metrics/",
+      "publisher": "Prometheus",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "LIB-PC-SRE-FOUNDATION"
+      ],
+      "notes": "Project tutorial for alert rules and Alertmanager; selected tool-specific practice, not complete SRE scope. Commands and behavior are release-sensitive."
+    },
+    {
+      "id": "pc30-sre-practitioner-otel-instrumentation",
+      "title": "OpenTelemetry instrumentation concepts",
+      "url": "https://opentelemetry.io/docs/concepts/instrumentation/",
+      "publisher": "OpenTelemetry",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "LIB-PC-SRE-PRACTITIONER"
+      ],
+      "notes": "Project concepts for code and zero-code instrumentation; implementation support varies and it is not full Practitioner coverage."
+    },
+    {
+      "id": "pc30-sre-practitioner-prometheus-zen",
+      "title": "Prometheus practices: The Zen of Prometheus",
+      "url": "https://prometheus.io/docs/practices/the_zen/",
+      "publisher": "Prometheus",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "LIB-PC-SRE-PRACTITIONER"
+      ],
+      "notes": "Project guidance on metric and alert design; selected operations context, not full exam syllabus."
     }
   ]
 }

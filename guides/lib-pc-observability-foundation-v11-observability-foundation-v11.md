@@ -140,6 +140,7 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 - [PeopleCert credential page](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/observability-foundation-v11-4127) — official identity and current public information. **About 20–40 minutes** to review page and outline.
 - [PeopleCert public blueprint](https://www.peoplecert.org/-/media/folders-reorganized/pdfs/devops-blueprints/Observability-Foundation-Blueprint.pdf) — scope reference. **About 20–40 minutes** to read and annotate.
-- [Supplementary reference](https://opentelemetry.io/docs/) — free, supplemental context. **About 1–2 hours** for relevant sections, depending on prior knowledge.
+- [OpenTelemetry zero-code instrumentation](https://opentelemetry.io/docs/concepts/instrumentation/zero-code/) — free project documentation for automatic instrumentation and its limits; language and implementation support varies. It is not a complete observability course. **About 30–45 minutes** for the selected topic (library estimate).
+- [Prometheus Getting Started](https://prometheus.io/docs/prometheus/latest/getting_started/) — free official project documentation for metrics scraping, queries and rules. It covers one metrics system, not the full signals or vendor-neutral exam scope; software versions move. **About 30–60 minutes** for the selected sections (library estimate).
 
 Paid Learning Resource Kit access and accredited course availability and pricing vary by region; no universal study duration is asserted.
