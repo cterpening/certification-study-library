@@ -114728,6 +114728,90 @@
         "NS0-529"
       ],
       "notes": "Two-day instructor-led course (24 units) with exercises, listing updated for ONTAP 9.16.1. Current public schedule found in this review had passed; verify the next session. Useful for several domains, not stated as exact NS0-529 preparation."
+    },
+    {
+      "id": "sander-ai-on-prem-oreilly-2026",
+      "title": "AI On-Prem Deployment [Video] — Sander van Vugt",
+      "url": "https://www.oreilly.com/videos/ai-on-prem-deployment/9780135894217/",
+      "publisher": "Pearson / O’Reilly Learning; instructor Sander van Vugt",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-901"
+      ],
+      "notes": "O’Reilly lists August 2026, intermediate level, 4h 50m, with Linux/GPU and CPU inference, LLM serving, RAG, and Kubernetes labs. It is optional complementary AI-infrastructure learning for parts of NS0-901, not NetApp-specific and not mapped as complete exam prep. The public Sander page says InformIT and O’Reilly availability. Course and labs were not accessed or executed."
+    },
+    {
+      "id": "sander-ai-on-prem-course-page-2026",
+      "title": "AI On-Prem Deployment course page",
+      "url": "https://www.sandervanvugt.com/course/ai-on-prem-deployment-video-course/",
+      "publisher": "Sander van Vugt / Pearson",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-901"
+      ],
+      "notes": "Course creator page describes hands-on GenAI on Linux and Kubernetes, inference servers, private-data/RAG workflows, and says the video is available through InformIT and O’Reilly. It gives no runtime; use the O’Reilly listing for 4h 50m. Optional complementary infrastructure learning only, not NetApp-specific or complete NS0-901 exam preparation. Course and labs were not accessed."
+    },
+    {
+      "id": "ns0-701-cloud-storage-engineer-path",
+      "title": "Cloud and Storage Services Engineer learning path",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/cloud-storage-services-engineer/",
+      "publisher": "NetApp Learning Services",
+      "authority_class": 1,
+      "source_type": "official-learning-path",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-701"
+      ],
+      "notes": "Official product-role path lists BlueXP Fundamentals (1h), three one-day courses and BlueXP Classification (2 days). Its exam entry says NS0-NCCSSE rather than NS0-701; guide treats courses as optional skills learning, not mapped exam prep. Support Site account required; purchased training units may apply to instructor-led courses."
+    },
+    {
+      "id": "ns0-901-netapp-ai-fundamentals",
+      "title": "NetApp AI Fundamentals",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBM-AIFUND",
+      "publisher": "NetApp Learning Services",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-901"
+      ],
+      "notes": "60-minute WBT on NetApp AI architecture, features and use cases. Public description lists foundational AI, storage/cloud and introductory NetApp AI prerequisites. Introductory product learning, not complete NS0-901 preparation. Enrollment requires a Support Site ID."
+    },
+    {
+      "id": "ns0-901-ai-infrastructure-learning-path",
+      "title": "AI Infrastructure skills path",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/ai-infrastructure/",
+      "publisher": "NetApp Learning Services",
+      "authority_class": 1,
+      "source_type": "official-learning-path",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-901"
+      ],
+      "notes": "Advanced product-role path includes AI Control Plane/DataOps, Kubernetes, Trident and ONTAP automation courses, most listed at two days. It is not labeled as an NS0-901 exam route. Course access, version baseline and schedule require verification."
+    },
+    {
+      "id": "ns0-950-official-prep-video",
+      "title": "NetApp Certified Cyber Resiliency Expert exam-preparation video",
+      "url": "https://www.netapp.com/video/CRjRqc9Iu1w/netapp-certified-cyber-resiliency-expert/",
+      "publisher": "NetApp",
+      "authority_class": 1,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "NS0-950"
+      ],
+      "notes": "Issuer video page explicitly describes practice questions, test tips and guidance. Public page did not expose runtime or detailed agenda; treat as exam-prep orientation and use the current official domain map as scope authority."
     }
   ]
 }

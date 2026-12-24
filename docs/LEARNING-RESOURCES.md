@@ -6420,6 +6420,7 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NS0-950 exam page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/certified-cyber-resiliency/) | Public NetApp issuer scope and Register Now route. Current exam details may change. | About 30–45 minutes to annotate all eight domains and reconcile the scenario map (library estimate). |
+| [NS0-950 exam-preparation video](https://www.netapp.com/video/CRjRqc9Iu1w/netapp-certified-cyber-resiliency-expert/) | Official NetApp video page describes practice questions, test tips and guidance. The public page did not show a runtime or detailed agenda; use it as exam-prep orientation alongside the current objective map. | About 5–10 minutes to review the public page (library estimate); video runtime not stated. |
 | [Cyber Resilience Solutions Fundamentals](https://learningcenter.netapp.com/content/public/production/course_descriptions/STRSW-WBM-NCRSF_CourseDescription.pdf) | Official public course description, dated 2025-12-05; NetApp account/course registration may be required. Covers a subset of storage security, protection, backup and DR. | 1 hour as published. |
 | [ONTAP Cyber Resilience Administration skill path](https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/ontap-cyber-resilience-administration/) | Official path. Free introductory material plus paid/region-dependent instructor-led training; ONTAP-focused and not complete exam coverage. | 10-minute introduction + 1-hour fundamentals; optional instructor-led course is 3 days/36 training units. |
 | [Cyber Resilience webinar](https://www.netapp.com/forms/cyber-resilience/) | Free registration/on-demand overview; high-level context without objective-level practice. | About 45–60 minutes (library estimate; issuer did not publish a duration). |
@@ -6450,6 +6451,7 @@ This curated list is a starting point, not a complete list or a requirement to u
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Official NS0-701 credential page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/certified-professional/) | Public issuer identity, scope and Learning Path route. Registration availability may depend on account and region. | About 30–45 minutes to annotate the page's domains and task descriptions (library estimate). |
+| [Cloud and Storage Services Engineer learning path](https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/cloud-storage-services-engineer/) | Official product-role courses: BlueXP Fundamentals (1 hour), three one-day courses, and BlueXP Classification (2 days). Learning Center needs a Support Site account; instructor-led unit courses may require purchased training units. Its exam entry says NS0-NCCSSE, not NS0-701, so treat as optional role training until the code conflict is clarified. | 5 instructor-led days plus 1 hour (provider listings); confirm current course schedule. |
 | [Official product documentation](https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/concept-cvo-automation.html) | Public first-party technical context for one relevant product area; not complete exam coverage. | About 30–60 minutes to read the cited topic and identify version/support dependencies (library estimate). |
 
 **Scope gap:** The issuer page is the exam authority. This review did not establish a complete release mapping, full learning-path access, live appointment availability, exam pricing or candidate readiness. The guide is limited and requires review; no recalled or live exam questions are used.
@@ -9600,6 +9602,20 @@ This is a curated starting point, not a complete list or a requirement to consum
 | [ONTAP SAN Implementation and Administration](https://learningcenter.netapp.com/content/public/production/course_descriptions/STRSW-ILT-SANIA_CourseDescription.pdf) | Official 2-day instructor-led course with guided exercises. Useful technical learning, but the public description does not claim exact NS0-522 alignment; check current schedule and account eligibility. | 2 days (provider listing). |
 | [Learn about ONTAP SAN configuration](https://docs.netapp.com/us-en/ontap/san-config/index.html) | Public overview; compatibility depends on ONTAP/platform/host configuration. | About 30–45 minutes for selected topics (library estimate). |
 | [ONTAP support for SAN host multipathing](https://docs.netapp.com/us-en/ontap/san-config/host-support-multipathing-concept.html) | Public technical reference; validate the exact host/ONTAP combination in IMT. | About 15–25 minutes (library estimate). |
+
+### NS0-901 — NetApp Certified AI Expert
+
+Resource details from the [NS0-901 guide](../guides/NS0-901-netapp-certified-ai-expert.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list or a requirement to consume every resource. The issuer page defines the tested scope; product docs support version-specific technical study.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [NetApp Certified AI Expert exam page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ai-expert/) | Public scope, weights, product examples and registration link. | About 30–45 minutes (library estimate). |
+| [NetApp AI Fundamentals](https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBM-AIFUND) | Free 60-minute WBT; Learning Center enrollment requires a Support Site ID. Public description covers NetApp AI architecture, features and use cases and lists foundational AI/storage prerequisites. Introductory product learning, not full NS0-901 preparation. | 1 hour (provider listing). |
+| [AI Infrastructure skills path](https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/ai-infrastructure/) | Advanced role path with Kubernetes, Trident, AI Control Plane/DataOps and ONTAP automation courses. Course registration and schedule vary; the path is not labeled as an NS0-901 exam route. | Most listed instructor-led courses are 2 days (provider listings); select only relevant modules and confirm current versions/schedule. |
+| [AI On-Prem Deployment, Sander van Vugt](https://www.oreilly.com/videos/ai-on-prem-deployment/9780135894217/) | O'Reilly membership or separate InformIT purchase. The 4h 50m course covers GenAI/LLMs, Linux and GPU/CPU inference, inference servers, RAG and Kubernetes labs. Optional complementary infrastructure practice for AI lifecycle and hardware/software architecture; it is not NetApp-specific or mapped as complete NS0-901 exam preparation. Course and labs were not accessed. | 4h 50m (O'Reilly listing). |
+| [AI Data Engine documentation](https://docs.netapp.com/us-en/ai-data-engine/index.html) | Public, current product docs; architecture/deployment availability can vary. | About 30–60 minutes for overview and architecture sections (library estimate). |
 
 ## AWS
 

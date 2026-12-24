@@ -17,6 +17,10 @@ O'Reilly course access requires membership. Pearson/InformIT sells the same cour
 - The [CompTIA Linux+ V8 course page](https://www.sandervanvugt.com/course/comptia-linux-v8-cert-prep-video-course/) says the course aligns to Linux+ XK0-005 objectives while its title says V8; it is not a match for the only new CompTIA entry, SY0-801. It was not added to that guide.
 - General Linux fundamentals and one-to-one coaching are not mapped to a specific new credential, so they were not added as exam routes.
 
+## Later catalog check: AI On-Prem Deployment
+
+The course catalog also includes [AI On-Prem Deployment](https://www.sandervanvugt.com/course/ai-on-prem-deployment-video-course/) by Sander van Vugt. The [O'Reilly listing](https://www.oreilly.com/videos/ai-on-prem-deployment/9780135894217/) identifies the course as published August 2026, intermediate, and 4h 50m. Its public outline covers GenAI and LLM fundamentals, Linux and GPU/CPU inference, inference servers, RAG, and Kubernetes labs. This is complementary hands-on AI-infrastructure learning for NetApp NS0-901; it is not NetApp-specific and is not mapped as complete NS0-901 exam preparation. The guide links it as optional. Course and lab content were not accessed. O'Reilly automated reachability returned HTTP 403; Sander's public course page was reachable.
+
 ## Pages opened
 
 - [Sander van Vugt home](https://www.sandervanvugt.com/)

@@ -82750,6 +82750,20 @@
       "error": ""
     },
     {
+      "id": "ns0-701-cloud-storage-engineer-path",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/cloud-storage-services-engineer/",
+      "checked_at": "2026-12-24T04:05:06+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/cloud-storage-services-engineer/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "ns0-701-depth-2",
       "url": "https://docs.netapp.com/us-en/storage-management-fsx-ontap/start/concept-fsx-aws.html",
       "checked_at": "2026-12-23T07:59:11+00:00",
@@ -82846,6 +82860,34 @@
       "duration_signals": [],
       "signal_fingerprint": "daab70ab84ad9e9d319e1c7d9081d5839aea0c7d5e0b6746b012b512ae709d6f",
       "error": ""
+    },
+    {
+      "id": "ns0-901-ai-infrastructure-learning-path",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/ai-infrastructure/",
+      "checked_at": "2026-12-24T04:05:06+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/learning-paths/ai-infrastructure/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "ns0-901-netapp-ai-fundamentals",
+      "url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBM-AIFUND",
+      "checked_at": "2026-12-24T04:05:06+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/support-and-training/netapp-learning-services/course-catalog/course/?courseId=STRSW-WBM-AIFUND",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
     },
     {
       "id": "ns0-950-activeiq-security-vulnerabilities",
@@ -83000,6 +83042,20 @@
       "duration_signals": [],
       "signal_fingerprint": "57a6f7499ea815431bafa799e468928229870268dd02b7b8bbe509ae06d3710d",
       "error": ""
+    },
+    {
+      "id": "ns0-950-official-prep-video",
+      "url": "https://www.netapp.com/video/CRjRqc9Iu1w/netapp-certified-cyber-resiliency-expert/",
+      "checked_at": "2026-12-24T04:05:06+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.netapp.com/video/CRjRqc9Iu1w/netapp-certified-cyber-resiliency-expert/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
     },
     {
       "id": "ns0-950-product-security",
@@ -102546,6 +102602,34 @@
       ],
       "signal_fingerprint": "6ee932427ce1d730629e20f4506790872d69e80a8c98a1961d3b5fcdbc3d87cf",
       "error": ""
+    },
+    {
+      "id": "sander-ai-on-prem-course-page-2026",
+      "url": "https://www.sandervanvugt.com/course/ai-on-prem-deployment-video-course/",
+      "checked_at": "2026-12-24T04:05:06+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.sandervanvugt.com/course/ai-on-prem-deployment-video-course/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "AI On-Prem Deployment Video Course - Sander van Vugt",
+      "canonical_url": "https://www.sandervanvugt.com/course/ai-on-prem-deployment-video-course/",
+      "duration_signals": [],
+      "signal_fingerprint": "27add5427cd5711b49c1861dcceae7e0809a501658938214bc8d3dda0eaaa76e",
+      "error": ""
+    },
+    {
+      "id": "sander-ai-on-prem-oreilly-2026",
+      "url": "https://www.oreilly.com/videos/ai-on-prem-deployment/9780135894217/",
+      "checked_at": "2026-12-24T04:05:06+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/videos/ai-on-prem-deployment/9780135894217/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
     },
     {
       "id": "sander-cka-video-course-4e",

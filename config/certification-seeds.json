@@ -8895,12 +8895,12 @@
       "status": "active",
       "source_id": "netapp-intake",
       "lifecycle": {
-        "checked_on": "2026-12-22",
+        "checked_on": "2026-12-23",
         "source_urls": [
           "https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ai-expert/",
           "https://cp.certmetrics.com/netapp/en/login"
         ],
-        "notes": "Current issuer page publishes five weighted domains and a Register Now route. Product and model examples are volatile; guide retains those as current-source context only."
+        "notes": "Current issuer page publishes five weighted domains and a Register Now route. Manual dated objective summary captured 2026-12-23; product and model examples are volatile and remain current-source context only. No exam release baseline is published."
       }
     },
     {
