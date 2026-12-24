@@ -9281,8 +9281,8 @@
     },
     {
       "id": "atlassian-45-minute-prep-resource-course-a775fbec",
-      "title": "45-minute prep-resource course",
-      "url": "https://community.atlassian.com/learning/course/jira-service-management-agent-essentials-certification-prep-resources",
+      "title": "Jira Service Management Agent Essentials prep collection",
+      "url": "https://learning.atlassian.com/learning/collection/certification-prep/jira-service-management-agent-essentials-prep",
       "publisher": "Atlassian",
       "authority_class": 3,
       "source_type": "official-learning-path",
@@ -9291,7 +9291,7 @@
       "supported_exams": [
         "ATLASSIAN-JSM-AGENT-ESSENTIALS"
       ],
-      "notes": "First-party issuer, learning or product documentation. Current product labels, permissions, subscription features and exam terms may change; detailed exam objectives were not publicly visible."
+      "notes": "Free issuer collection linking on-demand courses, sample questions and a prep board. The collection has no published combined duration; the linked core JSM path is 1h 35m. Detailed exam objectives were not publicly visible."
     },
     {
       "id": "atlassian-acp-220-confluence-administration-3ac4fcb4",
@@ -114036,6 +114036,202 @@
         "CKNE"
       ],
       "notes": "Course creator's public page identifies the CKA video course as its fourth edition, lists 7 hours, describes cluster architecture, workloads/scheduling, services/networking, storage, troubleshooting and sample exams, and says it is available through Pearson and O'Reilly. O'Reilly lists 10h 6m for the same course and Pearson's InformIT seller page lists 7h; the guide records this conflict. Its CKA objective coverage is optional Kubernetes-administration foundation for CKNE, not CKNE-specific or complete exam preparation. Page inspected December 23, 2026; course content was not accessed."
+    },
+    {
+      "id": "atlassian-forge-fundamentals-announcement-2025",
+      "title": "Forge Fundamentals certificate announcement",
+      "url": "https://www.atlassian.com/blog/development/forge-fundamentals-certificate-now-available",
+      "publisher": "Atlassian",
+      "authority_class": 1,
+      "source_type": "official-announcement",
+      "access_model": "public",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "ATLASSIAN-FORGE-FUNDAMENTALS"
+      ],
+      "notes": "December 2025 issuer announcement publishes topic areas and exam format/validity claims. Treat as dated context; no weighted objective table is provided and live exam terms may have changed."
+    },
+    {
+      "id": "atlassian-jsm-ai-community-study-session",
+      "title": "Jira Service Management with AI Fundamentals community study session",
+      "url": "https://ace.atlassian.com/events/details/atlassian-community-led-classes-presents-lets-earn-the-jira-service-management-with-ai-fundamentals-ach/",
+      "publisher": "Atlassian Community",
+      "authority_class": 4,
+      "source_type": "community-learning",
+      "access_model": "public",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "ATLASSIAN-JSM-AI-FUNDAMENTALS"
+      ],
+      "notes": "Community-led two-hour recorded study session. Event page names a community instructor and an Atlassian Community credential subject-matter expert. Recording was not watched; supplementary topic alignment only, not an issuer blueprint."
+    },
+    {
+      "id": "atlassian-rovo-agent-course",
+      "title": "Work with Rovo agents and build your own",
+      "url": "https://learning.atlassian.com/learning/course/work-with-rovo-agents-and-build-your-own",
+      "publisher": "Atlassian",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "ATLASSIAN-ROVO-FUNDAMENTALS"
+      ],
+      "notes": "Issuer course listed at 35 minutes; covers selecting/evaluating agents, planning repeatable tasks, customization and testing. Agent features depend on plan and administrator permissions; supplementary to the certificate path."
+    },
+    {
+      "id": "atlassian-jira-admin-cloud-prep-collection",
+      "title": "Jira Administration for Cloud certification prep collection",
+      "url": "https://learning.atlassian.com/learning/collection/certification-prep/jira-administration-for-cloud-prep",
+      "publisher": "Atlassian",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "JIRA-CLOUD-ADMIN"
+      ],
+      "notes": "Issuer prep collection links global settings and shared configuration learning paths, sample questions, sandbox challenges and a prep board. No combined duration is published; individual linked path times are recorded in the guide. Features depend on subscription."
+    },
+    {
+      "id": "aws-dva-c03-exam-prep-plan",
+      "title": "AWS Certified Developer - Associate (DVA-C03) Exam Prep Plan",
+      "url": "https://skillbuilder.aws/category/exam-prep/developer-associate-DVA-C03",
+      "publisher": "AWS Training and Certification",
+      "authority_class": 1,
+      "source_type": "official-learning-path",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "DVA-C03"
+      ],
+      "notes": "Current-version issuer plan. Public course-catalog metadata lists about 17 hours; some plan elements require a paid Skill Builder subscription. Verify item-level access and current runtime; course interiors were not reviewed."
+    },
+    {
+      "id": "aws-sap-c03-exam-prep-plan",
+      "title": "AWS Certified Solutions Architect - Professional (SAP-C03) Exam Prep Plan",
+      "url": "https://skillbuilder.aws/category/exam-prep/solutions-architect-professional-SAP-C03",
+      "publisher": "AWS Training and Certification",
+      "authority_class": 1,
+      "source_type": "official-learning-path",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "SAP-C03"
+      ],
+      "notes": "Current-version issuer plan. Public course-catalog metadata lists about 16 hours; some elements require paid Skill Builder access. Verify item-level access and current runtime; course interiors were not reviewed."
+    },
+    {
+      "id": "aws-dva-c03-official-practice-question-set",
+      "title": "AWS Certified Developer - Associate DVA-C03 Official Practice Question Set",
+      "url": "https://skillbuilder.aws/category/exam-prep/developer-associate-DVA-C03",
+      "publisher": "AWS Training and Certification",
+      "authority_class": 1,
+      "source_type": "official-practice",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "DVA-C03"
+      ],
+      "notes": "AWS-authored free 20-question practice set surfaced in the current DVA-C03 Skill Builder plan. Use for gap-finding, not as a substitute for instruction; exact access may require sign-in."
+    },
+    {
+      "id": "aws-sap-c03-official-practice-question-set",
+      "title": "AWS Certified Solutions Architect - Professional SAP-C03 Official Practice Question Set",
+      "url": "https://skillbuilder.aws/category/exam-prep/solutions-architect-professional-SAP-C03",
+      "publisher": "AWS Training and Certification",
+      "authority_class": 1,
+      "source_type": "official-practice",
+      "access_model": "free-account",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "SAP-C03"
+      ],
+      "notes": "AWS-authored free 20-question practice set surfaced in the current SAP-C03 Skill Builder plan. Use for gap-finding, not as a substitute for instruction; exact access may require sign-in."
+    },
+    {
+      "id": "pluralsight-aws-dva-c03-path",
+      "title": "AWS Certified Developer - Associate (DVA-C03) certification path",
+      "url": "https://www.pluralsight.com/paths/aws-certified-developer-associate-dva-c03",
+      "publisher": "Pluralsight",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "DVA-C03"
+      ],
+      "notes": "Public path names five current-domain courses and three one-hour labs; no total video duration is published. Paid content and labs were not inspected; check current plan access."
+    },
+    {
+      "id": "udemy-neal-davis-sap-c03",
+      "title": "AWS Certified Solutions Architect Professional SAP-C03",
+      "url": "https://www.udemy.com/course/aws-certified-solutions-architect-professional-training/",
+      "publisher": "Neal Davis / Digital Cloud Training",
+      "authority_class": 4,
+      "source_type": "third-party-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "SAP-C03"
+      ],
+      "notes": "Public listing states 22h 18m video and a December 2026 update. One introductory lesson description still names SAP-C02 and its old four-domain structure; use current AWS guide as scope authority. Paid lessons and labs were not inspected."
+    },
+    {
+      "id": "citrix-ns-201-course",
+      "title": "NS-201: NetScaler ADC 14.x Administration",
+      "url": "https://layer8training.com/course/ns-201-netscaler-adc-14-x-administration/",
+      "publisher": "Layer 8 Training",
+      "authority_class": 4,
+      "source_type": "commercial-live-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCA-APPDS-TRAFFIC-MANAGEMENT"
+      ],
+      "notes": "Citrix authorized training provider course page; issuer exam guide names NS-201 (formerly CNS-225). Public description states five days and labs; confirm schedule, price, lab access and product version."
+    },
+    {
+      "id": "citrix-cvad-201-course-2402-ltsr",
+      "title": "CVAD-201: Citrix Virtual Apps and Desktops Administration (2402 LTSR)",
+      "url": "https://store.globalknowledge.net/course-overviews/be/cvad-201_2402%20ltsr_.pdf",
+      "publisher": "Global Knowledge",
+      "authority_class": 4,
+      "source_type": "commercial-live-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCA-V"
+      ],
+      "notes": "Public course outline for five-day instructor-led/virtual instructor-led training with labs; the issuer exam guide names CVAD-201. Confirm current schedule, provider authorization, price and product version."
+    },
+    {
+      "id": "citrix-ns-301-course",
+      "title": "NS-301: NetScaler ADC 14.x Advanced Features (Security and Management)",
+      "url": "https://layer8training.com/wp-content/uploads/2024/12/NS-301-NetScaler-ADC-14.x-Advanced-Features-2.pdf",
+      "publisher": "Layer 8 Training",
+      "authority_class": 4,
+      "source_type": "commercial-live-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCP-APPDS"
+      ],
+      "notes": "Public course outline from a Citrix authorized training provider; issuer guide names NS-301. Five days with labs; public outline names NetScaler 14.1 and recommends prior ADC administration/traffic-management knowledge. Verify schedule and exam eligibility separately."
+    },
+    {
+      "id": "citrix-cvad-301-course-2402-ltsr",
+      "title": "CVAD-301: Citrix Virtual Apps and Desktops Advanced Administration (2402 LTSR)",
+      "url": "https://layer8training.com/course/cvad-301-citrix-virtual-apps-and-desktops-advanced-administration-2402-ltsr/",
+      "publisher": "Layer 8 Training",
+      "authority_class": 4,
+      "source_type": "commercial-live-training",
+      "access_model": "paid",
+      "last_checked": "2026-12-23",
+      "supported_exams": [
+        "CCP-V"
+      ],
+      "notes": "Citrix authorized training provider course page; issuer exam guide names CVAD-301. Five-day instructor-led/virtual instructor-led training with labs. Provider recommends prior CVAD-201 and platform foundations; verify schedule, price, current exam eligibility and product version."
     }
   ]
 }

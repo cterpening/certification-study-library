@@ -6808,7 +6808,7 @@ This curated list is a starting point, not a complete list or a requirement to c
 | Resource | Access | Estimated time |
 |---|---|---|
 | [Agent Essentials certification page](https://community.atlassian.com/learning/landing/certification-detail/jira-service-management-agent-essentials) | Public role summary and exam route; no detailed current objective table visible. | About 20–30 minutes to annotate scope and gap (library estimate). |
-| [JSM Agent Essentials prep collection](https://community.atlassian.com/learning/collection/certification-prep/jira-service-management-agent-essentials-prep) | Official on-demand route; account/access terms may apply. | About 45 minutes published across listed prep-resource modules, plus 30–60 minutes for a paper case (library estimate). |
+| [JSM Agent Essentials prep collection](https://learning.atlassian.com/learning/collection/certification-prep/jira-service-management-agent-essentials-prep) | Free on-demand issuer collection; account and feature access can vary. It links sample questions and a prep board. | No combined collection duration is published. The linked [Get the most out of Jira Service Management path](https://learning.atlassian.com/learning/path/get-the-most-out-of-jira-service-management) is 1 hour 35 minutes (publisher-listed), plus 30–60 minutes for a paper case (library estimate). |
 | [Requests and issues](https://support.atlassian.com/jira-service-management-cloud/docs/what-are-issues-and-requests/) | First-party docs; current product terms and subscription features apply. | About 20–30 minutes (library estimate). |
 | [Queues](https://support.atlassian.com/jira-service-management-cloud/docs/what-are-queues/) | First-party agent workflow documentation. | About 15–25 minutes to inspect queue/filter concepts (library estimate). |
 | [Create an SLA](https://support.atlassian.com/jira-service-management-cloud/docs/create-an-sla/) | First-party docs; feature access depends on subscription and configuration. | About 20–30 minutes (library estimate). |
@@ -6825,6 +6825,7 @@ This curated list is a starting point, not a complete list or a requirement to c
 |---|---|---|
 | [Rovo Fundamentals certificate page](https://community.atlassian.com/learning/certifications/rovo-fundamentals) | Current role summary; no detailed objective map visible. | About 20–30 minutes to annotate scope/gaps (library estimate). |
 | [Get the most out of Rovo](https://community.atlassian.com/learning/path/get-the-most-out-of-rovo) | Free on-demand issuer path; account/feature access may vary. | 1 hour 40 minutes, publisher-listed total (25 + 30 + 45 minutes). |
+| [Work with Rovo agents and build your own](https://learning.atlassian.com/learning/course/work-with-rovo-agents-and-build-your-own) | Free on-demand issuer course; building and using agents depends on plan and administrator permissions. Supplemental to the certificate path. | 35 minutes, publisher-listed. |
 | [Explore Rovo features](https://support.atlassian.com/rovo/docs/explore-rovo-features/) | First-party product docs; current plan and rollout apply. | About 20–30 minutes (library estimate). |
 | [Agent actions](https://support.atlassian.com/rovo/docs/agent-actions/) | First-party docs; permissions and action availability vary. | About 20–30 minutes to review controls (library estimate). |
 
@@ -6840,10 +6841,11 @@ This curated list is a starting point, not a complete list or a requirement to c
 |---|---|---|
 | [Forge Fundamentals certificate page](https://community.atlassian.com/learning/certifications/forge-fundamentals) | Current role summary; detailed objectives not visible. | About 20–30 minutes to annotate scope (library estimate). |
 | [Get the most out of Forge](https://community.atlassian.com/learning/path/get-the-most-out-of-forge) | Free on-demand issuer path; account/platform access may vary. | 1 hour 40 minutes, publisher-listed module total. |
+| [Forge Fundamentals certificate announcement](https://www.atlassian.com/blog/development/forge-fundamentals-certificate-now-available) | Public, dated issuer topic and format summary. Treat exam details as December 2025 claims and verify current terms. | About 10–15 minutes to compare topic areas with this guide (library estimate). |
 | [Forge platform overview](https://developer.atlassian.com/platform/forge/introduction/the-forge-platform/) | First-party developer docs. | About 30–45 minutes for platform architecture reading (library estimate). |
 | [Build and launch a Forge app](https://developer.atlassian.com/platform/forge/build-and-launch-your-forge-app/) | First-party developer guide; live build not required for this paper guide. | About 45–75 minutes to read and map build/deploy/install stages (library estimate). |
 
-**Scope gap:** No detailed exam task map or weights were visible on the issuer page. Product docs and the training path do not fill that exam-map gap. No developer environment, app, deployment or exam was accessed.
+**Scope gap:** The issuer announcement supplies topic areas but no detailed weighted objective table. Product docs and the training path do not fill that exam-map gap. No developer environment, app, deployment or exam was accessed.
 
 ### ATLASSIAN-LOOM-FUNDAMENTALS — Loom Fundamentals
 
@@ -6870,10 +6872,11 @@ This curated list is a starting point, not a complete list or a requirement to c
 |---|---|---|
 | [JSM with AI Fundamentals certificate page](https://community.atlassian.com/learning/certifications/jira-service-management-with-AI-fundamentals) | Current role summary; detailed objective map not visible. | About 20–30 minutes to annotate current scope (library estimate). |
 | [Get the most out of Jira Service Management](https://community.atlassian.com/learning/path/get-the-most-out-of-jira-service-management) | Free on-demand route; account/feature access can vary. | 1 hour 35 minutes, publisher-listed module total. |
+| [Jira Service Management with AI Fundamentals community study session](https://ace.atlassian.com/events/details/atlassian-community-led-classes-presents-lets-earn-the-jira-service-management-with-ai-fundamentals-ach/) | Free community-led recording; event page names a community instructor and an Atlassian Community credential subject-matter expert. Supplemental, not an issuer blueprint. | 2 hours, event-page session duration. |
 | [Atlassian Intelligence features in JSM](https://support.atlassian.com/organization-administration/docs/atlassian-intelligence-features-in-jira-service-management/) | First-party admin docs; eligibility/plan restrictions apply. | About 20–30 minutes (library estimate). |
 | [Request Resolver execution modes](https://support.atlassian.com/jira-service-management-cloud/docs/about-execution-modes-in-request-resolver/) | First-party docs; version/plan behavior is volatile. | About 20–30 minutes (library estimate). |
 
-**Scope gap:** Detailed current certificate objectives/weights were not public in the inspected sources. The June 2026 announcement is dated supplementary context. No JSM tenant or AI feature was accessed.
+**Scope gap:** Detailed current certificate objectives/weights were not public in the inspected sources. The recording's topic list is supplementary and does not establish a complete issuer objective map. No JSM tenant or AI feature was accessed.
 
 ### ATLASSIAN-CLOUD-FUNDAMENTALS — Atlassian Cloud Fundamentals
 
@@ -9285,6 +9288,114 @@ This is a curated starting point, not a complete list or a requirement to consum
 | [CQL 201 — Designing and Optimizing CQL Queries](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) | CrowdStrike University access; check current prerequisites and availability. | 1 day / 8 hours (publisher estimate) | Optional query optimization depth; not the full CCSE route. |
 
 The September 2026 [CrowdStrike University Training Catalog](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/crowdstrike-university/CSU-Training-Catalog.pdf) lists these course hours. **VERIFY CURRENT** account entitlement, training-credit terms and schedule; the courses supplement the exam guide and do not establish complete technical coverage.
+
+### JIRA-CLOUD-ADMIN — Jira Administration for Cloud
+
+Resource details from the [JIRA-CLOUD-ADMIN guide](../guides/JIRA-CLOUD-ADMIN-jira-administration-for-cloud.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official JIRA-CLOUD-ADMIN scope](https://community.atlassian.com/learning/certifications/jira-administration-for-cloud) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [Jira Administration for Cloud certification prep collection](https://learning.atlassian.com/learning/collection/certification-prep/jira-administration-for-cloud-prep) | Free on-demand issuer collection; feature access depends on subscription. Includes sample questions, sandbox challenges and a prep board. | No combined collection duration published. Its [global settings path](https://learning.atlassian.com/learning/path/configure-jira-global-settings) is 1 hour 30 minutes and its [shared configuration path](https://community.atlassian.com/learning/path/explore-jira-shared-configuration) is 4 hours 25 minutes (publisher-listed). |
+| [Jira Cloud — Configure workflow schemes](https://support.atlassian.com/jira-cloud-administration/docs/configure-workflow-schemes/) | Public vendor documentation. Use an authorized sandbox for hands-on work. Map work types to workflows in two company-managed spaces. Compare the impact of changing a shared scheme with configuring a separate copy. Atlassian uses spaces and work types in current guidance. Confirm terminology and project type for your site. | About 25–40 minutes for reading and a paper exercise (library estimate) |
+| [Jira Cloud — Permission schemes](https://support.atlassian.com/jira-cloud-administration/docs/what-are-permission-schemes-in-jira/) | Public vendor documentation. Use an authorized sandbox for hands-on work. Trace a permission from its scheme through a space role to a test user. Compare role membership across spaces sharing one scheme. Verify plan limits and administrative permissions. Team-managed settings can differ. | About 20–30 minutes for reading and a paper exercise (library estimate) |
+
+### DVA-C03 — AWS Certified Developer - Associate
+
+Resource details from the [DVA-C03 guide](../guides/DVA-C03-aws-certified-developer-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official DVA-C03 outline](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [AWS Skill Builder DVA-C03 Exam Prep Plan](https://skillbuilder.aws/category/exam-prep/developer-associate-DVA-C03) | Official current-version plan; some elements require a paid Skill Builder subscription. Check item-level access before planning. | About 17 hours in public catalog metadata; confirm the current plan total and selected course availability. |
+| [DVA-C03 Official Practice Question Set](https://skillbuilder.aws/category/exam-prep/developer-associate-DVA-C03) | Free AWS-authored 20-question set; sign-in may be required. Use it to find gaps, not as instruction. | About 20–40 minutes to attempt and review (library estimate based on 20 questions). |
+| [Pluralsight AWS Certified Developer Associate DVA-C03 path](https://www.pluralsight.com/paths/aws-certified-developer-associate-dva-c03) | Paid individual/business access or trial. Public path lists five current-domain video courses and three labs; paid content was not inspected. | About 5–8 hours (library estimate: three publisher-listed one-hour labs plus 2–5 hours for selected videos; no aggregate video duration is published). |
+| [Tutorials Dojo developer video course](https://portal.tutorialsdojo.com/courses/aws-certified-developer-associate-video-course/) | Paid video course. Its public listing has named DVA-C03 but the source catalog still retains a DVA-C02 mapping. Confirm the edition before purchase; paid lessons were not inspected. | About 2–4 hours for selected development and deployment lessons plus notes (library estimate). |
+| [AWS Lambda and SQS error handling](https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-errorhandling.html) | Free public documentation Draw the retry scope when one record fails and compare with partial batch responses. One integration example. Verify current handler and event source configuration. | About 30–60 minutes to read and trace two batch outcomes (library estimate) |
+
+### SAP-C03 — AWS Certified Solutions Architect - Professional
+
+Resource details from the [SAP-C03 guide](../guides/SAP-C03-aws-certified-solutions-architect-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official SAP-C03 outline](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.html) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
+| [AWS Skill Builder SAP-C03 Exam Prep Plan](https://skillbuilder.aws/category/exam-prep/solutions-architect-professional-SAP-C03) | Official current-version plan; some elements require a paid Skill Builder subscription. Check item-level access before planning. | About 16 hours in public catalog metadata; confirm the current plan total and selected course availability. |
+| [SAP-C03 Official Practice Question Set](https://skillbuilder.aws/category/exam-prep/solutions-architect-professional-SAP-C03) | Free AWS-authored 20-question set; sign-in may be required. Use it to identify gaps, not as canonical instruction. | About 20–40 minutes to attempt and review (library estimate based on 20 questions). |
+| [Tutorials Dojo SAP-C03 video course](https://portal.tutorialsdojo.com/courses/aws-certified-solutions-architect-professional-sap-c03-video-course/) | Paid video course. Its earlier public metadata names SAP-C03; paid coverage and current runtime were not independently verified. | About 3–5 hours for selected design lessons and a practice diagram (library estimate). |
+| [Neal Davis AWS Certified Solutions Architect Professional SAP-C03](https://www.udemy.com/course/aws-certified-solutions-architect-professional-training/) | Paid Udemy course; public listing stated a December 2026 update. Suitable AWS account/sandbox is needed for hands-on work; check current course and account terms. | 22 hours 18 minutes of listed video. One introductory lesson still names SAP-C02 and the older domain structure; use the current AWS guide for scope and skip or verify that lesson. |
+| [AWS Well-Architected reliability pillar](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html) | Free public documentation Document a failure domain, recovery target and validation method for a migration. Architecture guidance alone cannot establish exam coverage. | About 1–2 hours for selected reliability guidance and a recovery plan (library estimate) |
+| [AWS Well-Architected cost optimization pillar](https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html) | Free public documentation Compare allocation, utilization and total cost for two deployment options. Use current region-specific rates for calculations. | About 1–2 hours for selected guidance and a comparison table (library estimate) |
+
+### CCA-APPDS-TRAFFIC-MANAGEMENT — Citrix Certified Associate – App Delivery and Security (Traffic Management)
+
+Resource details from the [CCA-APPDS-TRAFFIC-MANAGEMENT guide](../guides/CCA-APPDS-TRAFFIC-MANAGEMENT-associate-app-delivery-and-security-traffic-management.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource for a weak objective. You do not need to complete every course. **VERIFY CURRENT** access, version and duration.
+
+The exam guide recommends NS-201, 14.x (calls this formerly CNS-225, compare course scope carefully). Confirm the actual syllabus before booking.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official exam guide](https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-app-delivery-and-security-cca-appds-traffic-management-exam-prep-guide_updated.pdf) | Public PDF. Compare each mapped topic with the issuer wording. | About 20–35 minutes for a first pass and gap list (library estimate). |
+| [NS-201: NetScaler ADC 14.x Administration](https://layer8training.com/course/ns-201-netscaler-adc-14-x-administration/) | Paid instructor-led or virtual instructor-led course from a Citrix authorized training provider. The issuer exam guide names NS-201 (formerly CNS-225). Verify current class, lab access and price. | 5 days, provider-listed; includes labs. |
+| [Citrix customer access FAQ for Pluralsight](https://www.citrix.com/content/dam/eds-citrix/documents/faq-for-pluralsight-customer-access.pdf) | Public PDF Check the company invitation process and locate the appropriate academy. A current subscription and eligible company address may be needed. Verify entitlement before budgeting. | About 5–10 minutes for access and course lists (library estimate) |
+| [NetScaler Administrator Academy — traffic management and policy engine](https://www.pluralsight.com/paths/netscaler-administrator-academy) | Older supplementary Pluralsight content. Current access may require subscription or Citrix entitlement. The exam guide names NS-201 as the direct course route; this 2023–24 path may use earlier interfaces and is not a version-current replacement. | 53 min + 56 min video (provider; exercises excluded). |
+
+### CCA-V — Citrix Certified Associate – Virtualization
+
+Resource details from the [CCA-V guide](../guides/CCA-V-associate-virtualization.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource for a weak objective. You do not need to complete every course. **VERIFY CURRENT** access, version and duration.
+
+The exam guide recommends CVAD-201, 2402 LTSR, 5 days. Confirm the actual syllabus before booking.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official exam guide](https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-associate-virtualization-cca-v-exam-prep-guide_updated.pdf) | Public PDF. Compare each mapped topic with the issuer wording. | About 20–35 minutes for a first pass and gap list (library estimate). |
+| [CVAD-201: Citrix Virtual Apps and Desktops Administration (2402 LTSR)](https://store.globalknowledge.net/course-overviews/be/cvad-201_2402%20ltsr_.pdf) | Paid instructor-led/virtual instructor-led class through authorized providers. The exam guide names CVAD-201; confirm 2402 LTSR, current schedule, labs and price before booking. | 5 days, provider-listed; includes labs. |
+| [Citrix customer access FAQ for Pluralsight](https://www.citrix.com/content/dam/eds-citrix/documents/faq-for-pluralsight-customer-access.pdf) | Public PDF Check the company invitation process and locate the appropriate academy. A current subscription and eligible company address may be needed. Verify entitlement before budgeting. | About 5–10 minutes for access and course lists (library estimate) |
+| [Citrix Administrator Academy — deploying and provisioning](https://www.pluralsight.com/paths/citrix-administrator-academy) | Older supplementary Pluralsight content. Current access may require subscription or Citrix entitlement. The exam guide names CVAD-201 2402 LTSR as the current direct course route; these 2023–24 modules may use earlier interfaces and are not a version-current replacement. | 1 h 17 min + 3 h 15 min video (provider; exercises excluded). |
+
+### CCP-APPDS — Citrix Certified Professional – App Delivery and Security
+
+Resource details from the [CCP-APPDS guide](../guides/CCP-APPDS-professional-app-delivery-and-security.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource for a weak objective. You do not need to complete every course. **VERIFY CURRENT** access, version and duration.
+
+The exam guide recommends NS-301, 14.x, 5 days. Confirm the actual syllabus before booking.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official exam guide](https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-professional-appds-exam-prep-guide_updated.pdf) | Public PDF. Compare each mapped topic with the issuer wording. | About 20–35 minutes for a first pass and gap list (library estimate). |
+| [NS-301: NetScaler ADC 14.x Advanced Features (Security and Management)](https://layer8training.com/wp-content/uploads/2024/12/NS-301-NetScaler-ADC-14.x-Advanced-Features-2.pdf) | Paid instructor-led or virtual instructor-led course through authorized providers. The issuer guide names NS-301 and the public outline covers NetScaler 14.1. Verify current delivery, labs and price. | 5 days, issuer/provider-listed; includes labs. The provider recommends prior ADC administration/traffic-management knowledge. |
+| [Citrix customer access FAQ for Pluralsight](https://www.citrix.com/content/dam/eds-citrix/documents/faq-for-pluralsight-customer-access.pdf) | Public PDF Check the company invitation process and locate the appropriate academy. A current subscription and eligible company address may be needed. Verify entitlement before budgeting. | About 5–10 minutes for access and course lists (library estimate) |
+| [NetScaler Administrator Academy — management and optimization](https://www.pluralsight.com/paths/netscaler-administrator-academy) | Older supplementary Pluralsight content. Current access may require subscription or Citrix entitlement. The exam guide names NS-301 14.x as the direct route; these 2023–24 modules may use earlier interfaces and are not a version-current replacement. | 2 h 45 min + 1 h 49 min video (provider; exercises excluded). |
+
+**Eligibility check:** The 2025 exam guide and current Citrix training page conflict on whether a prior CCA-AppDS credential is required. Confirm the live Webassessor booking rules; course attendance does not establish exam eligibility.
+
+### CCP-V — Citrix Certified Professional – Virtualization
+
+Resource details from the [CCP-V guide](../guides/CCP-V-professional-virtualization.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This curated starting point is not a complete list. Choose one resource for a weak objective. You do not need to complete every course. **VERIFY CURRENT** access, version and duration.
+
+The exam guide recommends CVAD-301, 2402 LTSR. Confirm the actual syllabus before booking.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Official exam guide](https://www.citrix.com/content/dam/citrix61/en_us/documents/exam-prep-guides/citrix-certified-professional-virtualization-ccp-v-exam-prep-guide_updated.pdf) | Public PDF. Compare each mapped topic with the issuer wording. | About 20–35 minutes for a first pass and gap list (library estimate). |
+| [CVAD-301: Citrix Virtual Apps and Desktops Advanced Administration (2402 LTSR)](https://layer8training.com/course/cvad-301-citrix-virtual-apps-and-desktops-advanced-administration-2402-ltsr/) | Paid instructor-led/virtual instructor-led through authorized providers. The issuer guide names CVAD-301. Verify current schedule, lab access and price. | 5 days, provider-listed; includes labs. Provider recommends prior CVAD-201 and platform foundations. |
+| [Citrix customer access FAQ for Pluralsight](https://www.citrix.com/content/dam/eds-citrix/documents/faq-for-pluralsight-customer-access.pdf) | Public PDF Check the company invitation process and locate the appropriate academy. A current subscription and eligible company address may be needed. Verify entitlement before budgeting. | About 5–10 minutes for access and course lists (library estimate) |
+| [Citrix Administrator Academy — monitoring and optimizing HDX](https://www.pluralsight.com/paths/citrix-administrator-academy) | Older supplementary Pluralsight content. Current access may require subscription or Citrix entitlement. The exam guide names CVAD-301 2402 LTSR as the direct current course; these 2023–24 modules may use earlier interfaces and are not a version-current replacement. | 1 h 6 min + 56 min video (provider; exercises excluded). |
+
+**Eligibility check:** The current exam guide says CCA-V is required before CCP-V; confirm the live booking rules because exam terms can change. Course attendance does not establish credential eligibility.
 
 ## AWS
 

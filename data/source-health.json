@@ -9653,20 +9653,16 @@
     },
     {
       "id": "atlassian-45-minute-prep-resource-course-a775fbec",
-      "url": "https://community.atlassian.com/learning/course/jira-service-management-agent-essentials-certification-prep-resources",
-      "checked_at": "2026-12-23T08:49:59+00:00",
+      "url": "https://learning.atlassian.com/learning/collection/certification-prep/jira-service-management-agent-essentials-prep",
+      "checked_at": "2026-12-24T02:08:02+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://community.atlassian.com/learning/course/jira-service-management-agent-essentials-certification-prep-resources",
+      "final_url": "https://learning.atlassian.com/learning/collection/certification-prep/jira-service-management-agent-essentials-prep",
       "content_type": "text/html",
-      "page_title": "Jira Service Management Agent Essentials certification prep resources | Learning - Atlassian Community",
-      "canonical_url": "https://community.atlassian.com/learning/course/jira-service-management-agent-essentials-certification-prep-resources",
-      "duration_signals": [
-        "10 MIN",
-        "45 MIN",
-        "5 MIN"
-      ],
-      "signal_fingerprint": "f17e4421f73fd25ab88e1f5243c4c6a92953ed8dae5ed4ae06ccb22ef967bbb0",
+      "page_title": "Prepare for Jira Service Management Agent Essentials certification | Learning - Atlassian Community",
+      "canonical_url": "https://community.atlassian.com/learning/collection/certification-prep/jira-service-management-agent-essentials-prep",
+      "duration_signals": [],
+      "signal_fingerprint": "e570bb3a0c4ba09621c69c9897f664935abf55431ac4a6389468de3aef64385a",
       "error": ""
     },
     {
@@ -10202,6 +10198,22 @@
       "error": ""
     },
     {
+      "id": "atlassian-forge-fundamentals-announcement-2025",
+      "url": "https://www.atlassian.com/blog/development/forge-fundamentals-certificate-now-available",
+      "checked_at": "2026-12-24T02:08:02+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.atlassian.com/blog/development/forge-fundamentals-certificate-now-available",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "The Forge Fundamentals Certificate Is Now Available - Inside Atlassian",
+      "canonical_url": "https://www.atlassian.com/blog/development/forge-fundamentals-certificate-now-available",
+      "duration_signals": [
+        "45 minutes"
+      ],
+      "signal_fingerprint": "a559db4d309d2af5b3ba45e3cde6f039d3b10bdc41d9eb9c9a060296b4cd276a",
+      "error": ""
+    },
+    {
       "id": "atlassian-g-collection-topic-atlassian-cloud-foundations-certification-prep-resources",
       "url": "https://community.atlassian.com/learning/collection/topic/atlassian-cloud-foundations-certification-prep-resources",
       "checked_at": "2026-12-23T09:04:20+00:00",
@@ -10548,6 +10560,20 @@
         "50 MIN"
       ],
       "signal_fingerprint": "1c5b0bba1158f078486976367bccee3f4e009bfaf3be4515a3f93a6aa6eb60d7",
+      "error": ""
+    },
+    {
+      "id": "atlassian-jira-admin-cloud-prep-collection",
+      "url": "https://learning.atlassian.com/learning/collection/certification-prep/jira-administration-for-cloud-prep",
+      "checked_at": "2026-12-24T02:08:02+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.atlassian.com/learning/collection/certification-prep/jira-administration-for-cloud-prep",
+      "content_type": "text/html",
+      "page_title": "Prepare for Jira Administrator certification | Courses | Learning - Atlassian Community",
+      "canonical_url": "https://community.atlassian.com/learning/collection/certification-prep/jira-administrator-certification-prep",
+      "duration_signals": [],
+      "signal_fingerprint": "2ec1b9ac39fb76eafb19f03b0db59e546fbb9d6739a1e6cb57bab3f4e526ab4c",
       "error": ""
     },
     {
@@ -10968,6 +10994,22 @@
       "canonical_url": "https://community.atlassian.com/learning/collection/certification-prep/jira-service-management-agent-essentials-prep",
       "duration_signals": [],
       "signal_fingerprint": "e570bb3a0c4ba09621c69c9897f664935abf55431ac4a6389468de3aef64385a",
+      "error": ""
+    },
+    {
+      "id": "atlassian-jsm-ai-community-study-session",
+      "url": "https://ace.atlassian.com/events/details/atlassian-community-led-classes-presents-lets-earn-the-jira-service-management-with-ai-fundamentals-ach/",
+      "checked_at": "2026-12-24T02:08:02+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://ace.atlassian.com/events/details/atlassian-community-led-classes-presents-lets-earn-the-jira-service-management-with-ai-fundamentals-ach/",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Let's earn the Jira Service Management with AI Fundamentals ACH! | Atlassian Community Events",
+      "canonical_url": "https://ace.atlassian.com/events/details/atlassian-community-led-classes-presents-lets-earn-the-jira-service-management-with-ai-fundamentals-ach/",
+      "duration_signals": [
+        "15 minutes"
+      ],
+      "signal_fingerprint": "7fe126d1f5ca95373e68009747ee1e661f030f8a684f28dd8f28b3c6a82fee5b",
       "error": ""
     },
     {
@@ -11864,6 +11906,25 @@
       "canonical_url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-issues-and-requests/",
       "duration_signals": [],
       "signal_fingerprint": "1a6d45a9ad3de5fb8376940e69ab89c05f45ddb9b48c2b463105af80135d2ea3",
+      "error": ""
+    },
+    {
+      "id": "atlassian-rovo-agent-course",
+      "url": "https://learning.atlassian.com/learning/course/work-with-rovo-agents-and-build-your-own",
+      "checked_at": "2026-12-24T02:08:02+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.atlassian.com/learning/course/work-with-rovo-agents-and-build-your-own",
+      "content_type": "text/html",
+      "page_title": "Work with Rovo agents and build your own | Automate team workflows | Learning - Atlassian Community",
+      "canonical_url": "https://community.atlassian.com/learning/course/work-with-rovo-agents-and-build-your-own",
+      "duration_signals": [
+        "10 MIN",
+        "15 MIN",
+        "35 MIN",
+        "5 MIN"
+      ],
+      "signal_fingerprint": "827d2ec0400056ea9efbf7cc6cc43d39ad1ac9677d0b9774de9e47cf7a83fedb",
       "error": ""
     },
     {
@@ -15315,6 +15376,20 @@
       "error": ""
     },
     {
+      "id": "aws-dva-c03-exam-prep-plan",
+      "url": "https://skillbuilder.aws/category/exam-prep/developer-associate-DVA-C03",
+      "checked_at": "2026-12-24T02:08:02+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://skillbuilder.aws/category/exam-prep/developer-associate-DVA-C03",
+      "content_type": "text/html",
+      "page_title": "Home - AWS Skill Builder",
+      "canonical_url": "https://skillbuilder.aws/category/exam-prep/developer-associate-DVA-C03",
+      "duration_signals": [],
+      "signal_fingerprint": "9c7614faeba8915a114e5912c4f0a439c681d8588ed2e49b7d712a03a39fdaad",
+      "error": ""
+    },
+    {
       "id": "aws-dva-c03-launch-announcement-oct-2026",
       "url": "https://aws.amazon.com/blogs/training-and-certification/register-now-updated-developer-associate-and-solutions-architect-professional-exams/",
       "checked_at": "2026-10-29T03:03:13+00:00",
@@ -15326,6 +15401,20 @@
       "canonical_url": "https://aws.amazon.com/blogs/training-and-certification/register-now-updated-developer-associate-and-solutions-architect-professional-exams/",
       "duration_signals": [],
       "signal_fingerprint": "a82932df5aa0e027539b918129d9613d181a2d52298a28d92c77510f9539ef86",
+      "error": ""
+    },
+    {
+      "id": "aws-dva-c03-official-practice-question-set",
+      "url": "https://skillbuilder.aws/category/exam-prep/developer-associate-DVA-C03",
+      "checked_at": "2026-12-24T02:08:02+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://skillbuilder.aws/category/exam-prep/developer-associate-DVA-C03",
+      "content_type": "text/html",
+      "page_title": "Home - AWS Skill Builder",
+      "canonical_url": "https://skillbuilder.aws/category/exam-prep/developer-associate-DVA-C03",
+      "duration_signals": [],
+      "signal_fingerprint": "9c7614faeba8915a114e5912c4f0a439c681d8588ed2e49b7d712a03a39fdaad",
       "error": ""
     },
     {
@@ -17150,6 +17239,34 @@
       "canonical_url": "",
       "duration_signals": [],
       "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "aws-sap-c03-exam-prep-plan",
+      "url": "https://skillbuilder.aws/category/exam-prep/solutions-architect-professional-SAP-C03",
+      "checked_at": "2026-12-24T02:08:02+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://skillbuilder.aws/category/exam-prep/solutions-architect-professional-SAP-C03",
+      "content_type": "text/html",
+      "page_title": "Home - AWS Skill Builder",
+      "canonical_url": "https://skillbuilder.aws/category/exam-prep/solutions-architect-professional-SAP-C03",
+      "duration_signals": [],
+      "signal_fingerprint": "a7a97738e4dc7525464da5264094f57f650e7ad0ec949a25cc0453e077bf4cc0",
+      "error": ""
+    },
+    {
+      "id": "aws-sap-c03-official-practice-question-set",
+      "url": "https://skillbuilder.aws/category/exam-prep/solutions-architect-professional-SAP-C03",
+      "checked_at": "2026-12-24T02:08:03+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://skillbuilder.aws/category/exam-prep/solutions-architect-professional-SAP-C03",
+      "content_type": "text/html",
+      "page_title": "Home - AWS Skill Builder",
+      "canonical_url": "https://skillbuilder.aws/category/exam-prep/solutions-architect-professional-SAP-C03",
+      "duration_signals": [],
+      "signal_fingerprint": "a7a97738e4dc7525464da5264094f57f650e7ad0ec949a25cc0453e077bf4cc0",
       "error": ""
     },
     {
@@ -29226,6 +29343,34 @@
       "error": ""
     },
     {
+      "id": "citrix-cvad-201-course-2402-ltsr",
+      "url": "https://store.globalknowledge.net/course-overviews/be/cvad-201_2402%20ltsr_.pdf",
+      "checked_at": "2026-12-24T02:08:03+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://store.globalknowledge.net/course-overviews/be/cvad-201_2402%20ltsr_.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "citrix-cvad-301-course-2402-ltsr",
+      "url": "https://layer8training.com/course/cvad-301-citrix-virtual-apps-and-desktops-advanced-administration-2402-ltsr/",
+      "checked_at": "2026-12-24T02:08:03+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://layer8training.com/course/cvad-301-citrix-virtual-apps-and-desktops-advanced-administration-2402-ltsr/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "CVAD-301: Citrix Virtual Apps and Desktops Advanced Administration (2402 LTSR) - Layer 8 Training",
+      "canonical_url": "https://layer8training.com/course/cvad-301-citrix-virtual-apps-and-desktops-advanced-administration-2402-ltsr/",
+      "duration_signals": [],
+      "signal_fingerprint": "55190dae4b24b1264d91ac8bd840e686955b6f29f7ddc578924ed4a4ca4ddc88",
+      "error": ""
+    },
+    {
       "id": "citrix-diagnose-user-logon-issues-director-2507-ltsr-02c7f8fe",
       "url": "https://docs.citrix.com/us/en/citrix-virtual-apps-desktops/2507-ltsr/director/troubleshoot-deployments/user-issues/user-logon.html",
       "checked_at": "2026-12-21T10:31:33+00:00",
@@ -29317,6 +29462,34 @@
       "http_status": null,
       "final_url": "https://docs.netscaler.com/us/en/citrix-adc/current-release/aaa-tm/authentication-methods/multi-factor-nfactor-authentication/nfactor-terminology.html",
       "content_type": "text/html",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "citrix-ns-201-course",
+      "url": "https://layer8training.com/course/ns-201-netscaler-adc-14-x-administration/",
+      "checked_at": "2026-12-24T02:08:03+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://layer8training.com/course/ns-201-netscaler-adc-14-x-administration/",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "NS-201: NetScaler ADC 14.x Administration - Layer 8 Training",
+      "canonical_url": "https://layer8training.com/course/ns-201-netscaler-adc-14-x-administration/",
+      "duration_signals": [],
+      "signal_fingerprint": "7ab0ee69b7b5296667e442e1967de864470df511b8d9cebd03e9bb8023d59415",
+      "error": ""
+    },
+    {
+      "id": "citrix-ns-301-course",
+      "url": "https://layer8training.com/wp-content/uploads/2024/12/NS-301-NetScaler-ADC-14.x-Advanced-Features-2.pdf",
+      "checked_at": "2026-12-24T02:08:03+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://layer8training.com/wp-content/uploads/2024/12/NS-301-NetScaler-ADC-14.x-Advanced-Features-2.pdf",
+      "content_type": "application/pdf",
       "page_title": "",
       "canonical_url": "",
       "duration_signals": [],
@@ -95377,6 +95550,20 @@
       "error": ""
     },
     {
+      "id": "pluralsight-aws-dva-c03-path",
+      "url": "https://www.pluralsight.com/paths/aws-certified-developer-associate-dva-c03",
+      "checked_at": "2026-12-24T02:08:03+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.pluralsight.com/paths/aws-certified-developer-associate-dva-c03",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "AWS Certified Developer - Associate (DVA-C03)",
+      "canonical_url": "https://www.pluralsight.com/paths/aws-certified-developer-associate-dva-c03",
+      "duration_signals": [],
+      "signal_fingerprint": "1a5af0f481857206d73a556eae06be1a84e6f2803700a635ffbb17a254498c78",
+      "error": ""
+    },
+    {
       "id": "pluralsight-az-900",
       "url": "https://www.pluralsight.com/paths/microsoft-certified-azure-fundamentals-az-900",
       "checked_at": "2026-10-28T18:42:27+00:00",
@@ -116052,6 +116239,20 @@
       "status": "blocked",
       "http_status": 403,
       "final_url": "https://www.udemy.com/course/nca-genl-nvidia-certified-generative-ai-llms-specialization/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "udemy-neal-davis-sap-c03",
+      "url": "https://www.udemy.com/course/aws-certified-solutions-architect-professional-training/",
+      "checked_at": "2026-12-24T02:08:03+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.udemy.com/course/aws-certified-solutions-architect-professional-training/",
       "content_type": "",
       "page_title": "",
       "canonical_url": "",

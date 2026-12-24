@@ -97,6 +97,7 @@ This curated list is a starting point, not a complete list or a requirement to c
 |---|---|---|
 | [Rovo Fundamentals certificate page](https://community.atlassian.com/learning/certifications/rovo-fundamentals) | Current role summary; no detailed objective map visible. | About 20–30 minutes to annotate scope/gaps (library estimate). |
 | [Get the most out of Rovo](https://community.atlassian.com/learning/path/get-the-most-out-of-rovo) | Free on-demand issuer path; account/feature access may vary. | 1 hour 40 minutes, publisher-listed total (25 + 30 + 45 minutes). |
+| [Work with Rovo agents and build your own](https://learning.atlassian.com/learning/course/work-with-rovo-agents-and-build-your-own) | Free on-demand issuer course; building and using agents depends on plan and administrator permissions. Supplemental to the certificate path. | 35 minutes, publisher-listed. |
 | [Explore Rovo features](https://support.atlassian.com/rovo/docs/explore-rovo-features/) | First-party product docs; current plan and rollout apply. | About 20–30 minutes (library estimate). |
 | [Agent actions](https://support.atlassian.com/rovo/docs/agent-actions/) | First-party docs; permissions and action availability vary. | About 20–30 minutes to review controls (library estimate). |
 

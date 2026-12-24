@@ -13,13 +13,13 @@ upcoming_change_checked: 2026-12-23
 
 # Forge Fundamentals Certificate Study Guide
 
-> **Independent AI-assisted resource — limited guide, review required.** Atlassian describes this free certificate exam as covering Forge architecture and building/deploying apps. Detailed exam objectives/weights were not publicly visible. The guide stays within that broad boundary; examples are original and not exam questions.
+> **Independent AI-assisted resource — limited guide, review required.** Atlassian's December 2025 certificate announcement lists topic areas for Forge architecture/runtime, building and deploying, implementation patterns, and debugging/troubleshooting. It does not publish a weighted objective table. Check the live credential page for current exam format and validity; examples here are original and not exam questions.
 
 > **About related items:** Developer documentation supports learning but does not define hidden exam scope.
 
 ## Public scope boundary
 
-The current [Forge Fundamentals certificate page](https://community.atlassian.com/learning/certifications/forge-fundamentals) describes a developer credential about Forge architecture and app build/deploy. The free [Get the most out of Forge learning path](https://community.atlassian.com/learning/path/get-the-most-out-of-forge) lists 1 hour 40 minutes of modules. The path supports preparation; it is not a detailed exam blueprint.
+The current [Forge Fundamentals certificate page](https://community.atlassian.com/learning/certifications/forge-fundamentals) describes a developer credential about Forge architecture and app build/deploy. Atlassian's [December 2025 certificate announcement](https://www.atlassian.com/blog/development/forge-fundamentals-certificate-now-available) adds topic areas for architecture/runtime, building and deploying, implementation patterns, and debugging/troubleshooting; it states a 45-minute, 20-question open-book exam and 12-month validity as of publication. The free [Get the most out of Forge learning path](https://community.atlassian.com/learning/path/get-the-most-out-of-forge) lists 1 hour 40 minutes of modules and supports preparation. The announcement is not a weighted exam blueprint; verify current exam terms.
 
 ## Study guide
 
@@ -94,7 +94,8 @@ This curated list is a starting point, not a complete list or a requirement to c
 |---|---|---|
 | [Forge Fundamentals certificate page](https://community.atlassian.com/learning/certifications/forge-fundamentals) | Current role summary; detailed objectives not visible. | About 20–30 minutes to annotate scope (library estimate). |
 | [Get the most out of Forge](https://community.atlassian.com/learning/path/get-the-most-out-of-forge) | Free on-demand issuer path; account/platform access may vary. | 1 hour 40 minutes, publisher-listed module total. |
+| [Forge Fundamentals certificate announcement](https://www.atlassian.com/blog/development/forge-fundamentals-certificate-now-available) | Public, dated issuer topic and format summary. Treat exam details as December 2025 claims and verify current terms. | About 10–15 minutes to compare topic areas with this guide (library estimate). |
 | [Forge platform overview](https://developer.atlassian.com/platform/forge/introduction/the-forge-platform/) | First-party developer docs. | About 30–45 minutes for platform architecture reading (library estimate). |
 | [Build and launch a Forge app](https://developer.atlassian.com/platform/forge/build-and-launch-your-forge-app/) | First-party developer guide; live build not required for this paper guide. | About 45–75 minutes to read and map build/deploy/install stages (library estimate). |
 
-**Scope gap:** No detailed exam task map or weights were visible on the issuer page. Product docs and the training path do not fill that exam-map gap. No developer environment, app, deployment or exam was accessed.
+**Scope gap:** The issuer announcement supplies topic areas but no detailed weighted objective table. Product docs and the training path do not fill that exam-map gap. No developer environment, app, deployment or exam was accessed.
