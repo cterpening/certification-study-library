@@ -8725,9 +8725,9 @@
       "status": "active",
       "study_guide_url": "https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flashblade-storage-professional-certification",
       "guide_path": "guides/FBSP-everpure-certified-flashblade-storage-professional.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "upcoming_change_status": "unverified",
-      "upcoming_change_checked": "2026-12-23",
+      "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "The issuer recommends 6–12 months working with FlashBlade; this is recommended experience, not a formal prerequisite."
@@ -8740,12 +8740,12 @@
       "status": "active",
       "study_guide_url": "https://support.everpuredata.com/r/certifications/fbss-exam-objectives-commonly-referenced-documentation",
       "guide_path": "guides/FBSS-everpure-certified-flashblade-support-specialist.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Recommended experience is described by the official study guide; verify current route.",
       "upcoming_change_status": "unverified",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "MGS",
@@ -8755,12 +8755,12 @@
       "status": "active",
       "study_guide_url": "https://support.everpuredata.com/r/certifications/mgs-exam-objectives-and-commonly-referenced-documentation",
       "guide_path": "guides/MGS-everpure-certified-migration-specialist.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Recommended experience is described by the official study guide; verify current route.",
       "upcoming_change_status": "unverified",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PAE",
@@ -8770,12 +8770,12 @@
       "status": "active",
       "study_guide_url": "https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-platform-architect-expert-study-guide",
       "guide_path": "guides/PAE-everpure-certified-platform-architect-expert.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Recommended experience is described by the official study guide; verify current route.",
       "upcoming_change_status": "unverified",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PEP",
@@ -8785,12 +8785,12 @@
       "status": "active",
       "study_guide_url": "https://support.everpuredata.com/r/certifications/exam-objectives-and-resources-for-portworx-enterprise-professional-certification",
       "guide_path": "guides/PEP-everpure-certified-portworx-enterprise-professional.md",
-      "blueprint_last_checked": "2026-12-23",
+      "blueprint_last_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
       "study_prerequisites": "Recommended experience is described by the official study guide; verify current route.",
       "upcoming_change_status": "unverified",
-      "upcoming_change_checked": "2026-12-23"
+      "upcoming_change_checked": "2026-12-24"
     },
     {
       "code": "PCAD-31-02",

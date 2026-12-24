@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified Portworx Enterprise Professional Study Guide
@@ -107,15 +107,12 @@ Correlate Kubernetes events, Portworx state, capacity and logs. Start with read-
 
 ## Places to learn
 
-This is a curated starting point, not a complete list or a requirement to consume every resource.
+This is a curated starting point, not a complete list. The official prep route is account/subscription-gated; the public PDF may lag behind the signed-in course listing.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| Official objective page | Public | About 30–60 minutes to annotate the published domains; library estimate. |
-| Official study guide and linked product references | Public entry point; some linked resources may require an account | About 30–60 minutes to compare the current study guide with relevant references; library estimate. |
+| [Portworx Enterprise Professional Prep Course](https://support.everpuredata.com/r/certifications/study-resources-for-portworx-enterprise-professional-certification?contentId=3Qs~uMBwX5sHOV9Y~RcfAw) | Official study-resources page routes candidates to Everpure Academy → Browse Topics → IT Professional Certifications. Partner/customer access uses Pure1; employees use Okta. | Not stated on the resource page. |
+| [PEP course description](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-portworx-enterprise-professional-prep.pdf) | Official course description with instructor-guided labs covering install, operations, backup/restore, DR, upgrades, observability, security and troubleshooting. Confirm current course version in Academy. | ILT 3 days; vILT 3 days; on-demand 4.1 hours, as listed in the public description. |
+| [PEP objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-portworx-enterprise-professional-certification) | Public weighted objective map plus release-specific Portworx documentation. Product docs may be newer than exam question baselines. | About 45–75 minutes to map a learning gap (library estimate). |
 
-- [Official Portworx Enterprise Professional objectives](https://support.everpuredata.com/r/certifications/exam-objectives-and-resources-for-portworx-enterprise-professional-certification) — scope authority. About 30–60 minutes to annotate the published domains; library estimate. Public access.
-
-- [Official Portworx Enterprise Professional study guide](https://support.everpuredata.com/r/certifications/portworx-enterprise-professional-study-guide) — issuer preparation resources and version notes. About 30–60 minutes to compare against the objective map; library estimate. Public access; supporting docs may require accounts.
-
-**Study state:** Review required. No hardware, privileged support task, installation, migration or recovery procedure was executed. Confirm current exam registration and access conditions with Everpure.
+No exact O’Reilly, Pluralsight or Sander van Vugt PEP course was found. **VERIFY CURRENT** Academy access, course PDF/current version and Portworx release-specific behavior directly with Everpure.

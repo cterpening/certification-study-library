@@ -43434,6 +43434,22 @@
       "error": ""
     },
     {
+      "id": "everpure-data-migration-strategy-guide",
+      "url": "https://www.purestorage.com/knowledge/data-migration-strategy-guide.html",
+      "checked_at": "2026-12-24T16:42:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.everpuredata.com/knowledge/data-migration-strategy-guide.html",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "Data Migration Strategy Guide | Everpure (formerly Pure Storage)",
+      "canonical_url": "https://www.everpuredata.com/knowledge/data-migration-strategy-guide.html",
+      "duration_signals": [
+        "28 hours"
+      ],
+      "signal_fingerprint": "4c52e7331df09de8257d7d229ff180c7a6162ed9b48d32f2c620995708418a62",
+      "error": ""
+    },
+    {
       "id": "everpure-dsa-course-description",
       "url": "https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/data-storage-associate-course-description.pdf",
       "checked_at": "2026-12-24T16:27:45+00:00",
@@ -43707,16 +43723,30 @@
     },
     {
       "id": "everpure-fbsp-study-guide",
-      "url": "https://support.everpuredata.com/r/certifications/flashblflashblade-storage-professional-study-guide",
-      "checked_at": "2026-12-23T10:29:17+00:00",
+      "url": "https://support.everpuredata.com/r/certifications/flashblade-storage-professional-study-guide",
+      "checked_at": "2026-12-24T16:43:56+00:00",
       "status": "ok",
       "http_status": 200,
-      "final_url": "https://support.everpuredata.com/r/certifications/flashblflashblade-storage-professional-study-guide",
+      "final_url": "https://support.everpuredata.com/r/certifications/flashblade-storage-professional-study-guide",
       "content_type": "text/html;charset=UTF-8",
       "page_title": "Everpure Knowledge Portal",
-      "canonical_url": "https://support.everpuredata.com/r/certifications/flashblflashblade-storage-professional-study-guide",
+      "canonical_url": "https://support.everpuredata.com/r/certifications/flashblade-storage-professional-study-guide",
       "duration_signals": [],
-      "signal_fingerprint": "e01ee6930886c1a96dd7b6276fb0760b37603883a78e4d33804a58168077c959",
+      "signal_fingerprint": "cb9b6c95aa89802147cabf02561f81243eb9e2511b8036c72a91a80e7fb165b3",
+      "error": ""
+    },
+    {
+      "id": "everpure-fbss-course-description",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-support-specialist-prep.pdf",
+      "checked_at": "2026-12-24T16:42:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-support-specialist-prep.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
       "error": ""
     },
     {
@@ -43745,6 +43775,20 @@
       "canonical_url": "https://support.everpuredata.com/r/certifications/flashblade-support-specialist-study-guide",
       "duration_signals": [],
       "signal_fingerprint": "d5e13f436e9b3dfd3c630ff0377c9b96ce5108f4da5be6531adbbe72d833ffa3",
+      "error": ""
+    },
+    {
+      "id": "everpure-fbss-study-resources",
+      "url": "https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-support-specialist-certification?contentId=RZsL8i1csZ~QEnJKU2FWvA",
+      "checked_at": "2026-12-24T16:42:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-support-specialist-certification?contentId=RZsL8i1csZ~QEnJKU2FWvA",
+      "content_type": "text/html;charset=UTF-8",
+      "page_title": "Everpure Knowledge Portal",
+      "canonical_url": "https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-support-specialist-certification?contentId=RZsL8i1csZ~QEnJKU2FWvA",
+      "duration_signals": [],
+      "signal_fingerprint": "a36bf7dc5ce52968ff1219da074efbf415fbd7da873421b90bbf6f52b12fc1bc",
       "error": ""
     },
     {
@@ -43862,6 +43906,20 @@
       "error": ""
     },
     {
+      "id": "everpure-mgs-study-resources",
+      "url": "https://support.everpuredata.com/r/certifications/study-resources-for-migration-specialist-certification?contentId=QUx6vpn9Q3mJ05rEI7EHyQ",
+      "checked_at": "2026-12-24T16:42:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://support.everpuredata.com/r/certifications/study-resources-for-migration-specialist-certification?contentId=QUx6vpn9Q3mJ05rEI7EHyQ",
+      "content_type": "text/html;charset=UTF-8",
+      "page_title": "Everpure Knowledge Portal",
+      "canonical_url": "https://support.everpuredata.com/r/certifications/study-resources-for-migration-specialist-certification?contentId=QUx6vpn9Q3mJ05rEI7EHyQ",
+      "duration_signals": [],
+      "signal_fingerprint": "9d2e230a3043365d383b7a2ba69b9aa8a9f40e274e626c57ceb0fa1064af9e90",
+      "error": ""
+    },
+    {
       "id": "everpure-p1p-academy-course",
       "url": "https://academy.purestorage.com/student/page/3767869-certification-pp",
       "checked_at": "2026-12-24T16:27:45+00:00",
@@ -43920,6 +43978,20 @@
       "error": ""
     },
     {
+      "id": "everpure-pae-study-resources",
+      "url": "https://support.everpuredata.com/r/certifications/study-resources-pae?contentId=6SZJwoOmyAj_lLIzRXQgrw",
+      "checked_at": "2026-12-24T16:42:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://support.everpuredata.com/r/certifications/study-resources-pae?contentId=6SZJwoOmyAj_lLIzRXQgrw",
+      "content_type": "text/html;charset=UTF-8",
+      "page_title": "Everpure Knowledge Portal",
+      "canonical_url": "https://support.everpuredata.com/r/certifications/study-resources-pae?contentId=6SZJwoOmyAj_lLIzRXQgrw",
+      "duration_signals": [],
+      "signal_fingerprint": "3701179a0af00470a866e4ae694805dffc98a23ec17d1bc88c599300eac8d78e",
+      "error": ""
+    },
+    {
       "id": "everpure-pdf-en-certifications-cf-flashblade-architect-associate-exam-guide-pdf",
       "url": "https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-architect-associate-exam-guide.pdf",
       "checked_at": "2026-12-23T09:20:36+00:00",
@@ -43962,6 +44034,20 @@
       "error": ""
     },
     {
+      "id": "everpure-pep-course-description",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-portworx-enterprise-professional-prep.pdf",
+      "checked_at": "2026-12-24T16:42:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-portworx-enterprise-professional-prep.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
       "id": "everpure-pep-objectives",
       "url": "https://support.everpuredata.com/r/certifications/exam-objectives-and-resources-for-portworx-enterprise-professional-certification",
       "checked_at": "2026-12-23T20:24:23+00:00",
@@ -43987,6 +44073,20 @@
       "canonical_url": "https://support.everpuredata.com/r/certifications/portworx-enterprise-professional-study-guide",
       "duration_signals": [],
       "signal_fingerprint": "457ac5fa17132a09f1deb44b19f70137e2e29959aa0ba3b63ca30645b0b5fb27",
+      "error": ""
+    },
+    {
+      "id": "everpure-pep-study-resources",
+      "url": "https://support.everpuredata.com/r/certifications/study-resources-for-portworx-enterprise-professional-certification?contentId=3Qs~uMBwX5sHOV9Y~RcfAw",
+      "checked_at": "2026-12-24T16:42:00+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://support.everpuredata.com/r/certifications/study-resources-for-portworx-enterprise-professional-certification?contentId=3Qs~uMBwX5sHOV9Y~RcfAw",
+      "content_type": "text/html;charset=UTF-8",
+      "page_title": "Everpure Knowledge Portal",
+      "canonical_url": "https://support.everpuredata.com/r/certifications/study-resources-for-portworx-enterprise-professional-certification?contentId=3Qs~uMBwX5sHOV9Y~RcfAw",
+      "duration_signals": [],
+      "signal_fingerprint": "9cbbbca1dbeaf0d2ef94fa8678c7703c5d74c8481bd26143a5d59338051483bd",
       "error": ""
     },
     {

@@ -7156,16 +7156,16 @@ No exact third-party FBIS prep course was found. **VERIFY CURRENT** course acces
 
 Resource details from the [FBSP guide](../guides/FBSP-everpure-certified-flashblade-storage-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list or a requirement to consume every resource. Course access and current availability vary by account and region.
+This is a curated starting point, not a complete list. The prep route requires Everpure Academy access; public course information does not confirm a learner’s account entitlement.
 
-- [Official FBSP exam objectives](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flashblade-storage-professional-certification) — public scope authority; ****about 60–90 minutes**** to annotate the published domains (library estimate).
-- [Official FBSP study guide](https://support.everpuredata.com/r/certifications/flashblflashblade-storage-professional-study-guide) — issuer preparation references and version notes; ****about 45–90 minutes**** to compare its guidance with the objective map (library estimate).
-- [FBSP study resources](https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-storage-professional-certification?contentId=7MMZVsPfOThUpgFrPRTyuw) — **about 20–30 minutes** to compare account-dependent options (library estimate).
-- [FBSP prep course outline](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-storage-professional-prep.pdf) — training description, not exam blueprint or current behavior proof; vendor lists 2-day ILT, 2-day vILT at 6 hours/day and 1-day on-demand with virtual labs. ****about 30–60 minutes**** (library estimate); availability/access must be confirmed.
-- [FlashBlade Object Services](https://support.everpuredata.com/r/flashblade-object-services/flashblade-object-services) — official object-services entry point with version/support caveats; ****about 45–90 minutes**** to follow relevant topics into current release docs (library estimate).
-- [FlashBlade documentation index](https://support.everpuredata.com/p/flashblade) — ****about 30–60 minutes**** to locate exact versioned administration, API, protection and hardware docs (library estimate); navigation only.
+| Resource | Access | Estimated time |
+|---|---|---|
+| [FlashBlade Storage Professional Prep Courses](https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-storage-professional-certification?contentId=7MMZVsPfOThUpgFrPRTyuw) | Official study-resources page routes candidates through Everpure Academy; customer/partner sign-in uses Pure1 and employee access uses Okta. | Not stated on the public page. |
+| [FBSP prep course description](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-storage-professional-prep.pdf) | Official course route with virtual labs. Covers install/configure/optimize/troubleshoot; use the objective map for exam scope. | ILT 2 days; vILT 2 days at 6 hours/day; on-demand 1 day, issuer-stated. |
+| [FBSP study guide](https://support.everpuredata.com/r/certifications/flashblade-storage-professional-study-guide) | Public issuer preparation guide; release references vary by topic. | About 45–90 minutes to annotate (library estimate). |
+| [FBSP objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flashblade-storage-professional-certification) | Public weighted objective map; references vary by subtopic/release. | About 60–90 minutes to annotate (library estimate). |
 
-**Study state:** Review required. Sources were checked for publication and scope; no hardware, privileged support task, installation or recovery procedure was executed.
+No exact O’Reilly, Pluralsight or Sander van Vugt match was found. **VERIFY CURRENT** Academy access, course availability, objective references and delivery terms directly with Everpure.
 
 ### HPE3-U01 — HPE Aruba Networking Certified Network Technician
 
@@ -10304,6 +10304,63 @@ This is a curated starting point, not a complete list. Course access and account
 No exact third-party FAIS prep course was found. Use current FlashArray documentation for model/release-specific procedures; no lab was executed here.
 
 **VERIFY CURRENT** account eligibility, course modality, access term, live enrollment and hardware/release details with Everpure.
+
+### FBSS — Everpure Certified FlashBlade Support Specialist
+
+Resource details from the [FBSS guide](../guides/FBSS-everpure-certified-flashblade-support-specialist.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Academy access and course enrollment are account-dependent.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [FlashBlade Support Specialist study resources](https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-support-specialist-certification?contentId=RZsL8i1csZ~QEnJKU2FWvA) | Dedicated issuer page says the exact FBSS Prep course is available through Academy → Browse Topics → IT Professional Certifications. Customer/partner access uses Pure1; employee access uses Okta. | Not stated publicly. |
+| [FBSS Prep course description](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-support-specialist-prep.pdf) | Official course outline includes hands-on virtual labs and administration, networking, access, performance/capacity, hardware and troubleshooting. Confirm current package in Academy. | ILT 2 days; vILT 2 days; on-demand 1 day, issuer-stated. Catalog also shows “2 days (6 hours)” for vILT, so verify whether this is total or daily hours. |
+| [FBSS objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/fbss-exam-objectives-commonly-referenced-documentation) | Public weighted objective map and versioned references. | About 30–60 minutes to annotate (library estimate). |
+| [General PEAK cert-prep overview](https://support.everpuredata.com/r/certifications/peak-certification-cert-prep-training-and-study-guide-overview?contentId=v39rCiQGr5Xt7CrO11Pp5A) | Older overview still labels FBSS “COMING SOON,” conflicting with the dedicated current FBSS page and course outline. Confirm availability in the learner’s account. | About 10–15 minutes to inspect (library estimate). |
+
+No exact third-party FBSS course was found. **VERIFY CURRENT** enrollment, account eligibility and course format directly with Everpure.
+
+### MGS — Everpure Certified Migration Specialist
+
+Resource details from the [MGS guide](../guides/MGS-everpure-certified-migration-specialist.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Everpure does not publicly name a dedicated Migration Specialist prep course in the current catalog.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Migration Specialist study resources](https://support.everpuredata.com/r/certifications/study-resources-for-migration-specialist-certification?contentId=QUx6vpn9Q3mJ05rEI7EHyQ) | Official page points candidates to the adjacent [FlashArray Storage Professional Prep](https://academy.purestorage.com/student/activity/2164505-certification-fasp) and [FlashBlade Storage Professional Prep](https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-storage-professional-certification?contentId=7MMZVsPfOThUpgFrPRTyuw), plus migration references. These are product courses, not an MGS-specific prep course. Academy access is account-dependent. | Not stated publicly. |
+| [Data Migration Strategy Guide](https://www.purestorage.com/knowledge/data-migration-strategy-guide.html) | Public Everpure/Pure technical reading recommended by the issuer; use it as supplementary migration planning context. | About 30–45 minutes to inspect selected sections (library estimate). |
+| [MGS objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/mgs-exam-objectives-and-commonly-referenced-documentation) | Public objective and resource map spanning source discovery, planning and migration across third-party and Everpure storage. Some references may require accounts. | About 45–75 minutes to map a learning gap (library estimate). |
+
+No exact O’Reilly, Pluralsight or Sander van Vugt MGS prep course was found. **VERIFY CURRENT** product-course availability and the full objective-linked references; adjacent product training does not establish complete migration-exam coverage.
+
+### PAE — Everpure Certified Platform Architect Expert
+
+Resource details from the [PAE guide](../guides/PAE-everpure-certified-platform-architect-expert.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Everpure says there is no dedicated PAE certification-preparation course; the credential is a capstone of integrated architecture knowledge and experience.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Platform Architect Expert study resources](https://support.everpuredata.com/r/certifications/study-resources-pae?contentId=6SZJwoOmyAj_lLIzRXQgrw) | Official page says no certification-prep course and recommends completing other PEAK certifications first. It links PEAK Education, Knowledge, community, webinars and expert access as broader resources. | Not stated. |
+| [PAE study guide](https://support.everpuredata.com/r/certifications/platform-architect-expert-study-guide?contentId=J2pT3g336QWQ_C08IYdd6A) | Public official cross-platform guide with sample questions and linked references; these are study materials, not a dedicated course. | About 45–90 minutes to annotate selected areas (library estimate). |
+| [PAE objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-platform-architect-expert-study-guide) | Public weighted map; references span multiple products and versions. Use current docs for each design decision. | About 45–75 minutes to map a learning gap (library estimate). |
+
+No exact third-party PAE course was found. **VERIFY CURRENT** study-guide/objective versions and course availability with Everpure; do not describe general PEAK resources as a PAE prep course.
+
+### PEP — Everpure Certified Portworx Enterprise Professional
+
+Resource details from the [PEP guide](../guides/PEP-everpure-certified-portworx-enterprise-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. The official prep route is account/subscription-gated; the public PDF may lag behind the signed-in course listing.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Portworx Enterprise Professional Prep Course](https://support.everpuredata.com/r/certifications/study-resources-for-portworx-enterprise-professional-certification?contentId=3Qs~uMBwX5sHOV9Y~RcfAw) | Official study-resources page routes candidates to Everpure Academy → Browse Topics → IT Professional Certifications. Partner/customer access uses Pure1; employees use Okta. | Not stated on the resource page. |
+| [PEP course description](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-portworx-enterprise-professional-prep.pdf) | Official course description with instructor-guided labs covering install, operations, backup/restore, DR, upgrades, observability, security and troubleshooting. Confirm current course version in Academy. | ILT 3 days; vILT 3 days; on-demand 4.1 hours, as listed in the public description. |
+| [PEP objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-portworx-enterprise-professional-certification) | Public weighted objective map plus release-specific Portworx documentation. Product docs may be newer than exam question baselines. | About 45–75 minutes to map a learning gap (library estimate). |
+
+No exact O’Reilly, Pluralsight or Sander van Vugt PEP course was found. **VERIFY CURRENT** Academy access, course PDF/current version and Portworx release-specific behavior directly with Everpure.
 
 ## AWS
 

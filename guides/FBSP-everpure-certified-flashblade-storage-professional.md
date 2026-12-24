@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified FlashBlade Storage Professional Study Guide
@@ -154,13 +154,13 @@ Start with scope: one client or all clients, one protocol or several, one VIP/pa
 
 ## Places to learn
 
-This is a curated starting point, not a complete list or a requirement to consume every resource. Course access and current availability vary by account and region.
+This is a curated starting point, not a complete list. The prep route requires Everpure Academy access; public course information does not confirm a learner’s account entitlement.
 
-- [Official FBSP exam objectives](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flashblade-storage-professional-certification) — public scope authority; ****about 60–90 minutes**** to annotate the published domains (library estimate).
-- [Official FBSP study guide](https://support.everpuredata.com/r/certifications/flashblflashblade-storage-professional-study-guide) — issuer preparation references and version notes; ****about 45–90 minutes**** to compare its guidance with the objective map (library estimate).
-- [FBSP study resources](https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-storage-professional-certification?contentId=7MMZVsPfOThUpgFrPRTyuw) — **about 20–30 minutes** to compare account-dependent options (library estimate).
-- [FBSP prep course outline](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-storage-professional-prep.pdf) — training description, not exam blueprint or current behavior proof; vendor lists 2-day ILT, 2-day vILT at 6 hours/day and 1-day on-demand with virtual labs. ****about 30–60 minutes**** (library estimate); availability/access must be confirmed.
-- [FlashBlade Object Services](https://support.everpuredata.com/r/flashblade-object-services/flashblade-object-services) — official object-services entry point with version/support caveats; ****about 45–90 minutes**** to follow relevant topics into current release docs (library estimate).
-- [FlashBlade documentation index](https://support.everpuredata.com/p/flashblade) — ****about 30–60 minutes**** to locate exact versioned administration, API, protection and hardware docs (library estimate); navigation only.
+| Resource | Access | Estimated time |
+|---|---|---|
+| [FlashBlade Storage Professional Prep Courses](https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-storage-professional-certification?contentId=7MMZVsPfOThUpgFrPRTyuw) | Official study-resources page routes candidates through Everpure Academy; customer/partner sign-in uses Pure1 and employee access uses Okta. | Not stated on the public page. |
+| [FBSP prep course description](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-storage-professional-prep.pdf) | Official course route with virtual labs. Covers install/configure/optimize/troubleshoot; use the objective map for exam scope. | ILT 2 days; vILT 2 days at 6 hours/day; on-demand 1 day, issuer-stated. |
+| [FBSP study guide](https://support.everpuredata.com/r/certifications/flashblade-storage-professional-study-guide) | Public issuer preparation guide; release references vary by topic. | About 45–90 minutes to annotate (library estimate). |
+| [FBSP objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flashblade-storage-professional-certification) | Public weighted objective map; references vary by subtopic/release. | About 60–90 minutes to annotate (library estimate). |
 
-**Study state:** Review required. Sources were checked for publication and scope; no hardware, privileged support task, installation or recovery procedure was executed.
+No exact O’Reilly, Pluralsight or Sander van Vugt match was found. **VERIFY CURRENT** Academy access, course availability, objective references and delivery terms directly with Everpure.

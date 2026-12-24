@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified Platform Architect Expert Study Guide
@@ -94,15 +94,12 @@ Configuration work should follow from the analysis and design constraints. Valid
 
 ## Places to learn
 
-This is a curated starting point, not a complete list or a requirement to consume every resource.
+This is a curated starting point, not a complete list. Everpure says there is no dedicated PAE certification-preparation course; the credential is a capstone of integrated architecture knowledge and experience.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| Official objective page | Public | About 30–60 minutes to annotate the published domains; library estimate. |
-| Official study guide and linked product references | Public entry point; some linked resources may require an account | About 30–60 minutes to compare the current study guide with relevant references; library estimate. |
+| [Platform Architect Expert study resources](https://support.everpuredata.com/r/certifications/study-resources-pae?contentId=6SZJwoOmyAj_lLIzRXQgrw) | Official page says no certification-prep course and recommends completing other PEAK certifications first. It links PEAK Education, Knowledge, community, webinars and expert access as broader resources. | Not stated. |
+| [PAE study guide](https://support.everpuredata.com/r/certifications/platform-architect-expert-study-guide?contentId=J2pT3g336QWQ_C08IYdd6A) | Public official cross-platform guide with sample questions and linked references; these are study materials, not a dedicated course. | About 45–90 minutes to annotate selected areas (library estimate). |
+| [PAE objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-platform-architect-expert-study-guide) | Public weighted map; references span multiple products and versions. Use current docs for each design decision. | About 45–75 minutes to map a learning gap (library estimate). |
 
-- [Official Platform Architect Expert objectives](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-platform-architect-expert-study-guide) — scope authority. About 30–60 minutes to annotate the published domains; library estimate. Public access.
-
-- [Official Platform Architect Expert study guide](https://support.everpuredata.com/r/certifications/platform-architect-expert-study-guide) — issuer preparation resources and version notes. About 30–60 minutes to compare against the objective map; library estimate. Public access; supporting docs may require accounts.
-
-**Study state:** Review required. No hardware, privileged support task, installation, migration or recovery procedure was executed. Confirm current exam registration and access conditions with Everpure.
+No exact third-party PAE course was found. **VERIFY CURRENT** study-guide/objective versions and course availability with Everpure; do not describe general PEAK resources as a PAE prep course.

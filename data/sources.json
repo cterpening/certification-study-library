@@ -41322,7 +41322,8 @@
       "access_model": "public",
       "last_checked": "2026-12-23",
       "supported_exams": [
-        "FBSP"
+        "FBSP",
+        "MGS"
       ],
       "notes": "Vendor course outline/duration; preparation, not exam blueprint or product behavior proof."
     },
@@ -41350,23 +41351,24 @@
       "access_model": "public",
       "last_checked": "2026-12-23",
       "supported_exams": [
-        "FBSP"
+        "FBSP",
+        "MGS"
       ],
       "notes": "Official resource route; list is not exhaustive or mandatory, and Academy access may require a customer/partner account."
     },
     {
       "id": "everpure-fbsp-study-guide",
       "title": "Everpure Certified FlashBlade Storage Professional — Official certification study guide",
-      "url": "https://support.everpuredata.com/r/certifications/flashblflashblade-storage-professional-study-guide",
+      "url": "https://support.everpuredata.com/r/certifications/flashblade-storage-professional-study-guide",
       "publisher": "Everpure",
       "authority_class": 1,
       "source_type": "official-documentation",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "FBSP"
       ],
-      "notes": "Issuer source; see the dated objective snapshot and guide for specific scope/version limits."
+      "notes": "Canonical official FlashBlade Storage Professional study guide URL, corrected from the prior path with a duplicated “flashbl” segment. Use it for preparation notes, with current objective-map source as scope authority."
     },
     {
       "id": "everpure-fbss-objectives",
@@ -116333,7 +116335,8 @@
       "access_model": "partner-restricted",
       "last_checked": "2026-12-24",
       "supported_exams": [
-        "FASP"
+        "FASP",
+        "MGS"
       ],
       "notes": "Current exact FASP prep route for eligible Skill Explore/Advantage customers and partners; course/runtime detail needs sign-in."
     },
@@ -116381,6 +116384,104 @@
         "FBIS"
       ],
       "notes": "Official v3.12 catalog lists course modalities and hands-on labs; ILT/vILT duration notation is ambiguous (“2 days (6 hours)”). On-demand access requires eligible Skill Explore/Advantage; confirm contact hours and package."
+    },
+    {
+      "id": "everpure-fbss-study-resources",
+      "title": "Study Resources for FlashBlade Support Specialist Certification",
+      "url": "https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-support-specialist-certification?contentId=RZsL8i1csZ~QEnJKU2FWvA",
+      "publisher": "Everpure",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "FBSS"
+      ],
+      "notes": "Dedicated current resource page states FBSS prep courses are available in Academy; account login required. A general older PEAK overview conflicts by saying coming soon; confirm enrollment."
+    },
+    {
+      "id": "everpure-fbss-course-description",
+      "title": "FlashBlade Support Specialist Prep course description",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-support-specialist-prep.pdf",
+      "publisher": "Everpure",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "FBSS"
+      ],
+      "notes": "Official course description includes virtual labs and ILT/vILT/on-demand modalities; current course catalog has ambiguous vILT hour notation, so confirm contact hours."
+    },
+    {
+      "id": "everpure-mgs-study-resources",
+      "title": "Study Resources for Migration Specialist Certification",
+      "url": "https://support.everpuredata.com/r/certifications/study-resources-for-migration-specialist-certification?contentId=QUx6vpn9Q3mJ05rEI7EHyQ",
+      "publisher": "Everpure",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "MGS"
+      ],
+      "notes": "Official page points to FlashArray Storage Professional and FlashBlade Storage Professional prep as adjacent, not MGS-specific, courses and to migration references; Academy access is gated."
+    },
+    {
+      "id": "everpure-data-migration-strategy-guide",
+      "title": "Data Migration Strategy Guide",
+      "url": "https://www.purestorage.com/knowledge/data-migration-strategy-guide.html",
+      "publisher": "Everpure",
+      "authority_class": 2,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "MGS"
+      ],
+      "notes": "Public issuer-linked migration planning reference; supplementary, not a timed MGS exam-prep course."
+    },
+    {
+      "id": "everpure-pae-study-resources",
+      "title": "Study Resources for Platform Architect Expert",
+      "url": "https://support.everpuredata.com/r/certifications/study-resources-pae?contentId=6SZJwoOmyAj_lLIzRXQgrw",
+      "publisher": "Everpure",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PAE"
+      ],
+      "notes": "Issuer says there is no PAE certification-preparation course; recommends completing other PEAK credentials and links broader learning resources."
+    },
+    {
+      "id": "everpure-pep-study-resources",
+      "title": "Study Resources for Portworx Enterprise Professional Certification",
+      "url": "https://support.everpuredata.com/r/certifications/study-resources-for-portworx-enterprise-professional-certification?contentId=3Qs~uMBwX5sHOV9Y~RcfAw",
+      "publisher": "Everpure",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PEP"
+      ],
+      "notes": "Official Academy prep route is gated by eligible customer/partner account. Pair with current PEP objective map and versioned Portworx docs."
+    },
+    {
+      "id": "everpure-pep-course-description",
+      "title": "Portworx Enterprise Professional Prep course description",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-portworx-enterprise-professional-prep.pdf",
+      "publisher": "Everpure",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "PEP"
+      ],
+      "notes": "Public official course description lists instructor-led 3 days, vILT 3 days, and 4.1-hour on-demand with labs. Confirm current version and Academy listing."
     }
   ]
 }

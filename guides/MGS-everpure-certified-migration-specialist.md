@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified Migration Specialist Study Guide
@@ -122,15 +122,12 @@ Use a pilot to validate assumptions, then group waves by dependency and rollback
 
 ## Places to learn
 
-This is a curated starting point, not a complete list or a requirement to consume every resource.
+This is a curated starting point, not a complete list. Everpure does not publicly name a dedicated Migration Specialist prep course in the current catalog.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| Official objective page | Public | About 30–60 minutes to annotate the published domains; library estimate. |
-| Official study guide and linked product references | Public entry point; some linked resources may require an account | About 30–60 minutes to compare the current study guide with relevant references; library estimate. |
+| [Migration Specialist study resources](https://support.everpuredata.com/r/certifications/study-resources-for-migration-specialist-certification?contentId=QUx6vpn9Q3mJ05rEI7EHyQ) | Official page points candidates to the adjacent [FlashArray Storage Professional Prep](https://academy.purestorage.com/student/activity/2164505-certification-fasp) and [FlashBlade Storage Professional Prep](https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-storage-professional-certification?contentId=7MMZVsPfOThUpgFrPRTyuw), plus migration references. These are product courses, not an MGS-specific prep course. Academy access is account-dependent. | Not stated publicly. |
+| [Data Migration Strategy Guide](https://www.purestorage.com/knowledge/data-migration-strategy-guide.html) | Public Everpure/Pure technical reading recommended by the issuer; use it as supplementary migration planning context. | About 30–45 minutes to inspect selected sections (library estimate). |
+| [MGS objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/mgs-exam-objectives-and-commonly-referenced-documentation) | Public objective and resource map spanning source discovery, planning and migration across third-party and Everpure storage. Some references may require accounts. | About 45–75 minutes to map a learning gap (library estimate). |
 
-- [Official Migration Specialist objectives](https://support.everpuredata.com/r/certifications/mgs-exam-objectives-and-commonly-referenced-documentation) — scope authority. About 30–60 minutes to annotate the published domains; library estimate. Public access.
-
-- [Official Migration Specialist study guide](https://support.everpuredata.com/r/certifications/migration-specialist-study-guide) — issuer preparation resources and version notes. About 30–60 minutes to compare against the objective map; library estimate. Public access; supporting docs may require accounts.
-
-**Study state:** Review required. No hardware, privileged support task, installation, migration or recovery procedure was executed. Confirm current exam registration and access conditions with Everpure.
+No exact O’Reilly, Pluralsight or Sander van Vugt MGS prep course was found. **VERIFY CURRENT** product-course availability and the full objective-linked references; adjacent product training does not establish complete migration-exam coverage.

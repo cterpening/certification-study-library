@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified FlashBlade Support Specialist Study Guide
@@ -135,15 +135,13 @@ Compare latency, throughput and IOPS to a baseline and workload shape; avoid opt
 
 ## Places to learn
 
-This is a curated starting point, not a complete list or a requirement to consume every resource.
+This is a curated starting point, not a complete list. Academy access and course enrollment are account-dependent.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| Official objective page | Public | About 30–60 minutes to annotate the published domains; library estimate. |
-| Official study guide and linked product references | Public entry point; some linked resources may require an account | About 30–60 minutes to compare the current study guide with relevant references; library estimate. |
+| [FlashBlade Support Specialist study resources](https://support.everpuredata.com/r/certifications/study-resources-for-flashblade-support-specialist-certification?contentId=RZsL8i1csZ~QEnJKU2FWvA) | Dedicated issuer page says the exact FBSS Prep course is available through Academy → Browse Topics → IT Professional Certifications. Customer/partner access uses Pure1; employee access uses Okta. | Not stated publicly. |
+| [FBSS Prep course description](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-support-specialist-prep.pdf) | Official course outline includes hands-on virtual labs and administration, networking, access, performance/capacity, hardware and troubleshooting. Confirm current package in Academy. | ILT 2 days; vILT 2 days; on-demand 1 day, issuer-stated. Catalog also shows “2 days (6 hours)” for vILT, so verify whether this is total or daily hours. |
+| [FBSS objectives and commonly referenced documentation](https://support.everpuredata.com/r/certifications/fbss-exam-objectives-commonly-referenced-documentation) | Public weighted objective map and versioned references. | About 30–60 minutes to annotate (library estimate). |
+| [General PEAK cert-prep overview](https://support.everpuredata.com/r/certifications/peak-certification-cert-prep-training-and-study-guide-overview?contentId=v39rCiQGr5Xt7CrO11Pp5A) | Older overview still labels FBSS “COMING SOON,” conflicting with the dedicated current FBSS page and course outline. Confirm availability in the learner’s account. | About 10–15 minutes to inspect (library estimate). |
 
-- [Official FlashBlade Support Specialist objectives](https://support.everpuredata.com/r/certifications/fbss-exam-objectives-commonly-referenced-documentation) — scope authority. About 30–60 minutes to annotate the published domains; library estimate. Public access.
-
-- [Official FlashBlade Support Specialist study guide](https://support.everpuredata.com/r/certifications/flashblade-support-specialist-study-guide) — issuer preparation resources and version notes. About 30–60 minutes to compare against the objective map; library estimate. Public access; supporting docs may require accounts.
-
-**Study state:** Review required. No hardware, privileged support task, installation, migration or recovery procedure was executed. Confirm current exam registration and access conditions with Everpure.
+No exact third-party FBSS course was found. **VERIFY CURRENT** enrollment, account eligibility and course format directly with Everpure.
