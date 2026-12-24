@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified FlashBlade Implementation Specialist Study Guide
@@ -139,12 +139,13 @@ After authorized work, compare observed state with the approved design: health, 
 
 ## Places to learn
 
-This is a curated starting point, not a complete list or a requirement to consume every resource. Course access and current availability vary by account and region.
+This is a curated starting point, not a complete list. Academy access and live course terms vary by account and region.
 
-- [Official FBIS exam objectives](https://support.everpuredata.com/r/certifications/fbis-exam-objectives-and-commonly-referenced-documentation) — public scope authority; ****about 60–90 minutes**** to annotate the published domains (library estimate).
-- [Official FBIS study guide](https://support.everpuredata.com/r/certifications/flashblade-implementation-specialist-study-guide) — issuer preparation references and version notes; ****about 45–90 minutes**** to compare its guidance with the objective map (library estimate).
-- [FBIS prep course outline](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-implementation-specialist-prep.pdf) — official training description; vendor lists 2-day ILT, 2-day vILT at 6 hours/day and 1-day on-demand with virtual labs. ****about 30–60 minutes**** to inspect (library estimate); account access and availability vary. It contains an apparent “Install Rails & Rack FlashArray” copy-edit error, not treated as FBIS scope.
-- [Objective-linked FBIS study PDF](https://support-be.purestorage.com/bundle/flashblade_implementation_specialist_fbis_11212024/raw/resource/enus/flashblade_implementation_specialist_fbis_11212024.pdf) — versioned source map; ****about 60–90 minutes**** for relevant objective tables (library estimate), not a current runbook.
-- [FlashBlade documentation index](https://support.everpuredata.com/p/flashblade) — ****about 30–60 minutes**** to locate exact model/release guidance (library estimate); this index is navigation only.
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Everpure Certified FlashBlade Implementation Specialist Prep — Academy page](https://customeracademy.purestorage.com/student/activity/2164787-certification-fbis) | Current official account-gated course route; use Everpure naming, noting the 2024 guide may use older “Pure Certified” branding. | PEAK catalog v3.12: ILT 2 days; vILT 2 days (“6 hours” also shown); on-demand 1 day. Confirm actual vILT hours and package. |
+| [FBIS prep course description](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-implementation-specialist-prep.pdf) | Official course outline for hardware installation/configuration/implementation. | Same catalog delivery estimates above; actual contact hours require confirmation. |
+| [FBIS study guide and objectives](https://support.everpuredata.com/r/certifications/flashblade-implementation-specialist-study-guide?contentId=ZFIagVmENb8RaI1SIv6ydQ) | Current product-version boundary and scope source; newly added questions reference Purity//FB 4.5.x, earlier relevant questions may remain. | About 45–90 minutes to annotate (library estimate). |
+| [PEAK course catalog v3.12](https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/peak-course-catalog.pdf) | On-demand access requires Skill Explore/Advantage when not subscribed; instructor-led dates and terms via account executive. | About 20–30 minutes to inspect the entry (library estimate). |
 
-**Study state:** Review required. Sources were checked for publication and scope; no hardware, privileged support task, installation or recovery procedure was executed.
+No exact third-party FBIS prep course was found. **VERIFY CURRENT** course access, version, model support and exam route directly with Everpure; no installation, upgrade or lab was executed here.

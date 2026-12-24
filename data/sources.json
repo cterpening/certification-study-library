@@ -116264,6 +116264,123 @@
         "PMP"
       ],
       "notes": "Current official credential page with exam, eligibility and preparation routes; volatile course-hour rules and access should be rechecked."
+    },
+    {
+      "id": "everpure-dsa-course-description",
+      "title": "Everpure Certified Data Storage Associate course description",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/data-storage-associate-course-description.pdf",
+      "publisher": "Everpure",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "DSA"
+      ],
+      "notes": "Official course description lists 5-hour on-demand, two-day ILT and two-day vILT at six hours/day, with virtual labs. Course/access terms may change."
+    },
+    {
+      "id": "everpure-global-enablement-certifications",
+      "title": "Everpure Global Enablement certifications",
+      "url": "https://www.everpuredata.com/partners/certifications.html",
+      "publisher": "Everpure",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "EVERPURE-FAAA-005",
+        "EVERPURE-FBAA-004",
+        "EVERPURE-FBAP-004"
+      ],
+      "notes": "Program overview says training is not generally required, recommends Platform Positioning before associate certifications, and lists free ExamStudio practice exams for FAAA, FBAA and FBAP. Global Enablement validity differs from PEAK IT certifications."
+    },
+    {
+      "id": "everpure-p1p-academy-course",
+      "title": "Everpure Certified Pure1 Professional Prep — Academy course page",
+      "url": "https://academy.purestorage.com/student/page/3767869-certification-pp",
+      "publisher": "Everpure Academy",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "partner-restricted",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "EVERPURE-PURE1-PROFESSIONAL"
+      ],
+      "notes": "Current course page published October 2026; eligible Skill Explore/Advantage customers and partners sign in. Credential page uses Certification-PP slug while library key is P1P; exact code equivalence is not documented."
+    },
+    {
+      "id": "everpure-p1p-course-description",
+      "title": "Everpure Certified Pure1 Professional Prep course description",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/pure1-professional-course-description.pdf",
+      "publisher": "Everpure",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "EVERPURE-PURE1-PROFESSIONAL"
+      ],
+      "notes": "Official on-demand course description states 2.5 hours and simulation labs; actual course access is restricted to eligible Academy customers/partners."
+    },
+    {
+      "id": "everpure-fasp-academy-course",
+      "title": "Everpure Certified FlashArray Storage Professional Prep — Academy page",
+      "url": "https://academy.purestorage.com/student/activity/2164505-certification-fasp",
+      "publisher": "Everpure Academy",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "partner-restricted",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "FASP"
+      ],
+      "notes": "Current exact FASP prep route for eligible Skill Explore/Advantage customers and partners; course/runtime detail needs sign-in."
+    },
+    {
+      "id": "everpure-fass-academy-course",
+      "title": "Everpure Certified FlashArray Support Specialist Prep — Academy page",
+      "url": "https://academy.purestorage.com/student/activity/2164788-certification-fass",
+      "publisher": "Everpure Academy",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "partner-restricted",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "FASS"
+      ],
+      "notes": "Current account-gated course page names the exact prep route. Conflicts with a PEAK overview that still says COMING SOON; confirm account availability."
+    },
+    {
+      "id": "everpure-fbis-academy-course",
+      "title": "Everpure Certified FlashBlade Implementation Specialist Prep — Academy page",
+      "url": "https://customeracademy.purestorage.com/student/activity/2164787-certification-fbis",
+      "publisher": "Everpure Academy",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "partner-restricted",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "FBIS"
+      ],
+      "notes": "Current account-gated exact FBIS prep route; Academy uses Everpure naming while older study-guide material may say Pure."
+    },
+    {
+      "id": "everpure-peak-course-catalog-v312",
+      "title": "Everpure PEAK course catalog v3.12",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/peak-course-catalog.pdf",
+      "publisher": "Everpure",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "FAIS",
+        "FASP",
+        "FASS",
+        "FBIS"
+      ],
+      "notes": "Official v3.12 catalog lists course modalities and hands-on labs; ILT/vILT duration notation is ambiguous (“2 days (6 hours)”). On-demand access requires eligible Skill Explore/Advantage; confirm contact hours and package."
     }
   ]
 }

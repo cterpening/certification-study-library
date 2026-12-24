@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified Pure1 Professional Study Guide
@@ -55,12 +55,12 @@ Treat a Pure1 fleet signal as evidence for investigation, not as a root-cause di
 
 ## Places to learn
 
-This is a curated starting point, not a complete list or a requirement to consume every resource. Times below are library reading estimates; the issuer did not publish a reliable course-duration total in the checked evidence.
+This is a curated starting point, not a complete list. Academy access requires eligible customer/partner credentials; the library key and Academy page slug are not proven identical exam codes.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Current issuer credential page](https://customeracademy.purestorage.com/student/activity/3767869-certification-pp) | Identity and short public role/scope summary. Check account and regional access. | About 20–30 minutes to annotate the public boundary (library estimate). |
-| [Everpure product documentation](https://support.everpuredata.com/p/pure1) | First-party technical reference; select the exact model, Purity/release and service entitlement. | About 45–75 minutes to locate relevant design sections (library estimate). |
-| [Issuer-linked guide](https://support.everpuredata.com/r/certifications/pure1-professional-study-guide) | Preparation material; its age and access limits are described above. | About 45–90 minutes to annotate (library estimate; issuer duration not published). |
+| [Everpure Certified Pure1 Professional Prep](https://academy.purestorage.com/student/page/3767869-certification-pp) | Current official Academy course page, published October 2026; eligible Everpure Skill Explore/Advantage customers and partners sign in. The page describes fleet health/capacity, lifecycle, security and AI-assisted automation. | 2.5 hours, official course description below. |
+| [Pure1 Professional course description](https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/pure1-professional-course-description.pdf) | Official on-demand course description includes simulation labs; actual course requires eligible Academy access. | 2.5 hours, issuer-stated. |
+| [Pure1 Professional study guide](https://support.everpuredata.com/r/certifications/pure1-professional-study-guide) | Official study material; latest-added questions reference Purity//FA 6.9, with earlier applicable questions remaining. Use current product docs for operational details. | About 45–90 minutes to annotate (library estimate). |
 
-**Unresolved gap:** P1P is the provider-row code while the Academy activity uses the Certification-PP slug; exact equivalence is unconfirmed. The public study guide’s latest-added questions cite Purity//FA 6.9, not a current product baseline. No live product, sizing calculator, exam or lab was accessed.
+The current Academy page uses a “Certification-PP” slug while this library key is P1P; exact code equivalence remains unconfirmed. **VERIFY CURRENT** eligibility, course package, exam route and product features directly with Everpure.

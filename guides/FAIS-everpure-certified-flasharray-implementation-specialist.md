@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: ai-generated-draft
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # FAIS Everpure Certified FlashArray Implementation Specialist Study Guide
@@ -116,10 +116,14 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 
 ## Places to learn
 
-This curated starting point is not a complete list. Choose one resource to fill a gap. You do not need to consume every resource. **VERIFY CURRENT** versions, access and timing.
+This is a curated starting point, not a complete list. Course access and account eligibility vary.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Official FAIS scope](https://customeracademy.purestorage.com/student/activity/2164533-certification-fais) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
-| [Everpure FlashArray block services](https://support.everpuredata.com/r/flasharray-block-services/flasharray-block-services) | Public documentation. Hands-on work requires an authorized environment. Trace a volume from the array to the host. Compare Fibre Channel, iSCSI and NVMe over Fabrics, then identify which layer supplies the filesystem. Architecture overview. Hardware installation and cabling vary by array model. | About 20–30 minutes for reading and a paper exercise (library estimate) |
-| [FlashArray and VMware native multipathing](https://support.everpuredata.com/r/user-guides-for-vmware-solutions/vmware-native-multipathing-plugin-nmp-configuration?tocId=3BWq151ib_c7Ect_fd~v1A) | Public documentation. Hands-on work requires an authorized environment. Compare host initiator logins with controller connectivity before and after a maintenance rehearsal. Explain why uneven I/O alone may be normal under latency-based path selection. VMware-specific settings. Confirm host version, supported path policy and storage protocol before applying changes. | About 30–45 minutes for reading and a paper exercise (library estimate) |
+| [Everpure Certified FlashArray Implementation Specialist Prep](https://customeracademy.purestorage.com/student/activity/2164533-certification-fais) | Current official Academy route for eligible Skill Explore/Advantage customers and partners. It links the study guide and prep course; sign-in required. | See current PEAK catalog modalities below; confirm in Academy. |
+| [FlashArray Implementation Specialist course description](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-implementation-specialist-prep.pdf) | Official course outline; demonstrations and live-equipment lab scope are listed. The catalog has an ambiguous vILT duration notation. | ILT 2 days; vILT 2 days (“6 hours” also shown); on-demand 1 day, catalog-stated. Confirm actual contact hours. |
+| [PEAK Certification course catalog v3.12](https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/peak-course-catalog.pdf) | Current official catalog explains Academy/subscription and instructor-led access routes. | About 20–30 minutes to inspect the course entry (library estimate). |
+
+No exact third-party FAIS prep course was found. Use current FlashArray documentation for model/release-specific procedures; no lab was executed here.
+
+**VERIFY CURRENT** account eligibility, course modality, access term, live enrollment and hardware/release details with Everpure.

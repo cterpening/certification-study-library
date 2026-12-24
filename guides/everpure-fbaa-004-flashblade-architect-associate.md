@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified FlashBlade Architect Associate Study Guide
@@ -55,12 +55,12 @@ Translate the public role summary into a decision checklist: identify the worklo
 
 ## Places to learn
 
-This is a curated starting point, not a complete list or a requirement to consume every resource. Times below are library reading estimates; the issuer did not publish a reliable course-duration total in the checked evidence.
+This is a curated starting point, not a complete list. Confirm current edition and account access before relying on guide-referenced courses.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Current issuer credential page](https://www.everpuredata.com/partners/certifications/flashblade-architect-associate.html) | Identity and short public role/scope summary. Check account and regional access. | About 20–30 minutes to annotate the public boundary (library estimate). |
-| [Everpure product documentation](https://support.everpuredata.com/p/flashblade) | First-party technical reference; select the exact model, Purity/release and service entitlement. | About 45–75 minutes to locate relevant design sections (library estimate). |
-| [Issuer-linked guide](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-architect-associate-exam-guide.pdf) | Preparation material; its age and access limits are described above. | About 45–90 minutes to annotate (library estimate; issuer duration not published). |
+| [Current FlashBlade Architect Associate credential page (FBAA_004)](https://www.everpuredata.com/partners/certifications/flashblade-architect-associate.html) | Official public identity and recommended route; region-specific listing. Platform Positioning is recommended before associate credentials, not stated as mandatory. | About 20–30 minutes for the public boundary (library estimate). |
+| [FBAA_004 exam guide](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-architect-associate-exam-guide.pdf) | Official version-specific guide recommends four-hour Pure Core Portfolio, FlashBlade Architect Associate ILT, and a one-hour FlashBlade//E Differences course. The architect ILT is not described as an exam-prep course; verify current catalog and account availability. | Pure Core Portfolio: 4h; FlashBlade//E Differences: 1h; issuer guide-stated. |
+| [Everpure Global Enablement certifications](https://www.everpuredata.com/partners/certifications.html) | Official page lists a free FBAA practice exam in ExamStudio. No exam items are reproduced. | Not stated. |
 
-**Unresolved gap:** Current page identifies FBAA_004. Public guide is older and uses earlier Pure-branded hardware references; use its outline only as dated context and verify product models and entitlements. Platform Positioning is recommended, not a stated prerequisite. No live product, sizing calculator, exam or lab was accessed.
+No exact third-party FBAA_004 prep course was found. **VERIFY CURRENT** regional listing, training availability, edition, and practice access with Everpure.

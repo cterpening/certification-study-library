@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified FlashArray Architect Professional Study Guide
@@ -55,12 +55,12 @@ Translate the public role summary into a decision checklist: identify the worklo
 
 ## Places to learn
 
-This is a curated starting point, not a complete list or a requirement to consume every resource. Times below are library reading estimates; the issuer did not publish a reliable course-duration total in the checked evidence.
+This is a curated starting point, not a complete list. Current detailed exam-guide links may require account access, and dated examples should not be treated as current product instructions.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Current issuer credential page](https://www.everpuredata.com/partners/certifications/flasharray-architect-professional.html) | Identity and short public role/scope summary. Check account and regional access. | About 20–30 minutes to annotate the public boundary (library estimate). |
-| [Everpure product documentation](https://support.everpuredata.com/p/flasharray) | First-party technical reference; select the exact model, Purity/release and service entitlement. | About 45–75 minutes to locate relevant design sections (library estimate). |
-| [Issuer-linked guide](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-architect-professional-exam-guide.pdf) | Preparation material; its age and access limits are described above. | About 45–90 minutes to annotate (library estimate; issuer duration not published). |
+| [Current FlashArray Architect Professional credential page (FAAP_004)](https://www.everpuredata.com/partners/certifications/flasharray-architect-professional.html) | Public role and credential identity. The issuer recommends FlashArray Architect Associate first; it is not stated as a mandatory prerequisite. | About 20–30 minutes for the public boundary (library estimate). |
+| [FAAP_004 exam guide](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-architect-professional-exam-guide.pdf) | Official version-specific prep material; public PDF is 2024-era, while the current page links a newer account-gated guide. Use current product docs for changing models/features. | About 45–90 minutes to annotate (library estimate; issuer runtime not stated). |
+| FlashArray Architect Associate learning route | The FAAP_004 guide references the associate instructor-led course and recommends the Associate credential before this level. This is progression context, not a separate FAAP exam-prep course. | Runtime not established for this credential route. |
 
-**Unresolved gap:** The current page identifies FAAP_004 and presales architecture, integration and positioning of scalable FlashArray solutions. The linked public guide is 2024-era; it does not establish current exam logistics. Associate certification is strongly recommended, not confirmed mandatory. No live product, sizing calculator, exam or lab was accessed.
+No separate exact third-party or public FAAP_004 prep course was verified. **VERIFY CURRENT** exam-guide edition, course route, eligibility and product details directly with Everpure.

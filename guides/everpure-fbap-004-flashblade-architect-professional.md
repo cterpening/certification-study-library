@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified FlashBlade Architect Professional Study Guide
@@ -55,12 +55,12 @@ Translate the public role summary into a decision checklist: identify the worklo
 
 ## Places to learn
 
-This is a curated starting point, not a complete list or a requirement to consume every resource. Times below are library reading estimates; the issuer did not publish a reliable course-duration total in the checked evidence.
+This is a curated starting point, not a complete list. Product examples in the 2024 guide are version-sensitive.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Current issuer credential page](https://www.everpuredata.com/partners/certifications/flashblade-architect-professional.html) | Identity and short public role/scope summary. Check account and regional access. | About 20–30 minutes to annotate the public boundary (library estimate). |
-| [Everpure product documentation](https://support.everpuredata.com/p/flashblade) | First-party technical reference; select the exact model, Purity/release and service entitlement. | About 45–75 minutes to locate relevant design sections (library estimate). |
-| [Issuer-linked guide](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-architect-professional-exam-guide.pdf) | Preparation material; its age and access limits are described above. | About 45–90 minutes to annotate (library estimate; issuer duration not published). |
+| [Current FlashBlade Architect Professional credential page (FBAP_004)](https://www.everpuredata.com/partners/certifications/flashblade-architect-professional.html) | Public identity and recommended FlashBlade Architect Associate progression; this is not stated as a mandatory prerequisite. | About 20–30 minutes for the public boundary (library estimate). |
+| [FBAP_004 exam guide](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-architect-professional-exam-guide.pdf) | Official version-specific guide, last updated 2024-07-25 per issuer page/research. It references associate-level training and product docs; no separate FBAP prep course was substantiated. Confirm model/release details with current docs. | About 45–90 minutes to annotate (library estimate; issuer runtime not stated). |
+| [Everpure Global Enablement certifications](https://www.everpuredata.com/partners/certifications.html) | Official program page lists a free FBAP practice exam via ExamStudio. Do not reproduce practice items. | Not stated. |
 
-**Unresolved gap:** The current page identifies FBAP_004; public guide is older Pure-branded supplementary topic context. Current hardware examples and exam contract need issuer confirmation. Associate certification is recommended, not proven mandatory. No live product, sizing calculator, exam or lab was accessed.
+No exact third-party FBAP_004 prep course was found. **VERIFY CURRENT** exam-guide edition, course access and product examples directly with Everpure.

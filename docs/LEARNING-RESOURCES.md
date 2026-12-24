@@ -7095,59 +7095,62 @@ This is a curated starting point, not a complete list of worthwhile resources. P
 
 Resource details from the [DSA guide](../guides/DSA-everpure-certified-data-storage-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list of worthwhile resources. Provider-authored resources are linked for discovery; no course enrollment, exam booking, product access or lab activity was performed.
+This is a curated starting point, not a complete list. Account eligibility and delivery details may vary by customer, partner or employee route.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Everpure Data Storage Associate study guide](https://support.everpuredata.com/r/certifications/data-storage-associate-study-guide) | Public issuer guide and prep route. On-demand training is described as no-charge with an Everpure Academy login; ILT/vILT registration is through a Partner or Channel Account Manager. | No public course duration stated; use the guide’s course listing to confirm access. |
-| [DSA exam objectives and documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-dsa-certification) | Public weighted objective table; domain weights in this guide match the issuer page. | About 60–90 minutes to annotate the six domains (library estimate). |
-| [Everpure study resources for DSA](https://support.everpuredata.com/r/certifications/study-resources-for-the-dsa-certification) | Issuer resource page links account-gated prep and supporting material. Course enrollment and eligibility depend on issuer route. | About 30–60 minutes to compare available options (library estimate). |
+| [Everpure Certified Data Storage Associate Prep Course](https://support.everpuredata.com/r/certifications/study-resources-for-the-dsa-certification?contentId=jf3Ce2JuV_FzNDeZrJsSgQ) | Official on-demand, instructor-led and virtual instructor-led options; course details require an eligible Everpure Academy sign-in. The public guide says on-demand access is currently no-charge. | See delivery options below. |
+| [DSA course description](https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/data-storage-associate-course-description.pdf) | Official course description lists virtual labs and three modalities. Access terms should be checked in Academy. | 5h on-demand; 2-day ILT or vILT at 6h/day, issuer-stated. |
+| [DSA exam objectives and documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-dsa-certification) | Public weighted objective table and reference docs. | About 60–90 minutes to annotate the six domains (library estimate). |
 
-**Unresolved limits:** The issuer objective page can change; exam logistics and regional availability were not tested. The practices above are original study exercises, not validated product procedures. Check the current issuer guide and product documentation before relying on a version-sensitive detail.
+No exact third-party DSA prep course was found. Use the current objective map for scope and selected product documentation for a specific learning gap.
+
+**VERIFY CURRENT** course availability, no-charge account access, delivery and exam logistics directly with Everpure.
 
 ### FASP — Everpure Certified FlashArray Storage Professional
 
 Resource details from the [FASP guide](../guides/FASP-everpure-certified-flasharray-storage-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list of worthwhile resources. Provider-authored resources are linked for discovery; no course enrollment, exam booking, product access or lab activity was performed.
+This is a curated starting point, not a complete list. Exact delivery and account terms can change.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Everpure FlashArray Storage Professional study guide](https://support.everpuredata.com/r/certifications/flasharray-storage-professional-study-guide) | Public issuer guide. Latest-added questions use Purity//FA 6.11.x; older questions remain where applicable. | About 45–90 minutes to annotate (library estimate; issuer runtime not stated). |
-| [FASP exam objectives and documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flasharray-storage-professional-certification) | Public weighted objective table and product references. | About 60–90 minutes to map the five domains and identify older versioned references (library estimate). |
-| [FlashArray Storage Professional prep course](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-storage-professional-prep.pdf) | Official course description; supplementary learning, not exam blueprint. Academy access/eligibility and current enrollment were not checked. | Use the issuer-published course duration on the current listing; confirm before enrollment. |
+| [FlashArray Storage Professional Prep](https://academy.purestorage.com/student/activity/2164505-certification-fasp) | Official Academy course for eligible Skill Explore/Advantage customers and partners. Account sign-in required; course covers installation, configuration, optimization and troubleshooting. | See catalog modalities below; actual hours should be confirmed in Academy. |
+| [FASP course description](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-storage-professional-prep.pdf) | Official course description; supplementary to the current objective map. | ILT 2 days; vILT 2 days (“6 hours” also shown); on-demand 1 day, catalog-stated. Confirm total vILT hours. |
+| [PEAK course catalog v3.12](https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/peak-course-catalog.pdf) | Official catalog says on-demand requires Everpure Skill Explore/Advantage if the learner lacks a subscription; ILT may be standalone or exam-bundled. | About 20–30 minutes for the course entry (library estimate). |
+| [Current FASP study guide](https://support.everpuredata.com/r/certifications/flasharray-storage-professional-study-guide?contentId=QuNLowOk2QIfEXNND44AEg) | Official guide says newly added questions use Purity//FA 6.11.x; earlier applicable questions may remain. | About 45–90 minutes to annotate (library estimate). |
 
-**Unresolved limits:** The issuer objective page can change; exam logistics and regional availability were not tested. The practices above are original study exercises, not validated product procedures. Check the current issuer guide and product documentation before relying on a version-sensitive detail.
+No exact third-party FASP prep course was found. **VERIFY CURRENT** exam edition, course access, vILT duration and product release details directly with Everpure.
 
 ### FASS — Everpure Certified FlashArray Support Specialist
 
 Resource details from the [FASS guide](../guides/FASS-everpure-certified-flasharray-support-specialist.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list or a requirement to consume every resource. Course access and current availability vary by account and region.
+This is a curated starting point, not a complete list. Official sources disagree about whether the prep route is generally available.
 
-- [Official FASS exam objectives](https://support.everpuredata.com/r/certifications/fass-exam-objectives-and-commonly-referenced-documentation) — public scope authority; about 60–90 minutes to annotate the published domains (library estimate).
-- [Official FASS study guide](https://support.everpuredata.com/r/certifications/flasharray-support-specialist-study-guide) — issuer preparation references and version notes; about 45–90 minutes to compare its guidance with the objective map (library estimate).
-- [FASS study resources](https://support.everpuredata.com/r/certifications/study-resources-for-flasharray-support-specialist-certification?contentId=AR6wDRuQfs_oYgLj3OVLVQ) — about 20–30 minutes to compare options (library estimate). The PEAK overview says “COMING SOON,” while the 2026 PEAK catalog lists modalities; confirm current account access.
-- [FASS prep course outline](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-support-specialist-prep.pdf) — official course description, not blueprint; vendor lists 2-day ILT, 2-day vILT and 1-day on-demand options with virtual labs. about 30–60 minutes to inspect (library estimate); availability remains unresolved.
-- [ActiveCluster documentation](https://support.everpuredata.com/r/activecluster/activecluster-02) and [ActiveDR documentation](https://support.everpuredata.com/r/activedr/activedr-landing-page?contentId=cmfh3r8kppMi_tsutM84Zg) — about 45–90 minutes for relevant overview and requirements (library estimate).
-- [FlashArray QoS documentation](https://support.everpuredata.com/r/troubleshooting-for-vmware-solutions/quality-of-service-qos-on-the-everpure-flasharray?contentId=yUzfTISGoTfYmzgihnnwGw) — **about 20–40 minutes** (library estimate).
-- [Product documentation index](https://support.everpuredata.com/p/flasharray) — about 30–60 minutes to locate the exact current technical page for a subtopic (library estimate); the index is navigation, not technical evidence by itself.
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Everpure Certified FlashArray Support Specialist Prep — Academy page](https://academy.purestorage.com/student/activity/2164788-certification-fass) | Current account-gated exact course route; eligible Skill Explore/Advantage customers and partners sign in. | PEAK catalog v3.12: ILT 2 days; vILT 2 days (“6 hours” also shown); on-demand 1 day. Confirm actual vILT hours and access. |
+| [FASS study resources](https://support.everpuredata.com/r/certifications/study-resources-for-flasharray-support-specialist-certification?contentId=AR6wDRuQfs_oYgLj3OVLVQ) | Points to Academy course options, study guide, product knowledge, community and webinars. | About 20–30 minutes to compare options (library estimate). |
+| [PEAK cert-prep overview](https://support.everpuredata.com/r/certifications/peak-certification-cert-prep-training-and-study-guide-overview?contentId=v39rCiQGr5Xt7CrO11Pp5A) | Still labels FASS prep “COMING SOON,” conflicting with catalog and Academy page. Treat availability as unconfirmed until the learner checks their account. | About 10–15 minutes to inspect (library estimate). |
+| [Current FASS study guide](https://support.everpuredata.com/r/certifications/flasharray-support-specialist-study-guide?contentId=Emo2y0i8OZ0pG1eOf9_C6A) | Latest-added questions reference Purity//FA 6.11.x; use current product docs for operational troubleshooting. | About 45–90 minutes to annotate (library estimate). |
 
-**Study state:** Review required. Sources were checked for publication and scope; no hardware, privileged support task, installation or recovery procedure was executed.
+No exact third-party FASS prep course was found. **VERIFY CURRENT** course availability, account eligibility, release applicability and support procedures directly with Everpure.
 
 ### FBIS — Everpure Certified FlashBlade Implementation Specialist
 
 Resource details from the [FBIS guide](../guides/FBIS-everpure-certified-flashblade-implementation-specialist.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
-This is a curated starting point, not a complete list or a requirement to consume every resource. Course access and current availability vary by account and region.
+This is a curated starting point, not a complete list. Academy access and live course terms vary by account and region.
 
-- [Official FBIS exam objectives](https://support.everpuredata.com/r/certifications/fbis-exam-objectives-and-commonly-referenced-documentation) — public scope authority; ****about 60–90 minutes**** to annotate the published domains (library estimate).
-- [Official FBIS study guide](https://support.everpuredata.com/r/certifications/flashblade-implementation-specialist-study-guide) — issuer preparation references and version notes; ****about 45–90 minutes**** to compare its guidance with the objective map (library estimate).
-- [FBIS prep course outline](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-implementation-specialist-prep.pdf) — official training description; vendor lists 2-day ILT, 2-day vILT at 6 hours/day and 1-day on-demand with virtual labs. ****about 30–60 minutes**** to inspect (library estimate); account access and availability vary. It contains an apparent “Install Rails & Rack FlashArray” copy-edit error, not treated as FBIS scope.
-- [Objective-linked FBIS study PDF](https://support-be.purestorage.com/bundle/flashblade_implementation_specialist_fbis_11212024/raw/resource/enus/flashblade_implementation_specialist_fbis_11212024.pdf) — versioned source map; ****about 60–90 minutes**** for relevant objective tables (library estimate), not a current runbook.
-- [FlashBlade documentation index](https://support.everpuredata.com/p/flashblade) — ****about 30–60 minutes**** to locate exact model/release guidance (library estimate); this index is navigation only.
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Everpure Certified FlashBlade Implementation Specialist Prep — Academy page](https://customeracademy.purestorage.com/student/activity/2164787-certification-fbis) | Current official account-gated course route; use Everpure naming, noting the 2024 guide may use older “Pure Certified” branding. | PEAK catalog v3.12: ILT 2 days; vILT 2 days (“6 hours” also shown); on-demand 1 day. Confirm actual vILT hours and package. |
+| [FBIS prep course description](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-implementation-specialist-prep.pdf) | Official course outline for hardware installation/configuration/implementation. | Same catalog delivery estimates above; actual contact hours require confirmation. |
+| [FBIS study guide and objectives](https://support.everpuredata.com/r/certifications/flashblade-implementation-specialist-study-guide?contentId=ZFIagVmENb8RaI1SIv6ydQ) | Current product-version boundary and scope source; newly added questions reference Purity//FB 4.5.x, earlier relevant questions may remain. | About 45–90 minutes to annotate (library estimate). |
+| [PEAK course catalog v3.12](https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/peak-course-catalog.pdf) | On-demand access requires Skill Explore/Advantage when not subscribed; instructor-led dates and terms via account executive. | About 20–30 minutes to inspect the entry (library estimate). |
 
-**Study state:** Review required. Sources were checked for publication and scope; no hardware, privileged support task, installation or recovery procedure was executed.
+No exact third-party FBIS prep course was found. **VERIFY CURRENT** course access, version, model support and exam route directly with Everpure; no installation, upgrade or lab was executed here.
 
 ### FBSP — Everpure Certified FlashBlade Storage Professional
 
@@ -10215,6 +10218,92 @@ This is a curated starting point, not a complete list. Course access and outline
 No exact Pluralsight PMI-SP path or Sander van Vugt match was found. Avoid older five-day provider courses explicitly based on PMBOK 6 unless the provider confirms current ECO alignment.
 
 **VERIFY CURRENT** ECO, course availability, enrollment dates, assessment and regional terms directly with PMI and FAU.
+
+### EVERPURE-FAAA-005 — Everpure Certified FlashArray Architect Associate
+
+Resource details from the [EVERPURE-FAAA-005 guide](../guides/everpure-faaa-005-flasharray-architect-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Keep the current FAAA_005 identity separate from older FAAA_004 materials.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Current FlashArray Architect Associate credential page (FAAA_005)](https://www.everpuredata.com/partners/certifications/flasharray-architect-associate.html) | Public identity and recommended route. The current exam guide linked from the page requires account access; the publicly indexed FAAA_004 PDF is a different exam ID and is excluded. | About 20–30 minutes to review the public page (library estimate). |
+| [Everpure Global Enablement certifications](https://www.everpuredata.com/partners/certifications.html) | Official program page says training is not generally required, recommends Platform Positioning before associate exams, and lists a free FAAA practice exam. Practice exam access is via ExamStudio; do not reproduce its items. | Not stated. |
+| Pure Core Portfolio and FlashArray Architect Associate instructor-led training | The official FAAA_005 exam guide recommends these as learning routes; the architect course is not described as an exam-prep course. Pure Core Portfolio is self-paced. Confirm current catalog, account access and schedule. | Pure Core Portfolio: 4 hours, guide-stated; architect ILT duration not public here. |
+
+No exact third-party FAAA_005 course was verified. **VERIFY CURRENT** exam-guide access, course availability, program terms and practice-exam access with Everpure.
+
+### EVERPURE-FAAP-004 — Everpure Certified FlashArray Architect Professional
+
+Resource details from the [EVERPURE-FAAP-004 guide](../guides/everpure-faap-004-flasharray-architect-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Current detailed exam-guide links may require account access, and dated examples should not be treated as current product instructions.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Current FlashArray Architect Professional credential page (FAAP_004)](https://www.everpuredata.com/partners/certifications/flasharray-architect-professional.html) | Public role and credential identity. The issuer recommends FlashArray Architect Associate first; it is not stated as a mandatory prerequisite. | About 20–30 minutes for the public boundary (library estimate). |
+| [FAAP_004 exam guide](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-architect-professional-exam-guide.pdf) | Official version-specific prep material; public PDF is 2024-era, while the current page links a newer account-gated guide. Use current product docs for changing models/features. | About 45–90 minutes to annotate (library estimate; issuer runtime not stated). |
+| FlashArray Architect Associate learning route | The FAAP_004 guide references the associate instructor-led course and recommends the Associate credential before this level. This is progression context, not a separate FAAP exam-prep course. | Runtime not established for this credential route. |
+
+No separate exact third-party or public FAAP_004 prep course was verified. **VERIFY CURRENT** exam-guide edition, course route, eligibility and product details directly with Everpure.
+
+### EVERPURE-FBAA-004 — Everpure Certified FlashBlade Architect Associate
+
+Resource details from the [EVERPURE-FBAA-004 guide](../guides/everpure-fbaa-004-flashblade-architect-associate.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Confirm current edition and account access before relying on guide-referenced courses.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Current FlashBlade Architect Associate credential page (FBAA_004)](https://www.everpuredata.com/partners/certifications/flashblade-architect-associate.html) | Official public identity and recommended route; region-specific listing. Platform Positioning is recommended before associate credentials, not stated as mandatory. | About 20–30 minutes for the public boundary (library estimate). |
+| [FBAA_004 exam guide](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-architect-associate-exam-guide.pdf) | Official version-specific guide recommends four-hour Pure Core Portfolio, FlashBlade Architect Associate ILT, and a one-hour FlashBlade//E Differences course. The architect ILT is not described as an exam-prep course; verify current catalog and account availability. | Pure Core Portfolio: 4h; FlashBlade//E Differences: 1h; issuer guide-stated. |
+| [Everpure Global Enablement certifications](https://www.everpuredata.com/partners/certifications.html) | Official page lists a free FBAA practice exam in ExamStudio. No exam items are reproduced. | Not stated. |
+
+No exact third-party FBAA_004 prep course was found. **VERIFY CURRENT** regional listing, training availability, edition, and practice access with Everpure.
+
+### EVERPURE-FBAP-004 — Everpure Certified FlashBlade Architect Professional
+
+Resource details from the [EVERPURE-FBAP-004 guide](../guides/everpure-fbap-004-flashblade-architect-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Product examples in the 2024 guide are version-sensitive.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Current FlashBlade Architect Professional credential page (FBAP_004)](https://www.everpuredata.com/partners/certifications/flashblade-architect-professional.html) | Public identity and recommended FlashBlade Architect Associate progression; this is not stated as a mandatory prerequisite. | About 20–30 minutes for the public boundary (library estimate). |
+| [FBAP_004 exam guide](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-architect-professional-exam-guide.pdf) | Official version-specific guide, last updated 2024-07-25 per issuer page/research. It references associate-level training and product docs; no separate FBAP prep course was substantiated. Confirm model/release details with current docs. | About 45–90 minutes to annotate (library estimate; issuer runtime not stated). |
+| [Everpure Global Enablement certifications](https://www.everpuredata.com/partners/certifications.html) | Official program page lists a free FBAP practice exam via ExamStudio. Do not reproduce practice items. | Not stated. |
+
+No exact third-party FBAP_004 prep course was found. **VERIFY CURRENT** exam-guide edition, course access and product examples directly with Everpure.
+
+### EVERPURE-PURE1-PROFESSIONAL — Everpure Certified Pure1 Professional
+
+Resource details from the [EVERPURE-PURE1-PROFESSIONAL guide](../guides/everpure-pure1-professional-pure1-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Academy access requires eligible customer/partner credentials; the library key and Academy page slug are not proven identical exam codes.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Everpure Certified Pure1 Professional Prep](https://academy.purestorage.com/student/page/3767869-certification-pp) | Current official Academy course page, published October 2026; eligible Everpure Skill Explore/Advantage customers and partners sign in. The page describes fleet health/capacity, lifecycle, security and AI-assisted automation. | 2.5 hours, official course description below. |
+| [Pure1 Professional course description](https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/pure1-professional-course-description.pdf) | Official on-demand course description includes simulation labs; actual course requires eligible Academy access. | 2.5 hours, issuer-stated. |
+| [Pure1 Professional study guide](https://support.everpuredata.com/r/certifications/pure1-professional-study-guide) | Official study material; latest-added questions reference Purity//FA 6.9, with earlier applicable questions remaining. Use current product docs for operational details. | About 45–90 minutes to annotate (library estimate). |
+
+The current Academy page uses a “Certification-PP” slug while this library key is P1P; exact code equivalence remains unconfirmed. **VERIFY CURRENT** eligibility, course package, exam route and product features directly with Everpure.
+
+### FAIS — Everpure Certified FlashArray Implementation Specialist
+
+Resource details from the [FAIS guide](../guides/FAIS-everpure-certified-flasharray-implementation-specialist.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+This is a curated starting point, not a complete list. Course access and account eligibility vary.
+
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Everpure Certified FlashArray Implementation Specialist Prep](https://customeracademy.purestorage.com/student/activity/2164533-certification-fais) | Current official Academy route for eligible Skill Explore/Advantage customers and partners. It links the study guide and prep course; sign-in required. | See current PEAK catalog modalities below; confirm in Academy. |
+| [FlashArray Implementation Specialist course description](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-implementation-specialist-prep.pdf) | Official course outline; demonstrations and live-equipment lab scope are listed. The catalog has an ambiguous vILT duration notation. | ILT 2 days; vILT 2 days (“6 hours” also shown); on-demand 1 day, catalog-stated. Confirm actual contact hours. |
+| [PEAK Certification course catalog v3.12](https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/peak-course-catalog.pdf) | Current official catalog explains Academy/subscription and instructor-led access routes. | About 20–30 minutes to inspect the course entry (library estimate). |
+
+No exact third-party FAIS prep course was found. Use current FlashArray documentation for model/release-specific procedures; no lab was executed here.
+
+**VERIFY CURRENT** account eligibility, course modality, access term, live enrollment and hardware/release details with Everpure.
 
 ## AWS
 

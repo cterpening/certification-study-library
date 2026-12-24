@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified FlashArray Support Specialist Study Guide
@@ -155,14 +155,13 @@ ActiveCluster is synchronous active-active replication for stretched pods; Activ
 
 ## Places to learn
 
-This is a curated starting point, not a complete list or a requirement to consume every resource. Course access and current availability vary by account and region.
+This is a curated starting point, not a complete list. Official sources disagree about whether the prep route is generally available.
 
-- [Official FASS exam objectives](https://support.everpuredata.com/r/certifications/fass-exam-objectives-and-commonly-referenced-documentation) — public scope authority; about 60–90 minutes to annotate the published domains (library estimate).
-- [Official FASS study guide](https://support.everpuredata.com/r/certifications/flasharray-support-specialist-study-guide) — issuer preparation references and version notes; about 45–90 minutes to compare its guidance with the objective map (library estimate).
-- [FASS study resources](https://support.everpuredata.com/r/certifications/study-resources-for-flasharray-support-specialist-certification?contentId=AR6wDRuQfs_oYgLj3OVLVQ) — about 20–30 minutes to compare options (library estimate). The PEAK overview says “COMING SOON,” while the 2026 PEAK catalog lists modalities; confirm current account access.
-- [FASS prep course outline](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-support-specialist-prep.pdf) — official course description, not blueprint; vendor lists 2-day ILT, 2-day vILT and 1-day on-demand options with virtual labs. about 30–60 minutes to inspect (library estimate); availability remains unresolved.
-- [ActiveCluster documentation](https://support.everpuredata.com/r/activecluster/activecluster-02) and [ActiveDR documentation](https://support.everpuredata.com/r/activedr/activedr-landing-page?contentId=cmfh3r8kppMi_tsutM84Zg) — about 45–90 minutes for relevant overview and requirements (library estimate).
-- [FlashArray QoS documentation](https://support.everpuredata.com/r/troubleshooting-for-vmware-solutions/quality-of-service-qos-on-the-everpure-flasharray?contentId=yUzfTISGoTfYmzgihnnwGw) — **about 20–40 minutes** (library estimate).
-- [Product documentation index](https://support.everpuredata.com/p/flasharray) — about 30–60 minutes to locate the exact current technical page for a subtopic (library estimate); the index is navigation, not technical evidence by itself.
+| Resource | Access | Estimated time |
+|---|---|---|
+| [Everpure Certified FlashArray Support Specialist Prep — Academy page](https://academy.purestorage.com/student/activity/2164788-certification-fass) | Current account-gated exact course route; eligible Skill Explore/Advantage customers and partners sign in. | PEAK catalog v3.12: ILT 2 days; vILT 2 days (“6 hours” also shown); on-demand 1 day. Confirm actual vILT hours and access. |
+| [FASS study resources](https://support.everpuredata.com/r/certifications/study-resources-for-flasharray-support-specialist-certification?contentId=AR6wDRuQfs_oYgLj3OVLVQ) | Points to Academy course options, study guide, product knowledge, community and webinars. | About 20–30 minutes to compare options (library estimate). |
+| [PEAK cert-prep overview](https://support.everpuredata.com/r/certifications/peak-certification-cert-prep-training-and-study-guide-overview?contentId=v39rCiQGr5Xt7CrO11Pp5A) | Still labels FASS prep “COMING SOON,” conflicting with catalog and Academy page. Treat availability as unconfirmed until the learner checks their account. | About 10–15 minutes to inspect (library estimate). |
+| [Current FASS study guide](https://support.everpuredata.com/r/certifications/flasharray-support-specialist-study-guide?contentId=Emo2y0i8OZ0pG1eOf9_C6A) | Latest-added questions reference Purity//FA 6.11.x; use current product docs for operational troubleshooting. | About 45–90 minutes to annotate (library estimate). |
 
-**Study state:** Review required. Sources were checked for publication and scope; no hardware, privileged support task, installation or recovery procedure was executed.
+No exact third-party FASS prep course was found. **VERIFY CURRENT** course availability, account eligibility, release applicability and support procedures directly with Everpure.

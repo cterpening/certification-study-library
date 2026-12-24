@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified FlashArray Architect Associate Study Guide
@@ -55,11 +55,12 @@ Translate the public role summary into a decision checklist: identify the worklo
 
 ## Places to learn
 
-This is a curated starting point, not a complete list or a requirement to consume every resource. Times below are library reading estimates; the issuer did not publish a reliable course-duration total in the checked evidence.
+This is a curated starting point, not a complete list. Keep the current FAAA_005 identity separate from older FAAA_004 materials.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Current issuer credential page](https://www.everpuredata.com/partners/certifications/flasharray-architect-associate.html) | Identity and short public role/scope summary. Check account and regional access. | About 20–30 minutes to annotate the public boundary (library estimate). |
-| [Everpure product documentation](https://support.everpuredata.com/p/flasharray) | First-party technical reference; select the exact model, Purity/release and service entitlement. | About 45–75 minutes to locate relevant design sections (library estimate). |
+| [Current FlashArray Architect Associate credential page (FAAA_005)](https://www.everpuredata.com/partners/certifications/flasharray-architect-associate.html) | Public identity and recommended route. The current exam guide linked from the page requires account access; the publicly indexed FAAA_004 PDF is a different exam ID and is excluded. | About 20–30 minutes to review the public page (library estimate). |
+| [Everpure Global Enablement certifications](https://www.everpuredata.com/partners/certifications.html) | Official program page says training is not generally required, recommends Platform Positioning before associate exams, and lists a free FAAA practice exam. Practice exam access is via ExamStudio; do not reproduce its items. | Not stated. |
+| Pure Core Portfolio and FlashArray Architect Associate instructor-led training | The official FAAA_005 exam guide recommends these as learning routes; the architect course is not described as an exam-prep course. Pure Core Portfolio is self-paced. Confirm current catalog, account access and schedule. | Pure Core Portfolio: 4 hours, guide-stated; architect ILT duration not public here. |
 
-**Unresolved gap:** The current page identifies FAAA_005 and scope around identifying, qualifying and architecting FlashArray solutions, architecture, Evergreen, Pure1 and positioning. Current linked exam guide is access-controlled. Public FAAA_004 PDF is a different ID and is excluded from current scope. No live product, sizing calculator, exam or lab was accessed.
+No exact third-party FAAA_005 course was verified. **VERIFY CURRENT** exam-guide access, course availability, program terms and practice-exam access with Everpure.

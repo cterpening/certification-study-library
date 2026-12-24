@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified Data Storage Associate Study Guide
@@ -124,12 +124,14 @@ A host includes compute, operating system, adapters, driver and multipath behavi
 
 ## Places to learn
 
-This is a curated starting point, not a complete list of worthwhile resources. Provider-authored resources are linked for discovery; no course enrollment, exam booking, product access or lab activity was performed.
+This is a curated starting point, not a complete list. Account eligibility and delivery details may vary by customer, partner or employee route.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Everpure Data Storage Associate study guide](https://support.everpuredata.com/r/certifications/data-storage-associate-study-guide) | Public issuer guide and prep route. On-demand training is described as no-charge with an Everpure Academy login; ILT/vILT registration is through a Partner or Channel Account Manager. | No public course duration stated; use the guide’s course listing to confirm access. |
-| [DSA exam objectives and documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-dsa-certification) | Public weighted objective table; domain weights in this guide match the issuer page. | About 60–90 minutes to annotate the six domains (library estimate). |
-| [Everpure study resources for DSA](https://support.everpuredata.com/r/certifications/study-resources-for-the-dsa-certification) | Issuer resource page links account-gated prep and supporting material. Course enrollment and eligibility depend on issuer route. | About 30–60 minutes to compare available options (library estimate). |
+| [Everpure Certified Data Storage Associate Prep Course](https://support.everpuredata.com/r/certifications/study-resources-for-the-dsa-certification?contentId=jf3Ce2JuV_FzNDeZrJsSgQ) | Official on-demand, instructor-led and virtual instructor-led options; course details require an eligible Everpure Academy sign-in. The public guide says on-demand access is currently no-charge. | See delivery options below. |
+| [DSA course description](https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/data-storage-associate-course-description.pdf) | Official course description lists virtual labs and three modalities. Access terms should be checked in Academy. | 5h on-demand; 2-day ILT or vILT at 6h/day, issuer-stated. |
+| [DSA exam objectives and documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-dsa-certification) | Public weighted objective table and reference docs. | About 60–90 minutes to annotate the six domains (library estimate). |
 
-**Unresolved limits:** The issuer objective page can change; exam logistics and regional availability were not tested. The practices above are original study exercises, not validated product procedures. Check the current issuer guide and product documentation before relying on a version-sensitive detail.
+No exact third-party DSA prep course was found. Use the current objective map for scope and selected product documentation for a specific learning gap.
+
+**VERIFY CURRENT** course availability, no-charge account access, delivery and exam logistics directly with Everpure.

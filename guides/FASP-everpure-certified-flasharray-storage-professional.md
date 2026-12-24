@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: unverified
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # Everpure Certified FlashArray Storage Professional Study Guide
@@ -112,12 +112,13 @@ File service access depends on service/network identity, DNS, directory integrat
 
 ## Places to learn
 
-This is a curated starting point, not a complete list of worthwhile resources. Provider-authored resources are linked for discovery; no course enrollment, exam booking, product access or lab activity was performed.
+This is a curated starting point, not a complete list. Exact delivery and account terms can change.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Everpure FlashArray Storage Professional study guide](https://support.everpuredata.com/r/certifications/flasharray-storage-professional-study-guide) | Public issuer guide. Latest-added questions use Purity//FA 6.11.x; older questions remain where applicable. | About 45–90 minutes to annotate (library estimate; issuer runtime not stated). |
-| [FASP exam objectives and documentation](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flasharray-storage-professional-certification) | Public weighted objective table and product references. | About 60–90 minutes to map the five domains and identify older versioned references (library estimate). |
-| [FlashArray Storage Professional prep course](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-storage-professional-prep.pdf) | Official course description; supplementary learning, not exam blueprint. Academy access/eligibility and current enrollment were not checked. | Use the issuer-published course duration on the current listing; confirm before enrollment. |
+| [FlashArray Storage Professional Prep](https://academy.purestorage.com/student/activity/2164505-certification-fasp) | Official Academy course for eligible Skill Explore/Advantage customers and partners. Account sign-in required; course covers installation, configuration, optimization and troubleshooting. | See catalog modalities below; actual hours should be confirmed in Academy. |
+| [FASP course description](https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flasharray-storage-professional-prep.pdf) | Official course description; supplementary to the current objective map. | ILT 2 days; vILT 2 days (“6 hours” also shown); on-demand 1 day, catalog-stated. Confirm total vILT hours. |
+| [PEAK course catalog v3.12](https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/peak-course-catalog.pdf) | Official catalog says on-demand requires Everpure Skill Explore/Advantage if the learner lacks a subscription; ILT may be standalone or exam-bundled. | About 20–30 minutes for the course entry (library estimate). |
+| [Current FASP study guide](https://support.everpuredata.com/r/certifications/flasharray-storage-professional-study-guide?contentId=QuNLowOk2QIfEXNND44AEg) | Official guide says newly added questions use Purity//FA 6.11.x; earlier applicable questions may remain. | About 45–90 minutes to annotate (library estimate). |
 
-**Unresolved limits:** The issuer objective page can change; exam logistics and regional availability were not tested. The practices above are original study exercises, not validated product procedures. Check the current issuer guide and product documentation before relying on a version-sensitive detail.
+No exact third-party FASP prep course was found. **VERIFY CURRENT** exam edition, course access, vILT duration and product release details directly with Everpure.

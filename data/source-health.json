@@ -43434,6 +43434,20 @@
       "error": ""
     },
     {
+      "id": "everpure-dsa-course-description",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/data-storage-associate-course-description.pdf",
+      "checked_at": "2026-12-24T16:27:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/data-storage-associate-course-description.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
       "id": "everpure-dsa-objectives",
       "url": "https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-dsa-certification",
       "checked_at": "2026-12-23T10:16:17+00:00",
@@ -43462,6 +43476,22 @@
       "error": ""
     },
     {
+      "id": "everpure-fasp-academy-course",
+      "url": "https://academy.purestorage.com/student/activity/2164505-certification-fasp",
+      "checked_at": "2026-12-24T16:27:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://academy.purestorage.com/student/activity/2164505-certification-fasp",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Certification-FASP",
+      "canonical_url": "https://employeeacademy.purestorage.com/student/page/2164505-certification-fasp",
+      "duration_signals": [
+        "48 hours"
+      ],
+      "signal_fingerprint": "01541205ead73d768957e656c9dc3e9931ce0a11aa28556bf7e088f4c085033e",
+      "error": ""
+    },
+    {
       "id": "everpure-fasp-objectives",
       "url": "https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flasharray-storage-professional-certification",
       "checked_at": "2026-12-23T10:16:17+00:00",
@@ -43487,6 +43517,22 @@
       "canonical_url": "https://support.everpuredata.com/r/certifications/flasharray-storage-professional-study-guide",
       "duration_signals": [],
       "signal_fingerprint": "19b487d93920dba8feb46df5fdc31862e7c5c1d1299d189a19649d89b66778b6",
+      "error": ""
+    },
+    {
+      "id": "everpure-fass-academy-course",
+      "url": "https://academy.purestorage.com/student/activity/2164788-certification-fass",
+      "checked_at": "2026-12-24T16:27:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://academy.purestorage.com/student/activity/2164788-certification-fass",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Certification-FASS",
+      "canonical_url": "https://employeeacademy.purestorage.com/student/page/2164788-certification-fass",
+      "duration_signals": [
+        "48 hours"
+      ],
+      "signal_fingerprint": "287a8d105db24a52650acf1c1f07588f2ce50a4daad5eee012c65fee593abbf4",
       "error": ""
     },
     {
@@ -43543,6 +43589,22 @@
       "canonical_url": "https://support.everpuredata.com/r/certifications/flasharray-support-specialist-study-guide",
       "duration_signals": [],
       "signal_fingerprint": "59533b3a4e1cfdf4a75883a57f3cdbbd6a29d3c54c978e6a46401f4836f95f66",
+      "error": ""
+    },
+    {
+      "id": "everpure-fbis-academy-course",
+      "url": "https://customeracademy.purestorage.com/student/activity/2164787-certification-fbis",
+      "checked_at": "2026-12-24T16:27:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://customeracademy.purestorage.com/student/activity/2164787-certification-fbis",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Certification-FBIS",
+      "canonical_url": "https://employeeacademy.purestorage.com/student/page/2164787-certification-fbis",
+      "duration_signals": [
+        "48 hours"
+      ],
+      "signal_fingerprint": "c4c6e6d2d2fc807e8a1f446ca7feba8f3c1a159e1e59444ce37911d3a23e7743",
       "error": ""
     },
     {
@@ -43714,6 +43776,22 @@
       "error": ""
     },
     {
+      "id": "everpure-global-enablement-certifications",
+      "url": "https://www.everpuredata.com/partners/certifications.html",
+      "checked_at": "2026-12-24T16:27:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.everpuredata.com/partners/certifications.html",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "Everpure Global Enablement Certifications | Everpure (formerly Pure Storage)",
+      "canonical_url": "https://www.everpuredata.com/partners/certifications.html",
+      "duration_signals": [
+        "48 hours"
+      ],
+      "signal_fingerprint": "f7fd374414594aa1af2f1bfb1914604a31fdbdad26ea9a92845fb0d8dc9d30cf",
+      "error": ""
+    },
+    {
       "id": "everpure-https-support-everpuredata-com-p-flasharray",
       "url": "https://support.everpuredata.com/p/flasharray",
       "checked_at": "2026-12-23T09:20:35+00:00",
@@ -43784,6 +43862,36 @@
       "error": ""
     },
     {
+      "id": "everpure-p1p-academy-course",
+      "url": "https://academy.purestorage.com/student/page/3767869-certification-pp",
+      "checked_at": "2026-12-24T16:27:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://academy.purestorage.com/student/page/3767869-certification-pp",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Certification-PP",
+      "canonical_url": "https://employeeacademy.purestorage.com/student/page/3767869-certification-pp",
+      "duration_signals": [
+        "48 hours"
+      ],
+      "signal_fingerprint": "cc09158c59151393c32048f7e9888327e525c692e72a4ee200c01c4494126208",
+      "error": ""
+    },
+    {
+      "id": "everpure-p1p-course-description",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/pure1-professional-course-description.pdf",
+      "checked_at": "2026-12-24T16:27:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/pure1-professional-course-description.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
       "id": "everpure-pae-objectives",
       "url": "https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-platform-architect-expert-study-guide",
       "checked_at": "2026-12-23T20:24:23+00:00",
@@ -43818,6 +43926,20 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://www.everpuredata.com/content/dam/pdf/en/certifications/cf-flashblade-architect-associate-exam-guide.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "everpure-peak-course-catalog-v312",
+      "url": "https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/peak-course-catalog.pdf",
+      "checked_at": "2026-12-24T16:27:45+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.everpuredata.com/content/dam/pdf/en/course-descriptions/peak-course-catalog.pdf",
       "content_type": "application/pdf",
       "page_title": "",
       "canonical_url": "",
