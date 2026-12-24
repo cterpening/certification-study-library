@@ -41368,7 +41368,7 @@
       "supported_exams": [
         "FBSP"
       ],
-      "notes": "Canonical official FlashBlade Storage Professional study guide URL, corrected from the prior path with a duplicated “flashbl\u201d segment. Use it for preparation notes, with current objective-map source as scope authority."
+      "notes": "Canonical official FlashBlade Storage Professional study guide URL, corrected from the prior path with a duplicated “flashbl” segment. Use it for preparation notes, with current objective-map source as scope authority."
     },
     {
       "id": "everpure-fbss-objectives",
@@ -98267,7 +98267,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-BCEPR"
       ],
@@ -98281,7 +98281,7 @@
       "authority_class": 3,
       "source_type": "official-learning-path",
       "access_model": "free-account",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-BCEPR"
       ],
@@ -98295,7 +98295,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-BCSBN"
       ],
@@ -98309,7 +98309,7 @@
       "authority_class": 3,
       "source_type": "official-learning-path",
       "access_model": "free-account",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-BCSBN"
       ],
@@ -98323,7 +98323,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-BCSBS"
       ],
@@ -98337,7 +98337,7 @@
       "authority_class": 3,
       "source_type": "official-learning-path",
       "access_model": "free-account",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-BCSBS"
       ],
@@ -98351,11 +98351,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-BCSSS"
       ],
-      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 60% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. “Discovering SAP\u201d is journey guidance only."
+      "notes": "Credential page inspected December 21, 2026: one scenario-based assessment, 2 hours, 60% pass score. No weighted groups or task-level outline was visible; no exam version, retirement, or replacement notice was displayed. No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. “Discovering SAP” is journey guidance only."
     },
     {
       "id": "sap-bcsss-learning-journey",
@@ -98365,11 +98365,11 @@
       "authority_class": 3,
       "source_type": "official-learning-path",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-BCSSS"
       ],
-      "notes": "Journey summary inspected December 21, 2026: AI-First/Suite-First, solution/industry value propositions, customer challenges, and use cases. “Discovering SAP\u201d is a journey prerequisite only, not exam eligibility. No task-level exam outline was published."
+      "notes": "Journey summary inspected December 21, 2026: AI-First/Suite-First, solution/industry value propositions, customer challenges, and use cases. “Discovering SAP” is a journey prerequisite only, not exam eligibility. No task-level exam outline was published."
     },
     {
       "id": "sap-bdc-databricks-ai-samples",
@@ -98423,7 +98423,7 @@
       "authority_class": 3,
       "source_type": "official-learning-path",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-BDCDA"
       ],
@@ -98437,7 +98437,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-BDCDA"
       ],
@@ -98538,7 +98538,7 @@
       "authority_class": 3,
       "source_type": "official-learning-path",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-C4H32"
       ],
@@ -98566,7 +98566,7 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-C4H32"
       ],
@@ -98622,7 +98622,7 @@
       "authority_class": 3,
       "source_type": "official-learning-path",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-CE325"
       ],
@@ -98636,7 +98636,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-CE325"
       ],
@@ -98650,11 +98650,11 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-CE325"
       ],
-      "notes": "Provider lists 3 hr 30 min/9 units and CE0001 prerequisite. Product training, not a complete exam blueprint."
+      "notes": "3h30m / 9 units. Requires CE0001 as a course prerequisite; actual configuration access depends on customer setup/edition."
     },
     {
       "id": "sap-ce325-secondary-config-course",
@@ -98664,11 +98664,11 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-CE325"
       ],
-      "notes": "Provider lists 11 hr 6 min/20 units and CE3502 primary-configuration prerequisite. Product training, not a complete exam blueprint."
+      "notes": "11h06m / 20 units. Requires the primary configuration course as a course prerequisite; actual settings/features depend on customer setup and enablement."
     },
     {
       "id": "sap-cloud-alm-implementation-scope",
@@ -98818,11 +98818,11 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-CPE"
       ],
-      "notes": "Public SAP Learning course in a free Learning Journey; provider lists 7 hr 40 min, eight units, and prerequisites Managing Clean Core for S/4HANA Cloud and Getting Started with CAP. This is preparation, not proof of full exam coverage or system entitlement."
+      "notes": "7h40m. Course prerequisites include command-line fluency, JavaScript/Node.js or another web language, basic cloud development, and required prior SAP learning courses. Course prerequisites are not exam eligibility; exercise access requires suitable SAP BTP/CAP environment."
     },
     {
       "id": "sap-cpe-credential-2026-12-23",
@@ -98846,7 +98846,7 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-CPE"
       ],
@@ -98874,7 +98874,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-CR125"
       ],
@@ -98888,11 +98888,11 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-CR125"
       ],
-      "notes": "Provider lists 4 hr 53 min/14 units and CR0000 prerequisite. Course is preparation, not proof of full exam coverage or unrestricted site permissions."
+      "notes": "English Professional Edition course; 4h53m / 14 units. CR0000 business-user course is a provider prerequisite, not necessarily exam eligibility. Do not use the separate German -de page as the English edition."
     },
     {
       "id": "sap-cr125-request-configuration-journey",
@@ -98902,7 +98902,7 @@
       "authority_class": 3,
       "source_type": "official-learning-path",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-CR125"
       ],
@@ -99088,7 +99088,7 @@
       "supported_exams": [
         "C_CT325"
       ],
-      "notes": "SAP Concur Travel configuration and management. Contract: 60%, one scenario-based assessment, 2 hours. “Legacy\u201d is issuer title wording, not confirmed retirement or replacement. The newly found “new Concur Travel\u201d journey may not cover the legacy exam. No detailed public task map."
+      "notes": "SAP Concur Travel configuration and management. Contract: 60%, one scenario-based assessment, 2 hours. “Legacy” is issuer title wording, not confirmed retirement or replacement. The newly found “new Concur Travel” journey may not cover the legacy exam. No detailed public task map."
     },
     {
       "id": "sap-credential-c-dbadm",
@@ -99256,7 +99256,7 @@
       "supported_exams": [
         "C_SAC"
       ],
-      "notes": "SAP Analytics Cloud Data Analyst profile. Contract: 60%, one scenario-based assessment, 2 hours. “Exploring SAP Analytics Cloud\u201d is recommended beginner preparation, not a formal prerequisite. No detailed public task map."
+      "notes": "SAP Analytics Cloud Data Analyst profile. Contract: 60%, one scenario-based assessment, 2 hours. “Exploring SAP Analytics Cloud” is recommended beginner preparation, not a formal prerequisite. No detailed public task map."
     },
     {
       "id": "sap-credential-c-scmes",
@@ -99742,11 +99742,11 @@
       "authority_class": 3,
       "source_type": "official-learning-path",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-JSD"
       ],
-      "notes": "Credential page marks the journey required; public summary covers agents, agent extensions, and n8n workflows. Journey prerequisite is Understanding AI; full units/runtime and environment entitlement not visible."
+      "notes": "Credential-linked Developing with Joule Studio journey. Journey prerequisite says Understanding AI; preparation-path guidance is not a separate exam eligibility requirement. Runtime not surfaced."
     },
     {
       "id": "sap-jsd-official-scope",
@@ -99756,7 +99756,7 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-24",
       "supported_exams": [
         "SAP-JSD"
       ],
@@ -99956,7 +99956,7 @@
       "supported_exams": [
         "SAP-LIXEA"
       ],
-      "notes": "Enterprise Architecture Consultant with SAP LeanIX; the title display omits “Associate\u201d although About text names SAP Certified Associate. Contract: 60%, one scenario-based assessment, 2 hours. No weighted public objective map or formal prerequisite."
+      "notes": "Enterprise Architecture Consultant with SAP LeanIX; the title display omits “Associate” although About text names SAP Certified Associate. Contract: 60%, one scenario-based assessment, 2 hours. No weighted public objective map or formal prerequisite."
     },
     {
       "id": "sap-ocm-credential",
@@ -100044,7 +100044,7 @@
       "supported_exams": [
         "SAP-S43"
       ],
-      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
+      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
     },
     {
       "id": "sap-s43-maintenance-rap-archive",
@@ -100114,7 +100114,7 @@
       "supported_exams": [
         "SAP-S4CCO"
       ],
-      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements."
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
     },
     {
       "id": "sap-s4cco-official-scope",
@@ -100170,7 +100170,7 @@
       "supported_exams": [
         "SAP-S4CFI"
       ],
-      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements."
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
     },
     {
       "id": "sap-s4cfi-official-scope",
@@ -100212,7 +100212,7 @@
       "supported_exams": [
         "SAP-S4CON"
       ],
-      "notes": "Journey summary inspected December 21, 2026: administrator conversion and SAP system upgrade. ADM100, ADM110, and ADM325 listed as learning/course prerequisites, not exam eligibility. Detailed journey body/runtime showed “Loading.\u201d"
+      "notes": "Journey summary inspected December 21, 2026: administrator conversion and SAP system upgrade. ADM100, ADM110, and ADM325 listed as learning/course prerequisites, not exam eligibility. Detailed journey body/runtime showed “Loading.”"
     },
     {
       "id": "sap-s4cpb-cbc-project-experience-2025",
@@ -100240,7 +100240,7 @@
       "supported_exams": [
         "SAP-S4CPB"
       ],
-      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements."
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
     },
     {
       "id": "sap-s4cpb-official-scope",
@@ -100282,7 +100282,7 @@
       "supported_exams": [
         "SAP-S4CPE"
       ],
-      "notes": "Journey summary inspected December 21, 2026: team/landscape, users, fit-to-standard, configuration, Fiori, extensibility, integration, migration, and testing. Support Accreditation is journey guidance, not confirmed exam eligibility. Detailed journey body/runtime showed “Loading.\u201d"
+      "notes": "Journey summary inspected December 21, 2026: team/landscape, users, fit-to-standard, configuration, Fiori, extensibility, integration, migration, and testing. Support Accreditation is journey guidance, not confirmed exam eligibility. Detailed journey body/runtime showed “Loading.”"
     },
     {
       "id": "sap-s4cpr-learning-journey",
@@ -100296,7 +100296,7 @@
       "supported_exams": [
         "SAP-S4CPR"
       ],
-      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements."
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
     },
     {
       "id": "sap-s4cpr-official-scope",
@@ -100338,7 +100338,7 @@
       "supported_exams": [
         "SAP-S4CS"
       ],
-      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements."
+      "notes": "Public journey summary was inspected December 21, 2026. Use as a learning-path cue, not exam blueprint or technical verification; page unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements."
     },
     {
       "id": "sap-s4cs-official-scope",
@@ -100452,7 +100452,7 @@
       "supported_exams": [
         "SAP-S4PM"
       ],
-      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
+      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
     },
     {
       "id": "sap-s4pm-official-scope",
@@ -100494,7 +100494,7 @@
       "supported_exams": [
         "SAP-S4PM2"
       ],
-      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.\u201d Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
+      "notes": "Public journey summary inspected December 21, 2026. Journey unit details/runtime showed “Loading.” Journey prerequisites are not confirmed exam-eligibility requirements; use as a role-learning cue, not exam blueprint or product verification."
     },
     {
       "id": "sap-s4pm2-official-scope",
@@ -116420,7 +116420,7 @@
         "FASS",
         "FBIS"
       ],
-      "notes": "Official v3.12 catalog lists course modalities and hands-on labs; ILT/vILT duration notation is ambiguous (“2 days (6 hours)\u201d). On-demand access requires eligible Skill Explore/Advantage; confirm contact hours and package."
+      "notes": "Official v3.12 catalog lists course modalities and hands-on labs; ILT/vILT duration notation is ambiguous (“2 days (6 hours)”). On-demand access requires eligible Skill Explore/Advantage; confirm contact hours and package."
     },
     {
       "id": "everpure-fbss-study-resources",
@@ -118635,9 +118635,192 @@
       "access_model": "public",
       "last_checked": "2026-12-24",
       "supported_exams": [
-        "SAP-BCBDC"
+        "SAP-BCBDC",
+        "SAP-BDCDA"
       ],
-      "notes": "3 units. Lessons show 29m, 16m and 23m (68m combined lesson time; no provider course-total runtime surfaced). Basic data/analytics knowledge is a course prerequisite."
+      "notes": "Journey prerequisite and introductory SAP Business Data Cloud foundation course. Three units. Lesson-level durations seen in another page capture are not treated as a provider course-total runtime."
+    },
+    {
+      "id": "sap-c-bcepr-cloud-onboarding",
+      "title": "Cloud Onboarding for SAP Cloud ERP Private",
+      "url": "https://learning.sap.com/courses/cloud-onboarding-for-sap-cloud-erp-private",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-BCEPR"
+      ],
+      "notes": "2h46m / 4 units. Adjacent onboarding, RISE/SAP Activate, Cloud ALM, cutover and support context; not a substitute for the credential-linked positioning journey."
+    },
+    {
+      "id": "sap-c-bcsbn-positioning-course",
+      "title": "Positioning SAP Supply Chain Management Solutions",
+      "url": "https://learning.sap.com/courses/positioning-sap-supply-chain-management-solutions",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "free-account",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-BCSBN"
+      ],
+      "notes": "Search-indexed result showed 1h54m / 2 units, intermediate; direct page redirected to login. Verify current title/runtime in authorized learner view. Positioning SAP Business Suite is a course prerequisite, not exam eligibility."
+    },
+    {
+      "id": "sap-c-bcsbs-renew-course",
+      "title": "Positioning Autonomous Enterprise (Stay Certified)",
+      "url": "https://learning.sap.com/courses/positioning-autonomous-enterprise",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-BCSBS"
+      ],
+      "notes": "28m / 1 unit; stay-certified renewal-only course, not initial exam preparation."
+    },
+    {
+      "id": "sap-c-bcsbs-renew-journey",
+      "title": "Stay Certified for Positioning the Autonomous Enterprise",
+      "url": "https://learning.sap.com/learning-journeys/stay-certified-for-positioning-the-autonomous-enterprise",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-BCSBS"
+      ],
+      "notes": "30m renewal journey, A_BCSBS_2610 / 12-month validity; renewal-only, not initial exam preparation."
+    },
+    {
+      "id": "sap-c-bcsss-positioning-course",
+      "title": "Positioning SAP Sustainability Solutions",
+      "url": "https://learning.sap.com/courses/positioning-sap-sustainability-portfolio",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-BCSSS"
+      ],
+      "notes": "3h40m / 4 units, intermediate. Positioning SAP Business Suite is a course prerequisite, not exam eligibility."
+    },
+    {
+      "id": "sap-c-bcsss-renew-course",
+      "title": "Positioning SAP Sustainability Solutions (Stay Certified)",
+      "url": "https://learning.sap.com/courses/positioning-sap-sustainability-solutions",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-BCSSS"
+      ],
+      "notes": "27m / 3 units; renewal-only stay-certified resource, distinct from initial preparation."
+    },
+    {
+      "id": "sap-c-bdcda-architect-course",
+      "title": "Becoming an SAP Data Architect",
+      "url": "https://learning.sap.com/courses/becoming-an-sap-data-architect",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-BDCDA"
+      ],
+      "notes": "3h07m / 4 units, beginner. Basic ERP/data management, enterprise architecture/data governance and Discovering SAP Enterprise Architecture are course prerequisites, not exam eligibility."
+    },
+    {
+      "id": "oreilly-modernizing-sap-bdc",
+      "title": "Modernizing SAP Business Warehouse: A Strategic Guidance to Migrating to SAP Business Data Cloud",
+      "url": "https://www.oreilly.com/library/view/modernizing-sap-business/9798868821929/html/Frontmatter_005.xhtml",
+      "publisher": "O'Reilly",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-BDCDA"
+      ],
+      "notes": "Apress, Jan 2026, 262 pages / 4h55m. BDC, Datasphere, Analytics Cloud and BW modernization. Supplemental/narrower than the certified architect role; full access may require membership."
+    },
+    {
+      "id": "oreilly-databricks-handbook-sap-bdc",
+      "title": "Databricks Handbook for SAP Business Data Cloud",
+      "url": "https://www.oreilly.com/library/view/databricks-handbook-for/9798868829659/",
+      "publisher": "O'Reilly",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-BDCDA"
+      ],
+      "notes": "Nov 2026, 251 pages / 5h35m. Technical BDC/Databricks, governance, zero-copy and data products; narrower than the architecture credential, not an exam map. Full access may require membership."
+    },
+    {
+      "id": "sap-c-c4h32-business-user-course",
+      "title": "Understanding the Purpose of SAP Commerce Cloud, its Components and User Roles",
+      "url": "https://learning.sap.com/courses/understanding-the-purpose-of-sap-commerce-cloud-its-components-and-user-roles",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-C4H32"
+      ],
+      "notes": "2h55m / 8 units, beginner, explicitly for business users and consultants; close role fit, not a task-level exam map."
+    },
+    {
+      "id": "oreilly-event-driven-sap-cap",
+      "title": "Event-Driven SAP: Building Clean-Core Enterprise Architectures with SAP Business Technology Platform",
+      "url": "https://www.oreilly.com/library/view/event-driven-sap-building/9798868833656/html/Frontmatter_004.xhtml",
+      "publisher": "O'Reilly",
+      "authority_class": 3,
+      "source_type": "commercial-book",
+      "access_model": "paid",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-CPE"
+      ],
+      "notes": "Broad BTP architecture context that includes CAP among integration, data, AI and DevOps topics. Runtime and full access not established; supplemental reading, not course-level CAP training or exam prep."
+    },
+    {
+      "id": "sap-jsd-introducing-joule-studio-course",
+      "title": "Introducing Joule Studio",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-JSD"
+      ],
+      "notes": "Course collection with lessons on SAP-delivered agent extensions and extending a standard agent. Total runtime/unit count not captured; available extension points depend on the selected agent."
+    },
+    {
+      "id": "sap-jsd-setup-lesson",
+      "title": "Setting Up Joule in an SAP-managed Environment",
+      "url": "https://learning.sap.com/courses/setting-up-joule-in-an-sap-managed-environment",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-24",
+      "supported_exams": [
+        "SAP-JSD"
+      ],
+      "notes": "Parent SAP course includes a Joule Studio setup lesson. The lesson describes optional provisioning and a SAP Business AI Platform consumption account; this setup context does not establish learner exam-performance environment entitlement. The lesson deep link returned 404 in automated health checking, so the maintained URL is the indexed parent course page."
     }
   ]
 }

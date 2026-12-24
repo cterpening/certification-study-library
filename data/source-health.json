@@ -23091,7 +23091,7 @@
       "http_status": 200,
       "final_url": "https://bugs.launchpad.net/ubuntu/+source/openssh/+bug/2110468",
       "content_type": "text/html;charset=utf-8",
-      "page_title": "Bug #2110468 “hv_sock doesn't work after removing ssh@.service a...\u201d : Bugs : openssh package : Ubuntu",
+      "page_title": "Bug #2110468 “hv_sock doesn't work after removing ssh@.service a...” : Bugs : openssh package : Ubuntu",
       "canonical_url": "https://bugs.launchpad.net/bugs/2110468",
       "duration_signals": [],
       "signal_fingerprint": "14cf9dc6031797e02c25abea60273cce55404677aaa0136ffffbfc28298113ba",
@@ -89544,6 +89544,20 @@
       "error": "Forbidden"
     },
     {
+      "id": "oreilly-databricks-handbook-sap-bdc",
+      "url": "https://www.oreilly.com/library/view/databricks-handbook-for/9798868829659/",
+      "checked_at": "2026-12-24T20:13:36+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/library/view/databricks-handbook-for/9798868829659/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
       "id": "oreilly-dea-c02-bootcamp",
       "url": "https://www.oreilly.com/live-events/-/0642572194970/",
       "checked_at": "2026-10-29T03:34:53+00:00",
@@ -89600,6 +89614,20 @@
       "status": "blocked",
       "http_status": 403,
       "final_url": "https://www.oreilly.com/videos/elastic-stack-monitoring/9781808089855/9781808089855-video2_1/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "oreilly-event-driven-sap-cap",
+      "url": "https://www.oreilly.com/library/view/event-driven-sap-building/9798868833656/html/Frontmatter_004.xhtml",
+      "checked_at": "2026-12-24T20:13:39+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/library/view/event-driven-sap-building/9798868833656/html/Frontmatter_004.xhtml",
       "content_type": "",
       "page_title": "",
       "canonical_url": "",
@@ -89890,6 +89918,20 @@
       "status": "blocked",
       "http_status": 403,
       "final_url": "https://www.oreilly.com/library/view/modern-c-3rd/9781633437777/",
+      "content_type": "",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": "Forbidden"
+    },
+    {
+      "id": "oreilly-modernizing-sap-bdc",
+      "url": "https://www.oreilly.com/library/view/modernizing-sap-business/9798868821929/html/Frontmatter_005.xhtml",
+      "checked_at": "2026-12-24T20:13:36+00:00",
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.oreilly.com/library/view/modernizing-sap-business/9798868821929/html/Frontmatter_005.xhtml",
       "content_type": "",
       "page_title": "",
       "canonical_url": "",
@@ -106951,6 +106993,152 @@
       "error": ""
     },
     {
+      "id": "sap-c-bcepr-cloud-onboarding",
+      "url": "https://learning.sap.com/courses/cloud-onboarding-for-sap-cloud-erp-private",
+      "checked_at": "2026-12-24T20:13:36+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/cloud-onboarding-for-sap-cloud-erp-private",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Cloud Onboarding for SAP Cloud ERP Private",
+      "canonical_url": "https://learning.sap.com/courses/cloud-onboarding-for-sap-cloud-erp-private",
+      "duration_signals": [
+        "1 hr 5 min",
+        "26 min",
+        "2hr 46min",
+        "32 min",
+        "43 min"
+      ],
+      "signal_fingerprint": "ea1e49f3810ee88917061d86eedb8d737c134342883eb72c980347ab53060992",
+      "error": ""
+    },
+    {
+      "id": "sap-c-bcsbn-positioning-course",
+      "url": "https://learning.sap.com/courses/positioning-sap-supply-chain-management-solutions",
+      "checked_at": "2026-12-24T20:13:36+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/positioning-sap-supply-chain-management-solutions?userlogin=true",
+      "content_type": "text/html",
+      "page_title": "",
+      "canonical_url": "https://learning.sap.com/courses/positioning-sap-supply-chain-management-solutions?userlogin=true",
+      "duration_signals": [],
+      "signal_fingerprint": "883c224c59fa0941e8ed469513b829baa0dcd2ef2f30ef0b1b3316ad3b00fbd2",
+      "error": ""
+    },
+    {
+      "id": "sap-c-bcsbs-renew-course",
+      "url": "https://learning.sap.com/courses/positioning-autonomous-enterprise",
+      "checked_at": "2026-12-24T20:13:36+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/positioning-autonomous-enterprise",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Stay Certified – Positioning Autonomous Enterprise",
+      "canonical_url": "https://learning.sap.com/courses/positioning-autonomous-enterprise",
+      "duration_signals": [
+        "10 min",
+        "28min"
+      ],
+      "signal_fingerprint": "150fc35efd524f0498ac9cdfd5fcf3d6c92ca1744c4831f1270b90b56b228776",
+      "error": ""
+    },
+    {
+      "id": "sap-c-bcsbs-renew-journey",
+      "url": "https://learning.sap.com/learning-journeys/stay-certified-for-positioning-the-autonomous-enterprise",
+      "checked_at": "2026-12-24T20:13:36+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/stay-certified-for-positioning-the-autonomous-enterprise",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Stay Certified for Positioning the Autonomous Enterprise",
+      "canonical_url": "https://learning.sap.com/learning-journeys/stay-certified-for-positioning-the-autonomous-enterprise",
+      "duration_signals": [
+        "30min"
+      ],
+      "signal_fingerprint": "abcaccaca8283063cedc4a63059c8bdc2d05404a49bcf9ba2bfc7298d8680b04",
+      "error": ""
+    },
+    {
+      "id": "sap-c-bcsss-positioning-course",
+      "url": "https://learning.sap.com/courses/positioning-sap-sustainability-portfolio",
+      "checked_at": "2026-12-24T20:13:36+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/positioning-sap-sustainability-portfolio",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Positioning SAP Sustainability Solutions",
+      "canonical_url": "https://learning.sap.com/courses/positioning-sap-sustainability-portfolio",
+      "duration_signals": [
+        "1 hr 10 min",
+        "1 hr 20 min",
+        "30 min",
+        "3hr 40min",
+        "40 min"
+      ],
+      "signal_fingerprint": "09cb0108ce8388742674428a6b70448bc7e094d8c4762b454202edc259e1904b",
+      "error": ""
+    },
+    {
+      "id": "sap-c-bcsss-renew-course",
+      "url": "https://learning.sap.com/courses/positioning-sap-sustainability-solutions",
+      "checked_at": "2026-12-24T20:13:36+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/positioning-sap-sustainability-solutions",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Stay Certified – Positioning SAP Sustainability Solutions",
+      "canonical_url": "https://learning.sap.com/courses/positioning-sap-sustainability-solutions",
+      "duration_signals": [
+        "16 min",
+        "2 min",
+        "27min",
+        "9 min"
+      ],
+      "signal_fingerprint": "200bf3b90a563ed3f470131a502118db046c26ac955cd79816077bbc4efa0f52",
+      "error": ""
+    },
+    {
+      "id": "sap-c-bdcda-architect-course",
+      "url": "https://learning.sap.com/courses/becoming-an-sap-data-architect",
+      "checked_at": "2026-12-24T20:13:36+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/becoming-an-sap-data-architect",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Becoming an SAP Data Architect",
+      "canonical_url": "https://learning.sap.com/courses/becoming-an-sap-data-architect",
+      "duration_signals": [
+        "1 hr 24 min",
+        "26 min",
+        "31 min",
+        "3hr 7min",
+        "46 min"
+      ],
+      "signal_fingerprint": "af1627bec169c21b496219c2c97c3862ab0a71aab329f8af944fc2c9d62a3c16",
+      "error": ""
+    },
+    {
+      "id": "sap-c-c4h32-business-user-course",
+      "url": "https://learning.sap.com/courses/understanding-the-purpose-of-sap-commerce-cloud-its-components-and-user-roles",
+      "checked_at": "2026-12-24T20:13:37+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/understanding-the-purpose-of-sap-commerce-cloud-its-components-and-user-roles",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Understanding the Purpose of SAP Commerce Cloud, its Components a",
+      "canonical_url": "https://learning.sap.com/courses/understanding-the-purpose-of-sap-commerce-cloud-its-components-and-user-roles",
+      "duration_signals": [
+        "15 min",
+        "20 min",
+        "25 min",
+        "2hr 55min",
+        "30 min"
+      ],
+      "signal_fingerprint": "f8ba18ef20d5c9a34d9496259d7fe06bebb8649d2df4a05e09e6b3c99e079e8e",
+      "error": ""
+    },
+    {
       "id": "sap-c-ct325-business-user-course",
       "url": "https://learning.sap.com/courses/getting-started-with-legacy-concur-travel-for-business-users",
       "checked_at": "2026-12-24T17:44:08+00:00",
@@ -109926,6 +110114,26 @@
       "error": ""
     },
     {
+      "id": "sap-jsd-introducing-joule-studio-course",
+      "url": "https://learning.sap.com/courses/introducing-joule-studio",
+      "checked_at": "2026-12-24T20:13:40+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/introducing-joule-studio",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Introducing Joule Studio",
+      "canonical_url": "https://learning.sap.com/courses/introducing-joule-studio",
+      "duration_signals": [
+        "1hr 16min",
+        "2 min",
+        "25 min",
+        "4 min",
+        "45 min"
+      ],
+      "signal_fingerprint": "50a9422ffe3a39768ab3700e19e791c388b366a698e1120db5d0d0082bf274cc",
+      "error": ""
+    },
+    {
       "id": "sap-jsd-learning-journey",
       "url": "https://learning.sap.com/learning-journeys/developing-with-joule-studio",
       "checked_at": "2026-12-21T23:43:59+00:00",
@@ -109954,6 +110162,25 @@
         "2hr"
       ],
       "signal_fingerprint": "1fa74fb2c813515ff76824e8d213e3228b6c8dc77dccf2d3ad6707bb96245ab1",
+      "error": ""
+    },
+    {
+      "id": "sap-jsd-setup-lesson",
+      "url": "https://learning.sap.com/courses/setting-up-joule-in-an-sap-managed-environment",
+      "checked_at": "2026-12-24T20:13:42+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/courses/setting-up-joule-in-an-sap-managed-environment",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Setting Up Joule in an SAP- Managed Environment",
+      "canonical_url": "https://learning.sap.com/courses/setting-up-joule-in-an-sap-managed-environment",
+      "duration_signals": [
+        "15 min",
+        "18 min",
+        "1hr 30min",
+        "57 min"
+      ],
+      "signal_fingerprint": "d30ea52f6e756a00641c86ed001fe429088446db6d1070900e91263bdedafaff",
       "error": ""
     },
     {

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-CPE SAP Certified – Backend Developer – SAP Cloud Application Programming Model (C_CPE) Study Guide
@@ -172,3 +172,9 @@ This curated starting point is not a complete list. Pick a resource for a specif
 | [CAP Node.js SDK](https://cap.cloud.sap/docs/node.js/) or [CAP Java SDK](https://cap.cloud.sap/docs/java/index) | Choose the documentation for the runtime you use; do not combine examples across runtimes without checking differences. | About 1–3 hours (library estimate for a focused service and API review). |
 | [CAP authorization](https://cap.cloud.sap/docs/guides/security/authorization) | SAP-maintained guide for service authentication and authorization concepts; verify the current SDK syntax in the matching runtime docs. | About 30–60 minutes (library estimate for selected security sections). |
 | [CAP deployment to Cloud Foundry](https://cap.cloud.sap/docs/guides/deploy/to-cf) | SAP-maintained deployment guide; match the service bindings and runtime to the current project before following steps. | About 30–60 minutes (library estimate for a deployment-boundary review). |
+
+
+### Additional course and renewal notes
+
+- **Course prerequisites:** The 7h40m CAP extensions course recommends command-line fluency, JavaScript/Node.js or another web language, basic cloud development and Discover SAP BTP. Its required learning sequence includes Managing Clean Core for SAP S/4HANA Cloud and Getting Started with SAP CAP. These are course prerequisites, not exam eligibility; exercise access depends on the needed SAP BTP/CAP environment.
+- Optional broad reading: [Event-Driven SAP: Building Clean-Core Enterprise Architectures with SAP Business Technology Platform](https://www.oreilly.com/library/view/event-driven-sap-building/9798868833656/html/Frontmatter_004.xhtml) — broader BTP architecture context that includes CAP among integration, data, AI and DevOps topics. Runtime and full-text access were not established; it is supplementary reading, not CAP course-level preparation or an exam map.

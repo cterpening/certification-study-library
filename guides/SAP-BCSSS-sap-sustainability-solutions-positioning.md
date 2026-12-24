@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-BCSSS SAP Certified – Positioning SAP Sustainability Solutions as part of SAP Business Suite (C_BCSSS) Study Guide
@@ -141,3 +141,9 @@ This is a curated starting point, not a complete list. The credential page is th
 |---|---|---|
 | [Official C_BCSSS credential page](https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-sustainability-solutions-as-part-of-the-sap-business-suite) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
 | [Positioning SAP Sustainability Solutions](https://learning.sap.com/learning-journeys/positioning-sap-sustainability-solutions) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
+
+
+### Additional course and renewal notes
+
+- [Positioning SAP Sustainability Solutions](https://learning.sap.com/courses/positioning-sap-sustainability-portfolio) — **3 hours 40 minutes / 4 units**; direct journey course for sustainability value, vision and application context. Positioning SAP Business Suite is a course prerequisite, not an exam prerequisite.
+- Renewal only: [Positioning SAP Sustainability Solutions](https://learning.sap.com/courses/positioning-sap-sustainability-solutions) — **27 minutes / 3 units**; stay-certified content, not initial exam preparation.

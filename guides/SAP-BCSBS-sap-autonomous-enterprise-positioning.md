@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-BCSBS SAP Certified – Positioning the Autonomous Enterprise (C_BCSBS) Study Guide
@@ -143,3 +143,8 @@ This is a curated starting point, not a complete list. The credential page is th
 |---|---|---|
 | [Official C_BCSBS credential page](https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
 | [Positioning the Autonomous Enterprise](https://learning.sap.com/learning-journeys/positioning-the-autonomous-enterprise) | The captured URL redirected to an SAP login variant; content was not reviewed. | Not available; the page redirected to sign-in and no provider runtime was visible. |
+
+
+### Additional course and renewal notes
+
+- Renewal only: [Positioning Autonomous Enterprise](https://learning.sap.com/courses/positioning-autonomous-enterprise) — **28 minutes / 1 unit**, and [Stay Certified for Positioning the Autonomous Enterprise](https://learning.sap.com/learning-journeys/stay-certified-for-positioning-the-autonomous-enterprise) — **30 minutes**, A_BCSBS_2610 / 12-month validity. These are renewal materials, not initial exam preparation.

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-CR125 SAP Certified – Configuration Administrator – Concur Request Professional Edition (C_CR125) Study Guide
@@ -85,3 +85,8 @@ This curated starting point is not a complete list. Confirm current tenant roles
 | [Getting Started with Concur Request for Administrators](https://learning.sap.com/courses/getting-started-with-concur-request-professional-for-administrators) | Exact admin course, provider duration 4 hr 53 min/14 units; prerequisite CR0000 for business users. Actual configuration access is separate. | 4 hr 53 min (provider). |
 | [Request configuration steps](https://help.sap.com/docs/concur-request/concur-request-professional-edition-administration-guides/configuration-steps-3241f1596f341014879cefa2448390e3) | Versioned 2026_09 procedure example, not a full blueprint. | About 30–60 minutes (library estimate to map a workflow). |
 
+
+
+### Additional course and renewal notes
+
+- **Course prerequisite:** CR0000 business-user training is a prerequisite for the Request administrator course, not necessarily exam eligibility. The guide uses the English course page; a separate German `-de` variant also appears in search. Keep Professional Edition and tenant configuration boundaries explicit.

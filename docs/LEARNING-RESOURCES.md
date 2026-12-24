@@ -5835,6 +5835,13 @@ This curated starting point is not a complete list. The resources supplement the
 | [Access and Query a Data Product in SAP HANA Cloud](https://developers.sap.com/tutorials/hana-cloud-data-products-consumption?embed=full) | Public seven-step walkthrough; requires BDC and a productive HANA Cloud instance. | 10 minutes provider estimate, excluding environment setup. |
 | [Operationalizing AI with SAP Databricks in SAP Business Data Cloud](https://github.com/SAP-samples/teched2025-DA266) | Public Apache-2.0 sample repository with event-era notebooks; prepared BDC/Databricks and AI Core access is needed. | Varies with environment and setup; no total provider runtime was stated. |
 
+
+#### Additional course and renewal notes
+
+- [Becoming an SAP Data Architect](https://learning.sap.com/courses/becoming-an-sap-data-architect) — **3 hours 7 minutes / 4 units**, beginner. Course prerequisites include basic ERP/data-management understanding, enterprise architecture/data governance familiarity, and Discovering SAP Enterprise Architecture; these are training prerequisites, not exam eligibility.
+- Optional technical reading: [Modernizing SAP Business Warehouse](https://www.oreilly.com/library/view/modernizing-sap-business/9798868821929/html/Frontmatter_005.xhtml) — Apress, January 2026, **262 pages / 4 hours 55 minutes**. It covers Business Data Cloud, Datasphere, Analytics Cloud and BW modernization, narrower than the full data-architect role.
+- Optional technical reading: [Databricks Handbook for SAP Business Data Cloud](https://www.oreilly.com/library/view/databricks-handbook-for/9798868829659/) — November 2026, **251 pages / 5 hours 35 minutes**. This is more technical and narrower than the architecture credential; tenant/setup access may be needed for exercises. Both O’Reilly books are supplemental reading, not exam courses or objective maps; membership may be required for full access.
+
 ### SAP-JSD — SAP Certified – Joule Studio Developer (C_JSD)
 
 Resource details from the [SAP-JSD guide](../guides/SAP-JSD-sap-joule-studio-developer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
@@ -5847,6 +5854,12 @@ This curated starting point is not a complete list. The official journey is requ
 | [Developing with Joule Studio](https://learning.sap.com/learning-journeys/developing-with-joule-studio) | Public summary includes agents, agent extensions, and n8n workflows; prerequisite says Understanding AI. Full runtime was not visible. | About 30–45 minutes (library estimate for public summary and an exercise plan; not full required-journey runtime). |
 | [Build a Supplier Disruption Response Agent on SAP S/4HANA](https://developers.sap.com/tutorials/build-a-supplier-disruption-response-agent-on-sap/) | Public nine-step tutorial, provider estimate 40 minutes. Requires Joule Studio/Work access, VS Code, CLI, and a compatible coding agent. | 40 minutes provider estimate, plus access and local setup. |
 | [Use Joule Studio, Classic Edition to Create an Agent](https://developers.sap.com/tutorials/joulestudio-agent-create?embed=full) | Public seven-step tutorial, provider estimate 30 minutes; explicitly labels Classic Edition and has a narrower scope. | 30 minutes provider estimate; verify edition relevance before using. |
+
+
+#### Additional course and renewal notes
+
+- [Introducing Joule Studio](https://learning.sap.com/courses/introducing-joule-studio) — SAP course collection with lessons on SAP-delivered agent extensions and extending a standard agent; total runtime and unit count were not captured (**about 10–20 minutes** is a library estimate to inspect the public collection, not provider runtime). Which extension points are available depends on the selected agent.
+- [Setting Up Joule in an SAP-managed Environment](https://learning.sap.com/courses/setting-up-joule-in-an-sap-managed-environment) — SAP course with a Joule Studio setup lesson. The lesson describes optional provisioning and an SAP Business AI Platform consumption account; this is setup context, not proof of a learner’s exam-performance environment entitlement. Lesson runtime was not captured; **about 10–20 minutes** is a library estimate to inspect the course page, not provider runtime. SAP’s indexed lesson link returned 404 in the automated health check, so this parent course page is the maintained link.
 
 ### SAP-LCNC — SAP Certified – SAP Build Developer (C_LCNC)
 
@@ -6146,6 +6159,11 @@ This is a curated starting point, not a complete list. The credential page is th
 | [Official C_BCEPR credential page](https://learning.sap.com/certifications/sap-certified-sap-certified-associate-selling-sap-cloud-erp-private) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
 | [Positioning and Selling SAP Cloud ERP Private](https://learning.sap.com/learning-journeys/positioning-and-selling-sap-cloud-erp-private) | The captured URL redirected to an SAP login variant; content was not reviewed. | Not available; the page redirected to sign-in and no provider runtime was visible. |
 
+
+#### Additional course and renewal notes
+
+- [Cloud Onboarding for SAP Cloud ERP Private](https://learning.sap.com/courses/cloud-onboarding-for-sap-cloud-erp-private) — **2 hours 46 minutes / 4 units**. This covers onboarding, RISE/SAP Activate, Cloud ALM, release cycles, cutover, support and roadmap. It is adjacent product context, not a substitute for the login-gated positioning journey or the credential page.
+
 ### SAP-BCSBN — SAP Certified – Positioning SAP Supply Chain Management Solutions
 
 Resource details from the [SAP-BCSBN guide](../guides/SAP-BCSBN-sap-supply-chain-management-positioning.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
@@ -6156,6 +6174,11 @@ This is a curated starting point, not a complete list. The credential page is th
 |---|---|---|
 | [Official C_BCSBN credential page](https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
 | [Positioning SAP Supply Chain Solutions](https://learning.sap.com/learning-journeys/positioning-sap-supply-chain-solutions) | The captured URL redirected to an SAP login variant; content was not reviewed. | Not available; the page redirected to sign-in and no provider runtime was visible. |
+
+
+#### Additional course and renewal notes
+
+- [Positioning SAP Supply Chain Management Solutions](https://learning.sap.com/courses/positioning-sap-supply-chain-management-solutions) — SAP Learning search-indexed **1 hour 54 minutes / 2 units**, intermediate; directly relevant positioning content. The current course page redirected to login during this check, so verify title and runtime in an authorized learner view before relying on them. The course lists Positioning SAP Business Suite as a course prerequisite, not exam eligibility.
 
 ### SAP-BCSBS — SAP Certified – Positioning the Autonomous Enterprise
 
@@ -6168,6 +6191,11 @@ This is a curated starting point, not a complete list. The credential page is th
 | [Official C_BCSBS credential page](https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-business-suite) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
 | [Positioning the Autonomous Enterprise](https://learning.sap.com/learning-journeys/positioning-the-autonomous-enterprise) | The captured URL redirected to an SAP login variant; content was not reviewed. | Not available; the page redirected to sign-in and no provider runtime was visible. |
 
+
+#### Additional course and renewal notes
+
+- Renewal only: [Positioning Autonomous Enterprise](https://learning.sap.com/courses/positioning-autonomous-enterprise) — **28 minutes / 1 unit**, and [Stay Certified for Positioning the Autonomous Enterprise](https://learning.sap.com/learning-journeys/stay-certified-for-positioning-the-autonomous-enterprise) — **30 minutes**, A_BCSBS_2610 / 12-month validity. These are renewal materials, not initial exam preparation.
+
 ### SAP-BCSSS — SAP Certified – Positioning SAP Sustainability Solutions as part of SAP Business Suite
 
 Resource details from the [SAP-BCSSS guide](../guides/SAP-BCSSS-sap-sustainability-solutions-positioning.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
@@ -6178,6 +6206,12 @@ This is a curated starting point, not a complete list. The credential page is th
 |---|---|---|
 | [Official C_BCSSS credential page](https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-sustainability-solutions-as-part-of-the-sap-business-suite) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
 | [Positioning SAP Sustainability Solutions](https://learning.sap.com/learning-journeys/positioning-sap-sustainability-solutions) | Public summary captured; detailed units and provider runtime were not available in this pass. | About 20–30 minutes (library estimate to read the visible journey summary and note its study themes; provider runtime was not captured). |
+
+
+#### Additional course and renewal notes
+
+- [Positioning SAP Sustainability Solutions](https://learning.sap.com/courses/positioning-sap-sustainability-portfolio) — **3 hours 40 minutes / 4 units**; direct journey course for sustainability value, vision and application context. Positioning SAP Business Suite is a course prerequisite, not an exam prerequisite.
+- Renewal only: [Positioning SAP Sustainability Solutions](https://learning.sap.com/courses/positioning-sap-sustainability-solutions) — **27 minutes / 3 units**; stay-certified content, not initial exam preparation.
 
 ### SAP-OCM — SAP Certified – Organizational Change Management
 
@@ -7485,6 +7519,12 @@ This curated starting point is not a complete list. Pick a resource for a specif
 | [CAP authorization](https://cap.cloud.sap/docs/guides/security/authorization) | SAP-maintained guide for service authentication and authorization concepts; verify the current SDK syntax in the matching runtime docs. | About 30–60 minutes (library estimate for selected security sections). |
 | [CAP deployment to Cloud Foundry](https://cap.cloud.sap/docs/guides/deploy/to-cf) | SAP-maintained deployment guide; match the service bindings and runtime to the current project before following steps. | About 30–60 minutes (library estimate for a deployment-boundary review). |
 
+
+#### Additional course and renewal notes
+
+- **Course prerequisites:** The 7h40m CAP extensions course recommends command-line fluency, JavaScript/Node.js or another web language, basic cloud development and Discover SAP BTP. Its required learning sequence includes Managing Clean Core for SAP S/4HANA Cloud and Getting Started with SAP CAP. These are course prerequisites, not exam eligibility; exercise access depends on the needed SAP BTP/CAP environment.
+- Optional broad reading: [Event-Driven SAP: Building Clean-Core Enterprise Architectures with SAP Business Technology Platform](https://www.oreilly.com/library/view/event-driven-sap-building/9798868833656/html/Frontmatter_004.xhtml) — broader BTP architecture context that includes CAP among integration, data, AI and DevOps topics. Runtime and full-text access were not established; it is supplementary reading, not CAP course-level preparation or an exam map.
+
 ### SAP-SIGBT — SAP Certified – Business Transformation Consultant (C_SIGBT)
 
 Resource details from the [SAP-SIGBT guide](../guides/SAP-SIGBT-sap-business-transformation-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
@@ -7514,6 +7554,11 @@ This curated starting point is not a complete list. Select resources to address 
 | [Synchronization in Backoffice Product Cockpit — 2211](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/9b5366ff6eb34df5be29881ff55f97d2/78aab43ba72a4e64bcfd753bdf57f934.html?q=widgetDefinitionId) | Version-bound reference for Staged-to-Online catalog synchronization; verify current workflow names before using. | About 30–60 minutes (library estimate for selected sections and a state-transition note). |
 | [Deprecated Cockpit Extensions — 2211](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/9b5366ff6eb34df5be29881ff55f97d2/eed83e2b3de8482d9c2c7d283778691a.html) | Historical 2211 notice about cockpit extensions; points to Backoffice and SmartEdit and is not a current UI guide. | About 15–30 minutes (library estimate to read the notice and record the migration warning). |
 
+
+#### Additional course and renewal notes
+
+- [Understanding the Purpose of SAP Commerce Cloud, its Components and User Roles](https://learning.sap.com/courses/understanding-the-purpose-of-sap-commerce-cloud-its-components-and-user-roles) — **2 hours 55 minutes / 8 units**, beginner; explicitly aimed at business users and consultants. It covers Commerce Cloud purpose, product/backoffice, webstore, search, promotions, orders and customer support. This is a close role match, not a task-level exam map.
+
 ### SAP-CR125 — SAP Certified – Configuration Administrator – Concur Request Professional Edition (C_CR125)
 
 Resource details from the [SAP-CR125 guide](../guides/SAP-CR125-concur-request-configuration-administrator.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
@@ -7527,6 +7572,12 @@ This curated starting point is not a complete list. Confirm current tenant roles
 | [Getting Started with Concur Request for Administrators](https://learning.sap.com/courses/getting-started-with-concur-request-professional-for-administrators) | Exact admin course, provider duration 4 hr 53 min/14 units; prerequisite CR0000 for business users. Actual configuration access is separate. | 4 hr 53 min (provider). |
 | [Request configuration steps](https://help.sap.com/docs/concur-request/concur-request-professional-edition-administration-guides/configuration-steps-3241f1596f341014879cefa2448390e3) | Versioned 2026_09 procedure example, not a full blueprint. | About 30–60 minutes (library estimate to map a workflow). |
 
+
+
+#### Additional course and renewal notes
+
+- **Course prerequisite:** CR0000 business-user training is a prerequisite for the Request administrator course, not necessarily exam eligibility. The guide uses the English course page; a separate German `-de` variant also appears in search. Keep Professional Edition and tenant configuration boundaries explicit.
+
 ### SAP-CE325 — SAP Certified – Configuration Consultant – Concur Expense Professional Edition (C_CE325)
 
 Resource details from the [SAP-CE325 guide](../guides/SAP-CE325-concur-expense-configuration-consultant.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
@@ -7539,6 +7590,12 @@ This curated starting point is not a complete list. Learning paths do not establ
 | [Expense configuration consultant learning journey](https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-consultant-in-concur-expense-professional-edition) | Journey lists CE0001 and SAP Support Accreditation. Course access does not imply customer-site permission. | About 6–10 hours (library estimate; provider total not published). |
 | [Working with Primary Configuration in Concur Expense](https://learning.sap.com/courses/working-with-primary-configuration-in-concur-expense-professional-edition) | Provider lists 3 hr 30 min/9 units; requires CE0001. | 3 hr 30 min (provider). |
 | [Working with Secondary Configuration and Administrative Tools](https://learning.sap.com/courses/working-with-secondary-configuration-and-administrative-tools-in-concur-expense-professional-edition) | Provider lists 11 hr 6 min/20 units; requires CE3502, the primary configuration course. | 11 hr 6 min (provider). |
+
+
+
+#### Additional course and renewal notes
+
+- **Course sequence:** The journey lists CE0001 (business-user training) and CLS01 (SAP Support Accreditation); these are learning-path prerequisites, not automatically exam eligibility gates. Primary Configuration is **3 hours 30 minutes / 9 units** and requires CE0001; Secondary Configuration and Administrative Tools is **11 hours 6 minutes / 20 units** and requires the primary configuration course. Actual settings and access depend on customer setup/edition and feature enablement.
 
 ### C_CI325 — SAP Certified - Configuration Consultant - Concur Invoice Professional Edition (C_CI325)
 

@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-21
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-21
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-JSD SAP Certified – Joule Studio Developer (C_JSD) Study Guide
@@ -102,3 +102,9 @@ This curated starting point is not a complete list. The official journey is requ
 | [Developing with Joule Studio](https://learning.sap.com/learning-journeys/developing-with-joule-studio) | Public summary includes agents, agent extensions, and n8n workflows; prerequisite says Understanding AI. Full runtime was not visible. | About 30–45 minutes (library estimate for public summary and an exercise plan; not full required-journey runtime). |
 | [Build a Supplier Disruption Response Agent on SAP S/4HANA](https://developers.sap.com/tutorials/build-a-supplier-disruption-response-agent-on-sap/) | Public nine-step tutorial, provider estimate 40 minutes. Requires Joule Studio/Work access, VS Code, CLI, and a compatible coding agent. | 40 minutes provider estimate, plus access and local setup. |
 | [Use Joule Studio, Classic Edition to Create an Agent](https://developers.sap.com/tutorials/joulestudio-agent-create?embed=full) | Public seven-step tutorial, provider estimate 30 minutes; explicitly labels Classic Edition and has a narrower scope. | 30 minutes provider estimate; verify edition relevance before using. |
+
+
+### Additional course and renewal notes
+
+- [Introducing Joule Studio](https://learning.sap.com/courses/introducing-joule-studio) — SAP course collection with lessons on SAP-delivered agent extensions and extending a standard agent; total runtime and unit count were not captured (**about 10–20 minutes** is a library estimate to inspect the public collection, not provider runtime). Which extension points are available depends on the selected agent.
+- [Setting Up Joule in an SAP-managed Environment](https://learning.sap.com/courses/setting-up-joule-in-an-sap-managed-environment) — SAP course with a Joule Studio setup lesson. The lesson describes optional provisioning and an SAP Business AI Platform consumption account; this is setup context, not proof of a learner’s exam-performance environment entitlement. Lesson runtime was not captured; **about 10–20 minutes** is a library estimate to inspect the course page, not provider runtime. SAP’s indexed lesson link returned 404 in the automated health check, so this parent course page is the maintained link.

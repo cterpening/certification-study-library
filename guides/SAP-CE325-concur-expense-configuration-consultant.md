@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-CE325 SAP Certified – Configuration Consultant – Concur Expense Professional Edition (C_CE325) Study Guide
@@ -80,3 +80,8 @@ This curated starting point is not a complete list. Learning paths do not establ
 | [Working with Primary Configuration in Concur Expense](https://learning.sap.com/courses/working-with-primary-configuration-in-concur-expense-professional-edition) | Provider lists 3 hr 30 min/9 units; requires CE0001. | 3 hr 30 min (provider). |
 | [Working with Secondary Configuration and Administrative Tools](https://learning.sap.com/courses/working-with-secondary-configuration-and-administrative-tools-in-concur-expense-professional-edition) | Provider lists 11 hr 6 min/20 units; requires CE3502, the primary configuration course. | 11 hr 6 min (provider). |
 
+
+
+### Additional course and renewal notes
+
+- **Course sequence:** The journey lists CE0001 (business-user training) and CLS01 (SAP Support Accreditation); these are learning-path prerequisites, not automatically exam eligibility gates. Primary Configuration is **3 hours 30 minutes / 9 units** and requires CE0001; Secondary Configuration and Administrative Tools is **11 hours 6 minutes / 20 units** and requires the primary configuration course. Actual settings and access depend on customer setup/edition and feature enablement.

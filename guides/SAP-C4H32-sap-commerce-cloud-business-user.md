@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-C4H32 SAP Certified – Business User – SAP Commerce Cloud (C_C4H32) Study Guide
@@ -177,3 +177,8 @@ This curated starting point is not a complete list. Select resources to address 
 | [Products Search and Browse View — 2211](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/9b5366ff6eb34df5be29881ff55f97d2/2ade2158c7154f29a744fd93c971956b.html?version=v2211) | Versioned product-search and maintenance reference; not a current 2611 UI baseline. | About 30–60 minutes (library estimate for selected sections and a short note). |
 | [Synchronization in Backoffice Product Cockpit — 2211](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/9b5366ff6eb34df5be29881ff55f97d2/78aab43ba72a4e64bcfd753bdf57f934.html?q=widgetDefinitionId) | Version-bound reference for Staged-to-Online catalog synchronization; verify current workflow names before using. | About 30–60 minutes (library estimate for selected sections and a state-transition note). |
 | [Deprecated Cockpit Extensions — 2211](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/9b5366ff6eb34df5be29881ff55f97d2/eed83e2b3de8482d9c2c7d283778691a.html) | Historical 2211 notice about cockpit extensions; points to Backoffice and SmartEdit and is not a current UI guide. | About 15–30 minutes (library estimate to read the notice and record the migration warning). |
+
+
+### Additional course and renewal notes
+
+- [Understanding the Purpose of SAP Commerce Cloud, its Components and User Roles](https://learning.sap.com/courses/understanding-the-purpose-of-sap-commerce-cloud-its-components-and-user-roles) — **2 hours 55 minutes / 8 units**, beginner; explicitly aimed at business users and consultants. It covers Commerce Cloud purpose, product/backoffice, webstore, search, promotions, orders and customer support. This is a close role match, not a task-level exam map.

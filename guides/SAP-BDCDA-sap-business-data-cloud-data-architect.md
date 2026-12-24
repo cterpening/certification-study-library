@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-BDCDA SAP Certified – Data Architect – SAP Business Data Cloud (C_BDCDA) Study Guide
@@ -101,3 +101,10 @@ This curated starting point is not a complete list. The resources supplement the
 | [Becoming a Certified SAP Data Architect](https://learning.sap.com/learning-journeys/becoming-a-certified-sap-data-architect) | Public summary includes data strategy, target-state architecture, third-party integration, and BDC data fabric/mesh. Full runtime was not visible. | About 30–45 minutes (library estimate for summary and an architecture map; not provider runtime). |
 | [Access and Query a Data Product in SAP HANA Cloud](https://developers.sap.com/tutorials/hana-cloud-data-products-consumption?embed=full) | Public seven-step walkthrough; requires BDC and a productive HANA Cloud instance. | 10 minutes provider estimate, excluding environment setup. |
 | [Operationalizing AI with SAP Databricks in SAP Business Data Cloud](https://github.com/SAP-samples/teched2025-DA266) | Public Apache-2.0 sample repository with event-era notebooks; prepared BDC/Databricks and AI Core access is needed. | Varies with environment and setup; no total provider runtime was stated. |
+
+
+### Additional course and renewal notes
+
+- [Becoming an SAP Data Architect](https://learning.sap.com/courses/becoming-an-sap-data-architect) — **3 hours 7 minutes / 4 units**, beginner. Course prerequisites include basic ERP/data-management understanding, enterprise architecture/data governance familiarity, and Discovering SAP Enterprise Architecture; these are training prerequisites, not exam eligibility.
+- Optional technical reading: [Modernizing SAP Business Warehouse](https://www.oreilly.com/library/view/modernizing-sap-business/9798868821929/html/Frontmatter_005.xhtml) — Apress, January 2026, **262 pages / 4 hours 55 minutes**. It covers Business Data Cloud, Datasphere, Analytics Cloud and BW modernization, narrower than the full data-architect role.
+- Optional technical reading: [Databricks Handbook for SAP Business Data Cloud](https://www.oreilly.com/library/view/databricks-handbook-for/9798868829659/) — November 2026, **251 pages / 5 hours 35 minutes**. This is more technical and narrower than the architecture credential; tenant/setup access may be needed for exercises. Both O’Reilly books are supplemental reading, not exam courses or objective maps; membership may be required for full access.

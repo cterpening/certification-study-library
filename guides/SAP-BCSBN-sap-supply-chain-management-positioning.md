@@ -6,9 +6,9 @@ content_basis: public-sources-only
 generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
-last_verified: 2026-12-23
+last_verified: 2026-12-24
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_checked: 2026-12-24
 ---
 
 # SAP-BCSBN SAP Certified – Positioning SAP Supply Chain Management Solutions (C_BCSBN) Study Guide
@@ -146,3 +146,8 @@ This is a curated starting point, not a complete list. The credential page is th
 |---|---|---|
 | [Official C_BCSBN credential page](https://learning.sap.com/certifications/sap-certified-associate-positioning-sap-supply-chain-management-solutions) | Public identity, assessment contract, and broad description; no weighted/task-level outline was visible. Exam-attempt access is subject to SAP’s current subscription/account terms. | About 15–25 minutes (library estimate to review the public contract and record its scope limits). |
 | [Positioning SAP Supply Chain Solutions](https://learning.sap.com/learning-journeys/positioning-sap-supply-chain-solutions) | The captured URL redirected to an SAP login variant; content was not reviewed. | Not available; the page redirected to sign-in and no provider runtime was visible. |
+
+
+### Additional course and renewal notes
+
+- [Positioning SAP Supply Chain Management Solutions](https://learning.sap.com/courses/positioning-sap-supply-chain-management-solutions) — SAP Learning search-indexed **1 hour 54 minutes / 2 units**, intermediate; directly relevant positioning content. The current course page redirected to login during this check, so verify title and runtime in an authorized learner view before relying on them. The course lists Positioning SAP Business Suite as a course prerequisite, not exam eligibility.
