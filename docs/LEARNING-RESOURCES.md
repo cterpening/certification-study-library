@@ -210,6 +210,10 @@ No current individual Whizlabs, O'Reilly, or instruction-first Udemy GH-500 cour
 
 Resource details from the [GH-600 guide](../guides/GH-600-developing-agentic-ai-systems.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [GH-600 agentic development](https://www.linkedin.com/pulse/gh-600-developing-agentic-ai-systems-michael-lively-dxd1e) — Map a GitHub agent’s tools, execution environment and memory to a development task.
+
 This is a curated starting point, not a complete list, and it is not meant to be consumed in full. Start with the current official paths, then use documentation and this guide's labs to close specific gaps. Times are approximate reading or module time; note-taking, setup, repetition, and independent practice add time.
 
 | Resource | Access | Estimated time | Best use and caveat |
@@ -293,6 +297,11 @@ The assessment products above supplement—not replace—explanatory learning an
 
 Resource details from the [PL-900 guide](../guides/PL-900-microsoft-power-platform-fundamentals.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [Power Automate course](https://www.linkedin.com/pulse/power-automate-course-michael-lively-m9pzc) — Connect a cloud flow’s trigger and actions to the business process they automate.
+- [Power Automate labs](https://www.linkedin.com/pulse/power-automate-labs-michael-lively-hfkuc) — Review the environment checklist before trying the cloud flow and Dataverse exercises in a practice tenant.
+
 **Suggested practice.** Use a small business request to distinguish the shared data layer, the user-facing app and the automated flow before following the corresponding course units. 1 day of instructor-led training (publisher listing); provider scheduling and fees vary. [Introduction to Microsoft Power Platform](https://learn.microsoft.com/en-us/training/courses/pl-900t00)
 
 This is a curated starting point, not a complete list, and it is not meant to be consumed in full. Pick the formats that fit you. Times are approximate consumption time at normal speed; labs, note-taking, review, and independent practice add time.
@@ -374,6 +383,10 @@ The assessment products above supplement—not replace—explanatory learning an
 
 Resource details from the [AB-900 guide](../guides/AB-900-microsoft-365-copilot-agent-administration-fundamentals.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [AB-900 Copilot and agent administration](https://www.linkedin.com/pulse/ab-900-microsoft-365-copilot-agent-administration-michael-lively-xcyke) — Trace how identity, data governance and admin controls affect an agent.
+
 **Suggested practice.** Use the paired administration modules to separate a tenant-level Copilot setting from an action governing a specific agent. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate). The December 20 Learn catalog estimates 3h 19m for the full path. [Explore Microsoft 365 Copilot and agent administration](https://learn.microsoft.com/en-us/training/paths/explore-microsoft-365-copilot-agent-administration/)
 
 This is a curated starting point, not a complete list, and it is not meant to be consumed in full. Pick the formats that fit you. Times are approximate consumption time at normal speed; labs, note-taking, review, and independent practice add time.
@@ -403,6 +416,10 @@ The three O'Reilly/Udemy pages were automation-blocked on September 27. Their se
 ### AI-901 — Microsoft Azure AI Fundamentals
 
 Resource details from the [AI-901 guide](../guides/AI-901-microsoft-azure-ai-fundamentals.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [AI-901 Azure AI labs](https://www.linkedin.com/pulse/ai-901-ai-fundamentals-labs-michael-lively-bv0ve) — Match text, speech and vision tasks to the Foundry examples. Running the labs may incur Azure charges.
 
 **Suggested practice.** Read the knowledge base and connection units, then draw the path from an enterprise data source to an agent’s cited answer. 38 minutes for the module (Microsoft Learn, 7 units). [Get started with Microsoft Foundry IQ](https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/)
 
@@ -469,6 +486,15 @@ No exact Pluralsight certification path or standalone MeasureUp AI-103 practice-
 ### AB-100 — Agentic AI Business Solutions Architect
 
 Resource details from the [AB-100 guide](../guides/AB-100-agentic-ai-business-solutions-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [Day 1 · Business requirements](https://www.linkedin.com/pulse/ab-100-agentic-ai-business-solutions-architect-day-1-michael-lively-wfwqe) — Turn one business goal into a measurable requirement before choosing an agent.
+- [Day 2 · Solution design](https://www.linkedin.com/pulse/ab-100-agentic-ai-business-solutions-architect-day-2-michael-lively-amu4e) — Decide how Copilot Studio and Dynamics 365 should share a customer workflow.
+- [Day 3 · Testing and governance](https://www.linkedin.com/pulse/ab-100-agentic-ai-business-solutions-architect-day-3-michael-lively-vioge) — Choose a release test and a production signal for the same business risk.
+- [MS-4010 companion on external data](https://www.linkedin.com/pulse/ms-4010-companion-connect-external-data-michael-lively-4zdhe) — Compare a connector with an API plugin. Implementation details go beyond architecture decisions.
+- [Agent orchestration patterns](https://www.linkedin.com/pulse/architecting-digital-workforce-agent-orchestration-patterns-lively-6ldfe) — Compare sequential and parallel execution for a pair of tasks that share data.
+- [Agentic evaluation](https://www.linkedin.com/pulse/agentic-evaluation-michael-lively-h27pc) — Score tool selection separately from the quality of a final answer.
 
 **Suggested practice.** Work through the task-agent and autonomous-agent units using one service request; record which decisions need human approval before a connector changes a case. 161 minutes for the module (Microsoft Learn, 21 units). [Design AI agents for business solutions](https://learn.microsoft.com/en-us/training/modules/design-ai-agents-business-solutions/)
 
@@ -541,6 +567,15 @@ No exact Pluralsight AB-100 certification path was verified during the August 31
 ### AI-500 — Designing and Implementing Multi-Agent AI Solutions (beta)
 
 Resource details from the [AI-500 guide](../guides/AI-500-designing-implementing-multi-agent-ai-solutions.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [Day 1 · Agent architecture](https://www.linkedin.com/pulse/ai-500-day-1-michael-lively-rvpte) — Sketch how agents divide work and pass state between steps.
+- [Day 2 · Microsoft Foundry](https://www.linkedin.com/pulse/ai-500-day-2-michael-lively-4bawe) — Distinguish tool calls through MCP from retrieval with Azure AI Search.
+- [Day 3 · Deployment and governance](https://www.linkedin.com/pulse/ai-500-day-3-michael-lively-nosne) — Identify the security checks that belong in a deployment pipeline.
+- [Day 4 · Operations and evaluation](https://www.linkedin.com/pulse/ai-500-day-4-michael-lively-dv8ue) — Trace a failed handoff and decide when a human should intervene.
+- [Agent orchestration patterns](https://www.linkedin.com/pulse/architecting-digital-workforce-agent-orchestration-patterns-lively-6ldfe) — Compare sequential and parallel execution for a pair of tasks that share data.
+- [Agentic evaluation](https://www.linkedin.com/pulse/agentic-evaluation-michael-lively-h27pc) — Score tool selection separately from the quality of a final answer.
 
 **Suggested practice.** Use one proposed agent change to identify its release evidence, identity boundary and post-release governance owner across the path’s four modules. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate). The December 20 Learn catalog estimates 3h 14m for the full path. [Deploy and govern enterprise agentic AI solutions on Azure](https://learn.microsoft.com/en-us/training/paths/aaai-3-deploy-govern-agentic-ai-solutions-azure/)
 
@@ -893,6 +928,10 @@ The discover, remediate, prevent and monitor sequence is useful for Scenario 3. 
 
 Resource details from the [SC-500 guide](../guides/SC-500-microsoft-cloud-ai-security-engineer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [SC-5002 Defender for Cloud companion](https://www.linkedin.com/pulse/sc-5002-microsoft-defender-cloud-michael-lively-fdqfe) — Review compliance and server protection examples. This covers only the Defender for Cloud portion of SC-500.
+
 **Suggested practice.** Separate the Defender setting from the Power Platform administrator’s task and identify the status that would show the connection succeeded. 7 minutes for the unit (publisher page). [Enable protection in Microsoft Defender](https://learn.microsoft.com/en-us/training/modules/enable-protection-copilot-studio-agents/3-enable-protection-microsoft-defender)
 
 This is a curated starting point, **not a complete list**. Do not try to consume every item. Pick the format and depth that work for you, use the official blueprint as the coverage checklist, and spend at least as much effort on implementation and negative testing as on passive watching. Provider runtimes and catalogs change; estimates below use public listings checked September 28, 2026 and include notes where exact current duration was unavailable.
@@ -1216,6 +1255,10 @@ No exact current Whizlabs or MeasureUp DP-600 product was independently verified
 
 Resource details from the [DP-700 guide](../guides/DP-700-implementing-data-engineering-solutions-microsoft-fabric.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [Microsoft Fabric lakehouses](https://www.linkedin.com/pulse/lakehouse-microsoft-fabric-michael-lively-wvtqc) — Follow data from ingestion to a Delta table and explain where Spark and pipeline orchestration fit.
+
 **Suggested practice.** Compare a dataflow run with a notebook run and note how the chosen item filter and the viewer’s permissions affect the visible history. About 30 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Monitor Fabric activity in the monitoring hub](https://microsoftlearning.github.io/mslearn-fabric/Instructions/Labs/18-monitor-hub.html)
 
 #### October 28 learning route and evidence task
@@ -1389,6 +1432,10 @@ Only those selected article sections were reviewed for these exercises. Other pr
 ### AB-730 — AI Business Professional
 
 Resource details from the [AB-730 guide](../guides/AB-730-ai-business-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [AB-730 Copilot workflows](https://www.linkedin.com/pulse/mastering-ab-730-copilot-certification-michael-lively-67eve) — Compare Researcher and Analyst on a task that involves both documents and numbers.
 
 **Suggested practice.** Take a multi-step request and identify one point to review the plan and one external action requiring approval; inspect the usage unit before trying the workflow in a tenant. 67 minutes for the module (Microsoft Learn, 10 units). [Get more done with Copilot Cowork](https://learn.microsoft.com/en-us/training/modules/delegate-work-copilot-cowork/)
 
@@ -2274,6 +2321,10 @@ These are supplemental explanations, not exam-authoritative material. Public tex
 ### AI-200 — Developing AI Cloud Solutions on Azure
 
 Resource details from the [AI-200 guide](../guides/AI-200-developing-ai-cloud-solutions-on-azure.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [AI-200 cloud application design](https://www.linkedin.com/pulse/ai-200-develop-ai-cloud-solutions-azure-michael-lively-njunf) — Compare Container Apps and AKS, then identify what to trace with OpenTelemetry.
 
 **Suggested practice.** For one AI feature, sketch a cache entry, an event and a vector search input; explain which Redis workload each represents. Allow about 20–40 minutes for the worksheet. Microsoft Learn lists 222 minutes across the 3 modules, before additional setup or practice. [Enhance AI solutions with Azure Managed Redis](https://learn.microsoft.com/en-us/training/paths/enhance-ai-solutions-azure-managed-redis/)
 

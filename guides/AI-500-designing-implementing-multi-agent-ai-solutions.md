@@ -945,6 +945,15 @@ Microsoft’s [exam page](https://learn.microsoft.com/en-us/credentials/certific
 
 ## Places to learn
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [Day 1 · Agent architecture](https://www.linkedin.com/pulse/ai-500-day-1-michael-lively-rvpte) — Sketch how agents divide work and pass state between steps.
+- [Day 2 · Microsoft Foundry](https://www.linkedin.com/pulse/ai-500-day-2-michael-lively-4bawe) — Distinguish tool calls through MCP from retrieval with Azure AI Search.
+- [Day 3 · Deployment and governance](https://www.linkedin.com/pulse/ai-500-day-3-michael-lively-nosne) — Identify the security checks that belong in a deployment pipeline.
+- [Day 4 · Operations and evaluation](https://www.linkedin.com/pulse/ai-500-day-4-michael-lively-dv8ue) — Trace a failed handoff and decide when a human should intervene.
+- [Agent orchestration patterns](https://www.linkedin.com/pulse/architecting-digital-workforce-agent-orchestration-patterns-lively-6ldfe) — Compare sequential and parallel execution for a pair of tasks that share data.
+- [Agentic evaluation](https://www.linkedin.com/pulse/agentic-evaluation-michael-lively-h27pc) — Score tool selection separately from the quality of a final answer.
+
 **Suggested practice.** Use one proposed agent change to identify its release evidence, identity boundary and post-release governance owner across the path’s four modules. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate). The December 20 Learn catalog estimates 3h 14m for the full path. [Deploy and govern enterprise agentic AI solutions on Azure](https://learn.microsoft.com/en-us/training/paths/aaai-3-deploy-govern-agentic-ai-solutions-azure/)
 
 ### October 28 learning route and evidence task

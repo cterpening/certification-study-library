@@ -635,6 +635,10 @@ These 48 original questions include answers for self-review; they are not recall
 
 ## Places to learn
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [SC-5002 Defender for Cloud companion](https://www.linkedin.com/pulse/sc-5002-microsoft-defender-cloud-michael-lively-fdqfe) — Review compliance and server protection examples. This covers only the Defender for Cloud portion of SC-500.
+
 **Suggested practice.** Separate the Defender setting from the Power Platform administrator’s task and identify the status that would show the connection succeeded. 7 minutes for the unit (publisher page). [Enable protection in Microsoft Defender](https://learn.microsoft.com/en-us/training/modules/enable-protection-copilot-studio-agents/3-enable-protection-microsoft-defender)
 
 This is a curated starting point, **not a complete list**. Do not try to consume every item. Pick the format and depth that work for you, use the official blueprint as the coverage checklist, and spend at least as much effort on implementation and negative testing as on passive watching. Provider runtimes and catalogs change; estimates below use public listings checked September 28, 2026 and include notes where exact current duration was unavailable.

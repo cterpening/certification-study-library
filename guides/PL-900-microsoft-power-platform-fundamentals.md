@@ -609,6 +609,11 @@ These 37 original questions include prior-edition and related practice. Use the 
 
 ## Places to learn
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [Power Automate course](https://www.linkedin.com/pulse/power-automate-course-michael-lively-m9pzc) — Connect a cloud flow’s trigger and actions to the business process they automate.
+- [Power Automate labs](https://www.linkedin.com/pulse/power-automate-labs-michael-lively-hfkuc) — Review the environment checklist before trying the cloud flow and Dataverse exercises in a practice tenant.
+
 **Suggested practice.** Use a small business request to distinguish the shared data layer, the user-facing app and the automated flow before following the corresponding course units. 1 day of instructor-led training (publisher listing); provider scheduling and fees vary. [Introduction to Microsoft Power Platform](https://learn.microsoft.com/en-us/training/courses/pl-900t00)
 
 This is a curated starting point, not a complete list, and it is not meant to be consumed in full. Pick the formats that fit you. Times are approximate consumption time at normal speed; labs, note-taking, review, and independent practice add time.

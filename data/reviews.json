@@ -21985,8 +21985,8 @@
         "exam_integrity_policy_passed": true
       },
       "link_evidence": {
-        "unique_external_links": 40,
-        "reachable": 40,
+        "unique_external_links": 41,
+        "reachable": 41,
         "access_blocked": 0,
         "missing_or_error": 0
       },
@@ -22086,8 +22086,8 @@
         "exam_integrity_policy_passed": true
       },
       "link_evidence": {
-        "unique_external_links": 57,
-        "reachable": 54,
+        "unique_external_links": 58,
+        "reachable": 55,
         "access_blocked": 3,
         "missing_or_error": 0
       },
@@ -23646,9 +23646,9 @@
         "exam_integrity_policy_passed": true
       },
       "link_evidence": {
-        "unique_external_links": 53,
+        "unique_external_links": 54,
         "reachable": 50,
-        "access_blocked": 3,
+        "access_blocked": 4,
         "missing_or_error": 0
       },
       "notes": "Complete immutable-guide reading and final-diff reconciliation by exam researcher; 54 current detailed objectives mapped. Selected technical/resource bodies inspected by role researchers; no full independent semantic audit or human/service verification inferred. Current bounded source gate passed. See docs/research/2026-10-28-microsoft-refresh-group-01.md and ADLC_Docs/operations/2026-10-28-microsoft-refresh-group-01.json."
@@ -25557,8 +25557,8 @@
         "exam_integrity_policy_passed": true
       },
       "link_evidence": {
-        "unique_external_links": 42,
-        "reachable": 39,
+        "unique_external_links": 43,
+        "reachable": 40,
         "access_blocked": 3,
         "missing_or_error": 0
       },
@@ -33704,8 +33704,8 @@
         "exam_integrity_policy_passed": true
       },
       "link_evidence": {
-        "unique_external_links": 13,
-        "reachable": 13,
+        "unique_external_links": 14,
+        "reachable": 14,
         "access_blocked": 0,
         "missing_or_error": 0
       },
@@ -40687,8 +40687,8 @@
         "exam_integrity_policy_passed": true
       },
       "link_evidence": {
-        "unique_external_links": 81,
-        "reachable": 78,
+        "unique_external_links": 82,
+        "reachable": 79,
         "access_blocked": 3,
         "missing_or_error": 0
       },
@@ -41143,8 +41143,8 @@
         "exam_integrity_policy_passed": true
       },
       "link_evidence": {
-        "unique_external_links": 41,
-        "reachable": 39,
+        "unique_external_links": 47,
+        "reachable": 45,
         "access_blocked": 2,
         "missing_or_error": 0
       },
@@ -41415,8 +41415,8 @@
         "exam_integrity_policy_passed": true
       },
       "link_evidence": {
-        "unique_external_links": 65,
-        "reachable": 61,
+        "unique_external_links": 66,
+        "reachable": 62,
         "access_blocked": 4,
         "missing_or_error": 0
       },
@@ -43279,9 +43279,9 @@
         "exam_integrity_policy_passed": true
       },
       "link_evidence": {
-        "unique_external_links": 60,
+        "unique_external_links": 62,
         "reachable": 58,
-        "access_blocked": 2,
+        "access_blocked": 4,
         "missing_or_error": 0
       },
       "notes": "Scoped December edition or resource repair only. Coverage is a navigation map. Uncompleted detailed checks remain false. No full validation, human review or live lab execution. See docs/research/2026-12-20-maintenance.md."

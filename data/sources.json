@@ -119258,6 +119258,274 @@
         "SAP-TS4FI"
       ],
       "notes": "Andrew Okungbowa, Apress, December 2022, 461 pages/8h58m. Public contents include enterprise structure, document controls, G/L, bank, tax, AP/AR and ledgers. Dated and broader than current Private Edition exam scope; supplementary only. Full text requires paid/subscription access."
+    },
+    {
+      "id": "lively-ab-100-agentic-ai-business-solutions-architect-day-1",
+      "title": "AB-100 · Day 1 · Business requirements",
+      "url": "https://www.linkedin.com/pulse/ab-100-agentic-ai-business-solutions-architect-day-1-michael-lively-wfwqe",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-100"
+      ],
+      "notes": "LinkedIn article published 2026-12-11. Turn one business goal into a measurable requirement before choosing an agent. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. Microsoft Learn reference visible. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-ab-100-agentic-ai-business-solutions-architect-day-2",
+      "title": "AB-100 · Day 2 · Solution design",
+      "url": "https://www.linkedin.com/pulse/ab-100-agentic-ai-business-solutions-architect-day-2-michael-lively-amu4e",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-100"
+      ],
+      "notes": "LinkedIn article published 2026-12-13. Decide how Copilot Studio and Dynamics 365 should share a customer workflow. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. Microsoft Learn reference visible. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-ab-100-agentic-ai-business-solutions-architect-day-3",
+      "title": "AB-100 · Day 3 · Testing and governance",
+      "url": "https://www.linkedin.com/pulse/ab-100-agentic-ai-business-solutions-architect-day-3-michael-lively-vioge",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-100"
+      ],
+      "notes": "LinkedIn article published 2026-12-13. Choose a release test and a production signal for the same business risk. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. Microsoft Learn reference visible. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-ai-500-day-1",
+      "title": "AI-500 · Day 1 · Agent architecture",
+      "url": "https://www.linkedin.com/pulse/ai-500-day-1-michael-lively-rvpte",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AI-500"
+      ],
+      "notes": "LinkedIn article published 2026-12-26. Sketch how agents divide work and pass state between steps. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. Microsoft Learn reference visible. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-ai-500-day-2",
+      "title": "AI-500 · Day 2 · Microsoft Foundry",
+      "url": "https://www.linkedin.com/pulse/ai-500-day-2-michael-lively-4bawe",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AI-500"
+      ],
+      "notes": "LinkedIn article published 2026-12-26. Distinguish tool calls through MCP from retrieval with Azure AI Search. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. First-party citations unconfirmed. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-ai-500-day-3",
+      "title": "AI-500 · Day 3 · Deployment and governance",
+      "url": "https://www.linkedin.com/pulse/ai-500-day-3-michael-lively-nosne",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AI-500"
+      ],
+      "notes": "LinkedIn article published 2026-12-26. Identify the security checks that belong in a deployment pipeline. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. Microsoft Learn reference visible. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-ai-500-day-4",
+      "title": "AI-500 · Day 4 · Operations and evaluation",
+      "url": "https://www.linkedin.com/pulse/ai-500-day-4-michael-lively-dv8ue",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AI-500"
+      ],
+      "notes": "LinkedIn article published 2026-12-26. Trace a failed handoff and decide when a human should intervene. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. Microsoft Learn reference visible. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-mastering-ab-730-copilot-certification",
+      "title": "AB-730 Copilot workflows",
+      "url": "https://www.linkedin.com/pulse/mastering-ab-730-copilot-certification-michael-lively-67eve",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-730"
+      ],
+      "notes": "LinkedIn article published 2026-02-20. Compare Researcher and Analyst on a task that involves both documents and numbers. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. Microsoft Learn reference visible. Includes practice material. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-ab-900-microsoft-365-copilot-agent-administration",
+      "title": "AB-900 Copilot and agent administration",
+      "url": "https://www.linkedin.com/pulse/ab-900-microsoft-365-copilot-agent-administration-michael-lively-xcyke",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-900"
+      ],
+      "notes": "LinkedIn article published 2026-04-05. Trace how identity, data governance and admin controls affect an agent. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. Microsoft Learn reference visible. Includes practice material. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-ai-200-develop-ai-cloud-solutions-azure",
+      "title": "AI-200 cloud application design",
+      "url": "https://www.linkedin.com/pulse/ai-200-develop-ai-cloud-solutions-azure-michael-lively-njunf",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AI-200"
+      ],
+      "notes": "LinkedIn article published 2026-05-27. Compare Container Apps and AKS, then identify what to trace with OpenTelemetry. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. First-party citations unconfirmed. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-ai-901-ai-fundamentals-labs",
+      "title": "AI-901 Azure AI labs",
+      "url": "https://www.linkedin.com/pulse/ai-901-ai-fundamentals-labs-michael-lively-bv0ve",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AI-901"
+      ],
+      "notes": "LinkedIn article published 2026-12-05. Match text, speech and vision tasks to the Foundry examples. Running the labs may incur Azure charges. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. MicrosoftLearning exercise reference visible. Includes practice material. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-gh-600-developing-agentic-ai-systems",
+      "title": "GH-600 agentic development",
+      "url": "https://www.linkedin.com/pulse/gh-600-developing-agentic-ai-systems-michael-lively-dxd1e",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "GH-600"
+      ],
+      "notes": "LinkedIn article published 2026-12-27. Map a GitHub agent’s tools, execution environment and memory to a development task. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. Microsoft Learn reference visible. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-ms-4010-companion-connect-external-data",
+      "title": "MS-4010 companion on external data",
+      "url": "https://www.linkedin.com/pulse/ms-4010-companion-connect-external-data-michael-lively-4zdhe",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-100"
+      ],
+      "notes": "LinkedIn article published 2026-01-26. Compare a connector with an API plugin. Implementation details go beyond architecture decisions. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. First-party citations unconfirmed. Includes practice material. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-architecting-digital-workforce-agent-orchestration-patterns",
+      "title": "Agent orchestration patterns",
+      "url": "https://www.linkedin.com/pulse/architecting-digital-workforce-agent-orchestration-patterns-lively-6ldfe",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AI-500",
+        "AB-100"
+      ],
+      "notes": "LinkedIn article published 2026-07-04. Compare sequential and parallel execution for a pair of tasks that share data. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. Microsoft Learn reference visible. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-agentic-evaluation",
+      "title": "Agentic evaluation",
+      "url": "https://www.linkedin.com/pulse/agentic-evaluation-michael-lively-h27pc",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AI-500",
+        "AB-100"
+      ],
+      "notes": "LinkedIn article published 2026-07-23. Score tool selection separately from the quality of a final answer. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. First-party citations unconfirmed. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-sc-5002-microsoft-defender-cloud",
+      "title": "SC-5002 Defender for Cloud companion",
+      "url": "https://www.linkedin.com/pulse/sc-5002-microsoft-defender-cloud-michael-lively-fdqfe",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "SC-500"
+      ],
+      "notes": "LinkedIn article published 2026-02-22. Review compliance and server protection examples. This covers only the Defender for Cloud portion of SC-500. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. First-party citations unconfirmed. Includes practice material. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-power-automate-course",
+      "title": "Power Automate course",
+      "url": "https://www.linkedin.com/pulse/power-automate-course-michael-lively-m9pzc",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "PL-900"
+      ],
+      "notes": "LinkedIn article published 2026-09-08. Connect a cloud flow’s trigger and actions to the business process they automate. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. First-party citations unconfirmed. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-power-automate-labs",
+      "title": "Power Automate labs",
+      "url": "https://www.linkedin.com/pulse/power-automate-labs-michael-lively-hfkuc",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "PL-900"
+      ],
+      "notes": "LinkedIn article published 2026-09-07. Review the environment checklist before trying the cloud flow and Dataverse exercises in a practice tenant. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. First-party citations unconfirmed. Includes practice material. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "lively-lakehouse-microsoft-fabric",
+      "title": "Microsoft Fabric lakehouses",
+      "url": "https://www.linkedin.com/pulse/lakehouse-microsoft-fabric-michael-lively-wvtqc",
+      "publisher": "Michael Lively",
+      "authority_class": 5,
+      "source_type": "expert-resource",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "DP-700"
+      ],
+      "notes": "LinkedIn article published 2026-10-05. Follow data from ingestion to a Delta table and explain where Spark and pipeline orchestration fit. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. Microsoft Learn reference visible. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
     }
   ]
 }

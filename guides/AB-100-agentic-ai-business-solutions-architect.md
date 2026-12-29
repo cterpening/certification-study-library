@@ -1283,6 +1283,15 @@ These sources broaden explanation and practice. They do not override the AB-100 
 
 ## Places to learn
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [Day 1 · Business requirements](https://www.linkedin.com/pulse/ab-100-agentic-ai-business-solutions-architect-day-1-michael-lively-wfwqe) — Turn one business goal into a measurable requirement before choosing an agent.
+- [Day 2 · Solution design](https://www.linkedin.com/pulse/ab-100-agentic-ai-business-solutions-architect-day-2-michael-lively-amu4e) — Decide how Copilot Studio and Dynamics 365 should share a customer workflow.
+- [Day 3 · Testing and governance](https://www.linkedin.com/pulse/ab-100-agentic-ai-business-solutions-architect-day-3-michael-lively-vioge) — Choose a release test and a production signal for the same business risk.
+- [MS-4010 companion on external data](https://www.linkedin.com/pulse/ms-4010-companion-connect-external-data-michael-lively-4zdhe) — Compare a connector with an API plugin. Implementation details go beyond architecture decisions.
+- [Agent orchestration patterns](https://www.linkedin.com/pulse/architecting-digital-workforce-agent-orchestration-patterns-lively-6ldfe) — Compare sequential and parallel execution for a pair of tasks that share data.
+- [Agentic evaluation](https://www.linkedin.com/pulse/agentic-evaluation-michael-lively-h27pc) — Score tool selection separately from the quality of a final answer.
+
 **Suggested practice.** Work through the task-agent and autonomous-agent units using one service request; record which decisions need human approval before a connector changes a case. 161 minutes for the module (Microsoft Learn, 21 units). [Design AI agents for business solutions](https://learn.microsoft.com/en-us/training/modules/design-ai-agents-business-solutions/)
 
 This is a curated starting point, not a complete list. You are not meant to consume every resource. Start with the official blueprint, then pick the instructor, format, examples, and hands-on work that help you close specific gaps. Times are approximate consumption time at normal speed; labs, note-taking, review, and independent practice add time.

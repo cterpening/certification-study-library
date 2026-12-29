@@ -948,6 +948,10 @@ These original practice scenarios are not recalled exam questions. Explain your 
 
 ## Places to learn
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [AI-901 Azure AI labs](https://www.linkedin.com/pulse/ai-901-ai-fundamentals-labs-michael-lively-bv0ve) — Match text, speech and vision tasks to the Foundry examples. Running the labs may incur Azure charges.
+
 **Suggested practice.** Read the knowledge base and connection units, then draw the path from an enterprise data source to an agent’s cited answer. 38 minutes for the module (Microsoft Learn, 7 units). [Get started with Microsoft Foundry IQ](https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/)
 
 This is a curated starting point, not a complete list, and it is not meant to be consumed in full. Pick the formats that fit you. Times are approximate consumption time at normal speed; labs, note-taking, review, and independent practice add time.

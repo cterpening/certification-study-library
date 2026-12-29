@@ -585,6 +585,10 @@ Attempt to induce an agent to edit a protected path, expose a fake secret, call 
 
 ## Places to learn
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [GH-600 agentic development](https://www.linkedin.com/pulse/gh-600-developing-agentic-ai-systems-michael-lively-dxd1e) — Map a GitHub agent’s tools, execution environment and memory to a development task.
+
 This is a curated starting point, not a complete list, and it is not meant to be consumed in full. Start with the current official paths, then use documentation and this guide's labs to close specific gaps. Times are approximate reading or module time; note-taking, setup, repetition, and independent practice add time.
 
 | Resource | Access | Estimated time | Best use and caveat |

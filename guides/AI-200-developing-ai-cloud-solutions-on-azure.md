@@ -993,6 +993,10 @@ These are original prompts, not recalled exam questions. Answer with requirement
 
 ## Places to learn
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [AI-200 cloud application design](https://www.linkedin.com/pulse/ai-200-develop-ai-cloud-solutions-azure-michael-lively-njunf) — Compare Container Apps and AKS, then identify what to trace with OpenTelemetry.
+
 **Suggested practice.** For one AI feature, sketch a cache entry, an event and a vector search input; explain which Redis workload each represents. Allow about 20–40 minutes for the worksheet. Microsoft Learn lists 222 minutes across the 3 modules, before additional setup or practice. [Enhance AI solutions with Azure Managed Redis](https://learn.microsoft.com/en-us/training/paths/enhance-ai-solutions-azure-managed-redis/)
 
 This is **not a complete list**, and it is not a recommendation to consume everything. Pick one current primary path, build the labs, and use targeted references or practice for gaps. Times are page-published when available; otherwise they are clearly labeled estimates. Catalogs, schedules, access, duration, price and alignment change. Avoid dumps or anything claiming recalled/live exam questions.

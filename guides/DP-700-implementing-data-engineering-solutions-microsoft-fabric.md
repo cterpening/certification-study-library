@@ -577,6 +577,10 @@ These are learning exercises to run in an appropriate sandbox. This review used 
 
 ## Places to learn
 
+**Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
+
+- [Microsoft Fabric lakehouses](https://www.linkedin.com/pulse/lakehouse-microsoft-fabric-michael-lively-wvtqc) — Follow data from ingestion to a Delta table and explain where Spark and pipeline orchestration fit.
+
 **Suggested practice.** Compare a dataflow run with a notebook run and note how the chosen item filter and the viewer’s permissions affect the visible history. About 30 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Monitor Fabric activity in the monitoring hub](https://microsoftlearning.github.io/mslearn-fabric/Instructions/Labs/18-monitor-hub.html)
 
 ### October 28 learning route and evidence task
