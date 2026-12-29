@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "reviewer": "Codex AI",
+  "reviewer": "Codex",
   "kind": "ai",
-  "notes": "Rechecked dependency-only package rebinding after unrelated catalog and source-health updates. Rebuilt package content artifacts, episode script and transcript are unchanged; only manifest input fingerprints changed, and the recording bytes/hash remain unchanged.",
-  "reviewed_at": "2026-12-22T15:04:16.882226+00:00",
+  "notes": "Rebuilt and compared all package artifacts after catalog changes. Script and transcript match regenerated content. MP3 bytes match the existing recording hash. Only package dependencies changed. No new listening or human review.",
+  "reviewed_at": "2026-12-29T23:45:02.913466+00:00",
   "script_sha256": "6de74c826eb667126c7e4707265c68656ddd92583de35e010a4dbd7bcbbcdcc6",
-  "package_manifest_sha256": "26884ed8603aafa29f16e99c43883207d7e555fa038fcd98a9f70e3d5867144a",
+  "package_manifest_sha256": "ed137cdd1fa98cdf71992c13b0587cd9859b3d3b4aeb21eea8acbc9000e1cc70",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
 }
