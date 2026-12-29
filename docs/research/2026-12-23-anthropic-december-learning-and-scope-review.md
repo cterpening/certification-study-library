@@ -12,7 +12,7 @@ The exact-code O'Reilly CCAO-F crash course explicitly points to July v1.0 and i
 
 ## Official scope changes
 
-Current CCAO-F, CCAR-P and CCDV-F PDFs are v1.1 effective December 7, 2026. The official PDFs and detailed summarized domain skills are recorded in the [objective comparison](../../.maintenance/december-learning/anthropic-objective-diff.md). Guide maps, current blueprint links and manually captured text snapshots were updated; previous snapshot bytes were preserved in `data/objective-snapshots/archive/`.
+Current CCAO-F, CCAR-P and CCDV-F PDFs are v1.1 effective December 7, 2026. The objective snapshots for [CCAO-F](../../data/objective-snapshots/ccao-f-official-objectives.txt), [CCAR-P](../../data/objective-snapshots/ccar-p-official-objectives.txt) and [CCDV-F](../../data/objective-snapshots/ccdv-f-official-objectives.txt) list the official PDF URLs and summarize the domain skills. Guide maps, current blueprint links and manually captured text snapshots were updated; previous snapshot bytes were preserved in `data/objective-snapshots/archive/`.
 
 The repository's `check_official_study_guides.py` reports `Unknown exam guide format` for these Claude PDFs. Therefore the new snapshot text is a coordinator's manual transcription/paraphrase of published domains, weights and skill areas, not automated extraction and not a byte-for-byte PDF capture. The snapshot states this limitation. A separate review must confirm the maps and visible guide teaching against the official PDFs before treating the content update as complete.
 
