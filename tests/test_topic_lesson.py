@@ -4,7 +4,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from guide_inventory import FLOOR, body_words, inventory
+from guide_inventory import FLOOR, body_words, inventory, signals, next_step
 from study_material import ROOT, read_json
 from topic_lesson import load, verify
 
@@ -31,6 +31,13 @@ class LessonTests(unittest.TestCase):
 
     def test_reference_lists_do_not_inflate_body(self):
         self.assertEqual(body_words("---\nkey: value\n---\n[Two words](https://example.org)\n## Places to learn\nOther text"), 2)
+
+    def test_section_signals_and_access(self):
+        self.assertEqual(signals("## Hands-on labs\n### Worked example\n"), ["Example", "Lab"])
+        self.assertEqual(next_step("active", "Review required", [], FLOOR, 0, False),
+                         "Check public evidence")
+        self.assertEqual(next_step("active", "Review required", [], FLOOR, 2, True),
+                         "Compare exam versions")
 
     def test_every_catalog_entry(self):
         rows = inventory()

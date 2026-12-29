@@ -239,7 +239,20 @@ for subsequent service and publishing work.
 
 ## Decide which guide to expand
 
-Run `python scripts/guide_inventory.py` and open `.learning-output/guide-inventory.html`.
+The [guide inventory](https://cterpening.github.io/certification-study-library/guide-inventory/)
+rebuilds with the site. Open the [Microsoft view](https://cterpening.github.io/certification-study-library/guide-inventory/#microsoft)
+or choose any vendor. Set a study stage beside an exam, then use **My study list**.
+Selections are local to that browser and site. Filter resets preserve selections.
+Export the filtered CSV to keep a separate copy. The CSV includes personal stages.
+
+After each research pass, inspect the short active guides, upcoming outline changes
+and access restrictions. Compare a sample of objectives against the examples,
+decision rules and feedback. Follow up on gaps with legitimate public material.
+Document login and partner limits. Exclude recalled questions and dumps. Record
+what was checked without promoting a guide solely on the strength of a heading,
+duration, source count or audio recording.
+
+For a portable copy, run `python scripts/guide_inventory.py` and open `.learning-output/guide-inventory.html`.
 The report rebuilds from the local catalog and guide files. Filter for active credentials,
 choose the shortest reading band and sort by body words. Export the selection to CSV.
 Compare only guides with similar scope. The site rounds its reading estimate and counts

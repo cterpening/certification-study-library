@@ -17,6 +17,7 @@ hide:
     <a class="md-button md-button--primary" href="collections/">Explore collections</a>
     <a class="md-button" href="exams/">Browse all guides</a>
     <a class="md-button" href="certifications/">Browse all certifications</a>
+    <a class="md-button" href="guide-inventory/">Compare guides and plan study</a>
   </div>
 </section>
 
