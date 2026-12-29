@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Certification guide inventory</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172f46;background:#f4f7f9;font:15px/1.45 system-ui}
+main{padding:2.5vw;max-width:1800px;margin:auto}header{color:white;background:#102d46;padding:24px 3vw}header small{color:#7de3cf;font-weight:700;letter-spacing:2px}
+h1{font-size:clamp(26px,4vw,39px);margin:6px 0}p{margin:6px 0 14px}section,nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+article{flex:1;min-width:135px;background:white;border-top:4px solid #16897e;padding:12px 16px}b{display:block;font-size:28px}
+input,select,button{font:inherit;background:white;color:inherit;padding:8px;border:1px solid #b9c9d5;border-radius:5px;max-width:100%}button,select,summary{cursor:pointer}
+#csv{background:#0c635d;color:white}summary,a{color:#075fa0;font-weight:650}details{margin:12px 0}aside{overflow:auto;max-height:64vh;border:1px solid #d5dfe8;background:white}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px;border-bottom:1px solid #dbe5eb;white-space:nowrap}
+th{position:sticky;top:0;background:#173952;color:white}th button{padding:0;border:0;background:none;font-weight:600}
+td:nth-child(2){white-space:normal;min-width:225px;max-width:390px}td:nth-child(n+8){text-align:right}tr:nth-child(even){background:#f5f9fb}tr:hover{background:#e6f5f4}.short{color:#8c4704;background:#fff1d8;font-weight:650}#count{font-weight:bold;margin-bottom:8px}
+</style>
+<header><small>CERTIFICATION STUDY LIBRARY &nbsp; / &nbsp; @DATE@</small><h1>Where does each guide stand?</h1>
+Start with short, active guides. Exam codes open the guide or, for unpublished entries, the official listing.</header>
+<main><section id="stats"></section>
+<nav><input id="q" type="search" placeholder="Find an exam or topic" aria-label="Search">
+<select id="vendor" aria-label="Vendor"><option value="">All vendors</option></select>
+<select id="status" aria-label="Lifecycle"><option value="">All lifecycle states</option></select>
+<select id="review" aria-label="Review"><option value="">All reviews</option></select>
+<select id="band" aria-label="Reading time"><option value="">All reading times</option><option value="short">15–30 min only</option><option value="long">Above minimum</option></select>
+<button id="clear">Reset</button><button id="csv">Export filtered CSV</button></nav>
+<details><summary>How to read these measures</summary>
+<p>The inventory includes partner accreditations. No guide means no published guide in the repository. The site estimates active reading at 90–130 words per minute, rounding to 15-minute intervals with a minimum range of 15–30 minutes. This includes Markdown link text and URLs. The minimum band flags a depth check. It cannot establish readiness.</p>
+<p>Body words approximate text after removing front matter, link destinations and common resource and reference sections. Tables, code and practice text can still count. Lab heading uses the site's lab or exercise heading detector. It can miss plural headings and does not verify execution. SVGs count files in guide diagrams and example study packs. Audio minutes sum recorded podcast examples including practice and possible overlap. Zero means none found in those locations.</p>
+<p>Checked is the catalog blueprint check date. Review and lifecycle are separate catalog fields. A source check is not human review. For a depth check, sample a published objective and look for an explanation, a decision, a worked example, a failure mode and practice with feedback. Default order puts active guides first, then the shortest band and lowest body counts.</p></details>
+<div id="count" aria-live="polite"></div><aside><table><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></aside></main>
+<script>
+const data=@DATA@, $=id=>document.getElementById(id), short=r=>r.reading==='@FLOOR@';
+const cols={code:'Exam',title:'Credential',vendor:'Vendor',status:'Lifecycle',review:'Review',checked:'Checked',reading:'Site reading',words:'Body words',lab:'Lab heading',figures:'SVGs',audio:'Audio min'};
+let order='',dir=1,visible=[];
+const filters=['vendor','status','review'];
+for(const k of filters)for(const v of [...new Set(data.map(r=>r[k]))].sort())$(k).add(new Option(v,v));
+for(const [k,v] of Object.entries(cols)){
+ const th=document.createElement('th'),btn=document.createElement('button');btn.textContent=v;
+ btn.onclick=()=>{dir=order===k?-dir:1;order=k;draw()};th.append(btn);$('head').append(th)
+}
+function value(r,k){if(k!=='reading')return r[k];return r[k].split('–').reduce((n,s)=>n*10000+60*Number(s.match(/(\d+) hr/)?.[1]||0)+Number(s.match(/(\d+) min/)?.[1]||0),0)}
+function draw(){
+ const term=$('q').value.toLowerCase().trim(),band=$('band').value;
+ visible=data.filter(r=>filters.every(k=>!$(k).value||r[k]===$(k).value)&&(!band||(r.review!=='No guide'&&short(r)===(band==='short')))&&[r.title,r.vendor,r.code].join(' ').toLowerCase().includes(term));
+ if(order)visible.sort((a,b)=>{const x=value(a,order),y=value(b,order);return dir*(x<y?-1:x>y?1:0)});
+ [...$('head').children].forEach((th,i)=>{let k=Object.keys(cols)[i];th.firstChild.textContent=cols[k]+(order===k?(dir>0?' ↑':' ↓'):'')});
+ $('stats').innerHTML=[['Guides',visible.filter(r=>r.review!=='No guide').length],['No guide',visible.filter(r=>r.review==='No guide').length],['15–30 min',visible.filter(short).length],['Active · 15–30 min',visible.filter(r=>short(r)&&r.status==='active').length],['Review required',visible.filter(r=>r.review==='Review required').length],['Recorded audio',visible.filter(r=>r.audio>0).length]].map(([s,n])=>'<article><b>'+n+'</b>'+s+'</article>').join('');
+ $('count').textContent=visible.length+' of '+data.length+' entries · Select any column to sort';
+ $('rows').replaceChildren();
+ for(const r of visible){const tr=$('rows').insertRow();for(const k of Object.keys(cols)){const td=tr.insertCell();if(k==='code'){let a=document.createElement('a');a.href=r.url;a.textContent=r.code;td.append(a)}else td.textContent=r[k];if(k==='reading'&&short(r))td.className='short'}}
+}
+document.querySelector('nav').oninput=draw;
+$('clear').onclick=()=>{for(const k of [...filters,'band','q'])$(k).value='';order='';draw()};
+$('csv').onclick=()=>{let keys=[...Object.keys(cols),'url'];const cell=v=>'"'+String(v).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"';
+const lines=[[...Object.values(cols),'Guide or official URL'],...visible.map(r=>keys.map(k=>r[k]))];const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+lines.map(l=>l.map(cell).join(',')).join('\r\n')],{type:'text/csv'}));a.download='guide-inventory.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};draw();
+</script></html>
