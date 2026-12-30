@@ -97,6 +97,59 @@ Relate Vault deployment and hardening to protected credential storage, availabil
 
 > **About related items:** A related item supplies useful context and does not expand the public objective map.
 
+## Applied self-hosted privileged access engineering
+
+Use the [PAM Self-Hosted Engineer credential page](https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-sh-engineer) and its November 2026 datasheet for scope. The [PAM SaaS versus Self-Hosted article](https://live.paloaltonetworks.com/t5/pam-saas-articles/differences-in-solution-approaches-between-pam-self-hosted-and/ta-p/1427196) provides service-responsibility context; verify actual supported component architecture before deployment.
+
+| Requirement | Engineering decision | Evidence |
+|---|---|---|
+| Manage password lifecycle | map Central Policy Manager (CPM) dependencies and owner | expected account state and authorized management outcome |
+| Protect stored credentials | configure supported Vault hardening, ownership and recovery | access tests, backup and restore/failover evidence |
+| Control privileged sessions | select supported Privileged Session Manager (PSM) path and hardening | permitted access, rejected unauthorized access and records |
+| Support SSH use | distinguish SSH session component and target dependencies | authenticated user, approved target and session evidence |
+| Integrate APIs | separate human web access and service permissions | approved scope, successful permitted operation and denied unrelated request |
+| Handle capacity and HA | baseline latency, concurrency and dependency behavior; test supported failover | before/after measurements and recovery result |
+
+### Tabletop: privileged path availability
+
+Assume a fictional user can authenticate to the portal but an approved session fails. Draw user → Web Access UI → session component → target with Vault and identity dependencies; indicate where credential lifecycle work occurs separately. Determine whether identity, Vault availability, authorization, session service or target is responsible using staged evidence; portal health alone proves little. Now model maintenance: the primary component stops; document the supported redundant path, target user outcome, audit continuity and recovery test. A capacity graph rises from 40 to 80 concurrent sessions: benchmark comparable workload, resource consumption and response latency before assuming an upgrade is required. Set stop/rollback criteria and require approval before any change.
+
+**VERIFY CURRENT:** component compatibility, supported HA/DR topology, hardening and integration procedures are version-dependent. No real credentials, settings or systems used.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Which component responsibility concerns recurring credential lifecycle management?
+2. Why separate Vault protection from privileged session service availability?
+3. A portal is available but an approved privileged session fails. What should be checked?
+4. Why evaluate SSH session support separately from portal authentication?
+5. How should a service API's access be governed compared with human administration?
+6. What evidence demonstrates high availability beyond redundant component deployment?
+7. Concurrent sessions double. What additional measurements support tuning?
+8. Why validate audit continuity during maintenance?
+
+### Answer checkpoints
+
+1. CPM under supported configuration and policy. Verify applicable account reachability and observed management outcome, not merely configured schedule.
+2. Credential storage and use paths have distinct security and availability dependencies. Both need supported design and independent tests.
+3. Identity and applicable permissions, Vault/service dependencies, session path, target health and recorded failure stage; don't grant broad privileges as diagnosis.
+4. Different access path, protocol and target controls may apply. Verify supported session routing and authorization evidence.
+5. Separate owned service identity, narrow scopes, safe credential lifecycle and permitted/denied tests; a human role is not automatically the right API permission set.
+6. A controlled approved failure exercise showing service outcome, recovery time and audit continuity within objectives.
+7. Workload mix, duration, latency/error rates, resource headroom and dependency performance compared with baseline.
+8. Without complete relevant records, maintenance may work operationally while accountability is lost. Verify recovery and evidence independently.
+
+### Distinctions to retain
+
+- Credential management versus session management versus protected storage.
+- Authentication to portal versus authorized target access; human versus service identity.
+- Redundant components versus proven availability; capacity change versus measured bottleneck.
+
+Readiness evidence: trace the component responsibilities, identify failure boundaries and articulate safe maintenance validation.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

@@ -84,12 +84,39 @@ Use a fictional outage at 09:55. Budget 10 minutes for detection, 55 for restore
 
 This is a tabletop exercise. No live deployment, account access or paid service was tested. Use synthetic data and record observations separately from predictions.
 
+## Applied protection and recovery decisions
+
+Use [Veeam University PRO training for VMCE+](https://www.veeam.com/support/training/veeam-university-pro.html) for the public preparation sequence and [VBR 13 SureBackup for Hyper-V](https://helpcenter.veeam.com/docs/vbr/userguide/surebackup_hiw_hv.html?ver=13) as a versioned recovery-verification example, not a statement of tested exam version. A fictional customer service depends on identity, database and application tiers.
+
+| Requirement | Design | Evidence |
+|---|---|---|
+| Meet acceptable data loss | choose protection cadence and independent copy aligned with recovery point objective (RPO) | timestamps of usable local and offsite points |
+| Meet outage target | plan return path, dependencies and business validation aligned with recovery time objective (RTO) | measured complete recovery exercise |
+| Track repository constraints | monitor capacity, growth and protection success | headroom trend, job status and oldest/newest usable recovery points |
+| Verify recovery | use supported verification; distinguish file validation from application recovery test | isolated start and required workload tests |
+| Automate health checks | manage expected protection scope and missed checks | current population, last run and exception |
+| Orchestrate dependent tiers | plan approved order and readiness gates | successful identity/database/app workflow and transaction validation |
+
+### Tabletop: recovery window and copy scope
+
+At 14:00 a fictional outage occurs. The last usable local recovery point is 13:45; remote site copy is 12:00. The local usable recovery point is 15 minutes old; the remote point is 120 minutes old (before checking application consistency). Compare each to its applicable RPO. A complete remote recovery needs 10 minutes for connectivity/identity, 15 for database, 8 for application, and 7 for validation in this sequential example. Total recovery time observed is 40 minutes, not 33 minutes. Compare to a fictional 30-minute objective and redesign dependency sequencing only where safe and measurable. A repo dashboard shows green backups but no recent application recovery test; keep recovery assurance open and record owner, scope and test plan.
+
+**VERIFY CURRENT:** Veeam versions, workloads and job options vary. No live backup, restore or paid lab was executed.
+
 ## Knowledge checks
 
 1. [Practice 1](#practice-1) — A daily offsite copy exists but a four-hour data loss target fails after a site outage. Why?
 2. [Practice 2](#practice-2) — An integrity scan passes but a restored application will not authenticate. What did the scan miss?
 3. [Practice 3](#practice-3) — A daily dashboard reports no failed checks but one application has no recovery evidence. Why?
 4. [Practice 4](#practice-4) — The plan passed readiness checks yet the service missed its recovery target. Which time was excluded?
+5. In the 14:00 outage fixture, what is the age of the 13:45 local point?
+6. How old is the 12:00 offsite point, and why does the location matter?
+7. What is full measured recovery duration in the sequential example?
+8. Why track repository headroom even if current jobs succeed?
+9. An automation reports zero failed checks but misses the newest workloads. What must be verified?
+10. Which evidence goes beyond successful backup file verification?
+11. Why include business application validation in RTO measurement?
+12. What should happen when recovery targets differ from measured outcomes?
 
 ## Answers and reasoning
 
@@ -97,6 +124,22 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 2. Integrity checking cannot establish end-to-end service availability. Include required dependencies in the test and validate a business transaction.
 3. No failed result can mean no test ran. Confirm plan membership, enabled state and recent execution before assuming coverage.
 4. The 27-minute path exceeds the target by two minutes. Measure the complete exercise, including validation, and redesign the slowest safe step.
+5. Fifteen minutes, using the stated usable point and failure times. Compare with application-specific RPO.
+6. Two hours. If the local site is unavailable, the remote point may be the usable option; compare remote RPO against the site-loss objective.
+7. Forty minutes: 10+15+8+7. Outcomes exceed a thirty-minute target by ten minutes in this fictional sequential test.
+8. Protective capacity can run out with change-rate and retention growth even if today's jobs complete. Monitor trends and approved capacity decisions.
+9. Reconcile expected and actually protected population, run recency, and excluded or missing targets; zero failures isn't coverage.
+10. A supported isolated recovery exercise with startup and dependency checks plus an application test, to the extent required by recovery criteria.
+11. The restored service isn't useful until required transactions and dependencies operate; omitting validation understates downtime.
+12. Record gap, owner and evidence, prioritize changes to protection or recovery process, and retest under comparable assumptions.
+
+### Distinctions to retain
+
+- RPO measures tolerated data loss; RTO measures tolerated restoration time.
+- Local restore point versus offsite usable copy; backup completion versus tested application recovery.
+- Automation success versus expected resource coverage.
+
+Readiness evidence: reproduce the fixture calculations and describe evidence for protection, monitoring, automation and full-service orchestration.
 
 ## Readiness checklist
 

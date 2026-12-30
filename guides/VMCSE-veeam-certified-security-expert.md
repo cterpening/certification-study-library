@@ -18,7 +18,7 @@ upcoming_change_checked: 2026-12-21
 > **About related items:** Callouts with the `Related item:` prefix provide context beyond the published objective map. They do not add an exam objective.
 
 
-**Scope evidence limitation.** The issuer page lists three broad VMCSE topic areas but the captured public evidence did not include detailed objectives, weights, exam format, or a full registration route. The technical explanations below are supporting study models, not a complete official blueprint.
+**Scope evidence limitation.** The issuer page lists three broad VMCSE topic areas; detailed objectives, weights and item format remain unavailable. December 30 current issuer page confirms that after VMCE+ and Enterprise Data Security training, sign in to Veeam.com to follow Pearson Professional Assessments for test-center registration. Individual appointment and exam contract remain VERIFY CURRENT. The technical explanations below are supporting study models, not a complete official blueprint.
 
 **Eligibility.** The issuer states that VMCE+ certification and Enterprise Data Security training are required. Confirm current eligibility and scheduling directly. **VERIFY CURRENT** the assessment code, delivery, date, product version, and any training requirement before booking.
 
@@ -105,6 +105,59 @@ Draft a control map for a fictional protected workload. Identify the protected r
 - [ ] [Advanced security configuration](#domain-1) — explain one control, one evidence source, one failure mode, and what is not yet confirmed.
 - [ ] [Zero trust principles](#domain-2) — explain one control, one evidence source, one failure mode, and what is not yet confirmed.
 - [ ] [Cybersecurity frameworks and SIEM/SOAR integration](#domain-3) — explain one control, one evidence source, one failure mode, and what is not yet confirmed.
+
+## Applied backup security decisions and evidence
+
+Use [VBR 13 Security & Compliance Analyzer](https://helpcenter.veeam.com/docs/vbr/userguide/best_practices_analyzer.html?ver=13), [VBR 13 immutability behavior](https://helpcenter.veeam.com/docs/vbr/userguide/hardened_repository_immutability.html?ver=13), and [NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final) for product examples and general architecture guidance. The issuer publishes broad VMCSE areas; these illustrative control models do not add detailed exam objectives.
+
+| Exposure or need | Decision | Evidence |
+|---|---|---|
+| Backup administration overprivilege | separately owned human/service roles and minimal access | intended allowed operation and denied unrelated operation |
+| Recovery files exposed to modification | evaluate supported immutable storage and restrictive administration | configured lock, protected point and actual enforced interval |
+| Configuration recommendation | assign affected component and owner, verify safe remediation | analyzer finding, approved change and retest |
+| Recovery may carry harmful data | use supported restore scanning and separate business verification | scan result and successful validated recovery |
+| Link security findings to SIEM | verify official supported event/connector for exact version before design | source identity, event time, supported schema and arrival |
+| Automate response | simulate only authorized bounded notification or response | approval, result confirmation, error and duplicate handling |
+
+### Tabletop: distinguish retention from recoverability
+
+A fictional organization requires 30 days of retention and uses an eligible repository with a hypothetical 14-day immutability interval. Do not assume all thirty days are immutable: verify actual restore-point dates, lock behavior and support from current documentation. The backup admin asks for wider permissions to investigate a job; define the minimum authorized task and denied unrelated operation, plus owner. An analyzer shows a recommendation, while the jobs complete and a test restore fails: keep those three states separate and record a remediation and retest. Finally sketch an external SIEM event carrying only source identity, timestamp and status; clearly mark event interface and fields as unconfirmed until vendor-supported documentation and a controlled test exist. No live connector, response or backup was operated.
+
+**VERIFY CURRENT:** supported repositories, role capabilities, restoration scanning and integrations depend on versions. Do not disable protections or change production settings for practice.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Why isn't a thirty-day retention policy proof of thirty days of immutability?
+2. Why review backup admin permissions separately from storage controls?
+3. A configuration analyzer reports no findings but recovery fails. Can protection assurance close?
+4. What separates Secure Restore scanning from a successful business recovery?
+5. Why is internal network location insufficient reason to grant backup administration?
+6. What evidence establishes that a Veeam event can integrate with a particular SIEM?
+7. A notification workflow returns an ambiguous result. Why inspect destination outcome before retrying?
+8. What should a control-to-evidence mapping contain?
+
+### Answer checkpoints
+
+1. Retention defines desired lifecycle; immutability enforces eligible data protection for a supported lock interval. Verify actual points and settings.
+2. Identity permissions determine who may operate controls while repository settings determine how data is protected. Both need independent evidence.
+3. No. Configuration checks and job completion differ from restore ability. Record failure and complete authorized recovery validation.
+4. Scanning evaluates supported data for indications of malicious content; application restore validation confirms necessary services and transactions work. Neither implies the other.
+5. Zero Trust avoids implicit trust solely from location; evaluate subject, request context, resource and authorization policy.
+6. Current official supported guidance for exact versions and data interface, plus an authorized controlled test of event semantics, fidelity and delivery. Broad integration marketing alone does not establish support.
+7. The earlier notification may have arrived despite uncertain return status. Check for existing action or supported deduplication before retry.
+8. Requirement, actual control, component/version, responsible owner, evidence source and scope, retention, validation result and exceptions.
+
+### Distinctions to retain
+
+- Retention versus immutability; analyzer finding versus independent recovery test.
+- Internal location versus current authorization decision; backup platform security versus recovered service safety.
+- Supported integration scope versus proposed architecture; response request versus result.
+
+Readiness evidence: work through the fictional security/control mapping without making unsupported product or compliance claims.
 
 ## Key terms and phrases
 
