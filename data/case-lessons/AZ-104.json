@@ -1,0 +1,46 @@
+{
+  "code": "AZ-104",
+  "heading": "Why the old session still works",
+  "narration": [
+    "You remove an allow rule from an Azure network security group. The dashboard stays green. A colleague opens a fresh connection and it fails. Can both observations be right?",
+    "Assume one inbound security group. Both rules cover the same server on port four forty-three. Priority one fifty allows the application subnet. Priority two hundred denies the virtual network, including that subnet.",
+    "Lower numbers go first. At nine o'clock, the client's connection from source port fifty-one thousand one matches the allow rule. The security group keeps track of that flow.",
+    "At nine oh five, you remove the allow rule. After the change takes effect, the established connection can keep working. The probe has been reusing it.",
+    "Your colleague uses source port fifty-one thousand two. That's a new flow. It hits the deny rule. Now suppose you put the allow rule back at priority two fifty. Will a fresh connection succeed?",
+    "No. Two hundred still comes before two fifty. To test a rule change, open a new connection and record both addresses, both ports, and the protocol. That tells you which flow you're actually testing."
+  ],
+  "title": "Why is the probe green?",
+  "subtitle": "Azure networking  /  Stateful rules",
+  "label": "INBOUND TCP  •  DESTINATION PORT 443",
+  "rows": [
+    [
+      "09:00",
+      "51001",
+      "Allow 150",
+      "Connected"
+    ],
+    [
+      "09:05",
+      "51001",
+      "Existing flow",
+      "Still active"
+    ],
+    [
+      "New",
+      "51002",
+      "Deny 200",
+      "Denied"
+    ]
+  ],
+  "caption": "At 09:05, the administrator removes allow 150.",
+  "question": "After the change takes effect, you restore the allow rule at 250. Can a fresh flow get in?",
+  "answer": "No. Deny 200 matches first.",
+  "reason": "Lower numbers win. A reused connection can hide a changed rule. Test with a new flow and record both addresses, both ports and protocol.",
+  "recording": {
+    "seconds": 89.04,
+    "mp3_sha256": "409a2e99b79f51b5c95437b4e69a20308a8378d0d92b44f2da4ab598c53e9a9d",
+    "script_sha256": "540610cfe117af941a66e14596a6cb55a47f9d3b39005d35f63cc917107d3297",
+    "diagram_sha256": "2a528a92abef1b2f34b6528a114c50b96a849f2c9d6547fbed22c2d1d6043548",
+    "production": "OpenAI Sound, AI narration. Independent AI script review against the guide exercise. No human sign-off."
+  }
+}

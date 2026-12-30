@@ -1,3 +1,4 @@
+- December 29, 2026: Listen and practice with seven new narrated exercises, transcripts and matching infographics for GH-300, AB-100, AB-900, AI-103, AI-500, DP-900 and AZ-104.
 - December 29, 2026: Practice 56 Microsoft and GitHub guides with new worked scenarios, troubleshooting steps and explained answers. Check the January outline notes before studying SC-200 or SC-300.
 - December 29, 2026: Compare credential guides, filter for Microsoft or restricted resources, and keep a personal study list in the browser. The inventory refreshes with every site build.
 - December 29, 2026: Added a filterable guide inventory and a repeatable illustrated lesson builder with an AB-100 autonomy example. See the study production instructions to generate both locally.

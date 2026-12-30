@@ -1,0 +1,40 @@
+{
+  "code": "AB-900",
+  "heading": "Separate a sign-in failure from a policy observation",
+  "narration": [
+    "A user loses access to Copilot just after a new policy appears. You find two sign-ins, less than a minute apart. Which one would you investigate first?",
+    "In Microsoft Entra, Conditional Access policies can evaluate a sign-in in report-only mode. That lets you see what a policy would do without enforcing that policy.",
+    "Event A is a successful portal sign-in. A device requirement would have failed, but that policy was in report-only mode. Event B failed at the resource the user actually requested. Its device requirement was enforced.",
+    "Before you change anything, match the user, time, client, and target resource. Check the failure details for that specific request. Which event gives you the stronger lead?",
+    "Event B. Check the device identity and the compliance information presented during that sign-in. An administrator can compare those details with the device record and investigate the mismatch.",
+    "Now suppose you only had event A. Could you blame the new policy? No. You'd still need the failed request. A warning on a different resource doesn't explain this denial."
+  ],
+  "title": "Which sign-in failed?",
+  "subtitle": "Microsoft Entra  /  Conditional Access",
+  "label": "SAME USER  •  WITHIN ONE MINUTE",
+  "rows": [
+    [
+      "A",
+      "Portal",
+      "Report-only",
+      "Success"
+    ],
+    [
+      "B",
+      "Requested app",
+      "Enforced",
+      "Failure"
+    ]
+  ],
+  "caption": "Match the user, time, client and resource first.",
+  "question": "Event A says the device would fail. Is that why the app denied access?",
+  "answer": "Investigate event B.",
+  "reason": "The report-only policy did not block A. Check which device and compliance state the client presented for B.",
+  "recording": {
+    "seconds": 85.032,
+    "mp3_sha256": "646f14d22a39f963a9765dfc06f70acd100b80f6877c37987b1268df2ca131b6",
+    "script_sha256": "a4682460fa57cb2677ca3cc71fe7d63969caa384ec27ff34adfee30412c3a3fc",
+    "diagram_sha256": "8a4db160b137872313e3ca02e0a55eea3349c99fb703dc87d69b02640b815e9e",
+    "production": "OpenAI Sound, AI narration. Independent AI script review against the guide exercise. No human sign-off."
+  }
+}

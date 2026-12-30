@@ -1,0 +1,53 @@
+{
+  "code": "AI-500",
+  "heading": "Lab 7 worked example — Find the expensive retry",
+  "narration": [
+    "A purchasing agent gives the right answer in six point two seconds. The target was five. A teammate offers to cut the stock lookup time in half. Should you take that fix?",
+    "Read the trace. A span measures one operation. Planning takes the first second. Then two spans start together. Stock finishes at one point eight seconds. Policy retrieval finishes at two and a half.",
+    "Drafting needs both results. Speeding up stock still leaves it waiting for policy. And the coordinator already measures the entire request, so don't add its time to the individual spans.",
+    "The first draft finishes at four point two seconds, but fails validation. A corrected draft takes two more seconds. Now we're one point two seconds late.",
+    "Here's a cost check. We charge one credit per thousand input tokens, and four per thousand output tokens. The retry uses eighteen hundred input tokens and three hundred output tokens. What does it cost?",
+    "One point eight plus one point two, or three credits. Investigate the rejection. If the first draft could pass the same quality check at four point two seconds, you'd save those credits and meet the deadline."
+  ],
+  "title": "Which step ran late?",
+  "subtitle": "Agent tracing  /  Latency and cost",
+  "label": "ONE TRACE  •  FIVE-SECOND TARGET",
+  "rows": [
+    [
+      "Plan",
+      0,
+      1
+    ],
+    [
+      "Stock",
+      1,
+      1.8
+    ],
+    [
+      "Policy",
+      1,
+      2.5
+    ],
+    [
+      "Draft",
+      2.5,
+      4.2
+    ],
+    [
+      "Retry",
+      4.2,
+      6.2
+    ]
+  ],
+  "caption": "The retry costs 3 of the 6.9 model credits.",
+  "question": "Would cutting the stock lookup time in half get the answer back in five seconds?",
+  "answer": "No. Policy still ends at 2.5 s.",
+  "reason": "The draft waits for both lookups. Find out why validation rejected it. Passing the same check on the first try would finish at 4.2 s.",
+  "recording": {
+    "seconds": 92.64,
+    "mp3_sha256": "1c320ad17509b878292ddef134b1cb5b7a486c0632f3143ff6f509d0f1413198",
+    "script_sha256": "6fa76cc94e906ca09369071a35f87c2e8039dca1416433f51d1a130a4fdcda1e",
+    "diagram_sha256": "3a283b4d88406eff21108ddb5df8d5f662878500c5bba1ed8d6157c3a471038b",
+    "production": "OpenAI Sound, AI narration. Independent AI script review against the guide exercise. No human sign-off."
+  }
+}
