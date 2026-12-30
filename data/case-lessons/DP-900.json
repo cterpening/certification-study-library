@@ -1,0 +1,38 @@
+{
+  "code": "DP-900",
+  "heading": "Explain an overstated revenue total after a join",
+  "narration": [
+    "Two orders brought in a hundred dollars. Your report shows two hundred and twenty. Nobody placed another order. How did that happen?",
+    "Ask what one row represents. That's the grain of the data. In the orders table, order ten is worth sixty dollars. Order eleven is worth forty. One row per order.",
+    "Now join those orders to their lines. Order ten has three lines. Order eleven has one. Each matching line gets a copy of the order total. You see sixty, sixty, sixty, and forty.",
+    "The join worked. The sum is wrong because you're adding order amounts at the line level. For revenue alone, sum the original orders. For line counts too, group the lines by order before joining.",
+    "Try a third order. It's worth another sixty dollars and has no lines yet. Would summing distinct dollar amounts give the correct revenue?",
+    "No. Those are two different sixty dollar orders. The correct total is a hundred and sixty. Start with orders and left join the grouped counts. Keep the new order and show zero lines. Count each order once, even when prices match."
+  ],
+  "title": "How did $100 become $220?",
+  "subtitle": "Relational data  /  Join cardinality",
+  "label": "TWO ORDERS  •  FOUR MATCHING LINES",
+  "rows": [
+    [
+      "Order 10",
+      "$60",
+      "$60",
+      "$60"
+    ],
+    [
+      "Order 11",
+      "$40"
+    ]
+  ],
+  "caption": "Each matching line repeats the order total.",
+  "question": "Add a third order worth $60 with no lines. Would SUM(DISTINCT amount) work?",
+  "answer": "Revenue is $160, not $100.",
+  "reason": "Two orders share a price. Group lines by order ID first, then left join to orders. Keep the new order with zero lines.",
+  "recording": {
+    "seconds": 89.328,
+    "mp3_sha256": "d34b96fb46733da0b09052dd28269aecd58fec78d303992b5dd6a68a1cc2a030",
+    "script_sha256": "73161e615e974a575472c4b5c1ced1fd6a5fad11131ef96def716f2ce192c035",
+    "diagram_sha256": "461c6f5f5f4d5b4ed948755848f626ac038513b3e00bfa0066a05fe02b2a0b70",
+    "production": "OpenAI Sound, AI narration. Independent AI script review against the guide exercise. No human sign-off."
+  }
+}

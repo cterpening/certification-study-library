@@ -13,6 +13,7 @@ import shutil
 import subprocess
 from urllib.parse import urlencode
 
+from case_lesson import stage_case, write_index
 from build_guide_diagram import build_diagram, guide_lines
 from study_material import exam_context
 
@@ -1352,6 +1353,7 @@ def render_nav(
         "nav:",
         "  - Home: index.md",
         "  - Certification inventory: certifications/index.md",
+        "  - Listen and practice: case-lessons/index.md",
         "  - Review queue: review-queue/index.md",
         "  - Provider research and watchlist: docs/references/README.md",
         "  - Study guides:",
@@ -1571,11 +1573,12 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
         destination.parent.mkdir(parents=True, exist_ok=True)
         guide_markdown = source.read_text(encoding="utf-8")
         destination.write_text(
-            prepare_guide_markdown(guide_markdown, exam), encoding="utf-8"
+            stage_case(root, docs_dir, exam, prepare_guide_markdown(guide_markdown, exam)), encoding="utf-8"
         )
         published_sources.append(relative_path)
         published_sources.extend(stage_guide_diagrams(root, docs_dir, exam, guide_markdown))
 
+    write_index(root, docs_dir, exams)
     attach_references(vendors, certifications)
     paths = read_json(root / "config/provider-paths.json")
     for vendor in vendors:

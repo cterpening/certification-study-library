@@ -1,0 +1,44 @@
+{
+  "code": "GH-300",
+  "heading": "Find the missing requirement in a Copilot suggestion",
+  "narration": [
+    "Your dashboard says half the tickets were resolved. The service desk says two thirds. Both teams used the same four tickets. What would you ask GitHub Copilot to check?",
+    "Start with the denominator. That's the number you're dividing by. Two tickets are resolved, one is open, and one has no status. Copilot's suggestion divides two by four. That's fifty percent.",
+    "The service desk only counts tickets with a known status. That leaves three. Two divided by three gives sixty-six point seven percent, rounded to one decimal place.",
+    "Give Copilot that rule in plain language. Count resolved and open tickets. Ignore missing status. Return no data if nothing is known. Ask it to explain the denominator before writing code.",
+    "Now test a case you kept out of the prompt. Three tickets, all missing their status. Then change just one to open. What should the dashboard show each time?",
+    "First, no data. Then, zero percent. You now have one known ticket and zero resolutions. That small test catches a mistake that a perfectly reasonable looking percentage can hide."
+  ],
+  "title": "Which tickets count?",
+  "subtitle": "GitHub Copilot  /  Prompt design",
+  "label": "ONE EXPORT  •  FOUR TICKETS",
+  "rows": [
+    [
+      "Resolved",
+      "Resolved",
+      "Open",
+      "Unknown"
+    ],
+    [
+      "All tickets",
+      "2 ÷ 4",
+      "50%"
+    ],
+    [
+      "Known only",
+      "2 ÷ 3",
+      "66.7%"
+    ]
+  ],
+  "caption": "Define the denominator before asking for code.",
+  "question": "Three tickets have no status. Now mark one open. What changes?",
+  "answer": "No data becomes 0.0%.",
+  "reason": "With no known tickets, there is no denominator. One open ticket gives you zero resolutions out of one known ticket.",
+  "recording": {
+    "seconds": 86.136,
+    "mp3_sha256": "5baa314d348028bf903248a0fa817a31e0636b1493b9a1b3249fd3b760f58c53",
+    "script_sha256": "cff96b8fc13f5f06c453f57ab00e44ce1392c1c00ed90aab7d0aa5980000878e",
+    "diagram_sha256": "76e38daa951be887c0e3d25db679a25a4db489d60a1cdda11b7baaf27a0acf87",
+    "production": "OpenAI Sound, AI narration. Independent AI script review against the guide exercise. No human sign-off."
+  }
+}

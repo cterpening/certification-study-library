@@ -1,0 +1,52 @@
+{
+  "code": "AB-100",
+  "heading": "Choose the smallest orchestration that meets the deadline",
+  "narration": [
+    "A dispatch team wants a recommendation within twelve seconds. Checking the warranty takes four seconds, finding parts takes six, and locating a technician takes five. Combining the results takes another two.",
+    "Run those checks one after another and you need seventeen seconds. But do they have to wait for each other? Suppose they're all read-only and use the same confirmed equipment number.",
+    "Start all three together. The slowest check takes six seconds. Add two to assemble the recommendation. That's eight seconds, assuming no extra overhead. You have four seconds to spare.",
+    "Now the technician must have a certification listed in the parts result. Warranty can still start immediately. Parts must finish before the technician search begins. Can you still make twelve seconds?",
+    "Parts and technician lookup now take eleven seconds together. Warranty finishes in four. The longer branch sets the pace. Add two seconds for assembly and you get thirteen. You've missed by one.",
+    "Sketch the dependencies before choosing an orchestration pattern. And decide what to do if a technician is free but the part is missing. A fast recommendation still needs a business rule."
+  ],
+  "title": "Can dispatch make it?",
+  "subtitle": "Agent orchestration  /  Dependencies",
+  "label": "DISPATCH  •  TWELVE-SECOND TARGET",
+  "rows": [
+    [
+      "In sequence",
+      [
+        4,
+        6,
+        5,
+        2
+      ]
+    ],
+    [
+      "Independent",
+      [
+        6,
+        2
+      ]
+    ],
+    [
+      "Parts first",
+      [
+        6,
+        5,
+        2
+      ]
+    ]
+  ],
+  "caption": "Only the longest path sets the finish time.",
+  "question": "The technician search needs a code from parts. Can you still make the deadline?",
+  "answer": "13 seconds. One second late.",
+  "reason": "Parts and technician lookup take 6 + 5 seconds. Warranty finishes in parallel at 4 seconds. Assembly adds 2 more seconds.",
+  "recording": {
+    "seconds": 89.832,
+    "mp3_sha256": "4d89f7819600f404a34b6cbb541578f4d1524347b11b4427822440a7139c033b",
+    "script_sha256": "4cb18c7313ad80193aac531a49a8c53d7b9202434d0ee211ff9ec82b2e8c90a5",
+    "diagram_sha256": "20c8ada4fce4ecbc2fb199296cd4fac8bd86a7f69bed2dd38d11633bc0bf1bac",
+    "production": "OpenAI Sound, AI narration. Independent AI script review against the guide exercise. No human sign-off."
+  }
+}

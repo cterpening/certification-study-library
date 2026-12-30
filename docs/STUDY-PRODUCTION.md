@@ -307,3 +307,12 @@ checks existing series evidence, unit content and MP3 hashes before rendering. A
 unit or recording requires a new comparison with the scene text, illustration and cue
 times. Never update hashes just to silence an error. For a changed template or picture,
 render a fresh directory and repeat the visual check. Old exports are snapshots.
+
+## Add a short audio exercise to a guide
+
+Use this format for a single decision that already has a sourced worked example. The [practice collection](https://cterpening.github.io/certification-study-library/case-lessons/) is generated for the website. Longer study packs and podcasts have separate production steps above.
+
+1. Choose a guide heading and verify its scenario, assumptions, accepted objective and product references. Copy a JSON example from `data/case-lessons`. Keep the exact exam code and heading. Draft a spoken question, concrete inputs, a pause and a worked answer. Have an independent reviewer compare the script to the published guide before recording.
+2. Add a precise diagram in `scripts/case_lesson.py`. Keep the business rule, numbers and counterexample consistent with the audio. Inspect the rendered SVG at phone width. The transcript provides the audio alternative and the SVG description.
+3. Save the reviewed MP3 beside the JSON using the same exam code. Keep raw takes private. Listen through the end and verify decoding and duration with FFmpeg. Record seconds and SHA-256 hashes of the MP3 bytes, UTF-8 narration paragraphs joined with a single newline and the UTF-8 output of `diagram(case)`. Update the production note to describe the checks performed. A changed hash requires another comparison.
+4. Run `python -m unittest discover -s tests -p test_case_lesson.py`, then the full site checks. Follow the index and guide links, play the file and open the SVG and transcript. The site builder adds media to generated pages without rewriting source guides.

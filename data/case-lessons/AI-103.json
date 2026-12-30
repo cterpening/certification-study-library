@@ -1,0 +1,44 @@
+{
+  "code": "AI-103",
+  "heading": "Diagnose an empty result from a filtered vector search",
+  "narration": [
+    "An employee in the East division asks about returns. The assistant says it can't find a policy. Two East policies are in the search index. Where did they go?",
+    "Let's trace one vector search. Imagine a single shard, or slice of the index, with four published documents. Assume exact ranking. The two closest matches are both West. East comes third and fourth.",
+    "We request two neighbors. With post-filtering, search picks the first two, then applies the East division filter. Both disappear. The language model gets no passages to work with.",
+    "With pre-filtering, search looks for neighbors within the eligible set. In this example, both East documents turn up. We kept the same access restriction throughout.",
+    "Now try the original post-filter, but ask for four candidates. How many East documents make it through?",
+    "Two. The larger candidate set now includes both East documents. That's a useful diagnostic, but four won't always be enough. On a real index, compare relevant results, response time, and citations across the same questions. Check retrieval before rewriting the prompt."
+  ],
+  "title": "Where did East go?",
+  "subtitle": "Azure AI Search  /  Vector filters",
+  "label": "ONE SHARD  •  EXACT RANKING  •  TWO NEIGHBORS",
+  "rows": [
+    [
+      "1  West",
+      "2  West",
+      "3  East",
+      "4  East"
+    ],
+    [
+      "postFilter",
+      "Top 2 first",
+      "0 East"
+    ],
+    [
+      "preFilter",
+      "Search East",
+      "2 East"
+    ]
+  ],
+  "caption": "Keep the East restriction in both searches.",
+  "question": "With postFilter, how many East documents survive if you request four candidates?",
+  "answer": "Both East documents survive.",
+  "reason": "Ranks three and four now enter the candidate set. Test recall and latency on real queries before choosing a filter mode.",
+  "recording": {
+    "seconds": 84.624,
+    "mp3_sha256": "ee5310d0304f83b6751fcb1bb84d5c21c4fef8cac4eb51a164cb63c76cc9ffac",
+    "script_sha256": "272fca079e0b18ca5ce25d960d94e1dc76d685af882e05cd65d18301bd647aee",
+    "diagram_sha256": "f9317c38299da241fcc47e18889783aa2dd8757e8a748592ff6ab41318c8cee9",
+    "production": "OpenAI Sound, AI narration. Independent AI script review against the guide exercise. No human sign-off."
+  }
+}
