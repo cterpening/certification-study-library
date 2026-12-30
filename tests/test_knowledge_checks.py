@@ -6,7 +6,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from knowledge_checks import render_knowledge_checks, headings, PRIORITY_VENDORS
+from knowledge_checks import render_knowledge_checks, headings, PRIORITY_VENDORS, OPT_IN_EXAMS
 from prepare_site import prepare_guide_markdown
 
 
@@ -213,10 +213,10 @@ A deployment failed.
                 self.assertEqual(result.split("## Key terms and phrases",1)[1],
                                  source.split("## Key terms and phrases",1)[1])
 
-    def test_site_does_not_apply_to_other_vendors(self):
+    def test_site_does_not_apply_to_other_vendors_without_opt_in(self):
         exams=json.loads((ROOT/"config/exams.json").read_text())['exams']
         for exam in exams:
-            if exam["vendor_id"] in PRIORITY_VENDORS:
+            if exam["vendor_id"] in PRIORITY_VENDORS or exam["code"] in OPT_IN_EXAMS:
                 continue
             source=(ROOT/exam["guide_path"]).read_text()
             if render_knowledge_checks(source,exam["code"])!=source:
@@ -225,3 +225,14 @@ A deployment failed.
                                  source.count('??? question "Show answer for question '))
                 return
         self.fail("No outside-vendor fixture found")
+
+    def test_opted_in_other_vendors_render_pairs(self):
+        exams = json.loads((ROOT / "config/exams.json").read_text())["exams"]
+        for exam in exams:
+            if exam["code"] in OPT_IN_EXAMS and exam["vendor_id"] not in PRIORITY_VENDORS:
+                source = (ROOT / exam["guide_path"]).read_text()
+                result = render_knowledge_checks(source, exam["code"])
+                self.assertNotEqual(source, result, exam["code"])
+                self.assertEqual(prepare_guide_markdown(source, exam).count('??? question "Show answer for question '),
+                                 result.count('??? question "Show answer for question '), exam["code"])
+

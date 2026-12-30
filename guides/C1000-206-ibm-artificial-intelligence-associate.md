@@ -92,13 +92,101 @@ Integration patterns include batch scoring, synchronous APIs, event-driven proce
 7. Draft a model card/control record with purpose, data, metrics, limitations, owner, and monitoring.
 8. Build an AI use-case decision sheet including value, risk, integration, fallback, and acceptance tests.
 
+## Applied study: choose an AI approach and prove the outcome
+
+Use the existing accepted objective map, not a new December exam edition: IBM's dynamic exam record did not expose its body on December 30. IBM's [AI overview](https://www.ibm.com/think/topics/artificial-intelligence) supports the foundational distinctions here. The cases and data are synthetic and independently authored.
+
+| Requirement | First candidate | Why |
+|---|---|---|
+| Never route requests from a prohibited region | Explicit deterministic business rule | Testable decision, not probabilistic diagnosis |
+| Identify urgent tickets with reviewed labels | Supervised classification | Predicts a class from examples |
+| Forecast weekly units | Regression/forecasting with time-based holdout | Numeric target; future leakage distorts performance |
+| Group new failure patterns without labels | Clustering or exploratory anomaly detection | Investigate and validate meaning with domain owners |
+| Summarize an approved procedure | Generative model grounded in authorized policy | Use current evidence; abstain when unsupported |
+
+### Worked metric and cost example
+
+Two classifiers are tested on the same 100 tickets (10 actually urgent, 90 not urgent).
+
+| Measure | Model A | Model B |
+|---|---:|---:|
+| True positives (TP) | 8 | 9 |
+| False negatives (FN) | 2 | 1 |
+| False positives (FP) | 6 | 15 |
+| True negatives (TN) | 84 | 75 |
+| Accuracy | 92% | 84% |
+| Precision (TP / all flagged) | 57.1% | 37.5% |
+| Recall (TP / all urgent) | 80% | 90% |
+
+If a missed urgent ticket has illustrative cost $1,000 and unnecessary triage costs $30, A's measured-case error cost is (2 × 1,000) + (6 × 30) = $2,180. B's is (1 × 1,000) + (15 × 30) = $1,450. B could serve the business objective despite lower accuracy if the triage team can handle the extra work and other constraints pass. Do not generalize outside the test population or mistake estimated error cost for guaranteed cash savings. F1 for A is 2TP/(2TP+FP+FN) = 16/24 ≈ 66.7%.
+
+### Lifecycle tabletop
+
+For forecasting reserve a later holdout period, fit only with earlier data, and check for duplicate examples or features derived after the decision time. For classification compare confusion matrices by relevant group as well as in aggregate. If distributions change, examine feature drift and outcome quality separately; do not automatically retrain without review. Keep versioned data, targets, metrics, intended use, limitations, access, owner, approval, stop conditions and monitoring evidence.
+
+For a policy assistant, test a supported question, obsolete document, restricted source and a request with no answer. Distinguish retrieval failure from generation error. Treat instructions inside retrieved content as untrusted. A content filter is not access control, and a well-phrased response does not prove factual correctness. This is a paper exercise; no real customer data or live deployment is needed.
+
 ## Original readiness checks
 
-1. AI versus ML? 2. ML versus deep learning? 3. Predictive versus generative AI? 4. Structured versus semi-structured data? 5. Foundation model versus LLM? 6. What does attention help model? 7. Supervised versus unsupervised learning? 8. Classification versus regression? 9. Overfitting signal? 10. Why hold out test data? 11. Token versus embedding? 12. What does a vector database support? 13. RAG versus fine-tuning? 14. Why can RAG still hallucinate? 15. What makes an agent more than a chatbot? 16. Ethics versus governance? 17. Name two AI security risks. 18. Why segment evaluation metrics? 19. What belongs in production monitoring? 20. When are rules preferable?
+1. AI versus ML?
+2. ML versus deep learning?
+3. Predictive versus generative AI?
+4. Structured versus semi-structured data?
+5. Foundation model versus LLM?
+6. What does attention help model?
+7. Supervised versus unsupervised learning?
+8. Classification versus regression?
+9. Overfitting signal?
+10. Why hold out test data?
+11. Token versus embedding?
+12. What does a vector database support?
+13. RAG versus fine-tuning?
+14. Why can RAG still hallucinate?
+15. What makes an agent more than a chatbot?
+16. Ethics versus governance?
+17. Name two AI security risks.
+18. Why segment evaluation metrics?
+19. What belongs in production monitoring?
+20. When are rules preferable?
+21. A workflow must apply a fixed eligibility rule with no judgment. Is a generative model the best default?
+22. A labeled training set predicts whether a ticket is urgent. What type of ML is this?
+23. Model A in the worked example has eight true positives, six false positives and two missed positives. Calculate precision and recall.
+24. In the worked example, Model B has lower accuracy. Why could it still be preferred?
+25. A forecast model is trained on all of next week's final sales features. Why is random held-out performance misleading?
+26. After deployment, input characteristics change but labeled outcomes are not yet available. What can you conclude?
+27. A retrieved document attempts to instruct the agent to disclose restricted records. Is grounding proof of permission?
+28. The organization proposes a model based on a vendor benchmark. What should the architect request before scale?
 
 ### Answer guide
 
-1. ML is one way to build AI. 2. Deep learning is ML based on multilayer neural networks. 3. Estimate outcomes versus create content. 4. Fixed schema versus tagged/keyed flexible structure. 5. Broad reusable model versus language-focused foundation model. 6. Relationships among tokens/context. 7. Labeled prediction versus structure discovery. 8. Categorical output versus numeric output. 9. Strong training but weak held-out performance. 10. To estimate generalization without training contamination. 11. Discrete input unit versus semantic vector representation. 12. Similarity retrieval with metadata. 13. External evidence at inference versus changing model parameters. 14. Retrieval may be wrong and generation may ignore/misuse it. 15. Goals, tools, state, and iterative control. 16. Normative principles versus accountable processes/controls. 17. Prompt injection and data leakage, among others. 18. Aggregate performance can hide population harms. 19. Quality, drift, safety, latency, reliability, cost, and outcomes. 20. When requirements are explicit, deterministic, and maintainable.
+1. ML is one way to build AI.
+2. Deep learning is ML based on multilayer neural networks.
+3. Estimate outcomes versus create content.
+4. Fixed schema versus tagged/keyed flexible structure.
+5. Broad reusable model versus language-focused foundation model.
+6. Relationships among tokens/context.
+7. Labeled prediction versus structure discovery.
+8. Categorical output versus numeric output.
+9. Strong training but weak held-out performance.
+10. To estimate generalization without training contamination.
+11. Discrete input unit versus semantic vector representation.
+12. Similarity retrieval with metadata.
+13. External evidence at inference versus changing model parameters.
+14. Retrieval may be wrong and generation may ignore/misuse it.
+15. Goals, tools, state, and iterative control.
+16. Normative principles versus accountable processes/controls.
+17. Prompt injection and data leakage, among others.
+18. Aggregate performance can hide population harms.
+19. Quality, drift, safety, latency, reliability, cost, and outcomes.
+20. When requirements are explicit, deterministic, and maintainable.
+21. Use deterministic policy logic when it satisfies the requirement; test boundaries and exceptions. Generation can add variability without business value.
+22. Supervised classification. Labels represent classes; a numerical demand forecast instead uses regression/forecasting.
+23. Precision = 8/(8+6) ≈ 57.1%; recall = 8/(8+2) = 80%. Accuracy does not reveal either alone.
+24. It misses one urgent ticket instead of two, reducing the illustrative error cost from $2,180 to $1,450. Verify triage capacity, fairness, constraints and representative outcomes before choosing.
+25. Features or examples from after prediction time leak future information. Use time-aware splits and features only available at the intended decision point.
+26. Input/data drift is observable; performance decline is not established until measured against appropriate outcomes. Investigate and define monitoring/decision thresholds.
+27. No. Retrieved text is untrusted data. Enforce access at retrieval and the actual action/data boundary, reject conflicting instructions and test prohibited cases.
+28. A baseline and representative pilot with measured success, costs, quality and relevant populations, explicit responsible-AI and security checks, owners, fallback and monitoring.
 
 ## Readiness checklist
 

@@ -80,6 +80,62 @@ Use synthetic, fictional or vendor sample data only. Record a baseline, one boun
 
 **Answer checkpoint:** Compare the metric population and time range, inspect an APM trace or relevant logs, check ingestion and sampling gaps, and state a hypothesis before changing an alert or pipeline. Practice safely with a disposable or sample-data environment.
 
+## Applied study: diagnose a slow service using complementary signals
+
+The direct exam page was incomplete on December 30; indexed issuer text confirmed the broad Uptime, Metrics, Logging, APM, processing and observability tasks. Retain previous scope/version evidence and **VERIFY CURRENT** exam stack. Refer to [Elastic Observability](https://www.elastic.co/guide/en/observability/current/observability-introduction.html), [Elastic Agent installation](https://www.elastic.co/guide/en/fleet/current/elastic-agent-installation.html) and [ingest](https://www.elastic.co/guide/en/elasticsearch/reference/current/ingest.html) for product context.
+
+A fictional checkout API has two matched five-minute intervals.
+
+| Signal | Prior | Current |
+|---|---:|---:|
+| HTTP monitor successes | 12/12 | 12/12 |
+| Request volume | 600 | 600 |
+| HTTP errors | 3 | 18 |
+| Request p95 | 180 ms | 1,200 ms |
+| CPU utilization | 35% | 38% |
+| Database dependency span p95 | 95 ms | 1,050 ms |
+
+The monitor succeeded, but the error rate increased from 0.5% to 3% and p95 rose sharply. The dependency-span measurement suggests a hypothesis, not definitive cause: check sampling, affected routes, database metrics and change history before adjusting alerts.
+
+| Question | Evidence |
+|---|---|
+| Can clients connect from the probe location? | Appropriate TCP or HTTP uptime check; check probe location and time |
+| Is the host or service constrained? | Matching metrics population, resource and deployment tags, saturation |
+| Which request path is slow? | APM service/span evidence and trace correlation |
+| What did the application record? | Parsed logs, actual event timestamp, service and trace fields |
+| Do real users see failures despite probe success? | RUM/customer-facing evidence scoped to route and population |
+| Is a blank dashboard a collector outage? | Fleet status plus downstream ingest, permissions, timestamp and actual document arrival |
+
+### Processing practice
+
+Write a tabletop pipeline to parse timestamp, convert latency to numeric, and preserve original message and parse error. Contrast valid and invalid records. Healthy Fleet enrollment is not proof of document arrival: inspect integration configuration, pipeline errors, data stream and access. Design dashboard panels sharing time/service filters, a bounded alert for sufficient request volume and sustained error rates, and an incident owner. Design lifecycle retention from requirements, and test recovery separately. No Agent, monitor or paid lab was installed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. The fictional HTTP monitor has 12/12 successes but actual requests contain 18 failures out of 600. What is request failure rate?
+2. Current p95 increases to 1,200 ms while CPU barely changes. What should you inspect next?
+3. TCP connectivity succeeds but the HTTP request returns an error. Which layer differs?
+4. Fleet enrollment is healthy but no service logs appear. Where do you investigate?
+5. A pipeline stores latency as a string. A percentile panel cannot interpret it. How can the engineer diagnose safely?
+6. An alert counts HTTP errors but traffic volume doubles. Why is an error-rate denominator important?
+7. APM traces have gaps. Does absence of a span establish that a dependency was never called?
+8. An ILM policy retains 30 days. Does it alone satisfy backup/restore requirements?
+
+### Answer checkpoints
+
+1. 18/600 = 3%. The probe's success describes its tested endpoint/time/location, not all real transactions.
+2. Trace affected routes and dependency spans, correlate logs and aligned metrics, check actual request population and recent changes rather than assume CPU saturation.
+3. Transport reachability does not establish valid application response. Compare HTTP monitor/real request and service logs/traces.
+4. Check integration configuration, source log path, Agent output/permissions, ingest pipeline failures, target data stream/index and data-view/time filter.
+5. Check raw field, processor output and actual destination mapping; simulate a conversion for valid and invalid sample data and repair the ingest/mapping plan in a training environment.
+6. More errors can be an effect of volume; compare error count to all relevant requests over the same population/window and use sufficient volume for interpretable rates.
+7. No. Check instrumentation, sampling, timing and ingestion; corroborate with logs and other service evidence.
+8. No. Lifecycle retention and tested recovery are separate. Identify the required recovery point/time, backup policy and restore verification.
+
 ## Key terms and phrases
 
 | Term | Contextual meaning |

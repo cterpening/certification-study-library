@@ -59,6 +59,65 @@ Use synthetic, fictional or vendor sample data only. Record a baseline, one boun
 
 **Answer checkpoint:** Inspect the data view, time field, selected interval, pinned filters and query. Reproduce the search in Discover and verify the same population before treating the visualization as an operational change.
 
+## Applied study: search, visualize and explain the same population
+
+Elastic's direct exam page returned navigation during the December 30 check, while indexed issuer text confirmed Kibana analysis, dashboards and anomaly tasks. Retain the prior scope; **VERIFY CURRENT** target exam stack. The [Discover](https://www.elastic.co/guide/en/kibana/current/discover.html) and [Lens](https://www.elastic.co/guide/en/kibana/current/lens.html) docs explain product concepts; UI names can differ from the exam release.
+
+Eight synthetic service events occur in the same timezone; status is numeric, service an exact-value field.
+
+| Event | Time | Service | Status | Latency (ms) |
+|---|---|---|---:|---:|
+| A | 09:00 | cart | 200 | 40 |
+| B | 09:01 | cart | 500 | 900 |
+| C | 09:02 | catalog | 200 | 70 |
+| D | 09:03 | cart | 200 | 80 |
+| E | 09:04 | catalog | 503 | 500 |
+| F | 09:05 | cart | 200 | 60 |
+| G | 09:06 | catalog | 200 | 75 |
+| H | 09:07 | cart | 200 | 45 |
+
+### Make the denominator visible
+
+For all eight events, failure status ≥500 occurred twice (25%). Globally filtering to status ≥500 leaves just the two events; a calculation using the filtered population now shows 100%, not overall failure rate. A Lens filter ratio such as `count(kql='http.response.status_code >= 500') / count()` expresses the conditional count over all records in the selected population. Confirm actual field name/type/view and percent formatting in a compatible release. Cart has one error out of five (20%) and catalog one out of three (33.3%); averaging these percentages equally does not yield the overall rate.
+
+| Question | Evidence |
+|---|---|
+| Are errors increasing or has the time selection changed? | Fix a common interval and compare document counts in Discover before charting |
+| Which service contributes most errors? | Show counts and denominator-adjusted rates |
+| Does one slow event dominate the mean? | Inspect distribution and document-level latency |
+| Need rows from a dashboard? | Save a relevant search or compatible drilldown; verify filter/time context |
+| Are individual hosts unusual? | Consider an entity or population baseline; an anomaly score alone is not a cause |
+
+### Original tabletop
+
+Make a data view with the expected timestamp field (or one without a time field for static data). Apply and remove KQL/pinned filters. Reproduce the overall and service-level rates and preserve query/time/filter evidence. Deliberately select an empty interval: no observed events are not proof of zero failures. Design a transform producing an entity-centric analysis index and note its grouping and freshness. Compare an anomaly to the baseline and the underlying events. No cluster or ML job was run.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. The sample dataset contains two status ≥500 events out of eight. What is the overall failure rate?
+2. Cart has one failure in five events; catalog has one in three. Can their percentages be averaged to calculate the overall rate?
+3. Discover shows documents but a dashboard with an event-time filter is empty. What do you check?
+4. A Lens chart displays count, but the requirement compares failure percentage. Which comparison is needed?
+5. A saved visualization has accurate values but a drilldown opens different rows. What should be validated?
+6. A transformed entity-centric index summarises yesterday. Is it the authoritative raw event record?
+7. A high anomaly score appears during a deployment. Can you label the deployment as root cause?
+8. A time-filtered chart has no records. Should it report service availability as 100%?
+
+### Answer checkpoints
+
+1. 2/8 = 25%. Preserve the time range and all-request denominator; applying a global failure-only filter changes the population.
+2. No, the populations are different sizes. The overall rate uses 2 failures / 8 attempts = 25%.
+3. Check the view/index, timestamp field and mapping, time range/timezone, and local, dashboard and pinned filters. Confirm a matching document in the same population.
+4. Use conditional failure count divided by the correct total count in the same grouping and format as a percent; inspect zero-denominator and missing-value behavior.
+5. Time/filter/query context, target view, relevant identifiers and user access. The summary and underlying row selection should represent the same intended population.
+6. No. Check grouping, source population and checkpoint/freshness; retain original events for document-level evidence.
+7. Not from the score alone. Compare actual events, relevant baseline, deployment time and affected populations; record and test the hypothesis.
+8. No. Missing data means availability cannot be inferred from this population. Check ingestion, permissions and time range.
+
 ## Key terms and phrases
 
 | Term | Contextual meaning |

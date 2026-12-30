@@ -93,13 +93,94 @@ Use watsonx.ai APIs/SDKs and orchestration services through least-privilege serv
 7. Package a versioned prompt/model/index configuration and deploy it with health, logs, and rollback.
 8. Integrate through an SDK or LangChain-style workflow with typed output, timeout, retry, cost cap, and trace.
 
+## Applied study: turn a model experiment into an engineering decision
+
+The October accepted objective map remains the basis of this exercise. The dynamic IBM exam page did not expose its body during the December 30 source check; do not infer that the exam has been rebaselined. IBM's [watsonx documentation](https://www.ibm.com/docs/en/watsonx), including the generative AI deployment topic, supports the implementation context below. All counts and prices are fictional.
+
+A service team needs a policy answerer. It has 200 reviewed questions, approved policy documents, and a restricted directory. Negative cases include questions with no matching policy and users who cannot see the requested source. Prepare the test split before selecting a technique; keep document IDs, permissions, source versions, expected behavior, evaluator and runtime configuration together.
+
+| Choice | Evidence that justifies it | Common failure |
+|---|---|---|
+| Prompt-only baseline | Stable task and sufficient supplied context; compare output/schema success on held-out cases | Fluency masks unsupported answers |
+| Few-shot prompt | Examples reliably express format or decision boundary without training | Examples contaminate held-out test or encode accidental policy |
+| Permission-aware RAG | Frequently revised source material; source/tenant filtering before generation and citation checking | Appropriate-looking excerpt is inaccessible or obsolete |
+| Adaptation / LoRA | Recurring task/behavior gap survives prompt and retrieval improvements; representative licensed examples and evaluation | Memorizes training or sacrifices capabilities on edge cases |
+| Quantization | Measured deployment-memory or throughput bottleneck, adequate quality after change | Lower precision alters quality or supported runtime |
+| Orchestrated tool | Explicit action contract, authorized caller, review and idempotency when needed | Retries repeat writes; restricted input influences tool selection |
+
+### Worked comparison
+
+On the same fictional 50-case test, a prompt-only design accepts 34 cases, an authorized retrieval design accepts 43, and a retrieval-plus-adapter design accepts 44. Illustrative evaluation-run costs are $1, $2 and $4 respectively: cost per accepted answer is approximately $0.029, $0.047 and $0.091. This is one pilot, not vendor pricing or enough evidence for a release. The retrieval variants must also pass all access-denial and abstention cases. Compare high-risk slices, latency, operating/support cost and value.
+
+A changed policy should be removed from or re-indexed in the retrieval corpus; do not train private, frequently changing policy facts into weights to avoid refreshing the corpus. If retrieval finds the correct passage but the model ignores it, investigate context construction and prompt behavior before changing the embedding model.
+
+### Deployment asset decision and safe tabletop
+
+A saved standalone prompt template may be promoted from a project into a deployment space and served at an inference endpoint. IBM's deployment documentation distinguishes this from an AI service capturing application logic for more complex cases such as RAG. A tuned model is also a promotable asset. **VERIFY CURRENT:** exact tools, supported assets and deployment paths depend on service/region.
+
+Draw a release manifest: model and adapter IDs, prompt, retrieval/index version, dependencies, service identity, evaluation set, thresholds, approval, rollback target and monitoring owner. Simulate a timeout after a ticket action and a policy revocation between index creation and execution. Identify what is safe to retry, and reconcile the effect before retrying. This is unexecuted original practice, not a claimed platform lab result.
+
 ## Original readiness checks
 
-1. Zero-shot versus few-shot? 2. Why version parameters with prompts? 3. Model-size selection error? 4. RAG versus fine-tuning? 5. Hard versus soft prompt? 6. What does LoRA reduce? 7. Quantization tradeoff? 8. Why separate evaluation data? 9. Synthetic-data risk? 10. Why benchmark prompt-only first? 11. Embedding purpose? 12. Why metadata filters matter? 13. Retrieval versus generation evaluation? 14. Why can citations be wrong? 15. What must be versioned for deployment? 16. Why use canary/rollback? 17. Retry risk? 18. What does orchestration not replace? 19. Agent-specific control? 20. What proves production readiness?
+1. Zero-shot versus few-shot?
+2. Why version parameters with prompts?
+3. Model-size selection error?
+4. RAG versus fine-tuning?
+5. Hard versus soft prompt?
+6. What does LoRA reduce?
+7. Quantization tradeoff?
+8. Why separate evaluation data?
+9. Synthetic-data risk?
+10. Why benchmark prompt-only first?
+11. Embedding purpose?
+12. Why metadata filters matter?
+13. Retrieval versus generation evaluation?
+14. Why can citations be wrong?
+15. What must be versioned for deployment?
+16. Why use canary/rollback?
+17. Retry risk?
+18. What does orchestration not replace?
+19. Agent-specific control?
+20. What proves production readiness?
+21. The retrieval stage returns an authorized correct passage, but the answer contradicts it. Which component should be evaluated first?
+22. The policy changes monthly. Would fine-tuning alone be the appropriate knowledge-refresh strategy?
+23. A 50-case RAG run accepts 43 cases at $2; an adapted run accepts 44 at $4. Compare cost per accepted result.
+24. An adapter scores well on examples that duplicate training data. What is the problem?
+25. A deployed prompt works in isolation; the application now combines RAG and multiple approved tools. Which deployment boundary needs re-evaluation?
+26. The model requests a ticket write and the call times out. Is it safe to immediately repeat?
+27. A smaller quantized model costs less per invocation. Which evidence would justify switching?
+28. Training improves format adherence but damages a safety slice. Is a higher aggregate score sufficient?
 
 ### Answer guide
 
-1. Instructions alone versus instructions plus examples. 2. They jointly determine behavior. 3. Assuming larger is automatically better. 4. External changing knowledge versus learned behavior adaptation. 5. Text tokens versus learned continuous prompt parameters. 6. Trainable parameter and storage/compute burden. 7. Lower resource use can reduce quality or alter hardware/runtime behavior. 8. To avoid leakage and estimate generalization. 9. Bias/artifact amplification and evaluation contamination. 10. To justify added complexity/cost. 11. Semantic vector representation for similarity. 12. They enforce scope/tenancy during retrieval. 13. Relevant evidence versus grounded correct answer. 14. A model may cite irrelevant or unsupported text. 15. Model, adapter, prompt, data/index, code, runtime, and metrics. 16. Limit blast radius and restore a known version. 17. Duplicate non-idempotent work and cost. 18. Security, evaluation, governance, and operations. 19. Tool allowlists, least privilege, step/cost limits, and trace review. 20. Measured quality/safety plus reliable, observable, reversible operation.
+1. Instructions alone versus instructions plus examples.
+2. They jointly determine behavior.
+3. Assuming larger is automatically better.
+4. External changing knowledge versus learned behavior adaptation.
+5. Text tokens versus learned continuous prompt parameters.
+6. Trainable parameter and storage/compute burden.
+7. Lower resource use can reduce quality or alter hardware/runtime behavior.
+8. To avoid leakage and estimate generalization.
+9. Bias/artifact amplification and evaluation contamination.
+10. To justify added complexity/cost.
+11. Semantic vector representation for similarity.
+12. They enforce scope/tenancy during retrieval.
+13. Relevant evidence versus grounded correct answer.
+14. A model may cite irrelevant or unsupported text.
+15. Model, adapter, prompt, data/index, code, runtime, and metrics.
+16. Limit blast radius and restore a known version.
+17. Duplicate non-idempotent work and cost.
+18. Security, evaluation, governance, and operations.
+19. Tool allowlists, least privilege, step/cost limits, and trace review.
+20. Measured quality/safety plus reliable, observable, reversible operation.
+21. The generation/context construction layer. Retain the retrieval evidence and inspect the actual prompt, context ordering and grounding behavior; replacing the vector index cannot fix ignored correct context.
+22. No. Retrieve current permitted sources at inference time, maintain version/update/delete propagation and test revocation. Adapt model behavior only when an evaluated task gap justifies it.
+23. Approximately $0.047 versus $0.091. The extra accepted case may or may not justify the cost. Evaluate high-risk slices, latency and full lifecycle economics; neither result establishes production readiness.
+24. Evaluation leakage compromises evidence of generalization. Split before fitting and deduplicate by source/meaning, then assess representative held-out and adverse examples.
+25. The application logic may require an AI service rather than only a prompt-template deployment. Verify supported watsonx asset type, identity, dependencies, data access, endpoint behavior and rollback in the selected environment.
+26. Not necessarily. Reconcile whether the action occurred using a stable operation ID/state, and retry only within an idempotent bounded contract and applicable approval.
+27. Compare representative accepted-output quality, adverse-case behavior, latency, capacity, resource consumption and total cost per successful outcome on the supported runtime. Establish rollback.
+28. No. A release gate must independently satisfy mandatory security, safety and business constraints. Diagnose the changed behavior and reject or remediate before promotion.
 
 ## Readiness checklist
 
