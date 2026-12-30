@@ -208,7 +208,10 @@ Save a prompt when the task repeats and the prompt is worth curating. Give it a 
 
 Share a prompt when colleagues can legitimately use its instructions and sources. Explain prerequisites, expected references, limitations, and verification. Sharing the words of a prompt does not necessarily share source access, licensing, or identical context; recipients can receive different results. Avoid embedding secrets, personal data, customer details, or inaccessible file paths.
 
-[Copilot Chat scheduled prompts](https://support.microsoft.com/en-us/microsoft-365-copilot/schedule-your-most-used-copilot-prompts) require an eligible license and the applicable organizational controls. **VERIFY CURRENT — documentation discrepancy:** that user-help page still names Optional connected experiences, while the [administrator reference](https://learn.microsoft.com/en-us/microsoft-365/copilot/scheduled-prompts) names **Connected Experiences** since August 2026. Check the documented admin control and the actual runtime; hiding scheduling does not necessarily cancel existing schedules. The user help lists ten schedules, while Cowork has a separate automation surface listing 25. Inspect each recurrence, run history, permissions and timezone; disable the test definition when finished. These are experience-specific limits, not a universal Copilot quota.
+**VERIFY CURRENT · December 29, 2026.** Before following the [user instructions for scheduling prompts](https://support.microsoft.com/en-us/microsoft-365-copilot/schedule-your-most-used-copilot-prompts), identify the runtime. The [administrator reference](https://learn.microsoft.com/en-us/microsoft-365/copilot/scheduled-prompts) distinguishes two cases.
+
+- **Legacy Power Platform prompts.** Connected Experiences settings apply to this older mechanism. Microsoft schedules its retirement for January 25, 2027. Recreate a needed schedule as a new task before that date and prevent duplicate runs during the transition.
+- **New scheduled tasks.** These run within Microsoft 365 without a Power Platform environment. The Office connected experiences policy does not govern them. Check the actual task, owner, recurrence and history. Microsoft lists 10 active and 50 total schedules per user for this experience.
 
 ### Manage conversation history and notebooks
 
@@ -527,6 +530,26 @@ Both public article texts were read. Marketing performance claims, videos, custo
 - [ ] I rechecked the official blueprint, Practice Assessment, credential lifecycle, and product availability immediately before scheduling.
 
 ---
+
+## Move a recurring briefing without losing or duplicating it
+
+### Identify what actually runs on Monday
+
+A manager receives a weekly pipeline summary and has also saved the prompt in a personal library. The manager assumes that saving the text guarantees a future briefing. Separate the reusable instructions, the running schedule and the history of prior responses.
+
+**VERIFY CURRENT.** Microsoft’s administrative guidance announces retirement of Power Platform scheduled prompts on January 25, 2027. A schedule that must continue needs to be recreated as a scheduled task. The newer tasks run within the Microsoft 365 compliance boundary and are outside the Office connected experiences setting that applies to legacy prompts. Confirm the experience and entitlement in the target organization.
+
+### Rehearse a handover
+
+Use a fictional prompt asking for overdue opportunities from an approved weekly file. On paper, record the owner, source, time zone, recurrence, expected output and next run for the old and proposed schedules. Choose a test time separate from the production briefing. Use a sample file containing one overdue opportunity and one future opportunity.
+
+**Expected result.** The test summary includes only the overdue item and identifies its source. After acceptance, leave one intended recurring definition active and verify the next run. Avoid sending test summaries to real recipients.
+
+**What if two reports arrive?** Compare the schedules and timestamps before changing the prompt. Two active definitions can produce duplicate output.
+
+**Does last week’s response prove the migration succeeded?** No. Historical responses may remain visible. Inspect the new task’s next occurrence and confirm that a new result uses the intended reporting period.
+
+**Sources for this exercise** · [Manage scheduled prompts for Microsoft Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/scheduled-prompts)
 
 ## Key terms and phrases
 

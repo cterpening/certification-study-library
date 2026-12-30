@@ -839,6 +839,29 @@ Recheck hosted images, action versions, immutable-action behavior, networking op
 
 ---
 
+## Trace two different permissions through a reusable workflow
+
+### Follow a call through three jobs
+
+A release workflow A calls a shared build workflow B. The build calls a reporting workflow C. The report needs a named credential for an external reporting service and permission to read repository contents. Assume the three workflows are accessible and no environment secrets participate.
+
+| Handoff | Named secret passed | Effective contents permission |
+|---|---|---|
+| A to B | REPORT_KEY | Read |
+| B to C | None | Read |
+
+A maintainer expects C to inherit the credential because B received it. Inspect each calling job separately. A reusable workflow receives secrets from its direct caller. The first handoff succeeds, but the second omits the credential. Changing the permissions of the GitHub token would leave that omission in place.
+
+### Rehearse the fix without credentials
+
+Draw the workflows as three boxes and use an empty envelope labeled REPORT_KEY. Mark C's secret as required in its workflow call contract. Walk the envelope from A to B. Stop at B unless its calling job explicitly forwards the named secret to C. Add that mapping on paper and repeat. Expect the required input to be present at C on the second pass. No live secret or workflow run is needed.
+
+Now have C request permission to write repository contents. The token's permissions can stay the same or decrease through a nested call. C cannot grant itself additional access. If a report still fails, identify whether the failing operation contacts the external service or the GitHub API before revisiting either permission.
+
+**Should B forward every available secret to avoid future omissions?** No. Forward only the credential the reporting contract requires. A new reporting requirement deserves an explicit change to the contract and a review of the recipient.
+
+**Sources for this exercise** · [Reuse workflows](https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows)
+
 ## Key terms and phrases
 
 **Workflow execution model**

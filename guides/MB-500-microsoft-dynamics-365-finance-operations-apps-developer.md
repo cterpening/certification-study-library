@@ -181,7 +181,7 @@ For an attribute, create a nonabstract class derived from SysAttribute, store a 
 
 ### Transaction and retry failures to rehearse
 
-[X++ integrity checks](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/dev-ref/xpp-data/xpp-transaction) require both selection for update and updating in the same transaction scope. Selecting a row before `ttsBegin` and updating inside it can fail the scope check. Inner commits do not make changes durable before the outermost commit. Check for a missing row explicitly; a successful query invocation is not evidence that the required record exists.
+[X++ integrity checks](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/dev-ref/xpp-data/xpp-transaction) require selection for update. The `ttsLevel` check rejects a different transaction scope for pessimistically locked records. Optimistic concurrency can allow an update across scopes. Keep selection and update together for clarity. Inner commits do not make changes durable before the outermost commit. Check for a missing row explicitly; a successful query invocation is not evidence that the required record exists.
 
 [Exception handling](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/dev-ref/xpp-exceptions) usually aborts the transaction and handles the failure outside its scope. Explicit UpdateConflict/DuplicateKeyException catches have special rules; a catch-all inside the transaction is not a universal recovery mechanism. `retry` restarts its associated try block and clears its intervening Infolog messages. Bound attempts, preserve separate diagnostic evidence and re-read state before retrying.
 
@@ -464,7 +464,7 @@ Original conceptual prompts, not recalled exam items. Answer first, then compare
 38. **Does self-service LCS migration move the database or allow easy rollback?** It changes the environment management plane; customer-initiated migration back to LCS is not available.
 39. **Does a green migration prerequisite check establish Commerce support?** No. Commerce is unsupported and its usage is not detected by that check.
 40. **Can CoC wrappers depend on registration order?** No. The documented chain does not guarantee their order.
-41. **Why can select-for-update before ttsBegin fail later?** The update runs at a different transaction scope; forUpdate alone is insufficient.
+41. **Why can select-for-update before ttsBegin fail later?** A pessimistic lock makes the different transaction scope significant. An optimistic update may succeed across scopes, so check the locking model.
 42. **Does retryability make an external action idempotent?** No. Repeated execution still requires stable identity, transaction design and a downstream contract.
 43. **Is a business-event control number a business sequence?** No. It identifies duplicate delivery, can have gaps and does not guarantee delivery order.
 44. **Does a changeset make every request in the HTTP batch atomic?** Only requests in that changeset share its atomic boundary.
@@ -489,6 +489,28 @@ Original conceptual prompts, not recalled exam items. Answer first, then compare
 ## Source notes
 
 The December 18, 2026 study guide defines scope. Microsoft Learn, developer docs and MIT course labs support behavior but may include adjacent or transitioning portal content. Commercial material is supplemental and does not define objectives. All questions and labs here are original; no dumps or recalled items were used.
+
+## Test a transaction boundary under two locking models
+
+### Read the failed update as a timeline
+
+An X++ batch job selects a work record for update in transaction A. It commits A, calculates a proposed status outside that transaction and writes the original buffer inside transaction B. The job passed a small test and then failed after the team used a pessimistic lock.
+
+Trace two independent checks. The **forUpdate** check concerns how the record was selected. The **ttsLevel** check for a pessimistically locked record concerns the transaction scope in which the update occurs. Under optimistic concurrency a later transaction can accept the update. A successful run alone cannot establish that the design handles a concurrent change.
+
+### Rehearse three executions
+
+Use a paper record starting in Pending status. No deployed job is required.
+
+1. Select without marking the record for update, then attempt an update. Identify the missing update selection.
+2. Select for update under a pessimistic lock in A, finish A and write in B. Expect rejection at the transaction-scope boundary.
+3. Move slow calculations outside the write transaction. Inside one short transaction, select the current row for update, verify that it still exists and is still Pending, then apply the transition. If a second worker already completed it, skip the transition and record the reason.
+
+**What if the third execution hits an update conflict?** Inspect the transaction level before a bounded retry. Re-read the record and reconsider whether the transition remains valid. A stale buffer can carry an obsolete decision into a fresh transaction.
+
+**Evidence to retain.** Record the lock model, selection scope, write scope, observed status and retry count. These separate an invalid transaction boundary from an ordinary competing update.
+
+**Sources for this exercise** · [X++ transactional integrity](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/dev-ref/xpp-data/xpp-transaction) · [X++ exception handling](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/dev-ref/xpp-exceptions)
 
 ## Key terms and phrases
 

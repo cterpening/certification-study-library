@@ -421,6 +421,33 @@ Inventory endpoint OS, provider/plugin, Teams build and actual optimization stat
 - I completed or tabletop-tested all ten labs and can prove positive and negative outcomes.
 - I passed an independent readiness check without relying on recalled live-exam content.
 
+## Predict which Teams meeting policy wins
+
+### Reconcile a direct exception and two group assignments
+
+A training department reports that one presenter receives different meeting settings from colleagues in the same team. The administrator checks the assignments below. Assume all changes have finished propagating and the examples refer to the same meeting policy type.
+
+| Assignment | Target | Meeting policy |
+|---|---|---|
+| Direct | Kai | Pilot |
+| Group rank 1 | Presenters | Presenter |
+| Group rank 2 | Training staff | Standard |
+| Organization default | Everyone without an applicable assignment | Global |
+
+Kai and Morgan belong directly to both groups. Taylor belongs directly to Training staff and belongs to Presenters only through another group. Kai receives Pilot because the direct assignment takes precedence. Morgan receives Presenter because the lower rank number wins between applicable group assignments. Taylor receives Standard because Teams group policy assignment does not propagate through nested membership.
+
+### Trace one change at a time
+
+Make three paper copies of the table. In the first, remove Kai's direct exception. In the second, leave the exception in place and reverse the group ranks. In the third, remove Taylor's direct Training staff membership while preserving the nested relationship.
+
+**Expected result.** In the first case, Kai receives Presenter. In the second, Kai keeps Pilot while Morgan changes to Standard. In the third, Taylor falls back to Global, assuming no other assignment applies.
+
+If a user's effective settings differ from the prediction, identify the policy type, confirm direct membership and check for a surviving individual assignment. **VERIFY CURRENT** for group assignment support and propagation before changing production policy.
+
+**Would changing the rank of a messaging policy solve this meeting discrepancy?** No. Teams resolves competing assignments within each policy type. Inspect the policy governing the reported feature first.
+
+**Sources for this exercise** · [Assign Teams policies to users and groups](https://learn.microsoft.com/en-us/microsoftteams/assign-policies-users-and-groups)
+
 ## Key terms and phrases
 
 **Configure and manage a Teams environment**

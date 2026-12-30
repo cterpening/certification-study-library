@@ -865,6 +865,30 @@ Recheck licensing, deployment availability, identity restrictions, GHES version 
 
 ---
 
+## Why a repository change did not unblock the release
+
+### Predict the effective controls
+
+The release team wants to understand why a pull request still needs another reviewer after the repository administrator reduced the local requirement. Work from the destination branch and the actor attempting the merge. Assume the actor has no bypass permission and every approval in this example counts.
+
+| Active control | Target | Requirement |
+|---|---|---|
+| Organization ruleset | All release branches in this repository | Two approvals |
+| Repository ruleset | The release branch in question | One approval and a passing build |
+| Branch protection | The same branch | A linear commit history |
+
+The author has one approval, a passing build and a proposed merge that preserves linear history. The remaining gap is one approval. GitHub combines matching rulesets and branch protection. The stricter approval count applies, so the administrator cannot relax the organization requirement by editing a local rule. Adding the two counts together would also give the wrong answer.
+
+### Test the diagnosis on paper
+
+Draw one column per control and mark which branches it targets. Change only the organization rule's target in your copy so that it no longer matches this branch. Recalculate the requirements. Expect one approval, a passing build and linear history. Restore the original target, add a second approval and make the build fail. The build should now explain the block.
+
+If your calculation disagrees with the displayed result, check the repository selection, branch pattern, enforcement status and actor exceptions before requesting a policy change. **VERIFY CURRENT** for the deployment and plan. Do not change a live protection to test a theory.
+
+**Would a third approval clear the failed build?** No. A review answers who accepted the change. The required build supplies separate evidence that the change passed its checks.
+
+**Sources for this exercise** · [About rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)
+
 ## Key terms and phrases
 
 **Enterprise topology and deployment choices**

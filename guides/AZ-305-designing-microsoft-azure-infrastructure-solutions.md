@@ -808,6 +808,28 @@ You are approaching readiness when you can:
 
 ---
 
+## Find the failure window between a commit and a message acknowledgment
+
+### Trace a duplicate delivery
+
+A Service Bus consumer receives event `E42` under a message lock. The business operation adds three units to an inventory balance of ten. The database commits successfully, but the worker loses connectivity before completing the message. The broker later delivers the event again.
+
+Compare three ways to process the same delivery sequence.
+
+| Consumer design | Simulated interruption | Consequence |
+|---|---|---|
+| Update inventory, then write the event marker separately | After the update | A retry can raise the balance to 16 |
+| Write the marker, then update inventory separately | After the marker | A retry can skip the update and leave 10 |
+| Commit the unique event marker and inventory update together | After the transaction commits | A retry sees the marker and leaves 13 |
+
+### Practice the recovery decision
+
+Draw columns for event ID, transaction result, stored balance and broker settlement. Repeat the final design with the interruption **before** commit. Neither write survives a rollback. The next successful delivery should leave one marker and a balance of 13. Include a uniqueness constraint so two workers cannot both apply the event.
+
+**Can the same transaction guarantee one external notification?** A separate email provider cannot generally join that local transaction. Persist an outgoing notification intent with the business change and use a stable operation key when delivering it. Check whether the provider can recognize retries before promising a single visible notification.
+
+**Sources for this exercise** · [Service Bus transfers locks and settlement](https://learn.microsoft.com/en-us/azure/service-bus-messaging/message-transfers-locks-settlement) · [Idempotent consumer architecture pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/idempotent-consumer)
+
 ## Key terms and phrases
 
 **Architect decision method**

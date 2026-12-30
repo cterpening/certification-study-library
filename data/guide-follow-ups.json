@@ -1,10 +1,10 @@
 {
   "GH-300": {
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300",
-    "evidence": "docs/research/2026-11-23-refresh-14.md",
-    "checked": "The August 7 outline covers 41 tasks. The November catalog check lists GitHub Copilot as active.",
-    "remaining": "Reconcile conflicting GitHub guidance on content exclusions in Copilot CLI for each supported client and plan.",
-    "date": "2026-12-20"
+    "evidence": "docs/research/2026-12-29-microsoft-github-depth.md",
+    "checked": "The August 7 outline still matches the official guide. GitHub now describes content exclusion checks in IDE agents, the app and CLI.",
+    "remaining": "The configuration guide now covers CLI and IDE agents. Test the effective policy with harmless fixtures on the actual client and distinguish indirect access from direct tool checks.",
+    "date": "2026-12-29"
   },
   "AI-103": {
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103",
@@ -106,17 +106,17 @@
   },
   "SC-200": {
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200",
-    "evidence": "docs/research/2026-12-20-office-teams.md",
-    "checked": "The guide distinguishes scheduled detection intervals from lookback and Continuous eligibility.",
+    "evidence": "docs/research/2026-12-29-microsoft-github-depth.md",
+    "checked": "The guide distinguishes scheduled detection intervals from lookback and Continuous eligibility. The English outline changes January 19, 2027. See the transition note in the guide.",
     "remaining": "Resolve conflicting Sentinel guidance by checking the exact table and columns in the tenant rule wizard.",
-    "date": "2026-12-20"
+    "date": "2026-12-29"
   },
   "SC-300": {
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300",
-    "evidence": "docs/research/2026-12-20-microsoft-next.md",
-    "checked": "The official outline gives authentication and access management both 25–30% and 20–25%.",
+    "evidence": "docs/research/2026-12-29-microsoft-github-depth.md",
+    "checked": "The official outline gives authentication and access management both 25–30% and 20–25%. The English outline changes January 26, 2027. See the transition note in the guide.",
     "remaining": "Retain both weights until Microsoft clarifies them. Recheck the January 6 SharePoint and OneDrive file policy deadline.",
-    "date": "2026-12-20"
+    "date": "2026-12-29"
   },
   "SC-500": {
     "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500",

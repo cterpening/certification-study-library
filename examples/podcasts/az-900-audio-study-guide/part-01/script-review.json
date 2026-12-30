@@ -3,8 +3,8 @@
   "reviewer": "Codex",
   "kind": "ai",
   "notes": "Rebuilt and compared all package artifacts after catalog changes. Script and transcript match regenerated content. MP3 bytes match the existing recording hash. Only package dependencies changed. No new listening or human review.",
-  "reviewed_at": "2026-12-29T23:45:01.927978+00:00",
+  "reviewed_at": "2026-12-30T00:17:38.393620+00:00",
   "script_sha256": "73c0b6c5cdad75aaa914ad6e4c7018ba3bf03ab7b07247d4c5113b4dd9b71900",
-  "package_manifest_sha256": "0e697d544b5e17d3e9847542e81013b95c2a9c12ca27c92b9c1815033fec22c4",
+  "package_manifest_sha256": "09832d7359fa703923b7e2b7d7cf16a9f2932c2a01364b49cf9e74e783fe53bf",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
 }

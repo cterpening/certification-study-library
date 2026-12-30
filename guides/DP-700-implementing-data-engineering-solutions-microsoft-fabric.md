@@ -513,6 +513,24 @@ These are learning exercises to run in an appropriate sandbox. This review used 
 - I can monitor ingestion, transformation, semantic refresh and alerts, then isolate pipeline, dataflow, notebook, Eventhouse, Eventstream, T-SQL and shortcut failures.
 - I can optimize lakehouse files, pipeline movement, warehouse queries, Spark execution and real-time workloads from before/after evidence without changing correctness or security.
 
+## Recover a partial load without duplicating sales
+
+### Locate the first unreliable boundary
+
+A daily file contains 1,200 unique sale IDs. A pipeline copies the file to the lakehouse. Its transformation writes 800 rows and then fails before the run records success. A retry appends all 1,200 rows. The final table contains 2,000 rows but only 1,200 unique IDs.
+
+A green retry confirms that an execution finished. It does not prove that the published table has the intended grain. Separate the **movement** of the raw file from the **transformation** and **publication** of the sales table. Use a copy activity for straightforward movement and select a transformation engine, such as Spark, when the logic requires it. A pipeline can coordinate those steps.
+
+### Build a recovery check
+
+Prepare two paper batches containing IDs 1–800 and 1–1,200. Compare total rows, distinct business keys and sums by date. The duplicate count is 800. The amount overstatement depends on the values of those particular sales.
+
+Stage the full batch under a stable source identifier. For this insert-only exercise, publish each business key once and record the completed batch after validation. Replay it again. Both row counts should remain at 1,200 and the amount totals should match the original file.
+
+**What changes when corrections arrive?** A sale ID alone cannot identify which revision wins. Require an authoritative version or sequence and define how ties and deletions are handled before automating the merge.
+
+**Sources for this exercise** · [Fabric decision guide for copy, dataflow, Eventstream and Spark](https://learn.microsoft.com/en-us/fabric/fundamentals/decision-guide-pipeline-dataflow-spark)
+
 ## Key terms and phrases
 
 **Implement and manage an analytics solution**

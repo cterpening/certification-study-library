@@ -1186,6 +1186,28 @@ These sources broaden explanation and practice. They do not override the AB-100 
 
 ---
 
+## Choose the smallest orchestration that meets the deadline
+
+### A deadline changes the architecture
+
+A field service team needs a draft dispatch recommendation within 12 seconds. In a rehearsal, reading the warranty takes four seconds, checking parts takes six, and finding a technician takes five. Allow another two seconds to combine the results. These are example timings, not product benchmarks.
+
+Ask which decisions depend on another result. If the three checks read the same confirmed equipment identifier and have no side effects, a sequential design needs 17 seconds. Running them concurrently takes about eight seconds under the stated assumptions. The team still needs a rule for reconciling results. A technician may be available even though a required part is missing.
+
+### Change one dependency
+
+On paper, add a constraint. The technician lookup now needs a certification code returned by the parts check. Draw the warranty lookup on one branch and the parts lookup followed by technician selection on the other. Keep the two seconds for assembly.
+
+**Expected result.** The longer branch takes 11 seconds, so the design needs 13 seconds. The original target is missed. Record the delay and propose a response that identifies the outstanding check. Do not promise an appointment before it completes.
+
+**Diagnose a misleading success.** An eight-second trace after this change warrants inspection. Check whether the technician request used a stale certification code or started before its input existed.
+
+**Why keep booking separate?** The team authorized an advisory draft. Booking consumes capacity and needs its own authorization and a fresh availability check. Faster analysis does not change that boundary.
+
+**Sources for this exercise** · [AI agent orchestration patterns](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns) · [Supervise autonomous agents with the Power Apps agent feed](https://learn.microsoft.com/en-us/power-platform/release-plan/2025wave2/power-apps/supervise-autonomous-agents-agent-feed)
+
+**Continue with [Design AI agents for business solutions](https://learn.microsoft.com/en-us/training/modules/design-ai-agents-business-solutions/)** · Allow about 25 minutes for this focused exercise. Use the task-agent and autonomous-agent units to compare a user request with an event-triggered workflow. Specify who approves a consequential action and how you would measure a useful outcome. Public Microsoft Learn reading. This focused comparison covers selected units only. Testing in a tenant requires the right product access.
+
 ## Key terms and phrases
 
 **Think like an agentic business solutions architect**

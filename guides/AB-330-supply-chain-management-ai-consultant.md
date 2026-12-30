@@ -74,6 +74,70 @@ On paper, draw the 120-bearing order as a timeline. Add an inspection hold on 10
 
 **Answer check.** At most 70 bearings from the first delivery are eligible under those assumptions. A buyer can confirm the supplier's next delivery, a quality owner can disposition the held stock, and a planner can check component and production capacity. Explain which new evidence would change the promised date. Treat an AI-generated summary as a proposal to verify against those records before changing the order.
 
+## Reconcile a partial shipment, inspection and vendor return
+
+### Follow the first delivery beyond receipt
+
+Continue the order for 120 bearings. The warehouse receives and posts 80. The remaining 40 have not shipped. An inspector selects ten of the 80 for testing. Assume the quality setup blocks only those ten and that there are no reservations, other holds or existing stock.
+
+Use four columns in a worksheet. Keep physical stock, blocked stock, usable stock and unreceived purchase quantity separate. Blocked units are already inside physical stock.
+
+| Event | Physical | Blocked | Usable | Not yet received |
+|---|---:|---:|---:|---:|
+| First receipt posted | 80 | 0 | 80 | 40 |
+| Ten held for inspection | 80 | 10 | 70 | 40 |
+| Six released, four remain on hold | 80 | 4 | 76 | 40 |
+| Four rejected units physically returned and recorded | 76 | 0 | 76 | 40 |
+
+The last row assumes the buyer handles the rejected units on a separate return and has not agreed to replacements. The original receipt remains evidence of 80 received. A net position of 76 does not prove that the supplier originally shipped only 76.
+
+### Build a return packet
+
+On paper, record the vendor, item, original receipt, inspection result, rejected quantity and the vendor’s return material authorization (RMA) number. For a Dynamics 365 purchase order of type **Returned order**, identify the vendor RMA on the header and enter **−4** for the line quantity. Verify the quantity and item against the inspection record before dispatch. Keep the physical dispatch evidence and any later financial credit distinct.
+
+**Expected result.** Seventy-six units remain usable. The business needs 14 more to fulfill a request for 90 today. A promised replacement date could support a later commitment but does not put units on the shelf.
+
+**Diagnose a discrepancy.** If the worksheet says 72 usable, check whether it deducted the same four rejected units both as a hold and as a shipment. If the original order shows 44 still due, ask for the approved replacement agreement or order change that increased the outstanding obligation.
+
+### Change the inspection rule
+
+Repeat the inspection using full blocking of the received batch while testing the same ten-unit sample. What can be promised immediately after the hold?
+
+**Answer.** None of this receipt until it is released. Sample size determines what the inspector examines. Blocking determines what the warehouse may use. Verify the quality association and the quantity actually blocked before deciding that a count or receipt is wrong.
+
+### Separate possession, ownership and routing
+
+Two deliveries have identical cartons. The first contains 60 vendor-owned units received under consignment. The second contains 60 units the company buys outright. A count of 120 proves how many units are present. It does not establish the amount owned by the company.
+
+For the consigned goods, use the owner dimension to distinguish stock and the [inventory ownership change journal](https://learn.microsoft.com/en-us/dynamics365/supply-chain/inventory/set-up-consignment) to record an agreed transfer. Suppose the company takes ownership of 15 units before production consumes them. Immediately after transfer and before consumption, the warehouse still holds 120. The vendor owns 45 and the company owns 75. After production consumes those 15, 105 remain. Check the ownership records and the generated purchase order before reconciling the vendor invoice.
+
+Now suppose an eligible outbound shipment needs 30 units from the ordinary purchased receipt. **Planned cross-docking** can direct qualifying inbound goods toward outbound demand without the usual storage step. Check the [cross-docking template and time window](https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/planned-cross-docking), linked demand and warehouse work. Compare the expected destination with the one on the actual work record. If the delivery arrives late, recheck eligibility and any receipt-time revalidation before blaming the warehouse worker. Neither an expedited route nor a reservation transfers ownership.
+
+### Allocate a purchase charge once
+
+A separate order contains two lines, 30 and 70 units, with a freight charge of 200 in the order currency. The policy allocates freight by quantity and includes it in product cost. Review the [purchase order charge rules](https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-order-creation). With an Item debit charge code, allocate the header charge to lines before sending the order. The first line receives 60 and the second 140. Reconcile their sum to 200.
+
+**What if the reconciliation shows 400?** Inspect automatic line charges and any manual entries before changing quantities. A duplicated charge and a wrong allocation basis require different corrections. For a second attempt, allocate by value with line values 500 and 500. Each line receives 100. The allocation changed, while the original freight total stayed fixed.
+
+**Sources for this exercise** · [AB-330 official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-330) · [Purchase order types and statuses](https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-order-overview) · [Quality orders](https://learn.microsoft.com/en-us/dynamics365/supply-chain/inventory/quality-orders) · [Inbound load handling](https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/inbound-load-handling)
+
+**Continue with [Process purchase orders in Dynamics 365 Supply Chain Management](https://learn.microsoft.com/en-us/training/modules/process-purchase-orders-dyn365-supply-chain-mgmt/)** · Allow about 30 minutes for this focused exercise. Review the units on delivery quantities, charges and vendor returns. For an order of 100 with 80 received and five returned, distinguish the 20 never delivered from the five physically sent back and identify the records needed to reconcile both. The Microsoft Learn module is public. A live exercise needs a suitable Dynamics 365 environment. Whether returned units will be replaced depends on the agreed process.
+
+### Trace a late shipment from the order to the loading dock
+
+A distributor orders five cases of parts. One case contains twelve each. The warehouse receives 60 each, the assembly team needs 48 and the planner expects a same-day shipment. The packing station prints no labels. Decide which records to check before changing the promised date.
+
+| Observation | Check | Expected evidence |
+|---|---|---|
+| The order shows 5 and the receipt shows 60 | Compare the purchasing unit, warehouse unit sequence group and product conversion | Five cases account for all 60 each. After issuing 48, twelve remain if there are no other movements. |
+| Assembly needs three hours and the line has two hours free today | Check finite capacity on the plan and resource, the calendar and whether today falls inside the capacity time fence | With one eligible line and no overtime, today's capacity falls short by one hour. Material availability alone cannot prove a ship date. |
+| A vendor finishes the parts before packing | Identify the subcontracted operation and the document accompanying the components | For a production order, inspect the picking list journal and delivery note for the vendor transfer. A delivery note alone cannot establish completion. |
+| Packing receives the parts but no labels print | Check whether the applicable wave template invokes label printing and inspect the label configuration, layout and printer routing | Determine whether the label was generated before investigating printer delivery. |
+
+**Change one assumption.** Suppose purchasing now defaults to one case on new orders. Does that fix a missing case-to-each conversion? No. Default order settings suggest a starting quantity and unit. Warehouse processing still needs a valid conversion. Recreate the five-case calculation before adjusting stock.
+
+**Check your reasoning** · [Warehouse units](https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/unit-measure-stocking-policies) · [Finite capacity](https://learn.microsoft.com/en-us/dynamics365/supply-chain/master-planning/planning-optimization/finite-capacity) · [Subcontracting](https://learn.microsoft.com/dynamics365/supply-chain/production-control/subcontracting) · [Wave labels](https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/configure-wave-label-printing)
+
 ## Key terms and phrases
 
 **From purchase request to supplier delivery**

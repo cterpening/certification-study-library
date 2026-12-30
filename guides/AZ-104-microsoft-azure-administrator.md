@@ -755,6 +755,31 @@ You are approaching readiness when you can:
 
 ---
 
+## Why the old session still works
+
+### Reconstruct two connections
+
+A web server at `10.4.2.7` accepts HTTPS from the application subnet `10.4.1.0/24`. Only one inbound network security group applies in this exercise. Both rules target TCP port 443 on the server and allow any source port.
+
+| Priority | Source | Action |
+|---|---|---|
+| 150 | 10.4.1.0/24 | Allow |
+| 200 | VirtualNetwork | Deny |
+
+At 09:00 the client `10.4.1.18` opens a session from port 51001. At 09:05 an administrator removes rule 150. After the change takes effect, the original session still transfers data. A second connection from port 51002 fails.
+
+### Explain the evidence
+
+The original flow matched the lower-numbered allow rule. The group retained state for that established connection. The changed source port identifies a new flow, which now reaches the deny rule. A monitoring probe that reuses the first connection can therefore report success after access for new connections has changed.
+
+### Practice on paper
+
+Write a row for each connection with the source and destination addresses, both ports, protocol, start time and outcome. Now restore the allow rule at priority **250**. Predict what happens to another new connection.
+
+**Expected answer.** Deny still wins at 200. A more specific subnet does not override rule order. If fresh connections still succeed, verify the group association, the actual source address and any earlier matching rule before assuming propagation delay.
+
+**Sources for this exercise** · [Azure network security groups overview](https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+
 ## Key terms and phrases
 
 **Manage Azure identities and governance (20–25%)**

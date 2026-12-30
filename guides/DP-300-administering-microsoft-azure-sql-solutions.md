@@ -1044,6 +1044,24 @@ These are original reasoning checks based on public objectives, not recalled exa
 
 ---
 
+## Make a cutover decision for a managed instance database
+
+### Choose the operation by the required end state
+
+A team wants to validate a database on another Azure SQL Managed Instance while keeping the original online for a fallback window. A different team wants to transfer ownership permanently. Both need changes made during the initial transfer.
+
+Use **copy** for the first team. A completed copy leaves the source database in place. For the permanent transfer, evaluate **move** only after confirming that dropping the source on completion is acceptable. If the goal is to return to a state before a bad transaction, investigate point-in-time restore instead. Confirm current source and destination eligibility before planning any operation.
+
+### Rehearse the last five minutes on paper
+
+1. A seed starts with order 200. Order 201 commits during synchronization. Pause all writers, drain in-flight transactions, record the last committed write and wait for final synchronization.
+2. Verify the intended database and destination, complete the transfer and compare the agreed business watermark, order totals and application login behavior.
+3. Route one test reader to the destination. If it still sees only order 200, confirm its actual endpoint and database before declaring the transfer lost data.
+
+**Can you point writers back to the original after order 202 lands only on the copy?** A connection-string change alone would lose visibility of order 202. Freeze conflicting writes, reconcile the delta and obtain a new go/no-go decision. A retained database is useful only with a recovery plan for divergent writes.
+
+**Sources for this exercise** · [copy or move a Managed Instance database](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/database-copy-move-how-to?view=azuresql)
+
 ## Key terms and phrases
 
 **Build an Azure SQL operating model**

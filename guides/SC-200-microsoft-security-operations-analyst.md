@@ -7,8 +7,8 @@ generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
 last_verified: 2026-10-28
-upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_status: scheduled
+upcoming_change_checked: 2026-12-29
 ---
 
 # SC-200 Microsoft Security Operations Analyst Study Guide
@@ -23,6 +23,8 @@ upcoming_change_checked: 2026-10-28
 **Localized exams:** Microsoft says localized versions normally follow the English update by approximately eight weeks; verify your language version before scheduling.<br>
 **Platform transition:** Microsoft says Sentinel in the Azure portal stops being supported after March 31, 2027. Learn the unified Microsoft Defender portal experience and understand where current Azure-portal workflows still differ. **VERIFY CURRENT** before planning a migration.<br>
 **Official source:** [SC-200 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200)
+
+> **English outline from January 19, 2027.** The revised objectives refer to Defender XDR threat intelligence, configuring alerts and the Microsoft Sentinel graph. Practice separating alert tuning, suppression and correlation from delivery of a notification. Given two alerts involving one identity, first explain why the signals fired, then describe how you would use the graph to check related entities. A notification proves delivery to a recipient, not the quality of the detection. The existing baseline below the title applies before that date. [Microsoft change log](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200)
 
 ## How to use this guide
 
@@ -790,6 +792,32 @@ These are original study questions, not recalled exam content.
 44. **Does a successful Graph request or key-read operation prove data exfiltration?** No. Preserve request identity, result and workload evidence, and explicitly label what was accessed, attempted or unconfirmed.
 
 
+
+## Investigate an empty Sentinel workbook without assuming an outage
+
+### Locate the first missing piece of evidence
+
+An analyst reports that a firewall traffic chart has gone blank since a workbook was copied. The operations team needs to know whether events stopped arriving or the new view is hiding them. Begin with the reported source, workspace and time interval. Record the time zone before comparing counts.
+
+Assume an authorized test environment with Common Event Format (CEF) events and ordinary Syslog messages collected through their corresponding connectors. Use this fictional evidence for a single interval.
+
+| Observation | Result |
+|---|---|
+| Expected firewall events in CommonSecurityLog | 24 |
+| Unrelated host messages in Syslog | 110 |
+| Copied workbook filtered to the previous hour | 0 |
+
+The firewall events exist for the intended interval. The host messages confirm a different stream. Neither their presence nor their volume proves that the firewall chart should display those messages.
+
+### Rebuild the comparison
+
+On a worksheet, list the workspace, table, time range, device filter and aggregation used by each view. Align the copied workbook with the source interval and select the expected device. Assume the chart counts every matching event once. Expect 24 events. If the chart still shows zero, compare its query and parameter values with the working table view before editing the connector.
+
+Now remove the 24 source events from the worksheet. The earlier diagnosis no longer fits. Check the connector selection, source configuration and collection path. Record the last known event time and the affected source before escalation. **VERIFY CURRENT** for connector prerequisites and cloud availability.
+
+**Do 110 Syslog messages prove complete collection?** No. A healthy unrelated stream can coexist with missing CEF events. Validate each required stream against the table and source identity that should contain its records.
+
+**Sources for this exercise** · [Visualize and monitor data by using workbooks in Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/monitor-your-data) · [Microsoft Sentinel data connectors](https://learn.microsoft.com/en-us/azure/sentinel/connect-data-sources)
 
 ## Key terms and phrases
 

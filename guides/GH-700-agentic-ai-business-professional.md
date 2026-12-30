@@ -65,6 +65,74 @@ Suppose a draft says a delivery is complete. The linked issue is open and the pu
 
 **Readiness check.** Run the exercise on paper twice, once with read-only access and once with permission to propose a pull request. In each case, identify who can publish the brief, what evidence makes approval reasonable, and what happens if that reviewer is unavailable. Save the inputs, draft, decision and follow-up action so another reviewer can reconstruct the result.
 
+## Turn a weekly delivery brief into a supervised workflow
+
+### Decide what must remain under human control
+
+A program manager needs a weekly brief based on three fictional issues. Two have agreed delivery dates. The third contains conflicting dates from engineering and sales. The manager wants the draft ready every Monday, but only the accountable owner can settle a disputed commitment.
+
+Split the work into three decisions. A fixed check can identify missing owners. An agent can summarize issue comments and cite the records. A person must resolve contradictory promises before publication. Agree on an acceptance rule in advance. Every delivery date needs a supporting record or an explicit flag for review.
+
+### Sketch the files and the review loop
+
+On paper, lay out a repository folder called `.github/workflows/` with these two files.
+
+| File | What to inspect |
+|---|---|
+| `delivery-brief.md` | The authored workflow. YAML frontmatter describes the trigger, permissions, tools and allowed outputs. Markdown instructions describe the reporting task. |
+| `delivery-brief.lock.yml` | The compiled workflow that GitHub Actions runs. Regenerate it after changing the source and review both files together. |
+
+For this exercise, allow the agent to read the relevant issues and prepare a reviewable draft. Keep publication with the manager. **VERIFY CURRENT** for the supported engine, permissions, safe outputs, cost and compilation steps before using a real repository.
+
+Write the following self-critique loop into the draft instructions.
+
+1. Produce one row per issue with the owner, proposed date and evidence.
+2. Compare each claim with the underlying record. Mark conflicting dates as disputed.
+3. Revise once if a claim lacks support. Route any unresolved discrepancy to its owner and stop.
+
+A second reading by the same agent can catch an omission. It cannot resolve a factual disagreement between two owners. Keep the original evidence available to the reviewer.
+
+### Select the working mode
+
+Choose **interactive** work when you need to discuss the conflicting promise. Choose **plan** mode to inspect a proposed sequence before implementation. Consider **autopilot** for a bounded task such as checking the format of an agreed draft against a checklist. Set a stopping condition and limit the allowed tools. These choices describe how the person works with an agent. The Monday schedule is a separate workflow trigger.
+
+### Run a paper exercise
+
+Give a reviewer three issue summaries and a draft that incorrectly labels all three dates as confirmed. Expect two supported dates, one disputed date and a named escalation owner. Then remove an issue from the input. If the draft still states its date, trace the source for that claim and reject the unsupported row. If the workflow fails, distinguish a missing input from a failed output by examining the relevant job and step in the run log.
+
+**Should a successful workflow run release the brief?** No. Successful execution answers whether the workflow completed. The reviewer must still verify evidence, resolve exceptions and authorize publication.
+
+### Decide when a project item should leave the active view
+
+The team receives 120 requests a month. It wants completed items out of the working view after two weeks, but it must retain the discussion. An administrator proposes asking a model to classify every issue each night. First ask whether the rule requires language judgment.
+
+For an exact state and age rule, inspect the built-in [project auto-archive filters](https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/archiving-items-automatically). A closed issue updated yesterday and an open issue untouched for 90 days should both stay visible under this policy. A closed issue last updated 20 days ago is a candidate. If the policy measures time since closure, the last update is a poor substitute. A new comment can change the update date without reopening the issue. Ask the owner which clock matters.
+
+### Budget for useful output
+
+Assume a team sets its own monthly budget of 60,000 tokens for drafting summaries and measures 1,200 tokens per attempt, including input and output. These are fictional workload numbers, independent of a particular plan's billing rules. Forty drafts with ten extra attempts consume the whole allowance. If only 35 drafts are accepted, dividing by 50 attempts hides the cost of rework. The team spent about 1,714 tokens per accepted draft. Record acceptance, rejected claims and review time together. A shorter prompt that produces more corrections may cost more overall.
+
+**Try it.** A new prompt averages 900 tokens and needs 60 attempts for the same 35 accepted drafts. That uses 54,000 tokens, about 1,543 per accepted draft. Compare the accuracy and review time before recommending the change. Retain examples of incorrect dates and missing sources as test cases.
+
+**Implementation references.** [Workflow source and compilation](https://docs.github.com/en/copilot/how-tos/github-agentic-workflows/creating-github-agentic-workflows) · [Autonomous work and permission settings](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/autopilot).
+
+**Sources for this exercise** · [GH-700 official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-700) · [GitHub Agentic Workflows](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-github-agentic-workflows) · [Workflow run logs](https://docs.github.com/en/actions/how-tos/monitor-workflows/use-workflow-run-logs)
+
+**Continue with [Adding agent skills for GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills)** · Allow about 20 minutes for this focused exercise. Sketch a project skill for preparing a weekly issue digest. Show the location of its SKILL.md file, a description that helps the agent select it, and one request that should use general instructions instead. The GitHub walkthrough is public. Running the skill requires Copilot CLI access. The example covers reusable skills rather than the entire automation domain.
+
+### Reconstruct a handoff without losing someone else’s work
+
+On Friday a teammate used Copilot CLI to draft a release summary. On Monday the draft lists an unresolved issue as fixed. A colleague has since corrected the date in that file. The team also sent an announcement to a test channel. Your task is to explain the mistake and preserve the date correction.
+
+1. **Find the session.** Ask the teammate who ran the session to search their own history using `/chronicle search` with the issue identifier to locate the earlier discussion. Compare the summary with the actual issue and merged changes. A session describes what someone attempted. Verify what shipped against the release record.
+2. **List what changed.** Separate the conversation, files changed by Copilot, subsequent human edits and messages sent to other systems. Save a diff before choosing a recovery action. Follow the team's retention and disclosure rules when sharing session details.
+3. **Predict the rollback.** In that teammate’s idle local CLI session with file tracking, `/undo` or its alias `/rewind` opens the rewind picker. Rewinding discards later conversation history. Optional file restoration skips a file if its contents no longer match what Copilot wrote. The edited draft therefore needs a manual correction. A channel message needs its own correction.
+4. **Prove the handoff.** Show the reviewer the issue state, the corrected sentence, the preserved date and the follow-up message. Ask them to identify which evidence establishes release status.
+
+**Would the same command work in every editor?** Check the command list for the actual client. For example, an editor's `/doc` command can document a symbol. It cannot reconstruct the release decision. When history is unavailable, work from the issue, release record and versioned diff.
+
+**Check your reasoning** · [CLI session history](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/chronicle) · [CLI rollback limits](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/roll-back-changes) · [Commands by client](https://docs.github.com/en/copilot/reference/chat-cheat-sheet)
+
 ## Key terms and phrases
 
 **Organize the work before asking for a summary**

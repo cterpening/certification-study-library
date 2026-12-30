@@ -505,6 +505,32 @@ These are original questions with explanations, not recalled exam content.
 
 ---
 
+## Explain what an access review decision actually changes
+
+### Follow a guest through the review
+
+A project sponsor reviews continued access to a collaboration group. A former supplier has finished its work. The sponsor selects Deny for a guest and assumes access has ended. Ask three questions before accepting that conclusion. Which resource was reviewed? How did the guest obtain access? Have the decisions been applied?
+
+For the example, the review covers one cloud-managed group. The guest is a direct member. Automatic application of results is disabled. Assume the default action for denied guests removes access to the reviewed resource and leaves the guest account enabled.
+
+| Stage | Evidence available |
+|---|---|
+| Sponsor chooses Deny | The reviewer has recorded a decision |
+| Review completes | The decision is available for application |
+| Administrator applies results | The direct membership should be removed, subject to checking the result |
+
+An access review addresses continuing business need. The reviewer can make that decision without changing how the guest signs in. A successful sign-in alone cannot establish membership of the reviewed group.
+
+### Practice tracing a second access path
+
+Draw two routes from the guest to an application. One passes through the reviewed group. The other is a separate direct application assignment. Cross out the reviewed membership after the results are applied. The separate assignment remains on the diagram.
+
+**Expected result.** The review can remove one route while another still requires investigation. If the sponsor reports continued access, check the applied results and the scope of each assignment before repeating the review. **VERIFY CURRENT** for supported review types, licensing and membership managed outside the cloud directory.
+
+**Would requiring the guest to authenticate again resolve the business decision?** No. Authentication establishes who is signing in. The access review asks whether that person should retain a specific entitlement. Record the decision and verify its effect on the intended resource.
+
+**Sources for this exercise** · [What are access reviews?](https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview) · [Complete access reviews and apply results](https://learn.microsoft.com/en-us/entra/id-governance/complete-access-review)
+
 ## Key terms and phrases
 
 **Security, compliance, and identity foundations**

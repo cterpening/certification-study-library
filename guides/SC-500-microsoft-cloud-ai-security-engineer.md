@@ -566,6 +566,31 @@ These 48 original questions include answers for self-review; they are not recall
 - [ ] I can configure Security Copilot workspaces, roles, plugins, and agents with least privilege, data governance, human oversight, and rollback.
 - [ ] I completed or tabletop-tested all ten labs and can explain both successful and failed tests.
 
+## Explain why a managed application can see a vault but cannot read its secret
+
+### Identify which operation the application needs
+
+A development service uses a managed identity. It can locate its Azure key vault and list secret metadata, but it cannot retrieve the application configuration value. Assume the vault uses Azure role-based access control (RBAC), the network path works and the identity has only Key Vault Reader at the vault scope.
+
+Separate the resource management operation from the data operation. Seeing a vault confirms that the caller can discover the resource. Listing metadata provides additional evidence about metadata access. Reading secret contents requires a data permission that Key Vault Reader does not supply.
+
+| Candidate role | Relevant capability |
+|---|---|
+| Key Vault Contributor | Manage the vault resource through the control plane |
+| Key Vault Reader | Read metadata without secret contents |
+| Key Vault Secrets User | Read secret contents |
+| Key Vault Secrets Officer | Manage secrets, including changes |
+
+### Design the smallest suitable assignment
+
+Use a fictional vault dedicated to this development application. On paper, list the intended principal, environment, vault and required operation. Select a role that permits reading the value without granting routine modification rights. Then ask a second reviewer to check that the proposed scope contains no unrelated production secrets.
+
+**Expected result.** Key Vault Secrets User at the dedicated application vault meets the stated read requirement. If a simulated request remains denied, compare the actual caller's object ID with the assignment, confirm the vault's permission model and check the target scope. **VERIFY CURRENT** for role definitions and any assignment propagation delay. Record only success or failure in a test log. Never include a secret value.
+
+**Would adding Key Vault Contributor solve the data permission problem?** No. In this RBAC example the required operation is reading a secret. Resource administration is a different responsibility.
+
+**Sources for this exercise** · [Azure Key Vault RBAC guide](https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide)
+
 ## Key terms and phrases
 
 **Manage identity, access, and governance**

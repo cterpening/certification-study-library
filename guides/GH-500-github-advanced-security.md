@@ -740,6 +740,30 @@ Recheck suite names, entitlement, feature availability, GHES support, validity c
 
 ---
 
+## Separate new dependency risk from existing remediation work
+
+### Read the change before assigning the finding
+
+A team proposes a routine library update. The manifest changes one direct dependency, but the lock file also replaces a library used by that dependency. The base branch already contains a separate component with a known advisory. All names and findings below are fictional.
+
+| Component | Base branch | Proposed branch | Evidence |
+|---|---|---|---|
+| Report library | Version 3 | Version 4 | Direct update |
+| Formatting helper | Version 1 | Version 2 | Indirect update with a flagged advisory |
+| Archive reader | Version 5 | Version 5 | Existing open alert |
+
+Dependency review helps the reviewer inspect changes introduced by the pull request, including indirect changes in supported lock files. Ask the author to explain how the formatting helper entered the update and identify a compatible resolution. Keep the archive reader's existing alert assigned to its owner. Closing the pull request would leave that component on the base branch.
+
+### Reconcile two reports
+
+Copy the table to a worksheet. For each row, mark whether the component changed, whether the proposed revision has an advisory and who should follow up. Next, substitute a compatible version of the helper that your fictional advisory identifies as unaffected. Expect the new advisory concern to clear in the exercise while the existing archive alert stays open.
+
+If the review appears empty, check which manifests and lock files changed, whether the ecosystem is supported and whether the dependency graph is available. **VERIFY CURRENT** for the repository type, plan and enabled features. An empty change report cannot prove every installed component is safe.
+
+**Would a security campaign replace the pull request check?** No. A campaign can coordinate fixes for supported alerts such as code scanning findings. Keep the archive reader’s Dependabot alert in the dependency remediation queue. The pull request review asks what accepting this particular change would introduce.
+
+**Sources for this exercise** · [About dependency review](https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-dependency-review) · [About security campaigns](https://docs.github.com/en/code-security/securing-your-organization/fixing-security-alerts-at-scale/about-security-campaigns)
+
 ## Key terms and phrases
 
 **Security Overview, alerts, and campaigns**

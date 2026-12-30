@@ -507,6 +507,31 @@ These are artifact-based learning labs. This review validated the worked arithme
 - [ ] I verify current licensing, consumption, product packaging and regional availability.
 - [ ] I use assessments to find knowledge gaps, never to reproduce live exam content.
 
+## Decide whether an adoption increase justifies expansion
+
+### Measure an outcome alongside usage
+
+A support leader wants to extend Copilot to a second team because weekly usage increased. Choose a business outcome first. In this pilot, the outcome is the number of cases resolved without reopening within seven days. Compare equal observation windows and allow every case the full seven days to mature.
+
+| Fictional cohort | Before | After | Change |
+|---|---:|---:|---:|
+| Pilot team | 70 of 100 | 82 of 100 | +12 percentage points |
+| Comparison team | 68 of 100 | 76 of 100 | +8 percentage points |
+
+The pilot improved by 12 percentage points, but the comparison team improved by eight over the same period. The difference in the changes is **four percentage points**. A shared knowledge-base update could explain some of the improvement in both groups.
+
+### Prepare a decision memo
+
+Use the table to write one sentence on adoption, one on outcomes and one on uncertainty. Treat product usage reporting as evidence of participation. Obtain the case outcome from the operational system using approved aggregate data. Do not assume the product dashboard contains this custom measure.
+
+**Expected result.** Recommend a bounded extension if the improvement warrants further investigation. Request workload mix, staffing, quality and cost evidence before committing to a broader rollout.
+
+**What could invalidate the comparison?** If complex cases moved out of the pilot queue during the test, its improved rate might reflect easier work. Compare like-for-like categories and repeat the calculation.
+
+**Can the business claim four extra successful cases per hundred were caused by Copilot?** The arithmetic describes the observed difference. A causal claim needs stronger evidence about how teams were selected and what else changed.
+
+**Sources for this exercise** · [Copilot impact report and assisted hours](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/microsoft-365-copilot-impact) · [AI adoption score methodology](https://learn.microsoft.com/en-us/microsoft-365/admin/adoption/ai-adoption-score)
+
 ## Key terms and phrases
 
 **Identify the business value of generative AI solutions**

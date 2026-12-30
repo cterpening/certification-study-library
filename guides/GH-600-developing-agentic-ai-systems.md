@@ -505,6 +505,33 @@ Attempt to induce an agent to edit a protected path, expose a fake secret, call 
 
 ---
 
+## Recover an agent run after a missing acknowledgement
+
+### Reconstruct the last confirmed action
+
+Two agents prepare the same weekly release report. Their workflow runs share one concurrency group. The first agent sends a request to create a draft, then loses the response. A second run starts after the first ends. A fresh run can repeat a completed write even when the runs never execute simultaneously.
+
+Use a fictional reporting service that accepts a stable request identifier and lets a worker retrieve the corresponding result. These are assumptions about the exercise service. Check the actual destination's guarantees before choosing this design.
+
+| Event | Evidence available to the next worker |
+|---|---|
+| First run starts | Report week, destination and revision recorded |
+| Service accepts the draft | Service stores draft 81 under the request identifier |
+| Response is lost | Worker records an unknown outcome |
+| Second run starts | The same report request is waiting |
+
+### Practice recovery under uncertainty
+
+On paper, assign one learner the service record and another the worker log. Ask the worker to retrieve the existing result using the original identifier. Verify the destination and revision before accepting draft 81. The expected final state is one draft and one confirmed completion record.
+
+Repeat the exercise with an unavailable lookup service. Pause the write and send the unresolved request to an operator if the destination cannot guarantee safe retries. If two drafts appear, compare identifiers and check whether the worker generated a new one for each attempt. A per-run identifier is useful for tracing but can hide the fact that both runs intended the same business action.
+
+**Would canceling the first run have guaranteed one draft?** No. A scheduler can stop further work. It cannot establish what an external service already committed. Preserve the distinction between a failed response and a failed operation.
+
+**Sources for this exercise** · [Study guide for Exam GH-600: Developing in Agentic AI Systems](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-600) · [Control the concurrency of workflows and jobs](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency)
+
+**Continue with [Tooling, MCP, and Agent Execution Environments](https://learn.microsoft.com/en-us/training/modules/agent-tooling-mcp-execution-environments/)** · Allow about 25 minutes for this focused exercise. Draw the path from an issue to an agent, its permitted tools and the proposed repository update. Identify one action outside the execution boundary and describe the evidence that would demonstrate rejection. The Microsoft Learn module is public. Use a tabletop diagram if GitHub Actions or agent access is unavailable. This exercise does not validate a live permission boundary.
+
 ## Key terms and phrases
 
 **Prepare agent architecture and SDLC processes**

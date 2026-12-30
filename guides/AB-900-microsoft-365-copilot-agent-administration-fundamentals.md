@@ -556,6 +556,33 @@ Use synthetic actors and a read-only/tabletop tenant map. Record a domain-verifi
 
 ---
 
+## Separate a sign-in failure from a policy observation
+
+### Read the sign-in record before changing access
+
+A user says that Copilot stopped working after a new Conditional Access policy appeared. The service desk finds two sign-in events for the same user within a minute. One succeeded and one failed. A policy name alone cannot identify which event explains the symptom.
+
+Use the following fictional records for a paper investigation. No administrator access or policy changes are required.
+
+| Event | Target resource | Result | Policy evidence |
+|---|---|---|---|
+| A | Portal | Success | Device requirement would fail in report-only mode |
+| B | Requested application resource | Failure | Enforced device requirement failed |
+
+First match the request time, user, client and target resource. Then inspect the failure details and the results of individual policies for that event. Use correlation information as supporting evidence. One session can involve several sign-ins.
+
+### Explain the next action
+
+**Expected result.** Event B is the stronger lead. Confirm the device identity and compliance evidence presented in that request. Ask the appropriate administrator to investigate why the enforced requirement was unmet. Preserve a redacted event reference and avoid collecting unnecessary personal data.
+
+**What if event B also succeeded?** Check the requested resource and whether the user has the required service entitlement or permission to the specific content. Successful authentication alone does not establish access to a document.
+
+**Why leave the report-only policy alone?** Its result describes what would happen if enforced. Changing it cannot explain or repair an existing denial caused by another policy. Use the observed failure evidence to narrow the investigation.
+
+**Sources for this exercise** · [Microsoft Entra sign-in log activity details](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-in-log-activity-details) · [Troubleshoot sign-in problems with Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/troubleshoot-conditional-access)
+
+**Continue with [Perform basic administrative tasks for Microsoft 365 Copilot agents](https://learn.microsoft.com/en-us/training/modules/perform-admin-tasks-microsoft-365-copilot-agents/)** · Allow about 25 minutes for this focused exercise. Prepare a release checklist for a SharePoint agent. Separate access to the agent from access to its sources, then define one permitted-user test and one restricted-user test before rollout. The Microsoft Learn module is public. A live test requires an appropriately licensed tenant, relevant permissions and test accounts.
+
 ## Key terms and phrases
 
 **Microsoft 365 administration foundations**

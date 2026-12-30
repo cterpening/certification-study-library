@@ -530,6 +530,29 @@ The six worked examples are offline models. No calls, messages, campaigns, credi
 - [ ] I verify current telephony, SDK/API, agent, licensing, capacity, provider and regional details.
 - [ ] I use original practice and evidence without seeking live exam content.
 
+## Trace a routing decision across two matching queues
+
+### One conversation, two destinations
+
+A Spanish-speaking customer asks about an invoice. The workstream evaluates a Spanish billing rule first and a general billing rule second. Both match. Assume that prequeue overflow is configured for both queues and that no work has yet been assigned to a representative.
+
+Create a paper routing log with columns for classification, matched rules in order, overflow state, rule-hit policy and selected destination. Keep assignment to a representative on a separate line.
+
+| Test | Conditions | Expected routing evidence |
+|---|---|---|
+| A | Hit-all, both queues available | The first matching queue wins, Spanish billing. |
+| B | Hit-all, only Spanish billing overflows | General billing is the first matching queue without overflow. |
+| C | Hit-first, same availability as B | The first rule wins. Inspect its overflow action instead of assuming that the next rule runs. |
+| D | Neither condition matches | The workstream uses its fallback queue. The unmatched route bypasses that queue’s overflow settings. |
+
+### Diagnose a long wait
+
+Repeat B with an available general queue but no eligible representative. The work item can reach the intended destination and still wait. Inspect assignment eligibility, skills, presence and capacity before revising the classification rules. This exercise predicts routing decisions and makes no claim about elapsed wait time.
+
+**Should the team put general billing first to fix B?** That also changes A. When both queues are available, the broader rule would win and the specialist route could be missed. Test ordinary traffic along with overflow cases.
+
+**Sources for this exercise** · [Configure route-to-queue rules](https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/configure-route-to-queue-rules) · [Manage queue overflow](https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/manage-overflow)
+
 ## Key terms and phrases
 
 **Deploy Dynamics 365 Contact Center**

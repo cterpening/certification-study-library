@@ -667,6 +667,31 @@ Execute the local gate with passing, failing, missing, duplicate, severe and mal
 
 ---
 
+## Reproduce an experiment when the data version looks right
+
+### Separate a data reference from its contents
+
+Two training jobs specify the same Azure Machine Learning data asset version. Their validation scores differ by eight points. An immutable asset version identifies a stable definition. A reference to a storage location alone does not establish that a separate ingestion process left every underlying file unchanged.
+
+Build an evidence table for a fictional churn model.
+
+| Evidence | Run A | Run B |
+|---|---|---|
+| Data asset | customers:7 | customers:7 |
+| File manifest | 12 files, digest A | 13 files, digest B |
+| Split rule | customer ID hash | customer ID hash |
+| Code and environment | commit C, image D | commit C, image D |
+
+The extra file invalidates a direct model comparison. It does not prove that the file caused the entire score change. Compare row counts, label distributions and overlap in the evaluation population.
+
+### Repair the comparison
+
+Create two small local folders with identical CSVs, then add a late-arriving batch to the second. Record the relative path, byte count and content digest of each file in sorted order. Verify that the manifests now differ even if both jobs use the same logical asset name. Keep an immutable, version-specific copy of approved inputs and register changes deliberately.
+
+**What if the original bytes are gone?** Mark the original result unreproducible from available evidence. Start a new baseline with a captured split, seed, environment and input manifest. A rerun on today’s data answers a different question.
+
+**Sources for this exercise** · [data assets](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-data-assets?view=azureml-api-2)
+
 ## Key terms and phrases
 
 **Design and implement an MLOps infrastructure (15–20%)**

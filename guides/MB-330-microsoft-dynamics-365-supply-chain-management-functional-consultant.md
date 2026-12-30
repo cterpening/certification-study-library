@@ -421,6 +421,33 @@ These ten labs require an appropriate nonproduction environment and permissions.
 
 The June 20, 2025 snapshot is historical; the current October 21 outline is accepted after full mapping. Earlier future-scope work is preserved in the [deep-review record](../docs/research/2026-09-27-mb-330-deep-review.md). Microsoft Learn paths, product docs and MIT-licensed course labs support behavior but may include adjacent content or UI drift. Commercial assessment/training is optional and never defines scope. All questions here are original and conceptual; no exam dumps or recalled items were used.
 
+## Reconcile consignment inventory by owner
+
+### Follow one pallet through production
+
+A supplier delivers 100 components under a consignment arrangement. The plant physically receives all 100 and reserves 35 for a production order. Production later needs only 30 today. Assume the planner adjusts the reservation to 30 before transferring ownership, and no other stock or movements exist.
+
+Make three columns in a worksheet. Count physical pieces only once, then split that quantity between owners.
+
+| Event | Vendor-owned | Company-owned | Physical total |
+|---|---:|---:|---:|
+| Receipt of consignment stock | 100 | 0 | 100 |
+| Reservation adjusted to 30 | 100 | 0 | 100 |
+| Ownership journal posted for 30 | 70 | 30 | 100 |
+| Production consumes 30 | 70 | 0 | 70 |
+
+The initial receipt records vendor-owned stock without a general ledger transaction. The ownership change journal transfers ownership and creates purchase order evidence for the transferred quantity. Production consumption is a separate physical event.
+
+### Investigate an unexpected supplier invoice
+
+Suppose the supplier invoices 35 components using the initial reservation. Compare the Owner tracking dimension, the journal quantity and the generated purchase order. **Expected result.** This record set supports an ownership transfer of 30. Investigate the other five before approving payment.
+
+**What if the physical count jumps to 130 when the journal posts?** Check whether the worksheet added the company receipt without recognizing the corresponding vendor-side issue. Both sides describe the same 30 parts.
+
+**Can a reservation prove ownership?** No. Vendor-owned stock can be reserved for production. The journal and the paired inventory transactions establish which pieces have actually changed hands.
+
+**Sources for this exercise** · [Consignment inventory](https://learn.microsoft.com/en-us/dynamics365/supply-chain/inventory/consignment)
+
 ## Key terms and phrases
 
 **Implement product information management**

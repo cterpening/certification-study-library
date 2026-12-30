@@ -872,6 +872,31 @@ Answer in your own words before opening the answers.
 
 ---
 
+## Measure SAP recovery at the business transaction
+
+### Reconstruct a recovery drill
+
+A purchasing team sets a recovery time objective of 60 minutes and a recovery point objective of 15 minutes. The interruption begins at 09:00. These observations come from a simulated recovery in an isolated secondary environment.
+
+| Time | Observation |
+|---|---|
+| 08:52 | Latest recoverable, consistent business record |
+| 09:12 | Directory and DNS checks pass |
+| 09:32 | Database is available |
+| 09:44 | Shared mounts and central services are ready |
+| 09:52 | Application sign-in succeeds |
+| 10:07 | First test order passes validation in the receiving system |
+
+The business owner defined recovery as an accepted order. The recovered record is eight minutes behind the interruption, within the data-loss target. The workflow takes 67 minutes to recover and misses its time target by seven minutes. A green database check at minute 32 says little about the remaining dependencies.
+
+### Challenge the recovery sequence
+
+Build a timeline for another drill. Mark when each dependency becomes usable and who verifies it. Investigate the interval between sign-in and order acceptance by checking the integration queue, destination name resolution and receiving service availability. Keep test messages away from production partners.
+
+**Would faster database replication solve this failure?** Only if it shortened the critical path enough to change the order acceptance time. First locate the wait using timestamps. Repeat the complete business check after the change and measure both objectives again.
+
+**Sources for this exercise** · [Disaster recovery recommendations for SAP workload](https://learn.microsoft.com/en-us/azure/sap/workloads/disaster-recovery-sap-guide)
+
 ## Key terms and phrases
 
 **Build the SAP-on-Azure mental model**

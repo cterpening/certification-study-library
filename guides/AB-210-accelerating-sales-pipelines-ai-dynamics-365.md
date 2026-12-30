@@ -442,6 +442,26 @@ Field sellers need mobile updates, Teams calls, quote approval and regional anal
 - [ ] I can explain the Close Agent retirement and how to scope custom fields for Opportunity research.
 - [ ] I use original practice and source review without seeking live exam content.
 
+## Distinguish a promising lead from a handoff decision
+
+### Compare two leads with the same profile
+
+A manufacturer targets regional distributors with a service department. Both sample leads match that profile. One buyer requests a maintenance quote for this quarter and identifies the approving director. The other downloaded a brochure but supplied no buying timetable. A salesperson wants the agent to contact both immediately.
+
+Build a worksheet with separate columns for profile fit, purchase interest, budget, authority, need and timeline. Quote the evidence for each cell. Record unknowns explicitly. The named director is evidence of an approval route, but it does not establish that the person requesting a quote can sign a contract.
+
+### Test the proposed mode
+
+Use fictional records only. First assess the records in Research-only mode. Then model Research and engage with budget, authority, need and timeline criteria configured. **VERIFY CURRENT** against the settings available to the organization. No outreach is necessary.
+
+**Expected result.** Both records can support profile research. The first has stronger buying evidence. In the engagement design, inspect the configured criteria and purchase interest signals before predicting a handoff. Keep the missing budget visible in the seller summary.
+
+**If both summaries claim purchase approval**, trace the assertion to its source. A profile match or a director’s name cannot fill in an absent approval.
+
+**Would removing the budget criteria make this a research-only agent?** No. Changing the evidence used for qualification and selecting the operating mode are distinct decisions. Review the mode before investigating scoring.
+
+**Sources for this exercise** · [Configure Sales Qualification Agent handoff](https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-qualification-agent-handoff-criteria) · [Test Sales Qualification Agent](https://learn.microsoft.com/en-us/dynamics365/sales/test-sales-qualification-agent-research-engage)
+
 ## Key terms and phrases
 
 **Configure Dynamics 365 Sales core features for AI**

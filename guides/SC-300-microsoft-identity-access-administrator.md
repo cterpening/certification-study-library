@@ -7,8 +7,8 @@ generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
 last_verified: 2026-12-20
-upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-20
+upcoming_change_status: scheduled
+upcoming_change_checked: 2026-12-29
 ---
 
 # SC-300 Microsoft Identity and Access Administrator Study Guide
@@ -25,6 +25,8 @@ upcoming_change_checked: 2026-12-20
 **Official source:** [SC-300 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300)
 
 > **Official blueprint conflict — October 28, 2026:** The October 28 official page disagrees internally: authentication/access is 25–30% at a glance and 20–25% in the detailed heading. Preserve the conflict and verify with Microsoft; do not silently choose a weight.
+
+> **English outline from January 26, 2027.** Rehearse app-enforced restrictions, separate Conditional Access policies for user risk and sign-in risk, and the Microsoft 365 traffic forwarding profile. Given an unmanaged device, distinguish requiring a compliant device from letting a supported application restrict a session. A successful sign-in with limited download rights can be the expected result. The revised outline still gives different authentication weights in the summary and detailed heading. Retain both until Microsoft clarifies them. The existing baseline below the title applies before that date. [Microsoft change log](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300)
 
 ## How to use this guide
 
@@ -726,6 +728,34 @@ You are close to ready when you can:
 - explain Connect/Cloud Sync, PHS/PTA/federation, app object/service principal, and access/session policy tradeoffs;
 - complete the labs safely or produce credible table-top evidence where licensing prevents deployment;
 - score consistently on the official Practice Assessment while explaining every incorrect option from current documentation.
+
+## Delegate group administration without granting control of every member
+
+### Separate the group object from the people inside it
+
+An organization delegates regional support through a standard Microsoft Entra administrative unit called East. A technician has the User Administrator role scoped to East and no other administrative roles. East contains the East Training group and Priya's user object. Both Priya and Lee belong to the group, but Lee's user object is outside East.
+
+Assume an ordinary editable cloud group, nonprivileged user accounts and an operation permitted by the assigned role.
+
+| Request | Target object | Expected scope decision |
+|---|---|---|
+| Rename East Training | Group | In scope |
+| Edit Priya's permitted profile property | User | In scope |
+| Edit Lee's same profile property | User | Outside scope |
+
+The group and each member are separate directory objects. Placing a group inside an administrative unit brings the group into scope. It does not automatically place its users into the same administrative scope.
+
+### Test the delegation model
+
+Draw one boundary for East and a second for group membership. Put each object in the correct region. Add Lee directly to East on the diagram, then remove Priya from East while leaving both people in the group. Recalculate the three requests.
+
+**Expected result.** Group administration remains in scope. Lee's user object is now in scope and Priya's is outside it. If a real observation differs, check the operator's other assignments, the target's direct administrative unit membership and any additional restrictions on the account.
+
+**VERIFY CURRENT** for licensing, supported role operations and restricted management administrative units. Use fictional objects for this exercise.
+
+**Would adding Lee to a second group inside East delegate management of Lee's profile?** No. More group memberships do not change the scope of the individual user object.
+
+**Sources for this exercise** · [Administrative units in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/administrative-units) · [Restricted management administrative units](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-restricted-management)
 
 ## Key terms and phrases
 

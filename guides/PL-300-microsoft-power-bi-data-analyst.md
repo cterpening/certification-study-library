@@ -405,6 +405,44 @@ Use an appropriate test workspace to compare a visual, export, dashboard alert a
 - I can publish and distribute through workspaces/apps/items with correct gateway, refresh, endorsement, permissions, labels, and RLS.
 - I can prove source reconciliation, totals, refresh, performance, and allowed/denied user behavior before release.
 
+## Reconcile orders placed and shipped in different months
+
+### Decide which date a measure should use
+
+An operations report shows two orders placed in January and the shipping team reports two orders shipped in January. The totals agree, but the teams disagree about which orders belong in the result. Use the following fictional table with one row per order.
+
+| Order | Order date | Ship date |
+|---|---|---|
+| A | December 29 | January 3 |
+| B | January 5 | January 7 |
+| C | January 28 | February 2 |
+
+Build a Date table spanning all three months or reproduce the joins on paper. Use an active relationship from Date to OrderDate and an inactive relationship from Date to ShipDate. For this exercise, use a regular date slicer and no security roles.
+
+In a model where the fact table is called Sales, compare these measures.
+
+```dax
+Orders placed = COUNTROWS(Sales)
+```
+
+```dax
+Orders shipped =
+    CALCULATE(
+        [Orders placed],
+        USERELATIONSHIP('Date'[Date], Sales[ShipDate])
+    )
+```
+
+### Verify membership before trusting totals
+
+Select January. **Expected result.** Orders placed includes B and C. Orders shipped includes A and B. Filtering to February should leave C in the shipped set. List individual order IDs beside each measure so an accidental reuse of the active path becomes visible.
+
+**What if a manager needs independent order-month and ship-month slicers?** Use separate role-playing date dimensions with their own active relationships. A single date selection cannot represent two independent filters.
+
+**Would the inactive relationship propagate row-level security when the measure invokes it?** No. Security filters propagate through active relationships. Validate the security design separately with the intended role.
+
+**Sources for this exercise** · [Active versus inactive model relationships](https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive) · [CALCULATE filter semantics](https://learn.microsoft.com/en-us/dax/calculate-function-dax)
+
 ## Key terms and phrases
 
 **Prepare the data**

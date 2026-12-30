@@ -858,6 +858,35 @@ Microsoft’s [exam page](https://learn.microsoft.com/en-us/credentials/certific
 - [Foundry agent identity concepts](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-identity)
 - [Agent ID on-behalf-of flow](https://learn.microsoft.com/en-us/entra/agent-id/agent-on-behalf-of-oauth-flow)
 
+## Lab 7 worked example — Find the expensive retry
+
+### Read a sanitized trace
+
+A purchasing agent must return a grounded recommendation within five seconds. These synthetic spans share one trace ID. Timings are seconds from request start. The final response passes the quality check.
+
+| Operation | Start | End | Input tokens | Output tokens |
+|---|---|---|---|---|
+| Coordinator | 0.0 | 6.2 | — | — |
+| Plan | 0.0 | 1.0 | 800 | 100 |
+| Retrieve policy | 1.0 | 2.5 | — | — |
+| Check stock | 1.0 | 1.8 | — | — |
+| Draft, rejected by validator | 2.5 | 4.2 | 1,500 | 300 |
+| Corrected draft | 4.2 | 6.2 | 1,800 | 300 |
+
+Retrieval and stock lookup overlap. The slower branch determines when drafting can begin. Adding the coordinator to the child durations would double-count work. The request misses its target by 1.2 seconds.
+
+### Attribute cost and choose a fix
+
+Use fictional rates of one credit per thousand input tokens and four per thousand output tokens. The model calls consume 4,100 input and 700 output tokens, costing **6.9 credits** altogether. The correction alone costs **3.0 credits**. Exclude tool charges from this exercise.
+
+**Would halving stock lookup time meet the target?** No. Retrieval would still determine the join time. Inspect the validator's failure category, then test a revised output contract against the same cases. A valid first draft at 4.2 seconds would meet the target at 3.9 credits under these assumptions.
+
+Track first-pass acceptance, end-to-end latency and cost per accepted result. Roll back if faster responses omit required evidence. Retain span identifiers and categories without capturing private prompts.
+
+**Sources for this exercise** · [Agent tracing overview](https://learn.microsoft.com/en-us/azure/foundry/observability/concepts/trace-agent-concept) · [agent monitoring dashboard](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/how-to-monitor-agents-dashboard)
+
+**Continue with [Implement distributed observability for multi-agent solutions with OpenTelemetry](https://learn.microsoft.com/en-us/training/modules/aaai-implement-distributed-observability-multi-agent-opentelemetry/)** · Allow about 25 minutes for this focused exercise. Draw the parent span and child spans for a coordinator that runs two lookups in parallel and retries one model call. Mark the critical path and choose one signal that separates repeated work from a slow dependency. Public Microsoft Learn module. The tracing exercise can be completed on paper. Ingesting telemetry in Azure requires access and may cost money.
+
 ## Key terms and phrases
 
 **Start with an architecture contract**

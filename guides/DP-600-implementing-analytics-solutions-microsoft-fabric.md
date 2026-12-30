@@ -405,6 +405,24 @@ Compare KQL ingestion, Eventhouse OneLake availability, model framing and report
 - I can prepare governed semantics for AI without treating an ontology or generated answer as proof of correctness.
 - I can explain additive OneLake grants, unenforced Warehouse keys, model framing, cache evidence and the cloud/gateway driver distinction.
 
+## Test a Direct Lake report through two access paths
+
+### Explain a result that appears to contradict row security
+
+A regional analyst sees 24 East orders in a report. A query submitted directly to a SQL analytics endpoint returns 100 orders, including West. The intended policy allows East only. Both queries can succeed if the model applies a regional filter while the analyst has broader independent permissions on the endpoint.
+
+Draw two paths. For the report, record the viewer’s semantic model permissions, role and the effective identity used to read the underlying data. For the endpoint, record the querying identity and the endpoint grants. Model row-level security applies to queries through the model. It does not automatically rewrite an independent SQL query.
+
+### Design a test that distinguishes the paths
+
+Use a synthetic 100-row fixture. Test with a viewer identity, not a workspace administrator. First verify 24 East rows through the model and deny access to a known West order. Then test the separately authorized endpoint in the same identity context.
+
+**Expected result for a report-only design.** The viewer sees only East through the model and cannot independently query the endpoint. With a fixed connection identity, verify that it can read the required data and that report consumers have no unintended direct grants. If direct querying is required, design and verify equivalent source-layer restrictions for each allowed engine.
+
+**Failure signal.** A correct report total plus an exposed West row through another route is an access defect. Refreshing the model cannot fix that grant.
+
+**Sources for this exercise** · [Direct Lake security integration](https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-security-integration)
+
 ## Key terms and phrases
 
 **Maintain a data analytics solution**

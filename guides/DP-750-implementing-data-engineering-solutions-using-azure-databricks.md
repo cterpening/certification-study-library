@@ -960,6 +960,24 @@ These are original prompts, not recalled exam questions. Answer with decision, d
 
 **Related item:** For a proposed column rename, use Unity Catalog impact analysis to inspect the downstream objects that lineage records. A recently added dependency can be absent. Verify with the owner before making the change. **VERIFY CURRENT.** The November 23 feature is in beta and requires account opt-in and lineage visibility. [November product evidence](../docs/research/2026-11-23-microsoft-editions.md#databricks-lineage)
 
+## Diagnose a Unity Catalog access failure without granting admin
+
+### Trace an object through its namespace
+
+A scheduled report reads the fictional table `sales.curated.orders`. An engineer can query it interactively. The scheduled job cannot. Start with the job’s effective identity, workspace and fully qualified table name. A successful query by the engineer establishes very little about the job.
+
+For this exercise, the job can use the catalog and schema but has no inherited or direct read privilege on the table. The engineering group has a valid read grant. Predict which principal each execution uses and inspect effective grants, including group membership and inherited permissions.
+
+### Work a second failure
+
+The owner grants the intended reporting group access to the table. The job succeeds in the development workspace but fails in production. Both runs use the same service principal. Before broadening grants, verify that both workspaces use the intended metastore and that the catalog is available in each workspace. Then compare compute configuration and the actual object referenced by the job.
+
+**Expected evidence.** Write a four-column record containing workspace, effective principal, resolved object and outcome. A meaningful positive test reads the intended table from the intended workspace. A negative test uses an unrelated restricted table and should remain denied.
+
+**Why avoid an administrator test as the acceptance criterion?** It changes the principal and effective privileges at the same time. It can make the symptom disappear while leaving the reporting identity unable to perform its task.
+
+**Sources for this exercise** · [What is Unity Catalog?](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/)
+
 ## Key terms and phrases
 
 **Set up and configure an Azure Databricks environment (15–20%)**

@@ -471,6 +471,30 @@ For each article, write one requirement, one predicted ledger/document state, on
 
 The June 30, 2026 study guide defines exam scope. Microsoft Learn, product documentation and public course labs support behavior but may include adjacent features or localization-dependent steps. Commercial sources are optional supplements and never define the objective contract. All scenarios, labs and checks here are original; no dumps or recalled questions were used.
 
+## Choose a correction path from payment and shipment evidence
+
+### Two customers report the same billing error
+
+A sales team billed the wrong item on two fictional Business Central invoices. Each invoice totals 900 in the same currency. Invoice A is a standalone posted invoice that is unpaid and unshipped. Invoice B is fully shipped and has a payment of 300 applied. Assume no prepayments or other adjustments.
+
+The team wants to replace A with a corrected invoice. For B, the customer will return the goods and the entire sale will be reversed.
+
+| Decision | Invoice A | Invoice B |
+|---|---|---|
+| First evidence | Confirm eligibility, shipment and outstanding amount | Inspect payment application, shipment and return request |
+| Correction path | Use Correct on the eligible invoice | Use a sales return order that generates the related credit memo, or a standalone sales credit memo for a simple return. Credit the sale once. |
+| Evidence afterward | Posted corrective credit memo and new invoice to review | Return evidence, posted credit and application history |
+
+### Reconcile the customer balance
+
+Draw the ledger for B on paper. Start with a debit of 900, subtract the payment of 300 and then a full credit of 900. **Expected result.** The customer has a credit of 300 before any reimbursement, assuming no other entries. Check the applied entries and obtain approval before deciding how to settle it.
+
+**Why would refunding 900 be wrong?** Only 300 was collected. The other 600 of the credit offsets the outstanding receivable.
+
+**If Correct is unavailable**, check payment and shipment state and whether the document originated from a sales order. Do not infer a permission defect from the missing action alone.
+
+**Sources for this exercise** · [Correct posted sales invoice](https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice) · [Sales returns and exact cost reversal](https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-process-sales-returns-cancellations)
+
 ## Key terms and phrases
 
 **Set up Business Central**

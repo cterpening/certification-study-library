@@ -417,6 +417,31 @@ Original learning prompts; no recalled exam items. Try each before opening its a
 
 The August 18, 2026 official study guide is the objective authority. Microsoft Learn paths and product documentation support behavior but can include adjacent topics. MicrosoftLearning labs are linked for independent hands-on use under their repository terms, not copied here. Commercial resources are optional perspectives and were not treated as objective authority. All questions in this guide are original and conceptual; no exam dumps or recalled items were used.
 
+## Explain a price discrepancy on the final partial invoice
+
+### Reconcile the whole purchase line
+
+A purchase order covers 100 units at 20 currency units each. The order line totals 2,000. The first invoice covers 60 units at 21, and the last invoice covers 40 at 20. Assume one currency, no discounts or charges, and no other pending invoices.
+
+For this example, net unit price tolerance is 6%. Price totals matching is also enabled with both a 5% tolerance and an absolute tolerance of 50. These are exercise settings, not recommended company policy.
+
+| Evidence | Calculation | Interpretation |
+|---|---|---|
+| First unit price | (21 − 20) ÷ 20 = 5% | Within the unit price tolerance |
+| Final unit price | (20 − 20) ÷ 20 = 0% | Exactly matches the order |
+| Combined invoices | 1,260 + 800 = 2,060 | Total variance of 60 |
+| Percentage variance | 60 ÷ 2,000 = 3% | Within 5%, above the absolute limit of 50 in amount |
+
+When purchase lines are partially invoiced, the price-total validation occurs on the last invoice for that line. Either applicable tolerance can identify a discrepancy.
+
+### Isolate the cause
+
+Recalculate on paper with an absolute tolerance of 75 and all other figures unchanged. **Expected result.** Both total tests now pass. This is a sensitivity exercise, not a reason to loosen controls in production.
+
+**Why investigate the first invoice when the last invoice is flagged?** The entire excess came from the first 60 units. Comparing only the final invoice with its matching quantity conceals the earlier difference. Check the price agreement and the approval trail before deciding how to resolve it.
+
+**Sources for this exercise** · [Accounts payable invoice matching](https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching)
+
 ## Key terms and phrases
 
 **Implement financial management**

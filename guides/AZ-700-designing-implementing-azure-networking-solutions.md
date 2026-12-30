@@ -817,6 +817,28 @@ You are approaching readiness when you can:
 
 ---
 
+## Trace two DNS answers for the same storage account
+
+### Locate the first divergent result
+
+An application uses the standard Blob service hostname. Its storage account has a private endpoint at `10.30.2.7`. The associated private DNS zone is linked to the hub virtual network, which contains an Azure DNS Private Resolver inbound endpoint.
+
+| Query source | Observed result |
+|---|---|
+| Hub VM using Azure DNS | 10.30.2.7 |
+| Branch resolver querying its usual upstream | Public address |
+| Branch resolver querying the hub inbound endpoint directly | 10.30.2.7 |
+
+The direct query demonstrates that the hub can answer the private name and that the branch resolver can reach that endpoint for this test. The first investigation belongs on the branch resolver. Inspect the forwarding rule for `blob.core.windows.net`, its destination and any cached public response. Test the application's original hostname again after the cache expires.
+
+### Change one observation
+
+Suppose the direct query now returns an authoritative **NXDOMAIN** for the private alias and the hub VM sees the same result. Check the record in `privatelink.blob.core.windows.net` and the private endpoint's DNS association.
+
+**Should you enable internet fallback to restore service?** The requirement is private access. Public recursion after a negative answer could conceal a missing record. Restore the expected private mapping, then test transport and authorization independently. A correct private address alone cannot establish application access.
+
+**Sources for this exercise** · [Private Resolver endpoints and rulesets](https://learn.microsoft.com/en-us/azure/dns/private-resolver-endpoints-rulesets) · [Private endpoint DNS configuration](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-dns) · [Private DNS internet fallback](https://learn.microsoft.com/en-us/azure/dns/private-dns-fallback)
+
 ## Key terms and phrases
 
 **Design and implement core networking infrastructure (25–30%)**

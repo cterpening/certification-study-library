@@ -383,6 +383,31 @@ Use synthetic records to reproduce the classification arithmetic, label a test P
 
 All knowledge checks and scenarios above are original study material, not recalled exam content. Product and exam names belong to their respective owners.
 
+## Choose between recognizing a form and recognizing a record
+
+### Define what a positive match should mean
+
+A benefits team wants to identify two kinds of material. One policy concerns copies of its standard enrollment form. Another concerns references to actual enrollment records, including references in ordinary email. A form can be blank, and an email can contain a valid record without using the form.
+
+Document fingerprinting uses the distinctive text pattern of a standard template. Exact data match (EDM) compares candidate elements with a prepared reference dataset. For this exercise, define a fictional record with an enrollment identifier and a supporting branch code. Require both fields together under the chosen confidence and proximity conditions.
+
+| Synthetic sample | Form pattern expected | Record match expected |
+|---|---|---|
+| Blank standard form | Yes | No |
+| Plain email containing the matching pair | No | Yes |
+| Standard form containing the matching pair | Yes | Yes |
+| Unrelated memo with a made-up identifier | No | No |
+
+### Test the boundary cases
+
+On paper, change only the branch code in the email so that it no longer matches the reference record. Under the exercise rule the record match should disappear. Then restore the matching pair and move it into an unrelated memo. The record should still qualify if the required proximity is preserved.
+
+If a result differs, inspect the EDM schema, primary element, supporting evidence and proximity. For the form, check whether the expected distinctive text survives in the submitted file. **VERIFY CURRENT** for supported formats, matching configuration and licensing. Keep real personnel data out of practice materials.
+
+**Should a form match alone prove that a real employee record was disclosed?** No. A blank template can carry the identifying text. Establish whether the protected information is the form itself, an actual record or both before deciding how a policy should respond.
+
+**Sources for this exercise** · [Learn about exact data match based sensitive information types](https://learn.microsoft.com/en-us/purview/sit-learn-about-exact-data-match-based-sits) · [Document fingerprinting](https://learn.microsoft.com/en-us/purview/sit-document-fingerprinting)
+
 ## Key terms and phrases
 
 **Implement information protection**

@@ -265,6 +265,28 @@ For cloud labs that provision resources, estimate cost, set a budget/alert, capt
 30. **Does GitHub Insights natively provide any arbitrary DevOps chart?** No. It exposes specific repository graphs subject to permissions/plan/data limits; derive custom flow metrics from an identified source and define the calculation.
 31. **Which Copilot logs should an incident responder collect?** Identify the client or cloud-agent surface, session/run ID and relevant timestamps/events, redact sensitive content, and avoid treating session logs, IDE diagnostic logs and Azure Monitor telemetry as interchangeable.
 
+## Review the automation generated from an agent instruction
+
+### Follow one change from intent to execution
+
+A team uses a GitHub agentic workflow to summarize issues for maintainers. The approved change permits the workflow to read issue descriptions and propose a short summary. A separate reviewer chooses what to publish. A pull request changes the Markdown instructions to emphasize read-only analysis, but its compiled Actions workflow still requests permission to edit issues.
+
+Read the two files together. The Markdown describes intent. The generated `.lock.yml` file shows the workflow that GitHub Actions runs. Compare the trigger, jobs, repository access and destination of each output. Treat permission to request model inference separately from permission to modify repository data.
+
+### Practice a pull request review
+
+Use a two-column worksheet and mark these observations as acceptable or requiring revision.
+
+- The analysis job can read the issues needed for the summary.
+- The analysis job also has permission to edit issues.
+- The review notes say the instruction prevents publication even with write access.
+
+**Expected decision.** Accept the read scope for this task. Request removal of unnecessary write access from the source configuration, recompilation and review of the generated diff. A natural-language instruction cannot enforce the token's permission boundary. Check that the output still reaches the intended reviewer in a disposable repository using synthetic issues.
+
+**VERIFY CURRENT.** Confirm the chosen engine's authentication requirements and generated workflow format before comparing permissions.
+
+**Sources for this exercise** · [Develop agentic workflows in GitHub Actions](https://docs.github.com/en/actions/tutorials/develop-agentic-workflows-in-github-actions) · [Automatic token authentication](https://docs.github.com/en/actions/security-for-github-actions/security-guides/automatic-token-authentication)
+
 ## Key terms and phrases
 
 **Design and implement processes and communications**
