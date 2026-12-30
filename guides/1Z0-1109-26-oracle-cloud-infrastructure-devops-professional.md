@@ -98,13 +98,96 @@ Measure whether a canary is safe against a declared baseline. A green pipeline p
 7. Retrieve a secret through a workload identity or safe local substitute, rotate it, and prove the consumer no longer depends on the old value.
 8. Correlate commit-to-request telemetry during an injected failure and design one safe event-driven response with loop protection.
 
+## Applied scenario and distinctions
+
+### Make promotion repeatable and recovery measurable
+
+A fictional payments test service needs a deployment twice a week. Assign every release an exact source commit, build identifier and immutable artifact reference; keep production approvals separate from source changes. Oracle's [DevOps Engineer's Guide](https://docs.oracle.com/en-us/iaas/Content/GSG/Reference/getting-started-as-devops.htm) links lifecycle stages and tooling. Treat the release graph as an evidence chain: source → build/test → artifact → deploy → runtime verification.
+
+For a staged rollout, define a baseline plus a stop condition before sending new traffic. Imagine 1,000 requests served by the baseline with 10 failures (1%) and 200 served by the candidate with 12 failures (6%). Although the combined error rate is 22/1,200, about 1.83%, the candidate's observed error rate is materially worse: a combined metric conceals cohort risk. These fabricated counts illustrate why version-labeled telemetry and a predeclared promotion gate matter. The sample alone does not establish statistical certainty or an appropriate organization-wide threshold.
+
+| Concern | Evidence to keep |
+|---|---|
+| Build reproducibility | Source commit, dependency inputs, build logs and artifact digest |
+| Permission separation | Build identity, deployment identity and approval record |
+| Safe promotion | Candidate's service metrics and baseline comparison |
+| Rollback | Previous artifact plus compatible configuration/data, verified service response |
+
+### Distinctions to explain without notes
+
+- Build inputs versus verified release artifact; tag versus digest; pipeline status versus runtime health.
+- Deployment authorization versus build rights; staged promotion versus indiscriminate rollout.
+- Infrastructure plan versus authorization to apply; executable rollback versus data compatibility.
+
 ## Original readiness checks
 
-1. Container versus orchestrator? 2. Digest versus tag? 3. Container Instances versus OKE? 4. Request versus resource limit? 5. Readiness-probe role? 6. Release trace begins where? 7. Build secret versus runtime secret? 8. Artifact promotion benefit? 9. Canary decision signal? 10. Blue-green cost tradeoff? 11. Why can rollback fail? 12. Terraform plan purpose? 13. Why protect state? 14. Resource Manager stack identity? 15. Valid drift responses? 16. Separation-of-duties purpose? 17. Rotation completion evidence? 18. What does image scanning not prove? 19. Pipeline metric versus service metric? 20. Correlation dimensions? 21. Event-automation hazard? 22. Green-pipeline limitation? 23. Safe failure injection? 24. What remains unpublished? 25. What proves professional readiness?
+1. Container versus orchestrator?
+2. Digest versus tag?
+3. Container Instances versus OKE?
+4. Request versus resource limit?
+5. Readiness-probe role?
+6. Release trace begins where?
+7. Build secret versus runtime secret?
+8. Artifact promotion benefit?
+9. Canary decision signal?
+10. Blue-green cost tradeoff?
+11. Why can rollback fail?
+12. Terraform plan purpose?
+13. Why protect state?
+14. Resource Manager stack identity?
+15. Valid drift responses?
+16. Separation-of-duties purpose?
+17. Rotation completion evidence?
+18. What does image scanning not prove?
+19. Pipeline metric versus service metric?
+20. Correlation dimensions?
+21. Event-automation hazard?
+22. Green-pipeline limitation?
+23. Safe failure injection?
+24. What remains unpublished?
+25. What proves professional readiness?
+26. The test team approved one image, but production rebuilds from the same source before deployment. What verification property was lost?
+27. A build identity needs to push to a registry but not prepare production networks. What role design is appropriate?
+28. Given baseline 10 failures/1,000 and candidate 12 failures/200, what are their rates? Why is the overall rate misleading?
+29. A rollback to the previous image fails after a schema migration. Why did image reproducibility not guarantee recoverability?
+30. The Resource Manager plan proposes replacing a database even though a developer intended only a tag change. What should happen before apply?
+31. A pipeline passed its security scanner but a runtime configuration exposes a secret. What did the scanner result actually establish?
+32. An event-driven release recovery workflow receives the same notification three times. What safety mechanisms should it have?
 
 ### Answer guide
 
-1. Packaged process versus scheduling and runtime control. 2. Exact immutable content versus movable label. 3. Direct container execution versus Kubernetes orchestration needs. 4. Scheduling guarantee versus consumption ceiling. 5. Decide when traffic is safe. 6. Exact source commit and reviewed inputs. 7. Build-only material versus values needed by the running service. 8. The tested bytes remain identical across environments. 9. Declared service indicators compared with a valid baseline. 10. Duplicate environment capacity for fast traffic switching. 11. Data or contract changes may be incompatible. 12. Review proposed infrastructure transition. 13. It governs resource identity and can expose values. 14. Dedicated principal with scoped permissions. 15. Codify/import, replace, or revert after classification. 16. Prevent one identity from silently authoring and approving production change. 17. Every consumer works after the old value is invalid. 18. Unknown flaws, business logic, runtime configuration, and future vulnerabilities. 19. Delivery-system performance versus user-visible behavior. 20. Commit, build, artifact, deployment, environment, resource, request. 21. Excess privilege, retries, or feedback loops. 22. Only encoded checks ran successfully. 23. Authorized, bounded, observable, reversible, and cleaned up. 24. Weights, question count, and passing score. 25. Traceable releases plus tested security, drift, degraded delivery, rollback, and diagnosis evidence.
+1. Packaged process versus scheduling and runtime control.
+2. Exact immutable content versus movable label.
+3. Direct container execution versus Kubernetes orchestration needs.
+4. Request informs scheduling and resource allocation; limit constrains usage.
+5. Decide when traffic is safe.
+6. Exact source commit and reviewed inputs.
+7. Build-only material versus values needed by the running service.
+8. The tested bytes remain identical across environments.
+9. Declared service indicators compared with a valid baseline.
+10. Duplicate environment capacity for fast traffic switching.
+11. Data or contract changes may be incompatible.
+12. Review proposed infrastructure transition.
+13. It governs resource identity and can expose values.
+14. Dedicated principal with scoped permissions.
+15. Codify/import, replace, or revert after classification.
+16. Prevent one identity from silently authoring and approving production change.
+17. Every consumer works after the old value is invalid.
+18. Unknown flaws, business logic, runtime configuration, and future vulnerabilities.
+19. Delivery-system performance versus user-visible behavior.
+20. Commit, build, artifact, deployment, environment, resource, request.
+21. Excess privilege, retries, or feedback loops.
+22. Only encoded checks ran successfully.
+23. Authorized, bounded, observable, reversible, and cleaned up.
+24. Weights, question count, and passing score.
+25. Traceable releases plus tested security, drift, degraded delivery, rollback, and diagnosis evidence.
+26. Traceable identity of the tested bytes. Build and dependency differences can change the image despite identical source; promote the verified digest or test the new artifact fully before approval.
+27. Use distinct, scoped principals for authorized build and deploy actions, limit environment access, and retain an independent approval boundary where required. Broad production rights are unnecessary for a registry push.
+28. Baseline 1%; candidate 6%; combined about 1.83%. The large baseline cohort dilutes the candidate's bad outcome. Compare version-specific requests and error/latency signals before promotion.
+29. A previous executable may be incompatible with the current schema or state. Design compatible migrations, recovery and rollback paths; test them in a disposable environment and verify actual business behavior.
+30. Stop and inspect planned actions, module/provider changes, state and configuration diffs with owners. Record why replacement was proposed and correct or specifically approve it before any authorized apply.
+31. Only the configured scanner's checks and findings at that point. Verify scope and policy, plus workload permissions, runtime injection and secret egress; never conflate a green pipeline with full safety.
+32. Deduplicate events via a stable operation identity, bound retries, scope permissions, log step outcomes and define a terminal state/manual escalation path. Recovery must not cause repeated harmful changes.
 
 ## Readiness checklist
 

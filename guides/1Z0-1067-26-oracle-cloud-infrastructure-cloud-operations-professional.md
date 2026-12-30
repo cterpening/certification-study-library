@@ -95,13 +95,94 @@ Troubleshoot from symptom and timeline through recent changes, identity, quotas,
 7. Create one meaningful metric alarm and verify notification ownership and recovery closure.
 8. Execute a tabletop or authorized recovery drill and compare measured versus required RPO/RTO.
 
+## Applied scenario and distinctions
+
+### Run an incident as a controlled change
+
+A fictional production instance pool starts reporting errors shortly after an image rollout. Its autoscaler adds more instances but customers still fail. Do not immediately retry provisioning, increase the pool maximum or replace the entire fleet. Freeze further changes where appropriate, establish the affected version and time, inspect load-balancer backend health and workload telemetry, and compare the new and prior image with the recorded configuration. Check dependency saturation before assuming compute shortage.
+
+Oracle's [OCI documentation](https://docs.oracle.com/en-us/iaas/Content/home.htm) is an entry point for the CLI, API and service operations. Its [APM/OpenTelemetry tutorial](https://docs.oracle.com/en/learn/oci-apm-with-opentelemetry/index.html) illustrates collecting application telemetry; this is distinct from diagnosing resource creation or policy authorization.
+
+| Operational gate | Evidence |
+|---|---|
+| Before change | Authorized scope, expected image/configuration, plan, capacity and rollback owner |
+| While change executes | Request/work-request state, actual resources, bounded retry and failure record |
+| Before returning traffic | Backend readiness and synthetic user transaction, not just provisioning state |
+| After recovery | Stable metrics, residual capacity/cost, reconciled IaC/state and incident timeline |
+
+### Distinctions to explain without notes
+
+- Timeout versus failed server operation; accepted work request versus usable application.
+- Desired infrastructure versus actual inventory versus Terraform state; reactive scaling versus capacity planning.
+- Credential configuration versus policy authorization; restored disk versus restored business service.
+
 ## Original readiness checks
 
-1. Human versus workload identity? 2. Why validate target scope? 3. Structured CLI output benefit? 4. Waiter versus blind sleep? 5. Work-request value? 6. What does Terraform state do? 7. Why protect it? 8. Plan review purpose? 9. Drift response choices? 10. Resource Manager role? 11. Terraform versus Ansible? 12. Custom-image lifecycle? 13. Autoscaling guardrails? 14. Quota versus capacity? 15. Route versus security failure? 16. DNS rollback concern? 17. RPO versus RTO? 18. Recovery dependency order? 19. Metric versus log? 20. Event versus alarm? 21. Request ID value? 22. What makes an alert actionable? 23. What remains unpublished? 24. What proves readiness?
+1. Human versus workload identity?
+2. Why validate target scope?
+3. Structured CLI output benefit?
+4. Waiter versus blind sleep?
+5. Work-request value?
+6. What does Terraform state do?
+7. Why protect it?
+8. Plan review purpose?
+9. Drift response choices?
+10. Resource Manager role?
+11. Terraform versus Ansible?
+12. Custom-image lifecycle?
+13. Autoscaling guardrails?
+14. Quota versus capacity?
+15. Route versus security failure?
+16. DNS rollback concern?
+17. RPO versus RTO?
+18. Recovery dependency order?
+19. Metric versus log?
+20. Event versus alarm?
+21. Request ID value?
+22. What makes an alert actionable?
+23. What remains unpublished?
+24. What proves readiness?
+25. An OCI CLI request times out after submitting a create operation. Why should a script not immediately submit additional identical creates?
+26. Terraform reports an unexpected replacement of a running instance because an image reference changed. What is the next safe step?
+27. A scaling alarm fires repeatedly while a pool is already adding instances. What should the operator inspect before raising the maximum?
+28. The deployment work request succeeds, but the public transaction still fails. Which evidence is missing?
+29. A credential works for a developer's shell but not for an automated resource. What distinction should be investigated before copying the developer's private credential?
+30. A recovery rehearsal restores data within the time limit but leaves traffic pointing to the damaged system. Is the RTO satisfied?
+31. A manually repaired route diverges from Terraform state/configuration. What must the operations team do before routine automation resumes?
 
 ### Answer guide
 
-1. Interactive person versus service/resource principal. 2. Prevent cross-tenancy/region/compartment damage. 3. Stable machine parsing. 4. Observe asynchronous completion rather than guessing. 5. Track asynchronous API state and errors. 6. Maps desired configuration to managed objects. 7. It can expose secrets and controls change decisions. 8. Detect scope, replacement, and policy/cost effects. 9. Accept/import, change code, or restore resource under explicit ownership. 10. Managed Terraform stack/job workflow. 11. Infrastructure lifecycle versus system configuration/orchestration. 12. Build, scan, test, version, deprecate, rollback. 13. Signal, cooldown, safe bounds, dependency capacity. 14. Administrative allowance versus available service resources. 15. Next hop versus permission; inspect both directions. 16. Cached changes and shared blast radius. 17. Data-loss tolerance versus restoration time. 18. Recover prerequisites before dependents. 19. Aggregated measurement versus event records. 20. State-change routing versus threshold evaluation. 21. Correlate support and service-side operations. 22. Owned severity, context, runbook, and closure condition. 23. Weights, count, and score. 24. Safe repeatable changes plus evidence-led incident and recovery execution.
+1. Interactive person versus service/resource principal.
+2. Prevent cross-tenancy/region/compartment damage.
+3. Stable machine parsing.
+4. Observe asynchronous completion rather than guessing.
+5. Track asynchronous API state and errors.
+6. Maps desired configuration to managed objects.
+7. It can expose secrets and controls change decisions.
+8. Detect scope, replacement, and policy/cost effects.
+9. Accept/import, change code, or restore resource under explicit ownership.
+10. Managed Terraform stack/job workflow.
+11. Infrastructure lifecycle versus system configuration/orchestration.
+12. Build, scan, test, version, deprecate, rollback.
+13. Signal, cooldown, safe bounds, dependency capacity.
+14. Administrative allowance versus available service resources.
+15. Next hop versus permission; inspect both directions.
+16. Cached changes and shared blast radius.
+17. Data-loss tolerance versus restoration time.
+18. Recover prerequisites before dependents.
+19. Aggregated measurement versus event records.
+20. State-change routing versus threshold evaluation.
+21. Correlate support and service-side operations.
+22. Owned severity, context, runbook, and closure condition.
+23. Weights, count, and score.
+24. Safe repeatable changes plus evidence-led incident and recovery execution.
+25. A client timeout does not prove the server never accepted the operation. Inspect the request outcome, work-request status or resource inventory; use documented retry/idempotency mechanisms where supported. Blind retries may create duplicates.
+26. Review the replacement reason, blast radius, serving capacity, dependencies and rollback plan. Decide whether the intended transition is rolling replacement or a design correction; do not apply merely because the plan validated.
+27. Inspect cooldown, activation latency, pool and service limits, available capacity, the underlying scale metric and the downstream bottleneck. Scaling an already blocked dependency can worsen service performance.
+28. Resource-management success is only infrastructure evidence. Check backend health, application readiness, path/security behavior and an end-to-end user transaction.
+29. Human authentication and workload identity are separate. Use a supported scoped principal with the required policy and test the actual automated context; personal keys create avoidable exposure and ownership problems.
+30. Not yet. Restoration time measures usable service, including dependencies and routing. A data restore with a stale traffic destination does not recover the user experience.
+31. Classify and document the authorized emergency drift, decide whether to adopt/import the real state and update desired configuration or revert the change, then review a new plan and verify service. Do not silently overwrite a necessary repair.
 
 ## Readiness checklist
 

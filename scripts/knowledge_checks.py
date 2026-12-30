@@ -12,7 +12,10 @@ import re
 PRIORITY_VENDORS = frozenset({"microsoft", "github", "aws", "google-cloud"})
 # For other vendors, opt in individual guides during their normal reviewed refresh.
 OPT_IN_EXAMS: frozenset[str] = frozenset({
-    "CAPA", "CCA", "CGOA", "CKNE", "CNPA", "CNPE", "ICA", "KCA", "KCNA", "KCSA", "OTCA", "PCA"
+    "1Z0-1067-26", "1Z0-1072-26", "1Z0-1084-26", "1Z0-1085-26", "1Z0-1104-26", "1Z0-1109-26",
+    "1Z0-1111-26", "1Z0-1124-26", "CAPA", "CCA", "CGOA", "CKNE",
+    "CNPA", "CNPE", "GITLAB-AGILE-PORTFOLIO", "GITLAB-CICD-ASSOCIATE", "GITLAB-DUO-AGENT-PLATFORM", "GITLAB-FUNDAMENTALS",
+    "ICA", "KCA", "KCNA", "KCSA", "OTCA", "PCA",
 })
 COMPACT_NUMBERED = frozenset({
     "GOOGLE-ASSOCIATE-CLOUD-ENGINEER", "GOOGLE-PROFESSIONAL-CLOUD-ARCHITECT",

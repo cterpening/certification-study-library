@@ -144,6 +144,49 @@ Classify a pipeline issue by phase: configuration rejected, job excluded by rule
 
 Use a disposable project and synthetic data only. Trace one change from source/configuration through the relevant pipeline or security review, preserve the commit and report context, and name what evidence would be missing if a job were skipped or failed. No GitLab instance or exam assessment was used for this paper exercise.
 
+## Scenario checks and exam distinctions
+
+### Predict the pipeline before executing it
+
+Read a pipeline as three separate models: rules decide which jobs exist, stage/dependency relationships decide when eligible jobs can run, and the runner executes a selected job in its environment. A dependency download failure in a running job is different from a job that was never created or that remains pending. The [YAML reference](https://docs.gitlab.com/ci/yaml/) and [runner documentation](https://docs.gitlab.com/ci/runners/) explain these layers.
+
+For a service that takes 90 seconds to compile, 40 seconds to test, and 20 seconds to scan, first draw the job graph. If test and scan independently require the compile artifact, parallel execution after compilation yields a theoretical 130-second critical path, rather than 150 seconds when serialized. Runner capacity, artifact transfer and startup overhead can erase that gain. Measure elapsed time and queue delay separately before optimizing. Publish the verified image to the [container registry](https://docs.gitlab.com/user/packages/container_registry/); record its digest so a later environment receives identical content.
+
+| Failure | First diagnostic |
+|---|---|
+| No job in graph | Check evaluated workflow and job rules, pipeline source, and included YAML |
+| Pending job | Match runner scope, tags, protected-ref eligibility, health and capacity |
+| Compile succeeds but test lacks output | Inspect artifact paths/expiry and dependency selection; a cache is not a guaranteed handoff |
+| Deployment uses wrong build | Compare commit, build artifact identity, registry digest and selected environment |
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. A merge request has no test job, although tests run on the default branch. What category of configuration should you inspect first?
+2. A job requires two runner tags; the available runner has only one. Why does increasing concurrent jobs not fix it?
+3. A job caches downloaded packages but needs a build output from another job. Which GitLab mechanism should intentionally transfer that output?
+4. Compile takes 90 seconds, QA takes 40, and scan takes 20. QA and scan depend on compile, but not on each other. What is the ideal critical path and what could lengthen it?
+5. A production deploy rebuilds the same commit after staging approval. What release property has been lost?
+6. An uploaded scanner report lists a finding, yet the pipeline is green. Does that establish the artifact is safe?
+7. A merge-request job from untrusted code needs a production secret that was available in default-branch builds. How should you approach this?
+
+### Answer checkpoints
+
+1. Inspect rule evaluation and the pipeline source (including any workflow rules) before diagnosing a runner or a failing test. The job must exist before it can be scheduled.
+2. The runner is not an eligible match for all the required tags. Correct the job's requirements or supply the intended eligible runner; concurrency affects throughput only after eligibility.
+3. Declare the compiled output as an artifact and configure its consumption through the downstream job dependency. Cache misses must be tolerated; cache contents are an optimization.
+4. 90 + max(40, 20) = 130 seconds before overhead. Limited runners, startup, downloads, or contention can lengthen execution; measure actual time instead of guaranteeing that speedup.
+5. Identity of the tested output. Rebuilding can introduce different dependencies or environment effects. Promote the originally tested digest, re-test any new build, and maintain the release trace.
+6. No. Inspect configured scan behavior, report contents and policy gates. A successful job means its configured exit conditions passed; it is not proof that all vulnerability classes were covered or remediated.
+7. Do not expose production credentials to untrusted code. Review ref/environment protections, scoped variables, permission and runner trust; restructure testing around synthetic or least-privilege inputs and isolate production deploys.
+
+### Distinctions to explain without notes
+
+- Rules versus dependency graph versus runner eligibility; queue delay versus job execution.
+- Artifact handoff versus cache acceleration; image tag versus digest.
+- Scanner evidence versus enforcement; green pipeline versus independently verified runtime readiness.
+
 ## Readiness checklist
 
 - [ ] [YAML Configuration (22%)](#domain-1) — distinguish variable, artifact, and cache behavior and identify safe variable scope.
