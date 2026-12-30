@@ -76,6 +76,60 @@ Use fictional records only. No live tenant, customer data, endpoint action or cl
 3. Write a case summary that gives observed facts, ATT&CK context, open questions and a safe owner-approved next step.
 4. Draft a handoff note that separates observed evidence, inference, uncertainty, owner and next authorized check.
 
+## Applied SIEM analyst decisions
+
+Use the [Falcon Next-Gen SIEM developer overview](https://developer.crowdstrike.com/ngsiem/overview/) and [Falcon Next-Gen SIEM FAQ](https://www.crowdstrike.com/en-us/blog/falcon-next-gen-siem-top-faqs/) as public context for querying and investigating data. Field names below are fictional labels, not promised CQL schema.
+
+| UTC | Source | Actor | Observation |
+|---|---|---|---|
+| 10:00 | IdP | user-A | failed sign-in |
+| 10:01 | IdP | user-A | failed sign-in |
+| 10:02 | IdP | user-A | successful sign-in |
+| 10:03 | Endpoint | host-7 | security observation |
+| 10:04 | IdP | user-B | successful sign-in |
+
+### Tabletop: from correlation to a case
+
+In the fictional fixture, a rule counts repeated sign-in failures then success. Group by intended identity and time, validate failed/success semantics and compare expected count with result. Do not link host-7 to user-A solely by timing. Request a documented relationship, endpoint context and asset ownership. If the related source's retention only includes the last hour, specify that investigation limit in the case. Review whether user-A's ordinary behavior or a planned test could explain the pattern. A dashboard should show distinct actors as well as raw event count, since one repeated event can skew aggregate trends.
+
+Create a case summary with known events, possible relationships, evidence gaps and safe next checks. Select a preapproved notification workflow only when appropriate; confirm the assignment reached its destination. No actual CQL query, live tenant or response was used.
+
+**VERIFY CURRENT:** field names, query syntax, detection source, retention and case features depend on current configuration.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Why normalize equivalent actor identifiers across sources before correlation?
+2. In the fixture, is the host-7 observation proved to be related to user-A?
+3. How can duplicate events affect a correlation rule?
+4. Why compare a detection with a benign operational baseline?
+5. A query returns zero events over a month but source retention is only one hour. What can you conclude?
+6. Why include distinct affected actors alongside event counts?
+7. When is an ATT&CK label supported in a case?
+8. A workflow indicates successful trigger evaluation. Has the destination necessarily received the notification?
+
+### Answer checkpoints
+
+1. Comparable identities aid correct matching; validate mappings to avoid combining distinct people or accounts.
+2. No. Similar time is only a possible lead; confirm identity/host mapping and relevant event evidence.
+3. Repeated identical source records may inflate counts or trigger thresholds. Inspect unique identifiers and deduplication behavior.
+4. Normal change/test patterns can resemble alerts; compare context, owner and evidence before assigning incident status.
+5. Only that no matching records were found in accessible data. Unavailable historical records cannot establish no activity.
+6. Distinct actor counts describe affected population; raw counts describe volume. One noisy source or actor can dominate event volume.
+7. When observed behavior matches the defined technique, documented with relevant evidence and confidence. Avoid attributing actors without proof.
+8. No. Verify execution, destination receipt and failure/duplicate handling.
+
+### Distinctions to retain
+
+- Search result versus supported finding; temporal proximity versus direct relationship.
+- No matching data versus no activity; event count versus impacted population.
+- Detection, investigation and notification success are separate states.
+
+Readiness evidence: reproduce the fixture's expected query result, explain the missing relationship, and write a bounded evidence-based case note.
+
 ## Key terms and phrases
 
 | Term | Meaning | See the study section |

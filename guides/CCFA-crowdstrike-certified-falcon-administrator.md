@@ -182,6 +182,26 @@ Reconcile fictional device IDs with active assignments. List the records that ne
 
 This is a tabletop exercise. No live deployment, account access or paid service was tested. Use synthetic data and record observations separately from predictions.
 
+## Applied administrator governance decisions
+
+Use the [Falcon Administrator learning path](https://www.crowdstrike.com/en-us/resources/infographics/falcon-administrator-learning-path/) and existing issuer scope for role and administration context. Consider a fictional tenant with 100 expected endpoints and an authorized pilot change for ten test devices.
+
+| Requirement | Decision | Evidence |
+|---|---|---|
+| Verify coverage | reconcile expected inventory against active reporting population | device identity, freshness and supported sensor status |
+| Separate operator work | scoped human roles and service clients | ownership, permitted and denied operations |
+| Select pilot | inspect effective group membership and associated policies | exact pilot list and unintentional membership check |
+| Confirm policy | compare intended assignment and observed endpoint state | assignment, current effective policy, approved version and health |
+| Assess proposed rule change | review representative evidence and coverage consequences | documented impact and approved narrow rollout |
+| Track adoption | report matching denominator, missingness and aging records | comparable baseline, coverage and remediation owners |
+| Route event | approved workflow with defined conditions, recipient and retry behavior | audit history and confirmed destination receipt |
+
+### Tabletop: find a coverage reporting error
+
+Assume an inventory lists 100 endpoints; 96 records exist in the sensor inventory but only 90 have recent contact under the team's fictional freshness criterion. Compute observed recent contact coverage as 90 percent, not 96 percent; distinguish missing records from stale ones and do not invent a universal sensor freshness threshold. The pilot group has ten expected devices but twelve actual members. Reconcile membership and dependent policy assignments before making the change; require documented scope confirmation. A later workflow reports successful execution but no downstream owner receives it. Investigate approved routing and delivery confirmation without repeating the action blindly.
+
+**VERIFY CURRENT:** sensor compatibility, group selection, assignment precedence, workflow capabilities and tenant roles depend on current documentation. This is a non-executed, defensive tabletop. Do not alter production policy or disable protections for practice.
+
 ## Knowledge checks
 
 1. [Practice 1](#practice-1) — Why might a user access review miss an active reporting integration?
@@ -192,6 +212,14 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 6. [Practice 6](#practice-6) — Why is one reported false positive insufficient evidence for a customer-wide change?
 7. [Practice 7](#practice-7) — Why can a fleet dashboard show a decline without explaining its cause?
 8. [Practice 8](#practice-8) — Why might a recorded event produce no assigned ticket?
+9. What does 90 recent contacts among 100 expected endpoints demonstrate in the fictional fixture?
+10. Why document the organization's freshness criterion rather than assume an installation count equals protection?
+11. A specified ten-host pilot has twelve members. What should be verified before rollout?
+12. A report integration has no named owner. Which governance review is appropriate?
+13. A dashboard improves after removing stale inventory from its denominator. Does that prove more endpoints are protected?
+14. How does a prevention-policy assignment differ from observed endpoint behavior?
+15. What evidence should a controlled rule-change pilot retain?
+16. Why avoid automatically retrying a workflow whose downstream result is unclear?
 
 ## Answers and reasoning
 
@@ -203,6 +231,22 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 6. The observed activity may be expected only in one context. Gather representative evidence and assess coverage impact before approval.
 7. A dashboard summarizes outcomes. Audit and inventory evidence can distinguish a configuration change from population growth or delayed reporting.
 8. The event may fail a condition or the ticketing action may fail. Inspect the last successful step and confirm receipt before retrying.
+9. Ninety percent of expected endpoints meet that example's recent-reporting criterion. Four are missing records and six have stale contact; active protection still requires additional health and policy checks.
+10. The measurement requires a defined window and expected population. Installer success, current communication and effective policy are different.
+11. Match actual and intended member identities, membership criteria and dependent policy effects; resolve unexpected members with approved owner before changing policy.
+12. Review service-client owner, required scope, credential lifecycle and audit accountability; don't broaden authority to compensate for unclear ownership.
+13. No. The denominator changed. Compare equivalent populations and verify actual reporting/health before crediting improvement.
+14. Assignment declares intended configuration; endpoint behavior requires current effective policy and supported health/operational evidence.
+15. Representative original evidence, expected control behavior, approved scope, policy/rule change record, actual outcomes, impact and rollback criteria.
+16. The first action may have completed despite uncertain feedback. Verify the downstream outcome or supported deduplication before authorized retry.
+
+### Distinctions to retain
+
+- Installed sensor count versus recent reporting and effective endpoint protection.
+- Intended group membership versus actual membership and effective policy.
+- Workflow trigger/execution versus verified downstream receipt.
+
+Readiness evidence: compute the fixture coverage, explain missing versus stale records, reconcile pilot membership and describe approval and delivery verification.
 
 ## Readiness checklist
 

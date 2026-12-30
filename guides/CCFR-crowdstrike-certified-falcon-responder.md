@@ -78,6 +78,59 @@ Use fictional records only. No live tenant, customer data, endpoint action or cl
 3. Explain how an ATT&CK technique label differs from proof that a specific actor used it.
 4. Draft a handoff note that separates observed evidence, inference, uncertainty, owner and next authorized check.
 
+## Applied response and escalation decisions
+
+Use [CrowdStrike investigation workflow](https://developer.crowdstrike.com/accomplish/investigate-threats/) for public investigation context. A fictional analyst reviews a detection for host-A. The exercise is defensive; no endpoint access, scripts or response commands are needed.
+
+| Observation | Decision | Evidence |
+|---|---|---|
+| Alert references unfamiliar activity | examine detection metadata and asset context | timestamp, device, user context and supported observed behavior |
+| Process timeline is incomplete | distinguish observed parent/child relationship from time proximity | process identifiers and source event coverage |
+| Similar observation on another host | pivot on relevant observable, limit time and scope | independent corroboration, identity and false-positive checks |
+| Host is not reporting | record freshness/coverage boundary | last contact, expected inventory and authorization owner |
+| Response recommended | confirm target, impact, authority and recovery safeguards | approved plan and communication |
+| Remote action uncertain | investigate result before retry | audit record, host/session state and observed outcome |
+
+### Tabletop: own the response handoff
+
+A synthetic detection at 14:00 UTC references host-A, an accounting workstation. An approved software rollout occurred at 13:50 on some, but not all, endpoints. The host timeline indicates activity from the expected updater, yet a separate alert references a different process without a documented parent relationship. Mark what is directly observed and what merely coincides. Request authorized records about the rollout, process relationship, host health and scope. Assess whether further investigation or escalation is justified; do not run or simulate offensive activity. Draft a hypothetical containment request with exact target, owner, approval and recovery checks. Real Time Response access and any action require separate permission, and a reported action must be verified before closure.
+
+**VERIFY CURRENT:** tenant permissions, available investigation tools, response and audit procedures vary by deployment. Tabletop not executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Why compare host and process timelines before declaring a detected chain?
+2. A process starts during the same minute as a detection. What evidence establishes a direct relationship?
+3. An affected asset is accounting-critical. What should influence the response decision?
+4. A file observable appears on three different hosts. Does this prove all three are compromised?
+5. Why should a host's last contact time appear in the investigation?
+6. What belongs in an escalation request before any remote action?
+7. A remote action reports an unclear result. Why avoid immediate repetition?
+8. How should ATT&CK context be used without overstating attribution?
+
+### Answer checkpoints
+
+1. Host timeline situates events in asset context; process timeline shows supported process relationships. Compare both and record gaps.
+2. Correlated process IDs and recorded relationship evidence, not time proximity alone.
+3. Evidence confidence, criticality, potential business impact, authorized containment options and recovery plan; route to responsible owner.
+4. No. Evaluate each occurrence, context, provenance and corroborating events; a shared observable is a pivot, not a confirmed incident.
+5. Stale telemetry limits claims about present behavior and remediation success; record the observation boundary.
+6. Exact target and scope, reason/evidence, approving authority, impact, proposed authorized step and recovery verification.
+7. Earlier action may already have occurred; inspect audit and verified outcome before authorized retry.
+8. Map supported behaviors to techniques and state limitations. Technique grouping is not proof of a named actor.
+
+### Distinctions to retain
+
+- Detection status versus scope; correlation versus confirmed relationship.
+- Investigation lead versus authorized response; action result versus recovery.
+- Stale or missing telemetry versus absence of harmful activity.
+
+Readiness evidence: produce the bounded handoff and explain which records justify investigation, escalation and recovery confirmation.
+
 ## Key terms and phrases
 
 | Term | Meaning | See the study section |

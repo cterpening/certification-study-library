@@ -79,6 +79,59 @@ Use fictional records only. No live tenant, customer data, endpoint action or cl
 3. Draft a reproducible hunt note with query intent, time bounds, data source, result, limitations and escalation threshold.
 4. Draft a handoff note that separates observed evidence, inference, uncertainty, owner and next authorized check.
 
+## Applied hunt design and evidence quality
+
+Use [CrowdStrike investigation workflow](https://developer.crowdstrike.com/accomplish/investigate-threats/) for public concepts and the July 2026 issuer scope for search, investigation and analytical responsibilities. A fictional hunt examines deviations from approved software maintenance, without conducting any offensive actions.
+
+| Hunt step | Decision | Evidence |
+|---|---|---|
+| Form hypothesis | identify expected and unexpected activity and affected population | clear testable statement, asset class, time bounds |
+| Select sources | choose records relevant to the hypothesis and compare available coverage | source dictionary, freshness, retention and missing fields |
+| Filter and pivot | narrow on observed relevant identities/hosts/artifact references | reproducible query intent, result rows and relationship evidence |
+| Examine outliers | compare comparable asset cohorts and normal operational patterns | baseline distribution, sample size and plausible benign explanation |
+| Map behavior | annotate ATT&CK context supported by records | evidence of technique, uncertainty and no unsupported attribution |
+| Conclude | distinguish confirmed finding, disproved hypothesis and inconclusive evidence | documented scope, limitations, review/escalation owner |
+
+### Tabletop: compare three fictional hosts
+
+Host-A and Host-B belong to a scheduled maintenance cohort; Host-C belongs to a different owner. Invent one identical observation on each during the maintenance window, but only Host-A and Host-B have matching authorized change records. Test the hypothesis that unusual observations outside authorized maintenance merit investigation. Begin with all three as leads, then check documented asset classification, timestamps and maintenance records. Host-C remains unverified, not conclusively malicious. Explain what additional records would distinguish an overlooked change from a security concern. Preserve query intent, time boundaries, result counts and coverage caveats. A missing record from an expired retention window cannot rule out behavior.
+
+**VERIFY CURRENT:** supported event types, query syntax and field semantics vary; use current documented event references before performing a tenant-authorized search. This synthetic exercise was not run.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. What makes a hunt hypothesis testable?
+2. Why compare equivalent asset cohorts instead of all devices indiscriminately?
+3. A record lacks a parent relationship field. Can the relationship be inferred as certain from timing?
+4. Why preserve event timestamps and the selected investigation interval?
+5. A search finds no occurrences but relevant telemetry is absent for half the population. What is justified?
+6. How does an outlier differ from a malicious finding?
+7. What does an ATT&CK mapping contribute to a hunt note?
+8. What should another analyst receive to reproduce a hunt?
+
+### Answer checkpoints
+
+1. A clearly defined expected or unexpected behavior, population, observation window and evidence that could support or refute it.
+2. Different asset types and maintenance schedules produce different normal patterns. A valid baseline compares similar contexts.
+3. No. Missing relationship evidence leaves uncertainty; inspect supported process data and alternative sources.
+4. A time-bound record allows correlation and reproducibility; normalize time representation without confusing event and ingestion time.
+5. No matching observations were found in available telemetry. The uncovered population remains an evidence gap.
+6. Outlier means different from a defined baseline, not automatically harmful; investigate context and corroboration.
+7. Shared behavioral terminology and defensible scope for communicating observations; it does not identify an attacker by itself.
+8. Hypothesis, data sources, time bounds, query intent/filters, observed results, thresholds, caveats and next authorized check.
+
+### Distinctions to retain
+
+- Proactive hypothesis versus alert-led investigation; outlier versus proved malicious event.
+- Data dictionary meaning versus assumed schema; event time versus ingestion time.
+- Inconclusive evidence is not a clean security verdict.
+
+Readiness evidence: explain the fixture, reproduce the cohort comparison and document why a lead stayed unverified.
+
 ## Key terms and phrases
 
 | Term | Meaning | See the study section |

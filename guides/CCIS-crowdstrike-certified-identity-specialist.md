@@ -84,6 +84,59 @@ Use fictional records only. No live tenant, customer data, endpoint action or cl
 3. Sketch a connector/API data flow and mark the identity, permissions, secrets boundary and audit events.
 4. Draft a handoff note that separates observed evidence, inference, uncertainty, owner and next authorized check.
 
+## Applied identity investigation and governance decisions
+
+Use the public [Falcon Identity Threat Protection datasheet](https://www.crowdstrike.com/wp-content/uploads/2024/02/crowdstrike-falcon-identity-threat-protection-data-sheet.pdf) for general product-family context, not current UI or entitlement instructions. A fictional company integrates identity signals for privileged and ordinary accounts.
+
+| Exposure | Decision | Evidence |
+|---|---|---|
+| Privileged account has uncommon sign-in | evaluate identity, asset and historical behavior in context | current permissions, sign-in records and approved change |
+| Domain risk trend worsens | distinguish individual account findings from aggregate assessment | affected population and time interval; quantify contributing risks |
+| New authentication connector | validate authorized integration scope and data freshness | expected identity events, missing data and failure alerts |
+| Risk-based access change | introduce in authorized test cohort with recovery path | permitted ordinary user, correct challenge/denial and impact |
+| API reporting service has broad access | separate service ownership, minimum scope and safe credentials handling | denied unrelated queries and approved audit |
+| Identity workflow may disrupt access | authority and safeguards before automation | trigger condition, authorized result and verified recovery |
+
+### Tabletop: identity alert and policy proposal
+
+Fictional account admin-A appears in two risk observations shortly after scheduled maintenance. account-B is least privileged and has no new observations; its connector is stale. Do not equate lack of signals with safety. Check account ownership, actual privileged membership, relevant changes, sign-in context, data freshness and available independent evidence. Next draft a risk-based access control change for a synthetic pilot group, with success criteria, emergency access handled through approved policy, authorized rollback and impact checks. A notification-only workflow can inform the owner without altering access; confirm receipt. Any identity-changing workflow requires explicit scope, authorization and testing.
+
+**VERIFY CURRENT:** identity connectors, enforcement capabilities, risk scoring and API scopes vary by plan and current documentation. No accounts, policies or systems were accessed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Why isn't an account's historical trust sufficient for every new request?
+2. A risk dashboard increases after an inventory expansion. Does that alone establish deterioration?
+3. No signal appears for an account whose connector stopped reporting. What must be recorded?
+4. Why review privileged account entitlement and sign-in behavior separately?
+5. How should a risk-based policy pilot evaluate normal and restricted cases?
+6. An MFA challenge is successful. Does it alone prove all entitlements are appropriate?
+7. What access-control checks apply to an API reporting identity?
+8. Why verify an automated notification or identity action independently?
+
+### Answer checkpoints
+
+1. Risk and context can change. Zero Trust decisions should rely on current identity, resource, device and policy evidence appropriate to risk.
+2. No. Population/visibility shifts can affect aggregates; compare comparable scope, contributors and observation dates.
+3. Data freshness and missing coverage. An absence of observed risk is not absence of risk.
+4. Entitlement describes allowed access; activity shows observed use. Least privilege and detection are separate questions.
+5. Show intended permitted work and appropriate restricted/challenged cases, review business effects and approved recovery procedures before broadening.
+6. No. Authentication verifies an identity under configured controls, but authorization scope still needs validation.
+7. Dedicated owner, minimal authorized data and operations, safe secret storage and reviewable permitted/denied tests.
+8. Trigger or execution status does not prove destination receipt or intended access outcome; check resulting authorized state.
+
+### Distinctions to retain
+
+- Identity risk observation versus confirmed compromise; aggregate risk trend versus specific entitlement.
+- Authentication challenge versus authorization; monitor versus enforce.
+- Connector health versus confidence in observed identity behavior.
+
+Readiness evidence: identify each trust boundary using the synthetic scenario and document safe approval, monitoring and rollback checkpoints.
+
 ## Key terms and phrases
 
 | Term | Meaning | See the study section |
