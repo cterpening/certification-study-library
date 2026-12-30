@@ -123,6 +123,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied interoperability decisions
+
+Use [FDC3 documentation](https://fdc3.finos.org/) to design fictitious financial workstation apps for research, pricing and portfolio monitoring. The goal is interoperable workflows, not shared administrative privileges.
+
+| Requirement | FDC3 concept | Verification |
+|---|---|---|
+| Discover compatible application | App directory metadata and desktop agent capabilities | advertised application identity and supported intents |
+| Share selected instrument | Structured context with agreed type and documented identifiers | receivers parse identical instrument meaning |
+| Update listeners on shared workspace | Channel association and context broadcast | intended app receives context while unrelated group does not |
+| Ask another app to open a specific view | Raise an intent with appropriate context | compatible handler and observed operation result |
+| Start app | Desktop-agent open capability with appropriate identity/context | launched app and where supported its received context |
+| Protect user or client data | Limit context to needed fields and enforce app authorization | no unexpected sensitive payload or unauthorized action |
+
+### Tabletop: research to instrument view
+
+Draw a research app, pricing viewer and portfolio app. A fictional instrument selection is represented by an approved instrument identifier and type. The research app broadcasts that context on its channel; describe which subscribed apps should respond. Then choose an intent operation to explicitly open the instrument view and specify behavior when multiple handlers or no handlers are available. Remove confidential client identifiers from any shared context that does not need them. Test with an unknown instrument type and a receiver that lacks the intended capability; report unsupported behavior explicitly rather than silently guessing.
+
+**VERIFY CURRENT:** API versions, channel rules, app directories, resolver behavior and desktop-agent support vary by implementation. This tabletop was not executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. What problem does FDC3 seek to address in a multi-app financial desktop?
+2. How does a context object differ from an intent?
+3. Which mechanism shares selection state with subscribed apps?
+4. An app receives a valid context but cannot display it. Which interoperability detail is missing?
+5. Why isn't a compatible intent handler proof the action is authorized?
+6. Two apps could resolve the same intent. What should govern the actual choice?
+7. Why should a context broadcast exclude private account information unless necessary and approved?
+8. What evidence demonstrates interoperability beyond successful API invocation?
+
+### Answer checkpoints
+
+1. Standardized cross-application workflows and data exchange without custom point-to-point integrations for every pair.
+2. Context represents structured information, while intent expresses a requested action with optional relevant context.
+3. Channel-based broadcast and context listeners as supported by the desktop agent.
+4. Semantic agreement and compatible context type/identifier handling; check advertised capability and supported schema.
+5. Handler capability describes what it can do, not which user or record is authorized; enforce application and organizational policy.
+6. Supported intent resolution behavior and applicable user/application selection; handle no-handler or multiple-handler outcomes explicitly.
+7. Subscribers may not need or be entitled to private data. Minimize payload, verify recipients and apply appropriate permissions.
+8. Correct handler resolution, received context, successful rendering/action and negative tests for unsupported or unauthorized behavior.
+
+### Distinctions to retain
+
+- Data context versus requested intent; channel membership versus application permissions.
+- Desktop agent mediates interactions; apps own their business logic.
+- Successful message delivery versus correct business outcome.
+
+Readiness evidence: explain the fixture and predict behavior for valid, unsupported and disallowed context/intent requests.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

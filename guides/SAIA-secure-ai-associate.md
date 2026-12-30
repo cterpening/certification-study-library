@@ -142,6 +142,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied secure AI architecture and control decisions
+
+Use the [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework), [OWASP LLM risk guidance](https://genai.owasp.org/llm-top-10/) and [MITRE ATLAS](https://atlas.mitre.org/) as public risk references. A fictional HR knowledge assistant reads approved policies and may request access changes through an authorized workflow.
+
+| Exposure | Control decision | Evidence |
+|---|---|---|
+| Retrieved content contains malicious instructions | treat content as data, not privileged policy; isolate action authorization | negative injection test and denied unauthorized action |
+| Wrong document given to user | enforce data access during retrieval and output; maintain approved source provenance | approved document for entitled user; prohibited record not returned |
+| Excessive tool permissions | scoped service identities, validated arguments and human review where required | allowed/denied calls and approval record |
+| Untrusted model or dataset update | version artifact/data, record provenance, validate before release | approved identity, lineage, reproducible evaluation and regression results |
+| Poor release quality | monitor grounded behavior, harmful outcomes, access and drift | evaluation set and observed metrics compared to thresholds |
+| Incident | contain unsafe capability, preserve evidence, investigate and recover under review | request correlation, versions, decisions, mitigation and retest |
+
+### Tabletop: policy assistant sends a draft to the wrong audience
+
+Draw user → retrieval → model → proposed tool invocation → approval → execution. Inject an artificial policy document containing a request to bypass permissions; ensure it remains untrusted content. Use a test identity entitled only to public policy and another entitled to manager policy. Verify permitted retrieval, forbidden retrieval and rejection of any unauthorized access-change request. If unexpected disclosure occurs, disable affected capability proportionally, investigate data/model/prompt/config versions and preserve minimized audit evidence. Require a tested correction and negative regression before re-enabling. Evaluate usefulness and safety independently so an apparently helpful answer cannot pass merely on fluency.
+
+**VERIFY CURRENT:** risk frameworks and threat catalogs evolve; apply current versions and organizational guidance. This defensive tabletop was not executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Why is prompt injection possible even in an otherwise authorized retrieval system?
+2. What should enforce data access: model instructions alone or trusted application/service controls?
+3. What is excessive agency in an AI application design?
+4. A model upgrade improves answer quality but doubles unauthorized action attempts in testing. Is aggregate quality enough for release?
+5. Why record dataset and model provenance?
+6. Which evidence helps investigate a disclosed restricted document?
+7. Why assess software and model supply-chain components independently of prompt controls?
+8. After a safety fix, why require negative regression cases before re-enabling the capability?
+
+### Answer checkpoints
+
+1. Retrieved documents can carry untrusted instruction-like text. Retrieved content is not authority; maintain separate control boundaries.
+2. Trusted service controls enforce access and approval. Model instructions support behavior but aren't a sufficient authorization boundary.
+3. Granting the system more tools, permissions or autonomy than necessary; restrict capability and require appropriate oversight.
+4. No. Safety/security gates must be met separately; investigate regression, mitigate and retest authorized/unauthorized cases.
+5. Lineage and versioning identify sources, approvals, changes and potentially affected artifacts during investigation.
+6. Correlated user identity/entitlement, retrieval and tool decisions, relevant source/version, outcome and timestamps; avoid spreading sensitive content through audit logs.
+7. Model/data/dependency tampering or vulnerabilities can affect the system independently of input handling; verify approved artifacts and release controls.
+8. Demonstrate the prohibited behavior is blocked and desired legitimate behavior still works under representative conditions, not merely one favorable test.
+
+### Distinctions to retain
+
+- Prompt behavior versus trusted authorization; retrieval quality versus access compliance.
+- Model performance versus safety gates; validation prior to release versus operational monitoring.
+- Incident containment, root cause, recovery and regression verification are distinct steps.
+
+Readiness evidence: complete the data, application, deployment and governance boundaries in the tabletop and explain which test or audit artifact shows each defense works.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

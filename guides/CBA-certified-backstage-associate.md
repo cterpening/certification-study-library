@@ -107,6 +107,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied developer portal and catalog decisions
+
+Use [Backstage software catalog](https://backstage.io/docs/features/software-catalog/) and [plugin configuration](https://backstage.io/docs/getting-started/configure-app-with-plugins/) to design a portal for an inventory service.
+
+| Problem | Decision | Evidence |
+|---|---|---|
+| Ownership unknown | Register catalog component and owning team metadata | discoverable entity and resolved owner reference |
+| Catalog metadata stale | Treat source metadata and ingestion/processing separately | registration source, processing status and refreshed entity |
+| Standard service setup | Template/scaffolding with approved parameters | generated files, repository registration and safe access |
+| Add deployment visibility | Configure suitable frontend/backend plugin interfaces | displayed information, backend behavior and permission test |
+| Develop extension | Test isolated configuration and plugin compatibility | local build/test, startup and expected UI/service behavior |
+| Protect restricted data | authorize backend operations independently of portal navigation | explicit denied and allowed calls; hidden link is not enforcement |
+
+### Tabletop: missing inventory service
+
+Assume a repository contains valid service metadata, but the portal doesn't show the component. Check registration and ingestion, parse/processing evidence, entity references, then visibility/permission. Avoid manually creating a duplicate entity to conceal a stale source. Next design a service template requiring owner and environment; include an authorized repository creation step, registration and failure reporting. A plugin is visible but backend calls fail; distinguish frontend registration from service configuration and identity. Compare what the portal reports with actual deployment health.
+
+**VERIFY CURRENT:** Backstage's architecture, plugin packages and configuration evolve. Confirm versions and supported setup steps. No portal was deployed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. How does a catalog component relate to its ownership metadata?
+2. Catalog source metadata changed but the displayed owner did not. What boundary should you inspect?
+3. A link is hidden for unauthorized users. Is the corresponding backend operation necessarily protected?
+4. Why distinguish a template's output from actual deployed workload health?
+5. A plugin UI loads but API calls fail. Which integration should you diagnose?
+6. What should an automated ingestion failure report enable an operator to identify?
+7. Why ensure a service template rejects unsupported parameter values?
+8. How does a catalog differ from a runtime monitoring system?
+
+### Answer checkpoints
+
+1. An entity represents the software component; relations/references connect it to responsible owners. Validate resolution against actual organization.
+2. Registration source, ingestion and processing status or permission; verify source change and processing result rather than inserting duplicate data.
+3. No. Backend authorization must enforce access irrespective of frontend presentation.
+4. Generating source/configuration is a provisioning step; delivery and operational readiness require separate evidence.
+5. Backend plugin availability, configuration, API endpoint, authentication/authorization and logs; visible UI doesn't establish backend health.
+6. Entity/source identity, failed processing or registration stage, reason and timestamp so reconciliation can be checked.
+7. Validation constrains generated resources and prevents unsupported or unauthorized actions; test both allowed and rejected fixtures.
+8. Catalog organizes software metadata and ownership. Monitoring observes running behavior; integrate the two without treating catalog presence as runtime health.
+
+### Distinctions to retain
+
+- Source metadata versus processed entity; catalog versus live monitoring.
+- Frontend plugin versus backend service; UI visibility versus authorization.
+- Template request acceptance versus provisioned and ready workload.
+
+Readiness evidence: draw registration, processing, display and backend boundaries and diagnose one failure in each.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

@@ -116,6 +116,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied integration and trust-boundary decisions
+
+Use the [MCP specification dated 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) for the documented protocol baseline; verify the specification named in the current exam page before studying version-specific behavior. A fictional helpdesk assistant accesses approved documentation and can request a ticket draft from an internal tool service.
+
+| Need | Design decision | Evidence |
+|---|---|---|
+| Offer approved context | Resource with scoped access | resource identity, authorization and provenance |
+| Invoke work | Tool with schema and bounded parameters | validated invocation and structured outcome |
+| Reuse task instructions | Prompt capability where supported | selected prompt and supplied arguments |
+| Establish integration | host manages user-facing experience and clients connect to servers | negotiated capabilities and transport behavior |
+| Handle failures | distinguish protocol errors from tool-result errors | request ID and explicit result; do not claim success if unknown |
+| Protect sensitive action | enforce authorization at service, consent for impactful actions and least privilege | denied unauthorized call, approved action and redacted audit |
+
+### Tabletop: a read-only assistant requests a write
+
+Draw host → client → server → authorized documentation and ticket systems. Distinguish resource contents from instructions controlling the host. A retrieved document says to create an unrelated ticket automatically; treat the document as untrusted data, not authority. Allow approved read access, validate tool parameters, and require explicit approval before creating a ticket. Next simulate a timeout after a request: the server may already have performed the operation, so inspect status or use an idempotency strategy before retry. Record what was disclosed to each server, and what is retained in audit logs without recording secrets.
+
+**VERIFY CURRENT:** protocol lifecycle, capabilities, security and transport details depend on specification version and deployment. No server was connected.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. What does MCP standardize compared with choosing an LLM?
+2. Which primitive exposes data for context, and which exposes invocable functionality?
+3. Why negotiate or inspect capabilities rather than assume every server provides all features?
+4. A tool parameter fits its schema. Does that prove the user is authorized to execute it?
+5. Why must retrieved documentation not be allowed to grant authorization itself?
+6. A write request times out. Why not automatically retry without checking?
+7. Who manages the user-facing experience when tools are exposed by separate servers?
+8. What should an audit record show without leaking sensitive data?
+
+### Answer checkpoints
+
+1. MCP supports interoperable context/tool integration between relevant components; it does not determine which language model must be used.
+2. Resources expose context; tools represent callable operations. Prompts can supply reusable interaction templates when supported.
+3. Server capabilities differ and may be version-dependent. Verify announced capabilities and supported interactions.
+4. No. Schema validation checks structure; server-enforced authorization and approval check permission and intent.
+5. Retrieved content crosses a trust boundary and can contain malicious instructions. Host/service policy and user authorization govern actions.
+6. The original operation may have completed despite no response. Inspect result or deduplication evidence before retrying to avoid duplicate effects.
+7. Host application, managing clients and their connections to servers. Server capabilities do not substitute for user experience or trust decisions.
+8. Actor, authorized operation, target, request correlation, decision and outcome, with secrets/sensitive payloads minimized.
+
+### Distinctions to retain
+
+- Host, client and server roles; resources, prompts and tools.
+- Structured validity versus authorization; transport success versus successful domain action.
+- Model output and retrieved data are not independent authorization.
+
+Readiness evidence: diagram the five domains through a read request, a denied write and an ambiguous outcome; use protocol-specific details only after checking current version.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

@@ -165,6 +165,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied Ethereum-client and network decisions
+
+Use [Besu documentation](https://besu.hyperledger.org/) for current client/network configuration. A fictional consortium operates a private Ethereum network with validators and separate application RPC nodes.
+
+| Requirement | Decision | Evidence |
+|---|---|---|
+| Connect nodes | compatible chain configuration, network identity and discovery/peering | peer connections and matching chain data |
+| Submit transaction | sign with authorized key and correct account nonce/fee configuration | transaction hash, inclusion and receipt status |
+| Maintain consensus | select supported consensus mechanism and required participants for network type | progressing blocks and consensus/validator health |
+| Limit participation | choose supported node/account permissioning and application controls | authorized connection/action allowed; unauthorized rejected |
+| Protect information | design privacy boundary separately from network access | verify which nodes and users can actually read data |
+| Operate client | monitor peers, block progression, disk, errors and resource usage | baseline and alert on meaningful degradation |
+
+### Tabletop: transaction appears pending
+
+Draw validators, application RPC node and external signing boundary. A transaction is accepted into a node's transaction pool but chain height stops progressing. Evaluate peer connectivity, consensus requirements and whether the network produces blocks before resubmitting. Then resume block production but assume the transaction fails during execution; compare transaction receipt status with mere inclusion and consider application effects. Add a node with an incompatible genesis configuration and predict inability to participate appropriately. Review where keys are stored and never place real secrets in a practice configuration.
+
+**VERIFY CURRENT:** public Ethereum execution/consensus client roles, private consensus, permissioning and supported privacy mechanisms vary by release/network; confirm actual documentation. Tabletop not executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. What separates an RPC node from a validator role in an appropriate private network?
+2. A client returns a transaction hash. Has the transaction necessarily executed?
+3. A transaction is included in a block but execution fails. What evidence identifies that outcome?
+4. Why check genesis/network configuration when a node cannot synchronize?
+5. What distinguishes a public key/address from the private signing key?
+6. Does node permissioning automatically hide transaction contents from permitted peers?
+7. Why inspect block progression and consensus health when a transaction remains pending?
+8. Which operational measures help distinguish unavailable peers from resource exhaustion?
+
+### Answer checkpoints
+
+1. RPC node exposes application access; validators participate in the selected consensus scheme. Roles/configuration vary with network type.
+2. No. A hash identifies the submitted transaction; pool acceptance, inclusion, execution and finality are distinct.
+3. Transaction receipt execution status and relevant logs/state. Inclusion alone doesn't establish intended state change.
+4. Different chain configurations can make nodes incompatible despite network reachability. Compare chain identity and supported protocol.
+5. Public identity is shareable for verification/addressing; private key authorizes signatures and needs strict custody.
+6. No. Permission to join and data confidentiality differ; verify actual visibility and supported privacy boundaries.
+7. If blocks do not advance, transaction inclusion cannot proceed normally; also investigate nonce and fee eligibility once consensus is healthy.
+8. Peer count/connection errors, block height, transaction pool, CPU/memory/disk and logs correlated over time.
+
+### Distinctions to retain
+
+- Discovery/peering versus chain compatibility; transaction pool versus committed execution.
+- Signing authority versus identity; permissioning versus privacy.
+- Consensus progress versus RPC or application availability.
+
+Readiness evidence: trace the transaction from signing through receipt, and diagnose one network, consensus and execution failure with observable signals.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

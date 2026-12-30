@@ -123,6 +123,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied financial-services open-source decisions
+
+Use the [OSI license list](https://opensource.org/licenses/), [SPDX specifications](https://spdx.dev/) and [TODO Group guides](https://todogroup.org/guides/) to reason through a fictional bank's engineering process. Financial-sector requirements depend on jurisdiction, organization and business activity; this example does not establish a regulatory obligation.
+
+| Situation | Decision | Evidence |
+|---|---|---|
+| Public project discusses employer problem | use approved communication and escalation paths; redact sensitive data | approved sanitized issue and tracked owner |
+| Consume new library | evaluate license, security, provenance and continuity risk | versioned inventory and approval |
+| Remediate vulnerability | identify actual deployed version and reachable affected component | triage evidence, remediation or scoped exception |
+| Contribute defect fix | verify rights, contribution procedure and confidentiality | approved minimum reproducer using fictional data and tests |
+| Regulated communications | route through applicable employer records/communications requirements | documented review and retained records, as applicable |
+| Upstream governance conflict | use community process and employer escalation rather than disclose confidential details | issue history, reason and decision owner |
+
+### Tabletop: production defect and upstream contribution
+
+A bank's fictional parser depends on a third-party library. A crash reproduction initially contains transaction IDs and customer payloads. Replace both with artificial values and verify the failure still reproduces. Check exact license and contribution terms and organizational review before posting. A second dependency advisory claims exposure; compare the advisory's affected versions against the actual built artifact including transitive components, then record remediation. Finally simulate an employee contacted by a community maintainer on an unapproved channel: follow employer communication and retention procedure rather than improvising. Describe what records demonstrate authorized consumption and contribution.
+
+This is an unexecuted educational exercise, not regulatory or legal advice. Confirm applicable policies and obligations with the organization's authorized reviewers.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Why replace financial transaction payloads in a public bug reproducer?
+2. Why must a license be evaluated against intended use and distribution?
+3. What does an SBOM help establish during vulnerability triage?
+4. Why is a visible advisory not proof of actual exposure?
+5. What should a developer do before accepting public community contribution terms on employer code?
+6. A maintainer requests production details via an unofficial channel. What is the appropriate boundary?
+7. Why might long-lived forks create operational risk in a regulated organization?
+8. What evidence enables an authorized reviewer to assess the contribution decision later?
+
+### Answer checkpoints
+
+1. Confidentiality and data-leakage risk; use fictional inputs that reproduce behavior without disclosing actual client information.
+2. Specific obligations depend on license and activities; public availability or label alone doesn't establish legal permission.
+3. Components and versions, including relationships where captured; compare to shipped artifact and advisory applicability, then validate exposure.
+4. The affected version may be absent or configuration may differ. Establish relevant deployment and impact rather than assuming a match.
+5. Verify contribution rights, project requirements and employer approval processes; involve authorized legal/OSPO reviewers as applicable.
+6. Do not send confidential material; use approved communication/escalation and retention pathways appropriate to the organization.
+7. They may miss patches and increase rebasing, support and audit costs; document ownership and upstream strategy.
+8. Sanitized issue/patch, license and contribution approvals, test results, relevant communication record, accountable owner and decision rationale.
+
+### Distinctions to retain
+
+- Public collaboration versus approved disclosure; license obligation versus organization policy.
+- Supply-chain inventory versus confirmed exposure; consuming software versus granting contribution rights.
+- Financial-sector regulation varies; do not infer a specific retention rule from general guidance.
+
+Readiness evidence: complete the scenario's data minimization, approval, risk and recordkeeping decisions without relying on a jurisdiction-specific guess.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

@@ -113,6 +113,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied permissioned ledger and transaction decisions
+
+Use [Hyperledger Fabric documentation](https://hyperledger-fabric.readthedocs.io/en/latest/) to design a fictional supplier delivery ledger shared by buyer and supplier organizations.
+
+| Requirement | Fabric concept | Evidence |
+|---|---|---|
+| Authenticate participants | identities, certificates and membership configuration | intended membership and permitted requests |
+| Keep shared transaction history | channel and ledger | authorized participant view, block and world-state evidence |
+| Apply business rules | chaincode/smart contract | deterministic simulated results and required endorsement |
+| Agree transaction order | ordering service | ordered block; ordering alone is not validity |
+| Check changes before commit | peer validation including endorsement and version conflicts | transaction validation status and resulting world state |
+| Initiate client operation | gateway/client application | proposal, transaction ID and commit status |
+
+### Tabletop: conflicting delivery updates
+
+Two authorized apps read the same asset state and propose separate updates. Both may simulate successfully, but only one can commit a conflicting state change if validation detects stale read versions. Record proposal endorsement, ordering, validation and resulting state distinctly. Add a requirement for buyer and supplier approval: outline endorsement policy and test missing versus sufficient endorsements; do not assume an orderer executes business logic. Decide which business data should be shared or withheld based on channel/private-data policy and application access requirements.
+
+**VERIFY CURRENT:** network configuration, chaincode lifecycle and client APIs are release-specific. No transactions were executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. What distinguishes permissioned membership from arbitrary participation?
+2. What does an endorsing peer do compared with an ordering service?
+3. If a transaction reaches an ordered block, has its state update necessarily succeeded?
+4. Two updates simulate against the same prior asset version. Why might the later transaction be invalid?
+5. What does world state represent versus block history?
+6. Why is a client submission acknowledgement insufficient to tell a supplier its delivery update succeeded?
+7. What should an endorsement test demonstrate for two required organizations?
+8. Does a shared channel mean every business field must be disclosed to every participant?
+
+### Answer checkpoints
+
+1. Membership configuration establishes trusted identities and authorization rules; permission depends on policy, not mere network reachability.
+2. Endorsers simulate and endorse results under policy; orderers establish transaction order and produce blocks.
+3. No. Peer validation decides whether an ordered transaction may change world state. Inspect commit validity.
+4. A conflicting committed update can invalidate the later simulation's read versions, depending on the conflict; inspect validation status.
+5. World state supplies current key/value state, while ledger history records transactions and validation history.
+6. Submission and successful commit are distinct. Track transaction ID and validation/commit status before reporting success.
+7. Failure when required endorsement is missing and acceptance when all necessary policy conditions are satisfied, plus resulting state evidence.
+8. No. Design channel membership, private-data sharing and app authorization for intended disclosure boundaries.
+
+### Distinctions to retain
+
+- Identity, endorsement, ordering and validation are distinct.
+- A committed block is not proof that every enclosed transaction changed state.
+- World state, ledger history and application confirmation answer different questions.
+
+Readiness evidence: narrate the transaction path and identify the evidence for one policy failure and one conflict.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

@@ -116,6 +116,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied search and observability decisions
+
+The published blueprint is available, but **VERIFY CURRENT:** the Linux Foundation exam page says purchase opened November 24, 2026 and scheduling does not open until the end of January 2027. Do not confuse purchase with a currently schedulable exam. Use [OpenSearch documentation](https://docs.opensearch.org/latest/) for technical learning. Consider a fictional support platform indexing articles and application logs.
+
+| Requirement | Design | Evidence |
+|---|---|---|
+| Search exact error codes | Appropriate exact-value field/matching rather than tokenized text alone | representative known-item tests and mapping |
+| Find paraphrased questions | vector retrieval or hybrid strategy where appropriate | labeled relevance examples, latency and failure analysis |
+| Investigate log spike | ingest timestamped, structured documents and aggregate by service/severity | ingestion errors, time window, relevant dashboard |
+| Preserve availability | plan primary shards, replicas, node placement and resources | allocation health and recovery observation |
+| Restore deleted data | snapshot and tested restore | recovered data and documented recovery time; replica is not backup |
+| Enforce tenant access | roles and appropriate index/document boundaries | allowed query and prohibited tenant query |
+
+### Tabletop: relevance and ingestion regression
+
+Create five fictional support documents with titles, error codes, body text and service names. Define exact-code and paraphrase queries, and prelabel two relevant results for each. Compare lexical retrieval to a supported vector/hybrid method; if a new method improves one query but worsens the other, report results rather than claiming universal improvement. Next assume a log pipeline rejects documents because the timestamp format changes; inspect pipeline errors and mapping, correct the source and re-ingest a known fixture. Ensure one permitted and one denied search identity. Finally sketch restore of deleted test data from a snapshot, separate from cluster replica health.
+
+**VERIFY CURRENT:** search plugins, mappings, ingestion APIs and security configuration depend on release. Tabletop not executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Why use an exact-value field for an error code rather than assuming full-text analysis is suitable?
+2. What evidence can compare lexical and semantic retrieval for a query set?
+3. Does relevant retrieved content guarantee a grounded generated answer?
+4. Log dashboards suddenly show no new events. Which stages should you inspect?
+5. What is the purpose of replicas compared with a snapshot?
+6. Why does a healthy index still not prove a tenant's query is authorized?
+7. Why inspect mappings before retrying rejected records?
+8. How should a search team decide if hybrid retrieval is better?
+
+### Answer checkpoints
+
+1. Tokenization may split or normalize the code. Choose compatible mapping/query behavior and confirm exact expected results.
+2. A representative query set with judged relevant documents, ranking metrics and latency/error measurements.
+3. No. Generation can misinterpret or invent information; validate grounding, citations and access controls.
+4. Source emission, collection, transport, pipeline processing/indexing, timestamps, filters and display configuration. Faults can occur at any stage.
+5. Replicas support availability and redundancy, whereas snapshots enable recovery from separate stored point-in-time data. Test restores.
+6. Cluster/index health describes availability; access policy still determines permitted queries and data.
+7. Type/format conflicts may repeatedly fail on replay. Correct the interpretation and verify successful ingestion using a known fixture.
+8. Evaluate agreed relevance, latency, cost and failure criteria across representative exact and semantic use cases, not just one favorable example.
+
+### Distinctions to retain
+
+- Exact matching versus text analysis versus vector similarity.
+- Ingestion acceptance versus searchable document versus dashboard display.
+- Replication versus snapshot recovery; index health versus access enforcement.
+
+Readiness evidence: explain retrieval and pipeline failure paths; treat the exam scheduling date as unconfirmed until the official page changes.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |
