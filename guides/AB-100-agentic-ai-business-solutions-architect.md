@@ -1157,8 +1157,6 @@ Before declaring readiness, explain three additional implementation traps: maker
 | Microsoft 365 agent vs Copilot Studio vs Foundry | Productivity host versus low-code orchestration versus code-first Azure control |
 | MCP vs A2A | Agent-to-tool/resource protocol versus agent-to-agent collaboration |
 | Model quality vs business value | Output performance versus measurable process/organizational outcome |
-| ROI vs payback vs TCO | Net return relative to cost versus time to recover investment versus lifecycle cost |
-| Cost per request vs per successful outcome | Divide total applicable spend by all attempts versus verified successes |
 | Monitoring vs evaluation vs audit | Operational state versus quality judgment versus accountable evidence |
 | Prompt test vs end-to-end test | Model interaction versus complete process, data, integration, and human path |
 | Environment variable vs secret | Deploy-time configuration reference versus protected credential material |
