@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "episode.mp3",
   "mp3_sha256": "900376f9eef48300a7447e9ca64b68738e9782ea9e50ba399657a72b95f611be",
-  "package_manifest_sha256": "5e8621805c41633b7a7cf4800605dad8ff658ed02ab9d6ea5caebfbf1e535e7b",
+  "package_manifest_sha256": "2c85dc71f7b26d4c80fb9b667b0eb3d2ed30e2ae3c6f3333b45841e1683411d1",
   "script_sha256": "6de74c826eb667126c7e4707265c68656ddd92583de35e010a4dbd7bcbbcdcc6",
   "transcript_sha256": "cc0ed9c8fd1947b5a3abfcacddbf8e467e6e608095ced5ad4e737b7fc931aa97",
   "duration_seconds": 703.2338,
@@ -89,5 +89,10 @@
     "date": "2026-12-20",
     "original_package_manifest_sha256": "6447cef1c74ac17c97c44be7d9bd7b188e92517025613dee4fa2b71df9dbc76c",
     "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
+  },
+  "catalog_reconciliation": {
+    "date": "2026-12-30",
+    "original_package_manifest_sha256": "5e8621805c41633b7a7cf4800605dad8ff658ed02ab9d6ea5caebfbf1e535e7b",
+    "scope": "Source catalog and health only; exact artifact, script, transcript and MP3 integrity checked. No new listening or human review."
   }
 }

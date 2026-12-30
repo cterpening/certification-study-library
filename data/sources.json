@@ -82591,7 +82591,8 @@
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
-        "OKADM1"
+        "OKADM1",
+        "OKPRO1"
       ],
       "notes": "Selected concepts for OKADM1. Verify version and implementation details before use."
     },
@@ -82619,7 +82620,8 @@
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
-        "OKADM1"
+        "OKADM1",
+        "OKPRO1"
       ],
       "notes": "Selected concepts for OKADM1. Verify version and implementation details before use."
     },
@@ -82647,7 +82649,8 @@
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
-        "OKADM1"
+        "OKADM1",
+        "OKPRO1"
       ],
       "notes": "Selected concepts for OKADM1. Verify version and implementation details before use."
     },
@@ -82661,7 +82664,8 @@
       "access_model": "public",
       "last_checked": "2026-12-21",
       "supported_exams": [
-        "OKADM1"
+        "OKADM1",
+        "OKWF1"
       ],
       "notes": "Selected concepts for OKADM1. Verify version and implementation details before use."
     },
@@ -119739,6 +119743,563 @@
         "AB-330"
       ],
       "notes": "Check label generation and routing."
+    },
+    {
+      "id": "openai-developer-course-catalog",
+      "title": "Developer training course catalog",
+      "url": "https://developers.openai.com/training/courses",
+      "publisher": "OpenAI",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [],
+      "notes": "Public 14-course catalog confirms roles and practical focus; displayed duration differs from Help Center estimates; official course titles vary slightly for Codex scale. Not certification scope."
+    },
+    {
+      "id": "openai-agents-overview",
+      "title": "OpenAI agent runtime options",
+      "url": "https://developers.openai.com/api/docs/guides/agents",
+      "publisher": "OpenAI",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [],
+      "notes": "First-party runtime distinctions and state/tool ownership. Verify current availability; no formal credential scope."
+    },
+    {
+      "id": "openai-migrate-evals",
+      "title": "Migrate from OpenAI Evals",
+      "url": "https://developers.openai.com/api/docs/guides/evals",
+      "publisher": "OpenAI",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [],
+      "notes": "Explicitly documents legacy Evals API/dashboard shutdown Nov 30, 2026 and migration to Promptfoo. Keep historic course references distinct from current implementation."
+    },
+    {
+      "id": "openai-evaluation-best-practices",
+      "title": "Evaluation best practices",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "publisher": "OpenAI",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [],
+      "notes": "Defines representative testing, before/after comparisons, explicit criteria and human calibration. No certification scope."
+    },
+    {
+      "id": "openai-promptfoo-evals",
+      "title": "Run and compare Promptfoo evals",
+      "url": "https://developers.openai.com/api/docs/guides/promptfoo-evals",
+      "publisher": "OpenAI",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [],
+      "notes": "First-party descriptions of representative tests, assertions/rubrics and result comparisons; paid model calls and upload settings must be verified. No lab run."
+    },
+    {
+      "id": "openai-retrieval-guide",
+      "title": "Retrieval",
+      "url": "https://developers.openai.com/api/docs/guides/retrieval",
+      "publisher": "OpenAI",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [],
+      "notes": "Confirms semantic search and vector stores. Application authorization design is independent practice; no live exercise."
+    },
+    {
+      "id": "openai-latency-optimization",
+      "title": "Latency optimization",
+      "url": "https://developers.openai.com/api/docs/guides/latency-optimization",
+      "publisher": "OpenAI",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [],
+      "notes": "Explains first-token and end-to-end latency and percentile comparisons; fictional numbers in companion are not provider metrics."
+    },
+    {
+      "id": "openai-codex-agents-md",
+      "title": "Custom instructions with AGENTS.md",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+      "publisher": "OpenAI",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [],
+      "notes": "First-party instruction discovery and precedence; check current surface and configuration."
+    },
+    {
+      "id": "openai-build-skills",
+      "title": "Build skills",
+      "url": "https://learn.chatgpt.com/docs/build-skills",
+      "publisher": "OpenAI",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [],
+      "notes": "First-party skills packaging and required metadata. Product execution not tested."
+    },
+    {
+      "id": "openai-codex-sandbox",
+      "title": "Sandbox",
+      "url": "https://learn.chatgpt.com/docs/sandboxing",
+      "publisher": "OpenAI",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [],
+      "notes": "First-party documentation separates sandbox from approval policy; controls vary by execution surface."
+    },
+    {
+      "id": "anthropic-academy-build-mcp-server",
+      "title": "Build an MCP server",
+      "url": "https://academy.claude.com/courses/build-an-mcp-server",
+      "publisher": "Anthropic Claude Academy",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "CCDV-F"
+      ],
+      "notes": "Public course recommended by Claude Academy as replacement for retiring Introduction to Model Context Protocol; 13 lessons and 2.5h estimated, sign-in to save progress. Not partner certification. No official retirement date available."
+    },
+    {
+      "id": "okta-auth0-actions-trigger-reference",
+      "title": "Auth0 Action triggers",
+      "url": "https://auth0.com/docs/customize/actions/explore-triggers",
+      "publisher": "Auth0",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "ADEV1"
+      ],
+      "notes": "Describes event triggers, including Post-Login and machine-to-machine; original exercise does not claim coverage of any specific assessment."
+    },
+    {
+      "id": "okta-auth0-authorization-flows",
+      "title": "Auth0 authentication and authorization flows",
+      "url": "https://auth0.com/docs/get-started/authentication-and-authorization-flow",
+      "publisher": "Auth0",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "ADEV1"
+      ],
+      "notes": "Explains supported authentication and authorization flows; match client trust and current SDK guidance."
+    },
+    {
+      "id": "okta-auth0-pkce-flow",
+      "title": "Auth0 Authorization Code Flow with PKCE",
+      "url": "https://auth0.com/docs/get-started/authentication-and-authorization-flow/authorization-code-flow-with-pkce",
+      "publisher": "Auth0",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "ADEV1"
+      ],
+      "notes": "Public client security and verifier/challenge behavior; verify actual SDK/config."
+    },
+    {
+      "id": "okta-auth0-organization-tokens",
+      "title": "Auth0 organization tokens",
+      "url": "https://auth0.com/docs/manage-users/organizations/using-tokens",
+      "publisher": "Auth0",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "ADEV1"
+      ],
+      "notes": "Organization context and validation in tokens; tenant entitlements and specific token claims need current confirmation."
+    },
+    {
+      "id": "okta-auth0-validate-access-tokens",
+      "title": "Validate Auth0 access tokens",
+      "url": "https://auth0.com/docs/secure/tokens/access-tokens/validate-access-tokens",
+      "publisher": "Auth0",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "ADEV1"
+      ],
+      "notes": "API signature, standard claims, audience and scope checks; object authorization is an application design responsibility."
+    },
+    {
+      "id": "okta-authorization-servers",
+      "title": "Okta authorization servers",
+      "url": "https://developer.okta.com/docs/concepts/auth-servers/",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKDEV1",
+        "OKTA-TECHNICAL-ARCHITECT"
+      ],
+      "notes": "Org and custom authorization server boundaries; verify current package/entitlement."
+    },
+    {
+      "id": "okta-event-hooks",
+      "title": "Okta event hooks",
+      "url": "https://developer.okta.com/docs/concepts/event-hooks/",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKDEV1"
+      ],
+      "notes": "Asynchronous event notifications and secure delivery expectations, distinct from inline hooks."
+    },
+    {
+      "id": "okta-inline-hooks",
+      "title": "Okta inline hooks",
+      "url": "https://developer.okta.com/docs/concepts/inline-hooks/",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKDEV1"
+      ],
+      "notes": "Inline hook extensibility and error handling; verify hook-specific behavior before coding."
+    },
+    {
+      "id": "okta-validate-access-tokens",
+      "title": "Validate Okta access tokens",
+      "url": "https://developer.okta.com/docs/guides/validate-access-tokens/main/",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKDEV1"
+      ],
+      "notes": "Only Okta consumes org-server access tokens; custom resource API validation uses expected signing keys, issuer and audience."
+    },
+    {
+      "id": "okta-core-api-overview",
+      "title": "Core Okta API",
+      "url": "https://developer.okta.com/docs/reference/core-okta-api/",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKDEV1"
+      ],
+      "notes": "Authentication, pagination, rate limits and request evidence; actual SDK behavior not tested."
+    },
+    {
+      "id": "okta-oag-reference-architectures",
+      "title": "Access Gateway reference architectures",
+      "url": "https://help.okta.com/oag/en-us/Content/Topics/Access-Gateway/ref-architectures.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKAG3",
+        "OKTA-TECHNICAL-ARCHITECT"
+      ],
+      "notes": "Official deployment patterns across network placement and redundancy needs."
+    },
+    {
+      "id": "okta-oag-high-availability",
+      "title": "Access Gateway high availability",
+      "url": "https://help.okta.com/oag/en-us/content/topics/access-gateway/about-high-availability.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKAG3"
+      ],
+      "notes": "Describes admin node and propagation to workers; no live cluster test."
+    },
+    {
+      "id": "okta-oag-header-app",
+      "title": "Create a header-based Access Gateway application",
+      "url": "https://help.okta.com/oag/en-us/content/topics/access-gateway/add-generic-header-app-oapp.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKAG3"
+      ],
+      "notes": "Supported header app configuration, backend resources and health checks; no actual gateway configuration."
+    },
+    {
+      "id": "okta-configure-idp-routing",
+      "title": "Configure Identity Provider routing rules",
+      "url": "https://help.okta.com/oie/en-us/Content/Topics/Security/configure-routing-rules.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKCON1"
+      ],
+      "notes": "OIE routing conditions/default rule; exact UI, early access options and current tenant behavior need verification."
+    },
+    {
+      "id": "okta-prioritize-profile-sources",
+      "title": "Prioritize Okta profile sources",
+      "url": "https://help.okta.com/oie/en-us/Content/topics/users-groups-profiles/usgp-prioritize-profile-source.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKCON1",
+        "OKTA-TECHNICAL-ARCHITECT"
+      ],
+      "notes": "Setting priority supports attribute-level sourcing; verify configured source ownership before writes."
+    },
+    {
+      "id": "okta-oig-campaigns",
+      "title": "Okta Identity Governance campaigns",
+      "url": "https://help.okta.com/oie/en-us/content/Topics/identity-governance/access-certification/campaigns.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKCON1"
+      ],
+      "notes": "Campaign scope/reviews and current feature-dependent remediation behavior."
+    },
+    {
+      "id": "okta-custom-admin-roles",
+      "title": "Use custom admin roles",
+      "url": "https://help.okta.com/oie/en-us/content/topics/security/custom-admin-role/about-creating-custom-admin-roles.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKCON1"
+      ],
+      "notes": "Admin/role/resource-set components and constrained assignments; verify product-specific role availability."
+    },
+    {
+      "id": "okta-workflows-helper-flows",
+      "title": "Okta Workflows helper flows",
+      "url": "https://help.okta.com/wf/en-us/content/Topics/Workflows/learn/about-helper-flows.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKWF1"
+      ],
+      "notes": "Helper flows, typed inputs and list processing; exercise does not require actual connectors."
+    },
+    {
+      "id": "okta-workflows-card-error-handling",
+      "title": "Set error handling for cards",
+      "url": "https://help.okta.com/wf/en-us/content/topics/workflows/build/set-error-handling.htm",
+      "publisher": "Okta",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "OKWF1"
+      ],
+      "notes": "Per-card error behavior, specific automatic retry conditions and helper handling; unknown outcomes need independent reconciliation."
+    },
+    {
+      "id": "panw-panw-idira-pam-sh-datasheet",
+      "title": "Palo Alto Networks Certified Privileged Access Manager Self-Hosted Analyst public datasheet NOV2026",
+      "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/pam-sh-analyst-datasheet.pdf",
+      "publisher": "Palo Alto Networks",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "PANW-IDIRA-PAM-SH"
+      ],
+      "notes": "Issuer-linked current November 2026 weighted exam domains, verified from public PDF pages 2–3. Seven domains; technical implementation details remain version-sensitive. Supplemental current issuer objective/delivery evidence; canonical monitored source retained."
+    },
+    {
+      "id": "panw-panw-epm-engineer-datasheet",
+      "title": "Palo Alto Networks Certified Endpoint Privilege Manager Engineer public datasheet NOV2026",
+      "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/epm-engineer-datasheet.pdf",
+      "publisher": "Palo Alto Networks",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "PANW-EPM-ENGINEER"
+      ],
+      "notes": "Issuer-linked current November 2026 weighted exam domains, verified visually from public PDF pages 2–3 (text extraction was empty). Four domains, with identical titles for domains 3 and 4; retain that issuer wording and distinguish the latter by its reporting/catalog subtopics. Supplemental current issuer objective/delivery evidence; canonical monitored source retained."
+    },
+    {
+      "id": "panw-panw-iam-engineer-datasheet",
+      "title": "Palo Alto Networks Certified Identity and Access Management Engineer public datasheet NOV2026",
+      "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/iam-engineer-datasheet.pdf",
+      "publisher": "Palo Alto Networks",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "PANW-IAM-ENGINEER"
+      ],
+      "notes": "Issuer-linked current November 2026 weighted exam domains, verified visually from public PDF pages 2–3 (text extraction was empty). Seven domains; session security is explicitly covered. Product implementation details remain version-sensitive. Supplemental current issuer objective/delivery evidence; canonical monitored source retained."
+    },
+    {
+      "id": "ncp-mca-ebg-75",
+      "title": "NCP-MCA 7.5 official Exam Blueprint Guide",
+      "url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-mca.pdf",
+      "publisher": "Nutanix",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "NCP-MCA"
+      ],
+      "notes": "Current 7.5 EBG (75 multiple-choice/multiple-response, 120 min, English/Japanese, remote/in-person); no beta wording; pricing line says 7.6, verify contract. Supplemental current issuer objective/delivery evidence; canonical monitored source retained."
+    },
+    {
+      "id": "ncp-db-ebg-75",
+      "title": "NCP-DB 7.5 official Exam Blueprint Guide",
+      "url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-db.pdf",
+      "publisher": "Nutanix",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "NCP-DB"
+      ],
+      "notes": "Current PDF document title Live EBG 22October2026; 7.5, 50 multiple-choice/multiple-response vs detail page 75, 120 min. Preserve discrepancy. Supplemental current issuer objective/delivery evidence; canonical monitored source retained."
+    },
+    {
+      "id": "ncp-cn-ebg-75",
+      "title": "NCP-CN 7.5 official Exam Blueprint Guide",
+      "url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-cn.pdf",
+      "publisher": "Nutanix",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "NCP-CN"
+      ],
+      "notes": "Current 7.5 EBG, 75 multiple-choice/multiple-response, 120 min, standard delivery, no beta wording; individual booking not verified. Supplemental current issuer objective/delivery evidence; canonical monitored source retained."
+    },
+    {
+      "id": "ncp-ai-ebg-75",
+      "title": "NCP-AI 7.5 official Exam Blueprint Guide",
+      "url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-ai.pdf",
+      "publisher": "Nutanix",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "NCP-AI"
+      ],
+      "notes": "Current 7.5 EBG, 75 multiple-choice/multiple-response, 120 min, no beta wording; pricing line references older 6.10. Supplemental current issuer objective/delivery evidence; canonical monitored source retained."
+    },
+    {
+      "id": "ncm-mci-ebg-75",
+      "title": "NCM-MCI 7.5 official Exam Blueprint Guide",
+      "url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncm-mci.pdf",
+      "publisher": "Nutanix",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "NCM-MCI"
+      ],
+      "notes": "Current 7.5 PDF title 20260910, no beta wording, 17 live-lab scenarios vs HTML 16–20; 180 min. Individual booking and exact count not verified. Supplemental current issuer objective/delivery evidence; canonical monitored source retained."
+    },
+    {
+      "id": "ncp-db-official-current-detail",
+      "title": "NCP-DB official current 7.5 detail page",
+      "url": "https://www.nutanix.com/en_sg/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-database-automation",
+      "publisher": "Nutanix",
+      "authority_class": 1,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "NCP-DB"
+      ],
+      "notes": "Clean canonical current detail; legacy v6-10 URL redirects here, public 7.5 objectives and 75 question claim conflicts with current EBG 50. Supplemental current issuer objective/delivery evidence; canonical monitored source retained."
+    },
+    {
+      "id": "ncp-db-75-launch",
+      "title": "NCP-DB Version 7 launch announcement",
+      "url": "https://next.nutanix.com/education-blog-153/validate-your-nutanix-database-skills-with-ncp-db-version-7-45763",
+      "publisher": "Nutanix University",
+      "authority_class": 1,
+      "source_type": "official-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "NCP-DB"
+      ],
+      "notes": "Aug 4 2026 issuer education announcement confirms exam 7.5 scheduling, appointments Sep 1 2026. Personal booking not checked."
+    },
+    {
+      "id": "cccs-ciem-product-overview",
+      "title": "CrowdStrike Cloud Infrastructure Entitlement Management overview",
+      "url": "https://www.crowdstrike.com/en-us/platform/cloud-security/ciem/",
+      "publisher": "CrowdStrike",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-30",
+      "supported_exams": [
+        "CCCS"
+      ],
+      "notes": "First-party CIEM product overview, directly read for entitlement study context; no current product UI or lab verification."
     }
   ]
 }

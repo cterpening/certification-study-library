@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/source-health.schema.json",
   "schema_version": 1,
-  "generated_on": "2026-12-29",
+  "generated_on": "2026-12-30",
   "sources": [
     {
       "id": "1z0-1067-26-blueprint",
@@ -8328,6 +8328,28 @@
         "8 hr"
       ],
       "signal_fingerprint": "d0e02ad6ee26e1ffc16446c8c15318ef47e99e2eeb3195285615506681126cf4",
+      "error": ""
+    },
+    {
+      "id": "anthropic-academy-build-mcp-server",
+      "url": "https://academy.claude.com/courses/build-an-mcp-server",
+      "checked_at": "2026-12-30T16:50:14+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://academy.claude.com/courses/build-an-mcp-server",
+      "content_type": "text/html",
+      "page_title": "Build an MCP server · Claude Academy",
+      "canonical_url": "https://academy.claude.com/courses/build-an-mcp-server",
+      "duration_signals": [
+        "10 min",
+        "11 min",
+        "12 min",
+        "15 min",
+        "2.5 hr",
+        "7 min",
+        "8 min"
+      ],
+      "signal_fingerprint": "613424c0d3750a590224e85966c48f53f20e2639587a6a32c30d92545dfb5f1b",
       "error": ""
     },
     {
@@ -28041,6 +28063,20 @@
         "PT26H"
       ],
       "signal_fingerprint": "a3cee90efe1243d04dfdab775bffa015fea1416752e2479fe7a0b9fc511bbbac",
+      "error": ""
+    },
+    {
+      "id": "cccs-ciem-product-overview",
+      "url": "https://www.crowdstrike.com/en-us/platform/cloud-security/ciem/",
+      "checked_at": "2026-12-30T16:50:25+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.crowdstrike.com/en-us/platform/cloud-security/ciem/",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "CrowdStrike Falcon® Cloud Security: Streamline Cloud Entitlements",
+      "canonical_url": "https://www.crowdstrike.com/en-us/platform/cloud-security/ciem/",
+      "duration_signals": [],
+      "signal_fingerprint": "d1fa4be66f807be6a0b71b1ae28064a3032e67b75009a9fda9c53c862ab58609",
       "error": ""
     },
     {
@@ -81664,6 +81700,20 @@
       "error": ""
     },
     {
+      "id": "ncm-mci-ebg-75",
+      "url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncm-mci.pdf",
+      "checked_at": "2026-12-30T16:50:23+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncm-mci.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
       "id": "ncm-mci-official-exam",
       "url": "https://www.nutanix.com/support-services/training-certification/certifications/certification-details-ncm-mci",
       "checked_at": "2026-12-23T07:45:38+00:00",
@@ -81691,6 +81741,20 @@
       "canonical_url": "https://portal.nutanix.com/page/documents/details?targetId=Prism-Central-Guide-vpc_7_6%3Aportal-full-page-view-html",
       "duration_signals": [],
       "signal_fingerprint": "bf22121501f135ac1c63d6b4018c88097294166fb53f40aed22a9473c701aa8f",
+      "error": ""
+    },
+    {
+      "id": "ncp-ai-ebg-75",
+      "url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-ai.pdf",
+      "checked_at": "2026-12-30T16:50:23+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-ai.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
       "error": ""
     },
     {
@@ -81832,6 +81896,20 @@
       "error": ""
     },
     {
+      "id": "ncp-cn-ebg-75",
+      "url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-cn.pdf",
+      "checked_at": "2026-12-30T16:50:23+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-cn.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
       "id": "ncp-cn-learning-resource",
       "url": "https://www.nutanix.com/en_gb/support-services/training-certification/training/course-details-nutanix-kubernetes-platform-administration",
       "checked_at": "2026-12-24T13:47:12+00:00",
@@ -81878,6 +81956,34 @@
       "error": ""
     },
     {
+      "id": "ncp-db-75-launch",
+      "url": "https://next.nutanix.com/education-blog-153/validate-your-nutanix-database-skills-with-ncp-db-version-7-45763",
+      "checked_at": "2026-12-30T16:50:25+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://next.nutanix.com/education-blog-153/validate-your-nutanix-database-skills-with-ncp-db-version-7-45763",
+      "content_type": "text/html; charset=UTF-8",
+      "page_title": "Validate Your Nutanix Database Skills with NCP-DB Version 7 | Nutanix Community",
+      "canonical_url": "https://next.nutanix.com/education-blog-153/validate-your-nutanix-database-skills-with-ncp-db-version-7-45763",
+      "duration_signals": [],
+      "signal_fingerprint": "807423ea7f3db7de323e0bdcb0dea5cce34ee011c845915d43fe6946ba279221",
+      "error": ""
+    },
+    {
+      "id": "ncp-db-ebg-75",
+      "url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-db.pdf",
+      "checked_at": "2026-12-30T16:50:23+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-db.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
       "id": "ncp-db-learning-resource",
       "url": "https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-database-management-and-automation",
       "checked_at": "2026-12-23T07:45:39+00:00",
@@ -81891,6 +81997,22 @@
         "16 hours"
       ],
       "signal_fingerprint": "b2f51bf643e76b7230c08a941aa7a4b51867f3f6372ed0fe084c4616df341339",
+      "error": ""
+    },
+    {
+      "id": "ncp-db-official-current-detail",
+      "url": "https://www.nutanix.com/en_sg/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-database-automation",
+      "checked_at": "2026-12-30T16:50:24+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.nutanix.com/en_sg/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-database-automation",
+      "content_type": "text/html;charset=utf-8",
+      "page_title": "Nutanix Certified Professional - Database Automation (NCP-DB)",
+      "canonical_url": "https://www.nutanix.com/en_sg/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-database-automation",
+      "duration_signals": [
+        "120 minutes"
+      ],
+      "signal_fingerprint": "ed12ca6d620ba65a5126767f7e2817f105fb3dfd4ba26911cb765ed0e02cf48b",
       "error": ""
     },
     {
@@ -81962,6 +82084,20 @@
       "status": "ok",
       "http_status": 200,
       "final_url": "https://www.nutanix.com/content/dam/nutanix/en/resources/misc/sko-daas-definitive-guide.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
+      "id": "ncp-mca-ebg-75",
+      "url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-mca.pdf",
+      "checked_at": "2026-12-30T16:50:23+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-mca.pdf",
       "content_type": "application/pdf",
       "page_title": "",
       "canonical_url": "",
@@ -88124,6 +88260,219 @@
       "error": ""
     },
     {
+      "id": "okta-auth0-actions-trigger-reference",
+      "url": "https://auth0.com/docs/customize/actions/explore-triggers",
+      "checked_at": "2026-12-30T16:50:14+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://auth0.com/docs/customize/actions/explore-triggers",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Actions Trigger Reference - Auth0 Docs",
+      "canonical_url": "https://auth0.com/docs/customize/actions/explore-triggers",
+      "duration_signals": [],
+      "signal_fingerprint": "980b06d8f6e24541349ca186b71c76acdee8223f8c377169754efd207e13b14d",
+      "error": ""
+    },
+    {
+      "id": "okta-auth0-authorization-flows",
+      "url": "https://auth0.com/docs/get-started/authentication-and-authorization-flow",
+      "checked_at": "2026-12-30T16:50:16+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://auth0.com/docs/get-started/authentication-and-authorization-flow",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Authentication and Authorization Flows - Auth0 Docs",
+      "canonical_url": "https://auth0.com/docs/get-started/authentication-and-authorization-flow",
+      "duration_signals": [],
+      "signal_fingerprint": "178598daefb0b051793e9288d5f78b27919255f8f59e54915a2f7d024518be0c",
+      "error": ""
+    },
+    {
+      "id": "okta-auth0-organization-tokens",
+      "url": "https://auth0.com/docs/manage-users/organizations/using-tokens",
+      "checked_at": "2026-12-30T16:50:17+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://auth0.com/docs/manage-users/organizations/using-tokens",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Work with Tokens and Organizations - Auth0 Docs",
+      "canonical_url": "https://auth0.com/docs/manage-users/organizations/using-tokens",
+      "duration_signals": [],
+      "signal_fingerprint": "704b88819832ce4da56405e88b676d76e9b03ac6a007d8d6cb9f1f4fd2fee56d",
+      "error": ""
+    },
+    {
+      "id": "okta-auth0-pkce-flow",
+      "url": "https://auth0.com/docs/get-started/authentication-and-authorization-flow/authorization-code-flow-with-pkce",
+      "checked_at": "2026-12-30T16:50:16+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://auth0.com/docs/get-started/authentication-and-authorization-flow/authorization-code-flow-with-pkce",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Authorization Code Flow with Proof Key for Code Exchange (PKCE) - Auth0 Docs",
+      "canonical_url": "https://auth0.com/docs/get-started/authentication-and-authorization-flow/authorization-code-flow-with-pkce",
+      "duration_signals": [],
+      "signal_fingerprint": "130048b6c91f611da2bfa661312f87348fbbbbf11d708792e4463a9c72951b3c",
+      "error": ""
+    },
+    {
+      "id": "okta-auth0-validate-access-tokens",
+      "url": "https://auth0.com/docs/secure/tokens/access-tokens/validate-access-tokens",
+      "checked_at": "2026-12-30T16:50:17+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://auth0.com/docs/secure/tokens/access-tokens/validate-access-tokens",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Validate Access Tokens - Auth0 Docs",
+      "canonical_url": "https://auth0.com/docs/secure/tokens/access-tokens/validate-access-tokens",
+      "duration_signals": [],
+      "signal_fingerprint": "63aff98ee36c45abc7a70cc7db8bce1e06ee602f553b93e425d189ef0c3ba9f9",
+      "error": ""
+    },
+    {
+      "id": "okta-authorization-servers",
+      "url": "https://developer.okta.com/docs/concepts/auth-servers/",
+      "checked_at": "2026-12-30T16:50:17+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developer.okta.com/docs/concepts/auth-servers/",
+      "content_type": "text/html",
+      "page_title": "Authorization servers | Okta DeveloperOkta Dev",
+      "canonical_url": "https://developer.okta.com/docs/concepts/auth-servers/",
+      "duration_signals": [],
+      "signal_fingerprint": "564f39530d1c14dfa73653b6de0548b876a51eef951658de31b620697ffa4aa8",
+      "error": ""
+    },
+    {
+      "id": "okta-configure-idp-routing",
+      "url": "https://help.okta.com/oie/en-us/Content/Topics/Security/configure-routing-rules.htm",
+      "checked_at": "2026-12-30T16:50:19+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.okta.com/oie/en-us/Content/Topics/Security/configure-routing-rules.htm",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Configure identity provider routing rules",
+      "canonical_url": "https://help.okta.com/oie/en-us/content/topics/security/configure-routing-rules.htm",
+      "duration_signals": [],
+      "signal_fingerprint": "9e236a3ba20e88a821ef265dd315038466ff055198ebc8dae656cef7e479ac7a",
+      "error": ""
+    },
+    {
+      "id": "okta-core-api-overview",
+      "url": "https://developer.okta.com/docs/reference/core-okta-api/",
+      "checked_at": "2026-12-30T16:50:18+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developer.okta.com/docs/reference/core-okta-api/",
+      "content_type": "text/html",
+      "page_title": "Core Okta API | Okta DeveloperOkta Dev",
+      "canonical_url": "https://developer.okta.com/docs/reference/core-okta-api/",
+      "duration_signals": [],
+      "signal_fingerprint": "434e62ed36370efcbe6400785ad195bf1a7e596d11d3c5c68d608782566d290b",
+      "error": ""
+    },
+    {
+      "id": "okta-custom-admin-roles",
+      "url": "https://help.okta.com/oie/en-us/content/topics/security/custom-admin-role/about-creating-custom-admin-roles.htm",
+      "checked_at": "2026-12-30T16:50:21+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.okta.com/oie/en-us/content/topics/security/custom-admin-role/about-creating-custom-admin-roles.htm",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Use custom admin roles",
+      "canonical_url": "https://help.okta.com/oie/en-us/content/topics/security/custom-admin-role/about-creating-custom-admin-roles.htm",
+      "duration_signals": [],
+      "signal_fingerprint": "34e76378df0f282178156b8a46fe0ce3b25900d7b916c4ab01132182b476ae5f",
+      "error": ""
+    },
+    {
+      "id": "okta-event-hooks",
+      "url": "https://developer.okta.com/docs/concepts/event-hooks/",
+      "checked_at": "2026-12-30T16:50:17+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developer.okta.com/docs/concepts/event-hooks/",
+      "content_type": "text/html",
+      "page_title": "Event hooks concepts | Okta DeveloperOkta Dev",
+      "canonical_url": "https://developer.okta.com/docs/concepts/event-hooks/",
+      "duration_signals": [
+        "24 hours",
+        "60 minutes"
+      ],
+      "signal_fingerprint": "0b8688e0b9b7bf903fd620c7a31de66f9a83a29d9ef07a883fa847af83e7b32b",
+      "error": ""
+    },
+    {
+      "id": "okta-inline-hooks",
+      "url": "https://developer.okta.com/docs/concepts/inline-hooks/",
+      "checked_at": "2026-12-30T16:50:18+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developer.okta.com/docs/concepts/inline-hooks/",
+      "content_type": "text/html",
+      "page_title": "Inline hooks | Okta DeveloperOkta Dev",
+      "canonical_url": "https://developer.okta.com/docs/concepts/inline-hooks/",
+      "duration_signals": [],
+      "signal_fingerprint": "0262b9eed3bfabb9bae53610d0dbf1783102ab023ce3e04501929da78aac118b",
+      "error": ""
+    },
+    {
+      "id": "okta-oag-header-app",
+      "url": "https://help.okta.com/oag/en-us/content/topics/access-gateway/add-generic-header-app-oapp.htm",
+      "checked_at": "2026-12-30T16:50:19+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.okta.com/oag/en-us/content/topics/access-gateway/add-generic-header-app-oapp.htm",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Create the application in Access Gateway",
+      "canonical_url": "https://help.okta.com/oag/en-us/content/topics/access-gateway/add-generic-header-app-oapp.htm",
+      "duration_signals": [],
+      "signal_fingerprint": "f73ba2466621ae1d1dccb483092ba023c260c85c8cfffd8c339e8f706f0a5d99",
+      "error": ""
+    },
+    {
+      "id": "okta-oag-high-availability",
+      "url": "https://help.okta.com/oag/en-us/content/topics/access-gateway/about-high-availability.htm",
+      "checked_at": "2026-12-30T16:50:19+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.okta.com/oag/en-us/content/topics/access-gateway/about-high-availability.htm",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "High availability",
+      "canonical_url": "https://help.okta.com/oag/en-us/content/topics/access-gateway/about-high-availability.htm",
+      "duration_signals": [],
+      "signal_fingerprint": "d5fdbc7c9d64e997173b1526fbc79ff243665f1615645829398279929fe4742a",
+      "error": ""
+    },
+    {
+      "id": "okta-oag-reference-architectures",
+      "url": "https://help.okta.com/oag/en-us/Content/Topics/Access-Gateway/ref-architectures.htm",
+      "checked_at": "2026-12-30T16:50:18+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.okta.com/oag/en-us/Content/Topics/Access-Gateway/ref-architectures.htm",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Reference architectures",
+      "canonical_url": "https://help.okta.com/oag/en-us/content/topics/access-gateway/ref-architectures.htm",
+      "duration_signals": [],
+      "signal_fingerprint": "6363f6384166c125ec8bd3c10d8f0907d85d64eb1f5db120d5d23a39a292e575",
+      "error": ""
+    },
+    {
+      "id": "okta-oig-campaigns",
+      "url": "https://help.okta.com/oie/en-us/content/Topics/identity-governance/access-certification/campaigns.htm",
+      "checked_at": "2026-12-30T16:50:20+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.okta.com/oie/en-us/content/Topics/identity-governance/access-certification/campaigns.htm",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Campaigns",
+      "canonical_url": "https://help.okta.com/oie/en-us/content/topics/identity-governance/access-certification/campaigns.htm",
+      "duration_signals": [],
+      "signal_fingerprint": "a6563339938458cc6ea525cb602c2083c3316c4d3c83926a4dbb8518d8dfecf4",
+      "error": ""
+    },
+    {
       "id": "okta-okag3-exam",
       "url": "https://certification.okta.com/okag3-okta-certified-access-gateway-specialty-certification-exam",
       "checked_at": "2026-12-23T19:00:57+00:00",
@@ -88465,6 +88814,64 @@
       "error": ""
     },
     {
+      "id": "okta-prioritize-profile-sources",
+      "url": "https://help.okta.com/oie/en-us/Content/topics/users-groups-profiles/usgp-prioritize-profile-source.htm",
+      "checked_at": "2026-12-30T16:50:19+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.okta.com/oie/en-us/Content/topics/users-groups-profiles/usgp-prioritize-profile-source.htm",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Prioritize profile sources",
+      "canonical_url": "https://help.okta.com/oie/en-us/content/topics/users-groups-profiles/usgp-prioritize-profile-source.htm",
+      "duration_signals": [],
+      "signal_fingerprint": "fa7015ea22f508b33fbeec655717ca8e11aa3125d71a512dc3d17db560548ed3",
+      "error": ""
+    },
+    {
+      "id": "okta-validate-access-tokens",
+      "url": "https://developer.okta.com/docs/guides/validate-access-tokens/main/",
+      "checked_at": "2026-12-30T16:50:18+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developer.okta.com/docs/guides/validate-access-tokens/main/",
+      "content_type": "text/html",
+      "page_title": "Validate Access Tokens | Okta DeveloperOkta Dev",
+      "canonical_url": "https://developer.okta.com/docs/guides/validate-access-tokens/main/",
+      "duration_signals": [],
+      "signal_fingerprint": "e9fade0ef6dc3707222c247671abff1954959c47b626cf698d2a3883ab5aff6b",
+      "error": ""
+    },
+    {
+      "id": "okta-workflows-card-error-handling",
+      "url": "https://help.okta.com/wf/en-us/content/topics/workflows/build/set-error-handling.htm",
+      "checked_at": "2026-12-30T16:50:21+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.okta.com/wf/en-us/content/topics/workflows/build/set-error-handling.htm",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Set error handling for cards in flows",
+      "canonical_url": "https://help.okta.com/wf/en-us/content/topics/workflows/build/set-error-handling.htm",
+      "duration_signals": [
+        "5 minutes"
+      ],
+      "signal_fingerprint": "b5229c70cf2a28fdecc897574cff04e8abf538f327d65cb74ab44a00b4bfd603",
+      "error": ""
+    },
+    {
+      "id": "okta-workflows-helper-flows",
+      "url": "https://help.okta.com/wf/en-us/content/Topics/Workflows/learn/about-helper-flows.htm",
+      "checked_at": "2026-12-30T16:50:21+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://help.okta.com/wf/en-us/content/Topics/Workflows/learn/about-helper-flows.htm",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Helper flows",
+      "canonical_url": "https://help.okta.com/wf/en-us/content/topics/workflows/learn/about-helper-flows.htm",
+      "duration_signals": [],
+      "signal_fingerprint": "4c85899492b1d9f283decf3f51caeadad1d71b8509409f31dc4ae499d02cf6fb",
+      "error": ""
+    },
+    {
       "id": "open-group-togaf-enterprise-architecture-foundation-official-8dc387f5",
       "url": "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam",
       "checked_at": "2026-12-21T11:15:48+00:00",
@@ -88587,6 +88994,34 @@
       "error": ""
     },
     {
+      "id": "openai-agents-overview",
+      "url": "https://developers.openai.com/api/docs/guides/agents",
+      "checked_at": "2026-12-30T16:50:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/agents",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Agents | OpenAI API",
+      "canonical_url": "https://developers.openai.com/api/docs/guides/agents",
+      "duration_signals": [],
+      "signal_fingerprint": "eecff594473d31d61b5d9a38aaf969a0b42bfe411a634fafb2ed49275e1e322e",
+      "error": ""
+    },
+    {
+      "id": "openai-build-skills",
+      "url": "https://learn.chatgpt.com/docs/build-skills",
+      "checked_at": "2026-12-30T16:50:14+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learn.chatgpt.com/docs/build-skills",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Build skills | ChatGPT Learn",
+      "canonical_url": "https://learn.chatgpt.com/docs/build-skills",
+      "duration_signals": [],
+      "signal_fingerprint": "57d223ba4f792b22320f93a4ca22d42e72beac323361f353e64dfb535f46ba22",
+      "error": ""
+    },
+    {
       "id": "openai-certificate-courses-announcement",
       "url": "https://openai.com/index/openai-certificate-courses/",
       "checked_at": "2026-09-01T18:22:31+00:00",
@@ -88631,6 +89066,34 @@
       "error": ""
     },
     {
+      "id": "openai-codex-agents-md",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+      "checked_at": "2026-12-30T16:50:14+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Custom instructions with AGENTS.md | ChatGPT Learn",
+      "canonical_url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+      "duration_signals": [],
+      "signal_fingerprint": "f922e29c080f218397146c2088b8f06c07f8e1e60b934e70a7831dea4e860261",
+      "error": ""
+    },
+    {
+      "id": "openai-codex-sandbox",
+      "url": "https://learn.chatgpt.com/docs/sandboxing",
+      "checked_at": "2026-12-30T16:50:14+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learn.chatgpt.com/docs/sandboxing",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Sandbox | ChatGPT Learn",
+      "canonical_url": "https://learn.chatgpt.com/docs/sandboxing",
+      "duration_signals": [],
+      "signal_fingerprint": "d5fd6e8ba9b0ba1c17dd205a16a8b9b6a23d985e44d133e19e6f8a6549df9667",
+      "error": ""
+    },
+    {
       "id": "openai-data-controls",
       "url": "https://developers.openai.com/api/docs/guides/your-data",
       "checked_at": "2026-09-01T18:22:32+00:00",
@@ -88649,6 +89112,29 @@
       "error": ""
     },
     {
+      "id": "openai-developer-course-catalog",
+      "url": "https://developers.openai.com/training/courses",
+      "checked_at": "2026-12-30T16:50:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developers.openai.com/training/courses",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Courses",
+      "canonical_url": "https://learn.chatgpt.com/training/courses",
+      "duration_signals": [
+        "1 hr 15 min",
+        "1 hr 40 min",
+        "1 hr 5 min",
+        "1 hr 50 min",
+        "2 hr",
+        "2 hr 10 min",
+        "2 hr 20 min",
+        "3 hr 30 min"
+      ],
+      "signal_fingerprint": "910817a6de6fd2d6e4eaf851f9de7d325e5359d8cc1c4a041c30de1a7b946117",
+      "error": ""
+    },
+    {
       "id": "openai-developer-quickstart",
       "url": "https://developers.openai.com/api/docs/quickstart",
       "checked_at": "2026-09-01T18:22:31+00:00",
@@ -88660,6 +89146,20 @@
       "canonical_url": "https://developers.openai.com/api/docs/quickstart",
       "duration_signals": [],
       "signal_fingerprint": "7ea80f50faaee24d1a485b84749b3518d36b33455900dea10b05c7838313953b",
+      "error": ""
+    },
+    {
+      "id": "openai-evaluation-best-practices",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "checked_at": "2026-12-30T16:50:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Evaluation best practices | OpenAI API",
+      "canonical_url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "duration_signals": [],
+      "signal_fingerprint": "c04d93e3f11f4250e29fa584828ddbb07bb7b921a208c89b0d83078a6034d5c2",
       "error": ""
     },
     {
@@ -88688,6 +89188,62 @@
       "canonical_url": "https://developers.openai.com/api/docs/guides/function-calling",
       "duration_signals": [],
       "signal_fingerprint": "8de4b52ee1595b1e8c50cbb78069a758af8be6eedc24720024a3addb2645619c",
+      "error": ""
+    },
+    {
+      "id": "openai-latency-optimization",
+      "url": "https://developers.openai.com/api/docs/guides/latency-optimization",
+      "checked_at": "2026-12-30T16:50:14+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/latency-optimization",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Latency optimization | OpenAI API",
+      "canonical_url": "https://developers.openai.com/api/docs/guides/latency-optimization",
+      "duration_signals": [],
+      "signal_fingerprint": "04b0ac44dd0bf1f977cc4f2cfe55803c426902f793ff35b9c31f36da4e4211c7",
+      "error": ""
+    },
+    {
+      "id": "openai-migrate-evals",
+      "url": "https://developers.openai.com/api/docs/guides/evals",
+      "checked_at": "2026-12-30T16:50:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/evals",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Migrate from OpenAI Evals",
+      "canonical_url": "https://developers.openai.com/api/docs/guides/evals",
+      "duration_signals": [],
+      "signal_fingerprint": "6af2e31a6d0ca65194b5d2814c584f95006429ae90716aa49e29fcf5bf351219",
+      "error": ""
+    },
+    {
+      "id": "openai-promptfoo-evals",
+      "url": "https://developers.openai.com/api/docs/guides/promptfoo-evals",
+      "checked_at": "2026-12-30T16:50:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/promptfoo-evals",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Run and compare Promptfoo evals | OpenAI API",
+      "canonical_url": "https://developers.openai.com/api/docs/guides/promptfoo-evals",
+      "duration_signals": [],
+      "signal_fingerprint": "ee5f04eefa3d0ec813a7c1999ac29621330a69c1ff022b81dbf8d687cacd992f",
+      "error": ""
+    },
+    {
+      "id": "openai-retrieval-guide",
+      "url": "https://developers.openai.com/api/docs/guides/retrieval",
+      "checked_at": "2026-12-30T16:50:04+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://developers.openai.com/api/docs/guides/retrieval",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Retrieval | OpenAI API",
+      "canonical_url": "https://developers.openai.com/api/docs/guides/retrieval",
+      "duration_signals": [],
+      "signal_fingerprint": "7ed06bf5cbfaa7964d144d869a0e002f525c36895285690588bd6d9d875d503e",
       "error": ""
     },
     {
@@ -92769,6 +93325,20 @@
       "error": ""
     },
     {
+      "id": "panw-panw-epm-engineer-datasheet",
+      "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/epm-engineer-datasheet.pdf",
+      "checked_at": "2026-12-30T16:50:21+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/epm-engineer-datasheet.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
       "id": "panw-panw-epm-engineer-scope",
       "url": "https://www.paloaltonetworks.com/services/education/palo-alto-networks-epm-engineer",
       "checked_at": "2026-12-23T19:41:07+00:00",
@@ -92783,6 +93353,20 @@
       "error": ""
     },
     {
+      "id": "panw-panw-iam-engineer-datasheet",
+      "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/iam-engineer-datasheet.pdf",
+      "checked_at": "2026-12-30T16:50:21+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/iam-engineer-datasheet.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
+      "error": ""
+    },
+    {
       "id": "panw-panw-iam-engineer-scope",
       "url": "https://www.paloaltonetworks.com/services/education/palo-alto-networks-iam-engineer",
       "checked_at": "2026-12-23T19:41:07+00:00",
@@ -92794,6 +93378,20 @@
       "canonical_url": "https://www.paloaltonetworks.com/services/education/palo-alto-networks-iam-engineer",
       "duration_signals": [],
       "signal_fingerprint": "48aef430e11dd5313c54db1118722aca2a20583a79b13f9a143acc7b27bc5960",
+      "error": ""
+    },
+    {
+      "id": "panw-panw-idira-pam-sh-datasheet",
+      "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/pam-sh-analyst-datasheet.pdf",
+      "checked_at": "2026-12-30T16:50:21+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/pam-sh-analyst-datasheet.pdf",
+      "content_type": "application/pdf",
+      "page_title": "",
+      "canonical_url": "",
+      "duration_signals": [],
+      "signal_fingerprint": "",
       "error": ""
     },
     {

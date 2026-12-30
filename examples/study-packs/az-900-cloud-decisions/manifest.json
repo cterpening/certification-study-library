@@ -16,8 +16,8 @@
     "config/exams.json": "99f10701f1274f8ce6e3efe9beb03146432d0caed977960137f61b63f9fdde57",
     "data/objective-snapshots/az-900-official-objectives.txt": "8b4c89d325b3ce339eb881aa2dc4b251888e6d7a07d6351d81bcc2123b1c4449",
     "data/objective-snapshots/az-900-official-status.json": "0f30a5d589be04e1a7b6ed102fa537494796db50e4160607f8e49199d1c2eb0a",
-    "data/source-health.json": "97f2417dc246b9cb8a1261fa9dd8470f8915375c8750809819b2198d669ef860",
-    "data/sources.json": "75f0aed28462b45b2a65113b6b9cf581e679004cb4c0760a705d4974bfa49dbd",
+    "data/source-health.json": "f6f083c2a4c478eced67176861847c56da4913df77fb3d54361b3583a7d7ffbd",
+    "data/sources.json": "ed0ec7caba69ea5e4d73a2f50fe06747b22e77aff7a4309c705b3fd11dfdfd1a",
     "data/study-content/az-900-cloud-decisions.json": "0a77142dafe55dd6aed3935652349040290eddf9c2457f6ca49f8d85be7d982d",
     "guides/AZ-900-microsoft-azure-fundamentals.md": "3724086f902d8ad3c56766055ac84b74655155b5ce8d917b0bbbdc015eaa2756"
   },

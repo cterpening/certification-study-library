@@ -2,9 +2,9 @@
   "schema_version": 1,
   "reviewer": "Codex",
   "kind": "ai",
-  "notes": "AB-100 ROI reference and original Q&A 27–34 extend the written guide. Prior worked cost example, all authored audio units, regenerated pack artifacts, script, transcript and MP3 bytes remain consistent and unchanged; only the guide fingerprint changed. The recording is the earlier focused overview, not a recording of the new exercises. No new listening or human review.",
-  "reviewed_at": "2026-12-30T15:34:54.619105+00:00",
+  "notes": "December 30 source catalog and new-source health additions only; all package artifact hashes, regenerated script and transcript, and MP3 bytes verified unchanged. Original recorded audio and prior listening status preserved. This is a source-binding reconciliation, not new listening or human review. Earlier review: AB-100 ROI reference and original Q&A 27–34 extend the written guide. Prior worked cost example, all authored audio units, regenerated pack artifacts, script, transcript and MP3 bytes remain consistent and unchanged; only the guide fingerprint changed. The recording is the earlier focused overview, not a recording of the new exercises. No new listening or human review.",
+  "reviewed_at": "2026-12-30T17:05:37.083723+00:00",
   "script_sha256": "168828da99049c895882814b112f341893f391c840bcd2912c49a02a85974cfd",
-  "package_manifest_sha256": "3007806c5836d79a1045cf5c14d275d5077bb4575451e46ab1547cf610d7ba58",
+  "package_manifest_sha256": "bddf4e94f24f39e9d0de8cde94c10fb8a395e33716686f4070ed0547c1d25f02",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
 }
