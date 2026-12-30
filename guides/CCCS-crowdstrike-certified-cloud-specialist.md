@@ -79,6 +79,61 @@ Use fictional records only. No live tenant, customer data, endpoint action or cl
 3. Sketch image-to-runtime stages for a fictional container and identify where a security finding can appear.
 4. Draft a handoff note that separates observed evidence, inference, uncertainty, owner and next authorized check.
 
+## Applied cloud posture and runtime decisions
+
+Use the [Falcon cloud identity/CIEM overview](https://www.crowdstrike.com/en-us/platform/cloud-security/ciem/) for publicly described entitlement context and the existing issuer scope for cloud security responsibilities. A fictional team runs an API with a container registry, managed Kubernetes and service identities.
+
+| Finding or need | Control boundary | Evidence |
+|---|---|---|
+| Broad workload entitlement | identity and effective permissions review | expected vs actual rights, owner and denied unnecessary access |
+| Publicly exposed object storage | posture/configuration assessment | effective access policy, intended public/private classification |
+| Vulnerable image | pre-runtime image assessment and approved remedial rebuild | deployed digest, affected package/version and rescan |
+| Unapproved artifact must not deploy | supported admission-policy enforcement | approved and rejected fixture results |
+| Unexpected running artifact | runtime coverage and deployment inventory | running image identity, expected artifact, sensor reporting and owner |
+| Missing cloud account | registration and connector coverage | authorized account inventory compared with discovered resources and last assessment |
+
+### Tabletop: prioritize an exposed workload
+
+Invent three findings: an intentionally public static website, a private API image with an affected component, and a service identity with unused broad write permissions. Rank them after recording sensitivity, exposure, exploitability, business function and coverage limitations. Assume the container is rebuilt and scans clean; check the digest actually deployed and runtime sensors before closing its finding. Next design onboarding for one test account: explicit scope, approved minimal roles, expected inventory, disabled-service impact and owner.
+
+For a proposed automatic remediation, identify whether it may disrupt business operations; require authorized approval, staged verification and a rollback plan before enforcement. No live resources were inspected or changed.
+
+**VERIFY CURRENT:** provider roles, sensor support, account setup, admission integration and UI depend on plan and release.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Which boundary assesses cloud configuration exposure before an incident?
+2. Why does a clean image report not establish runtime safety?
+3. Which control prevents an unapproved workload from being admitted when enforcement is configured?
+4. An identity has broad assigned write permissions but uses them rarely. Which review is needed?
+5. A new cloud account is absent from dashboard inventory. Is zero findings evidence of safety?
+6. Why rank posture findings using business context as well as severity?
+7. A scanner marks an image fixed after rebuild, but production still runs the old digest. Is remediation complete?
+8. What evidence should a claimed automated remediation produce?
+
+### Answer checkpoints
+
+1. Posture assessment compares observed cloud configuration with requirements. Verify effective exposure and assessment coverage.
+2. Image assessment addresses the scanned artifact at a point in time. Runtime behavior, deployment drift and actual sensor coverage are separate.
+3. A compatible admission control policy in enforce mode. Verify both allowed and denied cases.
+4. Effective identity/entitlement review against intended use, including owner and least privilege. Usage alone does not prove whether access is required.
+5. No. Compare expected inventory with registration and assessment coverage; unseen assets can have unobserved findings.
+6. Severity, exposure, sensitive data, compensating controls and operational importance influence actual risk and remediation sequence.
+7. No. Verify production runs the approved repaired digest and retest actual workload behavior.
+8. Authorized request, exact resource and scope, pre/post configuration, control verification and operational impact; retain rollback and owner evidence.
+
+### Distinctions to retain
+
+- Configuration posture, identity entitlement, image assessment and runtime protection address different boundaries.
+- Policy recommendation versus enforcement; scanned digest versus deployed digest.
+- Missing assessment versus zero observed findings.
+
+Readiness evidence: explain cloud inventory, pre-runtime and runtime boundaries, and justify the prioritized remediation and completion criteria.
+
 ## Key terms and phrases
 
 | Term | Meaning | See the study section |

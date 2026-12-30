@@ -68,6 +68,59 @@ Use fictional records only. No live tenant, customer data, endpoint action or cl
 3. Review a fictional AI-generated triage summary; identify unsupported claims and the source records needed to check it.
 4. Draft a handoff note that separates observed evidence, inference, uncertainty, owner and next authorized check.
 
+## Applied security operations decisions
+
+Use the [CrowdStrike endpoint security overview](https://www.crowdstrike.com/en-us/platform/endpoint-security/) for high-level product context and the July 2026 published issuer scope for foundational responsibilities. Consider a fictitious SOC receiving a security notification about an employee workstation.
+
+| Need | Decision | Evidence |
+|---|---|---|
+| Detect unusual endpoint behavior | endpoint telemetry and detection investigation | host, time, observation and detection evidence |
+| Prevent known malicious activity | approved endpoint prevention policy | relevant policy and observed outcome; prevention is not total visibility |
+| Correlate endpoint and another source | SIEM/XDR as appropriate to available integration | matching identity/host/time and source provenance |
+| Understand possible behavior | threat intelligence and ATT&CK context | related observation and confidence; no actor attribution solely from a technique |
+| Decide response | triage, verify scope, escalate authorized action | incident record with observed facts and owner |
+| Use AI-assisted summary | validate against underlying records and protect sensitive data | evidence links, uncertainty and analyst approval |
+
+### Tabletop: distinguish a detection from an incident
+
+A fictional workstation produces an alert at 10:00 UTC. Asset inventory says it belongs to Finance; nearby authentication logs show a login from an unusual location. Do not assume the two events are related solely because of timing. Check identity mapping, device, event timestamps and whether an approved maintenance/change record explains the activity. Draft a two-line summary separating observation, possible explanation and missing evidence. An AI assistant suggests that credentials were stolen; demand corroboration before including that claim. Decide whether to escalate to incident owner and what authorized evidence is required before any containment.
+
+**VERIFY CURRENT:** Falcon module capabilities, AI features, integration and tenant access vary. No tenant, endpoint or user accounts were touched.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Which role does endpoint telemetry serve in an investigation?
+2. Why can a prevention outcome differ from an investigation outcome?
+3. Which type of platform helps query and correlate logs across available sources?
+4. Does an ATT&CK technique label identify who performed an action?
+5. An alert names a workstation that is not currently reporting. What evidence gap exists?
+6. Why should response approval depend on impact and authority?
+7. AI confidently summarizes a credential compromise, but source records do not confirm it. How report it?
+8. Why is resolving a detection not equivalent to completing recovery?
+
+### Answer checkpoints
+
+1. It supplies observations about endpoint activity; analysts use context and relationships to evaluate a detection.
+2. Prevention can block or restrict specified behavior, whereas investigation establishes scope, cause and confidence using evidence.
+3. SIEM aggregates/searches supported event sources; cross-source correlation depends on data coverage and consistent identities.
+4. No. A mapped technique describes observed behavior; attribution requires additional reliable evidence.
+5. Coverage and freshness. Historical observations may exist, but current activity cannot be assumed visible.
+6. Containment may affect service availability and people. Verify target, scope, owner and approval before action.
+7. State the observed alert and uncertainty, cite records supporting it, and withhold unconfirmed attribution or compromise claims.
+8. Closing alert records a decision; recovery requires verifying affected systems, remediation and ongoing safe operation.
+
+### Distinctions to retain
+
+- Event, detection and confirmed incident are not interchangeable.
+- Threat intelligence context is not certainty about a specific actor.
+- AI-assisted triage does not replace authorization or evidence validation.
+
+Readiness evidence: explain the basic SOC lifecycle and deliver a fact/uncertainty/escalation handoff without using real customer records.
+
 ## Key terms and phrases
 
 | Term | Meaning | See the study section |
