@@ -69,6 +69,49 @@ Scenario: a fictional team plans an NC2 cluster in one Azure region. Make a depe
 
 The [official technical documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Cloud-Clusters-Azure%3Anc2-clusters-azure-regions-c.html) supports one product-context area; it does not establish the exam map. Release, licensing, topology, provider region and integrations can change. **VERIFY CURRENT** against the relevant support matrix and release notes. Official NC2 Azure course; seat-based regional delivery. Stable duration was not confirmed. The course page references older 6.7 content, not proof of 6.10 alignment.
 
+## Scenario checks and exam distinctions
+
+### Plan a controlled NC2 on Azure deployment
+
+A fictional research company wants NC2 in Azure so selected workloads can move out of a crowded site while retaining private application connectivity. The [official Cloud Integration Azure exam page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-azure) names planning, deployment, configuration and management; the [NC2A-Azure course](https://www.nutanix.com/en_sg/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-azure-administration-nc2a-azure) provides the issuer's learning route. **VERIFY CURRENT** exact supported region, host type, cloud permissions, networking and quota before choosing or deploying resources; no live cloud was used.
+
+Draw distinct control and data paths: cloud subscription/resource authorization and NC2 service onboarding govern provisioning, while Azure network and Nutanix workload configuration govern traffic. Confirm nonoverlapping address ranges, intended connectivity with the original network, resolution, route/return path, Azure-side controls and workload policy. Start with a small disposable workload; establish cluster health and ordinary access before moving real applications.
+
+| Symptom | Diagnostic boundary |
+|---|---|
+| Cluster creation rejected | Subscription/permissions, service registration, support, quota and capacity |
+| Cluster deployed, private client unreachable | Address and route selection, approved connectivity and security on both sides |
+| Management works, application fails | Workload network and application dependencies/verification |
+| Unexpected maintenance pressure | Cloud resources and Nutanix node/cluster health and surviving placement |
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. The target Azure region is administratively approved but has not been checked for NC2 supported capacity. Is region approval enough?
+2. Resource provisioning fails with an authorization message. Why is opening network ports unlikely to resolve that first?
+3. The cloud-side address range overlaps the original private address range. What must the integration plan establish?
+4. The NC2 cluster is healthy but a workload cannot reach an approved on-premises service. What steps distinguish path and permission problems?
+5. A management connection works, but the migrated application cannot authenticate to its database. Which evidence is missing?
+6. More compute capacity is needed after initial deployment. What should be checked before adding nodes?
+7. A migration test restores connectivity but fails a representative business transaction. Is the deployment accepted?
+
+### Answer checkpoints
+
+1. No. Verify current NC2 availability, supported resource/region combinations, cloud capacity/quota, subscription readiness and operational constraints rather than assuming broad Azure availability proves NC2 support.
+2. Azure or service IAM governs provisioning/control operations, while network rules govern traffic. Inspect the failing principal, resource scope and exact authorization first; make only approved scoped corrections.
+3. A nonambiguous addressing and routing strategy, including return path and where any justified translation occurs, must be designed and tested before migrating dependent workloads.
+4. Identify exact source/destination/port and resolved address; check cloud and Nutanix routing and intended connectivity in both directions; examine security policy and observed logs before making narrow changes.
+5. The management path does not validate application/service identity or downstream access. Test the intended data connection and application authorization with synthetic approved accounts.
+6. Verify cloud capacity/support and subscription allowance, cluster health, placement, storage/network implications, licensing/cost and maintenance safety. A node count alone does not prove usable capacity.
+7. No. A healthy network and successful move are partial evidence. Resolve app/data dependencies, test correctness and meet recorded acceptance/rollback criteria before production cutover.
+
+### Distinctions to explain without notes
+
+- Azure subscription authorization versus network/workload permission; cloud management plane versus application data path.
+- Region support versus quota versus actual capacity; deployed cluster versus working service.
+- Reachability versus authentication; migration completion versus acceptance.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

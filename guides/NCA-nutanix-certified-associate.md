@@ -54,6 +54,42 @@ A fictional team asks for a VM with a specific network and data volume. Split th
 
 An imaginary operations ticket reports that a VM is slow and a cluster has a new warning. List the distinct questions you would ask about workload performance, platform health, recent events and support evidence. Do not infer a cause from the warning alone. No Nutanix system was accessed.
 
+## Scenario checks and exam distinctions
+
+### Translate a support request into platform decisions
+
+A fictional library's computer lab asks for a small VM to host a testing application. The support operator should know how to read Prism for the relevant cluster and VM state, locate the intended network and storage resources, and identify which changes require a reviewer or platform administrator. Do not treat an available host as proof of a complete VM request: CPU, memory, storage, network, entitlement and permissions address different requirements. The [NCA issuer page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-associate) and [Hybrid Cloud Fundamentals course](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-hybrid-cloud-fundamentals) frame these as product recognition, basic administration, maintenance and monitoring.
+
+Use a simple triage pattern: record the affected VM/cluster, symptom and time, then look at platform state, alerts, event history and resource metrics. A slow application can have an internal bottleneck while the infrastructure is healthy. Before planned host or software maintenance, identify health, capacity, workload impact, compatible update path and the operator's authority. Practice on paper or an approved disposable environment; do not initiate a cluster update just to learn the interface.
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. A VM is requested with four vCPUs but no network or storage requirements. Is the request complete?
+2. The cluster appears healthy while only one application is slow. Which scope should be inspected before blaming the whole cluster?
+3. An operator sees a platform alert. What context distinguishes an alert from a confirmed service outage?
+4. A VM is running, but a user cannot reach its application. Does its power state prove connectivity?
+5. A maintenance task requires taking one host out of service. What information should the operator obtain before approving work?
+6. An operator can view a VM but cannot change its configuration. Is that necessarily a product failure?
+7. A team asks for shared files rather than a virtual machine disk. What storage distinction should be discussed?
+
+### Answer checkpoints
+
+1. No. Compute allocation alone does not specify workload placement, required virtual network, persistent storage or ownership. Obtain these requirements and verify appropriate access/capacity.
+2. Inspect the affected workload's time range, CPU/memory/storage/network indicators and related alerts. Evaluate wide infrastructure symptoms separately; one workload can be slow without cluster-wide failure.
+3. Identify affected object, timestamp, severity, underlying event and current status. Corroborate with observable service impact; neither an alert alone nor clearing it establishes the application's state.
+4. No. Inspect approved virtual network configuration, address/route/security path and application listener with the responsible owner. A powered-on VM can still be unregistered or unreachable.
+5. Check health, surviving capacity, workload migration/placement, active tasks, supported maintenance path and recovery plan. Escalate if required authorization or evidence is missing.
+6. No. Role-based access may deliberately permit observation but not modification. Confirm authorized permissions and request approved changes rather than circumventing controls.
+7. Shared file services expose a filesystem to authorized clients, while VM/block storage supports disk-like access. Select storage by application and access requirements, not by superficial capacity equivalence.
+
+### Distinctions to explain without notes
+
+- Cluster health versus workload health; alert versus confirmed user impact.
+- VM power state versus network reachability; resource allocation versus authorization.
+- Compute, storage and network responsibilities; hardware maintenance versus workload change.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

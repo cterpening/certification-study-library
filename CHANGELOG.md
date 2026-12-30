@@ -1,3 +1,4 @@
+- December 30, 2026: Expanded 10 Nutanix guides with 70 original checks and practical study distinctions; retained issuer availability and delivery caveats.
 - December 30, 2026: Expanded five Palo Alto and two Veeam guides with 56 original paired checks, recovered three published weighted datasheets, and clarified the VMCSE scheduling route. Retained accepted snapshots and review states.
 - December 30, 2026: Expanded eight Okta/Auth0 guides with 49 original questions, detailed practice and source-bounded exam contract updates, including the Technical Architect public weighted guide. Prior review states retained.
 - December 30, 2026: Expanded five Anthropic/LangChain study guides and added three original OpenAI Academy practice companions covering all fourteen public courses. Original learning resources are not formal credentials or exam content.

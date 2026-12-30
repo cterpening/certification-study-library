@@ -63,6 +63,49 @@ Scenario: a fictional service has an 80 TiB working set, quarterly growth, a rec
 
 The [official technical documentation](https://portal.nutanix.com/page/documents/solutions/details?targetId=NVD-2174-Hybrid-Cloud-6-5-Mid-Market-Design%3ANVD-2174-Hybrid-Cloud-6-5-Mid-Market-Design) supports one product-context area; it does not establish the exam map. Release, licensing, topology, provider region and integrations can change. **VERIFY CURRENT** against the relevant support matrix and release notes. Official NMCID design course, four-day instructor-led per public course page; price/schedule on request. Training and private templates are not reproduced.
 
+## Scenario checks and exam distinctions
+
+### Build a traceable design defense
+
+A fictional regional manufacturer asks for resilient infrastructure for several business applications. Unknowns include transaction latency tolerance and the length of a planned migration window. Capture these as assumptions requiring confirmation rather than representing them as approved requirements. The [NCX-MCI public program](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-expert-multicloud-infrastructure) explicitly spans consultation, logical/physical architecture, validation, and business value. Use the [NMCID course](https://www.nutanix.com/support-services/training-certification/training/nutanix-multicloud-infrastructure-design) to prepare the design method and do not treat this tabletop as the issuer's oral defense rubric.
+
+For a fictional three-year cost comparison, solution A requires $240,000 upfront and $60,000/year to operate; B requires $180,000 upfront and $85,000/year. With no discounting, tax, growth or residual value, TCO is $420,000 versus $435,000. This does not settle the design: each must meet the same capacity, recovery, security and operational constraints, and the $15,000 margin may be smaller than uncertainty in operating estimates. Include migration, support, power and staffing if not already included, without double counting.
+
+| Architecture defense | Evidence |
+|---|---|
+| Customer need | Signed measurable objective, owner and constraints |
+| Physical design | Sizing assumptions, supported hardware/storage/network, failure tests |
+| Performance | Representative workload and latency/throughput measurements |
+| Transition | Dependency discovery, waves, acceptance criteria and rollback |
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. A customer specifies 99.9% infrastructure availability but never specifies application recovery or data-loss objectives. Can you infer them?
+2. Compute the three-year illustrative TCO for solutions A and B. Which is lower under the stated assumptions?
+3. Should the team choose A solely from that result?
+4. A synthetic benchmark reaches high storage throughput but has a much smaller working set than the target database. What evidence is missing?
+5. A team desires a particular physical network design because it is familiar but has not shown support for an independent failure path. How should an architect proceed?
+6. During discovery, the customer mentions that operators have never performed a restore. Where does this affect a complete design?
+7. During a migration wave the new system's checks fail after the old system is disabled. What should have been established in the transition plan?
+
+### Answer checkpoints
+
+1. No. Availability, RTO and RPO address related but distinct outcomes. Obtain explicit objectives, service boundaries, dependencies and failure assumptions with responsible owners.
+2. A: $240,000 + 3 × $60,000 = $420,000. B: $180,000 + 3 × $85,000 = $435,000. A is $15,000 lower in the simplified estimate.
+3. No. Validate all functional/nonfunctional constraints and uncertainty, account for actual migration/maintenance/support expenses and compare risk, recoverability and operating model. Lowest projected cost is not a universal winner.
+4. A representative working set, access pattern, concurrency, duration, latency distribution and comparison under applicable failure/pressure conditions. Throughput from a small test does not establish customer workload performance.
+5. Trace the logical requirement to physical paths and failure dependencies; evaluate supported alternatives and validate their behavior. Familiarity can reduce operational complexity but cannot replace resilience evidence.
+6. Operational readiness is part of the design: create runbooks, assign roles, train operators and rehearse recovery with documented timing and business verification.
+7. Predefined go/no-go indicators, a viable reversal route and data reconciliation plan, authorized decision owners, continued availability of the old destination until safe, and a tested rollback within the window.
+
+### Distinctions to explain without notes
+
+- Infrastructure SLA versus application RTO/RPO; logical need versus physical choice.
+- Benchmark result versus representative workload evidence; TCO versus ROI.
+- Migration success versus readiness; operational handover versus technical deployment.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

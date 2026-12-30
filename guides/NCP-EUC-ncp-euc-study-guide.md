@@ -69,6 +69,49 @@ Scenario: a fictional EUC pilot reports that a subset of desktops will not regis
 
 The [official technical documentation](https://www.nutanix.com/content/dam/nutanix/en/resources/misc/sko-daas-definitive-guide.pdf) supports one product-context area; it does not establish the exam map. Release, licensing, topology, provider region and integrations can change. **VERIFY CURRENT** against the relevant support matrix and release notes. Official NEUCA course route; current release alignment, duration and regional delivery need confirmation. Public detailed Frame material found in this research is dated 2021 and is context only.
 
+## Scenario checks and exam distinctions
+
+### Diagnose desktop access from broker to user session
+
+A fictional organization delivers virtual desktops with standard productivity applications and a smaller GPU-enabled pool. Workers report slow sign-in after a new image rollout; some sessions are healthy. The [NCP-EUC public scope](https://www.nutanix.com/en_au/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-ncp-euc) includes desktop allocation, monitoring, image catalogs, brokers, storage, DR and GPU troubleshooting. The [End User Computing Administration course](https://www.nutanix.com/support-services/training-certification/training/course-details-euc-administration-neuca) provides the learning route; exact broker, driver and release support change and must be verified.
+
+Separate entitlement (can the user request a desktop?), broker/control-plane health, desktop power and registration, session transport, image/profile/application readiness, and underlying compute/storage/network behavior. A successful login to a control panel does not prove that a new desktop can provision. In a staged rollout, use a limited pilot pool, compare login duration and functional app checks against the prior approved image, and keep a known usable recovery option. For GPU desktops, check the applicable support and assignment requirements rather than assuming an available physical GPU proves individual desktop eligibility.
+
+| Symptom | Diagnostic boundary |
+|---|---|
+| No desktop assigned | Identity, entitlement, pool capacity and broker |
+| Desktop exists but not registered | Guest/image/agent configuration and permitted broker path |
+| Slow sign-in | Timing by phase, storage/profile, policy and image changes |
+| GPU app fails | VM GPU assignment, supported stack, guest drivers and actual app test |
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. A user is authenticated but no desktop is offered. What additional requirement is not established?
+2. A newly provisioned desktop VM runs but does not register with its broker. What should be checked?
+3. Login latency rises only for the new image cohort. How can operations compare causes before restoring every desktop?
+4. A cluster has free CPUs but some desktop users report slow profile load. Why isn't more CPU the sole diagnostic?
+5. The GPU pool has available physical GPU capacity, but an application cannot use it. Which evidence distinguishes allocation from application capability?
+6. An EUC recovery at another site restores desktops but users cannot sign in. What other dependencies must the plan cover?
+7. After a pilot image update, what evidence warrants wider delivery?
+
+### Answer checkpoints
+
+1. Confirm desktop/application entitlement, user group, available and healthy pool resources, and broker authorization. Login to identity does not assign a service.
+2. Inspect image/guest registration prerequisites, agent and broker health, network/DNS and required trust/configuration. VM power state is partial evidence only.
+3. Segment measurements by image version, user/pool and login phase; inspect changed settings and dependency timings against the baseline. Confirm reproducibility and use the documented pilot rollback if necessary.
+4. Profile loading can be limited by storage, network, authentication and policy/application initialization. Correlate guest and infrastructure telemetry with observed login phases before adding resources.
+5. Verify supported assignment/mode, specific VM eligibility, compatible guest driver/configuration and application-level visibility. Physical capacity does not establish an allocated or usable accelerator.
+6. Identity, broker/control plane, DNS/networking, profiles and storage/data, application dependencies, licenses and access policies. Verify a representative end-to-end user session at the target.
+7. Confirm registration, entitlement, actual logins, representative workload/app tests, error rate and latency, resource baseline and recoverability; do not equate successful image publication with user readiness.
+
+### Distinctions to explain without notes
+
+- Desktop allocation versus provisioning versus registration versus user session.
+- Image catalog versus running desktop state; available capacity versus usable GPU assignment.
+- Infrastructure restore versus restored user experience; aggregate resources versus login-phase latency.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

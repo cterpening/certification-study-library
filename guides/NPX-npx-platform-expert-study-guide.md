@@ -63,6 +63,49 @@ Use a fictional portfolio case: a company is consolidating two environments whil
 
 The [official technical documentation](https://portal.nutanix.com/page/documents/solutions/details?targetId=NVD-2174-Hybrid-Cloud-6-5-Mid-Market-Design%3ANVD-2174-Hybrid-Cloud-6-5-Mid-Market-Design) supports one product-context area; it does not establish the exam map. Release, licensing, topology, provider region and integrations can change. **VERIFY CURRENT** against the relevant support matrix and release notes. Official NMCID course is a public design-learning route, not proof of NPX acceptance criteria. Schedule/pricing are regional/on-request.
 
+## Scenario checks and exam distinctions
+
+### Rehearse a cross-stack architectural defense
+
+Use a fictional design portfolio for a hospital-like enterprise with no real customer data. Requirements: consolidate infrastructure, preserve application availability during a single host loss, recover the service from a site loss in four hours, and keep sensitive records within approved jurisdictions. The [NPX program page](https://www.nutanix.com/support-services/training-certification/certifications/nutanix-platform-expert) evaluates conceptual/logical and physical designs plus consultation; the [NMCID course](https://www.nutanix.com/support-services/training-certification/training/nutanix-multicloud-infrastructure-design) is relevant preparation. This exercise is not a substitute for private candidate instructions, mentorship or the required design defense.
+
+Put each business need in a decision trace with a measurable acceptance test, a rejected alternative, material risk and identified owner. For physical sizing, suppose four equal nodes provide 80 units of usable compute capacity each and the design needs peak demand of 225 units. A single node loss leaves 240 units, or only 15 units of margin before overhead or further constraints. Two simultaneous losses leave 160 units; the design is not proven for that failure. Storage, memory placement, network and power independence still need separate validation. Do not imply capacity units correspond to a specific supported product SKU.
+
+| Requirement | Defensible proof |
+|---|---|
+| Single host loss | Surviving resource and placement analysis, controlled recovery test |
+| Site recovery | Independent target, data consistency, application dependencies, timed exercise |
+| Regulatory boundary | Data location/access inventory and approved retention/transfer design |
+| Operational readiness | Runbooks, escalation roles, skills gaps, maintenance and upgrade rehearsal |
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. The hypothetical four-node design above loses one node. How much usable compute remains, and what is its margin above the stated peak?
+2. Does that number alone prove availability of all virtual machines on failover?
+3. The business says the platform must be secure. How do you turn this into traceable design input?
+4. The same proposed physical facility serves both purportedly independent sites. Which assumption threatens the design?
+5. The client prefers one technology but a third-party integration is not supported for it. What should the architect present?
+6. A competing architecture costs less in hardware but requires twice the staffing and additional migration downtime. How should you defend the trade-off?
+7. A migration pilot works for one application, but the destination's identity and backup services are not fully available. Is broader cutover justified?
+
+### Answer checkpoints
+
+1. Three × 80 = 240 units remain; 240 − 225 = 15 units of theoretical margin. It is a conditional calculation, not an overall availability guarantee.
+2. No. Actual workload placement, reservations, failure-domain compatibility, storage availability, network capacity and control-plane dependencies must also meet the requirement under loss.
+3. Gather specific controls, scope, regulatory constraints and owners; express measurable allowed/denied access, approved residency, encryption/retention requirements and evidence. Avoid inferring compliance from feature presence.
+4. A common facility/power/network dependency can invalidate independence. Map physical fault domains and test the failure scenario or document the residual risk and seek an explicit decision.
+5. Document the requirement, compatibility evidence, risks and supported alternatives. Explain how each fits the design and operating model; do not silently assume unsupported interoperability.
+6. Compare total over a declared period including operations, licensing, energy, migration, training and recovery implications; state uncertainty and quantify costs that can be measured. Lower capital cost alone does not establish lower TCO.
+7. No. Validate dependency and recovery readiness, target provisioning, migration and rollback criteria across representative workload types before authorizing broader transition.
+
+### Distinctions to explain without notes
+
+- Requirement versus assumption versus constraint; architecture decision versus implementation preference.
+- Logical topology versus physical failure domain; aggregate capacity versus feasible placement.
+- Capital cost versus lifetime cost; pilot success versus portfolio-wide operational readiness.
+
 ## Key terms and phrases
 
 | Term | Meaning here |
