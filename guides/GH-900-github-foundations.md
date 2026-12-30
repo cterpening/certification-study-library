@@ -1822,6 +1822,31 @@ Master that system and GitHub stops being a maze of features. Each feature has a
 
 > **Related item:** GH-900 introduces Copilot as one part of the GitHub platform. Continue with the separate [GH-300 GitHub Copilot guide](GH-300-github-copilot.md) when you need blueprint-level depth on responsible use, prompt context, agents, safeguards, and Copilot administration.
 
+## Explain why two project views show different totals
+
+### Read a board and a roadmap together
+
+A launch team tracks four items in one GitHub project. The delivery lead sees two items on the current iteration board. The product owner remembers four items in the planning table. Both can be correct.
+
+| Item | Iteration | Status | Estimate |
+|---|---|---|---|
+| Draft release notes | Current | In progress | 2 |
+| Review screenshots | Current | Done | 3 |
+| Update onboarding | Next | In progress | 5 |
+| Collect feedback | Unassigned | Backlog | 1 |
+
+The table shows all four items. A board filtered to the current iteration shows the first two. Grouping those items by status puts one in each of two columns. Summing the estimates gives five units of planned work, three of which belong to the completed item. One of two items is complete, while three of five estimated units are complete. Those percentages answer different questions.
+
+### Reproduce the discrepancy
+
+Use the table on paper or create a private practice project using fictional items. Keep an unfiltered table, then prepare a board limited to the current iteration. Move the screenshot review to the next iteration without changing its status. Expect one item on the current board and four items in the table. The completed work still exists.
+
+If a teammate sees different results, compare the saved view, filter, iteration assignments and chart settings before adding a duplicate item. Use a roadmap to inspect when scheduled work falls. Check the underlying fields for items without dates or an iteration.
+
+**Which view would you show someone asking why the completion percentage fell?** Start with the unfiltered table and compare iteration assignments before and after the move. The denominator changed even though nobody reopened the completed task.
+
+**Sources for this exercise** · [Quickstart for GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects)
+
 ## Key terms and phrases
 
 **Version control, Git, and GitHub**

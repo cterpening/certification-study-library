@@ -24,7 +24,7 @@ upcoming_change_checked: 2026-10-28
 
 **Credential lifecycle — VERIFY CURRENT:** That page describes the transition to Microsoft's recertification process, including a six-month extension for certifications that would expire before the new process is available. Check your individual credential record and the current notice; an extension is not a new exam-objective date.
 
-> **Source-review blocker — October 28, 2026:** The current exclusion how-to and September CLI availability announcement conflict. This refresh preserves the disagreement and supplies a harmless verification worksheet; exact client/plan behavior remains untested. The source gate stays blocked. Legacy PDF/API metadata is kept distinct from the current six-domain outline and booking page.
+> **December 29, 2026 source update.** The earlier CLI documentation disagreement has been resolved. See Part 5 for supported checks and indirect-access limits. Client and policy behavior has not been tested here. The review remains open.
 
 > **VERIFY CURRENT:** Copilot changes rapidly. Recheck pricing, plans, models, feature availability, previews, UI paths, commands, quotas, credits, data handling, and retention in the linked official documentation. Those details are synchronized only to the `last_verified` date above and can change without an exam-blueprint revision.
 
@@ -1033,7 +1033,7 @@ For an absent or inappropriate suggestion, investigate in order:
 
 1. Record editor/integration version, signed-in account, feature, repository and time.
 2. Confirm entitlement, effective organization/enterprise policy, feature enablement and service state.
-3. Check workspace/file context, supported surface and any configured exclusions; preserve the CLI documentation conflict described in Part 5.
+3. Check workspace/file context, supported surface and any configured exclusions; check the limitations described in Part 5.
 4. Check network/authentication errors and usage limits before treating an empty result as proof of exclusion.
 5. Compare an allowed nonsensitive control file, inspect references/tool activity, then review or reject output and retest.
 
@@ -1193,11 +1193,11 @@ Current documented effects include preventing affected content from informing su
 
 #### Critical limitation
 
-Current GitHub documentation states that content exclusion is not supported in:
+**VERIFY CURRENT · December 29, 2026.** The [configuration guide](https://docs.github.com/en/copilot/how-tos/configure-content-exclusion/exclude-content-from-copilot) now describes the checks used by Copilot agents in IDEs, Copilot CLI and the Copilot app. This agrees with the [September release announcement](https://github.blog/changelog/2026-09-02-content-exclusions-generally-available-in-copilot-app-and-cli/).
 
-- Edit and Agent modes in supported IDE Chat experiences
+- Copilot tools restrict direct access to excluded files. Agents also check recognizable file paths in commands and scripts before execution.
+- Indirect reads can escape path detection. Enforce permissions on the file or service itself and limit access to the execution environment.
 
-**Documentation conflict — October 28, 2026:** The [current exclusion how-to](https://docs.github.com/en/copilot/how-tos/configure-content-exclusion/exclude-content-from-copilot) lists Copilot CLI among unsupported surfaces, while the [September 2 availability announcement](https://github.blog/changelog/2026-09-02-content-exclusions-generally-available-in-copilot-app-and-cli/) says Business/Enterprise CLI and app exclusions are generally available. Preserve both statements; do not promise universal CLI protection or assume one page proves every client version. Confirm the exact plan/client/policy with GitHub and test only harmless fixtures. The IDE Agent mode limitation remains explicit in the how-to.
 
 Therefore:
 
@@ -1493,7 +1493,7 @@ Learn what exclusions do and do not protect.
 1. In a paid practice organization, configure a documented repository content exclusion.
 2. Test inline suggestions and supported Chat behavior in the excluded file.
 3. Test code review behavior.
-4. Review GitHub's documented surface limitations and the CLI release/how-to conflict. Record client version, plan, configured policy and observed positive/negative fixture behavior; use a tabletop result if the environment is unavailable.
+4. Record the client, version, plan and policy. Compare the same permitted action against one included and one excluded synthetic file. A failed read of both could mean a general access problem. Record a tabletop prediction separately from any observed test.
 5. Do not place real secrets in the test.
 
 #### Explain afterward
@@ -1522,7 +1522,7 @@ Use the Timothy Warner repository as a working example.
 
 #### Important correction
 
-When studying archived June material, replace retired `gh copilot` commands and unsupported `.copilotignore` assumptions. The current September companion uses the standalone CLI and configured exclusions; verify exact client behavior against the conflicting official exclusion sources above.
+When studying archived June material, use the standalone CLI and the administrative exclusion policy. Check support for the exact feature and client in Part 5.
 
 ---
 
@@ -1599,7 +1599,7 @@ A repository includes `.github/copilot-instructions.md` telling Copilot to run `
 
 A team excludes `secrets.auto.tfvars` through Copilot settings and then uses Agent Mode, assuming the file cannot be read.
 
-**Answer:** Unsafe assumption. Current documentation says IDE Agent mode does not support content exclusion; support also varies by client and plan. The current CLI how-to conflicts with the September GA announcement, so exact client/plan/policy behavior remains a verification task; exclusion is not a secret-management boundary. Remove secrets from the workspace and use proper secret management and access controls.
+**Answer:** The assumption is unsafe even when the exclusion works. IDE agents check access through Copilot tools, but the policy cannot guarantee that every indirect read is prevented. Move real secrets out of the workspace and enforce least privilege independently.
 
 ### Scenario 5
 
@@ -1760,7 +1760,7 @@ You are ready when you can explain or demonstrate the following without relying 
 - [ ] I understand trusted directories and permissions.
 - [ ] I can plan, review, inspect context, and manage sessions.
 - [ ] I understand the risk of `--allow-all` and `--yolo`.
-- [ ] I can explain the conflicting current CLI exclusion guidance, verify exact client/plan behavior, and protect secrets independently of exclusions; IDE Agent limitations remain explicit.
+- [ ] I can distinguish direct Copilot tool checks from operating-system permissions and explain why a successful exclusion test cannot prove all access is blocked.
 
 ### Agents and customization
 
@@ -1842,6 +1842,30 @@ The October 28 review of Timothy Warner's current README, course plan, quick ref
 Because Copilot changes quickly, recheck the official GH-300 outline and live GitHub documentation shortly before scheduling the exam.
 
 ---
+
+## Find the missing requirement in a Copilot suggestion
+
+### Compare two prompts against one contract
+
+A team exports support tickets to a dashboard. The dashboard needs the percentage of resolved tickets among tickets with a known status. A developer asks Copilot to calculate the resolution rate. The suggested calculation divides the number resolved by every ticket in the export.
+
+Try the calculation on four fictional records. Two are resolved, one is open and one has no status. The suggestion gives 50%. The business rule gives two divided by three, or 66.7% rounded to one decimal place. The discrepancy comes from the denominator. The original request never defined it.
+
+### Test the correction with a second example
+
+In a fresh conversation, give the assistant the following small specification or work through it on paper.
+
+> Count resolved and open tickets as known. Ignore missing status. Return a percentage rounded to one decimal place. Return “no data” when no status is known. Explain the denominator before suggesting an implementation.
+
+Keep one example out of the prompt. Use three tickets with missing status, then change one ticket to open. The expected outputs are “no data” and 0.0%. The second case has a valid denominator and zero resolved tickets. Treating both as zero would conceal a reporting gap.
+
+If a candidate still fails, compare its explanation with the calculation. A correct explanation paired with incorrect arithmetic points to an implementation defect. A calculation that includes missing records points to a misunderstood rule or conflicting context. Record the prompt, relevant context and test outcomes. Use synthetic data throughout.
+
+**Is a passing result on the four supplied records enough?** No. A plausible answer can fit one example while mishandling empty inputs. Keep independent cases and ask a reviewer to confirm the business definition.
+
+**Sources for this exercise** · [Prompt engineering for GitHub Copilot Chat](https://docs.github.com/en/copilot/concepts/prompting/prompt-engineering)
+
+**Continue with [Customize your GitHub Copilot experience](https://github.com/skills/customize-your-github-copilot-experience)** · Allow about 25 minutes for this focused exercise. Compare a repository-wide instruction with one targeting a specific file type. Write a two-row test record showing which instruction should apply to each sample file and where the observed output differs. The GitHub Skills instructions are public. Running the exercise requires a GitHub account, an exercise repository and Copilot access. Instructions guide behavior and do not enforce permissions.
 
 ## Key terms and phrases
 

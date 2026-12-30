@@ -923,6 +923,28 @@ These are original prompts, not recalled exam questions. Answer with requirement
 
 ---
 
+## Decide whether a new revision can take more traffic
+
+### Diagnose a misleading average
+
+A team deploys a new Container Apps revision in multiple revision mode. The team sets a pilot rule before rollout. The candidate must stay below 2% failed requests, with at least 500 requests observed. Use the **observed** counts below even if the traffic weights suggest slightly different totals.
+
+| Revision | Requests | Failed | Failure rate |
+|---|---:|---:|---:|
+| Stable | 9,500 | 76 | 0.8% |
+| Candidate | 500 | 25 | 5.0% |
+| Combined | 10,000 | 101 | 1.01% |
+
+**Decision.** Stop the expansion. The combined figure hides the candidate’s 5% failure rate. Direct incoming traffic back to the known good revision and preserve the failing revision’s identifiers, configuration and logs for comparison. Check which revision actually handled each operation before attributing a failure to the new image.
+
+### Rehearse the recovery
+
+Use a synthetic request log with columns for request ID, revision, route, status and duration. Group by revision and route. Suppose 23 candidate failures were on one route and all 23 failed while contacting a downstream service. Compare that route’s failure rate on the old revision in the same interval. Check endpoint and identity configuration before changing the model or increasing replica count.
+
+**What would prove recovery?** Show that fresh requests reach the stable revision and the affected route returns to its baseline. Check pending work separately. Redirecting traffic cannot undo a write that already completed. A corrected revision needs its own observation window.
+
+**Sources for this exercise** · [revisions](https://learn.microsoft.com/en-us/azure/container-apps/revisions)
+
 ## Key terms and phrases
 
 **Develop containerized solutions on Azure (20–25%)**

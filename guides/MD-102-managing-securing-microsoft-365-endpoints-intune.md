@@ -627,6 +627,32 @@ Build a backup/restore matrix for version, join, account, policy and OOBE/first-
 - I completed or tabletop-tested all ten labs and can prove both allowed and denied outcomes.
 - I passed an independent readiness check without relying on recalled live-exam content.
 
+## Separate missing assignments from stale device evidence
+
+### Explain three different outcomes
+
+A help desk receives three cases after a compliance pilot. All three Windows devices are enrolled. In this fictional tenant, devices without an assigned compliance policy are treated as noncompliant. The compliance status validity period is seven days. The pilot policy requires encryption and marks a failing device noncompliant immediately.
+
+| Device | Assignment | Latest evidence |
+|---|---|---|
+| Birch | No applicable policy | Checked in today |
+| Elm | Pilot policy | Passed eight days ago, no subsequent report |
+| Maple | Pilot policy | Reported today with encryption disabled |
+
+Birch has a targeting problem. Check the intended group, applicable platform and exclusions. Elm has an evidence problem. Its last successful report is too old to establish current compliance. Maple has a current finding that merits remediation. An identical access complaint can therefore require three different responses.
+
+### Rehearse a support handoff
+
+On paper, give each case a proposed fix and a verification step. Add Birch to the intended scope in the worksheet, supply a fresh passing report for Elm and record an encryption remediation for Maple. Predict which evidence is still missing before declaring success.
+
+**Expected result.** Elm has fresh passing evidence. Birch still needs a policy evaluation after assignment. Maple needs a subsequent report confirming the repaired setting. Check other applicable policies before concluding that the overall state has changed.
+
+If an application remains unavailable, compare the compliance result with the actual Conditional Access decision for that sign-in. Other controls may apply. **VERIFY CURRENT** for each platform and the configured action schedule.
+
+**Would increasing the validity period repair all three cases?** No. It changes how long prior evidence remains acceptable. It cannot assign a policy or enable encryption.
+
+**Sources for this exercise** · [Get started with device compliance policies in Intune](https://learn.microsoft.com/en-us/intune/intune-service/protect/device-compliance-get-started) · [Create compliance policies](https://learn.microsoft.com/en-us/intune/device-security/compliance/create-policy)
+
 ## Key terms and phrases
 
 **Prepare infrastructure for devices**

@@ -196,7 +196,7 @@ Accessibility work includes semantic labels, logical tab order, visible focus, a
 
 Performance and correctness meet at delegation. A delegable query executes at the source over the complete set. A nondelegable operation can return a plausible answer from only a local subset. Fix delegation warnings by using supported functions/filters, reshaping the data or query, or explicitly bounding the business set—not by only raising the row limit. Minimize repeated connector calls, large collections, unnecessary controls, startup work, and chatty formulas.
 
-The [delegation overview](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/delegation-overview) documents a default local limit of **500**, configurable to **2,000**. Support depends on the connector and complete expression. Collections can conceal an incomplete source load; a collection's successful local filter does not prove that every source row was retrieved.
+The [delegation overview](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/delegation-overview) documents a default local limit of **500**, adjustable from **1 to 10,000** records. **VERIFY CURRENT** in the target app. The 2,000-row setting in the exercise below is an example. Support depends on the connector and complete expression. Collections can conceal an incomplete source load; a collection's successful local filter does not prove that every source row was retrieved.
 
 #### Worked build — data, selection and a verified save
 
@@ -544,6 +544,26 @@ If an answer is only a feature name, deepen it: state the requirement, data, ide
 - [ ] I rechecked the official blueprint, credential page, Practice Assessment availability, and retirement page immediately before scheduling.
 
 ---
+
+## Prove a canvas gallery can find a known record
+
+### Detect a false empty result
+
+A dispatcher filters open service requests by district. The gallery looks correct for the central office but shows no work in the north. A regional planner confirms that one northern request exists. Before investigating permissions, establish whether the same authorized user can retrieve that exact record directly from the source.
+
+Prepare three fictional requests in a disposable app or use paper cards. Place a closed central record first, an open central record second and an open northern record third. For this test, assume that is the order returned to the client.
+
+### Use a deliberately small limit
+
+**VERIFY CURRENT.** In a test copy, record the existing data row limit and temporarily set it to one. Compare a filter known to run locally with an equivalent expression supported for delegation by the selected connector. Inspect the full expression and any delegation warnings. Restore the original setting after the exercise.
+
+**Expected result.** Local evaluation sees only the first record and returns no northern request. A correctly delegated filter over the same accessible source finds the northern record. Compare record IDs rather than relying on the gallery’s appearance.
+
+**What if both expressions miss it?** Confirm the source connection, user, district value and status. Check whether the supposedly delegated expression falls back to local evaluation. If the user cannot read the source record directly, resolve that discrepancy before interpreting the test.
+
+**Would caching the first result in a collection fix it?** No. A collection preserves the rows it received. It cannot recover a row omitted during the original fetch.
+
+**Sources for this exercise** · [Understand delegation in a canvas app](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/delegation-overview)
 
 ## Key terms and phrases
 

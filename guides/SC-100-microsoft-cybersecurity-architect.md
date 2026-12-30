@@ -663,6 +663,32 @@ These are original study questions, not recalled exam content.
 
 
 
+## Test whether a backup design separates authority from recoverability
+
+### Review the design before approving it
+
+A business owner asks for two assurances. A single backup operator must be unable to authorize certain critical changes independently. The business must also be able to recover a usable copy of its application. Treat these as separate claims with different evidence.
+
+The proposed design pairs a Recovery Services vault with a Resource Guard in a security subscription. The security team controls the guard. During review, you discover the backup operator inherits Contributor access to the subscription that contains the guard. Separate subscription names have not delivered the intended separation of duties.
+
+| Assurance | Evidence to request |
+|---|---|
+| Independent authorization | Effective role assignments on the guard and its parent scopes, plus the protected operations list |
+| Preservation of recovery points | Vault immutability state and applicable retention settings |
+| Usable recovery | A documented restore exercise with application checks and measured elapsed time |
+
+### Run a design review on paper
+
+Assign three learners the roles of backup operator, security approver and application owner. Ask each to identify the evidence they own. Remove the conflicting inherited permission from the hypothetical design. Repeat the review with an available recovery point but no evidence that the restored application starts.
+
+**Expected result.** The revised role diagram supports the intended separation, subject to checking all effective privileges. The missing application test still prevents a confident recovery claim. A backup job marked successful provides no measured application recovery time.
+
+**VERIFY CURRENT** for supported vault operations, workloads and regions. Locking vault immutability is irreversible. Keep this exercise on paper.
+
+**Could a locked vault replace an independent authorization review?** No. Immutability constrains changes that threaten recovery points. Resource Guard adds a separate authorization requirement for covered operations. Neither establishes that a restored application meets the business recovery target.
+
+**Sources for this exercise** · [Immutable vault for Azure Backup](https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-concept) · [Azure Backup Resource Guard authorization](https://learn.microsoft.com/en-us/azure/backup/multi-user-authorization)
+
 ## Key terms and phrases
 
 **Align architecture with security priorities**

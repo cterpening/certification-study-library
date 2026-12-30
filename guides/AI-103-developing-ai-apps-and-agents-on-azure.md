@@ -1163,6 +1163,33 @@ Recheck model versions, deployment types, SDKs, quotas, pricing, regions, previe
 
 ---
 
+## Diagnose an empty result from a filtered vector search
+
+### Reconstruct the retrieval step
+
+A support assistant should retrieve published policies for the East division. An authorized user asks about returns and receives no matching passages. Before revising the model prompt, inspect what the retrieval step sent to the model.
+
+Assume one search shard, a vector-only query, exactly ranked candidates and a requested neighbor count of two. Every document is published.
+
+| Rank before filtering | Document | Division |
+|---|---|---|
+| 1 | Returns checklist | West |
+| 2 | Packaging guide | West |
+| 3 | Return window | East |
+| 4 | Return exceptions | East |
+
+With `postFilter`, the shard selects its top two candidates and then applies the division filter. Neither candidate survives. With `preFilter`, the eligible East documents participate in the filtered search, giving the return window and exceptions in this simplified example.
+
+### Decide what to measure
+
+Repeat the calculation with four candidates and postfiltering. Both East documents now survive. On a real index, measure relevant passages returned, latency and the final answer's citations over a fixed question set. Index partitioning and approximate search can change observed results.
+
+**Would removing the filter be a valid quality fix?** Preserve the required scope. Compare filter timing and candidate count under the same authorization rules. If the correct passages reach the model but the response still cites the wrong policy, investigate context assembly and answer generation next.
+
+**Sources for this exercise** · [Vector filters in Azure AI Search](https://learn.microsoft.com/en-us/azure/search/vector-search-filters)
+
+**Continue with [Use a custom function in an AI agent](https://microsoftlearning.github.io/mslearn-ai-agents/Instructions/Exercises/02-agent-custom-tools.html)** · Allow about 20 minutes for this focused exercise. Trace the astronomy assistant’s location argument from a user request through the function call and back into the response. Predict the result for an unknown location and compare the tool output with the final wording. Public Microsoft Learning lab. This estimate covers a code walkthrough. Running the full exercise requires Azure resources and may incur charges. Verify current SDK and model requirements.
+
 ## Key terms and phrases
 
 **Build the platform mental model**

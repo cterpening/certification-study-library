@@ -519,6 +519,26 @@ Tabletop overlapping spending scopes, hidden discovery, disabled Anthropic, a pr
 - I can interpret cost, usage, adoption, service-health, audit, DLP, and security signals without confusing activity with value or proof.
 - I have rechecked the blueprint and credential page immediately before scheduling.
 
+## Recover one missing document without losing later edits
+
+### Choose a recovery boundary
+
+A project owner reports that a signed document disappeared from a SharePoint site at 10:20. Two other documents received valid edits at 10:45. The backup administrator has confirmed that the site was in scope and that a usable restore point exists at 10:00. The owner believes the signed copy was present by then. Verify the signature on the recovered version. The owner wants the missing document recovered while preserving the later edits.
+
+Build a paper timeline with one column for each document. Mark its expected state at the restore point and its current state. Assume that the approved recovery choices for this exercise are whole-site restoration to the existing URL or to a new URL.
+
+A same-URL site restore would return site content and site-scoped metadata to the earlier point. That creates an avoidable risk for the 10:45 edits. For this scenario, choose a separate recovery URL, restrict access to the review team and compare the restored copy with the current site before authorizing a selective recovery.
+
+### Verify the outcome
+
+Use three fictional filenames and version labels. Record the expected signature, version and intended audience for the missing document. Require confirmation from the owner before copying anything back. This is a tabletop exercise. It does not require a real restore.
+
+**Expected result.** The signed document is available for validation in the recovery copy and both later edits remain on the original site.
+
+**What if the recovered document is unsigned?** Check whether the signature occurred after 10:00 and whether the chosen restore point matches the intended site. A completed restore job establishes that recovery ran. It cannot certify that the selected version satisfies the business requirement.
+
+**Sources for this exercise** · [Create Microsoft 365 Backup policies](https://learn.microsoft.com/en-us/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide) · [Restore data in Microsoft 365 Backup](https://learn.microsoft.com/en-us/microsoft-365/backup/backup-restore-data?view=o365-worldwide)
+
 ## Key terms and phrases
 
 **Configure and manage Microsoft 365 tenants and workloads**

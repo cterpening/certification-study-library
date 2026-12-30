@@ -970,6 +970,35 @@ Use the promotion blog below as a design exercise. Replace its simulated validat
 
 ---
 
+## Separate an eligible pipeline stage from an authorized deployment
+
+### Read a failed release
+
+A production stage depends on a test stage. A maintainer replaces the production stage's default condition with a check that the source branch equals `refs/heads/main`. The test stage fails on main. The deployment now reaches an approval prompt, surprising the reviewer.
+
+In Azure Pipelines a custom condition replaces the default success check. The branch test alone can still evaluate to true. For this deployment policy, express both conditions explicitly.
+
+```yaml
+dependsOn: Test
+condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
+```
+
+The environment owner separately configures required approvals on the production resource. This preserves a control outside the YAML edited by the pipeline author.
+
+### Test the design without deploying
+
+Assume the parent pipeline runs normally and every other resource check passes. Fill in the result before reading the final column.
+
+| Test result | Branch | Expected path |
+|---|---|---|
+| Failed | main | Skip the deployment stage |
+| Passed | feature | Skip the deployment stage |
+| Passed | main | Require the environment check before deploying |
+
+**Why investigate a successful main build that never requests approval?** Verify which environment the deployment references and inspect earlier checks. A failing static branch-control check can stop progress before pre-check approvals. Keep the branch condition, the protected resource identity and the checks timeline together when explaining the outcome.
+
+**Sources for this exercise** · [Define approvals and checks in Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals?view=azure-devops) · [Azure Pipelines conditions](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/conditions?view=azure-devops)
+
 ## Key terms and phrases
 
 **End-to-end delivery model**

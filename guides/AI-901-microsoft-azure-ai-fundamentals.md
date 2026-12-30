@@ -874,6 +874,29 @@ These original practice scenarios are not recalled exam questions. Explain your 
 
 ---
 
+## Pick the right language task for a service desk
+
+### One message can need several predictions
+
+Read this fictional ticket. “The repair was excellent, but the replacement pump in Denver failed again. Please arrange another visit.”
+
+| Business question | Language task | Useful output |
+|---|---|---|
+| Where did the failure occur? | Named entity recognition | Denver, a location |
+| How does the customer feel? | [Sentiment analysis with opinion mining](https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/overview) | Different attitudes toward the repair and the pump |
+| Which queue should take the case? | Text classification against agreed categories | A candidate such as repeat failure |
+| What should the next person read first? | Summarization | The replacement failed again and the customer requests a visit |
+
+These outputs illustrate the desired behavior. A model might produce different wording or labels. Define what a correct output means before judging it.
+
+### Test the distinction
+
+Change “Denver” to “Dallas” and leave the rest alone. The extracted location should change. There is no new reason to change the repeat-failure category. Now replace “failed again” with “has worked perfectly since Tuesday” and remove the visit request. Reconsider the category and sentiment while preserving the place.
+
+**Could a positive sentiment result justify closing the original ticket?** No. The customer praised the repair and still requested work. A useful test checks for that unresolved request even when the summary sounds reassuring. Route ambiguous cases for review before taking an action.
+
+**Sources for this exercise** · [Azure Language in Foundry Tools documentation](https://learn.microsoft.com/en-us/azure/ai-services/language-service/)
+
 ## Key terms and phrases
 
 **AI workloads and techniques**

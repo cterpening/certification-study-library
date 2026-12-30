@@ -645,6 +645,27 @@ Use the three blog exercises to create a claim/source/date table. Compare the ch
 
 ---
 
+## Explain a weekend charge after a shutdown
+
+### Reconcile the time on the bill
+
+Two training VMs run for eight hours on Friday. One instructor shuts down the guest operating system, leaving its VM allocated for another 60 hours. Another instructor deallocates the second VM after class. Assume both retain their disks throughout the 68-hour period.
+
+For this exercise, each allocated VM hour costs **2 fictional credits** and each retained disk costs **0.1 credit per hour**. Ignore transitions, discounts and every other meter.
+
+| VM | Compute | Disk | Total |
+|---|---|---|---|
+| Guest shutdown | 68 × 2 = 136 | 68 × 0.1 = 6.8 | 142.8 |
+| Deallocated | 8 × 2 = 16 | 68 × 0.1 = 6.8 | 22.8 |
+
+### Test the explanation
+
+The class has a budget alert at 100 credits. Its combined modeled cost is 165.6 credits. **Why did the alert allow that total?** A budget can notify an owner when a threshold is exceeded. The notification by itself does not stop resources.
+
+Recalculate after deallocating both VMs immediately after class. The expected total is 45.6 credits. The disks account for 13.6 credits even though neither VM needs weekend compute. When investigating a real charge, check the resource state and meter alongside the shutdown time. Confirm current prices separately.
+
+**Sources for this exercise** · [Virtual machine states and billing](https://learn.microsoft.com/en-us/azure/virtual-machines/states-billing) · [Cost Management budgets and alerts](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets)
+
 ## Key terms and phrases
 
 **Cloud concepts**

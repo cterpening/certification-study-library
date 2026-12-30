@@ -245,7 +245,7 @@ Common failure modes:
 
 Trace a canvas request as **control event → Power Fx formula → connector → connection identity → source authorization → result → user feedback**. Delegation affects which records are evaluated; connector throttling affects reliability; sharing affects entry; the source decides data access. This helps diagnose a blank gallery more precisely than “Power Apps is broken.”
 
-For a nondelegable query, the usual local row limit is **500**, configurable up to **2,000**. Increasing it cannot make an incomplete scan of a larger source correct. Delegation support depends on both the connector and the complete expression. Test with a qualifying row beyond the local limit.
+**VERIFY CURRENT · December 29, 2026.** The [Power Apps delegation reference](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/delegation-overview) lists a default local limit of **500** records and a configurable range of **1–10,000**. Increasing it cannot make an incomplete scan of a larger source correct. Delegation support depends on both the connector and the complete expression. Test with a qualifying row beyond the local limit.
 
 ### Model-driven apps
 
@@ -417,7 +417,7 @@ An equipment request takes 10 minutes manually. An app and flow reduce handling 
 
 ### 2. A small demo hides a delegation error
 
-Assume a stable source order of 2,500 rows. The 400 eligible requests occupy positions 2,101–2,500. A nondelegable filter over the first 500 or even 2,000 rows returns **zero**, although the correct result is **400**. Raising the cap covers 80% of the source but still misses 100% of the eligible records. A connector-supported server query evaluates the predicate against the full source. Reproduce the failure with a synthetic data set before choosing a formula; a collection containing only the first page cannot repair the missing data.
+Assume a stable source order of 2,500 rows. The 400 eligible requests occupy positions 2,101–2,500. A nondelegable filter over the first 500 or even 2,000 rows returns **zero**, although the correct result is **400**. Choosing 2,000 as a test setting covers 80% of the source but still misses 100% of the eligible records. A connector-supported server query evaluates the predicate against the full source. Reproduce the failure with a synthetic data set before choosing a formula; a collection containing only the first page cannot repair the missing data.
 
 ### 3. Sharing and grants answer different questions
 
@@ -533,6 +533,36 @@ These 37 original questions include prior-edition and related practice. Use the 
 - [Power Platform security and governance](https://learn.microsoft.com/en-us/power-platform/admin/security)
 
 ---
+
+## Explain why three permitted connectors cannot share one flow
+
+### Build a connector compatibility table
+
+A team wants to read a request, send an internal notification and archive a summary. Assume that two classic data policies apply to the environment. Both permit all three fictional connectors individually. Their groups differ.
+
+| Connector | Tenant policy | Environment policy |
+|---|---|---|
+| A · Requests | Business | Business |
+| B · Notifications | Business | Non-business |
+| C · Archive | Non-business | Non-business |
+
+Check each pair within each policy. Two connectors may share a flow under these grouping rules only if each applicable policy permits their combination.
+
+- A and B agree in the tenant policy but differ in the environment policy.
+- B and C agree in the environment policy but differ in the tenant policy.
+- A and C differ in both policies.
+
+**Expected result.** No pair passes the combined grouping test. A maker who checks only one policy can reach a plausible but incomplete conclusion.
+
+### Evaluate a proposed replacement
+
+On paper, add an approved notification connector D classified as Business in both policies. A and D now pass the grouping test. C still cannot join them. Record the blocked archive requirement and ask the policy owner to evaluate an approved storage alternative.
+
+**Why might the redesigned flow still fail?** Matching connector classifications do not grant permission to the request data or establish a valid connection. Check the effective identity, connection and resource permissions independently.
+
+**Would moving the flow to another environment guarantee success?** No. The tenant policy may still apply. Compare the complete set of applicable policies before deciding whether a design can be deployed.
+
+**Sources for this exercise** · [Combined data policy effects](https://learn.microsoft.com/en-us/power-platform/admin/dlp-combined-effect-multiple-policies) · [Data loss prevention policies for Power Platform](https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention)
 
 ## Key terms and phrases
 

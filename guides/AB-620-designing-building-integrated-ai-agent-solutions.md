@@ -787,6 +787,31 @@ The [AI Agent Builder Associate credential page](https://learn.microsoft.com/en-
 - [Jason Moore — GitHub Copilot harness, skills and richer context](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-github-copilot-harness-agent-skills-and-richer-context/) (September 2, 2026). Useful for understanding the current harness and release direction. Build a four-column worksheet: feature, harness, GA/preview status, and current implementation evidence. Include memory, connected agents, Fabric tools and environment telemetry. Treat the blog as discovery and the current feature page as implementation authority; do not transfer capabilities across harnesses.
 - [Efrat Gilboa and Dikla Dotan-Cohen — Custom graders](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/custom-graders-in-copilot-studio-setting-high-standards-for-agent-evals/) (March 26, 2026). Its layers of general quality, expected outputs, organizational policy and behavior help identify missing tests. Write your own mutually exclusive, exhaustive labels, independently label a small synthetic set, then calculate example 5's confusion matrix. A reported vendor benchmark is not a guarantee for your agent, and grading does not enforce access controls.
 
+## Check whether a correct answer came from the intended tool
+
+### Separate answer quality from execution evidence
+
+An order agent must look up the current dispatch state before answering. A draft says “Shipped” and matches the expected answer exactly. The order shipped yesterday, so the agent might also have guessed correctly from a previous conversation.
+
+Create a synthetic test fixture in which order R18 changes from Shipped to Returned. Freeze the expected state for each run. Use the same short question and require a one-word status. Pair an exact-match check with a tool-use check for the designated lookup. **VERIFY CURRENT** for the evaluation methods available in the selected experience.
+
+| Answer check | Tool check | Next investigation |
+|---|---|---|
+| Pass | Fail | Look for a cached answer, a guess or an unexpected route. |
+| Fail | Pass | Inspect the order ID, result and final response transformation. |
+| Pass | Pass | Verify the lookup used the right arguments and returned the expected row. |
+| Fail | Fail | Start with routing and tool availability before rewriting the response. |
+
+### Rehearse the evidence review
+
+Use two paper traces. In the first, the agent repeats Shipped without calling a tool. In the second, it calls the lookup for R81 and returns Returned. R81 happens to have the same status as R18.
+
+**Expected result.** Reject both traces for this workflow. The second can satisfy both simple checks yet read the wrong record.
+
+**What additional evidence resolves the ambiguity?** Compare the request identifier with the actual tool argument and returned record identifier. Keep the authorization check separate. A recorded tool invocation does not establish permission to read every order.
+
+**Sources for this exercise** · [Agent evaluation test sets](https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create) · [Evaluation runs and results](https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-results)
+
 ## Key terms and phrases
 
 **Establish the correct Copilot Studio experience**

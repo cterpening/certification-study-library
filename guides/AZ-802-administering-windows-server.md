@@ -1052,6 +1052,29 @@ These original checks test reasoning from the public objectives. Answer from the
 
 ---
 
+## Diagnose intermittent DNS settings on a DHCP failover pair
+
+### Reconcile the two views of a scope
+
+Two Windows DHCP servers share an IPv4 scope in load-balance mode. A branch changes DNS servers. Clients receive valid addresses and gateways, but some still query a retired DNS server. Both partners report the same active lease records.
+
+| Evidence | Server A | Server B |
+|---|---|---|
+| Scope | 10.16.4.0/24 | 10.16.4.0/24 |
+| Router option | 10.16.4.1 | 10.16.4.1 |
+| DNS server option | 10.16.4.20 | 10.16.4.10 |
+| Approved DNS address | 10.16.4.20 | 10.16.4.20 |
+
+Lease replication can work while scope settings differ. Windows DHCP requires manual replication of modified failover scope settings. The direction matters because the initiating server's configuration overwrites the corresponding settings on its partner.
+
+### Practice a safe repair
+
+Compare exported scope configurations against the approved change. Verify that Server A also has the correct reservations and other settings before selecting it as the source. In an isolated lab, replicate the scope from A to B. Check both configurations, then inspect the DNS option on disposable clients after lease renewal.
+
+**What if the two scope configurations now agree but one client still uses the old address?** Inspect its lease age, adapter configuration and any applicable policy or reservation override. Changing the failover state would not explain a client-specific setting.
+
+**Sources for this exercise** · [Windows Server DHCP failover](https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-failover)
+
 ## Key terms and phrases
 
 **Deploy and manage AD DS (20–25%)**

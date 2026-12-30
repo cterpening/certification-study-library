@@ -531,6 +531,28 @@ The local arithmetic/calendar checks were executed during this review. The tenan
 
 The March 11, 2026 study guide defines exam scope. Microsoft Learn and product documentation support product behavior; commercial resources are optional perspectives and were not treated as objective authority. All practice questions in this guide are original and conceptual; no exam dumps or recalled items were used.
 
+## Reconstruct a paused case across the end of a shift
+
+### Determine which clock is running
+
+A priority case arrives Friday at 16:30. The service calendar runs Monday through Friday from 09:00 to 17:00, with no holidays in this exercise. Resolution is due after two service hours. The clock starts at creation. Pause and resume are enabled.
+
+The case-level rule pauses for **Waiting for customer**. The resolution KPI overrides that rule with **Waiting for supplier**. The priority SLA item explicitly overrides both with **Waiting for engineering**. At 16:45 on Friday the case enters Waiting for customer. At 09:15 on Monday it moves to Waiting for engineering, then resumes at 09:45.
+
+### Calculate the deadline on paper
+
+1. Count Friday’s 30 minutes. Waiting for customer does not pause this particular item.
+2. Add Monday’s first 15 minutes. The case has now consumed 45 minutes of its 120-minute allowance.
+3. Exclude the half hour waiting for engineering. Add the remaining 75 minutes to 09:45.
+
+**Expected result.** The modeled failure time is Monday at 11:00. This calculation assumes a fixed item, calendar and start time. Actual records must be checked for reassignment or recalculation.
+
+**Investigate an apparent cancellation.** A resumed KPI can produce a canceled instance and a replacement. Reconstruct the sequence using the case, item, timestamps and subsequent instance before classifying the cancellation as a lost obligation.
+
+**Why would another KPI on this same case behave differently?** It may inherit the case-level condition or carry its own override. Compare the effective rules for each timer before changing the shared service calendar.
+
+**Sources for this exercise** · [Configure Unified Interface SLAs](https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/define-service-level-agreements) · [SLA pause precedence](https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-pause-conditions-sla)
+
 ## Key terms and phrases
 
 **Manage cases in Customer Service**

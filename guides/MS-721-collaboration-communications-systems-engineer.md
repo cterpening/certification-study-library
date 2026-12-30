@@ -622,6 +622,28 @@ Inventory app/OS/OEM/Agent/cloud versions, portal access and AOSP compliance. Re
 - I can use Teams admin center, Rooms Pro Management, PowerShell, Call Analytics, CQD, device and SBC/carrier evidence without erasing the incident first.
 - I have completed the current blueprint checklist, hands-on labs and at least two timed readiness attempts using original, source-explained questions.
 
+## Diagnose a shared number after an office move
+
+### Follow the number in both directions
+
+A small office uses Teams Phone Shared Calling for staff who occasionally need external calls. Each participating user has the required voice entitlement, is enabled for voice and has no individual phone number. The team associates a numbered resource account with an auto attendant and references that account in its Shared Calling policy.
+
+An incoming caller reaches the auto attendant, which routes the call according to its menu. For an ordinary outbound call, the receiving party sees the shared caller identity. These paths depend on different elements even though they use the same number.
+
+During an office move the number is reassigned. The administrator can still see the original Shared Calling policy. That policy record alone cannot establish that its resource account still has a working number.
+
+### Reconstruct the service on paper
+
+Draw the user, policy, resource account, number and auto attendant as five separate boxes. Annotate the number with its provider and assigned location. Trace an outbound call starting at the user, then trace an inbound call starting at the number.
+
+Remove only the association between the number and the expected resource account on your diagram. The user retains the policy, but the shared outbound path now lacks the expected number. Check the current number assignment before investigating each user's client.
+
+If outbound calls work but callers reach the wrong department, trace the auto attendant association and routing choices. **VERIFY CURRENT** for provider support, licensing, location and emergency calling requirements. This is a design exercise. Do not place emergency calls or change live routing.
+
+**Should the team assign personal numbers to everyone to fix the move?** No. Reconcile the shared number and its associations first. Individual numbers would change the original design and obscure the common failure.
+
+**Sources for this exercise** · [Plan Shared Calling](https://learn.microsoft.com/en-us/microsoftteams/shared-calling-plan) · [Configure Shared Calling](https://learn.microsoft.com/en-us/microsoftteams/shared-calling-setup)
+
 ## Key terms and phrases
 
 **Plan and design collaboration communications systems**

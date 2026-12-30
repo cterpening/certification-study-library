@@ -1072,6 +1072,31 @@ Use these to check your reasoning after attempting the questions.
 
 ---
 
+## Choose a change feed by reconstructing a missing event
+
+### Work backward from the consumer
+
+A catalog projection needs each product’s latest price. An investigation team needs the sequence of every price change and removal. A consumer saves a checkpoint before 09:00, pauses and resumes after the following fictional writes in a single logical partition.
+
+| Time | Product | Operation |
+|---|---|---|
+| 09:00 | A | Create at 10 |
+| 09:02 | A | Replace at 12 |
+| 09:03 | B | Create at 8 |
+| 09:05 | B | Delete |
+
+With latest version mode, design for the current version of A. Do not require the original price or a delete event for B from that feed. A downstream copy that already contained B needs a deletion strategy, such as an explicit soft-delete marker processed before physical removal.
+
+### Test the retention boundary
+
+For a supported Azure Cosmos DB for NoSQL account, evaluate all versions and deletes mode for the investigation team. **VERIFY CURRENT** for availability, SDK support and continuous backup settings. The history available to this mode is bounded by the continuous backup retention window.
+
+Assume the team requires 30 days of evidence and the configured window is seven days. A reader recovering after eight days cannot guarantee complete reconstruction from that feed. Plan a durable event destination and alert on consumer lag before the window closes.
+
+**Would replaying the latest versions repair the historical record?** It can help rebuild current state. It cannot recreate intermediate prices that were never retained by that projection.
+
+**Sources for this exercise** · [Change feed modes](https://learn.microsoft.com/en-us/azure/cosmos-db/change-feed-modes)
+
 ## Key terms and phrases
 
 **Current October 6 objective map**

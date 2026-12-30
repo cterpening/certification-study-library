@@ -822,6 +822,24 @@ Choose standard or session-host-configuration management before creating the poo
 
 ---
 
+## Size a session host update for the busiest interval
+
+### Calculate the replacement window
+
+Consider a pooled deployment that supports session host update. Twelve identical hosts are available. Testing established that each can serve eight concurrent users at the required experience level. During maintenance, 68 people may need sessions. Operations wants room for one additional host failure.
+
+Nine hosts cover the demand because 68 divided by 8 rounds up to 9. Keep one further host available for the failure allowance. That leaves **two hosts per batch**. With two hosts being replaced and one other host unavailable, nine remain, providing 72 places. A batch of three would leave just 64 under the same failure assumption.
+
+### Rehearse the rollout
+
+Sketch the first single-host update, followed by five pairs and a final single host. Use the first replacement to check registration, sign-in, profile attachment and an application that requires a certificate. Record the desired certificate source and the observed result. A manually installed certificate can disappear when the service replaces the VM. Resolve the provisioning gap before exposing more users.
+
+**What if demand rises to 76?** Ten serving hosts plus one spare leave capacity for only one replacement at a time. Replan before starting. This estimate assumes healthy, powered-on hosts and balanced demand. It does not guarantee uninterrupted sessions for users on the host being replaced.
+
+**VERIFY CURRENT.** Confirm pool eligibility, user notification settings and supported update options before scheduling.
+
+**Sources for this exercise** · [AVD session host update](https://learn.microsoft.com/en-us/azure/virtual-desktop/session-host-update)
+
 ## Key terms and phrases
 
 **Architecture and troubleshooting model**

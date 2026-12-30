@@ -186,6 +186,33 @@ Extend the description with meaningful display names and required fields. Use a 
 - [ ] Demonstrate a denied agent request and a replay-safe integration.
 - [ ] Recheck product support and the current AB-400 outline before scheduling.
 
+## Recover a synchronization job after a partial commit
+
+### Separate the record key from the checkpoint
+
+A warehouse copies changes from one Dataverse orders table into a second environment. Both use standard tables. The source supports change tracking. The destination has an active alternate key consisting of warehouse code and external order number. A saved mapping connects each source row ID to its destination key.
+
+The source returns two pages of changes since checkpoint C0. The first updates order 17 at North and creates order 17 at South. The second reports a deletion for source row D9, previously mapped to North order 21. A final delta link represents the new position C1. These labels stand for opaque service links. The client stores the returned link without constructing its own token.
+
+### Simulate the interruption
+
+Use a worksheet with a destination table, an applied-change log and a checkpoint cell. Start with North 17 and North 21. Assume no concurrent changes for this exercise.
+
+1. Apply page one by upserting each row with its complete alternate key. Set the desired state directly. Stop the worker before it records progress.
+2. Restart from C0 and replay the saved page as a test fixture. North 17 and South 17 must remain separate. Confirm that a repeated write cannot issue a second shipping notification. Use a distinct durable event ID for that effect.
+3. On page two, resolve D9 through the mapping and mark North 21 inactive under this exercise’s retention policy. If no mapping exists, record an exception for reconciliation. Never infer a warehouse from the order number alone.
+4. Save C1 only after all changes have durable outcomes. Treat an unresolved exception as a stop in this design.
+
+**Expected result.** Two active rows share the number 17, one per warehouse. North 21 remains as an inactive row. Replaying the batch leaves the same business state and one notification per authorized event.
+
+### Diagnose two failures
+
+A missing South row suggests a key that omitted the warehouse. A still-active North 21 after restart suggests a checkpoint advanced before the deletion was handled. Inspect the applied-change log before replaying.
+
+**What changes if the destination returns HTTP 429?** Honor the Web API response’s Retry-After interval and retain the unfinished position. A throttled write is not evidence that the destination committed. Bound retries and reconcile ambiguous outcomes before repeating external effects. A successful upsert alone cannot prove exactly-once delivery of notifications.
+
+**Sources for this exercise** · [Dataverse change tracking](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-change-tracking-synchronize-data-external-systems) · [Dataverse Upsert behavior](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/use-upsert-insert-update-record) · [Dataverse service protection API limits](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/api-limits)
+
 ## Key terms and phrases
 
 **Build Microsoft Power Platform solutions**

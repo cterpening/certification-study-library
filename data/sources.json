@@ -50796,7 +50796,8 @@
       "access_model": "public",
       "last_checked": "2026-10-28",
       "supported_exams": [
-        "GH-600"
+        "GH-600",
+        "GH-700"
       ],
       "notes": "Public-preview repository automation example; syntax and engine support must be rechecked."
     },
@@ -50996,7 +50997,8 @@
       "access_model": "public",
       "last_checked": "2026-08-31",
       "supported_exams": [
-        "GH-300"
+        "GH-300",
+        "GH-700"
       ]
     },
     {
@@ -65717,7 +65719,8 @@
       "access_model": "public",
       "last_checked": "2026-09-27",
       "supported_exams": [
-        "MB-330"
+        "MB-330",
+        "AB-330"
       ],
       "notes": "September 27 MB-330 deep review: Public primary documentation reviewed for the dated changes and support boundaries explained in the guide. See docs/research/2026-09-27-mb-330-deep-review.md No live infrastructure execution."
     },
@@ -119526,6 +119529,216 @@
         "DP-700"
       ],
       "notes": "LinkedIn article published 2026-10-05. Follow data from ingestion to a Delta table and explain where Spark and pipeline orchestration fit. Optional reading only. No independent update date or complete blueprint coverage established. Check technical details with Microsoft Learn. LinkedIn may prompt for sign-in. Linked media and exercises untested. Microsoft Learn reference visible. Reviewed as explanation only. No exam-dump or pass-guarantee signals in the public article."
+    },
+    {
+      "id": "dec29-gh-600-agent-tooling-mcp-execution-environments",
+      "title": "Tooling, MCP, and Agent Execution Environments",
+      "url": "https://learn.microsoft.com/en-us/training/modules/agent-tooling-mcp-execution-environments/",
+      "publisher": "Microsoft",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "GH-600"
+      ],
+      "notes": "Draw the path from an issue to an agent, its permitted tools and the proposed repository update. Identify one action outside the execution boundary and describe the evidence that would demonstrate rejection. The Microsoft Learn module is public. Use a tabletop diagram if GitHub Actions or agent access is unavailable. This exercise does not validate a live permission boundary."
+    },
+    {
+      "id": "dec29-ab-900-perform-admin-tasks-microsoft-365-copilot-agents",
+      "title": "Perform basic administrative tasks for Microsoft 365 Copilot agents",
+      "url": "https://learn.microsoft.com/en-us/training/modules/perform-admin-tasks-microsoft-365-copilot-agents/",
+      "publisher": "Microsoft",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-900"
+      ],
+      "notes": "Prepare a release checklist for a SharePoint agent. Separate access to the agent from access to its sources, then define one permitted-user test and one restricted-user test before rollout. The Microsoft Learn module is public. A live test requires an appropriately licensed tenant, relevant permissions and test accounts."
+    },
+    {
+      "id": "dec29-ai-500-aaai-implement-distributed-observability-multi-agent-opentelemetry",
+      "title": "Implement distributed observability for multi-agent solutions with OpenTelemetry",
+      "url": "https://learn.microsoft.com/en-us/training/modules/aaai-implement-distributed-observability-multi-agent-opentelemetry/",
+      "publisher": "Microsoft",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AI-500"
+      ],
+      "notes": "Draw the parent span and child spans for a coordinator that runs two lookups in parallel and retries one model call. Mark the critical path and choose one signal that separates repeated work from a slow dependency. Public Microsoft Learn module. The tracing exercise can be completed on paper. Ingesting telemetry in Azure requires access and may cost money."
+    },
+    {
+      "id": "dec29-ab-330-process-purchase-orders-dyn365-supply-chain-mgmt",
+      "title": "Process purchase orders in Dynamics 365 Supply Chain Management",
+      "url": "https://learn.microsoft.com/en-us/training/modules/process-purchase-orders-dyn365-supply-chain-mgmt/",
+      "publisher": "Microsoft",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-330"
+      ],
+      "notes": "Review the units on delivery quantities, charges and vendor returns. For an order of 100 with 80 received and five returned, distinguish the 20 never delivered from the five physically sent back and identify the records needed to reconcile both. The Microsoft Learn module is public. A live exercise needs a suitable Dynamics 365 environment. Whether returned units will be replaced depends on the agreed process."
+    },
+    {
+      "id": "dec29-gh-700-archiving-items-automatically",
+      "title": "project auto-archive filters",
+      "url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/archiving-items-automatically",
+      "publisher": "GitHub",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "GH-700"
+      ],
+      "notes": "Supported predicates for project auto-archive."
+    },
+    {
+      "id": "dec29-gh-700-autopilot",
+      "title": "Autonomous work and permission settings",
+      "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/autopilot",
+      "publisher": "GitHub",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "GH-700"
+      ],
+      "notes": "Autonomous operation and tool permissions."
+    },
+    {
+      "id": "dec29-ab-330-set-up-consignment",
+      "title": "inventory ownership change journal",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/inventory/set-up-consignment",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-330"
+      ],
+      "notes": "Vendor-owned receipts and ownership transfers."
+    },
+    {
+      "id": "dec29-ab-330-planned-cross-docking",
+      "title": "cross-docking template and time window",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/planned-cross-docking",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-330"
+      ],
+      "notes": "Eligibility, timing and receipt revalidation."
+    },
+    {
+      "id": "dec29-ab-330-purchase-order-creation",
+      "title": "purchase order charge rules",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/purchase-order-creation",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-330"
+      ],
+      "notes": "Header and line charges and Item debit allocation."
+    },
+    {
+      "id": "dec29-ai-901-overview",
+      "title": "Sentiment analysis with opinion mining",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/overview",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AI-901"
+      ],
+      "notes": "Identify separate targets and assessments in a mixed review."
+    },
+    {
+      "id": "dec29-gh-700-roll-back-changes",
+      "title": "CLI rollback limits",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/roll-back-changes",
+      "publisher": "GitHub",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "GH-700"
+      ],
+      "notes": "Distinguish conversation and file recovery."
+    },
+    {
+      "id": "dec29-gh-700-chat-cheat-sheet",
+      "title": "Commands by client",
+      "url": "https://docs.github.com/en/copilot/reference/chat-cheat-sheet",
+      "publisher": "GitHub",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "GH-700"
+      ],
+      "notes": "Check command availability."
+    },
+    {
+      "id": "dec29-ab-330-finite-capacity",
+      "title": "Finite capacity",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/master-planning/planning-optimization/finite-capacity",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-330"
+      ],
+      "notes": "Check the planning time fence."
+    },
+    {
+      "id": "dec29-ab-330-subcontracting",
+      "title": "Subcontracting",
+      "url": "https://learn.microsoft.com/dynamics365/supply-chain/production-control/subcontracting",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-330"
+      ],
+      "notes": "Trace vendor transfers."
+    },
+    {
+      "id": "dec29-ab-330-configure-wave-label-printing",
+      "title": "Wave labels",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/configure-wave-label-printing",
+      "publisher": "Microsoft",
+      "authority_class": 2,
+      "source_type": "product-documentation",
+      "access_model": "public",
+      "last_checked": "2026-12-29",
+      "supported_exams": [
+        "AB-330"
+      ],
+      "notes": "Check label generation and routing."
     }
   ]
 }

@@ -512,6 +512,30 @@ The [Plataan webinar listing](https://app-plataantv-web-prd-euw.azurewebsites.ne
 
 The November 20, 2026 English study guide defines exam scope. Current Microsoft Learn paths, AL documentation and public course labs support implementation, but their platform/runtime detail may evolve beyond the published blueprint. Commercial sources are optional supplements and do not define objectives. All scenarios, labs and checks here are original; no dumps or recalled questions were used.
 
+## Find an unintended write inside an AL try method
+
+### Follow the Boolean result and the database separately
+
+A Business Central extension imports two rows from a supplier file. The first row is valid. The second has an unknown item code. A try method inserts the first record, fails while validating the second and returns false to its caller. The caller logs the problem and continues.
+
+The developer assumes that a false result guarantees an empty destination table. That assumption confuses catching the error with rolling back every write. Changes made inside a try method are not automatically rolled back by the caught error. Business Central online permits writes inside try methods. **VERIFY CURRENT** for an on-premises server, where those writes are blocked by default.
+
+### Redesign the import on paper
+
+Sketch two phases. The first parses both rows and validates item codes in temporary data without changing business records. The second writes only a fully validated batch inside a deliberate transaction boundary. Require all-or-nothing behavior for this exercise.
+
+Test three inputs using fictional rows.
+
+- Two valid rows should yield two target records.
+- One unknown item should produce a row-specific validation message and zero target records.
+- A repeat of the successful file should be recognized by the import identifier before another insert.
+
+**Diagnose a partial batch.** Inspect writes made during validation and explicit commits in subscribers. A CommitBehavior restriction controls explicit commits in its scope. It does not cover implicit commits associated with Codeunit.Run.
+
+**Would ignoring the try method’s return value preserve the same behavior?** No. Without consumption of the Boolean result, errors propagate like those from an ordinary method call. Test both control flow and persisted state.
+
+**Sources for this exercise** · [Try methods and database writes](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-handling-errors-using-try-methods) · [CommitBehavior](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/attributes/devenv-commitbehavior-attribute)
+
 ## Key terms and phrases
 
 **Describe Business Central**

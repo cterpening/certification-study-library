@@ -772,6 +772,34 @@ The local SQLite exercise was executed during this review. Azure/Fabric deployme
 
 The [credential page](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/) lists a 45-minute assessment and 13 languages at this review. Fundamentals certifications do not expire under the [expiration policy](https://learn.microsoft.com/en-us/credentials/support/certification-expiration-policy). Course completion is distinct from earning the certification.
 
+## Explain an overstated revenue total after a join
+
+### Identify what one row represents
+
+An order table has two rows. Order 10 totals 60 and order 11 totals 40. A second table has three lines for order 10 and one line for order 11. The order ID uniquely identifies an order. Multiple lines can refer to that same order through a foreign key.
+
+Joining the tables produces four rows. Summing the order total in that result gives **60 + 60 + 60 + 40 = 220**. The actual order revenue is **100**. Both the primary key and the foreign key can be correct while the report is wrong.
+
+### Choose the right calculation
+
+For order-level revenue, sum the order table. If the report also needs line counts, aggregate the lines by order first. For example, this read-only query uses fictional tables.
+
+```sql
+SELECT o.OrderID, o.OrderTotal, COALESCE(l.LineCount, 0) AS LineCount
+FROM Orders AS o
+LEFT JOIN (
+    SELECT OrderID, COUNT(*) AS LineCount
+    FROM OrderLines
+    GROUP BY OrderID
+) AS l ON l.OrderID = o.OrderID;
+```
+
+Expect two rows with line counts of three and one. Add order 12 with a total of 60 and no lines. The left join retains it with a count of zero.
+
+**Why would summing distinct totals fail?** Orders 10 and 12 happen to have the same value. Removing duplicate amounts gives 100 when the new total should be 160. The order ID defines uniqueness.
+
+**Sources for this exercise** · [SQL GROUP BY](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-group-by-transact-sql?view=sql-server-ver17) · [Primary and foreign key constraints](https://learn.microsoft.com/en-us/sql/relational-databases/tables/primary-and-foreign-key-constraints?view=sql-server-ver17)
+
 ## Key terms and phrases
 
 **Core data concepts**

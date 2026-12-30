@@ -1158,6 +1158,24 @@ These are original prompts, not recalled exam questions. Answer each with requir
 
 ---
 
+## Measure vector retrieval quality before accepting faster queries
+
+### Compare the same eligible population
+
+A product-search team wants the three nearest items available in a region. With a fixed embedding model, distance metric and regional eligibility rule, an exhaustive reference search returns A, B and C. An approximate search returns A, C and D in less time.
+
+Recall at three is the number of reference items recovered divided by three. The overlap is A and C, so recall is **2/3**, about **67%**. The search is faster, but the team’s illustrative minimum of 90% is missed for this query.
+
+### Inspect the query before changing the index
+
+Suppose another test searches the entire catalog first and filters to the region afterward. Only one item survives. That is a different experiment. Record the eligible population, where the predicate is applied, how many candidates were considered, and the final count. Use the same filters and distance metric in the reference comparison. **VERIFY CURRENT** for the target engine, vector index version, supported syntax and filtering behavior.
+
+Create five test queries with three eligible reference items each. If the recovered counts are 3, 3, 2, 2 and 3, mean recall at three is 13/15, about 87%. Inspect missed examples and latency together.
+
+**Can a relevance score compensate for returning an unauthorized product?** No. Treat authorization as a separate hard constraint. A high average recall cannot make an ineligible result acceptable.
+
+**Sources for this exercise** · [VECTOR_SEARCH](https://learn.microsoft.com/en-us/sql/t-sql/functions/vector-search-transact-sql?view=sql-server-ver17)
+
 ## Key terms and phrases
 
 **Design and develop database solutions (35–40%)**
