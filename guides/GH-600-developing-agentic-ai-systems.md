@@ -471,6 +471,23 @@ Attempt to induce an agent to edit a protected path, expose a fake secret, call 
 11. Which actions require human judgment even if an agent can technically execute them?
 12. Why are instructions, permissions, gates, monitoring, and recovery separate guardrail layers?
 
+### Answer checkpoints
+
+Original, independently authored explanations added December 30, 2026. Use this guide’s linked official objective and product references; this targeted study addition is not a full guide or human review.
+
+1. A branch isolates a proposed Git change, not necessarily files outside the checkout, other processes, credentials, tools, reachable systems or shared runner state. Apply execution sandboxing, narrow identity and resource permissions, worktree/branch isolation and review boundaries together; test permitted and denied actions.
+2. Specify scope, target artifacts, ordered steps, preconditions, allowed tools/permissions, budgets, expected evidence, stop/approval points and recovery. Validate the plan against policy and inputs before execution; enforce gates at the actual tool and merge/deploy boundaries rather than relying on descriptive prose.
+3. Retry only bounded, classified transient failures when the operation is safe to repeat. Unknown completion, repeated errors, an approval requirement, permission or data-boundary failure, or exhausted time/cost/attempt budget should stop and reconcile or escalate to the named owner.
+4. Memory is retained contextual information with provenance, access and lifecycle constraints. State captures authoritative progress such as task IDs, committed artifacts, pending approvals, actions attempted and their outcomes. Persist state separately so a restart cannot infer transaction success from conversational memory.
+5. Compare the pinned task scope, branch/commit, instruction and tool versions, input/configuration hashes, approvals, authorized identities, recorded progress and target-system state with current evidence. Invalidate or reapprove materially changed plans before resuming; recover from the last verified checkpoint.
+6. Connectivity or an approved server does not make responses trusted instructions. Treat returned data as untrusted, validate schemas, provenance and permitted scope, enforce target authorization, constrain downstream tools and test indirect prompt manipulation and unexpected outputs.
+7. Measure task acceptance with tests plus operational evidence: regressions, rework, security/access violations, latency, retries, failed runs, cost per useful outcome and reviewer burden. A passing example or technically correct response alone can hide unacceptable side effects or cost.
+8. Compare the same case to the expected plan/trace, retrieved context and tool inputs/outputs. Classify failure where evidence diverges: decision/path selection, missing or stale context, tool error, identity/permission denial, or coordination/state/timeout. Correct that layer and retest the end-to-end outcome.
+9. Use parallel review where responsibilities are independent or complementary, there is adequate capacity, and the added time/cost is justified by increased quality, specialization or risk coverage. Reconcile disagreements with clear ownership and shared artifacts; avoid parallelism for inherently serial dependencies.
+10. Pass a task/correlation ID, explicit scope and acceptance criteria, exact artifact/version references, sources, verified results, pending work/errors, permissions and the next decision owner. The receiver should inspect the evidence rather than assume the summary is authoritative.
+11. Keep high-impact or irreversible changes, unresolved security or policy exceptions, sensitive-data access decisions, unclear requirements and release approvals with their authorized human owner according to the stated policy, even if a tool technically permits the action. Revalidate changed inputs before acting.
+12. Instructions guide intended behavior; permissions limit allowed actions; enforcement gates stop disallowed or unreviewed changes; monitoring shows observed execution; recovery reconciles state and mitigates failures. Each has a different failure mode, so layered controls and verification are necessary.
+
 ## Readiness checklist
 
 - [ ] I can map every published objective group to a section and lab.

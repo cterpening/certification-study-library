@@ -659,6 +659,19 @@ For GHES, connect feature planning to the exact supported appliance release, Cod
 
 For each answer, identify prevention, detection, evidence, owner, exception, and verification.
 
+#### Answer checkpoints
+
+Original, independently authored explanations added December 30, 2026. Use this guide’s linked official objective and product references; this targeted study addition is not a full guide or human review.
+
+1. Confirm the provider’s validity signal and revoke or rotate as needed. Establish when the token was exposed, the permissions and systems it could reach, any reuse and access logs, affected secrets/derived credentials and remediation evidence. A currently inactive token does not disprove earlier misuse.
+2. The pattern has too many false positives (poor precision). Preserve recall using known representative positives and negatives, including nonfunctional synthetic samples; evaluate narrower context, prefix and entropy/format constraints in dry-run testing before enforcing push blocking. Measure misses as well as nuisance matches.
+3. Build-time packages execute or influence the artifact, CI workspace and potentially credentials even when absent at runtime. Inspect the resolved dependency path, actual build execution/reachability, vulnerability conditions, runner trust, artifact provenance and available update. Document a justified temporary exception rather than dismissing by label alone.
+4. Require the Dependency Review status for the protected branch through the applicable rule and ensure the action fails according to the intended license policy. Inspect bypass actors and test a deliberately failing practice case; a report or optional check is not an enforcement gate.
+5. Inspect the SARIF run/tool analysis category or automation identifier and the commit/ref. Distinct analyses need stable distinguishable categories when results must coexist; keep category naming consistent for the same analysis so updates do not create duplicate or overwritten histories.
+6. Review the actual sanitizer semantics, source/sink and execution path with the relevant language/framework. Confirm it neutralizes the specific hazard for that sink, then test positive/negative examples. A function’s name is not evidence of sanitization.
+7. Enablement measures configured coverage, not successful scanning. Compare repositories/branches/languages actually scanned and successful, recent analysis runs against eligible scope; investigate failed or missing scans, permissions and artifacts. Keep exception and freshness denominators explicit.
+8. Separate fixed/remediated alerts from dismissed, accepted-risk, duplicate or false-positive dispositions. Track aged/backlogged high-risk findings, remediation time, verified fixes, exception owner and expiry, reopened or recurring findings and actual scan coverage. Closing a campaign is not equivalent to reducing exposure.
+
 ---
 
 ## 9. Hands-on labs
