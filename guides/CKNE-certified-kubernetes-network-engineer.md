@@ -121,6 +121,55 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied network diagnosis
+
+Follow the packet path in [Kubernetes services and networking](https://kubernetes.io/docs/concepts/services-networking/) and use [Cilium and Hubble](https://docs.cilium.io/en/stable/overview/intro/) as one implementation's dataplane/visibility example. A checkout caller in namespace store reaches an API in orders through the Service checkout on port 443. Keep the path distinct: name → Service virtual endpoint → selected backend → network enforcement → listening process → application response.
+
+| Observation (fictional) | Next decision and evidence |
+|---|---|
+| Same node works, remote node fails | check Pod network addressing, CNI health, inter-node routing and encapsulation or native routing configuration; compare cross-node flows |
+| Name lookup fails while backend IP succeeds | investigate DNS namespace/name, DNS service reachability and records; not a reason to recreate Pods |
+| Service DNS works, endpoints empty | compare Service selector to Pod labels and readiness, check EndpointSlices; inspect port/targetPort after endpoint selection |
+| Gateway object exists, no route traffic | check listener/route attachment and status conditions, referenced backend and allowed namespace rules; presence of an object doesn't prove programming |
+| API reachable but policy denies source | find source/destination labels and selected ingress/egress policies; verify allowed and denied traffic separately |
+| Latency increased with healthy reachability | separate L4 packet/connection observations from L7 duration; correlate request metrics and backend health rather than widening policy |
+
+### Tabletop: construct a connectivity matrix
+
+On paper or in a disposable cluster with appropriate network plugin, create a fixture with same-node and cross-node callers, frontend and restricted backend, working and failing names, and a Service with a deliberately mismatched selector. Predict outcomes for DNS lookup, Pod-IP and Service requests, route status, and permitted versus denied connections. Correct one fault, repeat the same probes and record which changed. For advanced traffic, add a second cluster; enumerate how endpoint discovery, load balancing and failure isolation differ from one cluster. For LLM routing, identify latency and backend capacity requirements, but do not assume particular Gateway implementations support inference-specific routing. **VERIFY CURRENT:** confirm CNI capabilities, commands, Gateway API implementation and version; not executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice prompts added December 30, 2026. They are not recalled exam questions.
+
+1. Pods on different nodes cannot connect, but same-node traffic works. Which network boundary is an initial suspect?
+2. DNS resolves a Service, but there are no available endpoints. Which resources should you compare?
+3. A route exists but no accepted status. What should you inspect rather than restarting its backend?
+4. Why does a policy allowing UI ingress to API not automatically grant API egress to database when API egress is isolated?
+5. Why does a NetworkPolicy manifest alone not establish enforcement?
+6. What different questions do a TCP reachability probe and an HTTP request latency measurement answer?
+7. A cross-cluster route reaches an unhealthy peer endpoint. What evidence should the engineer collect before changing routing?
+8. An LLM backend accepts connections but generation latency rises under queueing. Is L4 reachability sufficient evidence of healthy service?
+
+### Answer checkpoints
+
+1. Inter-node data-plane paths, routes or CNI configuration. Confirm addressing and flow between nodes; same-node success rules out some local path failures, not all.
+2. Service selectors, Pod labels/readiness and EndpointSlices. DNS is discovery; it doesn't validate endpoint health.
+3. Listener and route attachment/status, compatible controller and referenced Service conditions. A resource created in the API is not necessarily implemented.
+4. Ingress and egress are evaluated separately; each isolated endpoint direction needs applicable allowance. Test both directions and avoid blanket access.
+5. A compatible network plugin must actually implement it; verify observable allowed and denied traffic.
+6. TCP establishes transport reachability; HTTP measures application-layer behavior along the request path. Together they clarify responsibility.
+7. Confirm service discovery, advertised endpoint health and backend selection, then verify failure behavior across both clusters; do not remove a cluster blindly.
+8. No. Application latency and capacity are separate from connectivity; inspect request/queue metrics and backend distribution against the intended SLO.
+
+### Distinctions to retain
+
+- CNI handles Pod-network integration; Service discovery and traffic routing handle stable access; network policy establishes permitted flows.
+- Gateway/HTTPRoute intent differs from implementation and route acceptance; DNS success differs from backend reachability.
+- Observe, isolate, change one variable and retest. In a performance-based setting, practice current supported configurations rather than memorizing this table.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

@@ -124,6 +124,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied delivery and drift decisions
+
+Use [OpenGitOps principles](https://opengitops.dev/) and examples in [Flux](https://fluxcd.io/flux/) and [Argo CD](https://argo-cd.readthedocs.io/). A team releases a service through test and production. Desired state is declared, recorded in immutable version history, retrieved automatically, and repeatedly compared with actual state.
+
+| Change | Practice | Evidence |
+|---|---|---|
+| Build and test source change | CI tests and publishes known artifact | tests and artifact identity |
+| Promote to production | Reviewed desired-state change references tested artifact | approval and revision |
+| Correct out-of-band resource edit | Observe drift; reconcile under policy | comparison, reconciliation and events |
+| Recover from bad desired state | Reviewed correction restoring tested configuration subject to compatibility | recovery revision and application checks |
+| Protect credentials | Approved secret management; avoid plaintext credentials in Git | scoped access and absence of payload in history |
+| Urgent intervention | Temporary exception and eventual versioned reconciliation | incident record, intended final state and reconciliation restored |
+
+### Tabletop: two kinds of drift
+
+Git declares three replicas and a tested artifact identifier. An operator changes replicas directly to one. A commit then introduces a mistaken database URL. The first is live-state drift; the second is bad desired state. A reconciler can correct the first but faithfully apply the second. Draft a reviewed correction, trace the artifact/revision and add separate alerts for failed reconciliation and app regression. Choose a release strategy based on measured risk, not the assumption that GitOps imposes one.
+
+**VERIFY CURRENT:** Pruning, drift repair and synchronization settings are product/version-specific. No disposable cluster exercise was executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice prompts added December 30, 2026. They are not recalled exam questions.
+
+1. CI pushes an image directly to production. Is this alone GitOps?
+2. Why is moving a floating image tag without changing declared state risky?
+3. Live replicas differ from repository intent. What mechanism can restore them?
+4. A bad desired-state commit breaks the service. Why isn't live repair durable?
+5. What identifies intended production state: successful build or reviewed revision?
+6. Why avoid plaintext production credentials in Git?
+7. What should be recorded if an incident requires pausing reconciliation?
+8. Does GitOps require a particular product or release strategy?
+
+### Answer checkpoints
+
+1. No. CI builds/tests, but the GitOps model requires versioned declarative intent, automatic pull and reconciliation.
+2. The same desired revision could resolve to different bytes, undermining reproduction and audit. Use immutable artifact identity where appropriate.
+3. A reconciler observes differences and attempts correction under configured policy; verify repair is enabled and succeeds.
+4. The reconciler may reapply the bad declaration. Correct the versioned intent and verify operational recovery.
+5. The reviewed revision indicates intended state. Build success is artifact quality evidence, not deployment evidence.
+6. History and clones persist after deleting a file. Use approved secret references or encrypted mechanisms with separate key governance.
+7. Authorization, reason, scope, duration, changes and reviewed final state. Restore reconciliation and confirm drift is resolved.
+8. No. Choose tools, layout and rollout strategy based on environment while satisfying principles.
+
+### Distinctions to retain
+
+- CI builds/tests; CD delivers; GitOps compares actual and intended state continuously.
+- Drift from valid intent differs from convergence to invalid intent.
+- Audit history is not runtime health or safe data rollback.
+
+Readiness evidence: draw both failure flows, identify applicable principles and explain observable recovery.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

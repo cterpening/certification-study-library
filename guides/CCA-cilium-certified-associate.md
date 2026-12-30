@@ -159,6 +159,57 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied architecture and failure modes
+
+Cilium uses eBPF-backed network enforcement and visibility; Hubble is the observability layer built around Cilium's data-plane information. Start with the [Cilium/Hubble introduction](https://docs.cilium.io/en/stable/overview/intro/) and verify feature details for the deployed version. For a shop with frontend, checkout API and database, derive network identity from intended workload labels instead of manually maintaining changing Pod IP allowlists.
+
+| Requirement | Choose or inspect | Evidence |
+|---|---|---|
+| Workload microsegmentation | identity-based network policy with explicit allowed peers and ports | normal frontend→API flow and denied frontend→DB flow |
+| Observe a failed call | inspect Hubble flows and protocol-specific data where enabled | source/destination identities, timestamps, forwarding/drop verdict and reason |
+| Shared external entry point | ingress or Gateway API using a supported configuration | controller/route status, backend readiness, actual request |
+| Enforce L7 HTTP rules | supported L7 proxy/policy; distinguish it from L3/L4 | path/method-specific permitted/denied requests where enabled |
+| Multicluster service | Cluster Mesh discovery/connectivity and compatible configuration | remote endpoints and behavior when one cluster is unavailable |
+| Advertise reachable prefixes | BGP configuration with external peers where appropriate | session state, advertisements and routes; still check data-plane forwarding |
+
+### Tabletop: deny a network path without breaking DNS
+
+In an isolated fixture, sketch three labeled workloads, the DNS dependency and two clients. Intended traffic is frontend→API TCP 443, API→database TCP 5432, no direct frontend→database. Describe Cilium identity selection and predict Hubble evidence for allowed and dropped requests. Include DNS access if the workload needs names and a negative test for unrelated peers. If the desired flow drops, verify identities, relevant policies, port and DNS before changing rules. Repeat tests after a scoped adjustment. **VERIFY CURRENT:** check version, enabled dataplane/mesh features, CLI syntax and Hubble availability first. Not executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice prompts added December 30, 2026. They are not recalled exam questions.
+
+1. Why prefer workload identity over fixed Pod IPs in Cilium's policy model?
+2. Which Cilium-related component is suited to observing a dropped network flow?
+3. A policy allows TCP 443. Does that alone distinguish specific HTTP methods and paths?
+4. A route object is configured for ingress. Which additional evidence proves useful routing?
+5. What distinct role does eBPF play in the Cilium design?
+6. Why does a successful BGP peering session not prove application traffic succeeds?
+7. Two clusters share a service; which capability is aimed at inter-cluster connectivity and service discovery?
+8. A new workload cannot resolve service names after isolation changes. What should you examine before allowing all traffic?
+
+### Answer checkpoints
+
+1. Identities follow workload attributes, allowing policy to survive changes in individual addresses. Verify labels and identity assignments.
+2. Hubble provides distributed flow visibility, including relevant policy verdicts and protocol observations where enabled. Check timestamps and endpoints.
+3. No. Port-level rules are L4; path and method require supported L7 processing and policy configuration.
+4. Accepted/programmed route status, ready backend and a working client request, plus negative tests.
+5. eBPF provides programmable kernel mechanisms used for networking/security and visibility. It is not itself a policy language or an external routing protocol.
+6. BGP communicates routes; forwarding, firewall decisions, Service selection and readiness remain distinct. Verify installed routes and end-to-end traffic.
+7. Cluster Mesh. Validate cross-cluster connectivity, identity and discovery prerequisites and failure behavior.
+8. Inspect DNS permissions and flows, resolver destinations and expected names; grant only required dependencies instead of abandoning isolation.
+
+### Distinctions to retain
+
+- Agent/data plane enforces; Hubble observes; neither proves business success without application evidence.
+- L3/L4 decisions use network identity/address and transport/port; L7 can evaluate protocol details where supported.
+- BGP advertisement and actual forwarding are separate; multicluster discovery requires more than a single reachable IP.
+
+Readiness evidence: annotate the six decisions and practice supported CLI/status/flow inspection on disposable infrastructure before relying on the guide as full preparation.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

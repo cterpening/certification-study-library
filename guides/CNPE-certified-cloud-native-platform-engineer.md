@@ -117,6 +117,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied platform engineering and failure modes
+
+Use the [CNCF Platforms white paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/), [Kubernetes concepts](https://kubernetes.io/docs/concepts/) and [OpenGitOps principles](https://opengitops.dev/). Design a fictional team namespace service in a shared Kubernetes cluster. Tenant separation, clear API contracts, desired-state delivery and recovery evidence must be integrated rather than designed separately.
+
+| Requirement | Implementation decision | Evidence and failure |
+|---|---|---|
+| Tenant requests bounded compute/storage | namespace-scoped resources, quota and supported storage/network policy | admitted use and rejected excess; namespace alone isn't an enforcement boundary |
+| Declare a platform capability | fit custom resource schema and controller reconciliation to request lifecycle | status, generation/observed progress, created dependencies |
+| Deliver versioned configuration | reviewed artifact/manifests and automated desired/live reconciliation | exact revision, sync state, drift and whether live correction succeeds |
+| Introduce platform changes safely | staged or progressive rollout with health gates | test cohort, errors/latency and rollback decision |
+| Protect tenant access | scoped API identity, network policy and admission checks | successful intended access and denied cross-tenant cases |
+| Detect degraded provisioning | correlate controller events, metrics/logs/traces and downstream resource health | request ID, status transitions, retries and incident timeline |
+
+### Tabletop: reconcile a partially created namespace
+
+Design a request schema with an owner, environment, bounded capacity and an explicit readiness condition. The controller creates namespace and quota, but the identity binding fails. Describe idempotent retries that detect existing resources, avoid duplicate side effects and expose incomplete status. Then simulate a new template release that accidentally allows cross-tenant access. Stop progression, preserve evidence and restore reviewed desired configuration. Verify denied cross-tenant and allowed in-tenant operations after recovery; distinguish reconciliation success from policy operation. Include owner handoff and cleanup strategy for deletion and dependent resources.
+
+**VERIFY CURRENT:** Confirm actual APIs, controller implementation, admission/network enforcement and GitOps tool/version. This tabletop has not been executed; use disposable non-production infrastructure for equivalent practice.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice prompts added December 30, 2026. They are not recalled exam questions.
+
+1. A custom request is persisted, but no namespace appears. What does a CRD provide compared with a controller?
+2. A controller creates one of three dependent resources before failing. Why must retries be idempotent?
+3. Why isn't namespace separation sufficient proof of tenant network isolation?
+4. A test release shows a growing authorization failure rate. What should a progressive gate do?
+5. Manual repair restores a resource but reconciliation reverses it. Where should durable correction be represented?
+6. Why collect both controller reconciliation and application metrics?
+7. An admission policy denies a known inappropriate request. What additional test confirms the service remains usable?
+8. A service defines deletion behavior, but dependent resources remain. What should an operator examine?
+
+### Answer checkpoints
+
+1. A CRD defines the custom resource API/schema; a controller acts on desired state and reports observed progress. Verify presence and health of controller, events and status.
+2. A repeated reconcile should converge without duplicating irreversible side effects. Discover existing resources and track progress/ownership before creating more.
+3. Namespaces scope many resources, but network isolation depends on configured enforcement. Test intended and forbidden cross-tenant paths separately.
+4. Stop or reverse advancement according to thresholds and release policy; investigate the affected cohort before expanding traffic.
+5. In the reviewed desired state (or appropriate declarative specification) with incident procedures for temporary exceptions; verify convergence and recovery.
+6. Reconciliation metrics show control-loop function, whereas request metrics show user-facing behavior. Both are needed to localize a failure.
+7. Successfully admit intended conforming workload and verify actual controls on granted access; one denial does not establish correct full behavior.
+8. Ownership references, finalizers and controller deletion conditions as applicable. Diagnose before removing safeguards; document stranded resources and authorized cleanup.
+
+### Distinctions to retain
+
+- API schema versus controller implementation; request acceptance versus readiness.
+- Security enforcement versus observed compliance; negative tests versus availability checks.
+- GitOps convergence, progressive traffic progression and incident recovery are separate mechanisms.
+
+Readiness evidence: complete the failed-reconciliation tabletop and explain expected status, safe retries, security tests and recovery signals before attempting performance-based practice.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

@@ -141,6 +141,58 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied policy and lifecycle decisions
+
+Use [Kyverno documentation](https://kyverno.io/docs/) for current policy types and versions. A platform requires ownership labels, approved images, constraints and namespace dependencies.
+
+| Requirement | Policy responsibility | Verify |
+|---|---|---|
+| Reject missing labels | Validation | accepted conforming/rejected nonconforming tests |
+| Supply safe default | Mutation | admitted resource preserves valid user input |
+| Create supporting configuration | Generation | target resource, lifecycle and permissions |
+| Verify artifact origin | Image verification | trusted signer/policy and precise image identity |
+| Evaluate existing resources | Supported background/reporting | policy result and evaluation age; not evidence of denial |
+
+### Tabletop: rollout label policy
+
+Define three namespaces: new apps, legacy and restricted test. Specify ownership-label validation, with fixtures for correct label, missing label, unrelated resource kind and explicitly excluded namespace. Predict reporting-only and enforcement results separately. Use the current Kyverno CLI to test saved fixtures before cluster deployment, then test actual admission separately. Propose a bounded exception for legacy with owner, reason and expiry. Check policy reports, admission outcomes and controller permissions. For upgrade planning compare chart/CRD compatibility and retest positive and negative fixtures.
+
+**VERIFY CURRENT:** Kyverno policy API types evolve (including CEL-based types); match exam coverage and installed release. Check CLI/Helm documentation. Tabletop not executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice prompts added December 30, 2026. They are not recalled exam questions.
+
+1. Which policy responsibility rejects missing ownership labels?
+2. Which supplies a safe default rather than rejecting an optional field?
+3. Which creates a companion namespace resource?
+4. A violation is reported but the Pod exists. Does that prove enforcement failed?
+5. Why verify artifact origin rather than rely on mutable image tags?
+6. Local CLI test passes but cluster admission fails. What should be compared?
+7. What makes a temporary policy exception manageable?
+8. What should an operator verify before and after upgrade?
+
+### Answer checkpoints
+
+1. Validation. Define matching scope and test both compliant and missing-label inputs.
+2. Mutation. Check resulting admitted values and avoid overriding valid intent.
+3. Generation. Verify companion resource, required permissions and configured lifecycle.
+4. No. Reports, background evaluation, audit behavior and enforcement differ; inspect mode, resource age and request result.
+5. Tags can change bytes; exact approved identity and signer verification support integrity and provenance independent of scan results.
+6. API version, live request context, controller/CRDs, matching rules, exceptions and webhook configuration. Offline and admission environments differ.
+7. Exact scope, accountable owner, justification, expiry and remediation; retest after removal.
+8. Supported versions, chart/CRD compatibility, webhook/controller health and policy regression outcomes. Deployment health alone isn't policy success.
+
+### Distinctions to retain
+
+- Validation tests; mutation modifies; generation produces separate resources.
+- Offline evaluation is not actual admission; reports and enforcement are different evidence.
+- Exceptions should solve bounded requirements, not become untracked global bypasses.
+
+Readiness evidence: explain rules and predict allowed/denied cases; practice version-matched CLI and installed policy tests.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

@@ -105,6 +105,58 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied traffic and security decisions
+
+The [Istio documentation](https://istio.io/latest/docs/) describes traffic management, security and diagnostic configuration. Consider one storefront and two versions of a pricing service.
+
+| Requirement | Decision | Evidence or failure |
+|---|---|---|
+| Split production traffic 90/10 | Declare destinations and weights, with version subsets where used | backend labels, request distribution and errors; healthy routes must reference healthy subsets |
+| Authenticate workload transport | Choose appropriate peer authentication and workload identity settings | peer identity and internal connection test; ingress TLS alone is insufficient |
+| Permit only checkout workload | Apply authorization using intended identities | positive and negative call tests; authentication is not authorization |
+| Publish public endpoint | Configure ingress listener, host, TLS and route consistently | certificate/hostname, listener, route and backend readiness |
+| Change mesh version | Supported upgrade strategy with data-plane compatibility | revision status, data-plane versions and smoke tests |
+
+### Tabletop: traffic split regression
+
+Draw two versions of pricing, selectors and a 90/10 route. Suppose the new subset has no matching ready endpoints; requests routed to it fail although the old subset is healthy. Verify route selection, subsets and endpoints before changing policy. Restore the good route, compare application errors, then propose an authenticated-only test with two caller identities. Add a retry decision; retries of non-idempotent transactions can duplicate effects without safeguards.
+
+**VERIFY CURRENT:** Check deployment mode, supported APIs and version-specific commands before trying this on a disposable mesh. Tabletop not executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice prompts added December 30, 2026. They are not recalled exam questions.
+
+1. Ten percent of requests route to a version with no usable endpoints. Why isn't overall Deployment replica count sufficient?
+2. An encrypted mesh connection is established. Does this automatically permit calls to all services?
+3. What distinguishes peer authentication from authorization?
+4. An ingress certificate works but internal plaintext persists. Which boundary remains?
+5. Why review retries for payment creation?
+6. The Kubernetes API accepted route configuration but requests fail. What should you inspect?
+7. How does a staged mesh upgrade reduce risk?
+8. One workload is allowed and another denied. Which evidence is relevant?
+
+### Answer checkpoints
+
+1. Subset selection can narrow ready backends to zero despite available parent Service replicas. Check actual subset labels and endpoints.
+2. No. Encryption/authentication and authorization differ; the request must pass applicable authorization policy. An explicit ALLOW may not be needed when no ALLOW policy applies.
+3. Peer authentication governs how workload transport identities are authenticated; authorization determines permitted requests.
+4. Edge TLS does not automatically secure internal transport. Check mesh peer authentication and data-plane settings.
+5. Retrying a partially completed non-idempotent operation can duplicate effects. Evaluate idempotency, limits and timeouts.
+6. Effective route selection, data-plane synchronization, backend readiness, request logs and metrics. Persistence in the API is not end-to-end proof.
+7. A limited revision/workload cohort exposes compatibility failure before wider rollout. Compare behavior against baseline.
+8. Compare source identities, selected authorization policy and request attributes. Successful access by one caller does not prove access for another.
+
+### Distinctions to retain
+
+- Control plane configures; data plane handles traffic; application implements business behavior.
+- Routing chooses destination; authentication establishes identity; authorization determines access.
+- Ingress TLS and internal mTLS protect different boundaries.
+
+Readiness evidence: explain the split and failure path, identify ingress and internal controls, and practice version-appropriate diagnostic steps.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

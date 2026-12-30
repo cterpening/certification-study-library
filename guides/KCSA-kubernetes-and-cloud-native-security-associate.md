@@ -153,6 +153,57 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied architecture and failure modes
+
+In a fictitious multitenant checkout cluster, a build publishes a container image and a deployment team runs it under a service account. Follow the trust boundaries in [Kubernetes security concepts](https://kubernetes.io/docs/concepts/security/). Separate cloud infrastructure, cluster, container and code threats; no single layer substitutes for the others.
+
+| Exposure | Control decision | Verification evidence |
+|---|---|---|
+| Excessive Kubernetes API permissions | narrowly scoped Role/RoleBinding or appropriate ClusterRole reference; distinct service account | test whether intended resource verbs are permitted and unrelated ones denied |
+| Pod permitted to run privileged | Pod Security Standards admission controls at suitable namespace level | admission rejection for a known noncompliant manifest; audit and warn are not enforcement |
+| Compromised frontend reaches internal tiers | supported NetworkPolicy implementation; least-privilege ingress and egress | permitted frontend→API, denied frontend→database, DNS behavior |
+| Untrusted build artifact | trusted registries, scan and verify provenance as appropriate, deploy known image digest | compare admitted digest to approved artifact; a clean scan is not proof of integrity |
+| Sensitive values exposed | restrictive Secret access, encryption at rest as configured, avoid printing Secret payloads | access rules and relevant configuration; base64 representation is not encryption |
+| Incident evidence lost | preserve audit and application records with protected retention and timestamps | actor, action, resource and outcome sufficient for investigation |
+
+### Tabletop: investigate an unintended API read
+
+Assume a workload account intended only to read a ConfigMap can also list Secrets. Record suspected blast radius, identify existing RoleBindings and ClusterRoleBindings, then design a narrowed permission set. Check both expected and prohibited actions as that identity; do not widen privileges to make the application work. Next sketch an admission policy that blocks privilege escalation and a traffic policy that isolates a private database. Record the distinction between current policy and historical audit evidence. **VERIFY CURRENT:** admission and network enforcement depend on cluster configuration; run on a disposable lab only. No live exercise executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice prompts added December 30, 2026. They are not recalled exam questions.
+
+1. An API caller has authenticated successfully but receives Forbidden when reading a Secret. Which security function now matters?
+2. Pod Security Admission is configured in warn mode only. Does a warning prevent admission?
+3. A frontend can talk to every namespace. Which Kubernetes control can limit workload communications when supported by the data plane?
+4. Why is merely base64-encoding a Secret inadequate protection?
+5. An image has no known vulnerabilities in a scanner report. What separate supply-chain assurance is missing?
+6. What evidence can show who changed a RoleBinding yesterday?
+7. An application running as a nonroot user is exploited through an insecure API. Which security lesson applies?
+8. A compliance requirement specifies restricted data access. What should an assessor collect beyond a policy document?
+
+### Answer checkpoints
+
+1. Authorization. Authentication establishes identity; RBAC or another configured authorizer determines whether an action is permitted.
+2. No. Warn communicates violations; use the correct enforcing mode for denial and test its behavior.
+3. NetworkPolicy, with an enforcing network plugin and rules matching the intended traffic. RBAC does not restrict ordinary Pod-to-Pod packets.
+4. Base64 is reversible encoding; limit API access and confirm encryption-at-rest requirements separately.
+5. Origin and integrity: for example artifact provenance and digest/signature verification. Vulnerability findings and artifact authenticity answer different questions.
+6. Kubernetes audit records if enabled and retained, correlating actor, request and result. Current binding state alone cannot establish historical authorship.
+7. Layered security. Container execution restrictions reduce certain risks but do not remove vulnerable application logic.
+8. Current configuration, successful allowed-access test, failed prohibited-access test, retained logs and remediation records. Control operation is stronger evidence than intent.
+
+### Distinctions to retain
+
+- Authentication identifies; authorization grants verbs; admission evaluates requests after authorization and before persistence.
+- Pod Security Standards describe workload configuration; RBAC governs API access; NetworkPolicy governs selected traffic under an enforcing plugin.
+- Scan, signature, audit and compliance evidence are complementary, not synonyms.
+
+Readiness evidence: explain the six-domain trust map, describe both prevention and detection for each exposure, and identify how a control failure would be observed.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |
