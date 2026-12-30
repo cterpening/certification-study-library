@@ -70,6 +70,59 @@ Connect session controls and audit records to investigation questions; state wha
 
 > **About related items:** A related item supplies useful context and does not expand the public objective map.
 
+## Applied privileged cloud integration decisions
+
+The [PAM SaaS Engineer credential page](https://www.paloaltonetworks.com/services/education/palo-alto-networks-pam-saas-engineer) links the November 2026 four-domain datasheet. Use [Idira PAM SaaS Setup and Manage](https://www.paloaltonetworks.com.au/services/education/ilt-idira-pam-saas-setup-manage) for the public training outline only. Consider onboarding privileged access for a fictional distributed business.
+
+| Requirement | Design decision | Evidence |
+|---|---|---|
+| Establish service architecture | map hosted service, customer identity, connectors and target systems | connection/trust boundaries and owners |
+| Discover privileged accounts | authorized discovery scope and inventory reconciliation | identified accounts, missing sources and handling decision |
+| Onboard an account | approved ownership and credential lifecycle policy | safe association, intended authorized access and verified lifecycle status |
+| Assign access | least-privilege safe permissions and workflow requirements | permitted task, prohibited access and appropriate approval |
+| Manage session | choose supported controlled access method | session identity, policy and audit evidence |
+| Monitor integration | differentiate source, connector, service and target availability | timestamps, health and known controlled test outcome |
+
+### Tabletop: discovery versus onboarding
+
+A fictional identity team expects 50 privileged service accounts across two authorized business units. Discovery reports 42, and 35 of those 42 have verified onboarding evidence. Calculate discovery coverage as 84 percent and verified onboarding as 70 percent against the same expected population. Distinguish the eight undiscovered from seven discovered but not confirmed onboarded. Check connector scope and freshness before modifying policy. For one nominated synthetic account, record owner, permitted users, target and approved access window. A controlled session is authorized but the target is unavailable; report incomplete access, inspect target health and connector boundary, and preserve audit evidence rather than widening safe permissions.
+
+**VERIFY CURRENT:** Privilege Cloud architecture and supported connector, policy, session and credential-management procedures depend on service version and subscription. This is not an executed tenant exercise.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Why distinguish discovery from onboarding in privileged-account lifecycle?
+2. How many of 50 expected accounts remain undiscovered if discovery reports 42?
+3. What is verified onboarding coverage if 35 of 50 are confirmed?
+4. Why identify connector dependencies before changing tenant policy?
+5. Does approval to use one safe account imply access to every other resource?
+6. An authorized session cannot reach its target. Which boundaries should be checked?
+7. Why retain session and access-decision evidence separately?
+8. What evidence shows an account onboarding effort is complete?
+
+### Answer checkpoints
+
+1. Discovery identifies candidates; onboarding brings authorized accounts under intended management and policy. Validate each phase.
+2. Eight, or 16 percent of the expected inventory. Verify scope and data completeness before interpreting missing accounts.
+3. 70 percent; separately report seven discovered but without confirmed onboarding and eight not discovered.
+4. Visibility or service reachability may fail independently of authorization policy. Check integration health and effective scope first.
+5. No. Access remains constrained by authorized identity, scope, target and policy; don't broaden privileges to resolve unrelated errors.
+6. Confirm identity/approval, supported session/connector path, target availability and actual policy result; record the stage that failed.
+7. Approval shows authority; session record shows observed usage. Correlate both to verify accountability.
+8. Expected inventory reconciled, accountable owner, correct scoped permissions, applicable management status and authorized access/audit test.
+
+### Distinctions to retain
+
+- Discovery coverage versus verified management coverage; hosted versus customer-managed components.
+- Credential custody versus session usage; approved access versus successful connection.
+- Reported success versus independently verified task outcome.
+
+Readiness evidence: reproduce the two coverage calculations and draw a complete identity–connector–safe–target–audit path.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
