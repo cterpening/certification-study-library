@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-24
 
 **Candidate context:** The issuer describes 6–12 months building/managing Kubernetes clusters and Linux, plus at least six months on a Kubernetes platform or applicable training; CKA-level knowledge is expected candidate context. Confirm exact eligibility, version and booking terms in the issuer's current exam route.
 
-**Status and version boundary:** The page publishes NCP-CN 7.5, while a beta announcement says registration reached capacity. Beta completion and general availability are unresolved; **VERIFY CURRENT** before exam booking. The public source was reviewed 2026-12-23. Product versions and exam labels are separate axes. **VERIFY CURRENT** before using a procedure, support assertion, cloud region/SKU or schedule.
+**Status and version boundary:** December 30, 2026 supplemental verification: Earlier beta call is historical; it does not establish general booking availability. The current 7.5 detail page and public standard EBG describe objective scope and exam delivery; individual booking availability was not confirmed, **VERIFY CURRENT**. Product versions and exam labels are separate axes. Verify support and registration before practice or booking.
 
 ## Objective map
 
@@ -68,6 +68,46 @@ Scenario: a fictional platform team cannot pull an image after preparing an NKP 
 ## Technical context
 
 The [NKP 2.18 technical documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Kubernetes-Platform-v2_18%3Atop-cluster-statuses-r.html) supports current product-context study; it does not establish the exam map or the expected product baseline for NCP-CN 7.5. Release, licensing, topology, provider region and integrations can change. **VERIFY CURRENT** against the relevant support matrix and release notes. Detach and delete have different lifecycle effects; confirm the target release's documented behavior before acting rather than assuming either outcome.
+
+**Current issuer evidence (December 30, 2026):** [NCP-CN 7.5 official Exam Blueprint Guide](https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-cn.pdf).
+
+## Scenario checks and exam distinctions
+
+### Trace NKP from bootstrap to fleet operations
+
+The [NCP-CN 7.5 official objective map](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-native) covers preparing images/registries/bootstrap, building NKP clusters, lifecycle/authentication/logging/recovery, autoscaling and workspace/project fleet operations. The [Nutanix Kubernetes Platform Administration course](https://www.nutanix.com/en_gb/support-services/training-certification/training/course-details-nutanix-kubernetes-platform-administration) is the associated learning route. This is paper-based public-scope study; exact product version, licensing and general exam availability should be confirmed before use or booking.
+
+A fictional private platform cluster must deploy approved application images and support two separate engineering teams. Identify bootstrap/management and workload responsibilities, target infrastructure prerequisites, approved image registry, credentials/trust, resources, connectivity and cluster ownership. Inventory how workspace/project membership grants intended access; do not equate management attachment with permission to all workload namespaces. After deployment, observe node and workload readiness, verify a synthetic app from the authorized path, and test telemetry and recovery.
+
+In a failure case, a pod remains Pending rather than Running. First inspect scheduling state/events, resource requests, eligible nodes and policy constraints. If scheduling succeeds but the container cannot start, investigate runtime image retrieval, registry address, credentials/trust and image existence. Do not treat both states as a generic "cluster problem."
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Bootstrap creation succeeded, yet the intended workload cluster is not available. Does bootstrap success establish workload deployment?
+2. A private registry is seeded, but a workload cannot start because its image cannot be pulled. What access and object checks matter?
+3. A pod is Pending with no node assignment. Should the operator first replace the container image?
+4. A workload cluster is attached to a workspace. What evidence establishes that only the intended team's users can operate its workloads?
+5. An autoscaler is enabled but several pods remain unscheduled. Which boundaries need investigation?
+6. A cluster backup job succeeded. What separate proof ensures recoverability of a stateful application?
+7. An administrator plans to detach/delete a cluster from a workspace. What evidence is needed before this potentially disruptive operation?
+
+### Answer checkpoints
+
+1. No. Bootstrap provides part of the provisioning workflow. Verify target infrastructure, management/control-plane state, worker readiness, workload deployment and actual service operations separately.
+2. Verify requested image name/digest and available approved registry content, DNS/network path, credentials and trust, runtime compatibility and event/log evidence. A populated registry alone does not establish access.
+3. No. Diagnose scheduling first: available eligible node resources, workload requirements, placement rules/taints and constraints. Image issues generally need different diagnostics after assignment or during container startup.
+4. Verify actual identities, roles and memberships, workspace/project and namespace/resource permissions, plus allowed and denied operations with authorized synthetic users. Cluster attachment is an administrative relationship, not blanket access.
+5. Evaluate pending reasons, node or provider capacity/quota, allowed scaling bounds, node configuration/eligibility and lifecycle state. Autoscaling cannot necessarily correct incompatible scheduling conditions.
+6. Confirm which cluster configuration and workload state/data are protected, required storage and external dependencies, a restore target, access control and an actual application-level restore test. A cluster backup is not universal proof of state recovery.
+7. Establish difference between detaching management association and deleting resources for the specific supported workflow, the owner and blast radius, protection/recovery evidence, remaining workloads and authorized approval; confirm observed post-change state.
+
+### Distinctions to explain without notes
+
+- Bootstrap versus management versus workload; image presence versus permitted image retrieval.
+- Pending scheduling versus container startup; quota/capacity versus placement restrictions.
+- Workspace membership versus effective workload access; cluster backup versus application data restoration.
 
 ## Key terms and phrases
 
