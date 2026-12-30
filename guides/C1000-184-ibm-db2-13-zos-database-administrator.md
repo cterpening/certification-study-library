@@ -96,13 +96,86 @@ EXPLAIN records optimizer access-path information; statistics describe data dist
 7. Reproduce a lock wait/deadlock in a disposable lab or simulation; compare isolation and commit choices.
 8. Capture EXPLAIN/statistics/runtime evidence for a query, change one factor, and compare the same workload.
 
+## Applied scenario and distinctions
+
+### Diagnose transaction and performance behavior on z/OS
+
+A fictional billing workload has a transaction modifying two related rows. Another session attempts to read or update them while the first is still open, and waits unexpectedly. The DBA must reason about logical units of work, lock modes, isolation, commit intervals, access paths and subsystem evidence before selecting an intervention. Review IBM's registered [Introduction to Db2 for z/OS 13](https://www.ibm.com/docs/en/SSEPEK_13.0.0/pdf/db2z_13_introbook.pdf), particularly concurrency and transaction recovery. Do not equate a Db2 LUW feature or command with its z/OS counterpart without explicit verification.
+
+For an independent performance example, a report that previously finished in 2 seconds now averages 8 seconds despite similar input. Compare the actual statement, package/bind context, statistics, access path, wait/lock information and workload characteristics before changing indexes or rebind settings. A longer response could arise from contention, extra work or resource delay rather than a poor access path alone.
+
+| Operational concern | Evidence to inspect |
+|---|---|
+| Long update transaction blocks peers | Unit of work, held locks, waiters, commit interval and bind/isolation settings |
+| Access path appears changed | EXPLAIN, statistics and relevant package/statement identity |
+| Changed object cannot serve workload | Catalog/object state, operation history and authorization |
+| Recovery requested | Image-copy/log chain and approved recovery point, followed by validation |
+
+### Distinctions to explain without notes
+
+- Statement success versus committed unit of work; lock wait versus deadlock.
+- Static SQL package/bind versus SQL runtime behavior; EXPLAIN versus observed end-to-end time.
+- DDL definition versus DML changes versus privileges; image copy versus recovered and validated object.
+
 ## Original readiness checks
 
-1. Why control zparm changes? 2. IRLM purpose? 3. Continuous-delivery distinction? 4. Data-sharing concern? 5. Db2 command versus SQL? 6. What supports point recovery? 7. Utility-selection factors? 8. Why not update catalog internals? 9. Privilege versus authority? 10. Foreign-key purpose? 11. Why choose exact data types? 12. DDL dependency risk? 13. Static versus dynamic SQL? 14. BIND purpose? 15. Trigger risk? 16. Unit of work? 17. Timeout versus deadlock? 18. Isolation tradeoff? 19. EXPLAIN versus trace? 20. What proves a tuning improvement?
+1. Why control zparm changes?
+2. IRLM purpose?
+3. Continuous-delivery distinction?
+4. Data-sharing concern?
+5. Db2 command versus SQL?
+6. What supports point recovery?
+7. Utility-selection factors?
+8. Why not update catalog internals?
+9. Privilege versus authority?
+10. Foreign-key purpose?
+11. Why choose exact data types?
+12. DDL dependency risk?
+13. Static versus dynamic SQL?
+14. BIND purpose?
+15. Trigger risk?
+16. Unit of work?
+17. Timeout versus deadlock?
+18. Isolation tradeoff?
+19. EXPLAIN versus trace?
+20. What proves a tuning improvement?
+21. A transaction updates row A and then row B; its business invariant requires both changes or neither. What should the commit boundary represent?
+22. A query waits for another application's lock. Why is a longer timeout not automatically a fix?
+23. An administrator wants to grant a reporting account SELECT access without authority to modify the table. What should be granted and tested?
+24. A static SQL package appears to have a different access path after changes. What evidence should be examined before a blind rebind?
+25. Two transactions each hold a resource the other requests. What distinguishes this from an ordinary lock wait?
+26. An image copy was created yesterday and logs are retained through this morning. Why must recoverability still be demonstrated?
+27. A batch job commits every row individually, but the business operation consists of a group of related changes. Why might that be unsafe?
 
 ### Answer guide
 
-1. They affect subsystem-wide behavior and activation/rollback. 2. Db2 lock management. 3. Maintenance/code level versus activated function/application compatibility. 4. Shared locking/cache/recovery/member coordination. 5. Subsystem control versus relational data/object operation. 6. Image copies, logs, metadata, utilities, and tested sequence. 7. Goal, state, availability, concurrency, resources, restartability, and follow-up. 8. It is unsupported and risks subsystem integrity. 9. Object action permission versus broader administrative capability. 10. Enforce/describe referential integrity. 11. Integrity, precision, storage, comparison, index, and application behavior. 12. Objects, packages, availability, utilities, and recovery may be affected. 13. Bound package execution versus runtime preparation. 14. Create/control packages and execution options. 15. Hidden side effects, recursion, authority, dependencies, and performance. 16. Work bounded by commit or rollback. 17. Wait exceeds limit versus cyclic wait victim detection. 18. Consistency guarantees versus concurrency. 19. Optimizer access-path record versus runtime event evidence. 20. Repeated comparable workload shows desired gain without integrity/availability regression.
+1. They affect subsystem-wide behavior and activation/rollback.
+2. Db2 lock management.
+3. Maintenance/code level versus activated function/application compatibility.
+4. Shared locking/cache/recovery/member coordination.
+5. Subsystem control versus relational data/object operation.
+6. Image copies, logs, metadata, utilities, and tested sequence.
+7. Goal, state, availability, concurrency, resources, restartability, and follow-up.
+8. It is unsupported and risks subsystem integrity.
+9. Object action permission versus broader administrative capability.
+10. Enforce/describe referential integrity.
+11. Integrity, precision, storage, comparison, index, and application behavior.
+12. Objects, packages, availability, utilities, and recovery may be affected.
+13. Bound package execution versus runtime preparation.
+14. Create/control packages and execution options.
+15. Hidden side effects, recursion, authority, dependencies, and performance.
+16. Work bounded by commit or rollback.
+17. Wait exceeds limit versus cyclic wait victim detection.
+18. Consistency guarantees versus concurrency.
+19. Optimizer access-path record versus runtime event evidence.
+20. Repeated comparable workload shows desired gain without integrity/availability regression.
+21. The logical unit of work should preserve the business invariant atomically. Commit both together after successful completion or roll back the appropriate unit; individual SQL statement success does not imply complete work.
+22. Greater wait duration may only disguise contention and worsen user response. Identify the holder, affected resources, duration, access paths and commit policy; improve the proven condition with authorized change.
+23. Grant only the required SELECT authority through the intended authorization model/object, then verify read access succeeds and update/delete or unrelated access remains denied. Do not grant broad administrative rights for a report.
+24. Confirm the exact statement/package, bind options, EXPLAIN evidence, statistics and observed runtime/wait changes. Test the intended rebind or statistics change with a recoverable plan; neither automatically improves a query.
+25. A deadlock involves a cycle of incompatible waits; an ordinary waiter may progress when a holder completes. Use diagnostics and application recovery/retry policy to handle failures while preserving transaction integrity.
+26. The recovery chain, object state, accessibility, procedures and restoration timing must work together. Test the required point and application behavior; possession of a backup and logs alone does not prove a successful restore.
+27. Partial commits can leave externally visible incomplete business state after a crash. Define a coherent unit of work and balance transaction duration against locking and recoverability without breaking the invariant.
 
 ## Readiness checklist
 

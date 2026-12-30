@@ -103,13 +103,86 @@ For apps, inspect deployment state, App Host/resources, logs, permissions, depen
 7. Install/configure a safe lab app or simulate its checklist; verify resources, permissions, logs, and rollback.
 8. Troubleshoot a staged fault using notifications, health checks, logs, and a read-only REST API call; write evidence and closure criteria.
 
+## Applied scenario and distinctions
+
+### Locate the failing layer before tuning
+
+A fictional QRadar SIEM V7.5 on-premises deployment receives events from multiple sites. Shortly after a new log source starts, analysts report missing events and rising search latency. The administrator must separate origin delivery, collection, parsing, normalization, processing, storage and search. The [QRadar SIEM documentation](https://www.ibm.com/docs/en/qsip/7.5) provides the versioned administration and tuning references; its deployment and maintenance procedures must match the installed update.
+
+Compare expected event volume at the original source against arrivals over the same interval. Inspect system health, log source status, parse quality, processing queues and storage/search pressure. If a source's expected rate is 400 events/sec and its measured average arrival rate is 250/sec over 60 seconds of steady input, the illustrative difference is 9,000 events, but the calculation alone does not prove permanent data loss: clocks, batching, buffering, filtering and accounting boundaries affect interpretation. Verify what each instrument measures. In an authorized lab, compare known synthetic input and normalized output before changing rules; then tune a controlled copy of the relevant rule and check both alerting and the events that should not alert.
+
+| Symptom | Evidence to collect |
+|---|---|
+| No records from one source | Source delivery, network transport, log source configuration and timestamps |
+| Raw event present, key fields blank | DSM/parser selection, mapping and normalized-property evidence |
+| Healthy receipt but slow searches | Query time range, filters, indexing and resource utilization |
+| Repeated unnecessary offenses | Source fidelity, rule conditions, shared building blocks and documented tuning |
+
+### Distinctions to explain without notes
+
+- Collection versus parsing versus correlation; source EPS versus observed processing volume.
+- User role versus security profile/domain; rule tuning versus suppressing evidence.
+- Console availability versus end-to-end monitoring service recovery.
+
 ## Original readiness checks
 
-1. Managed host purpose? 2. What makes a backup useful? 3. Why maintain network hierarchy? 4. Reference data risk? 5. App prechecks? 6. Why baseline before tuning? 7. Index tradeoff? 8. Rule performance cause? 9. What validates a log source? 10. Custom property risk? 11. Obfuscation concern? 12. ADE baseline concern? 13. Content-pack risk? 14. Role versus profile? 15. What makes an offense closure auditable? 16. Domain versus tenant? 17. Multi-tenant license concern? 18. First troubleshooting facts? 19. Why capture diagnostics before restart? 20. What proves recovery?
+1. Managed host purpose?
+2. What makes a backup useful?
+3. Why maintain network hierarchy?
+4. Reference data risk?
+5. App prechecks?
+6. Why baseline before tuning?
+7. Index tradeoff?
+8. Rule performance cause?
+9. What validates a log source?
+10. Custom property risk?
+11. Obfuscation concern?
+12. ADE baseline concern?
+13. Content-pack risk?
+14. Role versus profile?
+15. What makes an offense closure auditable?
+16. Domain versus tenant?
+17. Multi-tenant license concern?
+18. First troubleshooting facts?
+19. Why capture diagnostics before restart?
+20. What proves recovery?
+21. One source's logs stop appearing while other sources remain healthy. Should the administrator immediately change every offense rule?
+22. Raw messages arrive but normalized usernames are missing. Which stage should be investigated first?
+23. If steady expected input is 400 EPS but measured intake is 250 EPS for 60 seconds, what is the illustrative difference and why is it not proof of lost records?
+24. An analyst uses a month-long broad search causing substantial resource contention. What should the administrator examine before increasing capacity?
+25. A noisy rule fires on routine known activity as well as genuine issues. What is a safer approach than disabling the rule outright?
+26. A user can access another customer's events unexpectedly. Which roles or scope settings need investigation?
+27. System maintenance completes and the console responds. What proves the monitoring service actually recovered?
 
 ### Answer guide
 
-1. Runs assigned collection/processing/storage services under Console management. 2. Tested, protected restore of required configuration/data within objectives. 3. It drives locality, relevance, domains, rules, and searches. 4. Stale, overbroad, or unowned context changes detections. 5. Compatibility, resources, permissions, dependencies, data access, upgrade, and rollback. 6. To distinguish improvement from movement or regression. 7. Faster targeted search versus ingestion/storage cost. 8. Broad/expensive tests, windows, ordering, and responses. 9. Representative data arrives, parses, timestamps, scopes, searches, and correlates correctly. 10. Expensive/wrong extraction at scale. 11. Investigation utility and protected key/recovery handling. 12. Population, seasonality, warm-up, and sensitivity. 13. Dependencies, conflicts, compatibility, and provenance. 14. Capabilities versus data scope. 15. Owner, evidence, notes, reason, and follow-up. 16. Data partition versus customer/organization context. 17. Fair allocation, burst, and shared-capacity impact. 18. Scope, time, component, symptom, last good state, and recent change. 19. Volatile evidence may disappear. 20. Health plus restored user/business function and no hidden data loss.
+1. Runs assigned collection/processing/storage services under Console management.
+2. Tested, protected restore of required configuration/data within objectives.
+3. It drives locality, relevance, domains, rules, and searches.
+4. Stale, overbroad, or unowned context changes detections.
+5. Compatibility, resources, permissions, dependencies, data access, upgrade, and rollback.
+6. To distinguish improvement from movement or regression.
+7. Faster targeted search versus ingestion/storage cost.
+8. Broad/expensive tests, windows, ordering, and responses.
+9. Representative data arrives, parses, timestamps, scopes, searches, and correlates correctly.
+10. Expensive/wrong extraction at scale.
+11. Investigation utility and protected key/recovery handling.
+12. Population, seasonality, warm-up, and sensitivity.
+13. Dependencies, conflicts, compatibility, and provenance.
+14. Capabilities versus data scope.
+15. Owner, evidence, notes, reason, and follow-up.
+16. Data partition versus customer/organization context.
+17. Fair allocation, burst, and shared-capacity impact.
+18. Scope, time, component, symptom, last good state, and recent change.
+19. Volatile evidence may disappear.
+20. Health plus restored user/business function and no hidden data loss.
+21. No. Identify the affected source and time, verify generation/transport and source status, then examine collection and processing. Rules cannot evaluate events that never arrive.
+22. Parsing/normalization: inspect DSM assignment, mapping and extraction against authorized synthetic samples. Source receipt and semantic field correctness are separate checks.
+23. (400 - 250) × 60 = 9,000. Compare timestamps, buffering, filtering, rate accounting and downstream persisted evidence before diagnosing permanent loss.
+24. Validate query selectivity, relevant time ranges, index design, concurrent workload and resource metrics. Improve the workload and measure again before assuming hardware capacity is the only issue.
+25. Validate the rule's intended detection against known positive and negative samples; adjust the narrow conditions or supporting building block and document the tradeoff. Confirm genuine cases still produce the expected result.
+26. Inspect effective user role, security profile, permitted domains and tenant/data assignments. Separate UI capability from permitted data visibility and confirm both positive and negative access after correction.
+27. Validate managed hosts and data collection, expected parse quality, search, rules/offenses and notification paths with authorized synthetic examples. Compare service and resource metrics with baseline and retain maintenance evidence.
 
 ## Readiness checklist
 

@@ -115,13 +115,98 @@ The module descriptor can require modules, export packages, open packages for re
 7. Read/write structured text with explicit encoding and `Path` APIs; format the result for three locales.
 8. Split an application into API/provider/consumer modules, package modular JARs, load a service, and create/run a custom image.
 
+## Applied scenario and distinctions
+
+### Read the program in phases
+
+For Java SE 21 practice, separate compiler checks, object creation, method selection, runtime execution, resource cleanup and concurrency. A valid expression may still throw an exception, and a deterministic single-threaded result does not prove correctness under concurrency. Refer to the [Java SE 21 API specification](https://docs.oracle.com/en/java/javase/21/docs/api/index.html), not a newer JDK feature list, when checking collection, stream, JDBC and concurrency contracts.
+
+Consider these original, independent snippets. Read each before running it on an authorized local JDK 21 (no network or production database needed).
+
+    var stock = new java.util.ArrayList<>(java.util.List.of(2, 4, 6));
+    var view = java.util.Collections.unmodifiableList(stock);
+    stock.add(8);
+    System.out.println(view.size());
+
+The wrapper prevents mutation through the view but still reflects the underlying list. A design needing an independent immutable snapshot should explicitly construct one, while accounting for the mutability of elements. Likewise, a Stream describes a pipeline not an eagerly executed list. If a stream has already been consumed by a terminal operation, create a new stream for another operation instead of attempting reuse.
+
+### Distinctions to explain without notes
+
+- Declared type versus runtime type; overloading versus overriding; unmodifiable view versus immutable snapshot.
+- Generic invariance versus wildcard variance; intermediate operation versus terminal operation.
+- Atomicity versus visibility; primary versus suppressed exceptions; exported versus opened package.
+
 ## Original readiness checks
 
-1. Widening versus narrowing? 2. `==` versus `equals` for objects? 3. Why is `String` immutable relevant? 4. Duration versus period? 5. Overload versus override selection? 6. Reference type versus object type? 7. Why can a legal cast fail? 8. Record mutability caveat? 9. What makes a sealed switch exhaustive? 10. Array covariance risk? 11. `extends` versus `super` wildcard? 12. Factory collection mutability? 13. What can a lambda capture? 14. Why is stream `peek` a weak side-effect tool? 15. Parallel reduction requirement? 16. Checked-exception rule? 17. Resource close order? 18. Suppressed exception? 19. `volatile` limitation? 20. Virtual-thread strength? 21. Path normalization versus real path? 22. Locale fallback concern? 23. `exports` versus `opens`? 24. `uses` versus `provides`? 25. What proves readiness?
+1. Widening versus narrowing?
+2. `==` versus `equals` for objects?
+3. Why is `String` immutable relevant?
+4. Duration versus period?
+5. Overload versus override selection?
+6. Reference type versus object type?
+7. Why can a legal cast fail?
+8. Record mutability caveat?
+9. What makes a sealed switch exhaustive?
+10. Array covariance risk?
+11. `extends` versus `super` wildcard?
+12. Factory collection mutability?
+13. What can a lambda capture?
+14. Why is stream `peek` a weak side-effect tool?
+15. Parallel reduction requirement?
+16. Checked-exception rule?
+17. Resource close order?
+18. Suppressed exception?
+19. `volatile` limitation?
+20. Virtual-thread strength?
+21. Path normalization versus real path?
+22. Locale fallback concern?
+23. `exports` versus `opens`?
+24. `uses` versus `provides`?
+25. What proves readiness?
+26. What size does the snippet print, and why does unmodifiable not necessarily mean immutable?
+27. A method accepts `List<Number>`; can it accept a `List<Integer>` directly merely because Integer extends Number? What alternative expresses a read-oriented input of numeric subtypes?
+28. A stream pipeline filters a list and maps each result, but has no terminal operation. When should you expect normal traversal to occur?
+29. For an instance reference declared as the base class but holding a subtype, how do overridden instance methods differ from overloaded methods in selection?
+30. Two threads each execute an ordinary shared integer increment. Why might the final count be less than the number of calls?
+31. A program opens two AutoCloseable resources in one try-with-resources statement. If its body throws, in what order are the resources normally closed?
+32. A JDBC application uses autocommit disabled, inserts a row and then encounters a later failure before commit. How should the application handle the transaction?
+33. A module compiles against an exported API, but a caller attempts deep reflective access to a non-open package. Are exported and opened equivalent?
 
 ### Answer guide
 
-1. Implicitly safe range expansion versus explicit potentially lossy conversion. 2. Reference identity versus logical equality contract. 3. Operations create new strings and sharing is safe, affecting comparisons/building/performance reasoning. 4. Timeline amount versus calendar date amount. 5. Compile-time signature choice versus runtime instance dispatch. 6. Accessible members/compile-time view versus runtime implementation. 7. The object may not be an instance of the target type. 8. Components may reference mutable objects. 9. All permitted/types and null behavior are covered without dominated cases. 10. A runtime array-store failure. 11. Read producer versus write consumer. 12. Some factories return unmodifiable collections. 13. `this`, fields, and final/effectively-final locals subject to context. 14. Laziness/order/parallelism make mutation/debug assumptions unsafe. 15. Associative, compatible identity/accumulator/combiner without unsafe shared state. 16. Catch or declare. 17. Reverse declaration order. 18. A close failure retained behind the primary exception. 19. Visibility/order for a variable does not make compound actions atomic. 20. Scalable blocking concurrency, not faster CPU or automatic safety. 21. Lexical cleanup versus filesystem-resolved canonical target. 22. Missing bundles and default locale can change output. 23. Normal public access versus reflective access. 24. Consumer declaration versus provider implementation declaration. 25. Correct pre-execution reasoning plus successful compile/run tests across the mapped APIs within time.
+1. Widening is often implicit, but int-to-float and some long-to-floating conversions can lose precision; narrowing is normally explicit and can lose magnitude or precision.
+2. Reference identity versus logical equality contract.
+3. Operations create new strings and sharing is safe, affecting comparisons/building/performance reasoning.
+4. Timeline amount versus calendar date amount.
+5. Compile-time signature choice versus runtime instance dispatch.
+6. Accessible members/compile-time view versus runtime implementation.
+7. The object may not be an instance of the target type.
+8. Components may reference mutable objects.
+9. Applicable permitted subtypes are covered (or default); null is separate and normally throws a NullPointerException unless explicitly handled; dominated labels are illegal.
+10. A runtime array-store failure.
+11. Read producer versus write consumer.
+12. Some factories return unmodifiable collections.
+13. `this`, fields, and final/effectively-final locals subject to context.
+14. Laziness/order/parallelism make mutation/debug assumptions unsafe.
+15. Associative, compatible identity/accumulator/combiner without unsafe shared state.
+16. Catch or declare.
+17. Reverse declaration order.
+18. A close failure retained behind the primary exception.
+19. Visibility/order for a variable does not make compound actions atomic.
+20. Scalable blocking concurrency, not faster CPU or automatic safety.
+21. Lexical cleanup versus filesystem-resolved canonical target.
+22. Missing bundles and default locale can change output.
+23. Normal public access versus reflective access.
+24. Consumer declaration versus provider implementation declaration.
+25. Correct pre-execution reasoning plus successful compile/run tests across the mapped APIs within time.
+26. 4. The unmodifiable view rejects structural change via that reference; the underlying mutable list gains an element and the view reflects it. Separate structural immutability from element immutability.
+27. No. Generic types are invariant. A read-oriented `List<? extends Number>` accepts lists of numeric subtypes, but does not permit adding arbitrary Numbers because the exact element subtype is unknown.
+28. Streams are normally lazy through intermediate operations; a terminal operation triggers traversal as needed. Short-circuiting and implementation optimizations can avoid visiting every element.
+29. Overload choice is based on compile-time selection rules and declared argument types. After selection, an overridden instance implementation is dispatched dynamically to the runtime object, subject to normal method rules.
+30. Increment involves reading, computing and writing; threads can read the same old value and overwrite one another. Use an appropriate atomic operation or synchronization, and verify visibility/order for the broader invariant.
+31. Reverse order of their successful initialization. If closing also fails while the body throws, the close exception is generally suppressed under the primary exception; inspect it when diagnosing resource cleanup.
+32. Explicitly roll back the failed unit of work and handle the exception; close resources with a reliable lifecycle. Do not assume statement execution alone committed change when autocommit is disabled.
+33. No. Exporting makes eligible public types available to other modules; opening permits reflective access under the module rules. Check the precise module declarations and runtime conditions.
 
 ## Readiness checklist
 
