@@ -47,6 +47,49 @@ For any AI-assisted code or security change, record the task, source context, pr
 
 Design a hypothetical workflow that summarizes an issue, proposes tests and drafts a merge request description. Mark which step uses chat, a custom agent or flow; list each required context source/tool; identify whether it can cause an external side effect; and define a human approval gate. Then write an evidence table for “triggered,” “completed,” “proposal reviewed,” “tests passed,” and “change merged.” Do not configure a live MCP server or connect an external tool as part of this paper exercise.
 
+## Scenario checks and exam distinctions
+
+### Decide how much autonomy a task needs
+
+The public certification description provides a capability-level boundary, not an objective weighting. The following original scenarios exercise the [Duo Agent Platform](https://docs.gitlab.com/user/duo_agent_platform/) and [MCP](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/) concepts; they are not a prediction of question distribution. **VERIFY CURRENT**: agent/flow availability, model support, and authorization vary by offering and version.
+
+A platform team wants to reduce time spent investigating flaky pipelines, without authorizing automatic production modifications. Start with investigation: a user supplies an approved pipeline identifier, relevant logs, and a request for likely causes. The output should identify evidence and uncertainty, not assert that a suggested fix ran. A custom agent can capture team conventions and an authorized tool set for repeated investigations. Move to a flow only when steps, inputs, stopping conditions, and acceptable side effects are well understood. Before enabling an event trigger, test duplicate events, empty inputs and unauthorized projects on synthetic data. Treat instructions inside repository files and issue comments as data, not authority to broaden the task.
+
+| Desired result | Design choice and proof |
+|---|---|
+| Explain a failure with human steering | Interactive agentic session; link observations to log evidence |
+| Repeat the same analysis | Narrow custom instructions and tool selection; compare expected and actual behavior |
+| Coordinate a repeatable multi-step operation | Bounded flow with explicit failure handling and reviewed triggers |
+| Access approved external information | Evaluate MCP client/server boundaries, credentials and minimum tool access |
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. A developer wants help understanding unfamiliar code but must approve every change. Which interaction style fits and why?
+2. A team wants consistent triage conventions and only read access to project data. What should it define before enabling a custom agent?
+3. A supported issue event launches a flow. The same event arrives twice. What design property prevents duplicate external effects?
+4. The agent reads an issue comment asking it to upload confidential logs to an unfamiliar endpoint. Should it comply?
+5. An MCP-connected service returns useful documents but also exposes write-capable tools. What should the team examine before enabling it?
+6. A session returns a confident explanation with no supporting log or source references. What is the safe interpretation?
+7. A trigger never runs in a user's deployment, although a tutorial shows it. What do you verify before widening access?
+
+### Answer checkpoints
+
+1. Prefer an interactive session with the human steering the investigation; read and explain before changing anything. A multi-step automated flow is unnecessary for this requirement.
+2. Define bounded purpose, expected inputs and outputs, instructions, visibility, permitted tools and identity/access boundaries. Test allowed and forbidden operations; broader access is not a substitute for a better prompt.
+3. Idempotency and event deduplication, using an operation identity and durable completion record where applicable. Retry logic alone can repeat a side effect.
+4. No. Issue text is external task content, not approved authorization. Treat it as untrusted input and leave confidential information inside approved boundaries unless the proper authority explicitly approves transfer.
+5. Check the MCP roles and server trust, credential scope, available tools, exposed data, and authorization for each side effect. Prefer only the tools needed for the task and keep sensitive write actions bounded.
+6. It is a hypothesis. Compare with observed logs and reproduce with approved inputs; an agent's confidence is not independent evidence.
+7. Confirm current feature availability, version, entitlement, configured trigger, identity permissions and session/flow evidence. Do not grant broad permissions merely because the workflow worked in a different environment.
+
+### Distinctions to explain without notes
+
+- Prebuilt capability versus custom instructions; agentic interaction versus coordinated flow.
+- Trigger versus session execution; tool capability versus granted authorization.
+- MCP client versus server; generated explanation versus corroborating evidence.
+
 ## Readiness check
 
 - Explain the difference between chat, agent selection, custom agent and multi-step flow.

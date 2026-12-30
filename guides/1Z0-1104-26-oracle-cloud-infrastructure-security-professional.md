@@ -94,13 +94,98 @@ Define triage, severity, containment authority, evidence preservation, communica
 7. Correlate Audit, Logging, Events, Notifications, and flow logs into an incident timeline.
 8. Run a tabletop containment/recovery exercise and verify evidence retention and exception closure.
 
+## Applied scenario and distinctions
+
+### Design controls and verify negative cases
+
+A fictional finance service needs a private database, a web front end with public HTTPS, an application workload identity and a security operator who can investigate logs but cannot rewrite production IAM. Separate the authorized paths and duties on paper before creating anything. Give each identity only its required scope. Oracle's [IAM security guidance](https://docs.oracle.com/en-us/iaas/Content/Security/Reference/iam_security.htm) describes authentication, authorization and review of Audit records for IAM changes; apply these together.
+
+Assume a configuration review finds an overly permissive group policy and an unexpected public application endpoint. Establish precisely who can access what: a shared policy may affect several compartments, and a reachable endpoint does not establish permission to read its data. Preserve relevant logs and configuration evidence, identify the business owner and authorized containment path, test the narrow fix and confirm that legitimate service requests still succeed. A broad security action taken without a rollback path can become an availability incident.
+
+| Control objective | Verification method |
+|---|---|
+| Least privilege | Required API succeeds, unrelated API and unrelated compartment fail |
+| Private data path | Authorized network and identity reach the intended endpoint; unauthorized client does not |
+| Detect unexpected changes | Correlate actor, event time, resource and configuration before/after |
+| Safe secret rotation | Verify approved consumers of the new value, then retire the old value and confirm denial |
+
+### Distinctions to explain without notes
+
+- Identity verification versus authorization; inherited policy versus direct policy.
+- Network permission versus application authorization; ingress TLS versus end-to-end encryption.
+- Detection versus prevention; containment versus remediation; successful credential update versus retired old access.
+
 ## Original readiness checks
 
-1. Shared responsibility? 2. Defense in depth? 3. Least privilege evidence? 4. Segregation-of-duties example? 5. Policy inheritance risk? 6. Dynamic-group purpose? 7. Instance versus resource principal? 8. Deny-policy caution? 9. TBAC dependency? 10. Route versus NSG? 11. Private endpoint value? 12. ZPR intent? 13. Network Firewall role? 14. WAF versus NSG? 15. TLS termination concern? 16. BYOK meaning? 17. HSM value? 18. Data Safe purpose? 19. Cloud Guard versus Security Zones? 20. Detector versus responder recipe? 21. Vulnerability finding priority? 22. Audit versus flow log? 23. Evidence-preservation rule? 24. What makes automation safe? 25. What remains unpublished? 26. What proves readiness?
+1. Shared responsibility?
+2. Defense in depth?
+3. Least privilege evidence?
+4. Segregation-of-duties example?
+5. Policy inheritance risk?
+6. Dynamic-group purpose?
+7. Instance versus resource principal?
+8. Deny-policy caution?
+9. TBAC dependency?
+10. Route versus NSG?
+11. Private endpoint value?
+12. ZPR intent?
+13. Network Firewall role?
+14. WAF versus NSG?
+15. TLS termination concern?
+16. BYOK meaning?
+17. HSM value?
+18. Data Safe purpose?
+19. Cloud Guard versus Security Zones?
+20. Detector versus responder recipe?
+21. Vulnerability finding priority?
+22. Audit versus flow log?
+23. Evidence-preservation rule?
+24. What makes automation safe?
+25. What remains unpublished?
+26. What proves readiness?
+27. A workload can read its own compartment but also lists unrelated production resources. What should a security engineer inspect?
+28. A server is unreachable after a route change. An administrator proposes opening the entire subnet to diagnose it. Why is that a poor first test?
+29. The load balancer presents a trusted TLS certificate, but its backend transport is unencrypted. Is end-to-end encryption established?
+30. Investigators need to identify which human or service changed an IAM policy yesterday. Which evidence is most directly relevant?
+31. A team rotates a secret, but a legacy consumer still uses the old value. What is needed before treating rotation as complete?
+32. A detector finds a risky configuration; the team also wants to prevent an impermissible resource configuration from being created. How do these goals differ?
+33. An automated responder could disable a workload shared across several critical services. How should its activation be designed?
 
 ### Answer guide
 
-1. Provider/customer duties vary by service. 2. Multiple independent layers. 3. Required action succeeds and broader action fails. 4. Different identities approve and execute sensitive change. 5. Parent grants may affect children. 6. Group resources by matching rules for policy. 7. Compute-instance identity versus supported service/resource identity. 8. Interactions can block required operations. 9. Correct, governed tags and conditions. 10. Path selection versus traffic permission. 11. Avoid public exposure. 12. Policy-directed packet routing based on trust attributes. 13. Central inspection and network policy. 14. HTTP application protection versus network traffic rules. 15. Certificate, protocol, backend encryption, and renewal ownership. 16. Bring your own key. 17. Strong protected key boundary. 18. Database security posture, auditing, discovery/masking, and user risk. 19. Detective response versus preventive enforcement. 20. Detection logic versus automated action. 21. Exploitability plus exposure, privilege, asset, and impact. 22. API/control activity versus network-flow metadata. 23. Preserve before destructive containment where possible. 24. Scoped, tested, observable, reversible, and owned. 25. Weights, count, and score. 26. Correct layered controls plus evidence-led incident decisions.
+1. Provider/customer duties vary by service.
+2. Multiple independent layers.
+3. Required action succeeds and broader action fails.
+4. Different identities approve and execute sensitive change.
+5. Parent grants may affect children.
+6. Group resources by matching rules for policy.
+7. Compute-instance identity versus supported service/resource identity.
+8. Interactions can block required operations.
+9. Correct, governed tags and conditions.
+10. Path selection versus traffic permission.
+11. Avoid public exposure.
+12. Attribute-based network traffic allow/deny enforcement, not next-hop routing.
+13. Central inspection and network policy.
+14. HTTP application protection versus network traffic rules.
+15. Certificate, protocol, backend encryption, and renewal ownership.
+16. Bring your own key.
+17. Strong protected key boundary.
+18. Database security posture, auditing, discovery/masking, and user risk.
+19. Detective response versus preventive enforcement.
+20. Detection logic versus automated action.
+21. Exploitability plus exposure, privilege, asset, and impact.
+22. API/control activity versus network-flow metadata.
+23. Preserve before destructive containment where possible.
+24. Scoped, tested, observable, reversible, and owned.
+25. Weights, count, and score.
+26. Correct layered controls plus evidence-led incident decisions.
+27. Trace effective identity, group membership, policy inheritance, scope and conditions. Narrow the excess grant and verify that the required action still works; separate least privilege from successful login.
+28. Broad permission changes can expose unrelated resources without correcting a route or endpoint issue. Start with exact source/destination/port, forward and return routes, intended rules and observed telemetry; modify only the proven failing layer with authorization.
+29. No. The external TLS session protects the ingress leg. Examine the backend leg and whether re-encryption and trust validation are required, and test the actual traffic path.
+30. Review Audit records and correlate actor identity, API action, resource, request identifier and time with configuration history. A network-flow record alone cannot attribute an IAM change.
+31. Discover all consumers, migrate them to the approved replacement, verify the replacement works under the real workload identity, then invalidate the superseded credential and verify it is rejected. Preserve a controlled recovery plan.
+32. Detective controls identify risks and may initiate response; preventive controls reject disallowed configurations where supported. Evaluate Cloud Guard and Security Zones for those different roles; neither eliminates the need for access design.
+33. Narrow its target, test in a disposable scope, require appropriate authorization for high-impact effects, document ownership and reversal, and ensure duplicate events do not repeatedly act. Preserve evidence and confirm restoration.
 
 ## Readiness checklist
 

@@ -109,13 +109,102 @@ Build alerts from user impact and actionable failure conditions. A dashboard sho
 7. Produce partitioned records and operate two consumer groups through lag, restart, replay, and duplicate-delivery tests using OCI Streaming or a local Kafka-compatible lab.
 8. Correlate API, function, queue or stream, and workload telemetry during one injected dependency failure; write the diagnosis and fix.
 
+## Applied scenario and distinctions
+
+### Develop for retry, partial failure and rollout
+
+A fictional inventory application accepts product-update requests through an API, records the incoming operation and processes expensive indexing asynchronously. Choose a stable operation identifier and return an accepted/pending response when processing has not completed. The producer needs a clear contract; the consumer must cope with duplicates and failure between recording success and acknowledging the message. If a caller retries, do not create a second business effect merely because a second network request arrived.
+
+Deploy a containerized API using an immutable image and verify that authorization, readiness and dependency connectivity work together. Oracle's [OCI DevOps-to-Kubernetes tutorial](https://docs.oracle.com/en/learn/oci-devops-cicd-on-kubernetes/index.html) is a concrete first-party example of building and deploying a sample application; it is not an exam blueprint or comprehensive queue design guide. For queue, streaming and function choices see the existing [service documentation index](https://docs.oracle.com/en-us/iaas/Content/services.htm).
+
+| Design condition | Test |
+|---|---|
+| API rejects malformed or unauthorized request | Verify invalid input is refused without creating downstream work |
+| Consumer receives duplicate | Replay same operation identity; confirm only one committed effect |
+| Container starts but dependencies are missing | Readiness keeps it out of serving traffic; logs identify the dependency |
+| Processing fails permanently | Isolate failed work for diagnosis and governed retry rather than loop indefinitely |
+
+### Distinctions to explain without notes
+
+- Immediate result versus accepted/pending task; delivery retry versus repeated business effect.
+- Partition parallelism versus number of consumers; message key/ordering versus load distribution.
+- Registry tag versus digest; liveness versus readiness; authenticated caller versus authorized action.
+
 ## Original readiness checks
 
-1. Good service boundary? 2. Sync versus async decision? 3. Why idempotency? 4. Immutable digest benefit? 5. Request versus limit? 6. Readiness versus liveness? 7. Rollout safety controls? 8. Function retry hazard? 9. Gateway authentication versus application authorization? 10. Why validate input early? 11. Event rule purpose? 12. Queue acknowledgment meaning? 13. Poison-message response? 14. Partition-key tradeoff? 15. Consumer lag meaning? 16. Replay prerequisite? 17. Consumer-group role? 18. More consumers than partitions? 19. Offset commit hazard? 20. Contract versus integration test? 21. What does image scanning prove? 22. Safe Vault use? 23. Useful correlation field? 24. Trace limitation? 25. User-impact alert? 26. Secret-logging risk? 27. What remains unpublished? 28. What proves professional readiness?
+1. Good service boundary?
+2. Sync versus async decision?
+3. Why idempotency?
+4. Immutable digest benefit?
+5. Request versus limit?
+6. Readiness versus liveness?
+7. Rollout safety controls?
+8. Function retry hazard?
+9. Gateway authentication versus application authorization?
+10. Why validate input early?
+11. Event rule purpose?
+12. Queue acknowledgment meaning?
+13. Poison-message response?
+14. Partition-key tradeoff?
+15. Consumer lag meaning?
+16. Replay prerequisite?
+17. Consumer-group role?
+18. More consumers than partitions?
+19. Offset commit hazard?
+20. Contract versus integration test?
+21. What does image scanning prove?
+22. Safe Vault use?
+23. Useful correlation field?
+24. Trace limitation?
+25. User-impact alert?
+26. Secret-logging risk?
+27. What remains unpublished?
+28. What proves professional readiness?
+29. The API client times out and repeats a request that may already have been committed. Which design principle protects the business operation?
+30. A consumer completes the inventory update, then crashes before acknowledging its message. What can occur on retry, and how should the design cope?
+31. A Kafka-compatible stream uses four partitions with six consumers in one consumer group. Can all six independently consume different partitions at once?
+32. An image labeled stable changes between staging and production pulls. Which release reference avoids this ambiguity?
+33. A pod process responds to a local health check, but the service dependency is unavailable. Why should liveness and readiness be evaluated separately?
+34. The API gateway accepts a valid authenticated caller who requests a record they are not allowed to access. Which additional control must still be applied?
+35. User reports show a slow operation; infrastructure CPU is healthy. How can the application make the cause easier to diagnose?
 
 ### Answer guide
 
-1. Cohesive capability, owned data, and independent change. 2. Immediate coupled result versus buffered temporal decoupling. 3. Retries and duplicates must not repeat harmful effects. 4. It identifies exact content. 5. Scheduling guarantee versus consumption ceiling. 6. Traffic eligibility versus process restart. 7. Capacity, health gates, graceful termination, and rollback. 8. Duplicate side effects. 9. Entry identity versus permission for the actual operation. 10. Reduce unsafe or expensive work. 11. Match state-change envelopes to actions. 12. Processing completed under the consumer's contract. 13. Isolate, preserve, alert, diagnose, and remediate. 14. Ordering locality versus load balance. 15. Distance between produced and processed work. 16. Retained data, compatible consumers, and idempotent effects. 17. Coordinate partition assignments among cooperating consumers. 18. They cannot add partition parallelism. 19. Failure around processing and commit can lose or repeat work depending on the design. 20. Interface compatibility versus live component wiring. 21. Known findings at scan time, not total safety. 22. Scoped workload retrieval, no disclosure, tested rotation. 23. Request, trace, message, or operation identity. 24. Sampling and uninstrumented dependencies leave gaps. 25. Actionable evidence of customer harm. 26. Durable credential exposure. 27. Weights, question count, and passing score. 28. Working systems plus evidence for security, delivery, failure, replay, and diagnosis.
+1. Cohesive capability, owned data, and independent change.
+2. Immediate coupled result versus buffered temporal decoupling.
+3. Retries and duplicates must not repeat harmful effects.
+4. It identifies exact content.
+5. Request informs scheduling and resource allocation; limit constrains usage.
+6. Traffic eligibility versus process restart.
+7. Capacity, health gates, graceful termination, and rollback.
+8. Duplicate side effects.
+9. Entry identity versus permission for the actual operation.
+10. Reduce unsafe or expensive work.
+11. Match state-change envelopes to actions.
+12. Processing completed under the consumer's contract.
+13. Isolate, preserve, alert, diagnose, and remediate.
+14. Ordering locality versus load balance.
+15. Distance between produced and processed work.
+16. Retained data, compatible consumers, and idempotent effects.
+17. Coordinate partition assignments among cooperating consumers.
+18. They cannot add partition parallelism.
+19. Failure around processing and commit can lose or repeat work depending on the design.
+20. Interface compatibility versus live component wiring.
+21. Known findings at scan time, not total safety.
+22. Scoped workload retrieval, no disclosure, tested rotation.
+23. Request, trace, message, or operation identity.
+24. Sampling and uninstrumented dependencies leave gaps.
+25. Actionable evidence of customer harm.
+26. Durable credential exposure.
+27. Weights, question count, and passing score.
+28. Working systems plus evidence for security, delivery, failure, replay, and diagnosis.
+29. Idempotency for the operation, implemented with a stable request identifier and a reliable record or business constraint that prevents duplicate effects. A network timeout alone cannot establish whether an earlier request succeeded.
+30. The same message may be delivered again. Design the side effect and processing record consistently so repeats do not re-apply the operation; document acknowledgment timing and recovery. Retries are not inherently exactly-once business processing.
+31. No. With ordinary consumer-group partition assignment, only four partitions are available for active assignment, so extra consumers cannot add partition-level parallelism. Consider partition and key-distribution design and its ordering constraints.
+32. A verified immutable digest, with release artifacts and configuration tied to it. A tag can be repointed to a new image unless protection and process prevent it.
+33. Liveness concerns whether the process should be restarted; readiness concerns whether it should receive traffic. Restarting a healthy process because a shared dependency fails can amplify an incident.
+34. Resource/action authorization inside the actual application or service boundary. Entry authentication establishes identity, not permission to read every record.
+35. Instrument endpoint and dependency timing, request identity, errors and trace propagation. Correlate with the deployed version, while redacting sensitive data and allowing for sampling gaps.
 
 ## Readiness checklist
 

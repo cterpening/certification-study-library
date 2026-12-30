@@ -106,13 +106,96 @@ Control cost through purposeful collection, cardinality, retention, query design
 7. Instrument a small service or use an authorized sample to compare distributed traces, real-user evidence, and synthetic checks during an injected delay.
 8. Run a timed incident: establish scope, timeline, change correlation, hypothesis, mitigation, recovery evidence, and one observability improvement.
 
+## Applied scenario and distinctions
+
+### Diagnose with multiple signal types
+
+An internal booking application starts timing out. The infrastructure dashboard shows average CPU at 35%, but the affected endpoint's latency rose after version B was deployed. Oracle's [monitoring and observability guidance](https://docs.oracle.com/en-us/iaas/Content/cloud-adoption-framework/monitoring-and-observability.htm) frames visibility across infrastructure and end-to-end workloads. Start from the user symptom rather than assuming the CPU aggregate proves health.
+
+Suppose the first five-minute interval has 990 requests at 100 ms and ten at 10 seconds. The arithmetic mean is 199 ms, yet some users wait ten seconds. Investigate tail behavior, endpoint, build version, failure class and dependency operation. Distinguish metric aggregations, raw service logs, parsed/derived log fields and distributed traces. Track a correlation identifier across components, but avoid retaining sensitive payloads simply to improve diagnostics.
+
+| Question | Best initial signal |
+|---|---|
+| Is a particular operation getting slower? | Endpoint/version-scoped latency and error metrics |
+| Which step in a failing request consumed time? | Correlated trace and spans (when instrumented) |
+| What error detail or actor was recorded? | Relevant service/custom log or Audit record |
+| Are telemetry collectors failing? | Ingestion freshness, pipeline health and a known synthetic observation |
+
+### Distinctions to explain without notes
+
+- Metric value versus log event versus trace; mean versus tail latency.
+- Actual user measurement versus synthetic journey; missing telemetry versus no incident.
+- Resource event versus metric alarm; raw record versus parser-derived classification.
+
 ## Original readiness checks
 
-1. Metric stream identity? 2. Mean-risk example? 3. Rate versus sum? 4. Missing-data meaning? 5. Actionable alarm parts? 6. Why pending duration? 7. Event versus alarm? 8. Event-rule scope risk? 9. Automation idempotency? 10. Service log versus Audit log? 11. Useful correlation fields? 12. Why redact before ingestion? 13. Connector monitoring? 14. Parser-association risk? 15. Raw versus enriched evidence? 16. Correlation versus causation? 17. Trace versus span? 18. Missing-span meaning? 19. RUM versus synthetic? 20. Sampling tradeoff? 21. Cardinality risk? 22. Monitor-the-monitoring examples? 23. Incident first step? 24. What remains unpublished? 25. What proves professional readiness?
+1. Metric stream identity?
+2. Mean-risk example?
+3. Rate versus sum?
+4. Missing-data meaning?
+5. Actionable alarm parts?
+6. Why pending duration?
+7. Event versus alarm?
+8. Event-rule scope risk?
+9. Automation idempotency?
+10. Service log versus Audit log?
+11. Useful correlation fields?
+12. Why redact before ingestion?
+13. Connector monitoring?
+14. Parser-association risk?
+15. Raw versus enriched evidence?
+16. Correlation versus causation?
+17. Trace versus span?
+18. Missing-span meaning?
+19. RUM versus synthetic?
+20. Sampling tradeoff?
+21. Cardinality risk?
+22. Monitor-the-monitoring examples?
+23. Incident first step?
+24. What remains unpublished?
+25. What proves professional readiness?
+26. Using the 990 fast and ten slow requests above, calculate mean latency. Why might that mean hide a material symptom?
+27. An alarm never fires after a telemetry agent stops. Does silence demonstrate a healthy service?
+28. Metrics show increased errors shortly after a deployment. What additional evidence could distinguish the deployment from a simultaneous dependency incident?
+29. A trace shows the application span but no database span. Can you conclude no database call occurred?
+30. Logs arrive, but parsed fields misclassify an error as informational. What should the operator review first?
+31. Synthetic probes succeed, yet users in a particular browser report failure. Which observation model may help expose the discrepancy?
+32. A monitoring automation sees resource-update events and changes the resource again, emitting another matching event. How can that feedback loop be controlled?
 
 ### Answer guide
 
-1. Namespace, name, dimensions, and metadata. 2. A few very slow requests hidden by many fast ones. 3. Change per time versus accumulated value. 4. Silence, ingestion failure, unsupported emission, or no activity—not automatic health. 5. Correct query, timing, severity, context, destination, owner, and response. 6. Avoid reacting to transient conditions. 7. Resource state change versus metric condition. 8. Excessive matches can trigger unsafe or costly work. 9. Duplicate delivery must not repeat harmful effects. 10. Service behavior versus control-plane API activity. 11. Time, environment, resource, deployment, request/trace, and outcome. 12. Reduce durable exposure. 13. A failed route can silently remove evidence. 14. Misparsed data creates false fields and conclusions. 15. Observed record versus derived context. 16. Co-occurrence supports a hypothesis, not proof. 17. End-to-end unit of work versus one operation. 18. Sampling, missing instrumentation, propagation failure, or absent call. 19. Actual user diversity versus controlled repeatable journey. 20. Cost and volume versus rare-event visibility. 21. Unbounded dimensions increase cost and fragment analysis. 22. Agents, ingestion, connectors, queries, notifications, probes. 23. Establish user impact and blast radius. 24. Weights, question count, and passing score. 25. Correct signal interpretation plus tested alert, automation, correlation, diagnosis, recovery, privacy, and cost evidence.
+1. Namespace, name, dimensions, and metadata.
+2. A few very slow requests hidden by many fast ones.
+3. Change per time versus accumulated value.
+4. Silence, ingestion failure, unsupported emission, or no activity—not automatic health.
+5. Correct query, timing, severity, context, destination, owner, and response.
+6. Avoid reacting to transient conditions.
+7. Resource state change versus metric condition.
+8. Excessive matches can trigger unsafe or costly work.
+9. Duplicate delivery must not repeat harmful effects.
+10. Service behavior versus control-plane API activity.
+11. Time, environment, resource, deployment, request/trace, and outcome.
+12. Reduce durable exposure.
+13. A failed route can silently remove evidence.
+14. Misparsed data creates false fields and conclusions.
+15. Observed record versus derived context.
+16. Co-occurrence supports a hypothesis, not proof.
+17. End-to-end unit of work versus one operation.
+18. Sampling, missing instrumentation, propagation failure, or absent call.
+19. Actual user diversity versus controlled repeatable journey.
+20. Cost and volume versus rare-event visibility.
+21. Unbounded dimensions increase cost and fragment analysis.
+22. Agents, ingestion, connectors, queries, notifications, probes.
+23. Establish user impact and blast radius.
+24. Weights, question count, and passing score.
+25. Correct signal interpretation plus tested alert, automation, correlation, diagnosis, recovery, privacy, and cost evidence.
+26. (990 × 100 + 10 × 10,000) / 1,000 = 199 ms. The slow cohort waits ten seconds even though the aggregate seems fast; inspect the latency distribution and affected operation.
+27. No. Absent data can mean collection failure, no workload activity or a signal that is not emitted. Track ingestion freshness and expected heartbeat/probe behavior separately.
+28. Compare versions and traffic cohorts, align timestamps, examine dependency metrics and correlated traces/logs, and verify the timeline. Temporal correlation alone does not prove the deployment caused the issue.
+29. No. Instrumentation, sampling or context propagation may be missing. Verify what the trace collector actually observed and compare with other dependency-side evidence.
+30. Preserve the raw record and inspect parser selection, field extraction, source format and transformations. A derived classification may be wrong even when transport and collection succeeded.
+31. Real-user monitoring measures actual supported sessions and client environments, unlike a controlled scripted probe. Examine browser/device/cohort information within privacy constraints; maintain synthetic tests for reproducible validation.
+32. Narrow event matching and detect self-generated or already-processed changes. Use bounded retries, idempotent actions and an escalation/terminal-state rule so the action cannot produce an unbounded feedback cycle.
 
 ## Readiness checklist
 

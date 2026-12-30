@@ -106,13 +106,98 @@ Change one well-supported hypothesis at a time. Record expected observation, act
 7. Write a migration runbook with dependency inventory, bandwidth estimate, DNS plan, validation, freeze, rollback, and ownership gates.
 8. Diagnose five seeded faults across DNS, route, DRG propagation, security, and backend health using an evidence worksheet.
 
+## Applied scenario and distinctions
+
+### Trace hybrid reachability one direction at a time
+
+A fictional application migration uses an OCI hub with a DRG connection to an on-prem network and a spoke holding private backends. Before cutover, draw the source and destination addresses, name resolution, route table at every relevant attachment/subnet, security rules, any inspection or translation, and the return path. Oracle's [Networking Overview](https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/overview.htm) is the reference for VCN and gateway components. The routing model is distinct from administration rights and from application-layer authorization.
+
+For an illustrative migration transfer, assume 600 GB of decimal data and a measured usable throughput of 200 Mbit/s. The ideal bulk transfer is 600 × 8,000 / 200 = 24,000 seconds, or 6 hours 40 minutes. Protocol and migration tooling overhead, replication changes, contention, throttling and retry can add time; use measured rates and confirm whether the cutover window includes validation. Keep the original destination available until rollback criteria have been checked.
+
+| Layer | Symptom to investigate |
+|---|---|
+| Name resolution | Client resolves old private address after update |
+| Route/DRG policy | Correct destination but chosen next hop is missing/unexpected |
+| Network security/inspection | Path exists but required source/port or return traffic is refused |
+| Application | Transport opens successfully but service authentication or response fails |
+
+### Distinctions to explain without notes
+
+- DNS target selection versus packet routing versus network authorization; VCN subnet route versus DRG attachment policy.
+- Forward path versus return path; connection count versus independent failure paths.
+- Bulk transfer time versus cutover/recovery window; TCP reachability versus service authorization.
+
 ## Original readiness checks
 
-1. Why reserve address space? 2. Public subnet misconception? 3. Control plane versus data plane? 4. DNS TTL effect? 5. Longest-prefix match? 6. NAT versus service gateway? 7. Route versus security rule? 8. DRG attachment versus route table? 9. Import distribution purpose? 10. VPN redundancy requirement? 11. FastConnect failure planning? 12. Why private may not mean encrypted? 13. NSG versus security list? 14. Stateful versus stateless concern? 15. Inspection symmetry? 16. Flow-log use? 17. Migration dependency discovery? 18. Bandwidth-estimate inputs? 19. DNS rollback prerequisite? 20. First troubleshooting question? 21. Why trace return traffic? 22. Healthy backend limitation? 23. Unsafe diagnostic shortcut? 24. Published-year inconsistency? 25. What proves professional readiness?
+1. Why reserve address space?
+2. Public subnet misconception?
+3. Control plane versus data plane?
+4. DNS TTL effect?
+5. Longest-prefix match?
+6. NAT versus service gateway?
+7. Route versus security rule?
+8. DRG attachment versus route table?
+9. Import distribution purpose?
+10. VPN redundancy requirement?
+11. FastConnect failure planning?
+12. Why private may not mean encrypted?
+13. NSG versus security list?
+14. Stateful versus stateless concern?
+15. Inspection symmetry?
+16. Flow-log use?
+17. Migration dependency discovery?
+18. Bandwidth-estimate inputs?
+19. DNS rollback prerequisite?
+20. First troubleshooting question?
+21. Why trace return traffic?
+22. Healthy backend limitation?
+23. Unsafe diagnostic shortcut?
+24. Published-year inconsistency?
+25. What proves professional readiness?
+26. Two VCNs were created with overlapping CIDR ranges before a shared hybrid connection. What must the architect resolve before predictable end-to-end routing?
+27. A packet destination is 10.4.2.7 and permitted route entries exist for 10.4.0.0/16 and 10.4.2.0/24. Which ordinary prefix match is more specific?
+28. A request reaches the backend through a stateful inspection path, but the reply travels directly out a different attachment. Why may the client still fail?
+29. A DRG is attached to two networks but one of their prefixes is not available in the intended routing table. What should be examined?
+30. A migration must move 600 GB at a sustained usable 200 Mbit/s before cutover. What is the ideal transfer time and what else should be planned?
+31. An on-prem client resolves a private service hostname to the old address after a DNS change. How can you distinguish a name-resolution problem from a route problem?
+32. A backend is reachable on its TCP port but rejected by the API when accessed. Should you add a wider network rule?
+33. Two private connection paths share a physical termination facility. What property must you test before declaring them redundant?
 
 ### Answer guide
 
-1. Growth and future connectivity without overlap. 2. It does not alone create internet reachability. 3. Resource-management authorization versus packet permission. 4. How long old answers can remain cached. 5. Most specific matching destination wins. 6. Private outbound internet versus private supported-service access. 7. Next-hop selection versus permission. 8. Connection to the DRG versus routing policy for entering packets. 9. Control which attachment routes populate a DRG route table. 10. Both tunnel and routing/CPE failure behavior. 11. Diverse circuits and an alternate path matched to requirements. 12. Path privacy does not automatically provide encryption or trust. 13. Selected resource grouping versus subnet-associated policy. 14. Return-flow tracking and explicit reverse rules. 15. Stateful inspection needs predictable forward and return paths. 16. Confirm observed tuple, direction, action, and volume. 17. Avoid moving a service while breaking hidden calls. 18. Usable rate, overhead, change, retry, concurrency, and window. 19. Known old target and a cache-aware reversal plan. 20. Exact scope, source, destination, time, and change. 21. Many failures are asymmetric. 22. Probe success may not prove user transactions. 23. Opening broad access without evidence. 24. The path and exam say 2026 while one sentence says 2025; verify rather than reinterpret it. 25. Defensible designs plus tested reachability, isolation, convergence, cutover, rollback, and diagnosis.
+1. Growth and future connectivity without overlap.
+2. It does not alone create internet reachability.
+3. Resource-management authorization versus packet permission.
+4. How long old answers can remain cached.
+5. Most specific matching destination wins.
+6. Private outbound internet versus private supported-service access.
+7. Next-hop selection versus permission.
+8. Connection to the DRG versus routing policy for entering packets.
+9. Control which attachment routes populate a DRG route table.
+10. Both tunnel and routing/CPE failure behavior.
+11. Diverse circuits and an alternate path matched to requirements.
+12. Path privacy does not automatically provide encryption or trust.
+13. Selected resource grouping versus subnet-associated policy.
+14. Return-flow tracking and explicit reverse rules.
+15. Stateful inspection needs predictable forward and return paths.
+16. Confirm observed tuple, direction, action, and volume.
+17. Avoid moving a service while breaking hidden calls.
+18. Usable rate, overhead, change, retry, concurrency, and window.
+19. Known old target and a cache-aware reversal plan.
+20. Exact scope, source, destination, time, and change.
+21. Many failures are asymmetric.
+22. Probe success may not prove user transactions.
+23. Opening broad access without evidence.
+24. The path and exam say 2026 while one sentence says 2025; verify rather than reinterpret it.
+25. Defensible designs plus tested reachability, isolation, convergence, cutover, rollback, and diagnosis.
+26. Inventory overlapping addresses and dependent routes. Plan distinct address space, carefully governed translation where necessary, or an alternate architecture; verify both forward and return traffic. More attachments do not resolve ambiguous destinations.
+27. 10.4.2.0/24 matches more address bits than /16 and is the more specific prefix. Other service-specific routing constraints must still be checked on the actual path.
+28. Stateful inspection may not observe the complete flow and return traffic may be lost or rejected. Inspect both directional route selections and firewall/translation state; do not merely broaden access.
+29. Verify the attachment's route table association, expected route import/distribution, learned or static routes, regional scope and return path. Attachment existence is not proof that every desired prefix is imported.
+30. 600 GB × 8,000 Mbit/GB ÷ 200 Mbit/s = 24,000 s = 6 h 40 min at the stated rate. Allow for delta synchronization, transfer variations, validation and rollback; avoid scheduling only the ideal bulk-copy duration.
+31. Compare resolved target with the intended service address and test the correct destination through approved diagnostics. Check caches/TTL and resolver path; investigate routing only for the address actually selected.
+32. No. A successful transport connection narrows the investigation toward API identity, authentication/authorization and application behavior. A broader network rule would not fix denied application access.
+33. Verify end-to-end independence of facilities, power, circuits, routing and equipment, and rehearse a controlled failure to observe convergence and surviving throughput.
 
 ## Readiness checklist
 

@@ -94,13 +94,94 @@ Estimate cost using shape runtime, storage capacity/performance, requests, backu
 7. Create metrics, logs, alarms, and an incident query for a deliberately failed dependency.
 8. Produce a cost estimate, tag plan, quota boundary, cleanup list, and architecture decision record.
 
+## Applied scenario and distinctions
+
+### Architecture design review: secure a resilient customer portal
+
+The portal must survive one compute host failure, protect private customer records, accommodate twice its normal traffic during sales, and recover from a regional outage within two hours with at most fifteen minutes of data loss. These fictional constraints drive the design; availability choices are not interchangeable with regional disaster recovery.
+
+Place application backends behind a load balancer and across available failure domains. Avoid placing data services on the public ingress path. Give the workload scoped service access and map dependencies for both normal operation and recovery. Use a backup/replication strategy with tested timing against the stated RPO and RTO, rather than claiming that a second VM meets either. For a private on-premises integration, Oracle's [connectivity architecture guidance](https://docs.oracle.com/en/solutions/oci-best-practices/define-your-network-and-connectivity-architecture1.html) recommends considering physical and facility diversity as well as redundant links.
+
+| Constraint | What to test |
+|---|---|
+| Host resilience | Remove a backend in an authorized test; confirm serving capacity and health-driven traffic |
+| Data access | Authorized application can read; unrelated principal and internet client cannot |
+| Double traffic | Verify load, dependency capacity, latency and scaling bounds |
+| Regional failure | Restore the entire dependency chain and measure freshness and time to service |
+
+### Distinctions to explain without notes
+
+- Redundant components versus independent failure domains; scale-out versus dependency capacity.
+- Network reachability versus data authorization; encrypted transport versus encrypted storage.
+- Local high availability versus regional recovery; RPO loss window versus RTO restoration window.
+
 ## Original readiness checks
 
-1. Requirement before service? 2. AD versus fault domain? 3. Compartment design purpose? 4. Workload principal benefit? 5. Policy reasoning parts? 6. Route versus security rule? 7. NAT versus service gateway? 8. DRG role? 9. Asymmetric-routing symptom? 10. Load-balancer health check? 11. Image versus instance configuration? 12. Autoscaling boundary? 13. VM versus OKE decision? 14. Block versus object storage? 15. RPO versus RTO? 16. Backup versus replication? 17. HA versus DR? 18. Which telemetry proves user impact? 19. What creates data-transfer cost? 20. Quota versus budget? 21. Why test restore? 22. Why document a rejected design? 23. What remains unpublished? 24. What proves readiness?
+1. Requirement before service?
+2. AD versus fault domain?
+3. Compartment design purpose?
+4. Workload principal benefit?
+5. Policy reasoning parts?
+6. Route versus security rule?
+7. NAT versus service gateway?
+8. DRG role?
+9. Asymmetric-routing symptom?
+10. Load-balancer health check?
+11. Image versus instance configuration?
+12. Autoscaling boundary?
+13. VM versus OKE decision?
+14. Block versus object storage?
+15. RPO versus RTO?
+16. Backup versus replication?
+17. HA versus DR?
+18. Which telemetry proves user impact?
+19. What creates data-transfer cost?
+20. Quota versus budget?
+21. Why test restore?
+22. Why document a rejected design?
+23. What remains unpublished?
+24. What proves readiness?
+25. A web service must survive one local host failure, but both backend instances share the same failure domain. Which design change reduces that risk?
+26. A database is privately addressed, yet an application needs to read it. Which two categories of controls govern whether the application can connect?
+27. Two FastConnect circuits share the same physical location and power dependency. Does the count alone meet end-to-end resilient connectivity?
+28. The recovery team can restore yesterday's snapshot in 35 minutes. Does this prove the stated two-hour RTO and fifteen-minute RPO?
+29. An application uses a VM-based runtime and has variable demand. How do you decide scaling bounds without assuming more instances always help?
+30. A design uses a region-local load balancer and backups stored locally, but must handle a regional outage. What is missing?
+31. The requirement is for an application to retrieve files without an employee's credentials. How should the identity be designed?
 
 ### Answer guide
 
-1. Establish constraints before choosing products. 2. Data-center-scale versus within-AD hardware isolation. 3. Delegation, policy scope, quotas, ownership, and cost. 4. Removes stored human/API credentials. 5. Principal, action/verb, resource, scope, condition. 6. Next-hop selection versus permission. 7. Private outbound internet versus private supported-service access. 8. Dynamic-routing hub for external/peered connectivity. 9. Requests arrive but replies use another path. 10. Remove unhealthy backends from service. 11. Boot content versus repeatable launch definition. 12. Safe minimum/maximum and meaningful signals. 13. Required control and orchestration versus operating burden. 14. Attached random-access volume versus API object store. 15. Acceptable data loss versus restoration time. 16. Recoverable copy versus continuously maintained secondary state. 17. Local resilience versus declared recovery from wider failure. 18. Service-level symptoms correlated with dependencies. 19. Direction, source/destination, service, and volume. 20. Consumption allowance versus financial signal. 21. To prove recoverability and timing. 22. Preserve constraints and tradeoffs. 23. Weights, count, and passing score. 24. Defensible designs plus tested access, paths, failure, recovery, telemetry, and cost.
+1. Establish constraints before choosing products.
+2. Data-center-scale versus within-AD hardware isolation.
+3. Delegation, policy scope, quotas, ownership, and cost.
+4. Removes stored human/API credentials.
+5. Principal, action/verb, resource, scope, condition.
+6. Next-hop selection versus permission.
+7. Private outbound internet versus private supported-service access.
+8. Dynamic-routing hub for external/peered connectivity.
+9. Requests arrive but replies use another path.
+10. Remove unhealthy backends from service.
+11. Boot content versus repeatable launch definition.
+12. Safe minimum/maximum and meaningful signals.
+13. Required control and orchestration versus operating burden.
+14. Attached random-access volume versus API object store.
+15. Acceptable data loss versus restoration time.
+16. Recoverable copy versus continuously maintained secondary state.
+17. Local resilience versus declared recovery from wider failure.
+18. Service-level symptoms correlated with dependencies.
+19. Direction, source/destination, service, and volume.
+20. Consumption allowance versus financial signal.
+21. To prove recoverability and timing.
+22. Preserve constraints and tradeoffs.
+23. Weights, count, and passing score.
+24. Defensible designs plus tested access, paths, failure, recovery, telemetry, and cost.
+25. Distribute redundant backends over relevant failure domains and test one failure with sufficient surviving capacity. A second instance alone is not independence.
+26. Reachability (routes, gateways, network security rules and application listener) and authorized data/service actions (workload principal/application authorization). Success at one layer does not grant the other.
+27. No. A shared facility or power failure could disable both. Investigate end-to-end diversity and an alternate path, then test routing convergence and traffic during failover.
+28. No. The snapshot likely exceeds the fifteen-minute loss tolerance. The restore elapsed time also excludes unmeasured detection, dependency recovery and application validation, so the full RTO still needs testing.
+29. Choose meaningful service/load metrics, a safe minimum and maximum, startup time and cooldown, then load-test the database and other shared dependencies. More application workers can saturate a constrained downstream service.
+30. A regional recovery target needs an independently usable destination, recoverable data, dependency provisioning, routing/DNS reversal plan and a tested runbook whose measured recovery meets both objectives.
+31. Prefer a supported workload identity with narrowly scoped policy and evidence of allowed and denied actions. Avoid copying an employee's reusable key into the application.
 
 ## Readiness checklist
 

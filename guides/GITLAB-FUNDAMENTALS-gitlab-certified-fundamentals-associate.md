@@ -83,6 +83,49 @@ A job artifact is commonly attached to a particular job and governed by its rete
 
 In a disposable project, create one issue, branch and merge request; add a minimal test pipeline; and record the expected job state. Introduce a harmless syntax error, observe the configuration or job failure, repair it, and attach one generated artifact. If your account lacks a required tier or runner, complete the same trace on paper and label unexecuted steps. Never use production secrets. GitLab documents a [first pipeline tutorial](https://docs.gitlab.com/ci/quick_start/).
 
+## Scenario checks and exam distinctions
+
+### Follow one change through the lifecycle
+
+An issue explains the desired outcome; a branch isolates implementation; a merge request exposes the proposed difference and review history; a pipeline verifies configured checks; a deployment updates a target environment. Keep these identifiers linked so a reviewer can move from the original requirement to the exact change. Follow GitLab's [first pipeline tutorial](https://docs.gitlab.com/ci/quick_start/) and [application security overview](https://docs.gitlab.com/user/application_security/) for the pipeline and scanner boundaries.
+
+Imagine a team correcting a product-tax rounding error. Create an issue with an example and expected result, branch from the intended target, implement a test and fix, then open a merge request linked to the issue. Review the behavioral difference and pipeline result before merging. A secure release still needs the correct approval policy, target environment, and follow-up evidence; committing the code does not prove that production contains it. In this exercise no real financial or customer data is needed.
+
+| Observable symptom | Interpret before acting |
+|---|---|
+| Commit exists but is not in shared repository | Confirm the local branch and whether it was pushed |
+| Pipeline green but review incomplete | Automated test result is not human authorization |
+| Scanner warns about vulnerable library | Inspect finding, affected component and remediation, not just status color |
+| Feature works in branch but not in production | Trace merge, build, release and environment state as different milestones |
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. A developer has committed locally; the reviewer sees no branch on GitLab. What is missing?
+2. Several commits are made for the same work item. Should each one necessarily become a separate issue and merge request?
+3. A merge request cannot proceed because its required approval is outstanding despite passing tests. Which requirement is unmet?
+4. A job remains pending and does not have execution output. What should the team inspect before rewriting the job script?
+5. Which type of scanner primarily examines source code without running the application, and why would that not establish runtime security?
+6. A team wants to organize a month of tasks and filter only security work on a board. Which planning concepts would help?
+7. A bug is merged, but users still see the old behavior. Which evidence establishes whether the intended version reached them?
+
+### Answer checkpoints
+
+1. The local branch and commits need publishing to the authorized remote. A local commit is durable history on that local repository, not proof that another user can access it.
+2. No. Organize issues around a coherent outcome and merge requests around reviewable change. Several commits can contribute to one reviewed change; keep traceability to the issue.
+3. The human or policy authorization gate. Tests can show encoded checks passed but do not replace a required approval.
+4. Runner availability, scope, tags and job/ref eligibility. Pending means execution has not begun; inspect scheduling first.
+5. SAST analyzes source code statically. Running service behavior, configuration, missing dependencies and authorization flaws may require other forms of testing and review.
+6. Use work items for actual tasks, milestones/iterations as appropriate for scheduling, labels for classification, and a board filtered by those labels. A view is not a separate copy of work.
+7. Follow the merged commit to the built artifact, deployment event/environment, and a request against the running service. Merge alone is evidence of source integration, not runtime version.
+
+### Distinctions to explain without notes
+
+- Local commit versus remote push; source branch versus merge request.
+- Pipeline result versus approval; static findings versus running-service behavior.
+- Issue versus label versus milestone; merge versus release versus deployment.
+
 ## Readiness check
 
 - Explain the role of groups, projects, issues, branches, merge requests, pipelines, artifacts and releases.

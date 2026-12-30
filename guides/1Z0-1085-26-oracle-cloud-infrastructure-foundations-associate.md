@@ -92,13 +92,89 @@ Use tags for ownership and allocation, budgets and alerts for visibility, quotas
 7. Configure a budget and defined tags; identify an idle-resource cleanup candidate.
 8. Review Cloud Guard, Security Zones, and Vault in the console and record preventive versus detective roles.
 
+## Applied scenario and distinctions
+
+### Build a small service from requirements
+
+A fictional museum needs a public information page, private nightly reports and a tightly scoped administrator. Sketch a tenancy with a workload compartment and an operations group. Choose a VCN, a public entry point and private application resources where appropriate. Give the report process only the access it needs to write its output. Treat the public website and the private report storage as independent boundaries, not simply two folders in one application.
+
+The [OCI basics tutorial](https://docs.oracle.com/en/learn/oci-basics-tutorial/) illustrates how networking, compute and attached disk combine to deliver a working web service. Extend that mental model to a decision: a private VM that needs supported Oracle service access may use a service gateway, while internet-bound updates may need an approved NAT path. A path does not establish permission, and a budget notification does not establish a spending cap.
+
+For cost practice, assume a fictional compute rate of $0.10/hour, an attached disk at $8/month, and 100 billable hours in one month. The subtotal is $18 before other charges. Stopping compute after the test may reduce runtime charges, but does not prove that all attached storage and other resources were removed. These are exercise inputs, not actual OCI prices.
+
+### Distinctions to explain without notes
+
+- Region versus availability domain versus fault domain; tenancy ownership versus compartment delegation.
+- Gateway path versus access policy; block volume versus file versus object storage.
+- Cost visibility versus capacity control; stopped resource versus completely cleaned-up deployment.
+
 ## Original readiness checks
 
-1. Tenancy versus compartment? 2. Availability versus fault domain? 3. What does a route table decide? 4. Security list versus NSG? 5. Internet versus NAT gateway? 6. Service gateway purpose? 7. Why can a public IP still be unreachable? 8. Instance configuration versus image? 9. Autoscaling needs what guardrails? 10. OKE responsibility boundary? 11. Function suitability? 12. Block versus file storage? 13. Object lifecycle benefit? 14. Policy's five reasoning parts? 15. Why prefer groups? 16. Cloud Guard versus Security Zones? 17. Vault purpose? 18. What proves recovery? 19. Tag versus budget? 20. Quota versus limit? 21. Load-balancer health-check role? 22. What changes when moving compartments? 23. What must be verified before scheduling? 24. What proves readiness?
+1. Tenancy versus compartment?
+2. Availability versus fault domain?
+3. What does a route table decide?
+4. Security list versus NSG?
+5. Internet versus NAT gateway?
+6. Service gateway purpose?
+7. Why can a public IP still be unreachable?
+8. Instance configuration versus image?
+9. Autoscaling needs what guardrails?
+10. OKE responsibility boundary?
+11. Function suitability?
+12. Block versus file storage?
+13. Object lifecycle benefit?
+14. Policy's five reasoning parts?
+15. Why prefer groups?
+16. Cloud Guard versus Security Zones?
+17. Vault purpose?
+18. What proves recovery?
+19. Tag versus budget?
+20. Quota versus limit?
+21. Load-balancer health-check role?
+22. What changes when moving compartments?
+23. What must be verified before scheduling?
+24. What proves readiness?
+25. A museum administrator needs access to only its application compartment. Should the operator create tenancy-wide administrator permissions?
+26. A private reporting VM needs outbound package downloads, with no unsolicited inbound internet connection. Which gateway pattern is appropriate?
+27. Report writers need a shared directory accessible by multiple authorized machines. Which storage model fits better than attaching an independent disk to each?
+28. A public report URL works without login, although reports contain private information. Does network reachability establish data authorization?
+29. Two VMs share the same fault domain and both disappear during a localized infrastructure incident. What design choice was missing?
+30. A $50 monthly budget alert triggers, but runtime consumption continues. What does that tell you about the budget and quota distinction?
+31. Using the fictional rates above, how much would 200 billable hours plus the same disk cost, before other charges? What remains uncounted?
 
 ### Answer guide
 
-1. Account boundary versus policy/organization boundary. 2. Data-center-scale isolation versus hardware/rack-scale isolation within an AD. 3. The next hop for matching traffic. 4. Subnet-wide versus VNIC-selective rules. 5. Public inbound/outbound path versus outbound-only internet access for private resources. 6. Private access to supported Oracle services. 7. Routes or security controls may still block it. 8. Repeatable launch settings versus boot content. 9. Useful metrics plus safe capacity boundaries. 10. Oracle manages the service control plane while you govern access, nodes/workloads, networking, and data. 11. Event-driven bounded work. 12. Attached disk-like storage versus shared filesystem. 13. Automated tiering or deletion by age. 14. Subject, verb, resource, scope, condition. 15. Scalable least-privilege administration. 16. Detection/response versus preventive enforcement. 17. Controlled keys and secrets. 18. A successful restore test meeting objectives. 19. Allocation metadata versus spend visibility/alerting. 20. Governed allowance versus service capacity ceiling. 21. Keep unhealthy backends out of rotation. 22. Applicable policies, quotas, and reports may change. 23. Current MyLearn contract. 24. Correct service/control choices plus tested paths, evidence, and cleanup.
+1. Account boundary versus policy/organization boundary.
+2. Data-center-scale isolation versus hardware/rack-scale isolation within an AD.
+3. The next hop for matching traffic.
+4. Subnet-wide versus VNIC-selective rules.
+5. Public inbound/outbound path versus outbound-only internet access for private resources.
+6. Private access to supported Oracle services.
+7. Routes or security controls may still block it.
+8. Repeatable launch settings versus boot content.
+9. Useful metrics plus safe capacity boundaries.
+10. Oracle manages the service control plane while you govern access, nodes/workloads, networking, and data.
+11. Event-driven bounded work.
+12. Attached disk-like storage versus shared filesystem.
+13. Automated tiering or deletion by age.
+14. Subject, verb, resource, scope, condition.
+15. Scalable least-privilege administration.
+16. Detection/response versus preventive enforcement.
+17. Controlled keys and secrets.
+18. A successful restore test meeting objectives.
+19. Allocation metadata versus spend visibility/alerting.
+20. Governed allowance versus service capacity ceiling.
+21. Keep unhealthy backends out of rotation.
+22. Applicable policies, quotas, and reports may change.
+23. Current MyLearn contract.
+24. Correct service/control choices plus tested paths, evidence, and cleanup.
+25. No. Delegate via scoped group/policy access to the intended compartment and validate required versus unintended access. A broad role makes unrelated resources reachable.
+26. Use an approved NAT gateway path for outbound internet connections from private resources, with appropriate routes and security controls. A service gateway serves selected Oracle services rather than arbitrary internet destinations.
+27. Shared File Storage is the filesystem model to evaluate. Block storage behaves like a volume attached to a workload; merely giving each workload its own disk does not create a shared directory.
+28. No. An accessible URL proves a path exists. Prevent unauthorized access through resource identity, application/data authorization and the intended network controls; test from an unauthorized identity.
+29. Place independent instances across fault domains and, where available and required, availability domains. Also remove common application and network single points of failure.
+30. A budget helps track and alert on spend; it is not itself a hard stop. Quotas and limits govern permitted resource consumption and are not interchangeable with a financial alert.
+31. 200 × $0.10 + $8 = $28. Actual costs depend on billed units, other storage, data transfer, load balancing, operations, and applicable pricing. Verify those separately rather than importing the example rate into a real estimate.
 
 ## Readiness checklist
 

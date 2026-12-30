@@ -76,6 +76,47 @@ Plan is the work-organization context for describing, prioritizing and tracking 
 
 In a disposable group/project, create a group-level planning item if your tier supports it, add three issues, scoped labels, an owner, a board and a milestone or iteration. Set one dependency and apply a board filter; then explain why an issue is or is not visible. If a feature is unavailable, complete a paper design and label it as unexecuted. No live GitLab account or feature entitlement is assumed. The official [Agile learning route](https://university.gitlab.com/learning-paths/agile-portfolio-management) is supporting instruction, not a replacement for the exam map.
 
+## Scenario checks and exam distinctions
+
+### Plan an increment with evidence
+
+A board is a representation of work, not the work itself. Use consistent group-level vocabulary where teams share reporting and project-specific labels where only one team needs them. Avoid splitting projects merely to represent statuses: the project boundary can also affect membership, repositories, and automation. Compare [groups](https://docs.gitlab.com/user/group/) and the [iteration tutorial](https://docs.gitlab.com/tutorials/agile_sprint/).
+
+For a two-team portal release, create a customer-search work item and link its API dependency. Place both under the larger delivery objective, assign explicit owners, and schedule each team's achievable work into the current iteration. Use a shared milestone for the release target if appropriate. A board filtered by the relevant labels helps surface stalled work; it does not make blocked work complete. At the review, reconcile completed scope, added scope, blockers, and carried work separately, rather than claiming a falling chart proves customer value.
+
+| Decision | Evidence to inspect |
+|---|---|
+| Work appears twice | Confirm shared issue identity rather than duplicate copies across boards |
+| Work cannot be scheduled | Identify whether an external dependency is blocking it; establish an owner and decision date |
+| Chart changes unexpectedly | Compare estimate/scope changes with actual issue completions |
+| External contributor needs only one project | Check inherited and direct permissions before granting access |
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Two teams need the same issue for different board views. Should you duplicate it?
+2. A release extends over three iterations. Which planning objects distinguish the release target from a short delivery cadence?
+3. API work must complete before UI integration can start. How should this relationship be captured?
+4. A new team member can see a confidential sibling project unexpectedly. Where do you investigate before changing visibility?
+5. A chart shows 8 points remaining Monday and 15 Tuesday, with no issues reopened. What could explain the increase?
+6. A portfolio objective is delivered by several projects. How would you report meaningful progress without relying solely on closed issue count?
+
+### Answer checkpoints
+
+1. No. Reuse the underlying issue with applicable board filters; duplicates create divergent ownership and reporting. Check that participating teams have authorized access.
+2. A milestone can express a release target; iterations represent recurring timeboxes. Keep the relationship explicit so carrying work into the next iteration does not silently redefine the release commitment.
+3. Add the appropriate dependency relationship to the existing work items, document the reason and owner, and verify the prerequisite is complete before treating integration as unblocked. A label alone is not the dependency.
+4. Trace group ancestry and direct/inherited membership first, then review project visibility and the user's effective access. Narrow the actual grant rather than indiscriminately privatizing unrelated projects.
+5. Added or re-estimated work can increase remaining scope. Compare issue changes with the chart, then explain scope change separately from lack of delivery.
+6. Relate work to the higher-level outcome, show completed and pending deliverables, blocked dependencies, dates, and validation of acceptance criteria. A count does not distinguish the value or size of closed items.
+
+### Distinctions to explain without notes
+
+- Milestone target versus timeboxed iteration; issue status versus board view.
+- Group inheritance versus project-specific membership; estimate versus actual completion.
+- Dependency visibility versus authorization; completed items versus accepted business outcome.
+
 ## Readiness check
 
 - Design an issue with owner, outcome, acceptance evidence, labels and a meaningful relationship.
