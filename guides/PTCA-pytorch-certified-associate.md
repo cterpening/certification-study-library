@@ -100,6 +100,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied model development and failure modes
+
+Use [PyTorch tutorials](https://docs.pytorch.org/tutorials/) and [PyTorch documentation](https://docs.pytorch.org/docs/) to trace a fictional image classifier from batched examples to tensor predictions, training loss, parameter updates and evaluation.
+
+| Need | Decision | Evidence |
+|---|---|---|
+| Input images and class labels | Dataset returns examples; DataLoader batches them | tensor shapes, data types, label ranges and class distribution |
+| Train model | forward pass, loss, clear previous gradients, backward and optimizer update | decreasing training loss, finite gradients, changed parameters |
+| Estimate generalization | disjoint validation set, evaluation mode and disabled gradient tracking when appropriate | validation metrics and comparison to baseline |
+| Use accelerator | choose supported device and move inputs/model consistently | device compatibility, throughput, memory and correctness |
+| Diagnose slow training | measure input loading, compute and memory separately | time per stage rather than assuming GPU is saturated |
+| Scale training | choose appropriate distributed approach and verify effective batch size | identical evaluation and expected synchronized updates |
+
+### Tabletop: classifier regression
+
+Illustrative batches contain 16 images and 16 labels; a ten-class classifier produces 16 by 10 scores. Check expected label type and loss input shape against current loss documentation. Training accuracy reaches 95 percent but validation stays 60 percent. Investigate leakage, overfitting and split quality before changing hardware. Next assume a restart fails with a device mismatch: check model and input placement. Finally compare an evaluation pass with and without training mode; identify the difference for dropout/batch normalization and gradient tracking.
+
+**VERIFY CURRENT:** APIs, precision support and accelerator availability depend on release and hardware. This is a design exercise, not an executed training benchmark.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Which object represents data with shape, dtype and device?
+2. Why do all trainable parameters and input tensors need compatible device placement?
+3. A mini-batch update accidentally accumulates gradients from earlier batches. Which step was omitted?
+4. Why use a disjoint validation set?
+5. Does disabling gradient tracking automatically switch dropout to evaluation behavior?
+6. Training is slow while accelerator utilization remains low. Which additional stage should be measured?
+7. Why compare mixed-precision training to a correctness baseline?
+8. Which component retrieves individual examples, and which assembles batches?
+
+### Answer checkpoints
+
+1. Tensor. Shapes, data types and placement affect operations and model compatibility.
+2. Tensor operations often require compatible placement. Check device assignment rather than blindly increasing hardware.
+3. Clearing prior gradients at the intended update boundary. Accumulation can be deliberate but must match the chosen schedule.
+4. It estimates behavior on data not used to optimize weights; leakage can inflate measured quality.
+5. No. Evaluation mode changes certain layers' behavior; gradient-tracking settings control autograd independently.
+6. Input loading/transforms and host-device transfer; compute may be waiting for data.
+7. Faster arithmetic may affect numerical stability or accuracy. Check finite loss, gradients and validation under comparable configuration.
+8. The Dataset defines retrieval, and DataLoader handles batching/loading. Verify output shape and sampling behavior.
+
+### Distinctions to retain
+
+- Training loss versus unseen validation performance.
+- Evaluation mode versus gradient tracking; device placement versus algorithm performance.
+- Throughput improvement versus equivalent model quality.
+
+Readiness evidence: explain the complete training/evaluation cycle, predict the shape fixture and isolate a data, placement and optimization issue.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

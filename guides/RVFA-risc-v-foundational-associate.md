@@ -119,6 +119,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied ISA and toolchain decisions
+
+Use [RISC-V specifications](https://riscv.org/technical/specifications/) for versioned ISA and privilege details. A fictional engineer compiles a function targeting a 64-bit RISC-V implementation.
+
+| Concept | Study decision | Evidence |
+|---|---|---|
+| Base ISA | distinguish RV32I and RV64I integer-register width and applicable instruction forms | target architecture and generated instructions |
+| Extension | select compiler architecture settings matching supported extensions | binary metadata and decoded instructions |
+| Memory operations | load data from memory into register, operate, then store as required | addresses, alignment and expected register/memory values |
+| C and assembly | inspect generated assembly and ABI register use | observable compiler output and function argument/result path |
+| Privilege | distinguish ordinary program execution, privileged state and traps | applicable privilege mode and exception information |
+| Tools | compiler, assembler, linker, simulator/debugger have different jobs | build output, disassembly and controlled execution evidence |
+
+### Tabletop: manually trace an arithmetic routine
+
+Fictional register x5 starts at 7 and x6 at 9. The instruction ADD x7,x5,x6 yields x7=16. ADDI x8,x7,-3 yields 13. A write to x0 does not change the architectural zero register. Sketch storing x8 to a suitably aligned memory location and loading the same value; check chosen instruction width against target architecture. Then compare a compiler-generated C sum function under two optimization levels: the instruction sequence may differ while the C-level result remains equal. If an unsupported extension produces an illegal-instruction trap, compare compiler target and implemented ISA before modifying code.
+
+**VERIFY CURRENT:** instruction extensions, privilege behavior, compiler flags and ABI details must match the selected target and official specifications. No binary was built or executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. What is the distinction between an instruction set architecture and a processor microarchitecture?
+2. How do RV32I and RV64I differ at the base integer-register level?
+3. What happens to x0 when an arithmetic instruction names it as destination?
+4. Given x5=7 and x6=9, what is x7 after ADD x7,x5,x6?
+5. Why might a binary compiled for one extension fail on another RISC-V implementation?
+6. Why does different optimized assembly not necessarily mean the C function changed behavior?
+7. What is the distinction between an assembler and linker?
+8. Why distinguish a privilege trap from an arithmetic computation error?
+
+### Answer checkpoints
+
+1. ISA specifies the software-visible instruction/register contract; implementation selects internal execution mechanisms and performance tradeoffs.
+2. RV32I has 32-bit integer registers; RV64I has 64-bit integer registers and corresponding instruction semantics. Verify extensions separately.
+3. It remains zero; writes to the zero register do not alter its architectural value.
+4. 16 for this representable sum. Trace source values and destination independently.
+5. The target may emit instructions not implemented by the destination; confirm supported extensions, binary requirements and exception details.
+6. Optimizers may select different instructions/registers while preserving defined observable behavior. Compare results and assumptions.
+7. Assembler translates assembly into object code; linker combines objects and resolves references/layout according to configuration.
+8. A trap transfers control on an exception or interrupt; inspect the cause, privilege level and target capabilities before treating it as incorrect arithmetic.
+
+### Distinctions to retain
+
+- Architecture contract versus microarchitecture; base ISA versus extensions.
+- Register operation versus memory access; object code versus linked binary.
+- Compiler correctness, compatible target and observed execution are separate evidence.
+
+Readiness evidence: trace the illustrative instructions by hand and inspect one matching target's disassembly and simulator/debugger documentation.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

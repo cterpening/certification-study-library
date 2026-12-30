@@ -124,6 +124,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied enterprise open-source decisions
+
+Use the [OSI license list](https://opensource.org/licenses/), [SPDX specifications](https://spdx.dev/) and [TODO Group guides](https://todogroup.org/guides/). A fictional software team wants to incorporate a library, fix an upstream defect and redistribute an application.
+
+| Decision | Questions to resolve | Evidence |
+|---|---|---|
+| Adopt dependency | license, maintenance, provenance, security and compatibility | version, project release history, dependency inventory |
+| Distribute software | obligations of applicable licenses for intended distribution | approved license analysis, notices/source offer as applicable |
+| Manage component risk | inventory direct and transitive dependencies; match advisories to deployed versions | SBOM, scan, remediation or accepted exception |
+| Contribute fix | read project contribution rules, required CLA/DCO as applicable and employer approvals | sanitized minimal reproducer, tests and reviewed pull request |
+| Maintain upstream engagement | decide between upstream contribution and internal fork | ownership, review history and maintenance plan |
+| Manage policy | involve accountable open-source program office or equivalent | approved workflow, exceptions and audit evidence |
+
+### Tabletop: dependency policy and upstream fix
+
+Illustrative dependency A is licensed under a permissive license and B under a reciprocal license. Do not decide compatibility on those labels alone; locate exact licenses and consider linking, distribution and modification with the appropriate organizational reviewer. Record versions and transitive dependencies in an inventory. Suppose a vulnerability affects only a version absent from the release: verify the shipped artifact before declaring exposure. For an unrelated defect, draft a neutral reproduction using fictional data and tests, check contribution/approval process before opening a public change, and identify the maintenance burden if upstream declines the patch.
+
+This is a study exercise, not legal advice or an executed contribution. Verify obligations and employer policy for the specific work.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Why isn't publicly visible source necessarily open source?
+2. What is the purpose of SPDX license identifiers in an inventory?
+3. A direct dependency is safe but pulls in a vulnerable component. What inventory gap exists?
+4. Why examine actual distribution and exact license text?
+5. How does a DCO sign-off differ conceptually from a CLA?
+6. Why check internal policy before publishing a bug fix?
+7. What tradeoff accompanies maintaining a long-lived fork?
+8. What should an OSPO or equivalent review process retain?
+
+### Answer checkpoints
+
+1. Open source requires rights under appropriate licensing; visibility alone doesn't establish permission to use, modify or redistribute.
+2. Standard license identifiers express which licenses are associated with components consistently; they do not by themselves establish legal compatibility.
+3. Transitive dependency exposure. Include dependency relationships and versions, and verify the built artifact.
+4. Obligations vary by license and actual activity; labels like permissive/reciprocal alone cannot establish compliance.
+5. A DCO sign-off affirms contributor rights under project contribution terms; a CLA is a separate agreement governing rights. Follow actual project and employer requirements.
+6. It can disclose proprietary information, include unauthorized rights or bypass approved contribution controls. Sanitize evidence and obtain required approval.
+7. Forks provide autonomy but impose ongoing rebasing, patching, security and maintenance costs. Prefer upstream collaboration when feasible.
+8. Inventory, approvals, license/obligation decisions, exceptions, contribution evidence, accountable owners and remediation records.
+
+### Distinctions to retain
+
+- Accessible source versus licensed rights; SPDX inventory versus legal analysis.
+- Consuming an artifact versus contributing code; upstream contribution versus fork.
+- Vulnerability report versus verified exposure in shipped software.
+
+Readiness evidence: work through license, dependency, vulnerability and contribution decisions with exact evidence; verify organization policy separately.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |
