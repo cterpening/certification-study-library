@@ -17,7 +17,7 @@ upcoming_change_checked: 2026-12-24
 
 > **About related items:** Kubernetes, Linux and cloud fundamentals provide preparation context; they do not add objectives beyond the issuer's outline.
 
-The page describes NCP-AI 7.5 as installation, configuration, optimization and troubleshooting of Nutanix Enterprise AI (NAI), including integration of GenAI applications and agents. Its five knowledge sections are listed below. The page currently lists 75 multiple-choice questions and 120 minutes. A beta announcement reported registration full/closed; this review did not confirm that standard 7.5 booking is open, so verify availability before booking. The suggested NAIA course is not stated as mandatory. The page has a metadata defect: its “Get Certified” product link points to Nutanix Database Service even though the title, body and objectives identify NCP-AI. Treat that as a page defect, not a change in exam identity.
+The page describes NCP-AI 7.5 as installation, configuration, optimization and troubleshooting of Nutanix Enterprise AI (NAI), including integration of GenAI applications and agents. Its five knowledge sections are listed below. The page currently lists 75 multiple-choice questions and 120 minutes. Earlier beta call is historical; it does not establish general booking availability. The current detail page and public standard 7.5 EBG describe delivery; individual booking availability was not confirmed, so verify current registration. The suggested NAIA course is not stated as mandatory. The page has a metadata defect: its “Get Certified” product link points to Nutanix Database Service even though the title, body and objectives identify NCP-AI. Treat that as a page defect, not a change in exam identity.
 
 ## Objective map and practice prompts
 
@@ -50,6 +50,46 @@ Suppose two candidate models produce different answers and response times for a 
 ## Independent tabletop practice
 
 A fictional team wants to expose an imported model to an application. Draw the components and ownership boundaries from prerequisites through endpoint use. Identify what must be checked before a model is imported, what credential material must be protected, and which measurements would show application use. This is a design exercise; no deployment was performed.
+
+**Current issuer evidence (December 30, 2026):** [NCP-AI 7.5 official Exam Blueprint Guide](https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncp-ai.pdf).
+
+## Scenario checks and exam distinctions
+
+### Provide a reliable, access-controlled inference endpoint
+
+The [NCP-AI 7.5 official scope](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-artificial-intelligence) includes NAI prerequisites and deployment, DNS/certificates, users, model imports, endpoints, API keys/gateways, monitoring, troubleshooting and application integration. The [Enterprise AI Administration course](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-enterprise-artificial-intelligence-administration) is the published course route. Scope is public; exact NAI release, GPU/Kubernetes compatibility, model support and exam appointment availability remain **VERIFY CURRENT**.
+
+A fictional internal support app needs an endpoint for generating suggested replies using synthetic examples. Confirm the platform health before importing an approved model, ensure the model's provenance/permissions and supported serving resources, and restrict endpoint and API access to the intended application identity. Separately validate consumer-side DNS, transport trust, authentication and endpoint compatibility, then use a fixed evaluation dataset to compare quality and service reliability.
+
+For illustrative metrics, an endpoint receives 800 requests over 10 minutes; 40 fail. Observed failure rate is 5%, and throughput is 80 requests/minute over the period. These values say nothing about task correctness, per-token cost, latency distribution or capacity under peak concurrent demand. Record those separately; a larger model or extra hardware is not necessarily the best response.
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. The NAI UI reports successful deployment. Which additional steps prove the consuming app can use an intended endpoint?
+2. A model is imported, but endpoint creation fails due to resource eligibility. Why is model availability insufficient?
+3. A user can view an endpoint registration, but their API request is unauthorized. Which distinction matters?
+4. The endpoint handles 800 requests in ten minutes with 40 failures. What are the observed request throughput and failure rate?
+5. The system appears fast but the suggested responses contain factual errors. Is increasing endpoint compute necessarily the correct fix?
+6. A model endpoint begins returning certificate errors after DNS changes. What evidence should the operator check before disabling trust validation?
+7. An API key may be over-scoped or leaked. What authorized response preserves consumer operation while removing the old access?
+
+### Answer checkpoints
+
+1. Test intended model deployment and endpoint readiness, DNS/networking, certificate/trust, actual application identity and authorization, representative API request/response and observed metrics. Deployment success alone does not establish the consumer contract.
+2. Imported model artifacts still require a supported serving configuration and eligible resources (GPU/runtime/storage/capacity as applicable). Inspect actual creation errors and platform support rather than assuming every imported model is deployable.
+3. UI visibility, user/project permissions and runtime API authentication/authorization are different. Confirm the approved application identity and endpoint key scope; avoid giving broader access merely to make a request succeed.
+4. 800 / 10 = 80 requests/minute; 40 / 800 × 100 = 5% failures. Those averages do not report quality, tail latency or peak concurrency.
+5. No. Distinguish model/task suitability, prompt/context, input quality and output validation from infrastructure performance. Run representative evaluation and choose supported mitigation based on measured error mode.
+6. Verify hostname and DNS target, certificate identity/chain/expiry and intended endpoint trust configuration; use the supported renewal/fix path with authorization. Do not bypass certificate checks as a routine workaround.
+7. Follow the approved incident/key-rotation plan: scope and issue replacement, migrate intended consumers safely, revoke the compromised credential promptly as risk requires, verify old access is rejected and inspect audit evidence. Use least privilege rather than compensating with broad keys.
+
+### Distinctions to explain without notes
+
+- Model import versus endpoint deployment versus consumer access; UI permission versus API key scope.
+- Infrastructure availability versus output quality; throughput versus latency/error and task success.
+- Certificate/transport trust versus application authorization; key replacement versus verified revocation.
 
 ## Key terms and phrases
 

@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-24
 
 **Candidate context:** The issuer describes advanced Nutanix administration and says candidates typically bring 3–5 years of IT infrastructure experience and 2–3 years with Nutanix virtualization or applicable training. Confirm exact eligibility, version and booking terms in the issuer's current exam route.
 
-**Status and version boundary:** The 7.5 scope is public, but the official EBG still says beta and conflicts with the detail page on live-lab scenario count. General availability and the exact scenario count remain **VERIFY CURRENT**; no GA claim is made. The public source was reviewed 2026-12-23. Product versions and exam labels are separate axes. **VERIFY CURRENT** before using a procedure, support assertion, cloud region/SKU or schedule.
+**Status and version boundary:** December 30, 2026 supplemental verification: Earlier beta is historical. Current 7.5 EBG has no beta label and specifies 17 live-lab scenarios; detail page says 16–20. Both give 180 minutes. Verify active prerequisite, candidate booking and exact count. Product versions and exam labels are separate axes. Verify support and registration before practice or booking.
 
 ## Objective map
 
@@ -75,6 +75,46 @@ Scenario: a fictional operations team owns several clusters and automation workf
 ## Technical context
 
 The [official technical documentation](https://portal.nutanix.com/page/documents/details?targetId=Prism-Central-Guide-vpc_7_6%3Aportal-full-page-view-html) supports one product-context area; it does not establish the exam map. Release, licensing, topology, provider region and integrations can change. **VERIFY CURRENT** against the relevant support matrix and release notes. Official Nutanix Multicloud Infrastructure Design course route; enrollment, schedule and duration depend on region/account. Not a substitute for the NCM-MCI live lab or an exact exam map.
+
+**Current issuer evidence (December 30, 2026):** [NCM-MCI 7.5 official Exam Blueprint Guide](https://www.nutanix.com/content/dam/nutanix/en/resources/datasheets/ds-ebg-ncm-mci.pdf).
+
+## Scenario checks and exam distinctions
+
+### Rehearse advanced administration with acceptance and rollback criteria
+
+The [NCM-MCI 7.5 public program](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-ncm-mci) covers advanced monitoring and diagnosis, workload optimization/scale, security, design implementation and continuity. The [Advanced Administration & Performance Management course](https://www.nutanix.com/support-services/training-certification/training/advanced-administration-and-performance-management-aapm) supports that study. These original paper scenarios are not reproduced lab tasks. The issuer's HTML and Exam Blueprint Guide list different scenario counts; confirm live exam terms and prerequisites directly before booking.
+
+A fictional multi-cluster platform reports storage latency during a scheduled replication window. Before changing cluster policies, compare baseline and incident times, per-workload and per-component metrics, active tasks, network/storage throughput, alerts and capacity. Test a hypothesis at one controlled boundary; avoid altering several variables at once. A valid remediation should improve the affected workload and retain protection, placement, access and recoverability requirements.
+
+For scaling, suppose a cluster has 60 units of usable capacity under the agreed sizing assumptions. Current peak demand is 44 units and projected growth is 20%, yielding 52.8 units before extra contingency. A remaining margin of 7.2 units (12% of 60) may not satisfy single-host loss or maintenance. Verify failure conditions, protection overhead and actual placement separately. This is an abstract quantitative reasoning example, not vendor sizing output.
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Storage latency rises during replication but the overall cluster CPU average is low. Which evidence distinguishes the cause before optimization?
+2. Capacity is 60 units, peak is 44, forecast growth 20%. What is expected peak and remaining margin under the stated assumptions?
+3. Does the computed margin alone demonstrate that one node can safely be removed?
+4. A security change allows expected traffic. What else proves policy enforcement?
+5. Encryption is configured and a recovery target exists, but the key-management dependency is unavailable there. What design weakness has been exposed?
+6. An API-driven task stops after a subset of resources is updated. How should a senior operator avoid worsening the inconsistency?
+7. A recovery plan claims the RPO/RTO objectives are met because replication succeeded and VMs booted. What does a complete validation require?
+
+### Answer checkpoints
+
+1. Compare per-workload storage and network latency/throughput, time and scope of replication, relevant alerts/events/tasks, capacity limits and dependency signals. CPU averages alone do not establish the bottleneck or causation.
+2. 44 × 1.20 = 52.8 units; 60 − 52.8 = 7.2 units (12% of total). These are fictional inputs, not proof of supported capacity.
+3. No. Examine surviving failure-domain capacity, reserves, per-host workload compatibility/placement, storage and data availability, network dependencies and maintenance impact.
+4. Test intentionally prohibited paths with approved synthetic inputs, verify effective policy scope/mode and identity/workload membership and record logs. A successful allowed transaction proves only one side of the requirement.
+5. Recoverability depends on the authorized key service and required access at the recovery site. Ensure protected keys/credentials and supported recovery procedures remain usable, and test restoration with approvals.
+6. Record exact attempted/completed resource changes, inspect live state and job/request evidence, reconcile desired and actual state, use safe idempotent retry or compensating steps, and escalate ambiguous/high-impact changes. Blind re-execution can duplicate or undo work.
+7. Verify a valid recoverable data point, dependency startup order, network/identity, application data consistency and user-facing service, with measured data gap and elapsed recovery time; re-establish post-failover protection as required.
+
+### Distinctions to explain without notes
+
+- Cluster aggregate metric versus scoped workload/dependency evidence; capacity headroom versus resilient placement.
+- Security configuration versus verified enforcement; encrypted data versus usable recovery keys.
+- Automated change versus actual state reconciliation; replication success versus usable service recovery.
 
 ## Key terms and phrases
 
