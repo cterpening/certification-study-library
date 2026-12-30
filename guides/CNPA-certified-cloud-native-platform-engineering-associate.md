@@ -137,6 +137,61 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied platform product decisions
+
+Use the [CNCF Platforms white paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/), [Kubernetes concepts](https://kubernetes.io/docs/concepts/) and [OpenGitOps principles](https://opengitops.dev/). A platform team supports ten development teams. Instead of accepting tickets for each application environment, it offers a documented self-service capability with a reviewed template and safe defaults.
+
+| User problem | Platform decision | Measurable evidence |
+|---|---|---|
+| Environment takes days of handoffs | Self-service request API hides infrastructure orchestration | lead time from request to ready, failures and user effort |
+| Deployment differs across teams | reusable template, approved artifact and GitOps workflow | adoption, review history and desired/live state agreement |
+| App owners lack visibility | standard telemetry and ownership metadata | service dashboards, incident routing and traceability |
+| Unapproved workloads get through | access boundaries and conformance checks | permitted and rejected fixture tests, exception review |
+| Portal feels easy but provisioning fails | separate developer interface from implementation controllers | status, retry explanation and observable underlying resource health |
+| Adoption stalls | solicit feedback and remove common friction | measured usage, satisfaction and ticket trends; adoption alone is not success |
+
+### Tabletop: design a namespace service
+
+Interview a fictional team needing a namespace, quota, identity and deployment route. Define a request with owner, environment and size; specify allowed values and rejected cases. Draw portal/API → declarative request → controller → provisioned resources and status; sketch Git review for desired deployment and continuous reconciliation. Define success/failure, ownership and security evidence. A request is accepted but quota creation fails; report it as incomplete, find which stage failed and describe safe replay.
+
+If lead time falls from six hours to ninety minutes, the reduction is (6-1.5)/6 = 75%; compare identical work and account for manual exceptions. Track on-time successful provisioning, not speed alone.
+
+**VERIFY CURRENT:** APIs, enforcement and controller choices must match selected infrastructure; this is a design exercise, not a tested production platform.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice prompts added December 30, 2026. They are not recalled exam questions.
+
+1. A team uses a polished portal that only creates support tickets. What key capability is missing?
+2. A declarative request is accepted but dependent infrastructure fails. Which mechanism should converge and report state?
+3. What delivery evidence does GitOps add beyond a successful CI build?
+4. Why define positive and negative conformance tests for a template?
+5. How does a platform API differ from the cloud resources it provisions?
+6. Why measure developer adoption with user feedback and delivery outcomes?
+7. Lead time decreases from six hours to ninety minutes. What is the percentage reduction?
+8. A service has a green infrastructure dashboard but failed customer requests. What other evidence should platform enable?
+
+### Answer checkpoints
+
+1. Genuine self-service automation with status and bounded controls. A portal alone can mask the same manual bottleneck.
+2. A reconciliation/controller mechanism observes desired and actual state and attempts correction; surface explicit incomplete/failure status and safe retries.
+3. Reviewed versioned intent, automatic retrieval and continuous desired/live comparison. CI proves artifact build/test, not deployment convergence.
+4. Allowed cases prove usability and denied cases show controls actually block disallowed behavior; both protect developer experience.
+5. API expresses the user's capability request; implementation maps it to infrastructure. This abstraction enables stable user-facing contracts.
+6. Usage may be mandatory and high adoption may hide poor experience; lead time, reliability, satisfaction and exceptions jointly show value.
+7. 75 percent. Subtract 1.5 from 6 and divide by 6, comparing the same measured scope and baseline.
+8. Request-level errors, latency, logs and traces plus service ownership and incident routing. Infrastructure uptime is only one signal.
+
+### Distinctions to retain
+
+- Internal developer platform is capabilities and operating model; portal is one interface.
+- Declarative request versus imperative implementation; source artifact versus deployment intent.
+- Delivery speed, reliability, conformance and user experience are distinct outcomes.
+
+Readiness evidence: explain each step and boundary, then identify how the six objective areas influence the platform service.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

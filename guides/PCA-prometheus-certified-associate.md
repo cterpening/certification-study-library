@@ -125,6 +125,59 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied metric interpretation and failure modes
+
+Use the [Prometheus documentation](https://prometheus.io/docs/) to connect scraping, time series, queries and alert handling. Consider a fictional service exposing a monotonically increasing HTTP request counter and a cumulative count of failed requests. A five-minute interval records 1200 requests and 36 failures across uniformly monitored replicas.
+
+| Question | Metric/decision | Evidence |
+|---|---|---|
+| Is target reachable by scraper? | Target scrape health (up) | target metadata and scrape error; reachability alone doesn't establish app success |
+| How many requests per second? | Counter rate over a time range | 1200/300 = 4 requests/s in simplified fixture; real queries handle time samples and counter resets |
+| What fraction failed? | Failure rate divided by matching total request rate | 36/1200 = 3%; check denominator and label matching |
+| Is queue depth increasing? | Gauge sampled over time | instantaneous and trend values, not counter rate |
+| What is latency distribution? | Appropriate histogram or summary | bucket boundaries, aggregation constraints and quantile interpretation |
+| Which operator is notified? | Alerting rule evaluates; Alertmanager groups/routes notifications | firing rule, routing, silences, destination receipt |
+
+### Tabletop: diagnose a sudden series drop
+
+Sketch two replicas. Both expose a total request counter; one restarts and resets its counter. Compare direct subtraction with a rate calculation that accounts for counter resets. Next add an unavailable scrape target: distinguish missing scrape samples from an actual zero request count. Build a rule that flags a sustained failure-rate threshold only when it has sufficient request volume; separately alert on missing scrape targets. Use bounded labels such as method or normalized route, not arbitrary URL/user ID. Predict an alert's pending and firing states, then trace notification routing.
+
+**VERIFY CURRENT:** Match metric names and conventions to the fixture, verify PromQL and histogram features against deployed release; no live tests performed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice prompts added December 30, 2026. They are not recalled exam questions.
+
+1. A process counter resets after restart. Why prefer rate over naïve subtraction?
+2. The fictional service records 36 failures out of 1200 total requests. What is the error percentage?
+3. Which type describes current in-flight requests?
+4. Why is a user identifier generally a poor label for request rate?
+5. The scrape target's up value is 1. Does this prove checkout transactions are healthy?
+6. Why distinguish a series missing from a numeric zero value?
+7. Is an alert expression evaluating true sufficient proof a human was notified?
+8. Why consider request volume when alerting solely on failure percentage?
+
+### Answer checkpoints
+
+1. Counter-aware rate calculation handles expected counter resets; simple subtraction may misleadingly indicate negative work.
+2. 3 percent. Divide failures by total requests over the same interval; ensure consistent populations.
+3. Gauge, which can move up and down; verify current and trend rather than assuming monotonic accumulation.
+4. Unbounded user values cause high-cardinality series and higher storage/query cost, and can reveal sensitive identifiers.
+5. No. It indicates scrape success, not individual transaction outcomes. Inspect request metrics and application probes.
+6. Absence may reflect scrape, instrumentation or discovery problems; zero is an actual observation. Diagnose missingness independently.
+7. No. Rules may be pending, route/notification policy may suppress or group them, and downstream delivery can fail. Check notification state and destination.
+8. A tiny denominator can generate misleading percentages. Add suitable volume and sustained duration criteria proportional to risk.
+
+### Distinctions to retain
+
+- Counter versus gauge; instant versus range query; target health versus business health.
+- Aggregate compatible rates before deriving a fleet-wide ratio; avoid averaging ratios without regard to denominator.
+- Prometheus evaluation and Alertmanager notification handling are distinct.
+
+Readiness evidence: calculate fixture rate and ratio, explain restart and missingness, then outline a verified notification path.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

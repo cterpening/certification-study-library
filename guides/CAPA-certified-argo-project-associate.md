@@ -104,6 +104,58 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied workflow and delivery decisions
+
+A team needs to process an uploaded file, build its image, deploy from reviewed state and progressively admit production traffic. The four Argo projects have distinct responsibilities: [Workflows](https://argo-workflows.readthedocs.io/), [CD](https://argo-cd.readthedocs.io/), [Rollouts](https://argoproj.github.io/argo-rollouts/) and [Events](https://argoproj.github.io/argo-events/).
+
+| Task | Component and design | Evidence |
+|---|---|---|
+| React to upload | Events EventSource and Sensor coordinate event delivery and trigger | event received, dependency satisfied, intended trigger |
+| Run processing stages | Workflow models ordered or dependent tasks | node status, outputs, retries and failures |
+| Synchronize manifests | Argo CD Application points to versioned configuration and destination | revision, sync status, resource health |
+| Progressively release | Rollout uses supported canary or blue/green strategy | current phase, stable version, analysis and actual traffic |
+| Verify performance | AnalysisTemplate declares measurements; AnalysisRun executes them | measurements against thresholds, resulting decision |
+
+### Tabletop: package import release
+
+Draw an event source and sensor that trigger a workflow. Model validate → parallel checks → join → package. If validation fails, downstream packaging must not publish an artifact. Draw Argo CD reconciling a reviewed image identifier and Rollouts controlling the new version's traffic. If a new version fails error-rate analysis, identify the failed analysis, return traffic to stable and correct desired state as necessary. Repeat with an event delivered twice; propose an idempotent processing design rather than assuming exactly-once delivery.
+
+**VERIFY CURRENT:** Controller versions, CRDs, triggers and strategies must be checked before a disposable cluster lab. Tabletop not executed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice prompts added December 30, 2026. They are not recalled exam questions.
+
+1. Which Argo project models a DAG of processing steps?
+2. Which aligns Kubernetes resources with a versioned declaration?
+3. Is Argo Rollouts another name for Argo CD synchronization?
+4. What distinguishes AnalysisTemplate and AnalysisRun?
+5. A malicious input triggers processing. Which controls evaluate origin and content separately?
+6. Required validation fails. What should happen to dependent packaging?
+7. Why does Synced status not alone establish healthy operation?
+8. An event is delivered twice. Which property avoids duplicate outputs?
+
+### Answer checkpoints
+
+1. Workflows. Dependencies map ordering and parallelism; node status provides execution evidence.
+2. Argo CD. Compare desired/live resources, revision and health.
+3. No. Synchronization applies desired resources; Rollouts manages progressive traffic and analysis.
+4. Template declares measurements; run records concrete execution and results.
+5. Validate/authenticate event origin and independently validate input within workflow. Trusted transport doesn't guarantee safe content.
+6. Required dependencies should prevent publication; inspect failed node, logs and dependency conditions.
+7. Synced indicates alignment with declarations, not correct business behavior. Examine resource health and requests.
+8. Idempotent processing keyed by a stable event/artifact identity or explicit deduplication state.
+
+### Distinctions to retain
+
+- EventSource receives; Sensor evaluates dependencies and triggers; Workflow defines and executes tasks.
+- CD synchronization is not workflow execution; release progression is not artifact building.
+- Analysis configuration is not a passing measurement.
+
+Readiness evidence: explain controller ownership of each failure and proof of receipt, completion, convergence and traffic progression.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |

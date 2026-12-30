@@ -11,7 +11,9 @@ import re
 
 PRIORITY_VENDORS = frozenset({"microsoft", "github", "aws", "google-cloud"})
 # For other vendors, opt in individual guides during their normal reviewed refresh.
-OPT_IN_EXAMS: frozenset[str] = frozenset()
+OPT_IN_EXAMS: frozenset[str] = frozenset({
+    "CAPA", "CCA", "CGOA", "CKNE", "CNPA", "CNPE", "ICA", "KCA", "KCNA", "KCSA", "OTCA", "PCA"
+})
 COMPACT_NUMBERED = frozenset({
     "GOOGLE-ASSOCIATE-CLOUD-ENGINEER", "GOOGLE-PROFESSIONAL-CLOUD-ARCHITECT",
 })

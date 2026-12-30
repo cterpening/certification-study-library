@@ -101,6 +101,56 @@ This first pass preserves the issuer objective map and points to official refere
 - [ ] I checked every **VERIFY CURRENT** item against current official sources.
 - [ ] I reviewed the live exam contract before scheduling.
 
+## Applied architecture and failure modes
+
+Use the [Kubernetes concepts](https://kubernetes.io/docs/concepts/) reference to trace a declarative application from its API object through scheduling, runtime, networking and observation. Consider an inventory API with a read-only web tier and persistent database.
+
+| Need | Decision | Evidence or failure to inspect |
+|---|---|---|
+| Replace unhealthy stateless replicas | Deployment owns ReplicaSets that maintain Pods; use readiness to remove unavailable endpoints | desired/available replicas, Pod events, EndpointSlice readiness |
+| Preserve database files | PersistentVolumeClaim requests durable storage independently of the container filesystem | PVC binding, storage class and application recovery; persistence alone is not backup |
+| Reach changing Pod addresses | Service selects application labels and supplies a stable logical endpoint | compare Service selector, Pod labels, destination port and endpoints |
+| Deploy a new image | CI builds/tests image, delivery changes desired Deployment state | approved artifact identity, rollout status and error-rate change |
+| Interpret health | metrics indicate rate/latency/errors, logs show events, traces represent request paths | time-correlate telemetry rather than treating infrastructure uptime as successful transactions |
+
+### Tabletop: one application, four layers
+
+Sketch source → image registry → Deployment → ReplicaSet → Pod → Service → caller, then add PVC and API server. For each of these fictional states, write the component responsible and next evidence: no eligible nodes, `Running` but readiness fails, empty Service endpoints, an image pull failure, or a persistent claim that remains pending. Resolve only the indicated layer first; a restart does not fix a wrong selector or missing storage provisioning. **VERIFY CURRENT:** test equivalent manifests on a disposable cluster using the current docs; this exercise has not been run.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice prompts added December 30, 2026. They are not recalled exam questions.
+
+1. A Deployment requests three replicas, two are ready. What is the difference between desired and available state?
+2. A Pod stays Pending; the event reports insufficient CPU. Which component decision should you investigate before app logs?
+3. Why should a client contact a Service instead of hard-coding a Pod IP?
+4. A container is running but fails its readiness probe. Should it receive ordinary Service traffic?
+5. A container filesystem is recreated during replacement. What resource relationship would protect database files from this lifecycle?
+6. A pipeline produces an image successfully. Does this alone prove a production rollout completed?
+7. Error rate rose during release but CPU utilization is unchanged. Which additional signals help localize the failure?
+8. Why isn't a replica count of three evidence that a database can recover deleted data?
+
+### Answer checkpoints
+
+1. Three is the requested outcome; two is observed availability. Check controller status and unavailable Pods to find the gap.
+2. The scheduler's placement decision, node allocatable capacity and requested CPU; a workload that never started may have no app logs.
+3. Pod addresses can change as replicas are replaced. A Service provides stable discovery and selects eligible backends.
+4. No: normally readiness determines endpoint eligibility. Investigate probe behavior rather than treating Running as healthy.
+5. Mount a volume through a PVC bound to persistent storage; ensure the chosen storage semantics and recovery plan suit the database.
+6. No: build success and deployment success are distinct. Verify desired artifact, rollout completion and live behavior.
+7. Correlate request metrics, application logs and traces for the affected interval to distinguish downstream dependency failure from request rejection or latency.
+8. Replicas address availability, not independent recoverability. Deletion can affect all copies; tested backups and restore objectives are separate.
+
+### Distinctions to retain
+
+- Image is packaged content; container is its running instance; Pod is the scheduling unit.
+- Scheduler chooses a node; controller reconciles desired state; kubelet manages workload execution on the node.
+- Readiness decides traffic eligibility, liveness assesses whether restart is appropriate, and successful business transactions need separate evidence.
+
+Readiness evidence: explain the sketch and the five failure states without notes; use all four domains in the objective map and verify remaining scope before booking.
+
 ## Key terms and phrases
 
 | Term or phrase | Objective section |
