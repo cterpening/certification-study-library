@@ -23,7 +23,7 @@ class SitePreparationTests(unittest.TestCase):
         questions = re.findall(r"(?m)^(\d+)\. (.+)$", section)
         answers = dict(re.findall(r"(?m)^\| (\d+) \| (.+?) \|$", section))
         prepared = prepare_site.render_ab100_knowledge_checks(guide)
-        self.assertEqual(len(questions), 26)
+        self.assertEqual(len(questions), 34)
         self.assertEqual(len(answers), len(questions))
         self.assertEqual(prepared.count('??? question "Show answer for question '), len(questions))
         self.assertIn('<a id="answer-checkpoints"></a>', prepared)

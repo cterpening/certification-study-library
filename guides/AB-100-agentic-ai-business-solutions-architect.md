@@ -346,6 +346,34 @@ Include more than model tokens:
 
 Model costs under normal, peak, growth, and degraded scenarios. Include uncertainty and sensitivity analysis instead of presenting one precise but fragile ROI number.
 
+### ROI calculation cheat sheet and exam practice
+
+The November 16, 2026 planning objective asks you to evaluate the financial and operational value of an AI solution. Start with the question and its stated time period, then separate gross benefits, costs, and net benefits. Use the [Microsoft Learn ROI criteria lesson](https://learn.microsoft.com/en-us/training/modules/evaluate-costs-benefits-ai-powered-business-solution/2-roi-criteria-ai-powered-business-solution-including-total-cost-ownership) and [ROI analysis lesson](https://learn.microsoft.com/en-us/training/modules/evaluate-costs-benefits-ai-powered-business-solution/3-create-roi-analysis-proposed-ai-solution-business-process) as the primary training references. The January 11, 2027 objective retains this topic. The formulas and original practice questions below are learning aids, not recalled exam questions or a claim about question frequency.
+
+| If asked for | Calculate |
+|---|---|
+| Gross benefit | (Minutes saved per successful outcome ÷ 60) × successful outcomes × fully loaded hourly labor rate, plus separately measured non-overlapping benefits |
+| Total cost of ownership (TCO) | Upfront costs + recurring costs over the specified period, including relevant lifecycle costs |
+| Net benefit | Gross benefits − TCO over the same period |
+| Simple ROI (%) | Net benefit ÷ TCO × 100, when TCO is positive |
+| Simple payback (months) | Upfront investment ÷ (gross monthly benefit − monthly recurring costs), assuming a positive constant net monthly benefit beginning immediately |
+| Benefit-to-cost ratio | Gross benefits ÷ TCO |
+| Cost per successful outcome | Total applicable costs (including unsuccessful attempts) ÷ verified successful outcomes |
+| Break-even volume | Period cost ÷ net value per additional successful outcome before those period costs, if cost is fixed and per-outcome value is constant |
+
+**Recognize the question's inputs before calculating:**
+
+- Use the same time horizon, currency, and units for cost and benefit; convert minutes to hours. Compare first-year ROI with first-year TCO, including setup, rather than a recurring-only cost.
+- Apply adoption and resolution rates to the correct population. For example, total requests × fraction routed to the agent × fraction of routed requests successfully resolved. Do not apply a success rate again if the count already represents successful outcomes.
+- Account for failed runs, retries, licenses, hosting, grounding, review, support, and maintenance. If review time has already been deducted from the benefit, do not subtract the same review cost again.
+- A released staff hour is potential productive capacity, not automatically a payroll saving. Distinguish cash savings, avoided cost, capacity, incremental contribution, and risk reduction. Avoid double-counting overlapping benefits.
+- Zero percent ROI is break-even (benefits equal costs); 100% ROI means net benefit equals cost. A benefit-to-cost ratio of 2.0 is 100% ROI, not 200%.
+- Payback uses the upfront investment and the net recurring benefit, unlike first-year ROI. If monthly benefit is not constant, accumulate actual or forecast net cash flows until the upfront investment is recovered. If a constant net monthly benefit is zero or negative, there is no finite simple payback.
+- Do not invent a missing input. For example, the [Microsoft Learn worked illustration](https://learn.microsoft.com/en-us/training/modules/evaluate-costs-benefits-ai-powered-business-solution/3-create-roi-analysis-proposed-ai-solution-business-process#worked-example-illustrative) reports a payback figure while giving combined first-year TCO. Without a separate upfront amount, recurring cost and timing assumptions, precise payback cannot be independently determined from those totals alone (source reviewed December 30, 2026). Annual ROI can still be calculated.
+- Judge architecture choices against measured business outcomes, accuracy, governance, adoption, cost, and latency. The cheapest model per request may cost more per successful result; confirm the full benefit and lifecycle cost before choosing a solution.
+
+**Study drill:** Try the eight [ROI calculation and decision checks](#knowledge-checks), questions 27–34. Reveal the worked answer only after attempting your calculation. The examples use hypothetical figures, not Microsoft pricing.
+
 #### Worked ROI check with synthetic assumptions
 
 Suppose a pilot handles 1,000 cases monthly and saves six minutes per case before review. That is 100 hours. Reviewing 200 exceptions for six minutes each consumes 20 hours, leaving 80 hours. At an assumed $40 per hour, the potential monthly capacity value is $3,200. If recurring platform and operating costs total $1,200, the modeled net benefit is $2,000 monthly. With $12,000 initial implementation cost, first-year benefits are $38,400, first-year costs are $26,400, and modeled ROI is `(38,400 - 26,400) / 26,400`, approximately **45%**. Simple payback is six months if benefits start immediately and remain constant.
@@ -1064,7 +1092,16 @@ Complete the four-integration policy matrix above as a tabletop. Compare standar
 25. An environment is removed from a policy group, yet an integration remains blocked. What effective-policy and mode evidence is needed before calling it a prompt defect?
 26. An unchanged agent acquires a new tool through a shared default version. Which release identity, permission and regression records must be rechecked?
 
-For each answer, state the outcome, architecture boundary, owner, decision, risk, evidence, deployment path, and rollback or escalation.
+27. **ROI versus return multiple.** An agent produces $120,000 in annual gross benefits. Year-one TCO is $48,000. What are the net benefit, ROI percentage, and benefit-to-cost ratio?
+28. **Adoption and successful runs.** A service desk handles 2,000 tickets per month. The agent handles 75% of these and resolves 80% of those without escalation. Each successful resolution saves 10 minutes of net staff time valued at $48/hour. Setup costs $18,000 and operation costs $1,500 per month. Calculate monthly successful resolutions, annual gross benefit, year-one TCO, and ROI.
+29. **Payback versus annual ROI.** An agent costs $16,000 to implement and $2,000/month to operate. It produces $6,000/month in gross benefits. Assuming immediate steady benefits, calculate simple payback and year-one ROI.
+30. **Missing information.** A proposal reports $72,000 in annual gross benefits and $60,000 in combined first-year costs, without breaking out upfront versus recurring costs. Can you calculate first-year ROI? Can you calculate exact payback?
+31. **Break-even volume.** An agent saves eight minutes per successful run, with staff time valued at $60/hour. Annual TCO is fixed at $24,000. How many successful runs per month, at steady volume for 12 months, are needed for 0% annual ROI?
+32. **Cheapest request versus cheapest outcome.** Both models process 1,000 requests. Model A costs $0.04/request and succeeds 50% of the time. Model B costs $0.06/request and succeeds 90%. Which has lower inference cost per successful outcome? Is this sufficient to conclude which has higher overall ROI?
+33. **Error reduction.** A company processes 10,000 invoices annually. An agent reduces the error rate from 4% to 1%. Each avoided error saves $30 in rework, with annual agent TCO of $6,000. What are annual gross benefit and ROI?
+34. **Evidence versus estimates.** A vendor forecasts $200,000 in annual productivity gains. The company has not measured current handling time, adoption, successful resolutions or rework. What should the architect do before recommending enterprise-wide deployment?
+
+For each answer, address the relevant outcome, architecture boundary, owner, decision, risk, evidence, deployment path, and rollback or escalation. For calculation questions 27–34, show the relevant inputs, units, assumptions, calculation and interpretation. Unless stated otherwise, assume steady activity for 12 months, complete listed costs and benefits, and no discounting; these are original synthetic study exercises.
 
 ### Answer checkpoints
 
@@ -1098,6 +1135,14 @@ These checkpoints explain the original questions above. Alternative architecture
 | 24 | Assign builder handover and deploying-owner obligations, including effective identities, approved use, exception staffing, user guidance, monitoring, incident response, and retirement. Vendor testing does not establish local readiness. |
 | 25 | Inspect the effective environment policy, last-applied state, classic/advanced mode, supported connector class and propagation. Group removal alone is not rollback evidence. |
 | 26 | Record the shared-tool version/default and resulting tool set, consuming agent identities, downstream allowed/denied actions, evaluation coverage, approval and rollback owner. Package or endpoint equality is insufficient. |
+| 27 | Net benefit = $120,000 − $48,000 = $72,000. ROI = $72,000 ÷ $48,000 × 100 = **150%**. Benefit-to-cost ratio = $120,000 ÷ $48,000 = 2.5×, not 250% ROI. |
+| 28 | Monthly successful resolutions = 2,000 × 0.75 × 0.80 = **1,200**. Annual benefit = 1,200 × (10/60) × $48 × 12 = $115,200. Year-one TCO = $18,000 + ($1,500 × 12) = $36,000. Net benefit = $79,200; ROI = $79,200 ÷ $36,000 × 100 = **220%**. The savings represent valued staff capacity, not guaranteed cash savings. |
+| 29 | Net monthly operating benefit = $6,000 − $2,000 = $4,000; payback = $16,000 ÷ $4,000 = **4 months**. Year-one gross benefit = $72,000; TCO = $16,000 + ($2,000 × 12) = $40,000; net benefit = $32,000; ROI = **80%**. |
+| 30 | Net benefit = $72,000 − $60,000 = $12,000; ROI = **20%**. Exact payback cannot be determined without upfront cost, recurring cost and the timing of benefits. Do not treat combined annual TCO as an upfront payment. |
+| 31 | Benefit per successful run = (8/60) × $60 = $8. Required volume = $24,000 ÷ 12 ÷ $8 = **250 successful runs/month**. Annual benefits then match annual costs. |
+| 32 | Model A: $40 total ÷ 500 successes = $0.08/success. Model B: $60 total ÷ 900 successes ≈ $0.067/success. **Model B** is cheaper per successful inference outcome, despite costing more per request. Overall ROI requires actual business benefits and all relevant lifecycle costs, plus quality and risk evidence. |
+| 33 | Avoided errors = 10,000 × (0.04 − 0.01) = 300. Annual benefit = 300 × $30 = $9,000. Net benefit = $9,000 − $6,000 = $3,000. ROI = **50%**. |
+| 34 | **Establish a defensible pre-AI baseline, then run a bounded pilot.** Measure comparable task volume, handling time, adoption, successful outcomes, quality and remediation; quantify upfront and recurring costs. Validate the estimates and uncertainty ranges with business owners and finance before scaling. |
 
 Before declaring readiness, explain three additional implementation traps: maker credentials in event triggers, a changed identity during Foundry migration, and an informational feed task mistaken for approval. Revisit Parts 5, 6, and 9 if any distinction is unclear.
 
@@ -1112,6 +1157,8 @@ Before declaring readiness, explain three additional implementation traps: maker
 | Microsoft 365 agent vs Copilot Studio vs Foundry | Productivity host versus low-code orchestration versus code-first Azure control |
 | MCP vs A2A | Agent-to-tool/resource protocol versus agent-to-agent collaboration |
 | Model quality vs business value | Output performance versus measurable process/organizational outcome |
+| ROI vs payback vs TCO | Net return relative to cost versus time to recover investment versus lifecycle cost |
+| Cost per request vs per successful outcome | Divide total applicable spend by all attempts versus verified successes |
 | Monitoring vs evaluation vs audit | Operational state versus quality judgment versus accountable evidence |
 | Prompt test vs end-to-end test | Model interaction versus complete process, data, integration, and human path |
 | Environment variable vs secret | Deploy-time configuration reference versus protected credential material |
@@ -1129,6 +1176,7 @@ Before declaring readiness, explain three additional implementation traps: maker
 - [ ] I can define a prompt-library lifecycle with owners, approved inputs, versioned templates, evaluation evidence, monitored reuse, and retirement.
 - [ ] I can decide when a customized small language model is justified and compare it with prompting, RAG, routing, and larger-model alternatives.
 - [ ] I can calculate TCO/ROI and decide when to use, extend, buy, build, or route models.
+- [ ] I can distinguish gross benefit, net benefit, ROI, payback, break-even volume and unit cost, and identify missing inputs without guessing.
 - [ ] I can choose across Microsoft 365 Copilot, Copilot Studio, Foundry, Power Platform, and Dynamics 365.
 - [ ] I can design task, autonomous, prompt/response, conversational, and multi-agent patterns.
 - [ ] I can justify every increase in agentic complexity with measured acceptance evidence.
