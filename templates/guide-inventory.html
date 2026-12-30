@@ -37,13 +37,31 @@ Choose a study stage to save an exam in this browser. Exam codes open the guide 
 <p>Public, free account, paid and partner columns count registered sources mapped to the exam. Access to one resource does not imply access to the entire credential. Restricted sources can coexist with public ones. A zero indicates no catalog match. Verify current access with the provider.</p>
 <p>Latest deep review and objectives describe the most recent recorded deep review, even if the guide has since changed. Objective counts do not measure coverage. Suggested checks use lifecycle, availability, upcoming changes, reading band and headings. They are prompts for investigation, not grades.</p>
 <p>Checked is the catalog blueprint check date. Review and lifecycle are separate catalog fields. A source check is not human review. For a depth check, sample a published objective and look for an explanation, a decision, a worked example, a failure mode and practice with feedback. Default order puts active guides first, then the shortest band and lowest body counts.</p></details>
-<div id="count" aria-live="polite"></div><aside><table><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></aside></main>
+<div id="count" aria-live="polite"></div><noscript>Enable JavaScript to filter the inventory and save a study list.</noscript><aside><table aria-label="Certification guides and learning evidence"><thead><tr id="head">
+<th scope="col" data-key="code">Exam</th>
+<th scope="col" data-key="title">Credential</th>
+<th scope="col" data-key="stage">My stage</th>
+<th scope="col" data-key="reading">Site reading</th>
+<th scope="col" data-key="action">Suggested check</th>
+<th scope="col" data-key="review">Guide review</th>
+<th scope="col" data-key="status">Lifecycle</th>
+<th scope="col" data-key="vendor">Vendor</th>
+<th scope="col" data-key="words">Body words</th>
+<th scope="col" data-key="sections">Headings found</th>
+<th scope="col" data-key="audio">Audio min</th>
+<th scope="col" data-key="figures">SVGs</th>
+<th scope="col" data-key="lab">Lab heading</th>
+<th scope="col" data-key="public">Public</th>
+<th scope="col" data-key="account">Free account</th>
+<th scope="col" data-key="paid">Paid</th>
+<th scope="col" data-key="partner">Partner</th>
+<th scope="col" data-key="checked">Checked</th>
+<th scope="col" data-key="deep">Latest deep review</th>
+<th scope="col" data-key="objectives">Objectives at review</th>
+</tr></thead><tbody id="rows"></tbody></table></aside></main>
 <script>
 const data=@DATA@, $=id=>document.getElementById(id), short=r=>r.reading==='@FLOOR@';
-const cols={code:'Exam',title:'Credential',stage:'My stage',reading:'Site reading',action:'Suggested check',
- review:'Guide review',status:'Lifecycle',vendor:'Vendor',words:'Body words',sections:'Headings found',
- audio:'Audio min',figures:'SVGs',lab:'Lab heading',public:'Public',account:'Free account',paid:'Paid',
- partner:'Partner',checked:'Checked',deep:'Latest deep review',objectives:'Objectives at review'};
+const cols=Object.fromEntries([...$('head').children].map(th=>[th.dataset.key,th.textContent]));
 const stages=['Next up','Studying','Practicing','Ready to review','Completed'];
 const filters=['vendor','status','review'];
 const storageKey='certification-study-library.stages.v1';
@@ -58,9 +76,10 @@ for(const r of data)r.stage=saved.get(key(r))||'';
 let order='',dir=1,visible=[];
 for(const k of filters)for(const v of [...new Set(data.map(r=>r[k]))].sort())$(k).add(new Option(v,v));
 for(const v of stages)$('stage').add(new Option(v,v));
-for(const [k,v] of Object.entries(cols)){
- const th=document.createElement('th'),btn=document.createElement('button');btn.textContent=v;
- btn.onclick=()=>{dir=order===k?-dir:1;order=k;draw()};th.append(btn);$('head').append(th)
+for(const th of $('head').children){
+ const k=th.dataset.key,v=th.textContent;
+ const btn=document.createElement('button');btn.textContent=v;
+ btn.onclick=()=>{dir=order===k?-dir:1;order=k;draw()};th.replaceChildren(btn)
 }
 function value(r,k){
  if(k==='stage')return r.stage?stages.indexOf(r.stage):stages.length;
