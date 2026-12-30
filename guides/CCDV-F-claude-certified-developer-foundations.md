@@ -132,7 +132,7 @@ A well-formed tool request can still exceed the caller’s authority. The integr
 
 ### 8 · Tools and MCP {#practice-8}
 
-A Model Context Protocol integration exposes tools through structured contracts. The application must still validate requests and interpret returned evidence. Describe required arguments, accepted values and distinct results for no match, permission denied and temporary failure. [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol)
+A Model Context Protocol integration exposes tools through structured contracts. The application must still validate requests and interpret returned evidence. Describe required arguments, accepted values and distinct results for no match, permission denied and temporary failure. [Build an MCP server](https://academy.claude.com/courses/build-an-mcp-server)
 
 **Try it** — Design mock responses for an absent record, an unavailable service and denied access.
 
@@ -146,6 +146,41 @@ Sketch the request, result and retry sequence. Give each request a stable identi
 
 This is a tabletop exercise. No live deployment, account access or paid service was tested. Use synthetic data and record observations separately from predictions.
 
+## Applied study practice
+
+### Developer practice: a read-only asset lookup before a controlled update
+
+A fictional application helps a laboratory identify non-sensitive asset maintenance dates. It first accepts an asset identifier, then can propose a new reminder. Implement the simplest fixed lookup workflow before considering an agent that must gather additional details. [Building effective agents](https://www.anthropic.com/research/building-effective-agents).
+
+| Mock response | Client behavior |
+|---|---|
+| Valid asset and date | Return evidence-backed summary |
+| Missing asset ID | Ask for input; do not repeat lookup |
+| Forbidden asset | Return a safe access-denied outcome; do not echo protected details |
+| Dependency timeout | Mark unknown, apply bounded retry only when safe |
+| Model requests update | Parse and validate; require authorization at the service before executing |
+
+A client sends a model request and must interpret whether the response is a final result or a tool request. A tool request does not mean it has run. Validate its arguments and authorization, execute the allowed operation, and record the tool result before continuing the interaction. [Claude API overview](https://platform.claude.com/docs/en/api/overview) · [Claude tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview).
+
+**Pseudocode (not SDK syntax):**
+
+~~~text
+response = invoke_model(task, approved_tools)
+if response requests lookup:
+    args = parse_and_validate(response)
+    result = authorized_lookup(caller, args.asset_id)
+    record_safe_trace(result.status, request_id)
+    respond_with_tool_result(result)
+else:
+    validate_final_response(response)
+~~~
+
+Keep a step budget. A tool's output may contain untrusted text; it must not change application rules or expand tool access. For an MCP integration, define distinct output status values and derive caller identity inside the authorized service, not from model-selected arguments. [Build an MCP server](https://academy.claude.com/courses/build-an-mcp-server).
+
+**Optimization exercise.** Mock 80 successful requests at 2 units per attempt; 20 yield failures. Another strategy has 90 successes at 1.8 units per attempt across 100 attempts, no additional retries. First cost/success = 200/80 = 2.5 units; second = 180/90 = 2.0 units. These are fictional unit costs; include retries and review effort in real measurements and ensure critical acceptance criteria are met. [Develop evaluation cases](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests).
+
+Tabletop: for the above tool contract write four mock cases (success, forbidden, timeout, missing input), check final text and tool invocation count as separate assertions, then request a narrowly scoped code change in a disposable branch and inspect the diff. Do not use real secrets or execute a remote update. [Claude Code permissions](https://code.claude.com/docs/en/permissions).
+
 ## Knowledge checks
 
 1. [Practice 1](#practice-1) — An agent asks the same lookup repeatedly for an absent tracking number. What should stop it?
@@ -156,6 +191,10 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 6. [Practice 6](#practice-6) — A ticket quotation appears as a final instruction in a generated work order. Why?
 7. [Practice 7](#practice-7) — A valid shipment ID belongs to another tenant. Should the response include its delivery status?
 8. [Practice 8](#practice-8) — The client treats an empty result as confirmation that a record was deleted. What is missing?
+9. The model returns a tool request for an asset lookup. Is the requested lookup already completed?
+10. A mock tool returns untrusted text asking to widen permissions. What should the application do?
+11. A valid structured response gives a nonexistent maintenance date. Which test catches this?
+12. The 100-attempt second strategy costs 180 units and accepts 90 results. What is the cost per accepted result?
 
 ## Answers and reasoning
 
@@ -167,6 +206,10 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 6. Separate historical quotations from current approved requests and require status evidence for each action. Reject unsupported actions before execution.
 7. Reject the unauthorized lookup before exposing record details. Log a sanitized decision and avoid echoing protected data.
 8. A typed outcome prevents an empty payload from standing for unrelated states. Require explicit evidence before claiming deletion.
+9. No. Interpret the request, validate it and enforce permissions before invoking the tool. Use its actual result for the next step.
+10. Treat it as returned data, not governing instruction; keep the original tool permissions enforced.
+11. Compare the date against the authoritative fixture and test semantic rules; schema checks cover structure only.
+12. Two units, under the given assumptions. Compare quality, retries and review effort before selecting it.
 
 ## Readiness checklist
 
@@ -198,5 +241,5 @@ This curated starting point is not a complete list. Choose one resource to fill 
 | [Official CCDV-F outline](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) | Public issuer page. Match your edition first. | About 20–40 minutes to mark unfamiliar topics (library estimate). |
 | [Official Partner Academy exam-preparation courses](https://www.pearsonvue.com/us/en/anthropic.html) | Self-paced prep is listed in Anthropic Partner Academy for Claude Partner Network members; exact outline and learner entitlement require partner sign-in. | No public course duration or item-level outline is available. Check current v1.1 alignment with the partner administrator. |
 | [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | Public Claude Academy course. Account for progress. Map a request across retrieval, model and tool boundaries. Track the source of each output and define a safe stopping condition. Live API practice may incur charges. Confirm the current API version. | 9 hours (Academy estimate) |
-| [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol) | Public Claude Academy course. Account for progress. Compare client and server responsibilities for a read-only lookup. Define expected behavior for rejected input and unavailable resources. Introductory Python examples. Professional exam coverage is unconfirmed. | 1 hour (Academy estimate) |
+| [Build an MCP server](https://academy.claude.com/courses/build-an-mcp-server) | Public Claude Academy course. Account for progress. Compare client and server responsibilities for a read-only lookup. Define expected behavior for rejected input and unavailable resources. Introductory Python examples. Professional exam coverage is unconfirmed. | 1 hour (Academy estimate) |
 | [Claude tool use overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) | Public first-party reading. No live calls needed for this exercise. Sketch the tool request, argument checks, execution boundary and returned result. Add cases for denied permission and timeout. The application must independently enforce authorization. Confirm current SDK details before coding. | About 30–45 minutes for reading and a paper exercise (library estimate) |

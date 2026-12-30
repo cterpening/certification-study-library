@@ -70,6 +70,55 @@ In a sequential trace, a lookup grows from one second to six while other steps t
 
 Explain when a deterministic workflow is easier to control than an agent, how you test the final answer and intermediate evidence, how you recover paused work safely, and what trace evidence you would need to compare model time with tool and dependency time. Verify the current trace model before hands-on use. Use synthetic data and an authorized environment. No product lab was executed for this guide.
 
+## Scenario checks and exam distinctions
+
+### Worked example: an agent that drafts an internal service request
+
+A service desk wants an agent to read an approved maintenance record and propose a service request. A person must approve the exact request before a write can occur. The following is an original tabletop project, not an official exam question.
+
+| Domain | Build a small artifact | Test the distinction |
+|---|---|---|
+| Building | A narrowly scoped lookup tool and state containing request, evidence and proposed action | Model decision versus deterministic identity/authorization checks |
+| Testing | A dataset of ordinary, missing-input, forbidden and ambiguous requests | Reference output versus actual intermediate tool use |
+| Deploying | A versioned graph and persistent checkpoint strategy | In-memory test run versus state that can safely survive service restarts |
+| Monitoring | Sanitized trace record showing model and tool work | Trace for a single request versus thread grouping multiple turns |
+
+**Building.** LangChain's agent documentation describes an agent as a model/tool loop, supported by a harness comprising instructions, tools and middleware. Keep a fixed path for authorized writes even when the lookup path is flexible. LangGraph's persistence layer distinguishes thread-specific checkpoints from application-defined stores that can persist data across threads. Use appropriate access controls for both. [Agents](https://docs.langchain.com/oss/python/langchain/agents) · [Persistence](https://docs.langchain.com/oss/python/langgraph/durable-execution).
+
+**Testing.** Build an offline dataset with a known authorized record, unauthorized record, missing ID and dependency timeout. Assert the number of actual writes independently of the final text. Use code assertions for exact IDs/side effects and calibrated human or model-graded criteria for explanation quality. LangSmith describes offline benchmarking and regression tests separately from online production evaluation. The proposed write-count evaluator is a custom learning exercise, not a claim about a built-in evaluator. [Evaluation types](https://docs.langchain.com/langsmith/evaluation-types).
+
+**Deploying.** A LangGraph interrupt pauses execution while awaiting external input. Resumption needs persistent state and the correct thread identifier. An interrupted node may execute from its start when resumed, so a side effect before an interrupt must be safe to repeat or moved to another controlled step. This does not guarantee exactly-once external writes; enforce idempotency at the side-effect boundary. [Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts). **VERIFY CURRENT:** hosting plans, managed agent features and deployment configuration. The [deployment overview](https://docs.langchain.com/langsmith/deployments) separates where agents run from where LangSmith observability/evaluation run.
+
+**Monitoring.** A run represents a unit of work; a trace groups runs for an operation; a thread groups traces for a multi-turn session. Use sanitized correlation and deployment version to locate the first divergent run. [Observability concepts](https://docs.langchain.com/langsmith/observability-concepts). In a fictional sequential trace, model 1 takes 0.5 seconds, lookup 4 seconds and model 2 takes 0.8 seconds. The lookup accounts for about 75% of measured step time (4/5.3), before overhead. Investigate dependency latency before changing model; avoid summing parallel span durations as if they were sequential.
+
+**No-cost tabletop.** Draw the lookup, proposal, approval and write nodes. On paper, checkpoint a pending proposal, interrupt for approval and recover the same request. Test an approval replay and a timeout after write. Expected: a rejected approval yields zero writes, an approved request yields at most one committed write, and an unknown commit is reconciled rather than blindly retried. Document where real deployment/persistence configuration must be validated. Add a production trace outlining time, outcome and version without exposing source content.
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. A fixed lookup needs a single known tool. Does it gain reliability by adding a general-purpose agent loop?
+2. An agent gives the correct final text but invokes an unapproved write tool. Which tests detect that?
+3. A node sends a message, then calls an interrupt. What resumption risk must you address?
+4. A conversation resumes using another customer's thread identifier. Which controls are missing?
+5. A deployment rollback restores model instructions but not the retrieval index. Why could quality remain degraded?
+6. In the sequential timing example, which component should be investigated first?
+7. Does an offline dataset passing all its cases establish that production quality stays unchanged?
+8. A trace includes sensitive data because a tool response contains it. Is trace access alone a sufficient control?
+
+### Answer checkpoints
+
+1. No; a fixed, testable workflow is usually simpler when the next operation is known. Choose an agent only for justified flexibility.
+2. Validate expected tool sequence and server-side action outcomes independently of the final text. Reject unauthorized actions regardless of the answer.
+3. If resumption restarts the node, the message may be sent again. Make the side effect idempotent with a stable intent identity or move it into a separately controlled step.
+4. Bind the authorized principal and object ownership to the thread/checkpoint before resuming. Check application-defined storage access as well.
+5. The restored prompt may still be using incompatible or stale indexed material. Review release components together and rerun fixed regression tests.
+6. The lookup dominates the measured sequential time. Inspect its dependency and network path; validate with repeated traces rather than one sample.
+7. No. Offline testing assesses specified examples; use online quality, latency and cost monitoring plus representative feedback and safe regression cases.
+8. No. Minimize/redact trace data at collection, enforce access and retention controls, and retain only necessary diagnostic evidence.
+
+See the [official certification domain page](https://academy.langchain.com/pages/certifications-lcae) for issuer scope, prerequisite course listings and current exam conditions. The exercises supplement the public four-domain outline and do not reproduce official assessment items.
+
 ## Key terms and phrases
 
 ### Terms: Building agents

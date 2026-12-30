@@ -9,7 +9,15 @@ description: Compare the Foundations, Codex and API routes and standalone course
 
 🟢 **Publicly available** · 🔵 **Course completion credential** · December 20, 2026
 
-Sign in to [OpenAI Academy](https://academy.openai.com/) with a ChatGPT account for free courses. The [official catalog](https://help.openai.com/en/articles/20001270-openai-academy-courses) lists 14 courses and estimated times. Complete a course and score at least 80% on its assessment for a badge. Complete every course and pass every assessment in a pathway for a completion certificate. [OpenAI Certified](openai-ai-foundations.md) has separate eligibility requirements.
+Sign in to [OpenAI Academy](https://academy.openai.com/) with a ChatGPT account for free courses. The [official catalog](https://help.openai.com/en/articles/20001270-openai-academy-courses) lists 14 courses and estimated times. Complete a course and score at least 80% on its assessment for a badge. For an eligible pathway, complete every required course and score at least 80% on each assessment for a completion certificate. These are course completion credentials, not formal certifications. Time estimates below are from the Help Center catalog; the developer catalog shows different estimates, so actual duration varies. [OpenAI Certified](openai-ai-foundations.md) has separate eligibility requirements.
+
+## Original study companions
+
+- [Workplace, foundations and standalone courses](openai-academy-workplace-companion.md)
+- [Codex workflows and team governance](openai-academy-codex-companion.md)
+- [API design, retrieval, evaluation and performance](openai-academy-api-companion.md)
+
+These are independent practice companions, not certifications or official assessment content.
 
 ## Foundations
 

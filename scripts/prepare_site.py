@@ -33,6 +33,15 @@ COURSE_PAGES = {
     ),
 }
 
+# Library-authored companions are not issuer courses or certifications.
+STUDY_COMPANION_PAGES = {
+    "openai": (
+        ("OpenAI Academy workplace practice", "openai-academy-workplace-companion"),
+        ("OpenAI Academy Codex practice", "openai-academy-codex-companion"),
+        ("OpenAI Academy API practice", "openai-academy-api-companion"),
+    ),
+}
+
 PUBLIC_DOCUMENTS = (
     "docs/research/2026-11-24-key-terms.md",
     "docs/research/2026-11-24-key-terms-evidence.json",
@@ -534,6 +543,7 @@ def attach_references(vendors, certifications):
             by_id[item["vendor_id"]].setdefault("references", []).append(item)
     for vendor in vendors:
         vendor["courses"] = COURSE_PAGES.get(vendor["id"], ())
+        vendor["study_companions"] = STUDY_COMPANION_PAGES.get(vendor["id"], ())
 
 
 def reference_path(ref):
@@ -545,6 +555,8 @@ def reference_documents(vendors):
         for item in vendor.get("references", []):
             yield reference_path(item["reference"]) + ".md"
         for _, slug, _ in vendor.get("courses", ()):
+            yield f"docs/partner-ai/{slug}.md"
+        for _, slug in vendor.get("study_companions", ()):
             yield f"docs/partner-ai/{slug}.md"
 
 
@@ -1119,11 +1131,14 @@ def render_reference_groups(vendor, prefix, heading_level):
         group.append(card(item["title"], reference_path(ref), label, ref["access"], item["official_url"]))
     courses = [card(title, f"docs/partner-ai/{slug}", "Course completion", access)
                for title, slug, access in vendor.get("courses", ())]
+    companions = [card(title, f"docs/partner-ai/{slug}", "Study companion", "Independent AI-assisted practice")
+                  for title, slug in vendor.get("study_companions", ())]
     sections = []
     for title, cards in [
         ("Certification references", references),
         ("Partner accreditations", accreditations),
         ("Public courses", courses),
+        ("Independent study companions", companions),
     ]:
         if cards:
             sections.append(f"""{'#' * heading_level} {title}

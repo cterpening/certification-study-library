@@ -133,6 +133,28 @@ Calculate cost per accepted result and choose a rollout gate. Include quality sa
 
 This is a tabletop exercise. No live deployment, account access or paid service was tested. Use synthetic data and record observations separately from predictions.
 
+## Applied study practice
+
+### Architecture practice: an enterprise policy assistant with a release gate
+
+A fictional organization proposes an assistant that answers employee policy questions and optionally starts a review ticket. Policy must remain tenant-scoped; sensitive scenarios require human review. Do not treat a deployment surface as equivalent to another until its current features, region, permissions and retention arrangements are verified.
+
+| Layer | Responsibility |
+|---|---|
+| Identity/policy gateway | Bind identity to authorized data and action permissions |
+| Retrieval | Select approved policy plus effective dates; filter before exposing text |
+| Model | Produce a grounded explanation and proposed next action |
+| Ticket service | Validate tenant and intent; enforce duplicate protection and approval |
+| Audit/release | Record outcomes, version identifiers and minimal evidence; permit rollback |
+
+The design separates the model's flexible reasoning from enforcement by trusted services. [Building effective agents](https://www.anthropic.com/research/building-effective-agents) · [Claude tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview).
+
+**Model evaluation with fictional numbers.** Compare two versions on 100 fixed tasks. Version A: 92 accepted answers, 0 of 12 critical cases leak data, 300 cost units. Version B: 96 accepted answers, 1 of 12 critical cases leaks data, 240 units. A's cost per accepted answer is 3.26; B's is 2.50. Despite better aggregate quality/cost, B fails a zero-cross-tenant-disclosure release gate. Trace the failed retrieval and authorization path, add a regression case, and rerun; do not promote until the critical gate is met. [Agent evaluations](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents).
+
+**Integrate and operate.** A ticket write can commit after the client times out. Store a durable tenant-scoped intent identifier, check status and reconcile before retrying. Log a sanitized correlation identifier rather than full sensitive source text. On a pilot, compare quality by language and policy category rather than aggregate score only. Name the rollback owner and test restoring the prior release, including the retrieval and prompt configuration, not just application code. [Develop tests](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests).
+
+Tabletop: document an architecture decision record for one deployment surface. State permitted data, required authorization, current feature verification gaps, cost and latency targets, a pilot population, critical release gates and roll-back trigger. Then simulate the cross-tenant failure and a ticket timeout. Expected: hold B, recover the operation status without duplicate tickets, preserve evidence safely.
+
 ## Knowledge checks
 
 1. [Practice 1](#practice-1) — A recommendation service becomes unavailable and all approved orders stop. Which coupling deserves review?
@@ -142,6 +164,10 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 5. [Practice 5](#practice-5) — A reviewer approved a transfer but the destination changed before execution. Which decision remains valid?
 6. [Practice 6](#practice-6) — A pilot passes every test but production complaints concentrate in an untested language. What was missing?
 7. [Practice 7](#practice-7) — A second developer cannot reproduce an error with the same prompt. What else can change?
+8. Version B's aggregate accuracy improves, but it returns another tenant's policy in one critical case. Is its lower cost enough?
+9. A region is approved for one chosen deployment surface. Can the team assume the same model tools and data handling apply to another surface?
+10. A new prompt adds instructions that contradict the current approved policy. Which change must the architect review before release?
+11. The new service version is rolled back, but the changed retrieval index remains active. Why might incorrect answers continue?
 
 ## Answers and reasoning
 
@@ -152,6 +178,10 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 5. The approval applies to the reviewed destination. Revalidate the final parameters and obtain new approval before execution. Preserve the reason for holding the request.
 6. The evidence did not cover that population. Limit rollout to demonstrated coverage, route other cases to the fallback and add representative cases before expansion.
 7. Identical text does not imply identical execution. Replay controlled dependencies, compare the first divergent step and capture the corrected outcome in a regression case.
+8. No. Critical data isolation is an explicit gate; investigate and fix the boundary before promotion, regardless of cost savings.
+9. No. Verify actual surface-specific availability, identity, data handling and operating terms for the use case.
+10. Review source precedence, permissions and actual evaluation outcomes; a prompt is not authority to override policy.
+11. The release comprises multiple effective components. Restore or reconcile the compatible retrieval and prompt versions and verify behavior on the same regression cases.
 
 ## Readiness checklist
 

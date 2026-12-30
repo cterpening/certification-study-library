@@ -130,6 +130,27 @@ Write a prompt separating decisions, owners and open questions. Add one row with
 
 This is a tabletop exercise. No live deployment, account access or paid service was tested. Use synthetic data and record observations separately from predictions.
 
+## Applied study practice
+
+### Business productivity practice: build a reusable evidence-backed workflow
+
+A fictional team uses Claude to prepare a monthly service review. The approved service log shows: 42 requests resolved this month; target 50; 6 unresolved; three requests lack an assigned owner. Do not ask the model to infer missing owners or count the unresolved requests as completed.
+
+| Decision | Example |
+|---|---|
+| Delegate | Draft a narrative; a team lead decides final ownership and commitments |
+| Describe | Use only this month's log; report resolved/target, open items and unknown owners; show the source |
+| Discern | Check 42/50 = 84% of target, and keep unresolved requests separate |
+| Diligence | Confirm permission to use the log and review the approved draft before sharing |
+
+These are original interpretations of the four AI Fluency practices, not the official course assessment. [AI Fluency framework](https://academy.claude.com/courses/ai-fluency-framework-foundations).
+
+**Choose the capability.** A single note comparison can use a conversation; a project with approved recurring reference material can help reuse instructions. A persistent source needs an identified owner and replacement date. A connector can make retrieval convenient but its access and content still require review. For structured calculations, use a trusted calculation method and reconcile the input numbers before relying on the result. [AI capabilities and limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations).
+
+**Maintain the workflow.** Use a short brief with audience, sources, units, period, required fields, unknown-handling and review gate. Label source and effective date, test a known case after a policy change, and do not distribute a draft automatically. If you encounter personal data, use fictional replacements for training and only approved organizational workspaces for real records.
+
+Tabletop: write the brief for this service review and a checklist. Evaluate three draft claims: “84% of target,” “all requests have an owner,” “six open items.” Expected: accept the first and third with evidence, reject the second as false, and leave missing owners explicitly unresolved. [Evaluation guidance](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests).
+
 ## Knowledge checks
 
 1. [Practice 1](#practice-1) — A summary invents owners for unresolved risks. Which instruction needs attention?
@@ -139,6 +160,11 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 5. [Practice 5](#practice-5) — A new conversation cites the former expense limit. Which inputs need inspection?
 6. [Practice 6](#practice-6) — A redacted staffing example still identifies an employee. Why?
 7. [Practice 7](#practice-7) — A revised prompt fixes one request but makes several earlier requests worse. What was missed?
+8. A staff summary lists 42 completed requests against a target of 50. What does 84% represent and what cannot be concluded?
+9. Your reusable brief conflicts with a newer governing policy. Which record takes precedence?
+10. A model drafts a credible customer message containing a promise the team did not authorize. Should the draft be sent?
+11. A project log contains personal identifiers unnecessary for a training demo. What should you use?
+12. An updated brief shortens drafting time but increases reviewer corrections. How should effectiveness be measured?
 
 ## Answers and reasoning
 
@@ -149,6 +175,11 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 5. A stale figure may be embedded in the instructions as well as the document. Remove obsolete copies and rerun the reference question with the current source.
 6. The combination can single someone out. Generalize unnecessary fields or substitute invented data and review the result again.
 7. The revision may fit one example too narrowly. Retain regression cases and require improvement across the intended range before replacing the standard brief.
+8. It is 84% of the stated completion target, not necessarily the resolution rate or service-level compliance. Those require different denominators and definitions.
+9. Verify the authoritative current policy and update or retire the conflicting reusable instruction; retest the known case.
+10. No. Remove or obtain authorization for the promise, review claims against sources and approve the actual version to be sent.
+11. Use synthetic records or a minimized, authorized data set. Do not assume stripping names eliminates identification risk.
+12. Compare total time to an accepted deliverable and quality of output using the same representative cases.
 
 ## Readiness checklist
 

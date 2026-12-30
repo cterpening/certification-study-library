@@ -222,6 +222,14 @@ class SitePreparationTests(unittest.TestCase):
         expected = {p.relative_to(ROOT).as_posix() for folder in ("partner-ai", "references")
                     for p in (ROOT / "docs" / folder).glob("*.md") if p.name != "README.md"}
         self.assertEqual(expected, set(prepare_site.reference_documents(vendors)))
+        openai = next(v for v in vendors if v["id"] == "openai")
+        self.assertEqual(len(openai["study_companions"]), 3)
+        page = prepare_site.render_vendor_catalog(openai, self.exams, vendors)
+        self.assertIn("Independent study companions", page)
+        for title, slug in openai["study_companions"]:
+            self.assertIn(title, page)
+            self.assertNotIn(f"{slug}.md", inventory)
+
 
     def test_partner_accreditation_is_visible_without_claiming_a_certification(self) -> None:
         vendors = prepare_site.read_json(ROOT / "data/vendors.json")["vendors"]
