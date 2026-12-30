@@ -107,10 +107,13 @@ def diagram(case):
     return "".join(svg) + "</g></svg>\n"
 
 
-def stage_case(root, docs, exam, markdown):
+def stage_case(root, docs, exam, markdown, audio_codes):
     code = exam["code"]
     if not re.fullmatch(r"[A-Z]{2}-[0-9]{3}", code):
         return markdown
+    if code in audio_codes:
+        entry = f'<p><a href="../../case-lessons/{code.lower()}/">Listen and practice · {code}</a></p>'
+        markdown = re.sub(r"(?m)^# .+$", lambda m: m.group() + "\n\n" + entry + "\n", markdown, count=1)
     folder = root / "data/case-lessons"
     source = folder / f"{code}.json"
     if not source.is_file():
@@ -136,38 +139,119 @@ def stage_case(root, docs, exam, markdown):
     minutes, seconds = divmod(round(receipt["seconds"]), 60)
     media = f"""
 <div id="listen-and-practice">
-<p><strong>{title}</strong> · {minutes}:{seconds:02d} · AI narration</p>
+<p><strong>Quick Practice · {title}</strong> · {minutes}:{seconds:02d}</p>
+<p>{NOTICE}</p>
 <audio controls preload="none" style="width:100%" aria-label="{code} practice" src="{url}.mp3"></audio>
-<p><a href="{url}.mp3" download>Download MP3</a> · <a href="{url}.svg">Full-size infographic</a> · <a href="../../case-lessons/">All audio exercises</a></p>
+<p><a href="{url}.mp3" download>Download MP3</a> · <a href="{url}.svg">Full-size infographic</a> · <a href="../../case-lessons/{code.lower()}/">All {code} audio</a></p>
 <details><summary>Read the transcript</summary>{transcript}</details>
 <a href="{url}.svg"><img src="{url}.svg" loading="lazy" width="720" height="920" style="max-width:100%;height:auto" alt="{title} {escape(case['caption'])} {escape(case['answer'])}"></a>
 </div>
 
 """
-    entry = f'<p><a href="#listen-and-practice">Listen and practice · {title}</a></p>\n\n'
-    rendered = markdown.replace(heading, heading + media)
-    return re.sub(r"(?m)^# .+$", lambda m: m.group() + "\n\n" + entry, rendered, count=1)
+    return markdown.replace(heading, heading + media)
 
 
-def write_index(root, docs, exams):
-    sections = ["# Listen and practice",
-                "> **Independent AI-assisted resource.** These drafts have had AI review. Human review is pending. The linked official vendor guides are authoritative for exam scope.",
-                "Try one scenario at a time. Pause to predict the outcome, then open the diagram to check your reasoning. Each guide includes a transcript, a worked example and sources. All examples use fictional data and AI narration."]
-    for exam in sorted(exams, key=lambda e: e["code"]):
-        code = exam["code"]
-        if not re.fullmatch(r"[A-Z]{2}-[0-9]{3}", code):
-            continue
-        source = root / "data/case-lessons" / (code + ".json")
-        if not source.is_file():
-            continue
-        case = json.loads(source.read_text(encoding="utf-8"))
-        minutes, seconds = divmod(round(case["recording"]["seconds"]), 60)
-        sections.extend([
-            f"## {code} · {case['title']}",
-            case["subtitle"],
-            f'<audio controls preload="none" style="width:100%" aria-label="{code} audio" src="{code}.mp3"></audio>',
-            f"[MP3 · {minutes}:{seconds:02d}]({code}.mp3) · [Infographic]({code}.svg) · [Exercise and transcript](../{exam['guide_path']}#listen-and-practice) · [Official guide]({exam['study_guide_url']})",
-        ])
+NOTICE = ("AI generated these lessons, voices, diagrams and practice questions from public sources. "
+          "They teach concepts through original examples. This is not an exam dump. "
+          "We exclude recalled and leaked exam questions.")
+REVIEW = ("> **Independent AI-assisted resource.** " + NOTICE +
+          " These drafts have had AI review. Human review is pending. "
+          "Check the official vendor guide for current exam requirements.")
+
+
+def clock(seconds):
+    minutes, remainder = divmod(round(seconds), 60)
+    return f"{minutes}:{remainder:02d}"
+
+
+def episode(root, code, item, approved):
+    slug, kind, title, goal = item
+    if not re.fullmatch(r"[a-z0-9-]+/part-\d+", slug):
+        raise ValueError(f"Invalid recording path for {code}")
+    series = slug.split("/")[0]
+    directory = f"examples/podcasts/{slug}"
+    pack = f"examples/study-packs/{series}"
+    manifest = json.loads((root / pack / "manifest.json").read_text(encoding="utf-8"))
+    record = json.loads((root / directory / "recording.json").read_text(encoding="utf-8"))
+    mp3 = f"{directory}/{record['audio_file']}"
+    transcript = f"{directory}/transcript.md"
+    study = f"{pack}/study-guide.md"
+    if manifest["exam_code"] != code or not {mp3, transcript, study} <= approved:
+        raise ValueError(f"Wrong certification or unpublished material for {slug}")
+    # HTML audio URLs resolve from the rendered directory. Markdown links
+    # resolve from the source index and are rewritten by MkDocs.
+    body = [
+        f"### {kind} · {title}",
+        goal,
+        f'<audio controls preload="none" style="width:100%" aria-label="{escape(title)}" src="../../{mp3}"></audio>',
+        f"[MP3 · {clock(record['duration_seconds'])}](../../{mp3}) · "
+        f"[Transcript and sources](../../{transcript}) · [Visual study guide](../../{study})",
+    ]
+    chapters = record.get("chapters", [])
+    if len(chapters) > 3:
+        body.append("**Jump to a topic**\n\n" + "\n".join(
+            f"- [{clock(int(ch['start_seconds']))} · {ch['title']}](../../{mp3}#t={int(ch['start_seconds'])})"
+            for ch in chapters if ch["title"] not in {"Introduction", "Next steps"}
+        ))
+    return mp3, body
+
+
+def write_index(root, docs, exams, public_documents):
+    """Publish a directory and one listening page per exam with released media."""
     target = docs / "case-lessons"
     target.mkdir(exist_ok=True)
-    (target / "index.md").write_text("\n\n".join(sections) + "\n", encoding="utf-8")
+    order = json.loads((root / "data/listening-order.json").read_text(encoding="utf-8"))
+    approved = set(public_documents)
+    published = set()
+    codes = set()
+    directory = ["# Listen and practice",
+                 "Choose a certification. Start with the written guide or audio lessons, then use Quick Practice to test one decision.",
+                 REVIEW]
+    for exam in sorted(exams, key=lambda e: e["code"]):
+        code = exam["code"]
+        if not re.fullmatch(r"[A-Z0-9]+(?:-[A-Z0-9]+)*", code):
+            continue
+        source = root / "data/case-lessons" / (code + ".json")
+        items = order.get(code, [])
+        if not items and not source.is_file():
+            continue
+        codes.add(code)
+        slug = code.lower()
+        guide = exam["guide_path"]
+        official = exam["study_guide_url"]
+        title = f"{code} · {exam['title']}"
+        page = [f"# {title}", "[All certifications with audio](../index.md) · "
+                f"[Written study guide](../../{guide}) · [Official exam guide]({official})", REVIEW]
+        labels = []
+        if items:
+            labels.extend(item[1] for item in items)
+            page.append("## Listen in order")
+            for item in items:
+                path, section = episode(root, code, item, approved)
+                if path in published:
+                    raise ValueError(f"Duplicate episode {path}")
+                published.add(path)
+                page.extend(section)
+        else:
+            page.append(f"Start with the [written guide](../../{guide}). The audio below covers one example. "
+                        "A full audio lesson is not yet available for this certification.")
+        if source.is_file():
+            labels.append("Quick Practice")
+            case = json.loads(source.read_text(encoding="utf-8"))
+            duration = clock(case["recording"]["seconds"])
+            page.extend([
+                "## Quick Practice", f"### {case['title']}", case["subtitle"],
+                "Pause when you hear the question. Predict the outcome, then check the explanation.",
+                f'<audio controls preload="none" style="width:100%" aria-label="{code} quick practice" src="../{code}.mp3"></audio>',
+                f"[MP3 · {duration}](../{code}.mp3) · [Infographic](../{code}.svg) · "
+                f"[Exercise and transcript](../../{guide}#listen-and-practice)",
+            ])
+        summary = " · ".join(dict.fromkeys(labels))
+        directory.append(f"**[{title}]({slug}/index.md)**  \n{summary} · [Official guide]({official})")
+        (target / slug).mkdir(exist_ok=True)
+        (target / slug / "index.md").write_text("\n\n".join(page) + "\n", encoding="utf-8")
+    expected = {p for p in approved if p.startswith("examples/podcasts/") and p.endswith(".mp3")}
+    if published != expected or set(order) - codes:
+        raise ValueError(f"Check listening order for missing recordings or exams: {expected - published}, {set(order) - codes}")
+    (target / "index.md").write_text("\n\n".join(directory) + "\n", encoding="utf-8")
+    return codes

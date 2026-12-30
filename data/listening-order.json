@@ -1,0 +1,19 @@
+{
+  "AB-100": [
+    ["ab-100-audio-study-guide/part-01", "Study guide", "Design an agentic business solution", "This recording follows the November 16, 2026 English outline. For exams on or after January 11, 2027, check the updated official guide above before listening. Start with key terms, then decide what agents may do, how to ground their answers and when a person must intervene."]
+  ],
+  "AB-900": [
+    ["ab-900-audio-study-guide/part-01", "Study guide", "From sign-in to a Copilot answer", "Follow a new employee through identity, information protection and agent administration."]
+  ],
+  "AZ-900": [
+    ["az-900-audio-study-guide/part-01", "Study guide", "Follow a registration through Azure", "Identify who manages each layer, where failures can occur and how access and cost controls work."],
+    ["az-900-governance/part-01", "Lesson", "Who can change this resource?", "Distinguish role assignments, policy, resource locks and cost reporting."],
+    ["az-900-cloud-decisions/part-01", "Scenario", "Can the booking desk survive a zone outage?", "Identify the components that have to stay available together."],
+    ["az-900-cloud-decisions/part-02", "Scenario", "Who patches the ticket counter?", "Compare operating system responsibilities on App Service and a virtual machine."]
+  ],
+  "DP-900": [
+    ["dp-900-data-decisions/part-01", "Lesson", "From stored data to a useful report", "These recordings follow the July 21, 2026 outline. Check the January 15, 2027 English edition for later appointments. Start here. Choose a data store, compare database responsibilities and trace a sale from ingestion to a report."],
+    ["dp-900-data-in-motion/part-01", "Scenario", "How many people came through the gate?", "Decide how duplicate scans and late arrivals affect an admission count."],
+    ["dp-900-data-in-motion/part-02", "Scenario", "Two paid orders and three tickets", "Follow each order through a join and explain why the sales report shows an extra $20."]
+  ]
+}

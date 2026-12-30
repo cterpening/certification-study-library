@@ -1,5 +1,9 @@
 # Certification Study Library
 
+[Listen and practice by certification](https://cterpening.github.io/certification-study-library/case-lessons/) · [Start with DP-900](https://cterpening.github.io/certification-study-library/case-lessons/dp-900/)
+
+AI generates the lessons, narration, visuals and practice questions from public information. The goal is to help you understand a concept and apply it to a new situation. This is not an exam dump. We exclude recalled and leaked exam questions. Use the official exam guide for current requirements.
+
 An independent, AI-assisted library of certification study guides grounded in official objectives where issuers publish them, and bounded public evidence where they do not. The collection covers cloud platforms, security, infrastructure, data, programming and enterprise applications. Each guide provides original explanations, practical exercises, source citations, readiness checks, and links to public learning resources.
 
 The project was created by [Chris Terpening](https://www.linkedin.com/in/christopherterpening/), an Azure-focused infrastructure architect and engineer who works as a consultant. He began by developing study guides for certifications he had already earned, then repeated that process and expanded it with AI assistance. The goal is to keep the library useful, update it roughly monthly when possible, and add more material as time permits and AI capabilities improve.
