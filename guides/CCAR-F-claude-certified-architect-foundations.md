@@ -142,6 +142,27 @@ Sketch the worker inputs, lookup results, approval checkpoint and recovery path.
 
 This is a tabletop exercise. No live deployment, account access or paid service was tested. Use synthetic data and record observations separately from predictions.
 
+## Applied study practice
+
+### Architecture practice: route, isolate and validate
+
+Imagine an internal facilities intake service. Requests to reserve an ordinary room follow a known sequence; a damaged-equipment investigation could require several independent evidence sources. Use a fixed workflow for reservations; let an agent select investigation steps within defined limits. An agent is not automatically advantageous when the sequence is already known. [Architecture patterns](https://www.anthropic.com/research/building-effective-agents).
+
+| Requirement | Design decision | Why |
+|---|---|---|
+| Inspect floor-plan inventory and maintenance history | Parallel independent lookups; coordinator reconciles findings | No dependency between reads |
+| Request a room and then issue confirmation | Sequential reservation check, authorized action, receipt | Confirmation depends on successful booking |
+| Ambiguous facilities message | Bounded agent loop; escalate if request or identity cannot be resolved | Flexibility without indefinite repetition |
+| Change shared room allocation | Server-side policy check; human approval where required | Model output is a proposal, not authority |
+
+**Tool and context handoff.** Design separate lookup and change tools. Supply the tool with a typed request ID and service-side identity; distinguish not found from unavailable. Keep an evidence record containing the source ID, version and observation. Do not hide details needed for a downstream decision inside a lossy prose summary. [Claude tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview).
+
+**Claude Code practice.** A coding agent is asked to update a room validator. Give it the task and local test fixture, not production access. Ask for a plan when scope is uncertain. Review effective permission rules separately from repository instructions; passing tests do not authorize a remote deployment. [Permissions](https://code.claude.com/docs/en/permissions).
+
+**Extraction contract.** For an inventory item, record item ID, requested operation, requested date and source reference; allow unknown where the form is incomplete. Validate that the requested date is permissible and the item belongs to the caller; JSON that conforms to a schema can still have incorrect meaning. Keep source snippets separate from task instructions and authorized actions. [Prompt templates](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompt-templates-and-variables).
+
+Tabletop: draw the graph with the reservation and investigation branches. Mock three cases: an available room, two conflicting reports of damage and a depleted investigation budget. For each, record the completed action or reason to escalate. Expected: only the authorized reservation is mutated, while the remaining cases produce a clear status.
+
 ## Knowledge checks
 
 1. [Practice 1](#practice-1) — Two workers return contradictory account balances. Should the coordinator average them?
@@ -149,6 +170,10 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 3. [Practice 3](#practice-3) — A project rule allows an operation yet a broader deny rule blocks it. Can a more specific allow resolve this?
 4. [Practice 4](#practice-4) — A valid JSON response lists a refund larger than the original payment. What additional check is needed?
 5. [Practice 5](#practice-5) — After a handoff an agent repeats an already completed update. What should the resume step verify?
+6. A vendor lookup and a facility record lookup are independent, but the final action requires both. What order is appropriate?
+7. An extracted item ID is well-formed, but the item is assigned to another building. Which boundary must reject the request?
+8. A coding task requests a validator change but the agent proposes updating the deployment configuration too. What should happen before execution?
+9. A delegated report omits the original observation date. How should the coordinator treat the evidence?
 
 ## Answers and reasoning
 
@@ -157,6 +182,10 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 3. Claude Code evaluates matching deny rules before ask and allow. Review the governing policy with its owner and choose an approved alternative rather than assuming specificity overrides denial.
 4. Compare the amount and currency with the authorized remaining balance. Return an explicit exception instead of treating syntactic validity as permission.
 5. Reconcile outstanding work against confirmed receipts before retrying. Context reuse can reduce repeated processing but cannot establish whether an external change succeeded.
+6. Parallelize the two reads, then reconcile them before any authorized action. Parallelism does not remove the dependency at the decision.
+7. The tool/service must enforce object access and applicability. Schema validation alone does not establish either.
+8. Return to the agreed scope, inspect a plan and get explicit approval for any expanded work; leave production controls intact.
+9. Ask for the evidence reference and date or mark the finding unverified. A plausible summary is not an authoritative observation.
 
 ## Readiness checklist
 
