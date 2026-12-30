@@ -17,6 +17,8 @@ upcoming_change_checked: 2026-12-23
 
 **Scope and status:** Use only the current OKDEV1 study guide. Do not reuse the invite-only beta guide or Auth0 developer topics. Exam guide publishes task-level scope; verify exact weighting against the linked current version.
 
+**Current public scope check (December 30, 2026):** [OKDEV1 exam](https://certification.okta.com/path/okta-developer-certification-exam) confirms 45 MC plus four performance-based cases, 150 minutes, English and $250 base. [Current guide](https://certification.okta.com/page/okta-developer-wic-exam-study-guide) has 60/90 minute parts. Part I categories: authentication 9%, SSO/API access 18%, lifecycle 16%, admin APIs 20%, debugging 9%, design 18%, hooks 9%, Sign-In Widget 2% (published percentages sum 101%; do not normalize). Part II categories: user onboarding with management APIs 27%, OIDC federation 33%, OAuth API protection/access 20%, Sign-In Widget 20%. No actual scored tasks reproduced. Distinct from ADEV1/Auth0.
+
 ## Objective map
 
 | Issuer topic area | Study focus |
@@ -70,6 +72,49 @@ Build a short, synthetic case that exercises at least two mapped topics. Record 
 **Scenario:** A browser app can sign in but its API rejects the access token. What do you inspect?
 
 **Answer checkpoint:** Check the token type, issuer, audience, scopes, expiry, resource-server validation and authorization-server configuration. Reproduce in a test tenant and never paste live tokens into logs or a public debugger.
+
+## Applied study practice
+
+This is original supplemental practice, not a reproduction of exam tasks, inferred scoring, or evidence of a live configuration. Use only synthetic users and authorized non-production resources. **VERIFY CURRENT** edition, licensing, tenant UI and supported connector/feature behavior before implementation.
+
+### Worked practice: employee-facing resource API plus background account support
+
+A private inventory website signs users in and calls an internal resource API. A separate support service reads user status from Okta. Resolve the authorization boundary before choosing a token.
+
+| Token destination | Appropriate distinction |
+|---|---|
+| Employee web sign-in | OIDC ID token for the relying client |
+| Internal inventory API | Access token issued for that API by its configured authorization server; verify signature, issuer, audience, expiry and scope |
+| Okta management APIs | Scoped authorization for Okta endpoints from its org authorization server |
+| Background support service | Confidential service principal with constrained Okta API authority; no end-user impersonation |
+
+[Authorization servers](https://developer.okta.com/docs/concepts/auth-servers/) explicitly distinguishes org server and custom server use. [Access-token validation](https://developer.okta.com/docs/guides/validate-access-tokens/main/) says only Okta should consume org-server access tokens; a custom API validates its own intended issuer/audience. **VERIFY CURRENT** feature/package and SDK syntax.
+
+**API and hook design:** use pagination and response evidence when enumerating a user collection, validate successful results before updating, honor rate limits and avoid retrying uncertain writes without checking state. [Core Okta API](https://developer.okta.com/docs/reference/core-okta-api/) documents request/authorization patterns. Event hooks notify an external service about an event; they are asynchronous, not a pre-operation approval gate. [Event hooks](https://developer.okta.com/docs/concepts/event-hooks/) and [inline hooks](https://developer.okta.com/docs/concepts/inline-hooks/) have different execution semantics. Require authentic incoming calls, appropriate timeout and replay handling.
+
+Tabletop: draw a browser redirects-to-Okta flow and separate confidential support service. Mock ID token submitted to API, expired access token, wrong issuer, valid read-only access token on update, rate-limit and duplicate hook delivery. Expected: deny invalid/excessive requests, handle bounded recovery, safely deduplicate notification processing and log no raw token. For Widget integration, separately confirm callback configuration and approved CORS origins.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. A resource API receives an access token issued by the Okta org authorization server for Okta APIs. May it accept it?
+2. Why isn't a valid token signature enough for an API write?
+3. A background service needs Okta user-read API access. Should it use a browser's ID token?
+4. An event hook should stop an underlying enrollment until the external service responds. Is that its behavior?
+5. A user-list endpoint returns the first page with results. Is that the full inventory?
+6. An SDK reports redirect failure before the API is called. Which boundary should be inspected?
+
+### Answer checkpoints
+
+1. No. Only Okta consumes those access tokens. Configure the appropriate custom API authorization server and verify its issuer and audience.
+2. The token must also match expected issuer/audience/time and required operation scope; enforce resource ownership and authorization.
+3. No. Use the supported scoped confidential service-app authorization pattern for Okta management APIs, enforcing least privilege.
+4. No. Event hooks are asynchronous notifications; assess the supported inline hook or another authorized synchronous control for the requirement.
+5. Not necessarily. Follow documented pagination before asserting completeness, handle rate limits and compare returned IDs.
+6. Check registered redirect and exact callback, client configuration, state and relevant browser origin settings before changing API policy.
 
 ## Key terms and phrases
 

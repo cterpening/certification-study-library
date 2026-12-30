@@ -17,6 +17,8 @@ upcoming_change_checked: 2026-12-23
 
 **Scope and status:** Use the current OKWF1 study guide for weighted domains and task coverage. The issuer calls for hands-on Workflows experience and recommends current preparation; verify exact prerequisite wording and OIE environment before scheduling.
 
+**Current public scope check (December 30, 2026):** [OKWF1 exam](https://certification.okta.com/okwf1-okta-certified-workflows-specialty-certification-exam) confirms 30 MC plus four hands-on cases, 180 minutes (40/140), live OIE Workflows-enabled tenant. [Study guide](https://certification.okta.com/page/workflowscertexamstudyguide) confirms $250 base and prerequisite preparation. Part I weights: Workflows overview 27%, architecture 7%, building 43%, running/maintenance 13%, troubleshooting 10%. Part II public coverage: group creation 26%, profile attributes 31%, API user creation 20%, reporting 23%. No actual exam task reconstructed. **VERIFY CURRENT** environment and fees.
+
 ## Objective map
 
 | Issuer topic area | Study focus |
@@ -70,6 +72,48 @@ Build a short, synthetic case that exercises at least two mapped topics. Record 
 **Scenario:** A scheduled flow creates duplicate access requests after a retry. What should you change?
 
 **Answer checkpoint:** Establish an idempotency key or lookup, inspect execution history and connector response, and make the retry path safe before rerunning. Test using synthetic identities and verify the audit record.
+
+## Applied study practice
+
+This is original supplemental practice, not a reproduction of exam tasks, inferred scoring, or evidence of a live configuration. Use only synthetic users and authorized non-production resources. **VERIFY CURRENT** edition, licensing, tenant UI and supported connector/feature behavior before implementation.
+
+### Worked practice: automate temporary training access
+
+Create a fictional flow to reconcile training participants with a limited-duration entitlement. A parent flow accepts an approved schedule; a helper processes one participant with explicitly typed input fields. Begin with a read-only report before enabling writes. [Helper flows](https://help.okta.com/wf/en-us/content/Topics/Workflows/learn/about-helper-flows.htm).
+
+| Stage | Design | Evidence |
+|---|---|---|
+| Trigger | Authorized event or scheduled report | Input event and business key |
+| Validation | Check participant, current access, expiry and approval | Reject missing/ambiguous values |
+| Helper | Process one record; stable intent ID | Separate created/unchanged/failed outcomes |
+| Write | Narrow connector authority and approved group | Re-read target result before repeat |
+| Report | Counts of successes, unchanged and failures | Compare counts to original batch |
+
+A loop over a list is not automatically safe to rerun. For ten fictional participants, eight updates succeed, one is unchanged and one times out. Reconcile the timed-out operation against the target first; retry only the unresolved eligible record, rather than blindly repeating all ten. A card's error handling has its own semantics and not all HTTP responses use automatic retries; read [card error handling](https://help.okta.com/wf/en-us/content/topics/workflows/build/set-error-handling.htm). Inspect [execution history](https://help.okta.com/wf/en-us/content/Topics/Workflows/execute/execution-history-view.htm) and keep sanitized failure details for review.
+
+Tabletop: write typed participant, approval, expiry and status fields; make success, missing expiry, duplicate, denied connection, rate-limit and timeout fixtures. Expected: no update on ambiguous/unauthorized input, duplicates remain unchanged, failed writes are reconciled to actual target status, and report counts sum to the submitted population. **VERIFY CURRENT** connector availability and history settings.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. A flow needs to apply a consistent validation to every item in a list. What is a useful pattern?
+2. A card reports a timeout after a create call. Is the requested account certainly absent?
+3. A connection is authorized to read users but not update groups. Can the flow instructions grant update access?
+4. One of ten rows times out and eight were changed. Will retrying all rows be safe?
+5. Can you assume all card failures are automatically retried?
+6. The run history reports complete but the downstream record is missing. What is required?
+
+### Answer checkpoints
+
+1. Use a helper flow with defined typed inputs/outputs, called for individual items; verify list and error handling.
+2. No. Check the target and stable business identity before retrying; account may have been created.
+3. No. Establish least-privilege authorized connection permissions; reject the action if not allowed.
+4. Only with validated idempotency and reconciliation. Prefer to recover the specific unresolved record and preserve correct existing changes.
+5. No. Check current error-handling semantics. For unsupported retry conditions, implement explicit safe handling; avoid unbounded repeats.
+6. Verify individual card outputs and actual target state, find the first discrepancy, and reconcile before asserting success.
 
 ## Key terms and phrases
 
