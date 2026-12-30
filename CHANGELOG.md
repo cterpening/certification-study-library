@@ -1,3 +1,4 @@
+- December 30, 2026: Reveal each AB-100 knowledge-check answer immediately below its question without scrolling to a separate answer table.
 - December 30, 2026: Choose a certification in Listen and practice to find its lessons, scenarios and Quick Practice exercises together. DP-900 now starts with the 11-minute data walkthrough.
 - December 29, 2026: Listen and practice with seven new narrated exercises, transcripts and matching infographics for GH-300, AB-100, AB-900, AI-103, AI-500, DP-900 and AZ-104.
 - December 29, 2026: Practice 56 Microsoft and GitHub guides with new worked scenarios, troubleshooting steps and explained answers. Check the January outline notes before studying SC-200 or SC-300.

@@ -741,6 +741,62 @@ def render_guide_start(exam: dict[str, object], markdown: str) -> str:
 </section>"""
 
 
+def render_ab100_knowledge_checks(markdown: str) -> str:
+    """Pair the existing AB-100 numbered checks with their exact answer rows.
+
+    Leave the source and evidence unchanged. If the structure changes, keep
+    the complete original section rather than guessing at question/answer pairs.
+    """
+    match = re.search(
+        r"(?ms)^### Knowledge checks\n\n(.*?)^### Answer checkpoints\n\n"
+        r"(.*?)^### Distinctions to explain without notes$",
+        markdown,
+    )
+    if not match:
+        return markdown
+
+    question_text, answer_text = match.groups()
+    question_block, separator, instructions = question_text.partition(
+        "\nFor each answer,"
+    )
+    if not separator:
+        return markdown
+    questions = re.findall(r"(?m)^(\d+)\. (.+)$", question_block)
+    if any(line.strip() and not re.fullmatch(r"\d+\. .+", line)
+           for line in question_block.splitlines()):
+        return markdown
+
+    intro, separator, rest = answer_text.partition(
+        "| Check | A defensible answer must include |\n|---|---|\n"
+    )
+    if not separator:
+        return markdown
+    answer_table, separator, closing = rest.partition("\n\n")
+    if not separator:
+        return markdown
+    answers = re.findall(r"(?m)^\| (\d+) \| (.+?) \|$", answer_table)
+    if len(answers) != len(answer_table.splitlines()):
+        return markdown
+    expected = [str(i) for i in range(1, len(questions) + 1)]
+    if not expected or [n for n, _ in questions] != expected or [n for n, _ in answers] != expected:
+        return markdown
+
+    parts = [
+        "### Knowledge checks",
+        "Read each question, think through your answer, then select **Show answer** to compare.",
+        "For each answer," + instructions.strip("\n"),
+        '<a id="answer-checkpoints"></a>',
+        intro.strip().replace("questions above.", "questions."),
+    ]
+    for (n, question), (_, answer) in zip(questions, answers):
+        parts.extend([
+            f"**{n}.** {question}",
+            f'??? question "Show answer for question {n}"\n    {answer}',
+        ])
+    parts.extend([closing.strip(), "### Distinctions to explain without notes"])
+    return markdown[:match.start()] + "\n\n".join(parts) + markdown[match.end():]
+
+
 def prepare_guide_markdown(markdown: str, exam: dict[str, object]) -> str:
     """Add generated discovery metadata and navigation to a published guide copy."""
 
@@ -772,6 +828,8 @@ def prepare_guide_markdown(markdown: str, exam: dict[str, object]) -> str:
         lambda match: f'<a id="topic-{match.group(2)}"></a>\n{match.group(1)}',
         markdown,
     )
+    if exam["code"] == "AB-100":
+        markdown = render_ab100_knowledge_checks(markdown)
     return markdown
 
 
