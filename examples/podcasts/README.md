@@ -1,5 +1,9 @@
 # Study podcasts
 
+[Listen and practice by certification](https://cterpening.github.io/certification-study-library/case-lessons/) · [Start with DP-900](https://cterpening.github.io/certification-study-library/case-lessons/dp-900/)
+
+AI generates the lessons, narration, visuals and practice questions from public information. The goal is to help you understand a concept and apply it to a new situation. This is not an exam dump. We exclude recalled and leaked exam questions. Use the official exam guide for current requirements.
+
 ## Audio study guides
 
 Choose an exam for a continuous, two-voice walkthrough of its main domains. Each chapter introduces the terms, works through an example and gives you time to answer a question. Download the MP3 for offline listening, or use the chapter links to resume.

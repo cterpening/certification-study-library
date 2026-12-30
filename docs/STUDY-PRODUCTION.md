@@ -1,5 +1,42 @@
 # Repeatable study guides, visual aids, and podcasts
 
+## Publish a series for one certification
+
+[Listen and practice by certification](https://cterpening.github.io/certification-study-library/case-lessons/) · [Start with DP-900](https://cterpening.github.io/certification-study-library/case-lessons/dp-900/)
+
+AI generates the lessons, narration, visuals and practice questions from public information. The goal is to help you understand a concept and apply it to a new situation. This is not an exam dump. We exclude recalled and leaked exam questions. Use the official exam guide for current requirements.
+
+1. **Map the scope.** Compare the current official guide with the accepted objective snapshot. Record each domain, its tasks, the relevant guide headings, existing recordings and missing lessons. Document any login or paywall. Public learning posts, including LinkedIn, can help explain a topic. Verify technical claims in the vendor documentation. Exclude dumps and recalled questions at intake.
+2. **Teach in order.** Start with vocabulary and core concepts. Teach one decision at a time, then compare alternatives and apply the decision to a new scenario. Aim for 10–15 minutes for an introduction or review and 15–20 for a deeper topic. Split at a change in learning goal. Treat times as estimates. Label a one-question drill **Quick Practice**. Keep any gaps visible.
+3. **Use one worked example across formats.** Write the explanation first. Use the same assumptions, numbers and terms for the visual and narration. Explain the figure aloud so someone walking can follow without a screen. Pause before the answer, explain the reasoning and change one condition to test understanding.
+4. **Review before release.** Follow the study pack and recording steps below. Have a second reviewer compare objectives, sources, script, diagrams and answers. Check the final recording for numbers, pronunciation, pauses and clipped endings. Record actual duration, hashes, access limits and review type. AI review cannot confer human approval.
+5. **Publish under the exam code.** Add the reviewed MP3, transcript, visual study guide and referenced figures to `PUBLIC_DOCUMENTS` in `scripts/prepare_site.py`. Append a row in `data/listening-order.json` using the example below. The order of rows controls playback choices. Put foundations first and applied scenarios last. Short exercises use the separate Quick Practice process below and appear automatically.
+6. **Check the result.** Run the case lesson test and full site validation. Follow the study guide link to its certification page, play each file, test chapter links and open the matching transcript and diagrams. When the official scope or an example changes, review all linked formats together before replacing a release.
+
+Each row contains the recording folder under `examples/podcasts`, the format, a learner-facing title and the goal. The study pack and recording determine the exam identity, available chapters and runtime.
+
+```json
+["dp-900-data-decisions/part-01", "Lesson", "From stored data to a useful report", "Choose a data store and trace a sale from ingestion to a report."]
+```
+
+### Example sequence for DP-900
+
+Use the following as a planning outline. Check the official objectives before each release. Only published recordings appear on the listening page.
+
+| Order | Learning goal | Practice decision |
+|---|---|---|
+| 1 | Core data concepts | Classify an operational transaction and an analytical workload. |
+| 2 | Relational data and SQL | Identify what a row represents before aggregating. |
+| 3 | Azure relational services | Decide who manages the database and operating system. |
+| 4 | Nonrelational data and Cosmos DB | Choose a model for the required access pattern. |
+| 5 | Azure Storage | Compare object storage and shared files. |
+| 6 | Analytics and Fabric | Trace a late event to the report it changes. |
+| 7 | Service selection | Explain why a plausible alternative fails one constraint. |
+| 8 | Scenario review | Revisit a choice after the requirements change. |
+
+## Production tools
+
+
 The library has two separate production processes. Study production reads an exam's
 existing guide, accepted objectives, and source records to prepare a bounded writing
 task. An author or research agent expands the material, and the builder turns that

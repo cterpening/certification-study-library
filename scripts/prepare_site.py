@@ -480,7 +480,7 @@ PROJECT_NAV = (
     ("Architecture", "docs/ARCHITECTURE.md"),
     ("Automation", "docs/AUTOMATION.md"),
     ("Study guides, visuals, and podcasts", "docs/STUDY-PRODUCTION.md"),
-    ("Study podcasts", "examples/podcasts/README.md"),
+    ("Podcast archive", "examples/podcasts/README.md"),
     ("Microsoft review progress", "docs/MICROSOFT-REVIEW-STATUS.md"),
     ("Roadmap", "docs/ROADMAP.md"),
     ("Guide backlog", "docs/BACKLOG.md"),
@@ -708,15 +708,6 @@ def render_guide_start(exam: dict[str, object], markdown: str) -> str:
         f' <a href="../../review-queue/#{code.lower()}">See follow-up</a>'
         if exam["review_status"] == "review-required" else ""
     )
-    podcast_section = {"AZ-900": "azure-fundamentals-az-900", "DP-900": "azure-data-fundamentals-dp-900"}.get(code)
-    podcast_link = (
-        f' <a href="../../examples/podcasts/#{podcast_section}">Try the {code} practice scenarios.</a>'
-        if podcast_section else ""
-    )
-    audio_guide_link = (
-        f' <a href="../../examples/podcasts/#{code.lower()}-audio-study-guide">Listen to the {code} audio study guide.</a>'
-        if code in {"AZ-900", "AB-900", "AB-100"} else ""
-    )
     terms_link = (
         ' Review the <a href="#key-terms-and-phrases">key terms and phrases</a>.'
         if re.search(r"^## Key terms and phrases$", markdown, re.M)
@@ -738,8 +729,8 @@ def render_guide_start(exam: dict[str, object], markdown: str) -> str:
   </div>
   <p><strong>Prerequisites:</strong> {escape(str(exam['study_prerequisites']))}</p>
   <div class="guide-start__paths">
-    <div><strong>Exam essentials</strong><span>Read the objective map, key distinctions, and readiness checklist.{terms_link}{audio_guide_link}</span></div>
-    <div><strong>Deep understanding</strong><span>Work through every domain, including decisions, failure modes, and related items.{podcast_link}</span></div>
+    <div><strong>Exam essentials</strong><span>Read the objective map, key distinctions, and readiness checklist.{terms_link}</span></div>
+    <div><strong>Deep understanding</strong><span>Work through every domain, including decisions, failure modes, and related items.</span></div>
     <div><strong>Hands-on labs</strong><span>Begin with {first_lab}, then use the remaining labs to produce evidence you can inspect and explain.</span></div>
   </div>
   <details class="guide-start__domains">
@@ -1565,6 +1556,7 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
                 + ", ".join(sorted(unknown_codes))
             )
 
+    audio_codes = write_index(root, docs_dir, exams, PUBLIC_DOCUMENTS)
     published_sources: list[str] = []
     for exam in exams:
         relative_path = str(exam["guide_path"]).replace("\\", "/")
@@ -1573,12 +1565,12 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
         destination.parent.mkdir(parents=True, exist_ok=True)
         guide_markdown = source.read_text(encoding="utf-8")
         destination.write_text(
-            stage_case(root, docs_dir, exam, prepare_guide_markdown(guide_markdown, exam)), encoding="utf-8"
+            stage_case(root, docs_dir, exam, prepare_guide_markdown(guide_markdown, exam),
+                       audio_codes), encoding="utf-8"
         )
         published_sources.append(relative_path)
         published_sources.extend(stage_guide_diagrams(root, docs_dir, exam, guide_markdown))
 
-    write_index(root, docs_dir, exams)
     attach_references(vendors, certifications)
     paths = read_json(root / "config/provider-paths.json")
     for vendor in vendors:
