@@ -1,0 +1,20 @@
+{
+  "unit_sha256": "c07b2f27e499d2d0d215b722c2b1c0c9f54ed6e29352d994cb9d04867007e58e",
+  "audio_sha256": "df7333a9f1d56df020fcd6429116741c290ccb8214ad2f773d6fc5fbedf9955c",
+  "series": "ab-100-audio-study-guide",
+  "unit": "plan-business-value",
+  "illustration": "ab-100-autonomy",
+  "alt": "Rosa reviews a case summary, checks a callback task and hands a refund decision to a manager.",
+  "question": "What can the agent do on its own?",
+  "cue_seconds": [0, 21.5, 42.09, 76.98, 95.94, 121.53, 133.14],
+  "scenes": [
+    ["Define success first", "A fast handoff still fails if the next person has to reconstruct the case.", ["Baseline", "Time the current process, including corrections."], ["Acceptance", "Ask the receiver what a usable handoff contains."], ["Outcome", "Compare accepted handoffs before and after the pilot."]],
+    ["Give each step an owner", "One process can use all three approaches.", ["Assistant", "Helps a person draft a summary."], ["Agent", "Pursues a bounded goal with permitted tools."], ["Workflow", "Routes an approved task using a known rule."]],
+    ["A trigger does not grant permission", "Decide separately how work starts and what can change.", ["Trigger", "A request or an event starts the work."], ["Authority", "Limit the identity, data and actions."], ["Stop rule", "Escalate exceptions to a named person."]],
+    ["Rosa has ten minutes of work", "A customer called about a failed pump. Rosa’s shift is ending.", ["Case history", "Which facts can the next person rely on?"], ["Promise", "Who agreed to call the customer back?"], ["Ownership", "Who has to accept the handoff?"]],
+    ["Pilot the smallest useful change", "Compare the time saved with the corrections the receiving team still makes.", ["Read", "Use the assigned case and approved policy."], ["Propose", "Show Rosa the exact callback task."], ["Route", "Use a fixed rule for the approved task."]],
+    ["Your turn", "Rosa asks for three things. Which can happen without further approval in this pilot?", ["Summarize", "What evidence is allowed?"], ["Schedule", "What must happen before a write?"], ["Refund", "Who owns the decision?"]],
+    ["Three requests, three boundaries", "This pilot lets the agent draft, the workflow record and a person decide.", ["Draft", "Summarize permitted evidence and show the sources."], ["Check first", "Require Rosa’s approval and the caller’s permission to create the task."], ["Hand off", "Send the refund decision to its human owner."]]
+  ],
+  "poster_scenes": [1, 2, 6]
+}

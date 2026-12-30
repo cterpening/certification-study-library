@@ -1622,6 +1622,10 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
             render_vendor_catalog(vendor_record, exams, vendors), encoding="utf-8"
         )
 
+    # Keep the portable inventory in sync with the exact checkout used by Pages.
+    from guide_inventory import build as build_guide_inventory
+    build_guide_inventory(docs_dir / "guide-inventory" / "index.html", root)
+
     inventory_dir = docs_dir / "certifications"
     inventory_dir.mkdir()
     (inventory_dir / "index.md").write_text(

@@ -1,0 +1,161 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Certification guide inventory</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172f46;background:#f4f7f9;font:15px/1.45 system-ui}
+main{padding:2.5vw;max-width:1800px;margin:auto}header{color:white;background:#102d46;padding:24px 3vw}header small{color:#7de3cf;font-weight:700;letter-spacing:2px}
+h1{font-size:clamp(26px,4vw,39px);margin:6px 0}p{margin:6px 0 14px}section,nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+article{flex:1;min-width:135px;background:white;border-top:4px solid #16897e;padding:12px 16px}b{display:block;font-size:28px}
+input,select,button{font:inherit;background:white;color:inherit;padding:8px;border:1px solid #b9c9d5;border-radius:5px;max-width:100%}button,select,summary{cursor:pointer}
+#csv{background:#0c635d;color:white}summary,a{color:#075fa0;font-weight:650}details{margin:12px 0}aside{overflow:auto;max-height:64vh;border:1px solid #d5dfe8;background:white}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px;border-bottom:1px solid #dbe5eb;white-space:nowrap}
+th{position:sticky;top:0;background:#173952;color:white}th button{padding:0;border:0;background:none;font-weight:600}
+td:nth-child(2){white-space:normal;min-width:225px;max-width:390px}td:nth-child(n+8){text-align:right}tr:nth-child(even){background:#f5f9fb}tr:hover{background:#e6f5f4}.short{color:#8c4704;background:#fff1d8;font-weight:650}#count{font-weight:bold;margin-bottom:8px}
+
+.md-skip{position:absolute;left:-9999px}.md-skip:focus{left:0;background:white}
+header a{color:#7de3cf}#views{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+td:first-child,th:first-child{position:sticky;left:0;z-index:1}td:first-child{background:#fff}th:first-child{z-index:2}
+td:nth-child(2){max-width:310px}td select{font-size:13px;padding:5px}.info{white-space:normal;min-width:210px;max-width:330px;text-align:left!important}
+@media(max-width:640px){article{min-width:95px;padding:6px;font-size:12px}b{font-size:21px}main{padding:10px}header{padding:15px}header small{font-size:11px;letter-spacing:1px}input,select,button{font-size:14px}nav>*{flex:auto}td:nth-child(2){min-width:175px}#stats{gap:6px}td:first-child{white-space:normal;max-width:120px;overflow-wrap:anywhere}}
+</style>
+<a class="md-skip" href="#content">Skip to inventory</a>
+<header><small><a href="https://cterpening.github.io/certification-study-library/">CERTIFICATION STUDY LIBRARY</a> &nbsp; / &nbsp; @DATE@</small><h1>Where does each guide stand?</h1>
+Choose a study stage to save an exam in this browser. Exam codes open the guide or, for unpublished entries, the official listing.</header>
+<main id="content"><div id="views"><button id="all">All credentials</button><button id="ms">Microsoft</button><button id="mine">My study list</button><button id="priority">Short active guides</button><button id="gated">Restricted resources</button></div>
+<div id="notice" role="status"></div><section id="stats"></section>
+<input id="q" type="search" placeholder="Find an exam or topic" aria-label="Search"> <button id="toggle" aria-expanded="true" aria-controls="options">Filters</button><nav id="options" style="margin-top:10px">
+<select id="vendor" aria-label="Vendor"><option value="">All vendors</option></select>
+<select id="status" aria-label="Lifecycle"><option value="">All lifecycle states</option></select>
+<select id="review" aria-label="Review"><option value="">All reviews</option></select>
+<select id="band" aria-label="Reading time"><option value="">All reading times</option><option value="short">15–30 min only</option><option value="long">Above minimum</option></select>
+<select id="stage" aria-label="Study stage"><option value="">Any study stage</option><option value="saved">All saved exams</option></select>
+<select id="access" aria-label="Source access"><option value="">Any source access</option><option value="public">Public listed</option><option value="restricted">Account, paid or partner</option><option value="partner">Partner access</option><option value="paid">Paid resources</option><option value="unlisted">No public source listed</option></select>
+<button id="clear">Reset filters</button><button id="csv">Export filtered CSV</button></nav>
+<details><summary>How to read these measures</summary>
+<p>The inventory includes partner accreditations. No guide means no published guide in the repository. The site estimates active reading at 90–130 words per minute, rounding to 15-minute intervals with a minimum range of 15–30 minutes. This includes Markdown link text and URLs. The minimum band flags a depth check. It cannot establish readiness.</p>
+<p>Body words approximate text after removing front matter, link destinations and common resource and reference sections. Tables, code and practice text can still count. Section labels come from headings, including lab and exercise headings. They do not verify execution or completeness. SVGs count files in guide diagrams and example study packs. Audio minutes sum recorded podcast examples including practice and possible overlap. Zero means none found in those locations.</p>
+<p>Study stages stay in this browser and can be cleared by removing site data. Export CSV for a personal backup. Filter resets preserve saved stages. The public page contains no individual study history.</p>
+<p>Public, free account, paid and partner columns count registered sources mapped to the exam. Access to one resource does not imply access to the entire credential. Restricted sources can coexist with public ones. A zero indicates no catalog match. Verify current access with the provider.</p>
+<p>Latest deep review and objectives describe the most recent recorded deep review, even if the guide has since changed. Objective counts do not measure coverage. Suggested checks use lifecycle, availability, upcoming changes, reading band and headings. They are prompts for investigation, not grades.</p>
+<p>Checked is the catalog blueprint check date. Review and lifecycle are separate catalog fields. A source check is not human review. For a depth check, sample a published objective and look for an explanation, a decision, a worked example, a failure mode and practice with feedback. Default order puts active guides first, then the shortest band and lowest body counts.</p></details>
+<div id="count" aria-live="polite"></div><noscript>Enable JavaScript to filter the inventory and save a study list.</noscript><aside><table aria-label="Certification guides and learning evidence"><thead><tr id="head">
+<th scope="col" data-key="code">Exam</th>
+<th scope="col" data-key="title">Credential</th>
+<th scope="col" data-key="stage">My stage</th>
+<th scope="col" data-key="reading">Site reading</th>
+<th scope="col" data-key="action">Suggested check</th>
+<th scope="col" data-key="review">Guide review</th>
+<th scope="col" data-key="status">Lifecycle</th>
+<th scope="col" data-key="vendor">Vendor</th>
+<th scope="col" data-key="words">Body words</th>
+<th scope="col" data-key="sections">Headings found</th>
+<th scope="col" data-key="audio">Audio min</th>
+<th scope="col" data-key="figures">SVGs</th>
+<th scope="col" data-key="lab">Lab heading</th>
+<th scope="col" data-key="public">Public</th>
+<th scope="col" data-key="account">Free account</th>
+<th scope="col" data-key="paid">Paid</th>
+<th scope="col" data-key="partner">Partner</th>
+<th scope="col" data-key="checked">Checked</th>
+<th scope="col" data-key="deep">Latest deep review</th>
+<th scope="col" data-key="objectives">Objectives at review</th>
+</tr></thead><tbody id="rows"></tbody></table></aside></main>
+<script>
+const data=@DATA@, $=id=>document.getElementById(id), short=r=>r.reading==='@FLOOR@';
+const cols=Object.fromEntries([...$('head').children].map(th=>[th.dataset.key,th.textContent]));
+const stages=['Next up','Studying','Practicing','Ready to review','Completed'];
+const filters=['vendor','status','review'];
+const storageKey='certification-study-library.stages.v1';
+const key=r=>JSON.stringify([r.vendor,r.code]);
+const saved=new Map();
+function storageWarning(){$('notice').textContent='Browser storage unavailable. Export your selections before closing.'}
+try{
+ const preferences=JSON.parse(localStorage.getItem(storageKey)||'{}');
+ for(const r of data)if(stages.includes(preferences[key(r)]))saved.set(key(r),preferences[key(r)]);
+}catch{storageWarning()}
+for(const r of data)r.stage=saved.get(key(r))||'';
+let order='',dir=1,visible=[];
+for(const k of filters)for(const v of [...new Set(data.map(r=>r[k]))].sort())$(k).add(new Option(v,v));
+for(const v of stages)$('stage').add(new Option(v,v));
+for(const th of $('head').children){
+ const k=th.dataset.key,v=th.textContent;
+ const btn=document.createElement('button');btn.textContent=v;
+ btn.onclick=()=>{dir=order===k?-dir:1;order=k;draw()};th.replaceChildren(btn)
+}
+function value(r,k){
+ if(k==='stage')return r.stage?stages.indexOf(r.stage):stages.length;
+ if(k!=='reading')return r[k];
+ return r[k].split('–').reduce((n,s)=>n*10000+60*Number(s.match(/(\d+) hr/)?.[1]||0)+Number(s.match(/(\d+) min/)?.[1]||0),0)
+}
+function matches(r){
+ const band=$('band').value, access=$('access').value, stage=$('stage').value;
+ if(filters.some(k=>$(k).value&&r[k]!==$(k).value))return false;
+ if(stage && (stage==='saved'?!r.stage:r.stage!==stage))return false;
+ if(access==='restricted'&&!(r.account+r.paid+r.partner))return false;
+ if(access==='unlisted'&&r.public)return false;
+ if(['public','partner','paid'].includes(access)&&!r[access])return false;
+ if(band&&(r.review==='No guide'||short(r)!==(band==='short')))return false;
+ return [r.title,r.vendor,r.code].join(' ').toLowerCase().includes($('q').value.toLowerCase().trim())
+}
+function stageInput(r){
+ const select=document.createElement('select');select.setAttribute('aria-label','Study stage for '+r.code);
+ select.add(new Option('Not on list',''));for(const v of stages)select.add(new Option(v,v));
+ select.value=r.stage;
+ select.onchange=()=>{
+  r.stage=select.value;
+  if(r.stage)saved.set(key(r),r.stage);else saved.delete(key(r));
+  try{localStorage.setItem(storageKey,JSON.stringify(Object.fromEntries(saved)))}catch{storageWarning()}
+  if($('stage').value||order==='stage')draw();else updateCount()
+ };
+ return select
+}
+function updateCount(){
+ $('mine').textContent='My study list ('+saved.size+')';
+ const active=[...filters,'band','access','stage'].map(k=>$(k)).filter(el=>el.value).map(el=>el.selectedOptions[0].text);
+ $('count').textContent=[visible.length+' of '+data.length+' entries',...active,'Scroll across for details'].join(' · ')
+}
+function draw(){
+ visible=data.filter(matches);
+ if(order)visible.sort((a,b)=>{const x=value(a,order),y=value(b,order);return dir*(x<y?-1:x>y?1:0)});
+ [...$('head').children].forEach((th,i)=>{let k=Object.keys(cols)[i];th.firstChild.textContent=cols[k]+(order===k?(dir>0?' ↑':' ↓'):'')});
+ $('stats').innerHTML=[['Guides',visible.filter(r=>r.review!=='No guide').length],['No guide',visible.filter(r=>r.review==='No guide').length],['15–30 min',visible.filter(short).length],['Active · 15–30 min',visible.filter(r=>short(r)&&r.status==='active').length],['Review required',visible.filter(r=>r.review==='Review required').length],['Recorded audio',visible.filter(r=>r.audio>0).length]].map(([s,n])=>'<article><b>'+n+'</b>'+s+'</article>').join('');
+ updateCount();
+ const body=document.createElement('tbody');body.id='rows';
+ for(const r of visible){
+  const tr=body.insertRow();
+  for(const k of Object.keys(cols)){
+   const td=tr.insertCell();
+   if(k==='code'){const a=document.createElement('a');a.href=r.url;a.textContent=r.code;td.append(a)}
+   else if(k==='stage')td.append(stageInput(r));
+   else td.textContent=r[k];
+   if(k==='reading'&&short(r))td.className='short';
+   if(k==='sections'||k==='action')td.className='info'
+  }
+ }
+ $('rows').replaceWith(body)
+}
+function preset(values){
+ for(const k of [...filters,'band','q','access','stage'])$(k).value=values[k]||'';
+ order='';dir=1;draw()
+}
+$('q').oninput=draw;
+function showFilters(on){
+ $('options').style.display=on?'flex':'none';
+ $('toggle').setAttribute('aria-expanded',String(on))
+}
+$('toggle').onclick=()=>showFilters($('options').style.display==='none');
+showFilters(!matchMedia('(max-width:640px)').matches);
+document.querySelector('nav').oninput=draw;
+$('clear').onclick=$('all').onclick=()=>preset({});
+$('ms').onclick=()=>preset({vendor:'Microsoft'});
+$('mine').onclick=()=>preset({stage:'saved'});
+$('priority').onclick=()=>preset({status:'active',band:'short'});
+$('gated').onclick=()=>preset({access:'restricted'});
+$('csv').onclick=()=>{
+ const keys=[...Object.keys(cols),'url'];
+ const cell=v=>'"'+String(v).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"';
+ const lines=[[...Object.values(cols),'Guide or official URL'],...visible.map(r=>keys.map(k=>r[k]))];
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+lines.map(l=>l.map(cell).join(',')).join('\r\n')],{type:'text/csv'}));
+ a.download='guide-inventory.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+};
+preset(location.hash==='#microsoft'?{vendor:'Microsoft'}:{});
+</script></html>

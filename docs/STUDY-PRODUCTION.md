@@ -236,3 +236,74 @@ change review records, publish audio, or spend speech-service credits.
 The repository validation gate exercises the new builders and their stale-input,
 reference, script-review, and audio-failure boundaries. See the [production backlog](STUDY-PRODUCTION-BACKLOG.md)
 for subsequent service and publishing work.
+
+## Decide which guide to expand
+
+The [guide inventory](https://cterpening.github.io/certification-study-library/guide-inventory/)
+rebuilds with the site. Open the [Microsoft view](https://cterpening.github.io/certification-study-library/guide-inventory/#microsoft)
+or choose any vendor. Set a study stage beside an exam, then use **My study list**.
+Selections are local to that browser and site. Filter resets preserve selections.
+Export the filtered CSV to keep a separate copy. The CSV includes personal stages.
+
+After each research pass, inspect the short active guides, upcoming outline changes
+and access restrictions. Compare a sample of objectives against the examples,
+decision rules and feedback. Follow up on gaps with legitimate public material.
+Document login and partner limits. Exclude recalled questions and dumps. Record
+what was checked without promoting a guide solely on the strength of a heading,
+duration, source count or audio recording.
+
+For a portable copy, run `python scripts/guide_inventory.py` and open `.learning-output/guide-inventory.html`.
+The report rebuilds from the local catalog and guide files. Filter for active credentials,
+choose the shortest reading band and sort by body words. Export the selection to CSV.
+Compare only guides with similar scope. The site rounds its reading estimate and counts
+Markdown destinations. The report also estimates body words without common reference
+sections. Neither value measures learning outcomes. A source check does not establish depth.
+
+For each major domain, pick an objective and ask a learner to explain the concept,
+choose between alternatives, apply it to a new example and diagnose a failure.
+Check for a supported explanation, an example and practice with feedback. Record missing
+skills before adding text. A short but complete refresher can stay short. Keep a broad
+outline with missing examples on the expansion list even when its link list is long.
+
+## Produce one illustrated lesson
+
+The AB-100 pilot in `data/lessons/ab-100-autonomy.json` pairs one authored study unit
+with one recorded chapter. Its seven scenes teach one decision. Each scene has a heading,
+a takeaway and three concrete examples. The written summary, key points, scenario,
+answer, references and transcript come from the existing study and podcast files.
+
+1. Choose a source unit under `data/study-content` with a chaptered recording. For a new
+   certification, finish the study pack and podcast steps above first. Check the named
+   objectives and first-party references. Write one question a learner should answer.
+2. Copy the pilot JSON under a new filename. Set the series slug, unit ID and question.
+   The check command below reports the current unit and MP3 hashes on mismatch. Inspect
+   the source and recording before copying those hashes into the plan.
+3. Write one scene per change in the explanation. Use a decision, comparison or worked
+   example. Include time for independent recall before the answer. Mark cue times in
+   seconds from the chapter start, beginning at zero. Select three zero-based scene
+   indices for the recap, listed from foundations to application. The recap displays
+   the application first, followed by the underlying rules.
+4. For an optional illustration, create an original 3:1 PNG with three related actions
+   in the same order as the last slide. Keep words out of the artwork so the template
+   controls spelling. Save it beside the plan, supply the filename stem as `illustration`
+   and describe the actions in `alt`. Omit both fields for a text-only draft.
+5. Check the plan. Rendering also needs Playwright, Chromium and FFmpeg with H.264
+   and AAC support. The output directory must be new.
+
+```bash
+python scripts/topic_lesson.py data/lessons/ab-100-autonomy.json
+python -m pip install playwright
+python -m playwright install chromium
+python scripts/topic_lesson.py data/lessons/ab-100-autonomy.json --output .learning-output/autonomy-v1
+```
+
+Open `lesson.html` on a phone and desktop. Play the embedded video and compare each cue
+with the narration. Check spelling, illustration order, the answer and links. The same
+render is also available as `lesson.mp4`. Keep the draft private until reviewed. Building
+does not publish, schedule future runs or change review status.
+
+On a content change, rebuild the study pack and review the recording first. The builder
+checks existing series evidence, unit content and MP3 hashes before rendering. A changed
+unit or recording requires a new comparison with the scene text, illustration and cue
+times. Never update hashes just to silence an error. For a changed template or picture,
+render a fresh directory and repeat the visual check. Old exports are snapshots.
