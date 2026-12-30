@@ -1,3 +1,4 @@
+- December 30, 2026: Registered 41 verified supplemental study sources and four additional scoped source mappings; reconciled study-pack provenance with unchanged written artifacts and recordings.
 - December 30, 2026: Expanded four IBM and three Oracle guides with 51 original knowledge checks and applied study practice. Prior objective snapshots and review status retained; three unsupported GitLab paths held.
 - December 30, 2026: Expanded 6 ibm/elastic guides with 48 original knowledge checks and applied study practice. Prior objective snapshots and review status retained.
 - December 30, 2026: Expanded eleven more Linux Foundation and ecosystem guides with original tabletop practice and 88 click-to-reveal knowledge checks, including the OpenSearch scheduling caveat.

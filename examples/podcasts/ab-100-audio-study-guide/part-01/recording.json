@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "ab-100-audio-study-guide.mp3",
   "mp3_sha256": "df7333a9f1d56df020fcd6429116741c290ccb8214ad2f773d6fc5fbedf9955c",
-  "package_manifest_sha256": "3007806c5836d79a1045cf5c14d275d5077bb4575451e46ab1547cf610d7ba58",
+  "package_manifest_sha256": "bddf4e94f24f39e9d0de8cde94c10fb8a395e33716686f4070ed0547c1d25f02",
   "script_sha256": "168828da99049c895882814b112f341893f391c840bcd2912c49a02a85974cfd",
   "transcript_sha256": "f37ad8dec487f02f0bea1727792f20715676a57367e3b7a77f529994804c3787",
   "duration_seconds": 2533.0541,
@@ -115,5 +115,10 @@
     "date": "2026-12-20",
     "original_package_manifest_sha256": "b8f32bf8d264af2c07bac8a2ca010b96d51a056d0f321ee5c8da34166953a0be",
     "scope": "December maintenance integration. Regenerated script matches the original. Only the unspoken transcript blueprint check date changed from November 20 to December 19. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
+  },
+  "catalog_reconciliation": {
+    "date": "2026-12-30",
+    "original_package_manifest_sha256": "3007806c5836d79a1045cf5c14d275d5077bb4575451e46ab1547cf610d7ba58",
+    "scope": "Source catalog and health only; exact artifact, script, transcript and MP3 integrity checked. No new listening or human review."
   }
 }

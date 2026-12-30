@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "ab-900-audio-study-guide.mp3",
   "mp3_sha256": "3388e58a1eba28863f28c2081dca167028cbe14710730a6ce3f6ccd4441cc952",
-  "package_manifest_sha256": "4a5a39de6f1cfcd9b4b34c41720471c6bc540ed9f2eed33a089e8650999afb35",
+  "package_manifest_sha256": "507877d41a7c46346f5f55fbc6e95e852f7386cdbd6649ae95af7bdea0b77cb2",
   "script_sha256": "83a88d87deb6fbe61367ac6ca63bb2af342e9d36224742b8960bcda7b0f18fe2",
   "transcript_sha256": "bbb217fe997134001fa436e326a31a7155dbced68b462f112413f1aa511d06fe",
   "duration_seconds": 660.6415,
@@ -97,5 +97,10 @@
     "date": "2026-12-20",
     "original_package_manifest_sha256": "8e6be4070028d453e9d897817f4906ad7e773d341cd5a15ee7ac4d349dea041f",
     "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
+  },
+  "catalog_reconciliation": {
+    "date": "2026-12-30",
+    "original_package_manifest_sha256": "4a5a39de6f1cfcd9b4b34c41720471c6bc540ed9f2eed33a089e8650999afb35",
+    "scope": "Source catalog and health only; exact artifact, script, transcript and MP3 integrity checked. No new listening or human review."
   }
 }
