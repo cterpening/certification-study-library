@@ -1,3 +1,4 @@
+- December 30, 2026: Expanded 6 ibm/elastic guides with 48 original knowledge checks and applied study practice. Prior objective snapshots and review status retained.
 - December 30, 2026: Expanded eleven more Linux Foundation and ecosystem guides with original tabletop practice and 88 click-to-reveal knowledge checks, including the OpenSearch scheduling caveat.
 - December 30, 2026: Expanded four GitLab and eight OCI guides with 84 original applied checks, source-bounded practice and click-to-reveal answers. Existing review states and previously captured scopes remain unchanged.
 - December 30, 2026: Expanded twelve Linux Foundation/CNCF short guides with scenario-based architecture, failure diagnosis, practical tabletop work, 96 original knowledge checks and click-to-reveal reasoning.

@@ -147,6 +147,38 @@ Plan an explicit numeric mapping for amount and an exact-value status field. Pre
 
 This is a tabletop exercise. No live deployment, account access or paid service was tested. Use synthetic data and record observations separately from predictions.
 
+## Applied study: preserve the index and ingest contract
+
+The prior scope covers architecture, data, ingestion, search, cluster management and access. December 30 direct exam page returned navigation only; indexed issuer content confirmed broad tasks. Exact version remains **VERIFY CURRENT**. See [explicit mapping](https://www.elastic.co/docs/manage-data/data-store/mapping/explicit-mapping), [ingest pipelines](https://www.elastic.co/docs/manage-data/ingest/transform-enrich/ingest-pipelines) and [cluster health](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-health).
+
+A training order index needs exact status, analyzed description, numeric amount and date. For a new disposable index only, plan this mapping:
+
+```json
+{
+  "mappings": {
+    "properties": {
+      "order_id": {"type": "keyword"},
+      "status": {"type": "keyword"},
+      "description": {"type": "text"},
+      "amount": {"type": "double"},
+      "created_at": {"type": "date"}
+    }
+  }
+}
+```
+
+Inspect the effective mapping before indexing. A term filter on an exact-value status matches an indexed term, while analyzed full-text search fits descriptive prose. Verify numeric aggregations; if old documents established an incompatible type, a new template is not a migration. Create a new destination with the desired mapping, reindex a test copy, reconcile counts and sample aggregates, then plan a controlled alias switch and rollback. Never change production indexes for study.
+
+### Trace ingest failure
+
+A pipeline normalizes status and parses an incoming date, but one event is malformed. Simulate a valid and invalid record before writing. Decide whether to preserve an error and quarantine, or reject; inspect processor output and destination mapping together. Failing silently can bias dashboards. A lifecycle policy does not correct wrong field semantics or prove backup recovery.
+
+### Capacity and availability
+
+Two nodes host four 10 GB primaries with one replica each: 80 GB nominal before overhead. If one eligible data node remains, replica placement cannot use the same node as its corresponding primary. Yellow can mean missing replicas even with all primaries allocated; red means at least one primary is unassigned. Inspect allocation, disk and eligibility; restore the resilience requirement rather than removing replicas just to obtain a green indicator.
+
+Compare expected unique input IDs to successful writes/errors, then verify the same population in search and aggregation. Test an ordinary reader account against allowed reads and denied writes; inspect all effective roles, not just one named role. Confirm backup/restore evidence independently of replicas. This is a tabletop for disposable training infrastructure, not an executed cluster lab.
+
 ## Knowledge checks
 
 1. [Practice 1](#practice-1) — An index has four 10 GB primaries and one replica per primary. How much data must be placed?
@@ -155,6 +187,14 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 4. [Practice 4](#practice-4) — A search for return policies ranks relevant material but includes expired documents. What criterion was missing?
 5. [Practice 5](#practice-5) — A single eligible data node serves searches but the cluster is yellow with one replica requested. Why?
 6. [Practice 6](#practice-6) — A reader role is correct but a test account can modify records. Which assumption needs testing?
+7. An existing status field uses text mapping but queries need exact aggregation. Why is a template edit not a complete correction?
+8. The pipeline simulation passes one valid date record and rejects a malformed one. What additional check comes before release?
+9. A search on description finds the expected words, but a status filter needs exact equality. Which fields suit these tasks?
+10. A single eligible node has all primary shards and requested replicas cannot be allocated. Why can the cluster be yellow rather than red?
+11. A replay increases the sum of order amounts without adding new business orders. What needs reconciliation?
+12. A replica exists in the cluster. Does that establish recovery from accidental logical deletion?
+13. A reader with two assigned roles unexpectedly updates an index. What is the diagnostic?
+14. After reindexing, the new index reports the expected document count. What other evidence supports switching the read alias?
 
 ## Answers and reasoning
 
@@ -164,6 +204,14 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 4. Make the validity rule a hard filter. Judge relevance within eligible results and verify the denominator used for each aggregation.
 5. The two copies cannot occupy the same node. Another eligible node may permit placement if capacity and allocation rules also allow it.
 6. Additional roles can grant broader rights. Review every assigned role and the target index pattern before concluding the reader role failed.
+7. Templates affect newly created relevant indices, not existing indexed field types. Plan a new mapping, test reindexing and the read-target transition before changing consumers.
+8. Validate explicit failure handling and destination mappings, count/reconcile failed records, preserve the chosen error evidence and test representative input variants.
+9. Use analyzed text for full-text matching and an exact-value keyword field for status filtering/aggregation; confirm the effective mapping.
+10. Yellow means all primaries are allocated but some replicas are not; red includes an unassigned primary. Investigate node/placement eligibility and resilience requirements.
+11. Review stable order identity, write semantics, duplicate documents and acknowledgment/retry evidence. Re-run the aggregate after the tested replay correction.
+12. No. Replica placement supports availability; logical changes may reproduce across copies. Test independently managed snapshots and restore objectives.
+13. Inspect cumulative/effective privileges and target-index scope for all assigned roles, then test allowed and denied operations using the actual identity.
+14. Validate representative document values, query and aggregation results, mapping, permissions, application expectations and rollback to the previous index.
 
 ## Readiness checklist
 

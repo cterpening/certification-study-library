@@ -80,6 +80,58 @@ Use synthetic, fictional or vendor sample data only. Record a baseline, one boun
 
 **Answer checkpoint:** Check the event source and ECS fields, query/time filters, detection rule context and correlation evidence in Timeline. Record what the alert establishes and what remains a hypothesis before tracking a case.
 
+## Applied study: investigate an alert without overclaiming
+
+Within the existing scope of ingestion, ECS, Discover, visualization, detection, Timeline and Cases, practice with a fictional organization. The direct issuer page returned navigation on December 30, so retain prior stack/contract evidence and **VERIFY CURRENT** supported rule types. See [Elastic Security](https://www.elastic.co/guide/en/security/current/getting-started.html), [detection rules](https://www.elastic.co/guide/en/security/current/detection-engine-overview.html) and [Timeline](https://www.elastic.co/docs/solutions/security/investigate/timeline).
+
+| Event (synthetic, UTC) | Source | Observation |
+|---|---|---|
+| 10:03 | Identity audit | Multiple failed sign-ins for a fictional employee |
+| 10:05 | Identity audit | Successful sign-in from address under review |
+| 10:06 | Endpoint | No matching session event in the selected period |
+| 10:09 | Identity audit | Password reset during approved helpdesk ticket |
+| 10:11 | Analyst | A detection generated an alert referencing the earlier events |
+
+ECS aligns field meanings, not identity proof. Verify each source's actual time, user, host and network semantics before correlating. A detection rule evaluates configured logic over selected data/time; an alert is evidence to investigate, not a verdict. In Discover select appropriate data views and absolute interval. Compare event time with ingestion delay and confirm expected source coverage/parse quality. In Timeline correlate event IDs, identities and timestamps. A case stores findings, evidence gaps, decision owners and follow-up, not automatic confirmation of an incident.
+
+| Decision | Evidence |
+|---|---|
+| Missing endpoint events | Check source coverage, arrival and mapping before concluding no activity |
+| Failures were benign | Verify helpdesk ticket and actual identity/session evidence; retain uncertainty |
+| Tune a noisy detection | Compare representative positives and false positives, scope, reviewed change and regressions |
+| Report security trends | Match time filter, event/alert units and population; distinguish repeated alerts from incidents |
+| AI-assisted summary | Verify claims against source events, restrict sensitive context and require appropriate review |
+
+### Original tabletop
+
+Create an ECS-aligned event table, time-scoped query and Timeline (or equivalent worksheet). State what the data establish (failures and a success) versus unknowns (unauthorized access, disclosure or endpoint compromise). Propose a limited authorized follow-up and appropriate escalation if corroborated. Do not access actual accounts, run offensive actions or change controls. No platform lab was executed; older exam UI labels can differ.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. A detection alert links failures and a successful sign-in. Is unauthorized access established?
+2. No endpoint session appears in Discover. What must be established before interpreting absence?
+3. Two streams use different user field names and timestamp formats. What does ECS help with?
+4. A dashboard count increases after changing global filters. What should be investigated?
+5. Which product capability helps correlate relevant event records in a dedicated investigation?
+6. A recurring benign alert consumes analyst time. Should the rule be disabled immediately?
+7. An AI-produced case summary states that data was exfiltrated despite no such source evidence. What should the analyst do?
+8. An analyst has read access to events but not authority to change endpoint policy. Can access to evidence authorize remediation?
+
+### Answer checkpoints
+
+1. No. Verify identity/session context, expected activity, source events and competing explanations. An alert is a hypothesis and evidence pointer, not a verdict.
+2. Confirm source coverage, collection, arrival, actual timestamps, parsing, selected data view and permissions. Missing telemetry is not absence of activity.
+3. It establishes consistent field semantics for searching and correlation. Map/validate the actual values and time/identity semantics; normalization is not proof that records refer to the same session.
+4. Compare query, time range, data view, filter scope and event versus alert counting. Reconcile underlying events before reporting an incident trend.
+5. Timeline; collect source record identifiers, principal/session, timestamps, filters and corroborating evidence. Record findings and follow-up in the case.
+6. No. Review representative false and true positives, determine the narrow approved condition and test against relevant detection cases before updating the rule.
+7. Correct the unsupported claim, cite the actual evidence and label uncertainty. Restrict sensitive data and require human judgment for case conclusions.
+8. No. Separate investigation privileges, operational decision and approved remediation actor. Escalate with the evidence and agreed action scope.
+
 ## Key terms and phrases
 
 | Term | Contextual meaning |
