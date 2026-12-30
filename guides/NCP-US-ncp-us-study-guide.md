@@ -69,6 +69,49 @@ Scenario: a fictional service uses Files, Objects and Volumes with an analytics/
 
 The [official technical documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Files-v5_4%3ANutanix-Files-v5_4) supports one product-context area; it does not establish the exam map. Release, licensing, topology, provider region and integrations can change. **VERIFY CURRENT** against the relevant support matrix and release notes. Official Unified Storage Administration course; regional delivery/price and stable duration were not confirmed.
 
+## Scenario checks and exam distinctions
+
+### Choose storage by access behavior and recovery needs
+
+A fictional media company needs shared working directories for editors, an object-backed archive for finished exports, and disk-like storage for a database VM. Nutanix Unified Storage includes Files, Objects and Volumes; the [official NCP-US page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-unified-storage) explicitly covers their deployment/use, monitoring and troubleshooting. The [Unified Storage Administration course](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-unified-storage-administration) is the vendor learning route. Exact protocols, compatibility, licensing and upgrade requirements are **VERIFY CURRENT**.
+
+Start from application access semantics: shared file namespace, object API/key space, or attached block storage. Confirm identity and network paths separately. For performance, distinguish operation latency and throughput under a representative workload rather than assuming more capacity means lower response time. For protection, state recovery objective, retained recovery points and authorization to restore; test the application or access contract rather than only artifact existence.
+
+| Issue | Distinguishing evidence |
+|---|---|
+| Shared folder denied | Intended identity/group, share and filesystem permissions, network and path |
+| Object client cannot read an item | API endpoint, authentication, permissions, object identifier and operation result |
+| A block device fails to appear | Host/workload attachment, access path and guest visibility |
+| Upgrade interrupted | Supported path, task/health state, impact and documented recovery procedure |
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Several editors need simultaneous authorized access to the same hierarchical directory. Which storage access model should be evaluated?
+2. A database expects a disk-like device. Why isn't a bucket a drop-in equivalent?
+3. A client can resolve a storage endpoint and establish a connection, but gets an access-denied response. Which layer needs investigation?
+4. Files service usage grows, and users report slow reads even though free capacity remains. What metrics distinguish capacity from performance?
+5. A storage upgrade succeeds according to its task record. What else is required to establish application service recovery?
+6. A deleted file is required from yesterday. What should the operator establish before initiating a restore?
+7. An analytics view reports atypical file activity. Does that establish unauthorized access by itself?
+
+### Answer checkpoints
+
+1. Evaluate the Files shared filesystem model, with the applicable supported protocol, permissions, namespace design and client requirements. Multiple attached disks do not inherently implement one shared directory.
+2. Block storage presents disk-like access semantics; object storage exposes objects through an API. The application's expected access and behavior must match; capacity alone cannot make them interchangeable.
+3. Inspect authorized identity, policy and object/share-specific permissions after confirming the endpoint actually reached. Network reachability is not data access authorization.
+4. Compare resource usage, space growth, workload I/O pattern, throughput, latency, concurrency, client/network and backend signals. Headroom doesn't prove the request path is unconstrained.
+5. Verify current storage service health, representative read/write/access operations, protection status, dependent workloads and restored baseline. The administrative task result does not prove end-to-end access.
+6. Confirm expected recovery point and retention, exact file or namespace, permissions, overwrite/conflict behavior and safe destination; restore in an approved location and verify the result.
+7. No. It supports an investigation. Validate identity, source, time, operation and business context; preserve evidence and use the authorized response process.
+
+### Distinctions to explain without notes
+
+- Shared file versus object API versus disk-like volume; endpoint reachability versus data access.
+- Storage capacity versus I/O latency and throughput; upgrade result versus user operation.
+- Analytics signal versus confirmed incident; protection configuration versus tested restoration.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

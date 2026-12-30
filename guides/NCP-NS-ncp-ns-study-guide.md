@@ -76,6 +76,49 @@ Scenario: an application flow is blocked after a group change. Record intended s
 
 The [official technical documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Flow-Virtual-Networking-Guide-Flow-Controller-v7_5%3Aportal-full-page-view-html) supports one product-context area; it does not establish the exam map. Release, licensing, topology, provider region and integrations can change. **VERIFY CURRENT** against the relevant support matrix and release notes. Official Network & Security Administration course; regional seats/schedule and duration require current portal confirmation.
 
+## Scenario checks and exam distinctions
+
+### Troubleshoot virtual networking and security as separate systems
+
+A fictional three-tier inventory service permits clients to reach a front end, the front end to call an application tier, and that tier to reach a database, without directly exposing the database. The [NCP-NS issuer page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-network-security) distinguishes Flow Virtual Networking, Flow Network Security, troubleshooting and lifecycle; the [Network and Security Administration course](https://www.nutanix.com/en_gb/support-services/training-certification/training/course-details-nutanix-network-and-security-administration) supports study. Check the exact release's policy modes, supported network types, upgrade sequencing and roles before configuration.
+
+Draw virtual address scopes/VPC/overlays and external network connectivity independently from the policy allowing traffic between workloads. Do not assume a category, group or policy label proves enforcement: identify workload membership, intended source/destination, applicable policy mode and effective behavior. Test both an expected allowed transaction and an expected denied attempt in a disposable authorized environment using synthetic identities. For degraded network throughput, consider MTU alignment and path characteristics alongside resource health; small successful packets need not prove all packet sizes succeed.
+
+| Failure | Evidence |
+|---|---|
+| No intended path | Addressing, route/external attachment, next hop and return |
+| Traffic rejected | Relevant security-policy scope, category/group mapping, mode and logs |
+| Small transfers work, large transfers fail | Approved end-to-end MTU/packet-size analysis and path evidence |
+| Loss after maintenance | Compatibility, task status, infrastructure health and actual traffic |
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Two workloads have a documented permitted policy but no intended connectivity path. Does the policy create the path?
+2. The database unexpectedly becomes reachable from a client that should only access the front end. What should be inspected before broad redesign?
+3. An identity-aware policy fails for one group of users; the same service works for another. Which scope needs verification?
+4. A policy change appears in the management UI, but the expected denied path still works. What distinction matters?
+5. A small connectivity check succeeds, yet larger authorized data transfers fail after a network change. What should the operator investigate?
+6. A planned Flow upgrade involves multiple components and versions. How should sequence and recovery be determined?
+7. The control plane responds after maintenance. What verifies the intended flow-security behavior?
+
+### Answer checkpoints
+
+1. No. Logical networking and routing create a path; security policy governs permitted traffic on that path. Verify both directions and the intended trust boundary.
+2. Trace the effective workloads/categories, policy membership, rule precedence/mode and actual network path. Reproduce the authorized synthetic negative test and make a scoped correction after confirming cause.
+3. Confirm user identity/group mapping, actual effective membership, relevant policy scope and any access dependency. A policy may be technically valid but applied to the wrong identity set.
+4. Configuration presence is not proof of enforcement. Check policy lifecycle/mode, affected workload membership, applicable conditions and observed traffic/log evidence using approved positive/negative tests.
+5. Investigate end-to-end MTU and fragmentation behavior, network interface and path settings, drops and resource impact; small probes may not exercise the affected condition.
+6. Use release-matched vendor interoperability and upgrade guidance, validate prerequisites and healthy components, plan protected maintenance and bounded rollback/escalation. Do not invent a universal order.
+7. Verify representative allowed and denied flows, identity/category mapping, monitoring and user transactions. Management availability alone doesn't establish security enforcement or workload reachability.
+
+### Distinctions to explain without notes
+
+- Virtual path versus traffic policy; intended policy versus effective enforcement.
+- Category/group definition versus actual membership; small probe versus realistic traffic.
+- Component upgrade status versus security and service validation.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

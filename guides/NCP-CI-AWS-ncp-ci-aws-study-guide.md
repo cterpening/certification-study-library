@@ -69,6 +69,49 @@ Scenario: a fictional team plans an NC2 cluster in one AWS region. Before deploy
 
 The [official technical documentation](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Clusters-AWS%3Aaws-clusters-aws-requirements-c.html) supports one product-context area; it does not establish the exam map. Release, licensing, topology, provider region and integrations can change. **VERIFY CURRENT** against the relevant support matrix and release notes. Official NC2 AWS Administration course page states 16-hour self-paced training; paid seat and region. Course detail references older 6.7 exam content, so do not treat it as exact 6.10 alignment.
 
+## Scenario checks and exam distinctions
+
+### Establish AWS integration boundaries before migration
+
+A fictional engineering firm deploys NC2 on AWS to add capacity without abandoning its current infrastructure operating model. The [official NC2 AWS exam page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-cloud-integration-aws) covers preparing, deploying, configuring and managing NC2; the [NC2A-AWS course](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-cloud-clusters-on-aws-administration-nc2a-aws) provides the vendor preparation route. **VERIFY CURRENT** region, instance requirements, network dependencies, service onboarding, IAM and limits using current documentation; the paper design makes no assertion about exact AWS instance or connectivity requirements.
+
+Before creating a cluster, define the AWS account/control prerequisites, approved VPC connectivity and address allocations, cost baseline, node lifecycle and monitoring ownership. Establish the management reachability and separately demonstrate intended workload communication to a service in another authorized network. Identify route/security behavior on each leg rather than assuming a functioning VPC implies every application path works.
+
+| Observation | Next diagnostic |
+|---|---|
+| Creation denied | AWS identity/permissions and requested resource scope |
+| Creation pending or rejected for capacity | Supported configuration, quota and actual availability |
+| One direction of traffic fails | Address/route/return route and stateful/stateless policy on each boundary |
+| Node looks healthy but service slow | Workload, network and storage performance under representative demand |
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. The cloud deployment service cannot allocate a required resource despite successful authentication. What distinction should you investigate?
+2. The AWS VPC exists, but overlapping address space makes one destination ambiguous. What is the design problem?
+3. A supported configuration fails because the provider cannot place resources in the intended location. Does unused quota prove capacity?
+4. A test workload can initiate a connection against a service, but responses never arrive. Where should you look?
+5. The cloud cluster-management path is reachable from the operations network. Does that prove that a VM can reach its downstream service?
+6. A planned node maintenance reduces available capacity. Which evidence must be checked?
+7. Who needs to monitor which parts of the hybrid service after migration?
+
+### Answer checkpoints
+
+1. Authentication proves identity; authorization and trust policies govern permission for the requested actions. Inspect the actual principal, scope and deployment requirement before broadening access.
+2. A predictable end-to-end path requires unambiguous destination routing. Inventory subnets, any translations, return routes and dependent services; adopt a supported address/connectivity design.
+3. No. Quota is administrative allowance, while capacity is the provider's ability to supply a supported resource. Check both and use a permitted alternative where requirements allow.
+4. Verify the source/destination tuple, forward and return route selections, connectivity component status, relevant security controls and observed transport. A successful outbound attempt does not establish return connectivity.
+5. No. Management and VM/application paths can have different network, policy and identity requirements. Test the application destination from the authorized workload.
+6. Cluster health, workload placement, spare CPU/memory/storage, network and dependency capacity, supported maintenance sequencing and rollback. Confirm surviving resources actually fit workload requirements.
+7. Assign cloud resource/connection/account health and Nutanix cluster/node/workload monitoring, plus service owner verification, alert escalation and spend review. Coverage requires coordination, not two disconnected dashboards.
+
+### Distinctions to explain without notes
+
+- Account identity versus network permission; quota versus provider capacity.
+- AWS VPC reachability versus workload path; forward direction versus return direction.
+- Cloud resource health versus user service health; node count versus resilient workload placement.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

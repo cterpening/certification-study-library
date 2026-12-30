@@ -112,12 +112,40 @@ Compare normal placement with one node unavailable. Record other constraints to 
 
 This is a tabletop exercise. No live deployment, account access or paid service was tested. Use synthetic data and record observations separately from predictions.
 
+## Applied scenario and distinctions
+
+### Validate cluster and workload transitions without hiding risk
+
+A fictional platform team plans monthly maintenance and must keep a test service available during one node outage. The [NCP-MCI 7.5 issuer page](https://www.nutanix.com/support-services/training-certification/certifications/certification-details-nutanix-certified-professional-multicloud-infrastructure) covers cluster and workload management, data protection, operations and monitoring; the [Enterprise Cloud Administration course](https://www.nutanix.com/support-services/training-certification/training/course-details-nutanix-enterprise-cloud-administration) connects those skills with centralized management.
+
+Track health and lifecycle at both application/workload and cluster level. Suppose the surviving eligible hosts each have 8, 8 and 4 GiB of free memory after accounting for current reservations, while one workload needs an uninterrupted 12 GiB placement on one host. Aggregate free memory is 20 GiB, but no host has 12 GiB free. Plan placement/capacity differently before maintenance. These invented figures deliberately simplify memory placement and do not assert a Nutanix reservation algorithm. Verify exact supported features, dependencies and current placement rules before any authorized change.
+
+| Transition | Acceptance evidence |
+|---|---|
+| Node maintenance | Health, eligible surviving placement, supported lifecycle sequence, verified workloads |
+| VM conversion/migration | Boot, attached storage, network identity/addresses, app correctness and reversal |
+| Management recovery | Management plane, managed inventory, permissions and administration functions |
+| Workload recovery | Protected application state, target access, user tests and actual RPO/RTO |
+
+### Distinctions to explain without notes
+
+- Cluster health versus application availability; aggregate memory versus compatible single-host placement.
+- Management plane recovery versus recovered workload data; migration result versus business verification.
+- Configured policy versus verified behavior; capacity estimate versus measured workload performance.
+
 ## Knowledge checks
 
 1. [Practice 1](#practice-1) — A newly added host contributes compute but fails placement checks. Which assumption was wrong?
 2. [Practice 2](#practice-2) — A converted VM starts but the application cannot find its data. What should be checked?
 3. [Practice 3](#practice-3) — Prism Central has been restored but a database remains absent. Why?
 4. [Practice 4](#practice-4) — A cluster shows free memory yet a large VM cannot restart. How is that possible?
+5. If eligible remaining hosts have 8, 8 and 4 GiB free and one VM needs 12 GiB on one host, why is its restart not proven by 20 GiB aggregate free?
+6. A VM conversion completes, but its downstream storage is unavailable. What should be checked before moving traffic?
+7. Prism Central recovers successfully. How do you demonstrate that actual protected VM and application data also recovered?
+8. A scheduled platform upgrade starts when a warning has not been assessed. Why can a successful precheck from last week be insufficient?
+9. After changing a workload security policy, intended connectivity still works. What additional evidence should be gathered?
+10. When users report slower requests, a cluster-wide utilization average appears normal. What evidence should operations compare?
+11. A new storage allocation meets today’s demand. What must be established before declaring capacity adequate for growth and failure?
 
 ## Answers and reasoning
 
@@ -125,6 +153,13 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 2. Boot success checks only part of the workload. Verify every data disk and application dependency before redirecting users.
 3. Restoring management does not restore every managed workload. Use the separately verified application recovery procedure and confirm data consistency.
 4. The 12 GiB aggregate cannot provide one 10 GiB placement. Check reservations and the remaining eligible hosts before accepting the maintenance plan.
+5. No eligible individual host has the required 12 GiB, even though combined free memory is larger. Resolve the placement constraint and account for reserves and other resource requirements before proceeding.
+6. Verify all data disks/volumes, required storage and network paths, guest configuration, application permissions and functional tests. Conversion task success proves only a subset of the service contract.
+7. Management recovery and workload recovery are separate. Validate the inventory and applicable protection plans, then test restoring workload/application state and actual user transactions against recovery objectives.
+8. Current health, active tasks, resource pressure, updated prerequisites and changed dependencies may differ. Re-run approved current checks and review the documented supported path, expected impact and recovery plan.
+9. Verify intentionally prohibited traffic from appropriate test identities/workloads and inspect applicable policy scope/mode and evidence. Allowed-path success alone does not establish enforcement.
+10. Scope metrics by host/VM and time; compare compute, memory, storage/network I/O, logs and application dependency timing. Aggregate values can conceal hot spots or an external bottleneck.
+11. Model growth, actual usable capacity after protection/reserves, failure domains, workload placement and maintenance margins; verify representative performance and monitoring before accepting the capacity forecast.
 
 ## Readiness checklist
 
