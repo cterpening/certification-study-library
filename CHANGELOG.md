@@ -1,3 +1,4 @@
+- December 30, 2026: Expanded eight Okta/Auth0 guides with 49 original questions, detailed practice and source-bounded exam contract updates, including the Technical Architect public weighted guide. Prior review states retained.
 - December 30, 2026: Expanded five Anthropic/LangChain study guides and added three original OpenAI Academy practice companions covering all fourteen public courses. Original learning resources are not formal credentials or exam content.
 - December 30, 2026: Expanded eight CrowdStrike guides with 64 original knowledge checks and applied study practice. Prior objective snapshots and review status retained.
 - December 30, 2026: Registered 41 verified supplemental study sources and four additional scoped source mappings; reconciled study-pack provenance with unchanged written artifacts and recordings.

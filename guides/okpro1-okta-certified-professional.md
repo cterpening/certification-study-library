@@ -17,6 +17,8 @@ upcoming_change_checked: 2026-12-23
 
 **Scope and status:** The active exam is the current six-use-case, performance-based OKPRO1. Its former OIE hands-on predecessor was discontinued in July 2026. Do not use retired Professional exam tasks as current scope.
 
+**Current public scope check (December 30, 2026):** [exam page](https://certification.okta.com/path/okta-certified-professional-performance-exam) confirms six performance-based hands-on cases, OIE, 150 minutes, English, $250 base. [Current study guide](https://certification.okta.com/page/professional-performance-exam-study-guide) weights its six published categories: account/user management 26%, OIN app setup 10%, attribute mapping and offboarding 8%, security enforcement 38%, troubleshooting 12%, Syslog/support 6%. Do not infer the actual tasks or use retired OIE predecessor material. **VERIFY CURRENT** booking.
+
 ## Objective map
 
 | Issuer topic area | Study focus |
@@ -70,6 +72,50 @@ Build a short, synthetic case that exercises at least two mapped topics. Record 
 **Scenario:** A login fails only for a newly provisioned user. How do you narrow the cause?
 
 **Answer checkpoint:** Trace source creation, profile mapping, group and app assignment, provisioning state, sign-on policy and event evidence in order. Change one bounded setting in a lab and record the expected confirmation.
+
+## Applied study practice
+
+This is original supplemental practice, not a reproduction of exam tasks, inferred scoring, or evidence of a live configuration. Use only synthetic users and authorized non-production resources. **VERIFY CURRENT** edition, licensing, tenant UI and supported connector/feature behavior before implementation.
+
+### Worked practice: first week of employee onboarding
+
+A fictional employee joins the Accounting group and is eligible for a timesheet system but not payroll administration. Treat user state, group membership, application assignment, actual account creation and authentication as separate checks.
+
+| Observation | Meaning | Next evidence |
+|---|---|---|
+| User active | Identity can be eligible to authenticate | Group and effective policy |
+| App tile visible | An app is assigned | Target account/provisioning and sign-in |
+| Target account present | Provisioning or existing account match occurred | Access outcome and permissions |
+| Successful Okta authentication | Authentication completed | App-specific outcome, assurance, claims |
+| User offboarded | Directory/Okta state may change | Verify downstream app deprovisioning and remaining grants |
+
+[Provision cloud applications](https://help.okta.com/en-us/content/topics/provisioning/lcm/lcm-user-provision.htm) · [App sign-in policy rules](https://help.okta.com/oie/en-us/content/topics/identity-engine/policies/add-app-sign-on-policy-rule.htm).
+
+**Security and logs:** Scope a support administrator to the relevant task and users, then test an ordinary identity and an exception account. A policy rule can require an authentication method that the user must be able to enroll and satisfy. Record policy outcome from the [System Log](https://help.okta.com/oie/en-us/Content/topics/reports/reports_syslog.htm), rather than weakening a policy after a single reported failure.
+
+Tabletop: make an onboarding matrix: create a synthetic active employee, assign the group, record expected tile, confirm expected target account, then transfer the employee and verify removal of unneeded access. Simulate a disabled provisioning action and denied sign-in policy. Expected: identify which layer failed, retain security requirement, and contain any unexpected grant; no production change.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. A user sees an application tile, but the target account is absent. Which setting should you check first?
+2. A user signs in to Okta but the application denies access. Is password reset the obvious first fix?
+3. Support needs to unlock a user account. Should the operator receive every admin permission?
+4. A user leaves Accounting but still has a timesheet assignment directly. Is the former group removal sufficient?
+5. An MFA requirement applies to a user who has no allowed enrolled authenticator. What should you inspect?
+6. Logs show successful Okta sign-in at 09:00 and app failure at 09:01. What matters?
+
+### Answer checkpoints
+
+1. Check whether provisioning is supported/enabled, account matching and required attributes; assignment alone is not account creation.
+2. No. Correlate actual app event, policy and assignment; verify application account/claims before disturbing working authentication.
+3. No. Select a role that allows the approved support action with the narrowest relevant scope.
+4. No. Review all effective granting paths and safely remove obsolete access.
+5. Rule scope, enrollment policy/eligibility and approved recovery process. Maintain required assurance rather than bypass it.
+6. Correlate actor, application, timestamps and outcomes; a successful identity session is not proof of the app transaction.
 
 ## Key terms and phrases
 

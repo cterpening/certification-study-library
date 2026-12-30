@@ -141,6 +141,31 @@ Draw both paths, record the expected state after the transfer and test a second 
 
 This is a tabletop exercise. No live deployment, account access or paid service was tested. Use synthetic data and record observations separately from predictions.
 
+## Dated exam contract and applied study
+
+**VERIFY CURRENT — December 30, 2026:** [current issuer scope](https://certification.okta.com/okadm1-okta-certified-administrator-performance-exam) confirms active Professional prerequisite, 15 multiple-choice items in 30 minutes plus four performance-based cases in 135 minutes, English, $250 base. The listed nine skills are recommended core expertise, not scored domains. Actual enrollment and full detailed weighted outline were not verified. Do not infer the unseen cases.
+
+### Worked practice:department transfer and application assurance
+
+This is an original supplemental exercise, not an exam task or executed lab. Use synthetic identities in an authorized non-production tenant and check current integration settings.
+
+Fictional baseline: Priya joins the Research department. Directory owns department and login; Okta manages group-based app assignments. Research staff use a shared analytics app; team leads need stronger assurance; the app's connector supports separate account provisioning. Priya moves to another department, and the previous entitlement must be removed.
+
+| Check | Success | Evidence |
+|---|---|---|
+| Profile source | Department matches authoritative record | Source/mapping and import outcome |
+| App assignment | Research grants only appropriate access | Direct and group membership grants |
+| Downstream provisioning | Appropriate target account and supported role | Connector action and actual target state |
+| MFA | Required policy applies to leads; normal staff policy stays intact | Matched rule and sign-in outcome |
+| Group Push | Downstream group membership changes as configured | Pushed group and target membership |
+| Transfer | Removed old access; new access follows documented rule | Before/after identity, app and target records |
+
+[Directory authority](https://help.okta.com/en-us/content/topics/directory/directory_ad_enable_profile_source.htm) · [Provision cloud applications](https://help.okta.com/en-us/content/topics/provisioning/lcm/lcm-user-provision.htm) · [App sign-in policy](https://help.okta.com/oie/en-us/content/topics/identity-engine/policies/add-app-sign-on-policy-rule.htm) · [App assignments and Group Push](https://help.okta.com/oie/en-us/content/Topics/users-groups-profiles/app-assignments-group-push.htm).
+
+**Fault isolation.** A visible tile and successful SSO do not prove a provisioning transaction or target group membership. Group Push synchronizes supported downstream groups, while assignment grants an app to Okta users; follow connector-specific requirements for these different operations. Before modifying the provisioning or sign-in rule, verify what actually failed.
+
+**Tabletop:** define three fictional people: a normal employee, a lead and a departing contractor. Write expected access and authenticator path. Simulate an unauthorized lead grant, late directory update, target provisioning failure and approval rejected. Use [System Log](https://help.okta.com/oie/en-us/Content/topics/reports/reports_syslog.htm) to correlate the actor, target and outcome, and [workflow execution history](https://help.okta.com/wf/en-us/content/Topics/Workflows/execute/execution-history-view.htm) for automation steps if applicable. Stop on a privilege regression; record a narrow rollback of the trial rules, not a bypass of global authentication. All results are expected fictional outcomes.
+
 ## Knowledge checks
 
 1. [Practice 1](#practice-1) — An employee leaves the finance group but still has the application. Why?
@@ -152,6 +177,12 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 7. [Practice 7](#practice-7) — A new hire has an app tile but no account in the target system. Why?
 8. [Practice 8](#practice-8) — A broad search finds successful logins but the reported application failed. Why?
 9. [Practice 9](#practice-9) — A retry risks creating a second ticket because notification failed. How should the operator proceed?
+10. Research staff are assigned to an app, but no downstream group exists. Is assignment proof of Group Push?
+11. An external profile source sets the correct department, but a target application still has old department text. Which layer do you investigate?
+12. A lead's policy is approved, but they have not enrolled an allowed authenticator. What should be planned before enforcing it?
+13. A workflow reports a successful status and an offboarded user's target license remains active. What establishes the true result?
+14. A support admin can edit identities outside the intended team. Should the change go beyond pilot?
+15. A reported failed app login follows a successful Okta login. Which record should establish the cause?
 
 ## Answers and reasoning
 
@@ -164,6 +195,12 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 7. A tile can reflect assignment alone. Verify connector support, provisioning actions, attribute requirements and the last transaction result.
 8. Organization sign-in and application access are different events. Check the target and outcome of the actual application transaction.
 9. Verify the existing ticket and resume only the missing action where supported. Use a stable business key to prevent duplicate creation.
+10. No. Application assignment and synchronization of supported groups are separate. Verify enabled connector behavior and target group membership.
+11. Review target mapping and provisioning transaction, including whether updates are enabled and the connector accepted the latest values.
+12. Define approved enrollment and recovery paths and verify eligible users can comply. Do not weaken assurance to conceal readiness gaps.
+13. Confirm the relevant workflow step, provisioning response and actual target account/license state. Recover the missing action under approved authority.
+14. No. Scope the admin permissions/resource grants to the authorized team and validate a denied negative case before expansion.
+15. Correlate the actual application-target event, identity, time, policy and outcome; a successful organization login by itself is not enough.
 
 ## Readiness checklist
 

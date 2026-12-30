@@ -17,6 +17,8 @@ upcoming_change_checked: 2026-12-23
 
 **Scope and status:** OKCON1 was refreshed in November 2026. Current exam page requires active Administrator; the study guide still says active Professional and Administrator. This prerequisite conflict is unresolved: verify directly before registration. Guide remains review-required.
 
+**Current public scope check (December 30, 2026):** [exam page](https://certification.okta.com/okcon1-okta-certified-consultant-hands-on-configuration-exam) confirms OIE exam refresh Nov 23, 2026, 50 MC and four hands-on cases, 180 minutes, English, $250 base, no DOMC. It requires active Administrator; [study guide](https://certification.okta.com/page/occ-hoc-exam-study-guide) still says active Professional and Administrator. Preserve this prerequisite conflict and verify directly before registration. Part I guide weights: sourcing 6%, advanced SSO 12%, customization 9%, directories 5%, inbound federation 12%, policies 33%, APIs/API Access Management 11%, governance 12%. Part II weights: IdP integration 22%, custom admin/governance 24%, policies 22%, routing/governance 32%. These are the published weighting categories only; no case contents inferred.
+
 ## Objective map
 
 | Issuer topic area | Study focus |
@@ -70,6 +72,49 @@ Build a short, synthetic case that exercises at least two mapped topics. Record 
 **Scenario:** Two directories provide conflicting values for an employee attribute. What is your implementation approach?
 
 **Answer checkpoint:** Identify the authoritative source and ownership rule, test profile precedence and write-back behavior on a sample identity, then document impact, exceptions and rollback before a tenant-wide change.
+
+## Applied study practice
+
+This is original supplemental practice, not a reproduction of exam tasks, inferred scoring, or evidence of a live configuration. Use only synthetic users and authorized non-production resources. **VERIFY CURRENT** edition, licensing, tenant UI and supported connector/feature behavior before implementation.
+
+### Worked practice: integrate a newly acquired business
+
+A fictional acquisition has separate employee and contractor directories. HR owns employment status and department; the enterprise directory owns login names; a partner IdP authenticates contractors. An acquired business help desk must update only its assigned population. Do not combine source-of-truth and authority simply because the properties exist in one profile.
+
+| Requirement | Design | Negative test |
+|---|---|---|
+| HR owns employment status | Map intended source/precedence before imports | Lower-priority source cannot override approved value |
+| Partner user sign-in | Configure inbound IdP and scoped routing | Employee routes to existing IdP; unknown rule hits approved fallback |
+| Help desk administration | Custom permission set constrained to acquired group/resource set | Out-of-scope identity cannot be modified |
+| Periodic entitlement review | Set resource/identity scope, reviewer, expiry and exception owner | Rejected entitlement is remediated and verified downstream |
+
+[Prioritize profile sources](https://help.okta.com/oie/en-us/Content/topics/users-groups-profiles/usgp-prioritize-profile-source.htm) · [Custom admin roles](https://help.okta.com/oie/en-us/content/topics/security/custom-admin-role/about-creating-custom-admin-roles.htm) · [Routing rules](https://help.okta.com/oie/en-us/Content/Topics/Security/configure-routing-rules.htm) · [Campaigns](https://help.okta.com/oie/en-us/content/Topics/identity-governance/access-certification/campaigns.htm).
+
+**Implementation order:** inventory mappings and accounts; record stable IDs and source ownership; pilot a constrained group using narrow routing and policies; exercise ordinary and exception sign-ins; compare app assignment, target account and access separately; only then widen the rollout. Route authentication without granting access merely because a partner IdP succeeded. Create a rollback point for routing, attribute precedence and policy rules. Avoid granting Super Admin simply because delegation is difficult.
+
+Tabletop: create a fictional HR transfer from Finance to Research; test effective app access for normal, conflicting-source, external-IdP and approved-exception identities. Record the matched policy, observed user state and downstream entitlement; hold expansion if the wrong population can gain access. Keep reviewers distinct from administrators where required.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. Authoritative HR status says terminated but a directory still says active. What happens to the import decision?
+2. Partner IdP authentication is successful. Does that alone permit the partner to every Okta application?
+3. A help desk role needs to read all employees but edit only one group. What should you design?
+4. A routing rule based on email domain misroutes a person whose business domain was changed. What evidence matters?
+5. A reviewer denies access during a campaign. Is the target account guaranteed removed?
+6. The acquisition pilot passes sign-in but a transferred user retains a former app role. Is rollout approved?
+
+### Answer checkpoints
+
+1. Apply documented attribute/lifecycle ownership and review conflicting mappings; test the approved termination behavior on an isolated identity before rollout.
+2. No. Routing selects authentication; application assignment and access policies independently determine access.
+3. Separate appropriately constrained privileges/resource sets rather than broad admin rights; verify both allowed and denied test cases.
+4. Inspect actual rule criteria, priority and expected identity source; document and test a fallback rather than disabling the rule tenant-wide.
+5. No. Verify actual remediation, assignment and downstream provisioning; policy-driven grants and connector behavior may need separate follow-up.
+6. Not under a least-privilege access gate. Trace remaining memberships, direct grants and downstream entitlement before expanding.
 
 ## Key terms and phrases
 

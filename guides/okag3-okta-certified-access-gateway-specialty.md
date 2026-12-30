@@ -17,6 +17,8 @@ upcoming_change_checked: 2026-12-23
 
 **Scope and status:** Okta exposes OKAG3 and OKAG1 exam pages for the same credential and does not explain their relationship. This guide maps to OKAG3 as the current detailed page while preserving the identifier discrepancy. Confirm the correct code before registration; do not infer a second credential.
 
+**Current public scope check (December 30, 2026):** [OKAG3 exam](https://certification.okta.com/okag3-okta-certified-access-gateway-specialty-certification-exam) and [study guide](https://certification.okta.com/page/okta-access-gateway-specialty-certification-exam-study-guide) agree on 50 DOMC questions, 90 minutes. Price differs ($75 on listing, $250 in guide), and existing OKAG1/OKAG3 identifier discrepancy remains unresolved. Do not infer the correct price or exam identifier at checkout. Guide weights: planning 10%, installation/initial configuration 6%, configuring gateway 74%, monitoring/troubleshooting 10%. Guide reports no prerequisite certification; **VERIFY CURRENT** actual registration terms and access.
+
 ## Objective map
 
 | Issuer topic area | Study focus |
@@ -70,6 +72,48 @@ Build a short, synthetic case that exercises at least two mapped topics. Record 
 **Scenario:** A legacy application receives a request but cannot identify the user. How do you troubleshoot safely?
 
 **Answer checkpoint:** Trace the request from DNS/TLS through gateway policy, identity assertion and header transformation to the app. Compare synthetic test headers with the expected mapping and verify that user-controlled headers cannot impersonate identity.
+
+## Applied study practice
+
+This is original supplemental practice, not a reproduction of exam tasks, inferred scoring, or evidence of a live configuration. Use only synthetic users and authorized non-production resources. **VERIFY CURRENT** edition, licensing, tenant UI and supported connector/feature behavior before implementation.
+
+### Worked practice: protect a fictional legacy inventory application
+
+A private browser application uses an existing trusted identity header and cannot implement OIDC directly. An Access Gateway may integrate supported legacy apps without requiring the app to become a modern federation client. Its reference architectures cover different network placement and resilience needs. [Reference architectures](https://help.okta.com/oag/en-us/Content/Topics/Access-Gateway/ref-architectures.htm).
+
+~~~text
+User -> published application endpoint -> gateway
+                         gateway <-> Okta authentication/policy
+                         gateway -> private legacy backend
+~~~
+
+Design assumption: prevent untrusted clients from reaching the backend directly or supplying the headers the backend trusts. Validate certificate trust, public/private DNS, backend host/port, connection behavior and required attribute mapping in the authorized test environment. Match the supported application type (header-based versus other documented integrations), not a generic assumption. [Header application setup](https://help.okta.com/oag/en-us/content/topics/access-gateway/add-generic-header-app-oapp.htm).
+
+**Resilience:** Okta's [high-availability overview](https://help.okta.com/oag/en-us/content/topics/access-gateway/about-high-availability.htm) describes an admin node that propagates configuration to workers. Keep configuration state and request handling distinct. Define a health check with both route and backend health; verify that losing one worker does not silently grant access or lose policy enforcement. Availability depends on the whole route, not gateway count alone.
+
+Tabletop: draw two gateway workers, load balancer and private backend; add dependencies for DNS, certificates, identity provider, backend and configuration management. Simulate valid identity, unassigned identity, bad header mapping, unavailable backend and worker outage. Expected: deny unauthorized requests and fail clearly on dependencies; worker failure recovery preserves policy. Keep test records of gateway and backend observations with no live identifiers.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+Original independently authored practice checks added December 30, 2026; no recalled exam questions.
+
+1. A legacy app can only authenticate based on a trusted header. Should the browser send the identity header directly?
+2. A gateway URL reaches Okta successfully but the backend rejects the request. What are the next checks?
+3. Two gateway workers are reachable but both point to one failed backend. Does gateway redundancy restore the app?
+4. A worker has healthy network responses but stale application configuration. What should be checked?
+5. A protected legacy application is accessible via a direct internal shortcut. What architecture risk exists?
+6. Exam listing and study guide disagree on fee. Which should you assume?
+
+### Answer checkpoints
+
+1. No. Establish the trusted gateway/backend boundary and prevent direct or untrusted injection; validate a supported integration pattern.
+2. Verify backend reachability/host, TLS, application mapping and expected identity attribute; correlate gateway and backend evidence.
+3. No. Assess end-to-end dependencies; a shared backend can remain a single point of failure.
+4. Inspect cluster membership/config propagation and approved version; use end-to-end access tests, not only network reachability.
+5. The shortcut may bypass gateway policy. Verify that the backend accepts traffic only through explicitly authorized paths.
+6. Neither resolves the contradiction. Verify current registration terms and code directly before booking.
 
 ## Key terms and phrases
 
