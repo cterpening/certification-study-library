@@ -16,6 +16,7 @@ from urllib.parse import urlencode
 from case_lesson import stage_case, write_index
 from build_guide_diagram import build_diagram, guide_lines
 from study_material import exam_context
+from knowledge_checks import OPT_IN_EXAMS, PRIORITY_VENDORS, render_knowledge_checks
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -830,6 +831,8 @@ def prepare_guide_markdown(markdown: str, exam: dict[str, object]) -> str:
     )
     if exam["code"] == "AB-100":
         markdown = render_ab100_knowledge_checks(markdown)
+    elif exam.get("vendor_id") in PRIORITY_VENDORS or exam["code"] in OPT_IN_EXAMS:
+        markdown = render_knowledge_checks(markdown, str(exam["code"]))
     return markdown
 
 

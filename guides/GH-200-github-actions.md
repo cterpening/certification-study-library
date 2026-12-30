@@ -756,6 +756,19 @@ Track cache hit rate, p50/p95 duration, queue time, failure/retry rate, cancella
 7. A deployment artifact has a valid attestation. What security questions remain unanswered?
 8. After changing the `ubuntu-latest` image, one tool disappears. What should be made explicit in the workflow?
 
+#### Answer checkpoints
+
+Original, independently authored explanations added December 30, 2026. Use this guide’s linked official objective and product references; this targeted study addition is not a full guide or human review.
+
+1. Confirm the workflow YAML is in the repository’s .github/workflows directory on the current default branch and declares a valid schedule. Scheduled runs use that branch; a manual run on another ref is not proof. Check enablement/activity and trigger timing before diagnosing steps. A scheduled run may be delayed.
+2. There are 3 × 4 = 12 original combinations, minus two distinct exclusions, plus one genuinely new combination = 11 jobs. max-parallel: 3 caps concurrent matrix jobs at three (runner availability can reduce this), not the total. Confirm the exact include/exclude expansion.
+3. Declare the one named secret in the called workflow’s workflow_call contract, then map just that secret by name at the caller. Keep token permissions and environment protections narrowly scoped. Avoid passing unrelated credentials through broad inheritance; verify the effective secret and caller boundary.
+4. A privileged follow-on workflow may have different token permissions and secret access, but the downloaded binary is still produced from untrusted input. Treat it as untrusted data, validate provenance and integrity, and avoid executing it in the privileged context; keep write/deploy steps behind a trusted source and reviewed gates.
+5. Token issuance means the GitHub identity federation path began successfully. Verify the Entra federated credential, audience/subject, exchange result and actual Azure principal; inspect Azure RBAC at the resource and any applicable deny or policy for the failed operation. Authentication is not authorization.
+6. Check repository/workflow access to the eligible runner group, runner registration, online/busy state, labels or groups, runner availability and capacity/concurrency limits. A matching label does not guarantee access or available execution capacity.
+7. An attestation can establish trusted provenance for the artifact under the verified attestation policy. It does not establish absence of vulnerabilities, malware or policy violations, acceptable SBOM/license results, correct runtime configuration or authorization to deploy. Verify the digest, trusted workflow, checks and deployment gate.
+8. Pin the runner image or container when appropriate and explicitly install/pin the required tool version or setup action. Record versions and test the image migration; a floating latest label does not guarantee tools remain installed.
+
 ---
 
 ## 11. Hands-on labs

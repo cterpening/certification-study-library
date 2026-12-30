@@ -60,6 +60,17 @@ Link each term to the passage that teaches it. Explain its meaning in this certi
 
 Every guide has exactly one level-one heading for its title. Major guide parts use level-two headings, with level three and level four reserved for nested topics. The website limits the visible right-side table of contents to major level-two sections; search and in-page headings still expose the full detail.
 
+## Scenario checks and exam distinctions
+
+Use the AB-100 pattern as the standard when creating or substantively refreshing a guide. Near the end of the teaching material, before **Key terms and phrases** and **Places to learn**, add **Scenario checks and exam distinctions** when there is enough verified content. Within that section, use **Knowledge checks**, worked **Answer checkpoints**, a distinctions table when meaningful, and a readiness checklist. Existing guides may preserve their numbered headings and anchors; this is a study experience standard, not a forced renumbering.
+
+- Write original questions that test choices, dependencies, troubleshooting, calculations, or application of published objectives. Never use recalled/actual exam questions, exam dumps, copied commercial practice items, or unsupported predictions.
+- Provide a one-to-one, consecutively numbered worked explanation for each question, including why a close alternative is weaker when that matters. State assumptions and units for calculations; do not invent missing facts. Keep source citations in the teaching passage and verify current claims against the official objectives and applicable first-party docs.
+- A short guide is not automatically weak, but a question count or reading-time target does not establish coverage. Where public scope or teaching depth is missing, record the gap and improve the substantive material first. Do not manufacture questions or claim a complete blueprint when information is unavailable.
+- Prefer a simple numbered Markdown question list and an adjacent answer key with exactly matching numbers (or explicit `**Answer:**` per numbered question). If using a table, label the columns `#`, `Question`, and `Answer and reasoning`. Keep prompts and their answer explanations independently readable; avoid duplicate numbering or answers interleaved with unrelated text.
+- On the published site, show the question first and its answer immediately underneath in a closed, native **Show answer** disclosure; learners should not have to scroll to a separate answer list. The source Markdown keeps the authored content. Preserve legacy question/answer headings and deep links. For difficult layouts, keep the original material visible until the pairing can be verified rather than guessing.
+- The initial rollout covers Microsoft (including Azure), GitHub, AWS and Google Cloud. During other vendors’ normal reviewed refreshes, use the same format and opt in the specific exam code in `scripts/knowledge_checks.py` (`OPT_IN_EXAMS`); do not enable an entire unreviewed vendor. Check the generated page, paired numbering, answer text and unaffected anchors. Keep existing content/source review dates and status unless a separate reviewed evidence process warrants changing them.
+
 ## Depth review
 
 Before calling a guide rebaselined, verify that:

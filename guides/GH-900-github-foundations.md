@@ -1847,6 +1847,25 @@ If a teammate sees different results, compare the saved view, filter, iteration 
 
 **Sources for this exercise** · [Quickstart for GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects)
 
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+These original study prompts, added December 30, 2026, use the public objective map and the guide’s linked official product references. They are not recalled exam questions or a comprehensive new content review.
+
+1. **A teammate edits files and commits in a local repository. When do collaborators on GitHub see that change?** After the commit is pushed to an appropriate remote branch. A local commit records history; it does not publish it. Fetch/pull and inspect the remote branch to reconcile other changes.
+2. **A repository needs work reviewed before it reaches main. How do a branch, commit and pull request work together?** A branch isolates work, commits record successive changes, and a pull request proposes merging the branch with review and checks. Enforce required review/checks through effective protection rules.
+3. **A contributor discovers a regression in a shared merged commit. Is rewriting the shared history the default recovery?** No. A revert creates a new reversing commit and preserves history. Use a reviewed change and run tests; coordinate recovery before any intentional history rewrite.
+4. **A private repository has a public issue URL pasted in a chat. Does the URL grant access?** No. Visibility and the recipient’s repository permissions govern access. Review the actual audience and do not infer permission from possession of a link.
+5. **When is an issue, pull request or Discussion the better primary record?** A tracked task or defect belongs in an issue; a proposed change in a pull request; an open-ended community conversation in a Discussion. Link records so the decision and change remain traceable.
+6. **A Projects item is moved to Done while its linked pull request is open. Is the code deployed?** Not from that evidence. Project status is planning information; review the PR, merge, deployment run and acceptance evidence separately.
+7. **What is the difference between a workflow, job, step and action?** A workflow is an event-triggered automation definition, jobs run groups of steps, steps invoke commands or actions, and actions package reusable automation behavior. Check runner and permissions for the job.
+8. **An Actions job passes tests. Which additional evidence confirms the intended release?** Confirm the correct commit and artifact, authorized deployment, target environment and runtime validation. A green test job only establishes the checks it actually executed.
+9. **How do a Codespace and a normal repository differ?** The repository stores and shares versioned work; a Codespace is a configured development environment for work on that repository. Changes still need to be committed and pushed to share them.
+10. **A token is accidentally committed and then removed from the file. What must happen next?** Treat the token as exposed; revoke or rotate it, assess access and history, then coordinate remediation and verify secure storage. Deleting the current line does not revoke a credential or erase prior exposure.
+11. **A repository uses CODEOWNERS. Does this guarantee the owner reviewed the pull request?** No. CODEOWNERS can request the appropriate review; required review rules and effective bypass controls enforce the requirement. Test the protected path.
+12. **A Copilot suggestion compiles. What proves it satisfies the work item?** Inspect the proposed changes, run relevant functional and security checks, compare against the issue acceptance criteria, and obtain appropriate review. Generated code and compilation alone do not establish correctness.
+
 ## Key terms and phrases
 
 **Version control, Git, and GitHub**

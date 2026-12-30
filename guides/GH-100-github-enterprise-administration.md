@@ -554,6 +554,17 @@ Then choose reclaim, reassign, train, repair, or retain. Cost optimization is a 
 
 For each answer, state the scope, subject, authoritative system, enforcement point, exception path, and evidence source.
 
+#### Answer checkpoints
+
+Original, independently authored explanations added December 30, 2026. Use this guide’s linked official objective and product references; this targeted study addition is not a full guide or human review.
+
+1. Verify the correct account and successful SAML session, then organization membership and provisioning (SCIM for the appropriate deployment). Check the IdP group mapping and effective team membership, then the team-to-repository grant, repository role, direct grants and applicable policy. For managed users, inspect SCIM-based team membership rather than assuming ordinary team sync. Test the user’s effective access before changing policy.
+2. Require the production job to reference its protected deployment environment and configure its approval gate, allowed deployment sources and appropriate bypass policy. Branch review governs changes entering a branch; environment approval governs the deployment action. Verify the reviewer and deployment evidence, not just the successful build.
+3. Require code-owner approval for the affected paths through CODEOWNERS plus the enforcing pull-request ruleset or branch protection, and limit bypass permissions where policy requires. A passing CodeQL status checks scanning, not reviewer approval. Test both an ordinary contributor and any authorized bypass path.
+4. Evaluate an installed GitHub App with selected repositories, explicitly scoped permissions and short-lived installation credentials. Review the application owner, requested access and webhook events, organizational approval, token lifecycle, audit visibility and revocation. A user-scoped OAuth grant is not automatically suitable for a service integration.
+5. A label routes eligible jobs; it does not establish access isolation or trust. Restrict production runner groups to authorized repositories/workflows; keep untrusted fork-PR execution separate from production credentials and networks, ideally with disposable isolated runners. Review event permissions and verify a denied-path test.
+6. Confirm the observation window, entitlement and account identity, incident/on-call role, seasonal or emergency duties, required readiness, alternatives and manager/owner decision. Low activity is a signal, not authorization to remove emergency capability. Retain an auditable decision and restoration path.
+
 ---
 
 ## 11. Deployment and operations playbooks

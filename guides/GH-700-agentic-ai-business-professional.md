@@ -133,6 +133,21 @@ On Friday a teammate used Copilot CLI to draft a release summary. On Monday the 
 
 **Check your reasoning** · [CLI session history](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/chronicle) · [CLI rollback limits](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/roll-back-changes) · [Commands by client](https://docs.github.com/en/copilot/reference/chat-cheat-sheet)
 
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+These original study prompts, added December 30, 2026, use the public objective map and the guide’s linked official product references. They are not recalled exam questions or a comprehensive new content review.
+
+1. **The business team asks for a shared delivery tracker. Why connect Project items to issues and pull requests?** The Project organizes status, owners and work across linked records; the issue documents the task, and the PR tracks the proposed change and review. Trace delivery claims to the authoritative records.
+2. **A Project view reports a task as Done, but the linked pull request is still awaiting review. What should the weekly brief say?** Report the disagreement and distinguish planning status from merged or delivered work. Cite both records and ask the owner to resolve the status rather than invent completion.
+3. **A Copilot draft lacks the source for a delivery date. What should you change in the prompt?** Name the intended audience and result, supply approved records and their dates, require source-backed statements, and ask the system to mark missing evidence or conflicting inputs rather than guess.
+4. **A reusable instruction and a tool integration solve different problems. How do you distinguish them?** Instructions or a reusable skill can guide recurring work; the integration gives an approved way to retrieve or propose actions against a system. Verify access and outputs separately; guidance does not grant authority.
+5. **A weekly agentic workflow can draft a report or directly send it to customers. Which should it do before the business owner approves?** Produce a reviewable draft from authorized sources, note unresolved evidence and stop at the publication gate. Keep outbound-write authority behind the named human decision and record the approval.
+6. **The same workflow runs twice after an interrupted request. Which evidence avoids publishing the brief twice?** Use a stable work identifier, durable status and recorded publication outcome. Reconcile the target before retrying, distinguish an unknown outcome from a confirmed failure, and escalate if uncertain.
+7. **An agent recommends changing a project milestone. What are the appropriate validation and authority checks?** Check relevant source issues, dependencies, owners and affected communication, then let an authorized person approve the proposed change. Retain the original and revised assumptions and verify the resulting record.
+8. **The report is accurate for one team. What must a broader pilot measure before rollout?** Measure adoption, correctness, source coverage, correction effort, time saved, operational cost and authorization behavior on representative teams. Confirm human ownership and stop conditions before scaling.
+
 ## Key terms and phrases
 
 **Organize the work before asking for a summary**

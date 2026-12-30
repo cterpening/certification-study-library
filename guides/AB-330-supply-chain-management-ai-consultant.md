@@ -138,6 +138,21 @@ A distributor orders five cases of parts. One case contains twelve each. The war
 
 **Check your reasoning** · [Warehouse units](https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/unit-measure-stocking-policies) · [Finite capacity](https://learn.microsoft.com/en-us/dynamics365/supply-chain/master-planning/planning-optimization/finite-capacity) · [Subcontracting](https://learn.microsoft.com/dynamics365/supply-chain/production-control/subcontracting) · [Wave labels](https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/configure-wave-label-printing)
 
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+These original study prompts, added December 30, 2026, use the public objective map and the guide’s linked official product references. They are not recalled exam questions or a comprehensive new content review.
+
+1. **A factory already uses a product in one legal entity and needs to purchase it in another. What must be confirmed before creating supply?** Release the correct product/variant to the target company and confirm dimensions, tracking, lifecycle, unit of measure, cost and applicable BOM/formula and procurement settings. Shared definition alone does not establish company-specific readiness.
+2. **Master planning proposes a purchase although an existing supply order is expected. Should the consultant immediately firm the proposal?** No. Inspect demand pegging, item coverage, working calendars, time fences, lead time and existing supply dates first. Firm the planned order only after validating its quantity, date and applicable planning assumptions.
+3. **Put-away fails after inbound receipt. What is the distinction between a warehouse work template and a location directive?** The work template defines tasks/work lines; the location directive determines eligible picking/putting locations. Verify creation of work, work-line criteria, warehouse, location capacity/status and inventory dimensions before changing configuration.
+4. **A supplier ships 80 of 120 ordered units, and ten of those received are blocked for inspection. Assuming no other inventory, how many are usable and still unreceived?** 70 usable units and 40 remaining unreceived. Blocked stock is included in the received 80. A supplier’s promised date is not a receipt; verify quality disposition and actual arrivals before changing a customer commitment.
+5. **A customer needs 90 units today but the eligible stock is 70. What do ATP and CTP help the planner assess?** There is a 20-unit immediate availability gap under the scenario assumptions. ATP considers available supply; CTP additionally considers material availability, capacity and timing. Validate the promise against relevant planning setup, reservations and confirmed dates.
+6. **A production order is reported as finished. Does that alone prove the order is ended and its costs finalized?** No. Reporting finished output updates finished inventory; ending an order follows applicable actual-cost processing. Reconcile materials, resource labor, quantities, scrap and costing evidence before closure.
+7. **A buyer is comparing offers from two suppliers and one has an established purchase agreement. Which purchasing documents serve different purposes?** A requisition establishes an internal need, an RFQ requests and compares vendor offers, a purchase agreement defines continuing terms, and a PO records the specific transaction. Apply the relevant sourcing policy and approval workflow before issuing or changing the order.
+8. **An AI-generated procurement summary proposes a supplier delivery-date change. Is the summary sufficient evidence to accept it?** No. Check the proposed change against the vendor message, confirmed order, purchasing policy and downstream demand; assess inventory and customer impact. The authorized buyer owns the change decision. Verify current agent availability and enabled capabilities rather than assuming preview or licensed behavior.
+
 ## Key terms and phrases
 
 **From purchase request to supplier delivery**
