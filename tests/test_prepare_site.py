@@ -13,6 +13,30 @@ import prepare_site  # noqa: E402
 
 
 class SitePreparationTests(unittest.TestCase):
+    def test_ab100_knowledge_checks_pair_all_original_questions_and_answers(self):
+        guide = (ROOT / "guides/AB-100-agentic-ai-business-solutions-architect.md").read_text(
+            encoding="utf-8"
+        )
+        section = guide.split("### Knowledge checks\n\n", 1)[1].split(
+            "### Distinctions to explain without notes", 1
+        )[0]
+        questions = re.findall(r"(?m)^(\d+)\. (.+)$", section)
+        answers = dict(re.findall(r"(?m)^\| (\d+) \| (.+?) \|$", section))
+        prepared = prepare_site.render_ab100_knowledge_checks(guide)
+        self.assertEqual(len(questions), 26)
+        self.assertEqual(len(answers), len(questions))
+        self.assertEqual(prepared.count('??? question "Show answer for question '), len(questions))
+        self.assertIn('<a id="answer-checkpoints"></a>', prepared)
+        for n, question in questions:
+            self.assertIn(
+                f'**{n}.** {question}\n\n??? question "Show answer for question {n}"\n    {answers[n]}',
+                prepared,
+            )
+        self.assertEqual(guide.split("### Distinctions to explain without notes", 1)[1],
+                         prepared.split("### Distinctions to explain without notes", 1)[1])
+        broken = guide.replace("| 26 | Record the shared-tool", "| 25 | Record the shared-tool", 1)
+        self.assertEqual(prepare_site.render_ab100_knowledge_checks(broken), broken)
+
     def test_catalog_paths_include_identifiers_and_availability_limits(self):
         paths = prepare_site.read_json(ROOT / "config/provider-paths.json")
         vendors = prepare_site.read_json(ROOT / "data/vendors.json")["vendors"]
