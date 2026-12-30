@@ -102,13 +102,104 @@ The current path highlights `SELECT` without `FROM`, SQL `BOOLEAN`, enhanced `DE
 7. Use `MERGE`, a multitable insert, a hierarchy, and an eligible flashback query in a disposable database.
 8. Create least-privilege users/roles and test allowed and denied access in SQL Developer and SQL*Plus.
 
+## Applied scenario and distinctions
+
+### Predict result rows before writing a query
+
+A small fictional library stores members (member ID), loans (loan ID, member ID, fee), and book titles. Members 1, 2 and 3 exist; member 1 has fees 10 and 20, member 2 has one loan with a NULL fee, and member 3 has no loans. Before selecting a function or join, state the intended output grain: one row per loan, one per member, or one overall result. Use [Oracle SQL Language Reference](https://docs.oracle.com/en/database/oracle/oracle-database/26/sqlrf/index.html) to confirm syntax and 26ai behavior.
+
+For one row per member with loan counts, start from members and left-join loans on their member IDs. Group by member ID; count the non-null loan ID, not every joined row. COUNT(*) would count the unmatched placeholder for member 3, and COUNT(fee) would omit the actual loan with a NULL fee. SUM ignores null fees, and returns NULL for groups with no non-null values. If the business explicitly defines missing fees as zero in a report, COALESCE can present that result; preserve the underlying missing-value distinction in the data.
+
+| Requirement | SQL approach to explain |
+|---|---|
+| Include all members, even without loans | LEFT OUTER JOIN starting from members |
+| Restrict groups by aggregated values | HAVING, after grouping |
+| Preserve duplicates across two compatible result sets | UNION ALL, rather than UNION |
+| Enforce a unique business relationship | Appropriate constraint, not just a query filter |
+
+### Distinctions to explain without notes
+
+- Output grain versus source-table grain; null value versus absent row versus zero.
+- WHERE row filter versus HAVING group filter; COUNT(*) versus COUNT(expression).
+- UNION versus UNION ALL; transaction rollback versus compensating committed transaction; permissions versus query behavior.
+
 ## Original readiness checks
 
-1. Database versus instance? 2. What guarantees order? 3. Why does `= NULL` fail? 4. `WHERE` versus `HAVING`? 5. Aggregate null behavior? 6. Why use explicit conversion? 7. `CASE` versus `DECODE` portability? 8. Inner versus outer join? 9. Accidental Cartesian symptom? 10. Scalar-subquery cardinality? 11. `EXISTS` question? 12. `NOT IN` null risk? 13. Set-operator alignment? 14. `UNION` versus `UNION ALL`? 15. Primary versus unique constraint? 16. Foreign-key purpose? 17. Index tradeoff? 18. View versus table? 19. Sequence property? 20. Commit versus savepoint? 21. DDL transaction concern? 22. `MERGE` purpose? 23. Flashback query dependency? 24. System versus object privilege? 25. Role benefit? 26. Which 26ai features are named? 27. What remains unpublished? 28. What proves readiness?
+1. Database versus instance?
+2. What guarantees order?
+3. Why does `= NULL` fail?
+4. `WHERE` versus `HAVING`?
+5. Aggregate null behavior?
+6. Why use explicit conversion?
+7. `CASE` versus `DECODE` portability?
+8. Inner versus outer join?
+9. Accidental Cartesian symptom?
+10. Scalar-subquery cardinality?
+11. `EXISTS` question?
+12. `NOT IN` null risk?
+13. Set-operator alignment?
+14. `UNION` versus `UNION ALL`?
+15. Primary versus unique constraint?
+16. Foreign-key purpose?
+17. Index tradeoff?
+18. View versus table?
+19. Sequence property?
+20. Commit versus savepoint?
+21. DDL transaction concern?
+22. `MERGE` purpose?
+23. Flashback query dependency?
+24. System versus object privilege?
+25. Role benefit?
+26. Which 26ai features are named?
+27. What remains unpublished?
+28. What proves readiness?
+29. Using the sample, what loan counts should the grouped result return for member IDs 1, 2 and 3 when counting the loan ID?
+30. Why would COUNT(*) produce a misleading loan count for member 3 after a left join?
+31. How can a WHERE condition on the optional loans table accidentally exclude members who have no loans?
+32. To retain only members with more than one loan after aggregation, what filter stage is appropriate?
+33. A small query must combine duplicates intentionally from two similar datasets. Which set operator preserves them?
+34. An operator updates a fee incorrectly and detects it before committing. Which transaction action is appropriate, and why is a compensating UPDATE unnecessary here?
+35. A query includes a scalar subquery that may return several rows for one member. What problem must be resolved before assuming a valid result?
+36. An administrator wants to permit analysts to read a report without granting unrestricted access to underlying data. What design can help separate these permissions?
 
 ### Answer guide
 
-1. Persistent files/logical structures versus memory/processes managing them. 2. Explicit `ORDER BY`. 3. Comparison is unknown; use `IS NULL`. 4. Filter rows before grouping versus groups after aggregation. 5. Most ignore nulls; count variants and empty sets differ. 6. Avoid session-dependent implicit behavior. 7. Standard flexible expression versus Oracle-specific compatibility function. 8. Return matches only versus preserve one/both sides. 9. Unexpected row multiplication. 10. At most one row. 11. Whether any matching row exists. 12. A null can make the predicate unknown. 13. Same number and compatible types by position. 14. Deduplicate versus retain duplicates. 15. One identifying key/not-null versus alternative uniqueness semantics. 16. Enforce referenced relationship. 17. Faster access/constraint support versus storage and DML maintenance. 18. Stored query interface versus stored rows. 19. Independent value generator with possible gaps. 20. End transaction versus partial rollback marker. 21. Implicit commit boundaries. 22. Conditional insert/update from a source. 23. Available undo/history and privilege. 24. Class of action versus action on a specific object. 25. Reusable managed grant set. 26. `SELECT` without `FROM`, `BOOLEAN`, enhanced `DEFAULT ON NULL`, and JSON use. 27. Weights, count, and score. 28. Correct pre-execution reasoning and repeatable SQL results under changed data/null/session conditions.
+1. Persistent files/logical structures versus memory/processes managing them.
+2. Explicit `ORDER BY`.
+3. Comparison is unknown; use `IS NULL`.
+4. Filter rows before grouping versus groups after aggregation.
+5. Most ignore nulls; count variants and empty sets differ.
+6. Avoid session-dependent implicit behavior.
+7. Standard flexible expression versus Oracle-specific compatibility function.
+8. Return matches only versus preserve one/both sides.
+9. Unexpected row multiplication.
+10. At most one row.
+11. Whether any matching row exists.
+12. A null can make the predicate unknown.
+13. Same number and compatible types by position.
+14. Deduplicate versus retain duplicates.
+15. One identifying key/not-null versus alternative uniqueness semantics.
+16. Enforce referenced relationship.
+17. Faster access/constraint support versus storage and DML maintenance.
+18. Stored query interface versus stored rows.
+19. Independent value generator with possible gaps.
+20. End transaction versus partial rollback marker.
+21. Implicit commit boundaries.
+22. Conditional insert/update from a source.
+23. Available undo/history and privilege.
+24. Class of action versus action on a specific object.
+25. Reusable managed grant set.
+26. `SELECT` without `FROM`, `BOOLEAN`, enhanced `DEFAULT ON NULL`, and JSON use.
+27. Weights, count, and score.
+28. Correct pre-execution reasoning and repeatable SQL results under changed data/null/session conditions.
+29. Member 1 has 2, member 2 has 1, member 3 has 0. Count a non-null unique loan identifier to represent actual matches.
+30. The outer join preserves the member row with nulls for absent loan columns. COUNT(*) counts that resulting row even though there is no loan.
+31. A WHERE predicate such as loan.fee > 0 rejects the null-extended row because the condition is not true. Place an appropriate optional-side match criterion in the ON clause when the requirement is to retain all members; distinguish that from a genuine requirement to exclude them.
+32. HAVING COUNT(loan_id) > 1, because this predicate evaluates the grouped aggregate rather than individual input rows.
+33. UNION ALL, assuming compatible column counts and types. UNION eliminates duplicates and therefore changes the multiset result.
+34. Roll back the uncommitted change (or roll back to an appropriate savepoint). The change is not yet committed; issuing another update instead can introduce additional errors.
+35. A scalar subquery must produce at most one row. Correlate by a unique relationship, aggregate according to the actual requirement, or intentionally use a multirow construct; do not hide a cardinality error by arbitrarily selecting any row.
+36. Define a controlled view that exposes only permitted fields/rows as appropriate, grant access to the view through scoped privilege or role, and test both allowed and denied queries. Do not grant all underlying table privileges by default.
 
 ## Readiness checklist
 

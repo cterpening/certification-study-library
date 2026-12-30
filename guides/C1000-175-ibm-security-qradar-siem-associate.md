@@ -104,13 +104,87 @@ Roles grant capabilities; security profiles scope data. Authentication proves id
 7. Inspect asset records and reconcile an intentionally conflicting identity/vulnerability input.
 8. Build a report/dashboard, test a constrained user, trigger a safe notification, and document troubleshooting.
 
+## Applied scenario and distinctions
+
+### Follow a defensive investigation from evidence to closure
+
+A fictional lab produces a sequence of synthetic authentication failures followed by a success from an expected test host. QRadar events describe discrete records; flows summarize observed communications. A correlation rule can evaluate a pattern and create or contribute to an offense, but the offense is an investigation object, not a verdict. Use the [QRadar SIEM V7.5 documentation](https://www.ibm.com/docs/en/qsip/7.5) to review Log Activity, Network Activity, Assets, rules and offense investigation. Do not send real logs to a study lab.
+
+A reasonable workflow is to identify the offense's time range and source, check the contributing events, compare normalized values to authorized synthetic source records, then inspect related flow and asset context. Filter relevant searches by known timestamps, identifiers and scope; avoid assuming that an empty result proves nothing happened. Document the analyst's conclusion, evidence, owner and any uncertainty before closure. A recurring authorized pattern might justify reviewed tuning instead of repeatedly closing similar offenses.
+
+| Evidence object | Question it helps answer |
+|---|---|
+| Event | Which record was emitted/received, by which source and when? |
+| Flow | Which communicating endpoints and traffic summary were observed? |
+| Rule/building block | What matching or reusable logic contributed? |
+| Offense | What correlated activity is queued for investigation? |
+| Asset | What context is known about the systems involved? |
+
+### Distinctions to explain without notes
+
+- Event versus flow versus offense; observed activity versus confirmed security incident.
+- Building block versus detecting rule; search output versus absence of activity.
+- Asset context versus event payload; functional role versus authorized data scope.
+
 ## Original readiness checks
 
-1. Event versus flow? 2. Collection versus correlation? 3. Console role? 4. Why check time range first? 5. Extension risk? 6. Rule versus building block? 7. Local versus global correlation? 8. What creates offense value? 9. Why preserve closing notes? 10. Filter versus grouped result? 11. Why inspect raw events? 12. Asset-source risk? 13. Report versus dashboard? 14. DSM purpose? 15. Custom property purpose? 16. Network hierarchy effect? 17. Role versus security profile? 18. Authentication versus authorization? 19. First response to a system notification? 20. What proves source onboarding?
+1. Event versus flow?
+2. Collection versus correlation?
+3. Console role?
+4. Why check time range first?
+5. Extension risk?
+6. Rule versus building block?
+7. Local versus global correlation?
+8. What creates offense value?
+9. Why preserve closing notes?
+10. Filter versus grouped result?
+11. Why inspect raw events?
+12. Asset-source risk?
+13. Report versus dashboard?
+14. DSM purpose?
+15. Custom property purpose?
+16. Network hierarchy effect?
+17. Role versus security profile?
+18. Authentication versus authorization?
+19. First response to a system notification?
+20. What proves source onboarding?
+21. A database audit record describes a successful login, while flow data describes the associated network conversation. Why can both be useful?
+22. A rule matches repeated authorized failed logins in a test, creating an offense. Does that prove the user acted maliciously?
+23. A reusable group of match conditions is referenced by several rules. Why would a change require checking multiple use cases?
+24. A search returns no results for a host in a five-minute range. What should be checked before concluding that no activity occurred?
+25. A dashboard counts records grouped by source. Does a large record count necessarily imply a more severe security incident?
+26. An analyst can open the relevant UI but cannot view data from another domain. Is this necessarily a system error?
+27. An investigator discovers a field parsed incorrectly in a synthetic source event. How should that affect the investigation?
 
 ### Answer guide
 
-1. Discrete log record versus network-conversation summary. 2. Receive/normalize data versus evaluate related evidence. 3. Central management/UI and coordinated processing role. 4. Wrong time scope invalidates apparent absence or volume. 5. Permissions, compatibility, resources, health, and supply chain. 6. Detection/response logic versus reusable test set. 7. One processor's data versus cross-processor context. 8. Correlated evidence plus trustworthy context. 9. Auditable disposition and future tuning evidence. 10. Row restriction versus aggregation. 11. To validate parsing and source meaning. 12. Stale/conflicting identity or vulnerability context. 13. Scheduled/distributed output versus live operational view. 14. Normalize vendor payloads. 15. Extract additional searchable values. 16. Locality, direction, relevance, scoping, and rules. 17. Capabilities versus data scope. 18. Identity proof versus permitted action. 19. Record host, component, time, severity, dependencies, and evidence. 20. Representative messages arrive, parse, timestamp, scope, search, and correlate correctly.
+1. Discrete log record versus network-conversation summary.
+2. Receive/normalize data versus evaluate related evidence.
+3. Central management/UI and coordinated processing role.
+4. Wrong time scope invalidates apparent absence or volume.
+5. Permissions, compatibility, resources, health, and supply chain.
+6. Detection/response logic versus reusable test set.
+7. One processor's data versus cross-processor context.
+8. Correlated evidence plus trustworthy context.
+9. Auditable disposition and future tuning evidence.
+10. Row restriction versus aggregation.
+11. To validate parsing and source meaning.
+12. Stale/conflicting identity or vulnerability context.
+13. Scheduled/distributed output versus live operational view.
+14. Normalize vendor payloads.
+15. Extract additional searchable values.
+16. Locality, direction, relevance, scoping, and rules.
+17. Capabilities versus data scope.
+18. Identity proof versus permitted action.
+19. Record host, component, time, severity, dependencies, and evidence.
+20. Representative messages arrive, parse, timestamp, scope, search, and correlate correctly.
+21. They provide distinct views of the same activity: an application/security record and an observed network communication summary. Correlate source, time and endpoint while accounting for different collection coverage.
+22. No. An offense prioritizes investigation of matching activity. Confirm source fidelity, asset/user context and authorized behavior before reaching a conclusion or proposing containment.
+23. A shared building block can influence several detections. Test each dependent rule against positive and negative cases in an authorized setting; change only the intended logic.
+24. Time zone and time window, source delivery and collection, data-access scope, field normalization, filter accuracy and retention. Missing search evidence can reflect collection or query gaps.
+25. No. Count describes volume, not business impact, asset criticality or corroborated intent. Examine the relevant event types, offense context and source quality.
+26. Not necessarily. Role permits actions while the security profile and assigned domain govern visibility. Respect authorized scope; do not widen access simply because a query returned nothing.
+27. Treat downstream results using that field with uncertainty. Validate the raw and normalized record, identify the affected source/parser and escalate the data quality issue before relying on the field or recalibrating rule logic.
 
 ## Readiness checklist
 

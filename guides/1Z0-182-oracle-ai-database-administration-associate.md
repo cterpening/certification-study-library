@@ -107,13 +107,102 @@ The path expects awareness of current Oracle AI Database architecture and enhanc
 7. Move synthetic data with SQL*Loader, an external table, and Data Pump; reconcile objects and rows.
 8. Investigate a controlled SQL slowdown using waits, plans, AWR/ADDM/advisor evidence, and a rollback-ready test.
 
+## Applied scenario and distinctions
+
+### Diagnose scope and recoverability before responding
+
+A database administrator supports two fictional PDBs in a single CDB. A reporting service begins failing after a maintenance window. Before assuming an instance failure, determine the service name, listener/connectivity, target container, PDB open state and application privileges. The root container being available is not evidence that the application's PDB service is usable. The [Oracle AI Database Administrator's Guide](https://docs.oracle.com/en/database/oracle/oracle-database/26/admin/index.html) provides the 26ai administration reference; keep exact command and release details aligned to the authorized environment.
+
+Separately, suppose a data-loss rehearsal has a usable backup taken at 01:00 and recoverable redo through 09:43. The declared loss tolerance is 15 minutes, and the failure occurred at 09:50. Recovering through 09:43 implies a seven-minute data gap if that point is successfully reachable, within the hypothetical target. This alone does not establish the RTO; measure restoration, recovery, validation and reopening of the intended service. A backup listing is not a restore test. Protect backup and redo retention, access, copies and recovery authorization.
+
+| Failure clue | Investigate |
+|---|---|
+| Connection refused | Listener/service registration, network path, target connect descriptor |
+| Connection succeeds, object unavailable | Container, object owner/schema, role/privilege and object status |
+| Report suddenly slower | Workload/time period, SQL plan, wait and resource evidence before tuning |
+| Backup job succeeded | Backup integrity and restore/recovery test, including dependencies |
+
+### Distinctions to explain without notes
+
+- Instance versus database versus CDB/PDB service; listener reachability versus SQL privilege.
+- Undo/read consistency versus redo/physical recovery; logical export versus RMAN recoverability.
+- Successful backup job versus tested business recovery; estimated RPO versus measured RTO.
+
 ## Original readiness checks
 
-1. Database versus instance? 2. Startup phases? 3. Listener versus service? 4. CDB root versus PDB? 5. Common versus local user? 6. Why verify container? 7. Tablespace versus datafile? 8. Temporary-space role? 9. Undo's three uses? 10. Autoextend risk? 11. System versus object privilege? 12. Role versus profile? 13. Unified versus FGA focus? 14. Backup versus restore proof? 15. Full versus incremental? 16. Restore versus recover? 17. Point-in-time consequence? 18. SQL*Loader control file? 19. External table role? 20. Data Pump directory object? 21. Why reconcile counts? 22. AWR versus ADDM? 23. Tuning Advisor caution? 24. Automated-maintenance window? 25. Resource-plan purpose? 26. What must be version-verified? 27. What remains unpublished? 28. What proves readiness?
+1. Database versus instance?
+2. Startup phases?
+3. Listener versus service?
+4. CDB root versus PDB?
+5. Common versus local user?
+6. Why verify container?
+7. Tablespace versus datafile?
+8. Temporary-space role?
+9. Undo's three uses?
+10. Autoextend risk?
+11. System versus object privilege?
+12. Role versus profile?
+13. Unified versus FGA focus?
+14. Backup versus restore proof?
+15. Full versus incremental?
+16. Restore versus recover?
+17. Point-in-time consequence?
+18. SQL*Loader control file?
+19. External table role?
+20. Data Pump directory object?
+21. Why reconcile counts?
+22. AWR versus ADDM?
+23. Tuning Advisor caution?
+24. Automated-maintenance window?
+25. Resource-plan purpose?
+26. What must be version-verified?
+27. What remains unpublished?
+28. What proves readiness?
+29. One PDB cannot accept application connections, but the instance and CDB root are running. Why is instance restart not the first diagnostic?
+30. A newly assigned DBA has permission to connect but not to perform a specific operation in the target PDB. Which scope distinction matters?
+31. A report query must preserve a consistent view while other sessions change rows. Why is undo relevant, and why is it not a replacement for recoverable backups?
+32. In the recovery example, what is the estimated data-loss window and does it meet the 15-minute RPO?
+33. A full backup succeeded, but the recovery team cannot access the necessary archived redo. Can it claim point-in-time recovery capability to an arbitrary later time?
+34. A Data Pump import is proposed as the sole way of recovering an entire damaged database. Why should an administrator distinguish logical movement from physical recovery?
+35. A DBA sees an expensive SQL statement and a stale statistics concern. How should evidence inform the next step before broad parameter changes?
 
 ### Answer guide
 
-1. Persistent logical/physical data versus memory/processes managing it. 2. Nomount, mount, open. 3. Connection endpoint process versus registered workload identity. 4. Multitenant system container versus isolated user workload container. 5. Cross-container identity versus PDB-scoped identity. 6. Avoid changing the wrong scope. 7. Logical allocation versus physical file. 8. Work areas for sorts/hashes and temporary results. 9. Rollback, read consistency, eligible flashback. 10. Unbounded storage consumption. 11. Class of action versus action on an object. 12. Grant collection versus password/resource limits. 13. Broad unified policy records versus conditional object access. 14. Job completion versus tested recoverability. 15. Baseline blocks versus blocks changed since a level. 16. Copy files back versus apply redo to consistency. 17. Later changes may be lost and coordination is required. 18. Maps input fields and load behavior. 19. Query external data through table metadata. 20. Server-side filesystem/object access authorization. 21. Detect omissions, duplicates, rejects, or transforms. 22. Captured workload history versus analysis/recommendation. 23. Test applicability, benefit, cost, and regression. 24. Governed schedule for automatic tasks. 25. Allocate/cap resources among consumers. 26. Feature, edition/service, license/availability, compatibility, and container scope. 27. Weights, count, and score. 28. Correct scoped operations plus tested connection, privilege, backup/recovery, movement, and tuning evidence.
+1. Persistent logical/physical data versus memory/processes managing it.
+2. Nomount, mount, open.
+3. Connection endpoint process versus registered workload identity.
+4. Multitenant system container versus isolated user workload container.
+5. Cross-container identity versus PDB-scoped identity.
+6. Avoid changing the wrong scope.
+7. Logical allocation versus physical file.
+8. Work areas for sorts/hashes and temporary results.
+9. Rollback, read consistency, eligible flashback.
+10. Unbounded storage consumption.
+11. Class of action versus action on an object.
+12. Grant collection versus password/resource limits.
+13. Broad unified policy records versus conditional object access.
+14. Job completion versus tested recoverability.
+15. Full backup is not the baseline for an RMAN incremental strategy; level 0 has the same data content as full but serves as incremental base. Level 1 backs up changed blocks, differential or cumulative.
+16. Copy files back versus apply redo to consistency.
+17. Later changes may be lost and coordination is required.
+18. Maps input fields and load behavior.
+19. Query external data through table metadata.
+20. Server-side filesystem/object access authorization.
+21. Detect omissions, duplicates, rejects, or transforms.
+22. Captured workload history versus analysis/recommendation.
+23. Test applicability, benefit, cost, and regression.
+24. Governed schedule for automatic tasks.
+25. Allocate/cap resources among consumers.
+26. Feature, edition/service, license/availability, compatibility, and container scope.
+27. Weights, count, and score.
+28. Correct scoped operations plus tested connection, privilege, backup/recovery, movement, and tuning evidence.
+29. An instance can run while a specific PDB is closed, its service unavailable or its access/network configuration incorrect. Inspect the targeted service and container first; restarting the shared instance could interrupt unaffected PDBs.
+30. Authentication does not grant every privilege, and root/container policy is distinct from local PDB authorization. Confirm the current container, identity and effective grants for the exact intended operation.
+31. Undo supports consistent read and transaction reversal within its applicable retention/availability. It is not a durable independent recovery strategy for datafile loss or wider failures; backups and redo are separate recovery inputs.
+32. 09:50 minus 09:43 = 7 minutes, within the specified 15 minutes if the recovery point and underlying evidence hold. RTO must still be measured by returning a usable service.
+33. No. The available recovery chain and retained records constrain the chosen recovery point. Verify backup and redo coverage, accessibility and an authorized test before declaring a target attainable.
+34. Data Pump transfers logical database objects/data. RMAN-based physical backup and recovery address different failure modes and recovery requirements. Choose based on scope, data consistency and measured objectives; one tool is not a universal replacement.
+35. Establish the affected execution, plan, observed waits and workload baseline; check whether statistics or SQL/design changes are justified. Use advisors and diagnostics as evidence subject to licensing/authorization, validate interventions in an approved environment, and avoid arbitrary global tuning.
 
 ## Readiness checklist
 

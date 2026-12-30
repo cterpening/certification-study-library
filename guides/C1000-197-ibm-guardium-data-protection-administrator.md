@@ -95,13 +95,86 @@ Maintain appliances and agents with compatibility checks, backups, prechecks, co
 7. Create a reconciled report, alert workflow, and investigation record from generated activity.
 8. Stage a broken communication or capacity symptom, diagnose it, collect evidence, repair, and verify recovery.
 
+## Applied scenario and distinctions
+
+### Verify coverage from the data source to the audit report
+
+A fictional regulated-data lab has multiple database environments monitored by Guardium Data Protection v12.x. A central manager coordinates configuration, collectors receive monitored activity, and aggregation can consolidate evidence for reporting. Central configuration success does not prove the monitored transaction was captured, nor does an empty aggregate report prove inactivity. Use the registered [Guardium v12.x product documentation](https://www.ibm.com/docs/en/gdp/12.x) and [Guardium Data Protection Fundamentals](https://www.ibm.com/training/course/guardium-data-protection-fundamentals-8G103G) as references; the latter is training, not the exam blueprint.
+
+Design a verification path: create a synthetic database transaction; confirm that the authorized monitoring method observes it; check relevant policy matching and the collector's record; confirm aggregation/import timing and report visibility for the approved reviewer. Use canary data and synthetic identities. Policy changes should have a defined goal, positive/negative test cases, a rollback owner and evidence that sensitive values are not exposed through logs. Blocking or another disruptive action requires documented prerequisites, entitlement and authorization; use detection-only paper reasoning until validated in a disposable environment.
+
+| Observation | First distinction |
+|---|---|
+| Central policy distributed | Configuration evidence, not proof of local capture |
+| Collector has the record but aggregate does not | Aggregation/import timing, scope or transfer issue |
+| Report includes a forbidden data field | Reporting/export exposure even if monitoring works |
+| Assessment identifies vulnerable configuration | A finding requiring review and remediation, not proof of observed access |
+
+### Distinctions to explain without notes
+
+- Central management versus collector versus aggregation; policy distribution versus observed matching event.
+- Vulnerability assessment versus activity monitoring; detection versus disruptive enforcement.
+- Report generation versus evidence completeness; data retention versus report visibility.
+
 ## Original readiness checks
 
-1. Collector versus aggregator? 2. Monitoring-method decision? 3. Why model peak load? 4. What proves an agent works? 5. Group risk? 6. Integration credential principle? 7. Discovery versus classification? 8. Vulnerability finding next step? 9. CAS purpose? 10. Why policy order matters? 11. What should policy testing include? 12. Why version policies? 13. What makes a report defensible? 14. Why throttle alerts? 15. Dashboard conclusion requirement? 16. Which health trends matter? 17. Maintenance sequencing concern? 18. First troubleshooting baseline? 19. Why protect support bundles? 20. What proves recovery?
+1. Collector versus aggregator?
+2. Monitoring-method decision?
+3. Why model peak load?
+4. What proves an agent works?
+5. Group risk?
+6. Integration credential principle?
+7. Discovery versus classification?
+8. Vulnerability finding next step?
+9. CAS purpose?
+10. Why policy order matters?
+11. What should policy testing include?
+12. Why version policies?
+13. What makes a report defensible?
+14. Why throttle alerts?
+15. Dashboard conclusion requirement?
+16. Which health trends matter?
+17. Maintenance sequencing concern?
+18. First troubleshooting baseline?
+19. Why protect support bundles?
+20. What proves recovery?
+21. A central manager shows a policy successfully deployed, but no synthetic database activity appears. What evidence should be checked next?
+22. A collector has the expected event, but a consolidated report lacks it. Which stage is likely implicated?
+23. A team wishes to monitor access to sensitive records without retaining the actual values unnecessarily. What design principles should guide collection and reporting?
+24. An administrator plans to enable a policy action that can interrupt access. What must be verified before deployment?
+25. A vulnerability assessment detects a misconfiguration; database activity monitoring currently shows no suspicious transaction. What is the distinction?
+26. An auditor needs read-only access to one set of compliance reports, not policy editing or unrelated data. How should access be verified?
+27. A scheduled report completed during a collector outage and contains zero matching records. Can the auditor conclude no prohibited activity occurred?
 
 ### Answer guide
 
-1. Activity collection/evaluation versus combined data/reporting role. 2. Visibility, platform support, path, overhead, security, resiliency, and operations. 3. Average load hides bursts and backlog risk. 4. End-to-end observed/tested activity, policy, reports, buffering, and health. 5. Wrong membership can change policy/report/admin scope. 6. Least privilege with owned rotation. 7. Systems versus sensitive content. 8. Prioritize, assign, remediate/except, and retest. 9. Detect selected configuration changes. 10. Earlier matches/actions can affect later evaluation. 11. Normal, prohibited, exception, volume, and failure cases. 12. Audit, rollback, and consistent deployment. 13. Correct source/filter/time plus reconciled evidence. 14. Prevent storms while preserving distinct incidents. 15. Traceability to activity and configuration. 16. Rates, queues, latency, space, job duration, and communication. 17. Version dependencies and distributed order. 18. Scope, time, symptom, last good state, and recent changes. 19. They may contain sensitive configuration/activity. 20. Restored health and expected monitored business function with no hidden gap.
+1. Activity collection/evaluation versus combined data/reporting role.
+2. Visibility, platform support, path, overhead, security, resiliency, and operations.
+3. Average load hides bursts and backlog risk.
+4. End-to-end observed/tested activity, policy, reports, buffering, and health.
+5. Wrong membership can change policy/report/admin scope.
+6. Least privilege with owned rotation.
+7. Systems versus sensitive content.
+8. Prioritize, assign, remediate/except, and retest.
+9. Detect selected configuration changes.
+10. Earlier matches/actions can affect later evaluation.
+11. Normal, prohibited, exception, volume, and failure cases.
+12. Audit, rollback, and consistent deployment.
+13. Correct source/filter/time plus reconciled evidence.
+14. Prevent storms while preserving distinct incidents.
+15. Traceability to activity and configuration.
+16. Rates, queues, latency, space, job duration, and communication.
+17. Version dependencies and distributed order.
+18. Scope, time, symptom, last good state, and recent changes.
+19. They may contain sensitive configuration/activity.
+20. Restored health and expected monitored business function with no hidden gap.
+21. Trace source/agent or supported monitoring configuration, connectivity, collector health, policy activation/match and local captured evidence. Confirm actual data flow before modifying the report.
+22. Check aggregation/export/import records, data availability and time window, participating collectors, report filters, data permissions and retention. Local capture does not guarantee consolidated visibility.
+23. Collect only the data needed for the approved case; consider supported masking/redaction and safe report projection, role-based access, retention and protected export. Validate that synthetic sensitive values do not appear beyond intended scope.
+24. Verify supported interception/enforcement method, version and entitlement, precise matching conditions and side effects. Use authorized synthetic positive/negative tests, assess business impact, and document approval, ownership and reversal before use.
+25. Assessment evaluates potential exposure or weakness in configuration; monitoring observes covered activities according to capture and policy. Neither finding absence nor activity absence proves the other control is effective.
+26. Scope reviewer role, report/object access and permitted data appropriately; positively test required report access and negatively test policy edits and unrelated data. Preserve reviewer/audit trail separate from administration.
+27. No. Coverage has a known gap. Reconcile collector/transfer status, missing time span and alternate authorized evidence, explicitly report the limitation, then restore and verify the monitoring path.
 
 ## Readiness checklist
 
