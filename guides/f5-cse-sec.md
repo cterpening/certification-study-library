@@ -62,6 +62,40 @@ A fictional organization needs protection for a public application, remote emplo
 
 Record your reasoning, assumptions and evidence before consulting the explanation in the current F5 blueprint. This scenario is original; it is not an F5 exam item or lab reproduction.
 
+## Applied study decisions
+
+**Scope check, December 31, 2026:** The public 401 role summary includes integrated security designs and incident analysis across multiple F5 modules. It is not a complete weighted exam map; confirm current module names, prerequisites and actual product behavior separately.
+
+**Defense boundaries.** Design a synthetic application requiring identity checks, inspection of application requests, restrictions on network flows and resilience against service disruption. Identify where each control applies and what evidence confirms it. An access control and a web application firewall address different layers: users can be entitled to an application even when particular requests are blocked. DNS/global resiliency and application delivery also influence availability, but they are not substitutes for application authorization or request inspection.
+
+For an approved change, define the threat/requirement, select a narrow supported control, test desired and undesired traffic, review telemetry, and establish rollback. Use [F5's role summary](https://education.f5.com/exams/security-solutions-401) for scope; verify release-specific controls, modules, licensing, entitlement and operations before acting. No live incident or configuration was exercised.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. An application user is authenticated but a request matches a security rule and is rejected. Which two decisions differ?
+2. A customer wants to reduce risk without breaking valid transactions. What should a new policy test include?
+3. A network boundary is secure but a vulnerable HTTP application passes malformed requests. Does network access control solve every application-layer problem?
+4. A proposal claims all users are protected because an inspection product is installed. What evidence is missing?
+5. An incident investigation finds a spike in blocked requests; business traffic remains normal. What should be verified before broad policy changes?
+6. A design uses older module names from the issuer page. Is that proof the current product is sold under the same name with identical capabilities?
+
+### Answer checkpoints
+
+1. Identity/access authorization and application-request evaluation; measure the exact control that made the blocking decision.
+2. Positive and negative synthetic cases, narrow target scope, monitored behavior, owner, rollback and false-positive review.
+3. No. Evaluate a supported application-layer protection mechanism and application controls alongside network restrictions.
+4. Actual traffic path and scope, enabled supported policy, entitlement and positive/negative test results; installation is not proof of protection.
+5. Observed request patterns, policy reason, affected scope, timestamps and service impact. Preserve authorized logs, distinguish false positives and escalate proportionately.
+6. No. Keep blueprint wording separate from current product documentation and entitlements; verify the actual version and deployment.
+
+### Readiness checklist
+
+- Explain each decision in terms of the stated requirement, observable evidence, and least-risk next check.
+- Practice in an authorized disposable environment or use the paper exercise; do not claim live configuration results.
+- Recheck the issuer and deployed product version before applying a concrete procedure.
+
 ## Key terms and phrases
 
 | Term | Meaning |

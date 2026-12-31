@@ -62,6 +62,40 @@ A fictional storefront sees false positives after a security policy change. Gath
 
 Record your reasoning, assumptions and evidence before consulting the explanation in the current F5 blueprint. This scenario is original; it is not an F5 exam item or lab reproduction.
 
+## Applied study decisions
+
+**Scope check, December 31, 2026:** The [issuer ASM Specialist page](https://education.f5.com/exams/big-ip-asm-specialist-303) defines the public role boundary. Retain the existing terminology and verify current application-security product names and version-specific policy controls.
+
+**Application-security policy review.** A fictional application changes its request schema. Before enforcing a new policy, determine the expected legitimate request patterns, protected resources, relevant threat model and policy decision. Observe a representative test set with benign and disallowed requests, evaluate false positives, and review logs against the intended application behavior. Operational modes and exact feature controls are release-specific; follow current product documentation.
+
+A broad exception can hide an underlying application or policy issue. Use a narrow, approved exception only if evidence supports it, record its owner and scope, and retest the protection outcome. This tabletop exercise does not reproduce attack payloads, and no live security system was tested.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. An approved application change is blocked by a request policy. What should be investigated first?
+2. A policy raises an alert but allows the test transaction. Is alert-only behavior necessarily enforcement?
+3. A firewall protects access to the network but a valid user submits a disallowed app request. Why is application-layer control relevant?
+4. A team plans to move an evaluated security policy from monitoring to blocking. What tests matter?
+5. An operational report shows one blocked event with no other context. What should the responder not infer?
+6. A new product release renames or changes an ASM control. Which source governs real implementation?
+
+### Answer checkpoints
+
+1. The expected request contract, precise policy match, affected scope and version; distinguish legitimate change from undesired traffic.
+2. No. Review the configured action and mode and validate the actual transaction outcome.
+3. Network permission and request/content evaluation are separate control boundaries.
+4. Representative legitimate and disallowed synthetic requests, false-positive review, scoped metrics, owner approval and rollback.
+5. It alone does not establish attacker identity, compromise, or impact; use policy, request, timeline and service evidence.
+6. Current first-party documentation for the deployed version; keep the issuer exam title/scope separate.
+
+### Readiness checklist
+
+- Explain each decision in terms of the stated requirement, observable evidence, and least-risk next check.
+- Practice in an authorized disposable environment or use the paper exercise; do not claim live configuration results.
+- Recheck the issuer and deployed product version before applying a concrete procedure.
+
 ## Key terms and phrases
 
 | Term | Meaning |

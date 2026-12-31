@@ -62,6 +62,40 @@ In a disposable NGINX OSS instance, trace one request from listener to server/lo
 
 Record your reasoning, assumptions and evidence before consulting the explanation in the current F5 blueprint. This scenario is original; it is not an F5 exam item or lab reproduction.
 
+## Applied study decisions
+
+**Scope check, December 31, 2026:** The [public four-exam NGINX blueprint](https://techdocs.f5.com/dam/f5/kb/global/solutions/k29900360/NGINX%20Certification%20Blueprint.pdf) explicitly targets open-source NGINX; the four component exams can be taken in any order. These cases do not depend on NGINX Plus-only capabilities.
+
+**Read the configuration as a hierarchy.** NGINX can serve files, reverse-proxy requests, distribute traffic and cache responses where the configured modules support it. Inspect the actual active configuration and includes before assuming a default file location. Directives are context-sensitive; inheritance depends on the directive. A request can match a different virtual server/location than the one you intended. Use the [HTTP core directive documentation](https://nginx.org/en/docs/http/ngx_http_core_module.html) for exact matching and context rules.
+
+A safe local-only paper exercise: define a synthetic static location and a proxy location; identify the expected server/location, access/error log evidence, worker permissions and upstream health. Before applying an authorized test change, check syntax using the supported `nginx -t` command and validate the reload procedure for your OS or container. The [NGINX documentation](https://nginx.org/en/docs/) is authoritative for flags and modules. **VERIFY CURRENT:** packaging, defaults and supported directives. No real instance was run here.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A user requests static assets and an API backed by application servers. Which basic roles can one NGINX instance serve?
+2. A config snippet works in one context but fails in another. How do you determine its valid placement?
+3. An NGINX worker returns permission denied reading a static file. What is an appropriate narrow investigation?
+4. A configuration passes syntax but a request still reaches the wrong backend. Is syntax validation enough?
+5. A proxy returns an intermittent 502 while the frontend listener remains reachable. Which boundary should you inspect?
+6. A team prepared using a feature documented only for NGINX Plus. Is it automatically part of this credential?
+
+### Answer checkpoints
+
+1. It can serve static files and act as a reverse proxy to the API when appropriately configured. Specify server/location selection and supported modules.
+2. Read the directive context and inheritance in the official module reference; inspect the effective include hierarchy. Do not assume all directives inherit identically.
+3. Check the process identity, path permissions and applicable OS controls; grant only required read and directory traversal rights rather than world-writable files.
+4. No. Test actual listener, host and location mapping, upstream selection and request/response evidence.
+5. Backend availability, upstream connection/protocol logs and network timeout evidence alongside frontend metrics; a valid listener does not establish a healthy upstream.
+6. No. The issuer explicitly bases this path on open-source NGINX. Check the published objectives and OSS documentation.
+
+### Readiness checklist
+
+- Explain each decision in terms of the stated requirement, observable evidence, and least-risk next check.
+- Practice in an authorized disposable environment or use the paper exercise; do not claim live configuration results.
+- Recheck the issuer and deployed product version before applying a concrete procedure.
+
 ## Key terms and phrases
 
 | Term | Meaning |
