@@ -15,3 +15,7 @@ Reorganized the 18 prior original checks into numbered questions and a separate 
 ## Limits
 
 Targeted scope and learner refresh, not a newly completed full source-validation, human review, live Microsoft 365 tenant/lab, or authenticated practice assessment. Full review date and review status unchanged; localized exam and product tenant availability remain **VERIFY CURRENT**. Existing source record retained intact. Require repository tests, strict site build and exact rendered checks before publication.
+
+## Study-pack dependency reconciliation
+
+The recorded study packs fingerprint the entire exam catalog and their own guide text. Recompiled all seven committed packages and verified that every generated learning artifact is unchanged, apart from package input fingerprints. Rebuilt the linked provenance for nine recorded episodes only after verifying identical regenerated scripts and transcripts and matching existing MP3 and audio-check hashes; prior listening/human-review state is unchanged, not a new audio review. Recompiled both GenFM handoffs; only guide hash lines and manifest bindings change, with all learning content unchanged. Regenerated and checked the three visual exercise manifests; SVGs remain byte-identical. No new recordings or private study audio are published.

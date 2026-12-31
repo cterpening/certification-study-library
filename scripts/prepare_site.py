@@ -318,6 +318,7 @@ PUBLIC_DOCUMENTS = (
     "docs/research/2026-12-20-microsoft-next.md",
     "docs/research/2026-12-20-microsoft-fabric-business.md",
     "docs/research/2026-12-20-azure-ai.md",
+    "docs/research/2026-12-31-ab-900-scope-and-practice-refresh.md",
     "docs/research/2026-12-20-data-dynamics.md",
     "docs/research/2026-12-20-office-teams.md",
     "ADLC_Docs/operations/2026-12-20-microsoft-development.json",
