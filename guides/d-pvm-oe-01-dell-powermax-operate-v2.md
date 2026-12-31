@@ -46,6 +46,38 @@ A fictional array request combines new capacity, a local recovery copy, remote c
 
 The PDF references PowerMaxOS 5978 in its products section and also names Unisphere 10, Solutions Enabler 10 and PowerMaxOS 10 topics. Preserve this apparent version boundary/conflict and verify current product docs rather than reconciling silently. The technical source scan located official documentation indexes, but not a complete objective-by-objective release-matched manual mapping for this guide. No Dell product, account-only training, exam appointment, or lab was accessed. These are limited drafts, not operational runbooks.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** September 2024 issuer PDF describes provisioning, monitoring, virtual integration, SnapVX/SRDF, admin tools and mobility across two exam parts; published domain percentages sum to 98%, so retain as printed and verify current details. [Issuer scope](https://learning.dell.com/content/dam/dell-emc/documents/en-us/D-PVM-OE-01-PowerMax_Operate_Exam_Description.pdf). These original fictional examples are learning aids, not actual exam items or completed live labs.
+
+**Provision and validate block storage.** A fictional cluster's database hosts require a new volume. Distinguish logical device, storage group, host initiators, target ports, permitted provisioning and service policy. Map host paths and access so unrelated clients cannot see the volume. Review workload needs, storage consumption, path health and latency evidence rather than capacity alone. Use Unisphere and Solutions Enabler/SYMCLI appropriately under exact version requirements; do not infer command syntax.
+
+**Continuity and mobility.** Compare local snapshots/clones and remote SRDF replication based on recovery point, failure domain, consistency and supported configuration. Migration planning must specify source/target, platform support, host access, validation, supported cutover sequence and rollback. Non-disruptive or minimally disruptive mobility labels are not a universal uptime guarantee. Confirm the actual app outcome and recovery requirements. Paper practice only.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A device is provisioned but not visible on the intended host. What layers should be checked?
+2. A snapshot exists on the local array. Why still assess remote protection?
+3. Which is more relevant to continuity than a replication green indicator?
+4. A host has two paths through one fabric component. Is fault tolerance proven?
+5. A migration claims non-disruptive operation. What is needed before committing?
+6. A storage workload exceeds latency targets despite ample free capacity. What data matters?
+7. Why distinguish Unisphere from SYMCLI in study?
+8. The PDF’s percentages total 98%. Should the missing two percent be assigned to a domain?
+
+### Answer checkpoints
+
+1. Authorized host mapping/masking, initiator/target ports, fabric/network, host multipath and supported configuration.
+2. It may share the source failure domain; remote recovery can address additional failures if correctly designed.
+3. Validated recovery of a usable data/application state under agreed RPO/RTO.
+4. No; verify independent supported paths and observed failover.
+5. Exact supported topology/versions, dependencies, host access, test and approved rollback.
+6. Workload pattern, service policy, host/fabric/array latency, queueing and competing resource usage.
+7. They are different administration interfaces/workflows; verify supported functions and exact version procedures.
+8. No; retain the issuer's displayed values and verify clarification.
+
 ## Key terms and phrases
 
 | Term | Meaning for this exam |

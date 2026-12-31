@@ -61,6 +61,38 @@ Cloud plans and administrative controls can affect features, retention, user man
 - Explain why plan entitlements, security controls and integrations must be checked against current documentation.
 - State which points in this guide come from the public scope summary and which are broader orientation.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Atlassian describes cloud application, platform and ecosystem essentials; full weighted blueprint not publicly confirmed here. [Issuer scope](https://community.atlassian.com/learning/certifications/atlassian-cloud-fundamentals). The following scenarios are original learning aids, not actual exam items.
+
+**Work across cloud apps.** Imagine an onboarding team tracking work, retaining decisions, and sharing an instructional recording. Choose application capabilities based on workflow needs: Jira for trackable tasks, Confluence for durable team knowledge, and Loom for asynchronous video. Define ownership, access level, current source of truth and notifications. Access to one work item does not automatically grant permission to all related material. Verify tenant features and plan entitlements rather than memorizing a universal menu.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. Which app is a natural place to track an onboarding issue with owner and status?
+2. Where should a stable onboarding policy and explanation live?
+3. A new employee has a Jira link to a restricted Confluence page. Is access automatically granted?
+4. A team wants a reusable walkthrough without another live meeting. What capability helps?
+5. The same decision is copied into multiple documents and becomes inconsistent. What should you establish?
+6. A feature is described on a marketing page but not visible in your site. What should be checked?
+
+### Answer checkpoints
+
+1. Jira; use a suitable work item and workflow.
+2. Confluence or the organization's approved knowledge system, linked to the work where useful.
+3. No; verify authorized access for the linked resource.
+4. An approved Loom recording with appropriate visibility and accessible context.
+5. A maintained source of truth, clear owner and links rather than unmanaged duplicates.
+6. Current product entitlement, settings, rollout, role and tenant context.
+
+### Readiness checklist
+
+- Explain the concept in your own words and apply it to a permitted fictional example.
+- Verify source, identity, scope, and observed outcome rather than assume a feature works.
+- Check the current issuer outline and product documentation before a real assessment or deployment.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

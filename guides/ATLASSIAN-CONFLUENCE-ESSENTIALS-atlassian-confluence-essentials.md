@@ -53,6 +53,38 @@ Design a small space for a service team: one runbook parent page, two procedures
 - Check view versus add/publish permission before creating duplicates or sharing restricted material.
 - State that dated issuer topics do not substitute for a current detailed exam map.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Issuer describes organizing and collaborating on team work; public role only, not detailed weighted objectives. [Issuer scope](https://community.atlassian.com/learning/landing/certification-detail/confluence-essentials). The following scenarios are original learning aids, not actual exam items.
+
+**Knowledge-space exercise.** Design a fictional team space with a home page, project page, maintained decision log and runbook. Organize pages for findability, name owners and review dates, and define sharing/restrictions for public team information vs sensitive records. Use comments for collaboration but incorporate approved decisions into the canonical content. Link change history and work items rather than duplicating facts. Treat features and exact menus as plan/version dependent.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A team needs a durable decision and rationale after a discussion. Where should it be recorded?
+2. A comment requests a change. Is the canonical page automatically updated?
+3. A runbook is used by operators but includes confidential credentials. What is appropriate?
+4. A page link is shared with someone outside its allowed readership. Does the link grant access?
+5. Two versions of a procedure conflict. What helps prevent repeat confusion?
+6. What makes a knowledge page useful during an incident?
+
+### Answer checkpoints
+
+1. In the maintained decision document with owner, date and links to relevant work.
+2. No; review the feedback and update approved content explicitly.
+3. Remove secrets from the page and reference an approved secret store/access process.
+4. No; confirm the page's actual permissions and authorized sharing scope.
+5. One authoritative maintained page, ownership, review dates and links.
+6. Clear context, actionable approved steps, escalation and verification, plus current ownership.
+
+### Readiness checklist
+
+- Explain the concept in your own words and apply it to a permitted fictional example.
+- Verify source, identity, scope, and observed outcome rather than assume a feature works.
+- Check the current issuer outline and product documentation before a real assessment or deployment.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

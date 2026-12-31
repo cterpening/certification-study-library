@@ -60,6 +60,38 @@ For a fictional login issue, write a customer update, an internal note and an AI
 - Check plan, permissions and execution mode before relying on an AI feature.
 - Separate the current public certificate summary from dated 2026 topic context and unknown weights.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Public certificate focuses on service-space navigation, managing workload and efficient request resolution for service agents. No admin or hidden AI feature scope is inferred. [Issuer scope](https://community.atlassian.com/learning/certifications/jira-service-management-with-AI-fundamentals). The following scenarios are original learning aids, not actual exam items.
+
+**AI-assisted triage.** In a fictional service desk, sort an access request and a widespread outage by impact and urgency, verify source evidence, choose an owner and capture useful communication. AI may support summarization, drafting or discovery where available; it does not determine approval authority or make an answer correct. Use approved knowledge, validate affected users and prohibit disclosure of sensitive ticket data. A successful draft is not a completed action. Test the actual workflow and communications after resolution.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. An AI summary suggests an outage, but the ticket only describes one failed workstation. What should an agent do?
+2. An access request requires manager approval. Can a drafted AI response replace approval?
+3. What is the difference between priority and queue?
+4. A proposed response cites an outdated knowledge article. What is next?
+5. An internal note contains privileged information. Should it be copied to a public customer reply?
+6. When is resolution supported?
+
+### Answer checkpoints
+
+1. Verify scope from the request and available telemetry; do not escalate on unsupported summary alone.
+2. No. Follow the authorized approval workflow and verify the recorded decision.
+3. Priority represents attention/urgency under policy; a queue is an organized view of work.
+4. Check the current approved article and correct the response before sending.
+5. No; retain role-appropriate access and redact where necessary.
+6. When the requested outcome is confirmed and the ticket's status, evidence and communication reflect it.
+
+### Readiness checklist
+
+- Explain the concept in your own words and apply it to a permitted fictional example.
+- Verify source, identity, scope, and observed outcome rather than assume a feature works.
+- Check the current issuer outline and product documentation before a real assessment or deployment.
+
 ## Key terms and phrases
 
 | Term | Meaning here |
