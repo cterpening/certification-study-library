@@ -70,6 +70,51 @@ Transition planning must first verify the candidate’s eligible prior designati
 
 **Answer checkpoint:** State the baseline and assumptions, compare relevant evidence and dependencies, identify decision authority, then record an owner, review condition and safe next action.
 
+
+## Applied learning and practical examples
+
+### Decision first: eligibility and two-assessment route
+
+PeopleCert's public Managing Professional Transition page limits this pathway to prior advanced designation holders: ITIL 4 Managing Professional/Master or ITIL v3 Expert/Master. It describes two separate assessments that can be scheduled in either order. A study aid does not remove the required course/proof of eligibility or establish a new route. Check personal credential status, exact current registration and delivery terms with PeopleCert. Keep the Transformation assessment separate from Product, Service, Experience; do not treat the combined package as a single exam or assume a standalone Foundation pass qualifies.
+
+### Worked end-to-end product and service transition
+
+Consider an internal access-management product with poor onboarding experience. Product work determines valued capabilities and priorities; service work defines provision, operation, reliability, relationships and improvement; experience-led design measures real user journeys and quality. A service may be available while onboarding fails. Use a value stream to trace intake, approval, fulfillment and validation, with owners and measurable outputs at each stage. A pilot that completes 180 of 200 requests within target achieves 90% attainment for that specified sample; evaluate quality and unauthorized-access denials before scaling.
+
+### Transformation and AI governance
+
+Transformation coordinates changes in roles, workflows, systems and governance rather than treating software delivery alone as success. For an AI-enabled assistance feature, compare current baseline, expected stakeholder outcome, skills/readiness, data boundaries, action authorization, test evidence and operational ownership. Decide who can approve a high-impact action and who reviews exceptions. Measure actual performance and experience; do not interpret high AI usage as proof of value. Use the official material for exact V5 model terminology and the two separate exam scopes.
+
+### Original paper exercise
+
+Create two study lanes: transformation goals/governance/execution/learning versus product-service-experience lifecycle/outcome and value flow. Map the same fictional product to both, then write distinct acceptance and recall criteria. These examples are general practice, not a complete blueprint or actual exam scenario.
+
+## Scenario checks and exam distinctions
+
+Original independent practice, not actual exam items.
+
+### Knowledge checks
+
+1. An ITIL 4 Foundation holder wants this transition package. Does Foundation alone satisfy the advanced-designation route?
+2. Can candidates schedule the two transition examinations separately?
+3. Does passing just the Transformation assessment complete the transition designation?
+4. 180 of 200 eligible requests met target. What's attainment?
+5. Product capability is released but users still cannot complete the journey. Which evidence matters?
+6. An AI-enabled workflow becomes popular but yields costly rework. Does usage establish value?
+7. Why separate product, service and experience from transformation in a study plan?
+8. An organization wants scaling after a successful technical demo. What additional evidence is required?
+
+### Answer checkpoints
+
+1. No. The issuer specifies ITIL 4 MP/Master or ITIL v3 Expert/Master; verify current proof/training conditions.
+2. The current public issuer page says yes, in either order; verify current delivery terms.
+3. No; both specified exams are required according to the current public route.
+4. 90% for the stated sample; also measure quality, scope and security.
+5. Actual service access, experience, outcome and dependency/authorization evidence.
+6. No. Evaluate output quality, total cost, service/experience and risk.
+7. They overlap in practice but the issuer's two assessments are distinct; map their separate scope.
+8. Operational readiness, stakeholders/ownership, authorization, measurable outcomes, resilience and governance.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

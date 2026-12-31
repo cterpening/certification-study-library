@@ -70,6 +70,49 @@ A service reports its monthly availability target met, yet customers still exper
 
 **Answer checkpoint:** State the baseline and assumptions, compare relevant evidence and dependencies, identify decision authority, then record an owner, review condition and safe next action.
 
+
+## Applied learning and practical examples
+
+### Worked service relationship: reliable identity provisioning
+
+A service is valuable because users can achieve an outcome, not simply because the provider completed technical work. For a fictional identity onboarding service, the provider owns the workflow and reliability; the consumer supplies an authorized request and correct business context. Security and HR may own approval inputs. Make those responsibilities explicit in the service relationship and agree what outcome is useful. Product capabilities, service delivery, obligations and stakeholder experience are related but not interchangeable.
+
+Map a lifecycle from need and design to release, operation, improvement and eventual retirement. A provider reports that its API is available 99.9% of the time, but many new employees still wait three days for access. The component availability measure can be accurate while the overall service experience fails. Measure the request-to-ready duration, successful provisioning ratio, rework and denied unauthorized access. In an illustrative sample, 190 of 200 eligible requests complete within the agreed window: 95% attainment. Record the population, measurement period and excluded requests; do not treat this number as a vendor-defined metric.
+
+### Design for service quality and improvement
+
+Agree service levels with consumers, identify dependencies, scope failure and recovery, and use operational signals to investigate. A successful API call is not the same as usable access. An incident restores an interrupted service; recurring failure may warrant investigation of its underlying cause. A change should include validation and rollback, even when an AI assistant proposes it. AI-enabled service delivery can reduce toil, but authorization, evidence, human review for consequential actions and privacy remain important. Compare outcome before and after a bounded pilot, not number of prompts.
+
+### Original paper exercise
+
+Map request intake, eligibility, approval, fulfillment and user verification. Identify provider/consumer responsibility, one experience measure and one reliability measure, a resilient fallback and an improvement hypothesis. Name evidence that could disprove the proposed benefit. This is illustrative service-management/SRE context, not official ITIL exam material. Use the current issuer learning material for detailed model terminology.
+
+## Scenario checks and exam distinctions
+
+Original independent practice, not actual exam items.
+
+### Knowledge checks
+
+1. API uptime meets target but employees wait days for access. What should be measured?
+2. 190 of 200 eligible requests achieve the agreed time. What is measured attainment?
+3. A provider automates approval using AI. Does speed establish adequate governance?
+4. A repeated interruption is restored quickly each time. What distinct investigation is useful?
+5. A consumer submits incomplete request data. Is fulfillment solely the provider's responsibility?
+6. A service changes an interface. What lifecycle evidence should accompany it?
+7. A team closes 100 tickets instead of 80. Does that demonstrate better value?
+8. How should a continual-improvement pilot be evaluated?
+
+### Answer checkpoints
+
+1. End-to-end journey completion time, fulfillment success, rework and access quality; uptime is only a component signal.
+2. 95%, with a stated population, timeframe and exclusions.
+3. No. Verify authorization, decisions, privacy, false approvals/denials and accountable oversight.
+4. Investigate recurring cause and improvement options; restoring service isn't necessarily eliminating recurrence.
+5. Check agreed roles, required input and provider obligations; co-creation depends on both sides.
+6. Decision/approval, dependency impact, tests, rollout/rollback and actual user outcomes.
+7. Not without comparable quality, demand, outcome and consumer experience evidence.
+8. Define baseline, outcome, measure, bounded change, monitoring and decision to sustain, adjust or reverse.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
