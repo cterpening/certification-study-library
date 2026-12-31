@@ -32,25 +32,29 @@ upcoming_change_checked: 2026-12-23
 
 Explain the model’s purpose and place loss-event frequency and loss magnitude in a risk analysis.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Frame risk as a measurable loss scenario
+Open FAIR structures information risk analysis in terms of how often loss occurs and likely magnitude. Define an asset, threat community/action and loss effect within a specified timeframe. “Cloud risk is high” is not a quantitative scenario. A fictional risk statement could be unauthorized access to a customer record causing investigation and downstream costs during one year. Make scope, ownership and currency explicit. Quantitative does not mean exact certainty.
 
 ## Topic 2: Taxonomy
 
 Use the Open FAIR taxonomy consistently and distinguish a factor from an observed measure.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Taxonomy and causal factors
+Loss event frequency concerns how often a loss event occurs; threat event frequency concerns events that could act against an asset, and vulnerability reflects the chance such an event produces loss under the defined conditions. Separate the potential threat action from the actual loss event. Loss magnitude includes direct primary loss and possible secondary consequences involving other stakeholders' reactions. Example direct incident investigations and restoration versus possible contractual/third-party claims. Verify precise factor wording in the current Open FAIR conformance requirements.
 
 ## Topic 3: Structured estimation
 
 Frame a scenario, use evidence and uncertainty ranges, and keep assumptions visible.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Worked arithmetic — synthetic values, not a distribution model
+Suppose a fictional scenario estimates 2 threat events/year and a 25% conditional chance of loss per event. Under those simplified fixed assumptions, expected loss frequency is 0.5/year. If average loss magnitude is $80,000, arithmetic expected annual loss is $40,000. A control lowers the assumed conditional chance to 10%, reducing expected frequency to 0.2/year and expected loss to $16,000. The difference is $24,000 expected annual loss reduction. With $9,000 annual control cost, simple expected net benefit is $15,000/year. These are educational point estimates; actual FAIR analysis uses uncertain factor ranges and appropriate distributions and may model dependencies. No actual financial guidance or insurance quote.
 
 ## Topic 4: Business communication
 
 Communicate estimated risk, uncertainty and decision relevance without presenting a point estimate as certainty.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Communicate uncertainty and decide
+The same mean loss can conceal different tail-loss patterns. Document ranges, assumptions and strength of evidence (incident counts, timeframes, process cost, external claims). Distinguish evidence from expert estimates and identify what would change the decision. A control that reduces frequency may not reduce severity conditional on an event; evaluate both and residual risk. Compare estimated benefit/cost and organizational tolerances, and explain uncertainty and possible outcomes. No private risk data or exam items were used.
 
 > **Related item:** The issuer program pages provide current route and candidate context; they do not expand the public scope map.
 
@@ -62,20 +66,46 @@ Communicate estimated risk, uncertainty and decision relevance without presentin
 
 **Answer checkpoint:** Establish the current state and stakeholder concern, map the relevant architecture or risk concepts, make assumptions explicit, identify decision ownership and define evidence that would show whether the change achieved its goal.
 
+## Scenario checks and exam distinctions
+
+Original learning scenarios, not actual exam items.
+
+### Knowledge checks
+
+1. Why is 'cloud risk is high' insufficient for analysis?
+2. 2 threat events/year × 25% conditional probability of loss: simple expected frequency?
+3. 0.5/year × $80,000 average magnitude: simplified annual expected loss?
+4. After reducing conditional chance to 10%, same threat frequency and magnitude, estimated annual loss?
+5. Control costs $9,000/year, expected reduction $24,000. Simple modeled net benefit?
+6. An event triggers investigation costs and potential third-party claims. How are these conceptually distinguished?
+7. Two scenarios have equal mean annual loss. Are their risks necessarily identical?
+8. How should an analyst communicate sparse loss data?
+
+### Answer checkpoints
+
+1. Specify asset, threat event/action, loss effect, timeframe and evidence assumptions.
+2. 0.5 loss events/year under the stated fixed assumptions.
+3. $40,000 under those assumptions; expected value is not a guaranteed realized loss.
+4. 2 × 0.10 × $80,000 = $16,000; reduction $24,000.
+5. $15,000/year before other costs and uncertainty; do not treat as actual cash savings.
+6. Direct response costs are primary loss; reaction-driven third-party consequences may be secondary.
+7. No; frequency/magnitude distributions, tail exposure and tolerance can differ.
+8. State estimate ranges, assumptions, evidence quality and decision sensitivity; avoid false precision.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
 |---|---|
-| baseline | Current state used for comparison. |
-| capability | An ability an organization needs to achieve an outcome. |
-| concern | A stakeholder interest that shapes what an architecture view should show. |
-| evidence | An observable record that supports or challenges a claim. |
-| governance | Responsibilities and decisions used to direct and oversee change. |
-| model | A purposeful representation of selected system concepts and relationships. |
-| risk | Uncertain effect on objectives, including likelihood and consequence. |
-| stakeholder | Person or group that makes or is affected by an architecture or risk decision. |
-| trade-off | A decision balancing competing objectives and constraints. |
-| value stream | Activities that create and deliver an outcome. |
+| Loss event frequency | Estimated occurrence rate of loss events over time. |
+| Threat event frequency | Estimated rate of threat events in the defined scenario. |
+| Vulnerability | Conditional susceptibility to loss in the scenario. |
+| Loss magnitude | Estimated size of loss given an event. |
+| Primary loss | Direct loss associated with the event. |
+| Secondary loss | Loss associated with reactions of secondary stakeholders. |
+| Expected annual loss | Simplified frequency multiplied by average magnitude under stated assumptions. |
+| Uncertainty range | Plausible interval of estimation rather than exact observation. |
+| Residual risk | Risk remaining after controls. |
+| Scenario scope | Asset, threat, effect, timeframe and evidence boundaries. |
 
 ## Places to learn
 
