@@ -50,6 +50,42 @@ Use a disposable free/trial environment only after checking cost and resource li
 4. Create an operations checklist for a multi-cloud Kafka service: identity ownership, region/cluster type, network, quotas, alerts, service plan, data retention and change approval.
 5. Compare a managed connector, Kafka Streams application and managed Flink job for a simple enrichment task. Explain operational tradeoffs without assuming all are enabled in every account.
 
+## Applied cloud operator walkthrough
+
+> **Scope boundary (December 31, 2026):** Confluent's [public certification description](https://www.confluent.io/certification/) confirms managed Kafka architectures, linking, governance, managed connectors and stream processing. It does not disclose a full weighted objective map; the preparation lesson and paid course content were not accessed. These are selected role-aligned exercises.
+
+**Managed does not mean responsibility-free.** A managed Kafka cluster shifts underlying service operations to the provider; the customer's workload still owns endpoint selection, credential and authorization setup, data contracts, client behavior and application cutover. Draw two boundaries: infrastructure/service operation and workload configuration. For a client that cannot connect, check DNS and network route, endpoint type, TLS/authentication, then authorization for the requested topic operation. A reachable endpoint is not evidence of authorization.
+
+**Migration and data contracts.** Before linking two clusters, define the source topic, destination topology, owner, supported link/network capabilities, required replication direction and cutover criterion. Observe replication lag over time and separately verify producer/consumer configuration, identities, topic names and application read/write behavior. Schema compatibility is independent: a replicated record can still be unreadable by a downstream application expecting an incompatible schema. Fail a synthetic canary before switching a real workload if dependencies are missing. See [Confluent Cloud tutorials](https://docs.confluent.io/cloud/current/get-started/tutorials/index.html). **VERIFY CURRENT:** link direction, access features, tier and region support.
+
+**Connector health and cost.** For managed connectors, separate the connector status from task status, source permission/connectivity, input records, transformation errors and destination availability. A running task may be idle or stalled; inspect rate and errors rather than assume successful data movement. Use a paper lab to estimate a 45-minute test of a billable hourly resource and note the provider's actual billing unit and deletion procedure; do not create a paid resource for practice without permission. The issuer's tutorials explicitly warn that cloud examples may incur charges.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A client reaches a managed Kafka endpoint but cannot read one topic. What should the operator check after verifying connectivity and authentication?
+2. A replication link reports low lag. Does that alone establish that migration cutover is safe?
+3. A downstream application expects a string field; the producer changes it to an object. What contract check needs to happen independently of linking?
+4. A managed source connector reports running but records are not appearing. What evidence separates source inactivity from a connector or destination failure?
+5. A test environment is left running at the end of a learning session. What is the operational and cost concern?
+6. A simple integration copies events into a topic; a second workload performs keyed enriched aggregation. Is the same tool choice automatically appropriate to both?
+
+### Answer checkpoints
+
+1. Inspect the service account's topic/resource authorization and the operation requested; network reachability alone does not establish access rights.
+2. No. Verify the cutover plan, target configuration, identities, schema/consumer compatibility, application validation and rollback criteria along with lag.
+3. Test the schema/data contract against the consumers and intended compatibility policy before rollout; copying bytes is not validating their semantics.
+4. Inspect source availability and record rates, connector/task logs, permissions, transformation errors, topic production and any sink/destination metrics.
+5. Cloud resources may accrue charges even when not actively used; verify the resource deletion/stop semantics and actual cost in the documented portal.
+6. No. A supported source connector may provide transport; Kafka Streams or an appropriate managed processing capability may suit stateful transformation. Check supported features and operational ownership.
+
+### Readiness checklist
+
+- Separate service responsibility from customer configuration and data stewardship.
+- Be able to explain safe linking, migration validation and schema changes.
+- Trace a connector symptom to evidence without assuming an enabled feature or fixed plan.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

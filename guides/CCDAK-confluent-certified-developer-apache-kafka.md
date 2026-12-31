@@ -64,6 +64,42 @@ Compute the offset gap and compare it with timestamps on sample records. The log
 
 Explain which records must remain ordered, what a committed offset means for recovery, how to handle repeated side effects, and why an offset gap is not a time measurement. Use a sandbox and synthetic records for any executable practice. These are selected Kafka exercises, not a verified exam blueprint.
 
+## Applied streaming design walkthrough
+
+> **Scope boundary (December 31, 2026):** The public [issuer role summary](https://www.confluent.io/certification/) describes developing and maintaining real-time streaming applications; the complete SCORM preparation lesson remains inaccessible in the public view. These examples reinforce the role, not undisclosed exam tasks.
+
+**Consumer groups and parallelism.** In one classic group consuming a four-partition topic, each partition is assigned to only one active consumer in the group at a time. Four consumers could each own one partition; a fifth can be idle. A second group has independent progress and can read the same records. Rebalance behavior depends on the client/protocol version; planned rollouts should verify partition ownership, processing and offset behavior rather than assume uninterrupted work. [Consumer reference](https://docs.confluent.io/platform/current/clients/consumer.html) **VERIFY CURRENT:** consumer configurations and protocol differences.
+
+**Idempotent processing and recovery.** Imagine an order consumer that records a durable business transaction. It processes order 41 then crashes before committing the next offset. On restart, order 41 can be delivered again. A durable deduplication key in the destination application may make the effect repeatable; simply committing earlier can instead lose work if processing later fails. For Kafka-to-Kafka pipelines, supported transactional processing is a distinct design option; do not claim that enabling producer idempotence guarantees exactly-once side effects in an unrelated external system. Match the recovery strategy to the full system, not the broker alone.
+
+**Lag and capacity.** Approximate offset lag with the log-end offset minus committed next offset. With end 1,200 and committed 950, the offset gap is 250 positions. Not all offset positions necessarily correspond to extant records (compaction or transactional filtering may affect the relationship). Age requires event timestamps. Use per-partition progress and rate measurements: if source write rate is 300 records/second and processing rate is 500 records/second, a backlog of 12,000 records can drain in about 60 seconds at these constant rates, assuming no other bottlenecks. See [consumer lag monitoring](https://docs.confluent.io/platform/current/monitor/monitor-consumer-lag.html).
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A four-partition topic has five healthy consumers in a single classic consumer group. Is the fifth consumer guaranteed independent useful throughput?
+2. Two apps need to independently receive the same stream. Should they share a consumer group?
+3. A consumer commits progress before the external database update succeeds and then crashes. What can go wrong?
+4. An order is applied successfully but the consumer crashes before committing its offset. What safeguard is appropriate?
+5. A 12,000-record backlog is being consumed at 500 records/second while new records arrive at 300 records/second. Estimate catch-up time if these rates remain constant.
+6. A team enables producer idempotence. Does this automatically make arbitrary external payment or database side effects exactly once?
+
+### Answer checkpoints
+
+1. No. Within a classic group, one active consumer owns a partition; the fifth may be idle. Review actual ownership and processing before adding consumers.
+2. Normally use separate groups because a single group divides assignments while separate group identities maintain independent progress.
+3. Processing can be skipped after recovery because committed progress advanced before durable work was completed. Coordinate recovery and commit strategy.
+4. Make the business effect idempotent or use a durable deduplication/reconciliation design keyed by operation or event identity. A repeat delivery is possible.
+5. Net drain is `500 − 300 = 200 records/second`; `12000 ÷ 200 = 60 seconds`, assuming constant rates, no filtering complications and no new bottleneck.
+6. No. Producer idempotence addresses supported Kafka producer retry semantics; externally visible effects require their own suitable transaction or idempotency design.
+
+### Readiness checklist
+
+- Trace business key, partition ownership, offset and recovery.
+- Explain delivery and processing separately from external side effects.
+- Compute backlog direction and distinguish offset position from time.
+
 ## Key terms and phrases
 
 ### Terms: Consumer rollout

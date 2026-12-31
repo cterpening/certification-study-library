@@ -94,7 +94,19 @@ Use a paper or synthetic-data exercise; no Zscaler tenant or live service was ac
 
 **Expected reasoning:** The timeline should distinguish authorization from reachability and endpoint posture. Do not remove a control or widen an app segment without evidence and approval.
 
-## Knowledge checks
+## Applied engineering decision sequence
+
+**Scope checked December 31, 2026.** The public [ZDTE blueprint](https://www.zscaler.com/resources/brochures/zdte-exam-blueprint.pdf) and [issuer study guide](https://www.zscaler.com/resources/brochures/zdte-exam-study-guide.pdf) retain the six-domain design-through-optimization framework. These original examples target the visible architecture, deployment, policy, monitoring and automation decisions; confirm actual platform capabilities in the selected tenant.
+
+**Design to the traffic pattern.** For a fixed site and a roaming workforce, document network routes, proxy-aware and non-proxy application behavior, available supported forwarding methods, failover needs and policy identification. A branch tunnel and an endpoint client solve different distribution problems. For the private app path, identify App Connector placement, access conditions, destination segment, local dependencies and resilience; do not assume all application needs fit one wildcard segment.
+
+**Policy test before expanding access.** Start with a policy requirement, choose the object whose behavior matches the traffic (web grouping, application or resource, non-web port, DNS, or sensitive-data handling), then write a test matrix with the exact user and device populations. Evaluate a denied test as well as permitted traffic. **VERIFY CURRENT:** policy precedence, UI, entitlements and profile choices. A narrower policy for a specific need is preferable to blanket exceptions.
+
+**Operational evidence and automation.** For a report showing unusual usage after a routing change, hold population and interval constant; compare direct client, forwarding/policy logs, connector health, observed request outcome and affected cohort. For a routine API-driven adjustment, read the object first, record desired state, scope the credential, validate against a small authorized target, and retain evidence for rollback. Follow the current study-guide and product-reference instructions; no script, endpoint or production tenant was exercised here.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
 
 1. Why should a ZIA forwarding decision and a ZPA app segment be reviewed as separate controls?
 2. A private-app rule appears correct. Which upstream and downstream observations would you check before editing it?
@@ -102,8 +114,14 @@ Use a paper or synthetic-data exercise; no Zscaler tenant or live service was ac
 4. Why can a ZDX probe help locate a performance boundary without proving root cause?
 5. What makes an API credential appropriately scoped for a one-object change?
 6. How would you show that a containment action worked without losing the incident evidence?
+7. A team needs ZIA enforcement for a fixed branch and roaming laptops, including non-web traffic. Why shouldn't it select PAC for every flow by default?
+8. A business role needs one private service with a dependent hostname. What makes the segment design safe?
+9. A design proposes blocking non-web traffic by using only web URL categories. What should be revisited?
+10. The operator wants evidence that a newly scoped identity has permission to perform a single approved API configuration action. What should the test prove?
+11. Two offices report slow service after rollout, but hosted probes look normal. Where should the next investigation focus?
+12. A temporary containment policy fixed a test symptom. What closes the change?
 
-## Answers and reasoning
+### Answers and reasoning
 
 1. ZIA secures internet/SaaS traffic, while ZPA brokers access to private applications; they have distinct paths, policy objects and evidence.
 2. Check identity/device conditions, exact segment match, policy evaluation, connector availability and the application path. A rule display alone does not establish all of these.
@@ -111,6 +129,12 @@ Use a paper or synthetic-data exercise; no Zscaler tenant or live service was ac
 4. Probe results observe selected portions of an experience path. Endpoint state, vantage point, coverage, ISP and application dependencies can affect interpretation.
 5. It is restricted to the necessary object and actions, with an owner, expiry/rotation plan, audit trail and safe validation.
 6. Preserve timestamped logs and scope, document authorization, measure the targeted outcome and retain rollback/follow-up evidence.
+7. Forwarding suitability depends on traffic type, location, client capability and policy. PAC addresses proxy-aware traffic; confirm supported alternatives for other requirements.
+8. Identify exact approved destinations/ports and dependencies; use least privilege and verify real allowed/denied behavior rather than permanently granting a broad discovery wildcard.
+9. Determine the protocol and intended control; use the applicable firewall/port/IP controls where supported, and validate the outcome for the relevant population.
+10. The authorized read or mutation succeeds on the intended object and operations outside that scope remain denied; store no secrets in the evidence.
+11. Compare endpoint-local and network path evidence, actual user cohort and application metrics. A hosted vantage lacks the local user path and cannot alone establish root cause.
+12. Verify the intended outcome, affected/negative cohorts and logs, document authorized scope and expiry, and plan rollback or the approved permanent replacement.
 
 ## Readiness checklist
 

@@ -205,6 +205,44 @@ Cover the explanations above. For each situation, choose the next check and expl
 - [ ] Explain [Evidence collection](#topic-8) and defend your choice using the evidence in the example.
 - [ ] Explain [Workflow failures](#topic-9) and defend your choice using the evidence in the example.
 
+## Scenario checks and exam distinctions
+
+**Scope check, December 31, 2026:** The official PDF still identifies the November 2026 vSphere Foundation 9.0 Support outline. These are original, synthetic discussion exercises keyed to the visible objectives, not actual exam items. No hands-on validation or exact version-specific configuration was performed in this pass.
+
+### Knowledge checks
+
+1. **5.1 · Installation:** Name resolution fails in the install precheck but some resources have been created. What is a safe next step?
+2. **5.2 · Transition:** A conversion readiness check expects a component absent from this environment. Should you treat that as a generic upgrade failure?
+3. **5.3 · Membership:** A host application maintenance task cannot find any eligible destination for one VM. What should be checked?
+4. **5.4 · Licensing:** A new component appears unlicensed while others work. Does that prove all cluster licensing expired?
+5. **5.5 · Compute:** vCenter inventory is stale but applications still answer. What should the support engineer establish first?
+6. **5.6 · Storage:** Storage objects are degraded and capacity looks ample. What evidence is more discriminating than free capacity alone?
+7. **5.7 · Networking:** A VM loses network access after moving to another host. Which comparison is useful?
+8. **5.8 · Evidence:** A dashboard shows high latency, while a log reports a storage timeout five minutes earlier. How should these be used?
+9. **5.9 · Workflow:** A service workflow reports timeout; resource inventory contains a new VM. What do you do before retry?
+
+### Answer checkpoints
+
+1. Capture the error/timestamps and inventory, verify DNS and documented preconditions, then follow the supported recovery path. Do not blindly repeat an installer against a partial deployment.
+2. No. Compare the actual source topology and supported transition route to the versioned prerequisites, distinguishing unsupported starting states from transient errors.
+3. Check placement constraints, compatible compute/network/storage, reservations and admission conditions. Distinguish total capacity from eligible capacity.
+4. No. Reconcile component inventory, current entitlement and assignment scope; confirm current licensing terms with issuer documentation.
+5. Distinguish a control-plane/management problem from workload failure. Correlate vCenter tasks and events, host health and direct authorized guest/application evidence before remediation.
+6. Object health and policy compliance, component placement, host/disk/network state and any resynchronization. Avoid destructive repair until the failure boundary is known.
+7. Compare source and destination port group/VLAN, switch/uplink configuration and upstream path; validate the VM attachment and return path.
+8. Normalize timelines, align scope and units, and compare baseline/other workload signals. Correlation is a lead, not proof of causation.
+9. Reconcile workflow ID, task state and actual resource state; determine whether the desired result already occurred or safe cleanup is required.
+
+### Distinctions to explain without notes
+
+| Concept | Do not confuse with |
+|---|---|
+| Management-plane inventory | Actual guest application health |
+| Available raw storage | Policy-compliant data placement |
+| Total capacity | Eligible capacity after constraints |
+
+Revisit the original [official blueprint](https://docs.broadcom.com/doc/vmware-vsphere-foundation-support-exam-guide) and the cited study resources for the precise objective and version.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
