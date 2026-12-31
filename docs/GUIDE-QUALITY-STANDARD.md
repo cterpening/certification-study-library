@@ -50,6 +50,16 @@ Long guides must preserve their depth without requiring every learner to follow 
 - **Deep understanding** for explanations, decisions, failure modes, and related items; and
 - **Hands-on labs** for practice that produces inspectable evidence.
 
+Where an exact exam voucher or discounted exam offer is supported by current
+public sponsor terms, the generated guide shows a dated **Exam vouchers and
+discounts** notice before Start here. Maintain the central
+[voucher directory](VOUCHER-OPPORTUNITIES.md) and its explicitly scoped
+`config/voucher-notices.json` mapping together, rather than duplicating
+promotional text in the authored teaching guide. Distinguish public and
+restricted eligibility, claim and exam deadlines, and unverified stock. Remove
+closed offers on refresh. This is an editorial notice and does not imply that
+the exam objectives or guide were reviewed.
+
 These are navigation aids, not separate review states. Within a guide, use `Related item:` for adjacent supporting knowledge. Use an explicit **Beyond the exam** label only when material is useful professional depth but is neither a published objective nor necessary foundation.
 
 ## Heading structure
@@ -59,6 +69,24 @@ Give each guide a level-two **Key terms and phrases** section immediately before
 Link each term to the passage that teaches it. Explain its meaning in this certification's context and expand unfamiliar acronyms. Use a short example for a decision or behavior. For a quantity, a calculation with units and a clear denominator can supply the definition. For elective paths, supporting knowledge or unpublished objectives, preserve the scope stated in the teaching passage.
 
 Every guide has exactly one level-one heading for its title. Major guide parts use level-two headings, with level three and level four reserved for nested topics. The website limits the visible right-side table of contents to major level-two sections; search and in-page headings still expose the full detail.
+
+## Current dates and upcoming changes
+
+Make the first screen a clear statement of what is current, not a chronological
+maintenance history. Use the **latest verified blueprint check** in the guide
+start panel; show the applicable exam outline's effective date when known and
+a confirmed upcoming change with its effective date and concise impact. Distinguish
+an issuer's page-update date from an exam-effective date. If there is a later
+partial content or source correction, label its scope rather than suggesting
+the entire guide was revalidated.
+
+During the normal refresh, consolidate redundant older date callouts at the
+top of the guide. Link to the dated evidence or historical review record; keep
+local date-specific caveats that materially affect coverage, product behavior,
+prerequisites or exam eligibility. Do not erase historical evidence or alter
+verified dates simply because the site rebuilt or a different section changed.
+Advance a check date only when the corresponding source and scope were
+actually checked.
 
 ## Scenario checks and exam distinctions
 

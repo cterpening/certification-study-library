@@ -17,6 +17,7 @@ from case_lesson import stage_case, write_index
 from build_guide_diagram import build_diagram, guide_lines
 from study_material import exam_context
 from knowledge_checks import OPT_IN_EXAMS, PRIORITY_VENDORS, render_knowledge_checks
+from voucher_notices import load_notices, render_notices
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -811,7 +812,8 @@ def render_ab100_knowledge_checks(markdown: str) -> str:
     return markdown[:match.start()] + "\n\n".join(parts) + markdown[match.end():]
 
 
-def prepare_guide_markdown(markdown: str, exam: dict[str, object]) -> str:
+def prepare_guide_markdown(markdown: str, exam: dict[str, object],
+                           voucher_notices: list[dict] | None = None) -> str:
     """Add generated discovery metadata and navigation to a published guide copy."""
 
     lines = markdown.splitlines()
@@ -833,7 +835,9 @@ def prepare_guide_markdown(markdown: str, exam: dict[str, object]) -> str:
     if not disclosure:
         raise ValueError(f"Guide {exam['code']} is missing its visible disclosure")
     insertion = disclosure.end()
-    markdown = markdown[:insertion] + "\n" + render_guide_start(exam, markdown) + "\n\n" + markdown[insertion:]
+    notice = render_notices(exam, voucher_notices or [])
+    start = (notice + "\n\n" if notice else "") + render_guide_start(exam, markdown)
+    markdown = markdown[:insertion] + "\n" + start + "\n\n" + markdown[insertion:]
     # Objective-map links use stable #topic-N targets, while Markdown's
     # automatic heading slugs also include the topic title. Add explicit
     # anchors to the generated copy so those map links resolve consistently.
@@ -1634,6 +1638,7 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
                 + ", ".join(sorted(unknown_codes))
             )
 
+    notices_by_exam = load_notices(root, exams)
     audio_codes = write_index(root, docs_dir, exams, PUBLIC_DOCUMENTS)
     published_sources: list[str] = []
     for exam in exams:
@@ -1643,7 +1648,7 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
         destination.parent.mkdir(parents=True, exist_ok=True)
         guide_markdown = source.read_text(encoding="utf-8")
         destination.write_text(
-            stage_case(root, docs_dir, exam, prepare_guide_markdown(guide_markdown, exam),
+            stage_case(root, docs_dir, exam, prepare_guide_markdown(guide_markdown, exam, notices_by_exam.get(str(exam["code"]), [])),
                        audio_codes), encoding="utf-8"
         )
         published_sources.append(relative_path)
