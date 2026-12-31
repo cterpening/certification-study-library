@@ -70,6 +70,49 @@ A service transformation is behind schedule while reliability is declining. Stat
 
 **Answer checkpoint:** State the baseline and assumptions, compare relevant evidence and dependencies, identify decision authority, then record an owner, review condition and safe next action.
 
+
+## Applied learning and practical examples
+
+### Worked transformation: reduce fulfillment delay
+
+The issuer describes transformation in complex environments, an ITIL Transformation Model spanning governance, positioning, execution and learning, and tools such as value-stream mapping, OKRs and maturity assessment. Exact official model layers/stages/steps require current learner material; the following is a conceptual original exercise, not reconstructed model wording. A fictional service operation takes eight days to fulfill an approved request, with one day of active processing. Diagnose waiting, handoffs and rework before introducing a new tool. Establish outcome, readiness, stakeholder ownership, risk and the existing value stream.
+
+A target might reduce average elapsed fulfillment time to five days while preserving approval quality and unauthorized-access denials. An objective states direction; a key result defines measurable evidence of achievement. Compare a staged rollout to a broad replacement: staging reduces initial blast radius but introduces temporary coexistence and integration overhead. Select an approach based on readiness, scope, risk and dependencies, not a universal transformation pattern.
+
+### Embed learning and governance
+
+Governance clarifies decision authority, constraints, escalation and acceptable risk; execution turns those decisions into coordinated work. Continual learning tests hypotheses against actual outcomes. An ITIL maturity assessment can help identify capability gaps; avoid treating a numerical maturity score as proof of transformation success. AI-enabled change should consider data, skills, control and accountability, with meaningful measures and a response plan for unexpected behavior. Verify exact ITIL AI Capability Model concepts in current official material.
+
+### Original paper exercise
+
+Prepare a transformation decision record: current value stream, bottleneck, stakeholder outcome, capability/readiness evidence, chosen rollout, impact on operations, security/quality measures, and review/rollback. For a pilot that misses the target but improves accuracy, explain whether to adapt the approach. No actual implementation or private assessment material was used.
+
+## Scenario checks and exam distinctions
+
+Original independent practice, not actual exam items.
+
+### Knowledge checks
+
+1. Eight days elapsed and one day processing. How much elapsed time is not processing in the simplified model?
+2. What makes a measurable key result stronger than 'implement AI'?
+3. A maturity rating rises but fulfillment gets worse. Is transformation benefit established?
+4. Why might phased rollout be preferred for a critical service?
+5. A pilot improves speed but weakens access approval accuracy. Should it expand automatically?
+6. Who should approve a material change to risk tolerance during transformation?
+7. A team treats change as completed when software ships. What is missing?
+8. What should be verified in official learner material?
+
+### Answer checkpoints
+
+1. Seven days; investigate queues, handoffs, approvals and rework.
+2. It specifies observed outcome with a baseline, target, time window and quality/safety boundary.
+3. No. Maturity indicates capability assessment; evaluate actual service outcome and reasons.
+4. Potentially smaller initial blast radius and learn-as-you-go, at the cost of temporary coexistence/complexity.
+5. No; investigate and meet security/quality guardrails before expansion.
+6. The authorized decision owner under governance; document the exception, rationale and review.
+7. Operational adoption, measurement, learning and sustained stakeholder outcome.
+8. Exact transformation model labels, AI Capability Model and exam scope; conceptual examples aren't official tasks.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

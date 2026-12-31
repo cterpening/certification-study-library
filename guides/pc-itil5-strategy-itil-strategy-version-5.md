@@ -72,6 +72,49 @@ A fictional organization plans to add an AI-supported service but has uncertain 
 
 **Answer checkpoint:** State the baseline and assumptions, compare relevant evidence and dependencies, identify decision authority, then record an owner, review condition and safe next action.
 
+
+## Applied learning and practical examples
+
+### Worked strategy: choose an improvement investment
+
+The public ITIL Strategy (Version 5) description emphasizes observing, orienting, deciding and planning, as well as executing and learning. Do not make the selected technology the goal. A fictional service organization has rising helpdesk wait times and rework. Observe demand patterns, costs, risk and user experience; orient those observations to strategy, capabilities and constraints; decide between process simplification, targeted automation and capacity changes; plan outcomes, accountable owners, milestones and review criteria. Implement, synthesize evidence and reflect on results as conditions change.
+
+For illustration, alternative A costs $40,000 to implement and saves an assumed $3,000 per month net; alternative B costs $60,000 and saves $5,000 per month net. Simple payback assumptions yield about 13.3 and 12 months. They are not equivalent designs: consider service quality, fixed/variable costs, implementation time, uncertainty, security, long-term operating ownership and sustainability. Do not assume projected savings become realized cash or use only simple payback to decide.
+
+### Align operating model, risk and governance
+
+Strategy is a directional choice about outcomes and resources; the operating model translates direction into capabilities, responsibilities, processes, partners and ways of working. A plan to use AI must specify what decision authority belongs to people and tools, applicable data, evaluation criteria, risk treatment and governance. Identify constraints and tradeoffs before committing scarce resources. In complex environments, favor small reversible experiments where appropriate and monitor feedback; a stable objective can coexist with evolving tactics.
+
+### Original paper exercise
+
+Write a one-page decision record for a shared-service improvement: observed evidence, strategic outcome, alternatives, decision criteria, chosen action, resource assumptions, risk owner and review trigger. Identify one condition that would invalidate each option. No official learner workbook or exam items accessed; the arithmetic is synthetic and not investment advice.
+
+## Scenario checks and exam distinctions
+
+Original independent practice, not actual exam items.
+
+### Knowledge checks
+
+1. What comes before selecting an automation platform?
+2. $40,000 upfront and $3,000/month net benefit: simple modeled payback?
+3. $60,000 upfront and $5,000/month net benefit: simple modeled payback?
+4. Why separate strategic intent from operating-model design?
+5. An AI tool improves throughput but produces erroneous actions. What does governance need?
+6. A quarterly target is missed because demand shifted. What should strategy review do?
+7. A supplier claims savings equal all staff hours saved. What should be checked?
+8. What distinguishes an experiment from an uncontrolled policy change?
+
+### Answer checkpoints
+
+1. Observe service needs and evidence, orient to strategy and constraints, then compare alternatives and decide.
+2. About 13.3 months, without discounting or uncertainty; check assumptions.
+3. 12 months. Relative payback doesn't establish better overall value.
+4. Intent states outcomes and direction; the operating model defines capabilities, roles and processes needed to deliver.
+5. Assess decision authority, risk, evaluation, safeguards and accountable override; throughput isn't sufficient.
+6. Reassess assumptions and outcomes, synthesize evidence, then adapt implementation or strategic choice as justified.
+7. Whether capacity is truly freed and realized, changes in quality/cost and uncertainty, not just gross time.
+8. Bounded scope, authorized risk, hypothesis, measurement, rollback and review trigger.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
