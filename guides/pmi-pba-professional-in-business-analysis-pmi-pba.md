@@ -26,6 +26,7 @@ upcoming_change_checked: 2026-12-24
 ## Objective map
 
 | Published domain | Weight | Study focus |
+|---|---:|---|
 | [Needs Assessment](#topic-1) | 18% | Define the business need, assess current state and recommend a solution approach. |
 | [Planning](#topic-2) | 22% | Plan business-analysis work, stakeholder engagement, elicitation and requirements traceability. |
 | [Analysis](#topic-3) | 35% | Elicit, analyze, model, verify and validate requirements and solution options. |
@@ -80,9 +81,46 @@ A customer cannot complete checkout on mobile. Separate the business need (reduc
 
 **Check:** Trace a requirement from business need through acceptance evidence and name a stakeholder who can reject the measure.
 
+## Applied learning and worked examples
+
+### Needs assessment, planning and analysis
+A sponsor asks for a new portal to reduce support calls. Separate the requested solution from the underlying need: users cannot find request status, generating repeated contacts. Establish current process/time, affected stakeholders and constraints; compare clearer status messages, process changes and a portal. A business case evaluates anticipated outcomes, feasibility, cost, risk and alternatives. Plan elicitation through interviews, observation, workshops and document review, including users who may be overlooked. Record assumptions, authority, validation and scope. A functional requirement describes behavior; a nonfunctional requirement is a measurable quality/constraint such as 95% of eligible status requests responding within two seconds under a defined workload.
+
+### Worked traceability and change
+A fictional requirement R-01 derives from need N-01: a customer can see the status of their own request. Record source stakeholder, rationale, access constraint, acceptance test T-01, implementation and actual result. R-02 requires an authorized agent to provide an update without exposing internal notes. If stakeholders request sharing status across departments, assess data access, affected requirements, tests, process, cost and risk before approved change. Requirements verification checks clarity and conformance; validation checks whether the proposed requirement addresses the user's need. A prototype may test navigation and accessibility before committing to development. Use consistent requirement IDs and evidence; do not treat a traceability matrix as proof all requirements are correct.
+
+### Evaluation and actual benefit
+Baseline 500 status inquiries per month take 6 minutes each. After a pilot there are 350 inquiries at the same mean time: a modeled 900 minutes or 15 hours/month of released capacity. Confirm comparable volume, service quality and adoption, including people unable to use the portal; fewer inquiries could result from abandonment. If 12 of 20 observed customers resolve their goal, report 60% for that cohort, not general satisfaction. Recommend improvement of onboarding or communication based on evidence. Define outcome measure, owner, timeframe and review conditions. No actual user records, product or test work used.
+
 ## Readiness check
 
 Choose a scenario and explain the domain, evidence, assumption, decision and follow-up measure. State one alternative explanation and how you would test it.
+
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items. Calculations are illustrative.
+
+### Knowledge checks
+
+1. A stakeholder requests a dashboard. What should the analyst establish first?
+2. Give a functional vs nonfunctional requirement example.
+3. What connects a requirement to its origin, implementation and test?
+4. What differs between verification and validation?
+5. A scope change affects access across departments. What precedes implementation?
+6. 500 to 350 monthly inquiries at 6 minutes each: modeled released time?
+7. 12 of 20 observed customers resolve their goal. What can be claimed?
+8. A solution delivered the feature but inquiries persist. What next?
+
+### Answer checkpoints
+
+1. The need, baseline outcome, affected stakeholders and alternatives, not assume a dashboard is the solution.
+2. Authorized user views own status versus a defined latency, availability or accessibility condition.
+3. Requirements traceability, with consistent IDs and evidence.
+4. Conformance to specified requirements versus whether they meet the actual need.
+5. Impact and privacy/security assessment, stakeholder decision, approval, updated traceability and tests.
+6. 150×6=900 minutes or 15 hours/month under comparable assumptions.
+7. 60% attainment for that sample; not a complete population or satisfaction measure.
+8. Evaluate actual user outcomes, adoption, barriers and alternative explanations, then propose improvement.
 
 ## Key terms and phrases
 

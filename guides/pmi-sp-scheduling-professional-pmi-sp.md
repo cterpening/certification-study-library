@@ -26,6 +26,7 @@ upcoming_change_checked: 2026-12-24
 ## Objective map
 
 | Published domain | Weight | Study focus |
+|---|---:|---|
 | [Schedule Strategy](#topic-1) | 14% | Select schedule approach, governance, tools, metrics and controls for context. |
 | [Schedule Planning and Development](#topic-2) | 31% | Define activities, logic, resources, durations, calendars and a schedule baseline. |
 | [Schedule Monitoring and Controlling](#topic-3) | 35% | Update actuals, analyze variance and forecasts, assess changes and recommend corrective action. |
@@ -80,9 +81,46 @@ A critical-path baseline is 40 workdays. After 20 elapsed days, remaining critic
 
 **Check:** What evidence could show this variance is a status-data problem rather than a genuine delay?
 
+## Applied learning and worked examples
+
+### Develop a schedule from logic and constraints
+Start from approved scope and decompose work into activities, dependencies, roles, calendars and durations. An activity consumes time; milestone marks an event with zero duration. A finish-to-start relationship requires predecessor completion before successor starts subject to lag/calendars; start-to-start and finish-to-finish can model other real logic. Avoid assigning dates to hide missing dependencies. Critical path is the longest modeled dependency path defining earliest completion under assumptions; near-critical paths can become critical. Resource leveling addresses availability constraints and may extend the forecast. Keep the approved baseline separate from updated current/forecast dates.
+
+### Worked forward/backward example
+Fictional network: A = 3 days, then B = 5 days and C = 2 days in parallel; D = 4 days requires both B and C; E = 1 day after D. With day-zero start, no lags or resource constraints, paths A-B-D-E = 13 days and A-C-D-E = 10 days. Earliest A 0–3; B 3–8; C 3–5; D 8–12; E 12–13. Latest C finish 8, start 6, giving total float 3 days; free float also 3 days because D's earliest start is 8. A/B/D/E have zero float. If B takes 2 extra days, model completion becomes day 15; an approved deadline remains unchanged unless formally revised. If a resource constraint appears, recompute rather than assume original critical path.
+
+### Monitor, compress and close
+Use a status date to record actual starts/finishes and remaining duration; forecast from valid current logic. Fast tracking overlaps work and introduces coordination/rework risk; crashing adds resources/cost where useful, not all work can be shortened. For illustrative earned value PV $50,000, EV $40,000, AC $45,000: SV=-$10,000 in budget units, SPI=0.80, CV=-$5,000, CPI≈0.889. SPI is not exactly 20% calendar delay. Examine critical/near-critical paths, resource/calendar constraints and uncertainty; communicate forecast, baseline variance, assumptions and corrective options. Close with accepted final schedule, actual durations, changes and lessons. No production schedule or contract decision used.
+
 ## Readiness check
 
 Choose a scenario and explain the domain, evidence, assumption, decision and follow-up measure. State one alternative explanation and how you would test it.
+
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items. Calculations are illustrative.
+
+### Knowledge checks
+
+1. A3, B5/C2 parallel, D4 after both, E1. Critical path and duration?
+2. What are earliest start/finish of C?
+3. What is C's total/free float?
+4. B takes 2 more days; new forecast and baseline?
+5. PV 50k, EV 40k, AC 45k: SV and SPI?
+6. CV and CPI in same example?
+7. How do crashing and fast tracking differ?
+8. What should a schedule closeout capture?
+
+### Answer checkpoints
+
+1. A-B-D-E, 13 days with stated assumptions.
+2. Day 3–5. D cannot start until day 8.
+3. 3 days each in this simplified network; latest C start 6, D earliest start 8.
+4. Forecast 15 days; approved baseline remains unless changed through governance.
+5. SV=-$10,000, SPI=0.8; SV is budget units, not calendar days.
+6. CV=-$5,000, CPI=40/45≈0.889.
+7. Crashing adds suitable resources/cost; fast tracking overlaps work, potentially increasing rework risk.
+8. Final accepted records, actual durations and changes, performance evidence and lessons.
 
 ## Key terms and phrases
 

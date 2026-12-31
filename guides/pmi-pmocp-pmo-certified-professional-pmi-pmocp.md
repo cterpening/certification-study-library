@@ -26,6 +26,7 @@ upcoming_change_checked: 2026-12-24
 ## Objective map
 
 | Published domain | Weight | Study focus |
+|---|---:|---|
 | [Organizational Development and Alignment](#topic-1) | 16% | Assess organizational context and align the PMO with strategic and customer needs. |
 | [PMO Strategic Elements](#topic-2) | 18% | Define PMO value proposition, objectives, services and strategic measures. |
 | [PMO Design and Structuring](#topic-3) | 18% | Design PMO functions, governance, roles and service model for context. |
@@ -89,9 +90,46 @@ Three initiatives compete for analysts: mandatory compliance remediation due in 
 
 **Check:** Which assumption most threatens portal value, and what small evidence-gathering step could test it?
 
+## Applied learning and worked examples
+
+### Align a PMO with organizational outcomes
+A PMO is a set of services and decision-support capabilities tailored to its organization; it is not necessarily a centralized supervisor of every project. Understand strategy, governance, customers, work types, constraints and current capability. Define a service catalog such as planning support, standards/templates, coaching, assurance, portfolio reporting and benefits support; specify service owner, intake, expected outcome, authority and escalation. Determine which decisions must be centrally consistent and which can remain delegated. Customer requests for service are not the same as governance decisions.
+
+### Worked capacity and service evaluation
+A fictional PMO has 100 analyst-hours/week and requests total 130. Mandatory compliance assurance requires 35 hours, agreed reporting requires 20 and optional coaching 75. After the required 55, only 45 hours remain for coaching; the unmet demand is 30 hours. Compare prioritization, demand reduction, reuse, delegation, schedule shifts and capacity with evidence. Do not simply promise every request. A PMO metric of 90 completed reviews measures activity; compare whether decisions are faster, risks identified earlier, reports trusted, and customers achieve outcomes. If median decision time changes from 8 to 6 days, observed decrease 25% for comparable requests; verify quality and population.
+
+### Design sustainable improvement
+Choose centralized, distributed or hybrid functions based on stakeholder needs, authority, capability and risk rather than universal maturity rankings. Set a governance cadence, feedback loops and learning plan. A service improvement diagnoses bottlenecks and tests a bounded change with baseline and owner. A PMO leader builds skills, coaches project teams, engages sponsors, and avoids requiring extra templates that do not improve decisions. Escalate material strategic risks to the correct decision body and communicate options. Adopt technology only when it improves an identified service or control. No actual organization, PMO maturity assessment or restricted model was used.
+
 ## Readiness check
 
 Choose a scenario and explain the domain, evidence, assumption, decision and follow-up measure. State one alternative explanation and how you would test it.
+
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items. Calculations are illustrative.
+
+### Knowledge checks
+
+1. What is a PMO service catalog for?
+2. When should the PMO centralize a decision?
+3. Demand 130 analyst-hours, capacity 100. What shortfall?
+4. Mandatory 35h plus reporting 20h. Remaining from 100h?
+5. Median decision time 8 to 6 days: change?
+6. Why isn't number of reports a useful standalone outcome?
+7. What should a PMO improvement experiment identify?
+8. How can a PMO avoid becoming a bottleneck?
+
+### Answer checkpoints
+
+1. Document available services, access/intake, responsible owner, outcome and service expectations.
+2. When strategy, risk, cross-project consistency or governance warrants it; delegate where appropriate.
+3. 30 hours; prioritize, redesign demand or seek authorized capacity.
+4. 45h for optional services, under the stated constraints.
+5. 25% shorter for comparable requests, not automatic proof of benefit.
+6. It's activity; measure decision quality/timeliness and customer value.
+7. Baseline, customer need, change hypothesis, owner, outcome measure and review criteria.
+8. Clarify decision rights, simplify low-value controls, share skills and retain necessary assurance.
 
 ## Key terms and phrases
 
