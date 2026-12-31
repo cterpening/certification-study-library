@@ -15,7 +15,7 @@ upcoming_change_checked: 2026-12-23
 
 > **Independent AI-assisted resource — review required.** The [official GIAC credential page](https://www.giac.org/certifications/network-forensic-analyst-gnfa) is authoritative for public objectives. GIAC controls candidate-specific attempt terms. This bounded guide was prepared from public sources on 2026-12-23; scenarios are original, not recalled exam questions.
 
-No objective weights are inferred. Verify exact version, format and score in the GIAC account. SANS preparation is optional and does not grant the GIAC credential.
+**December 31 scope check:** The public GIAC listing was readable (public listing: 66 questions, three hours, 70% for stated version); these are published examples of version-dependent terms, not a guarantee for every attempt. No objective weights are inferred. Verify exact version, format and score in the GIAC account. SANS preparation is optional and does not grant the GIAC credential.
 
 > **About related items:** Product or evidence context helps apply a public scope cluster but does not add objectives beyond the official GIAC page.
 
@@ -85,21 +85,42 @@ Proxy and wireless evidence depend on vantage, policy, channel and configuration
 
 Use a synthetic dataset or isolated system you are authorized to inspect. Define scope and authority, record versions and provenance, preserve original evidence, test a competing explanation, and separate observations from inferences. No customer data, live product, paid course lab, candidate account or exam was accessed for this guide.
 
-## Knowledge checks
+## Applied learning and worked examples
 
-1. Which observation best supports the conclusion, and what context could change its meaning?
-2. What plausible alternative fits the same evidence?
-3. Which source, period, system or version is missing?
-4. What safe authorized check would distinguish the alternatives?
-5. How should confidence and limits be reported?
+### Visibility depends on where and what you collect
+A network has different observation points: endpoint, switch/router path, proxy, gateway or cloud telemetry. Packet capture can contain observed headers and payload subject to encryption, capture scope and loss; flow summaries describe communication endpoints, timing and counts, not necessarily contents. Proxy or application logs may add transaction context, identity and policy outcomes. A capture at one side of translation or load balancing may not see original endpoint identity or another path. Document capture point, direction, address translation, time, collection method, retention, access and missing data. Handle authorized telemetry with privacy minimization.
 
-## Answers and reasoning
+### Worked network evidence correlation
+Synthetic flow: 10.0.1.7 to a fictional service address, 12:00–12:02 UTC, 450,000 recorded bytes. A proxy log shows an authenticated request at 12:01 with a service response. A partial packet record shows a TCP handshake and encrypted session. These records support a connection and observed proxy transaction, not proof of specific encrypted payload or user's intent. Bytes divided by the two-minute interval is 3,750 bytes/s average under the stated timestamp/count definition; not peak bandwidth or exact application payload. Check translation mappings, proxy context, clock alignment, capture loss and application records before stronger claims. Encoding changes representation; encryption protects content under appropriate keys. Do not attempt unauthorized decryption, interception or access.
 
-1. Prefer a contextualized observation; record source, time, version and collection boundary.
-2. Name a competing explanation and the evidence that would separate it.
-3. Identify a concrete coverage gap.
-4. Choose a low-risk authorized check tied to the disputed claim.
-5. Separate observation, inference, confidence and unresolved limits.
+### Logging, wireless and reporting
+Central logs should have scoped ingestion, authenticated sources where appropriate, synchronized timestamps, retention and access controls; loss or filtering limits coverage. Wireless observations may differ by channel, location, client roaming and collection capability. An anomaly can reflect normal retries, changed workload, middlebox, configuration or an incident. Correlate independently and record unresolved alternatives. Reports distinguish observed connection metadata, derived statistics, inferred service behavior and confirmation level. No live collection, protocol exploitation or actual traffic used.
+
+## Scenario checks and exam distinctions
+
+Original defensive study scenarios, not actual exam items. In your reasoning identify the observation, alternative explanation, missing source, authorized evidence check and confidence.
+
+### Knowledge checks
+
+1. What differs between flow and packet data?
+2. Can encrypted packet evidence establish application plaintext?
+3. 450,000 bytes over 120 seconds: average recorded rate?
+4. Why can a single capture point misrepresent a path?
+5. How do encoding and encryption differ?
+6. Proxy identity and endpoint address differ. What evidence might reconcile?
+7. A central log is missing events. What should be checked?
+8. Can a flow and handshake establish user intent or compromise alone?
+
+### Answer checkpoints
+
+1. Flow summarizes endpoints/time/volume; captures may contain packets and visible contents subject to encryption and scope.
+2. Not by itself; it shows visible metadata, not otherwise inaccessible contents.
+3. 3,750 bytes/s under the stated counting and time assumptions; not peak or payload rate.
+4. Routing, translation, load balancing, asymmetric paths or capture limits can obscure other portions.
+5. Encoding represents data; encryption protects confidentiality using cryptographic controls.
+6. Authorized identity, session, translation/load-balancing and timestamp records.
+7. Source configuration, transport/ingestion, filtering, retention, time and access scope.
+8. No; corroborate application, identity, endpoint and context, and state uncertainty.
 
 ## Readiness checklist
 - [ ] I can explain **Architecture and visibility** with an original scenario, evidence boundary and safe next step.

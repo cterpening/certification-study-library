@@ -15,7 +15,7 @@ upcoming_change_checked: 2026-12-23
 
 > **Independent AI-assisted resource — review required.** The [official GIAC credential page](https://www.giac.org/certifications/certified-forensic-examiner-gcfe) is authoritative for public objectives. GIAC controls candidate-specific attempt terms. This bounded guide was prepared from public sources on 2026-12-23; scenarios are original, not recalled exam questions.
 
-No objective weights are inferred. Verify exact version, format and score in the GIAC account. SANS preparation is optional and does not grant the GIAC credential.
+**December 31 scope check:** The public GIAC listing was readable (public listing: 82 questions, three hours, 70% for stated version); these are published examples of version-dependent terms, not a guarantee for every attempt. No objective weights are inferred. Verify exact version, format and score in the GIAC account. SANS preparation is optional and does not grant the GIAC credential.
 
 > **About related items:** Product or evidence context helps apply a public scope cluster but does not add objectives beyond the official GIAC page.
 
@@ -96,21 +96,42 @@ Explain method, validation, limits and reproducibility. Parser output is not sel
 
 Use a synthetic dataset or isolated system you are authorized to inspect. Define scope and authority, record versions and provenance, preserve original evidence, test a competing explanation, and separate observations from inferences. No customer data, live product, paid course lab, candidate account or exam was accessed for this guide.
 
-## Knowledge checks
+## Applied learning and worked examples
 
-1. Which observation best supports the conclusion, and what context could change its meaning?
-2. What plausible alternative fits the same evidence?
-3. Which source, period, system or version is missing?
-4. What safe authorized check would distinguish the alternatives?
-5. How should confidence and limits be reported?
+### Interpret Windows artifacts in context
+Work from an authorized case and preserve the collection boundary: host, OS/build, account profiles, acquisition method, timestamps and tool version. Registry hives contain system and user configuration; a registry observation can indicate configuration state or a recorded interaction but does not universally prove a person performed an action. Windows event, service and application logs record specific components' events, subject to configuration, retention and time. File-system metadata, browser history or downloads, email records, cloud-sync state and external-device registration are distinct evidence types. Corroborate across independent sources and avoid inferring user identity from a single local record. No private user records or actual machines are examined.
 
-## Answers and reasoning
+### Worked source and timestamp comparison
+Synthetic evidence includes browser download entry 10:02 UTC, file metadata creation 10:03, endpoint telemetry showing an application associated with the file at 10:05, and an account session beginning 09:55. Report what each source shows and what remains unproven: whether the download completed, whether file contents match, whether execution actually occurred and who was at the keyboard. A cloud-sync event may create local file evidence without a deliberate manual download. A USB registration record shows a device was associated with the system; it does not by itself establish that particular files were copied. Check source-specific timestamp semantics and host clock uncertainty; do not treat all timestamp fields alike.
 
-1. Prefer a contextualized observation; record source, time, version and collection boundary.
-2. Name a competing explanation and the evidence that would separate it.
-3. Identify a concrete coverage gap.
-4. Choose a low-risk authorized check tied to the disputed claim.
-5. Separate observation, inference, confidence and unresolved limits.
+### Triage, preservation and conclusion
+Triage prioritizes likely relevant evidence within defined scope, not an exhaustive guarantee. Preserve collection details, hashes where appropriate, original records, access history and working copies. Define the hypothesis, source, observation and confidence; record missing time period and possible alternative. A missing log may be disabled, overwritten, filtered or absent from collection. Use authorized records, privacy minimization and reporting that avoids unsubstantiated personal allegations. If external legal requirements matter, consult approved forensic procedure and qualified personnel; these fictional exercises are not litigation advice.
+
+## Scenario checks and exam distinctions
+
+Original defensive study scenarios, not actual exam items. In your reasoning identify the observation, alternative explanation, missing source, authorized evidence check and confidence.
+
+### Knowledge checks
+
+1. What does a registry record prove by itself?
+2. A download timestamp and file creation differ. Why might that happen?
+3. Does USB registration establish a specific file was copied?
+4. How can cloud storage complicate local-file interpretation?
+5. A Windows log lacks an event. What should be checked?
+6. What does forensic triage aim to achieve?
+7. What belongs in an evidence worksheet?
+8. Can one account session prove who physically performed an action?
+
+### Answer checkpoints
+
+1. Only its observed state/artifact in context; not necessarily execution or human attribution.
+2. Different event meanings, sync or file handling, clock sources or collection context; corroborate.
+3. No; need independent file/action and timing evidence.
+4. Synchronization can create local changes without a direct manual download; compare service and endpoint records.
+5. Collection coverage, logging configuration, retention, filter, clock and related sources.
+6. Prioritize relevant evidence quickly within documented scope, not claim exhaustive acquisition.
+7. Source, host/profile, collection metadata, raw observation, time context, integrity and interpretation limits.
+8. No; account/device context and independent attribution are required, with stated uncertainty.
 
 ## Readiness checklist
 - [ ] I can explain **Windows evidence context** with an original scenario, evidence boundary and safe next step.
