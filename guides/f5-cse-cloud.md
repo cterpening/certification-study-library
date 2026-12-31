@@ -62,6 +62,40 @@ A fictional service has regional growth, latency and availability targets with a
 
 Record your reasoning, assumptions and evidence before consulting the explanation in the current F5 blueprint. This scenario is original; it is not an F5 exam item or lab reproduction.
 
+## Applied study decisions
+
+**Scope check, December 31, 2026:** The public 402 role description supports requirements discovery, integration and communicating the solution value. It does not provide a complete weighted objective map; no private exam resources were accessed.
+
+**Decision exercise: migration with measurable criteria.** A fictional service must be multi-site, preserve session behavior, protect backend traffic and allow controlled failover. Translate each business requirement into a measurable success criterion: request completion rate, recovery objective, session continuity, defined access boundary and monitoring coverage. Map DNS/site selection, local application delivery, network and security controls to separate requirements; verify the exact entitled product, module and cloud region before selecting a mechanism.
+
+Do not claim the credential requires a specific modern product by extrapolating from its title. The [issuer 402 page](https://education.f5.com/exams/cloud-solutions-402) describes integration across multiple components; use that role boundary and official product documentation for a real implementation. **VERIFY CURRENT:** prerequisite/booking and versions.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A customer wants to keep the service reachable if one site is unavailable. What must be specified before proposing a design?
+2. An application requires encrypted traffic on both sides of a load-balancing service. Why describe each connection separately?
+3. A shared dashboard reports healthy host CPU while customer transactions fail. What evidence belongs in the acceptance test?
+4. An integration relies on a service available only in a particular plan. What should be in the requirement-to-design map?
+5. A proposed solution is cheaper but cannot meet the recovery requirement. Is cost alone the right selection criterion?
+6. The 402 page explains expert responsibilities but the detailed exam map is unavailable. How should a learner use these examples?
+
+### Answer checkpoints
+
+1. The failure condition, traffic steering and recovery goal, site health criteria, client/session behavior and validation; selecting a product name alone is insufficient.
+2. Client-to-service and service-to-backend trust/crypto are distinct boundaries. Specify the requirement and verify supported configuration.
+3. Application transaction completion, error rates and backend dependencies alongside infrastructure metrics; a healthy host is not equivalent to healthy user experience.
+4. Record the plan, region, version and authorization dependency; test the actual supported capability and provide a fallback rather than assume entitlement.
+5. No. Compare explicit constraints, measured service outcomes, risk and total cost; communicate the tradeoff.
+6. As role-based exercises, not official weighted objectives or a guarantee of complete exam coverage.
+
+### Readiness checklist
+
+- Explain each decision in terms of the stated requirement, observable evidence, and least-risk next check.
+- Practice in an authorized disposable environment or use the paper exercise; do not claim live configuration results.
+- Recheck the issuer and deployed product version before applying a concrete procedure.
+
 ## Key terms and phrases
 
 | Term | Meaning |

@@ -62,6 +62,40 @@ A user authenticates successfully but cannot reach a protected resource. Draw th
 
 Record your reasoning, assumptions and evidence before consulting the explanation in the current F5 blueprint. This scenario is original; it is not an F5 exam item or lab reproduction.
 
+## Applied study decisions
+
+**Scope check, December 31, 2026:** The [issuer 304 exam page](https://education.f5.com/certification/big-ip-apm-specialist-304) describes the access specialist role; preserve the existing guide’s public blueprint boundary.
+
+**Access-flow paper lab.** Draw an application access path from an unauthenticated request through identity verification, policy evaluation, authorization and established session to the application. Write one expected allowed and one denied case. Include evidence at each boundary (identity result, policy path, session behavior and downstream application response). An authentication success alone does not establish appropriate authorization or application availability.
+
+When an access-policy edit appears to fix a problem, confirm the affected user population and that unrelated restricted access stays denied. Check supported settings and the applicable version of the product before reproducing the exercise. **VERIFY CURRENT:** policy editor, integration options, session controls and licensing; no real access policy was changed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A user authenticates successfully but fails the next policy branch. Does their successful authentication grant access?
+2. A correct role is mapped but a session still fails to reach the app. Which evidence lies beyond the access decision?
+3. An identity provider returns expected attributes for one test user but not another. What is an appropriate test?
+4. An operator proposes widening an access rule to diagnose a single denial. What safer approach is preferred?
+5. A maintenance window includes a change to authentication integration. What acceptance criteria matter?
+6. Why separate authentication, authorization and accounting in troubleshooting?
+
+### Answer checkpoints
+
+1. No. Investigate authorization/policy evaluation, user attributes and requested application scope.
+2. Session establishment, application-side connectivity and response, plus the actual authorized path.
+3. Compare authorized identity/attribute mapping, policy conditions and scoped logs for synthetic cases; avoid logging secrets.
+4. Correlate the denied test evidence and validate a narrow authorized change, with negative tests and rollback.
+5. Successful authorized sign-in, appropriately denied access, correct attributes/session behavior, app reachability and rollback readiness.
+6. They establish identity, permissions and activity evidence respectively. A failure at one layer should not be diagnosed merely by the others.
+
+### Readiness checklist
+
+- Explain each decision in terms of the stated requirement, observable evidence, and least-risk next check.
+- Practice in an authorized disposable environment or use the paper exercise; do not claim live configuration results.
+- Recheck the issuer and deployed product version before applying a concrete procedure.
+
 ## Key terms and phrases
 
 | Term | Meaning |

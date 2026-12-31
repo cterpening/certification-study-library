@@ -62,6 +62,40 @@ A fictional customer needs resilient application delivery but has a fixed budget
 
 Record your reasoning, assumptions and evidence before consulting the explanation in the current F5 blueprint. This scenario is original; it is not an F5 exam item or lab reproduction.
 
+## Applied study decisions
+
+**Scope check, December 31, 2026:** The [202 exam catalog](https://education.f5.com/exams/pre-sales-fundamentals-202) supports pre-sales requirements and solution discussions. The linked historical blueprint PDF returned a 404 on December 31, so the full objective map remains unconfirmed.
+
+**Discovery-to-acceptance exercise.** A business says it wants a secure, fast application and predictable availability. Before designing, ask what user journeys matter, what constitutes success, expected demand, required data boundaries, outage tolerance and constraints. Choose the relevant application delivery, access or security control only after mapping the problem to measurable requirements. A demo should test the stated outcome with synthetic data, not simply show a product menu.
+
+Document assumptions, costs and exclusions with the customer. A budget or service tier should be treated as a commercial constraint, not a technical guarantee. **VERIFY CURRENT:** exact exam scope and product terms; the [issuer study-guide FAQ](https://support.education.f5.com/hc/en-us/articles/4408928161051-Where-can-I-find-study-guides-for-F5-certification) is the next official route for the unavailable historical blueprint.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A customer asks for a faster app but provides no service target. What should you obtain first?
+2. Two solutions fit the same functional requirement but differ in operational complexity. How do you communicate value?
+3. A demonstration passes with one synthetic transaction but a key dependency was not tested. Is this an acceptance result?
+4. A stakeholder treats a product subscription as a guarantee of compliance. What distinction matters?
+5. A proposed design assumes an integration that has not been confirmed for the selected version. What should be done before commitment?
+6. The public blueprint returns 404. Can practice questions claim official task weights?
+
+### Answer checkpoints
+
+1. A measurable user outcome, representative workload, current performance baseline, acceptable threshold and constraints.
+2. Compare costs, operational ownership, resilience, risks, limitations and measurable outcomes, not marketing labels.
+3. No. Disclose the untested scope and define further tests and criteria.
+4. Entitlement provides available capabilities; conformance depends on configuration, scope, organizational controls and verification.
+5. Mark the capability as verify-current, confirm official documentation and test in an authorized environment, or propose a supported alternative.
+6. No. The issuer role summary bounds learning; record the missing official objective evidence and seek a current authorized source.
+
+### Readiness checklist
+
+- Explain each decision in terms of the stated requirement, observable evidence, and least-risk next check.
+- Practice in an authorized disposable environment or use the paper exercise; do not claim live configuration results.
+- Recheck the issuer and deployed product version before applying a concrete procedure.
+
 ## Key terms and phrases
 
 | Term | Meaning |

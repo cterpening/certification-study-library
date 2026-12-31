@@ -62,6 +62,40 @@ A fictional service has two data centers and one unhealthy application pool. Sta
 
 Record your reasoning, assumptions and evidence before consulting the explanation in the current F5 blueprint. This scenario is original; it is not an F5 exam item or lab reproduction.
 
+## Applied study decisions
+
+**Scope check, December 31, 2026:** The [issuer DNS Specialist page](https://education.f5.com/exams/big-ip-dns-specialist-302) supports DNS administration, configuration and failure investigation; the existing public scope limits remain.
+
+**Name resolution and application availability.** Draw a synthetic path from recursive resolver to the authoritative service and the returned answer to a client. Separate DNS answer validity and caching from actual endpoint health. A Wide IP and pool design can steer answers toward appropriate available services, subject to the configured policy and supported version. The client can retain cached data under its resolver's behavior; changing an authoritative policy is not an instantaneous guarantee that every client switches.
+
+For troubleshooting, compare DNS reply, time, expected record, resolver/authority evidence, site/pool health and application transaction result. Do not claim a successful lookup proves the application is running. **VERIFY CURRENT:** product object semantics, configuration procedure, DNSSEC and version-specific implementation.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A client gets the intended DNS answer but HTTPS connections fail. What has been established and what has not?
+2. An authoritative site selection changes, but clients keep reaching the old site. Which behavior is relevant?
+3. A pool reports a failing member while global lookup returns another site. What distinction should be made?
+4. A DNS problem affects only one resolver population. What comparison helps?
+5. A zone/record change is proposed for a production domain. Why validate with synthetic input and rollback?
+6. A service has valid records but the underlying application is unhealthy. Is adjusting TTL the same as fixing service health?
+
+### Answer checkpoints
+
+1. Name resolution returned a value; application reachability, TLS and backend availability remain separate tests.
+2. Resolver/client caching and TTL behavior; compare authoritative and actual resolver answers over time rather than promise immediate convergence.
+3. Local endpoint/pool health and global traffic-selection policy; check the applicable scope and policy.
+4. Compare authoritative and multiple resolver answers, timestamps, preceding cache behavior and network context.
+5. DNS changes can affect many clients and may persist through caching; verify exact planned records and approved recovery criteria before acting.
+6. No. Caching behavior and application availability solve different problems. Investigate the unhealthy service and intended steering behavior.
+
+### Readiness checklist
+
+- Explain each decision in terms of the stated requirement, observable evidence, and least-risk next check.
+- Practice in an authorized disposable environment or use the paper exercise; do not claim live configuration results.
+- Recheck the issuer and deployed product version before applying a concrete procedure.
+
 ## Key terms and phrases
 
 | Term | Meaning |

@@ -99,21 +99,41 @@ Sketch a client request, a virtual server, pool selection and an application-lev
 
 This is a tabletop exercise. No live deployment, account access or paid service was tested. Use synthetic data and record observations separately from predictions.
 
-## Knowledge checks
+## Applied study decisions
+
+**Scope check, December 31, 2026:** The issuer pathway still lists five separate exams. The following paper walkthroughs apply the named domains; consult each component exam link for its current objectives and version-specific operations.
+
+**Data plane versus control plane.** Draw a request from client to virtual server, then to an eligible pool member. For a synthetic web application, compare the intended VIP/listener, pool members, monitor and destination. A working administrative login does not prove that the traffic path is ready; conversely, a traffic service may still answer while management access is impaired. Separate the two surfaces before troubleshooting.
+
+Use the [public virtual server and pool lab](https://clouddocs.f5.com/training/community/adc/html/class1/module1/lab1.html) as teaching context only; its old lab environment is not a guarantee of current availability. **VERIFY CURRENT:** platform interface, supported software images, modules, licensing and documented upgrade sequence. For an upgrade, record usable backup, version compatibility, health checks and rollback before touching a lab system.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
 
 1. [Practice 1](#practice-1) — Why could management login succeed after an upgrade while application checks fail?
 2. [Practice 2](#practice-2) — Why can a client reach the virtual address while requests still fail?
 3. [Practice 3](#practice-3) — Why could several requests reach the same member under round robin?
 4. [Practice 4](#practice-4) — Why might a saved change appear on one device only?
 5. [Practice 5](#practice-5) — Why might one application fail while another on the same appliance stays healthy?
+6. A new VIP is reachable but every backend is unavailable. What should the first service investigation distinguish?
+7. A maintenance engineer can monitor service health but must not change security profiles. How should their access be scoped?
+8. A protocol health monitor succeeds but the application returns an error. What is a more meaningful validation?
+9. Before an upgrade, a backup exists but compatibility and rollback have not been checked. Is the change ready?
+10. A traffic incident makes the GUI slow; ordinary application requests still work. What is the immediate diagnostic distinction?
 
-## Answers and reasoning
+### Answers and reasoning
 
 1. Management access tests a different path. Check configuration loading and service availability against the pre-change baseline.
 2. Listener reachability leaves member health and backend routing untested. Check the selected pool and its available services.
 3. Multiple requests can reuse one connection or follow persistence. Check connection boundaries and member availability.
 4. The object might be local or synchronization incomplete. Confirm device group membership and synchronization status before assuming a fault.
 5. The applications may reference different pools or service ports. Isolate the first differing object and verify its state.
+6. Virtual-server listener from pool membership, monitor results, and server-side connectivity; a listening VIP is not successful application delivery.
+7. Give only the authorized role and necessary administrative scope; verify allowed reads and denied writes. This is control-plane authorization, not data-plane policy.
+8. A test of the actual expected application response plus backend logs, using supported monitor settings.
+9. No. Confirm version path, dependent module/traffic availability, restore procedure, tested acceptance criteria and approved change window.
+10. Determine whether management-plane responsiveness or the service traffic path is impaired; compare scoped evidence rather than restarting a healthy service indiscriminately.
 
 ## Readiness checklist
 
