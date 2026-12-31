@@ -65,6 +65,17 @@ Identify relevant regulatory questions and continual governance improvement need
 
 > **About related items:** A related item supplies useful context and does not expand the public objective map.
 
+## Applied learning and worked examples
+
+### Governance starts with use and accountability
+Create an AI use-case inventory: purpose, stakeholders, model/system owner, data sources, output use, decision authority, affected groups, lifecycle and risks. A summarizer that drafts internal notes differs from an agent that can change access or approve financial transactions. Consider data exposure, hallucinations, bias, reliability, security, accountability, vendor dependencies and environmental/operational costs. Establish permitted use, escalation, human review, logging, monitoring, and authority proportional to the consequences. Governance is not a one-time signoff; it connects decisions and controls to evidence through the lifecycle. The issuer's AI Capability Model and AI Governance Improvement Model are named anchors for tailoring governance and improving it; exact categories and model steps require current official material. This guide does not invent their detailed contents.
+
+### Worked adoption and benefit-risk review
+A fictional customer-support assistant can draft internal replies but cannot send them. The approved pilot covers non-sensitive sample cases with an operator reviewing every proposed answer. A baseline 200 cases took 12 minutes each; pilot review-inclusive effort averages 9 minutes for 200 comparable cases. That is 600 minutes, or 10 hours, of modeled capacity released per 200 cases. If error escalations rise or quality drops, revise the workflow before scaling. Measure accuracy, refusal/unsafe response rates, privacy events, escalation, user trust, operator effort and evidence quality. Time released is not guaranteed cash savings. Record approved scope, excluded data, permitted tools, test dataset, model/version, oversight, accountable owner and stop conditions. Do not use AI to make a consequential decision without authority and safeguards.
+
+### Continual governance and regulation
+Review changes to capabilities, data, model, purpose, jurisdiction, supplier and risk assumptions. Verify legal or contractual requirements with authorized specialists, not a generated compliance statement. A policy may exist but be ineffective; evidence includes access enforcement, evaluations, approval records, incident handling, monitoring and corrective action. Compare maturity in terms of gaps, owners and improvement priorities, without substituting a made-up maturity score for PeopleCert's proprietary models. External framework mappings are supplementary; an ITIL credential or test result is not certification against another standard. All examples are synthetic and no restricted material was used.
+
 ## Worked case
 
 A team wants to use an AI system for customer decisions. Describe organizational context and intended outcomes, identify benefits/risks and affected stakeholders, select proportionate controls, assign accountability and transparency evidence, then define a continual governance review. Do not claim external-standard certification or compliance.
@@ -77,10 +88,44 @@ A team wants to use an AI system for customer decisions. Describe organizational
 
 **Answer checkpoint:** Define purpose, owner, oversight, risks, transparency and evidence, then set controls proportionate to the use. Do not treat this guide as an external compliance or standards crosswalk.
 
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items. All calculations use fictional assumptions.
+
+### Knowledge checks
+
+1. How should an AI use inventory support governance?
+2. An AI tool can draft text; an agent can modify access. Should oversight be identical?
+3. 200 cases improve from 12 to 9 minutes per case. Modeled time released?
+4. A pilot reports time savings but lower factual accuracy. Is success established?
+5. What distinguishes AI governance policy from evidence?
+6. What would trigger a governance reassessment?
+7. Does passing ITIL AI Governance demonstrate compliance with an external AI standard?
+8. Where should exact PeopleCert model steps come from?
+
+### Answer checkpoints
+
+1. Record purpose, capability, data, owners, output use, affected groups, decision authority, risks and controls.
+2. No; tailor controls to action capability, data, impact and authorization, with higher safeguards for consequential changes.
+3. 600 minutes, or 10 hours per 200 comparable cases, before other costs; not guaranteed cash.
+4. No; compare quality, risk, effort and user outcome, and adjust or stop before scaling.
+5. Policy specifies requirements; evidence shows actual implementation, testing, monitoring and decisions.
+6. Changed model, capability, data, purpose, supplier, regulations, incidents or operating context.
+7. No; the credential is not external-standard certification or a legal conclusion.
+8. Current official learner material; the public overview names models but does not expose a complete task map.
+
 ## Key terms and phrases
 
 | Term | Meaning in this credential context |
 |---|---|
+| AI use-case inventory | Record of use, capability, data, ownership and risk. |
+| Human oversight | Accountable review and authority appropriate to impact. |
+| Risk profile | Description of exposure and potential impact. |
+| Control evidence | Observed evidence supporting effective safeguards. |
+| Model drift | Changes affecting model performance over time. |
+| Data lineage | Origin, transformation and stewardship of data. |
+| Approval boundary | Limit on permitted decisions and actions. |
+| Continual governance | Periodic and event-based reassessment of control effectiveness. |
 | activity | A unit of work that contributes to an outcome. |
 | assumption | A condition accepted for analysis that still needs confirmation. |
 | baseline | A measured starting point for comparison. |

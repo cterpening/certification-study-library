@@ -15,7 +15,7 @@ upcoming_change_checked: 2026-12-24
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The linked PeopleCert page is authoritative. This local identifier is not an issuer exam code.
 
-**Route and lifecycle:** Current Version 5 Managing Professional module; the route requires eligible Foundation plus Product, Service, Experience and Transformation.
+**Route and lifecycle:** Current Version 5 Managing Professional module; the complete designation route differs from individual exam eligibility. For Product exam entry, PeopleCert lists any ITIL 4 certification, ITIL Foundation (Version 5), or ITIL Foundation Bridge (Version 5), plus accredited training or official eLearning and proof of eligibility.
 
 **Assessment summary:** 40 multiple-choice questions, 90 minutes, open book, 70%; Managing Professional route also requires Service, Experience and Transformation plus Foundation. Verify current route.
 
@@ -72,6 +72,17 @@ Consider how AI-enabled ways of working affect product activities and governance
 
 > **About related items:** A related item supplies useful context and does not expand the public objective map.
 
+## Applied learning and worked examples
+
+### Products and services as connected outcomes
+A product is not just a release artifact: its value depends on how users consume and receive support through its lifecycle. A digital onboarding product includes discovery, development, access, operation, support, improvement and retirement. A service enables value when customers can achieve an outcome, not simply when features are deployed. Use a product vision and roadmap to prioritize hypotheses about outcomes, with the work capacity, dependencies, risk, supplier commitments and operational obligations visible. A backlog item may be a feature, reliability improvement, debt reduction or learning experiment.
+
+### Prioritization and quality
+A fictional 10-person-day capacity allows choice between feature A (6 days, 18 relative value points), feature B (4 days, 11 points) and reliability C (5 days, 16 points). Under simplistic additive scoring and no dependencies, A+B fits and has 29 points; B+C fits 9 days and has 27. If C is required to correct a reliability threshold or prerequisite, scores alone are insufficient. These synthetic relative scores are not financial ROI or an issuer method. Confirm user need, risk, constraints and decision ownership; make technical debt visible as future maintenance/quality cost, not a reason to delay indefinitely. Plan requirements, accessibility, acceptance, automated tests, quality evidence, supplier integration and procurement/exit constraints.
+
+### Transition, operate and improve
+Plan safe deployment and support: known artifact, security approval, readiness, operational responsibilities, monitoring/SLIs, capacity, continuity, restore and rollback. Confirm service acceptance rather than equate successful build or deployment with value. A canary enables bounded comparison under approved criteria; track user outcome, error, latency, support burden and adoption, then adjust roadmap based on feedback. AI can assist design, build and operational tasks but needs validated inputs/outputs, restricted data and permissions, traceability, approved human decision paths and continued monitoring. No production rollout, actual supplier or AI system evaluation was performed.
+
 ## Worked case
 
 A roadmap prioritizes feature delivery while operations lack observability and continuity plans. Revisit product direction, outcomes, capacity, supplier contributions, quality/technical debt and transition evidence before accepting the next release.
@@ -84,10 +95,44 @@ A roadmap prioritizes feature delivery while operations lack observability and c
 
 **Answer checkpoint:** Connect feature priorities to service outcomes, transition, reliability and support evidence, then make capacity and continuity owners explicit.
 
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items. All calculations use fictional assumptions.
+
+### Knowledge checks
+
+1. What distinguishes a product roadmap from a release calendar?
+2. Capacity 10 days: A 6/18 points, B 4/11, C 5/16. Best unconstrained combination?
+3. Why does technical debt belong in planning?
+4. A release succeeds but users cannot complete their journey. Is value proven?
+5. What should supplier selection consider beyond cost?
+6. How does a canary release support transition?
+7. What operational evidence belongs before broader rollout?
+8. What safeguards matter when AI assists product development?
+
+### Answer checkpoints
+
+1. Roadmap connects evolving outcome priorities and dependencies; calendar schedules releases.
+2. A+B totals 29 within 10 days; if C mandatory or a dependency the result changes.
+3. It affects future change effort, quality, reliability and sustainability.
+4. No; verify intended user outcome, service acceptance and supporting evidence.
+5. Fit, reliability, integration, risk, obligations, support, exit and evidence.
+6. Bounded exposure to compare meaningful signals against accepted criteria with rollback.
+7. Ownership, service-level indicators, capacity, security, monitoring, support and recovery/continuity.
+8. Validated outputs, data/permission boundaries, accountable review, traceability and monitoring.
+
 ## Key terms and phrases
 
 | Term | Meaning in this credential context |
 |---|---|
+| Product vision | Expected long-term customer outcome and direction. |
+| Roadmap | Evolving high-level priorities and dependencies. |
+| Backlog | Ordered work and learning opportunities. |
+| Technical debt | Future cost/risk from technical compromises. |
+| Acceptance criteria | Observable conditions for accepting a change. |
+| Canary | Bounded release evaluation. |
+| Continuity | Ability to sustain/recover important services. |
+| Service-level indicator | Measured behavior with defined population/window. |
 | activity | A unit of work that contributes to an outcome. |
 | assumption | A condition accepted for analysis that still needs confirmation. |
 | baseline | A measured starting point for comparison. |

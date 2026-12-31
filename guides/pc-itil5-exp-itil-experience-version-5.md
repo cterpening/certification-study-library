@@ -15,9 +15,9 @@ upcoming_change_checked: 2026-12-24
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The linked PeopleCert page is authoritative. This local identifier is not an issuer exam code.
 
-**Route and lifecycle:** Current Version 5 Managing Professional module; prerequisite includes an eligible ITIL 4 or Version 5 Foundation credential and required training.
+**Route and lifecycle:** Current Version 5 Managing Professional module; exam entry requires any ITIL 4 certification, ITIL Foundation (Version 5), or ITIL Foundation Bridge (Version 5), plus accredited training or official eLearning and proof of eligibility.
 
-**Assessment summary:** 40 multiple-choice questions, 90 minutes, open book, 70%; prerequisite includes an eligible ITIL 4 or Version 5 Foundation credential and required training. Verify current route.
+**Assessment summary:** 40 multiple-choice questions, 90 minutes, open book, 70%; exam entry requires any ITIL 4 certification, ITIL Foundation (Version 5), or ITIL Foundation Bridge (Version 5), plus accredited training or official eLearning and proof of eligibility. Verify current route.
 
 **Scope limit:** PeopleCert says experience metrics are partial signals that capture only part of experience; do not treat one score as a complete result.
 
@@ -65,6 +65,17 @@ Use notice, interpret, hypothesize and experiment as an improvement loop; consid
 
 > **About related items:** A related item supplies useful context and does not expand the public objective map.
 
+## Applied learning and worked examples
+
+### Experience, value and trust are not a single score
+Distinguish service output (a ticket closed), service outcome (a need resolved), and how a person experiences the service along the way. A customer may value confidence, continuity and fairness as well as speed. Different stakeholders may experience the same process differently: a service desk prioritizes queue health while an employee needs an accessible answer and a supplier needs clear information. Map the user journey from discovery/request through onboarding, use, support and exit; identify key touchpoints, expectations, emotions, accessibility, dependencies and accountable owners.
+
+### Four dimensions and evidence
+Consider organizations and people (skills, roles, culture), information and technology (data, interfaces, reliability), partners and suppliers (hand-offs, third-party performance), and value streams and processes (flow, feedback and decisions). A quicker dashboard doesn't necessarily fix poor handoffs or user trust. Experience capture combines narrative and quantitative signals: customer interviews, support notes, accessibility feedback, first-contact resolution, time to successful outcome and complaints. Compare population, channel and period; a score is a partial measurement, not experience itself. A fictional survey has 80 satisfied of 100 responses overall. Within one smaller cohort, 6 of 20 are satisfied (30%); the rest are 74/80=92.5%. The 80% total conceals that cohort. Examine response bias and underlying needs, not just averages.
+
+### Notice, interpret, hypothesize and experiment
+Notice a rise in complaints from a particular user group; interpret what changed through journey evidence; hypothesize that a new login step made onboarding harder; test an accessible alternative on a bounded cohort. Define outcomes, quality, privacy and risk limits, include qualitative feedback and compare before/after with an appropriate comparison group. Review effects and adapt; do not infer causation from a single score. AI may simplify an experience or create inaccurate, opaque or discriminatory responses. Use clear disclosure where appropriate, feedback, human escalation, and safeguards proportional to use. No actual survey or experiment was performed.
+
 ## Worked case
 
 A satisfaction score rises while complaints grow for one user group. Map the lifecycle journey and affected moments, compare stakeholder perspectives, treat metrics as partial signals and use notice–interpret–hypothesize–experiment to test an improvement.
@@ -77,10 +88,44 @@ A satisfaction score rises while complaints grow for one user group. Map the lif
 
 **Answer checkpoint:** State the intended outcome, separate assumptions from evidence, identify the owner and trade-off, and set a safe next action plus a review signal.
 
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items. All calculations use fictional assumptions.
+
+### Knowledge checks
+
+1. Why can't a high satisfaction average establish a good experience for everyone?
+2. 80/100 satisfied overall; 6/20 in one subgroup. What is subgroup rate?
+3. Which four dimensions should be examined when handoffs fail?
+4. What differs between output and experience?
+5. What does a journey map expose?
+6. How do notice, interpret, hypothesize and experiment connect?
+7. Why combine narrative and numerical experience evidence?
+8. How might AI affect trust?
+
+### Answer checkpoints
+
+1. It may hide different cohorts, nonrespondents, accessibility issues and qualitative evidence.
+2. 30%; other 74/80=92.5%, revealing hidden variation.
+3. People/organization, information/technology, partners/suppliers, value streams/processes.
+4. Output is delivered work; experience is a person's response and perception across the journey.
+5. Touchpoints, expectations, friction, dependencies, stakeholder differences and owners.
+6. Observe evidence, understand context, propose a testable explanation, then test and evaluate.
+7. Numbers summarize selected aspects; qualitative context helps interpret causes and unrepresented concerns.
+8. Accuracy, transparency, control, fairness and escalation affect perceived reliability; evaluate with affected stakeholders.
+
 ## Key terms and phrases
 
 | Term | Meaning in this credential context |
 |---|---|
+| Experience moment | Touchpoint or event that shapes human response. |
+| Stakeholder perspective | Viewpoint reflecting role, needs and impacts. |
+| Experience capture | Collection of narrative and numerical evidence. |
+| Response bias | Systematic differences in who responds or how. |
+| Cohort | Defined group within a population. |
+| Hypothesis | Testable explanation for observed behavior. |
+| Coherence | Consistency of experience across touchpoints. |
+| Digital ethics | Responsible treatment of people, data and decisions. |
 | activity | A unit of work that contributes to an outcome. |
 | assumption | A condition accepted for analysis that still needs confirmation. |
 | baseline | A measured starting point for comparison. |
