@@ -83,6 +83,40 @@ These first-party pages support bounded product context only, not exam scope. **
 
 Choose one realistic scenario from each published domain. For each, submit a one-page decision record with: assumptions; chosen approach and rejected alternative; dependency/compatibility evidence; expected success signal; failure/rollback path; and the exact source/version checked. Score yourself on traceability and evidence, not memorized commands. Do not use production systems for unreviewed practice.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** The public Hybrid Cloud Administrator role page still lists five areas, including configuration, automation, protection and monitoring; no new version/price or appointment certainty is claimed. [Issuer scope](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/hybrid-cloud-administrator/). The following original synthetic exercises are learning aids, not actual exam questions or evidence of a newly validated full guide.
+
+**Day-two cloud administration.** Treat network placement, storage protocol, identity access, protection and cost as separate resource decisions. For a synthetic hybrid storage service, compare the requester, resource scope and network path before changing a role or route. A health check verifies its stated path only, not every client or operation. Audit the effect of templates and scheduled tasks by reading desired vs actual state and keeping approved ownership.
+
+Model a fictional budget: 400 GiB at an illustrative rate of $0.10/GiB-month equals $40 storage-only per month, before capacity growth, transfers, backups, requests or service charges. This is an arithmetic example, not NetApp pricing. **VERIFY CURRENT:** provider and NetApp service terms, cost model, region and feature access.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A storage resource is healthy but one cloud application returns access denied. Which two boundaries are separate?
+2. 400 GiB at an illustrative $0.10/GiB-month costs what for capacity alone?
+3. A template declares a protected volume, but deployed state has no recovery policy. Is design intent sufficient?
+4. A planned data migration changes region. What must the administrator re-evaluate?
+5. A health alert disappears after changing report filters. Does that show issue resolution?
+6. A service account can make broad administrative changes but only needs to monitor one resource. What is appropriate?
+
+### Answer checkpoints
+
+1. Network/service reachability and resource authorization. Identify the exact principal, role and operation before changing access.
+2. $40/month, before all other cost components. Verify actual billing units and usage for a real service.
+3. No. Compare the actual protection state, dependencies and approved desired configuration; test restoration.
+4. Residency, service/feature support, network connectivity, identities, protection, transfer and cost, plus validation/rollback.
+5. No. Confirm comparable monitoring coverage and actual service outcome before closing the alert.
+6. Narrow role and scope to the necessary operations; confirm read access and denied unrelated writes.
+
+### Readiness checklist
+
+- Identify the applicable objective, product and version boundary.
+- Separate configuration intent from observed behavior and test both expected success and expected denial/failure.
+- For a live task, use exact current product documentation and an approved disposable environment.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

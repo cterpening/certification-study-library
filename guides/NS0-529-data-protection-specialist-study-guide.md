@@ -83,6 +83,40 @@ These first-party pages support bounded product context only, not exam scope. **
 
 Choose one realistic scenario from each published domain. For each, submit a one-page decision record with: assumptions; chosen approach and rejected alternative; dependency/compatibility evidence; expected success signal; failure/rollback path; and the exact source/version checked. Score yourself on traceability and evidence, not memorized commands. Do not use production systems for unreviewed practice.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** The public issuer page retains five domains and NCDA prerequisite, including core protection, software, business continuity, troubleshooting and restore. Product naming and supported release features are verify-current. [Issuer scope](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/data-protection-specialist/). The following original synthetic exercises are learning aids, not actual exam questions or evidence of a newly validated full guide.
+
+**Protection design by business outcome.** A fictional database has a requirement of at most 15 minutes data loss and service restored in one hour. Select a candidate backup/replication approach only after defining the storage/application consistency boundary, retention and location constraints, recovery dependencies and operational responsibility. Snapshots represent recovery points; remote replication and external retention address additional failure modes. They do not automatically test application usability or protection against every incident.
+
+For a paper DR test, timeline the last usable recovery point, declared incident, restoration sequence, app validation and final recovered service timestamp. Distinguish endpoint availability, data consistency and recovered operation. Test restore and failover procedures against exact [issuer scope](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/data-protection-specialist/) and the existing versioned product links; do not invoke disruptive commands.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A recovery point is 12 minutes before an outage and service resumes after 70 minutes. Requirements: RPO 15 minutes, RTO 60 minutes. Which met?
+2. A local snapshot exists but a site-wide outage destroys access to the source system. What protection risk remains?
+3. A replication status is healthy but a restore test fails. Which result determines whether recovery is accepted?
+4. A Kubernetes app includes persistent data and configuration dependencies. Why is backing up only the data object potentially incomplete?
+5. A proposed continuity design is described as zero downtime without specifying supported topology. What should a learner do?
+6. A backup policy misses several scheduled runs because of a connectivity failure. How is resolution verified?
+
+### Answer checkpoints
+
+1. RPO met; RTO missed. Document why recovery took longer and verify application usability.
+2. The recovery copy may be in the same failure domain; evaluate appropriate independent copy/replication, retention and restore path.
+3. The demonstrated restore and application validation under the stated recovery requirements; healthy replication alone is insufficient.
+4. Recovery also needs application/configuration dependencies and consistent restoration; verify the supported product and workload protection scheme.
+5. Mark the assumption verify-current, identify supported solution/topology and measure recovery and failure cases instead of promising universal behavior.
+6. Check policy and failed-job evidence, restore the approved dependency, confirm subsequent successful protection and independently test usable recovery.
+
+### Readiness checklist
+
+- Identify the applicable objective, product and version boundary.
+- Separate configuration intent from observed behavior and test both expected success and expected denial/failure.
+- For a live task, use exact current product documentation and an approved disposable environment.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

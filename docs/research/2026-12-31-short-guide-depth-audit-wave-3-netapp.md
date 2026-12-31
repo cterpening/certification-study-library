@@ -1,0 +1,18 @@
+# Short-guide depth audit — NetApp (December 31, 2026)
+
+Ten active NetApp guides received 62 original study checks and role-bounded applied explanations. No new exam delivery, date, status or previously accepted blueprint snapshot is inferred. The public issuer role pages were consulted; where an exact code was not visible, the existing mapping is retained and scheduling should be verified.
+
+| Guide | Public issuer scope | Boundary |
+|---|---|---|
+| NS0-005 | [Issuer page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/certified-technology-solutions/) | Published three-domain weighting (25/37/38); do not infer additional objectives. |
+| NS0-594 | [Issuer page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-specialist/) | Public role and prerequisite: Support Engineer ONTAP Professional. |
+| NS0-522 | [Issuer page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/implementation-engineer-san-specialist/) | Public SAN scope and NCDA prerequisite; validate platform/version compatibility. |
+| NS0-177 | [Issuer page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/flexpod-design-specialist/) | Design role and public topic coverage; product interoperability is verify-current. |
+| NS0-176 | [Issuer page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/flexpod-implementation-administration-specialist/) | Page introduction says Design while body describes Implementation/Administration and five domains; retain this inconsistency rather than infer an exam rename. |
+| NS0-404 | [Issuer page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/implementation-engineer/) | Public implementation role; NS0-305 recommended, not mandatory. |
+| NS0-305 | [Issuer page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/hybrid-cloud-administrator/) | Public five-domain administration scope; current service availability and costs vary. |
+| NS0-529 | [Issuer page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/data-protection-specialist/) | Public five-domain protection scope and NCDA prerequisite. |
+| NS0-516 | [Issuer page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/implementation-engineer-eseries/) | Public nine-domain E-Series role; historical event catalog has ambiguous code-to-role row. Verify scheduling and supported platform. |
+| NS0-165 | [Issuer page](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/) | Public ONTAP administrator scope; exact feature and command version must be verified. |
+
+Product-learning references checked: [ONTAP SAN multipath support](https://docs.netapp.com/us-en/ontap/san-config/host-support-multipathing-concept.html), [supported versus validated FlexPod](https://docs.netapp.com/us-en/flexpod/fp-def/dc-tech-spec_supported_versus_validated_flexpod_configurations.html), and [SANtricity pools and volume groups](https://docs.netapp.com/us-en/e-series-santricity/sm-storage/how-pools-and-volume-groups-work.html). These support conceptual distinctions but do not establish detailed exam scope. Illustrative arithmetic is not vendor pricing. NS0-015 was held due to a role-page code discrepancy; NS0-077 lacks a confirmed public objective list. Other NetApp paths are outside this batch. Synthetic paper examples and same-context review only; no live lab execution or independent review claimed.

@@ -52,6 +52,40 @@ Compare the same workload and time window across host, network and storage measu
 
 In a fictional ONTAP cluster, a database reports increased latency while one host path is degraded and replication is behind schedule. Build a triage table with observations, affected scope, alternative explanations and the next read-only evidence source. Do not assume the path issue caused the latency or change a live system.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** The issuer still lists four unweighted role domains and requires the ONTAP Support Engineer Professional credential; the exact current booking code must be confirmed separately. [Issuer scope](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-specialist/). The following original synthetic exercises are learning aids, not actual exam questions or evidence of a newly validated full guide.
+
+**Triage by fault boundary.** Record an incident timeline across control-plane events, storage client requests, hardware health and replication. For a synthetic event, one host's path fails but the other continues normally; identify host adapter, fabric/network, target and storage state before calling it a controller failure. SP/BMC management health is different from the client I/O path. A panic event calls for supported evidence capture and escalation, not a generic restart. Review [ONTAP documentation](https://docs.netapp.com/us-en/ontap/) for the exact release and support procedure.
+
+**Performance evidence.** Sample matched workload/time windows. If 800 operations complete in 2 seconds, observed throughput is 400 IOPS; if transfer volume is 64 MiB, data throughput is 32 MiB/s. Neither gives individual request latency. Compare client, network and storage latency and errors before attributing the symptom. Use fabricated measurements; no live support command is expected.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A panic appears near a replication delay. Does the timing alone prove the panic caused all lag?
+2. A BMC remains reachable while a storage path is down. Which distinction matters?
+3. One iSCSI client fails while other clients continue. Which layers should be isolated before restarting anything?
+4. A NAS share responds but an S3 request fails. Is an ONTAP-wide outage established?
+5. 800 operations over two seconds move 64 MiB. What are the two rates?
+6. An appliance reports high average latency while recent measurements show only one application is slow. What is the next support step?
+
+### Answer checkpoints
+
+1. No. Compare node timelines, replication relationship/transfer state, client impact and recent change evidence; use the supported panic escalation procedure.
+2. Management-plane reachability is separate from the data path. Inspect host/fabric/network/target evidence.
+3. Client initiator/session, network route, target interface, access mapping and storage state; validate affected cohort.
+4. No. These are distinct protocol, endpoint, identity and configuration paths; identify the exact failed operation.
+5. 400 IOPS and 32 MiB/s over that interval. Neither is latency or an SLO by itself.
+6. Compare per-workload measurements and the same time window at host/network/storage; isolate queueing, demand and resource health before remediation.
+
+### Readiness checklist
+
+- Identify the applicable objective, product and version boundary.
+- Separate configuration intent from observed behavior and test both expected success and expected denial/failure.
+- For a live task, use exact current product documentation and an approved disposable environment.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
