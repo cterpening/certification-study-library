@@ -26,6 +26,7 @@ upcoming_change_checked: 2026-12-24
 ## Objective map
 
 | Published domain | Weight | Study focus |
+|---|---:|---|
 | [Mindset](#topic-1) | 28% | Use systems thinking and agile principles to assess suitability and adapt approach. |
 | [Leadership](#topic-2) | 25% | Lead collaborative teams, resolve impediments and support effective decisions. |
 | [Product](#topic-3) | 19% | Connect product vision, stakeholder needs, prioritization and feedback. |
@@ -71,9 +72,46 @@ A team has 12 items in progress, median cycle time of 8 days, and 6 defects esca
 
 **Check:** Which two signals will you inspect weekly, and what result would reverse the change?
 
+## Applied learning and worked examples
+
+### Learn through iteration and flow
+Choose delivery methods suited to uncertainty, stakeholder availability and constraints; agile still requires planning, quality, risk and feedback. Product goals convey desired value; backlog ordering considers outcomes, dependencies, risk and learning. In Scrum, distinguish product backlog, sprint goal, increment, review and retrospective. In a flow-based workflow, visualize queues, aging and blocked work; apply WIP limits or explicit policies to expose bottlenecks rather than keeping everyone busy. Leadership supports decisions with empowered teams, clear constraints, coaching and timely cross-team escalation.
+
+### Worked flow and prioritization
+A stable fictional workflow has average WIP of 12 items and average throughput of 3 items/week. Under Little's law assumptions, mean time in that system is 4 weeks (12/3); it does not predict an individual task or prove reducing WIP always increases throughput. Review arrival/completion rates, queue age and work categories. A team can choose feature A with high immediate value but uncertain feasibility, or B with lower value and quick validation; use an experiment to reduce uncertainty before a large commitment. A weighted score is a discussion aid, not a universal agile formula. Preserve necessary compliance/approval and include explicit quality/acceptance criteria.
+
+### Feedback, leadership and delivery
+A release meets planned scope but adoption remains flat. Use customer review, telemetry and interviews to inspect whether outcomes improved; reprioritize learning before adding feature volume. If faster delivery creates more rework, inspect escaped defects, test quality, change failure and customer experience. A retrospective examines team practices; a product review examines outcomes and backlog adaptation. Facilitate conflict by clarifying interests, decision owner, constraints and shared goal; avoid using velocity to compare teams with different estimation practices. Track improvement hypothesis, action, owner and review. No live experiment or official test question.
+
 ## Readiness check
 
 Choose a scenario and explain the domain, evidence, assumption, decision and follow-up measure. State one alternative explanation and how you would test it.
+
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam questions. Calculations and situations are fictional.
+
+### Knowledge checks
+
+1. Agile means no plan or governance?
+2. WIP 12 and throughput 3 items/week under stable conditions: mean system time?
+3. What belongs in a product backlog?
+4. What differs between a sprint review and retrospective?
+5. Why not compare teams by story-point velocity?
+6. A high-value idea has uncertain feasibility. What might reduce risk?
+7. A blocked dependency crosses teams. What should a leader do?
+8. Cycle time improves while defects rise. Is delivery better?
+
+### Answer checkpoints
+
+1. No; adapt plans based on evidence while retaining appropriate constraints and controls.
+2. 4 weeks under Little's law assumptions.
+3. Ordered opportunities, features, defects and learning work tied to value and constraints.
+4. Inspect product outcome/feedback versus improve working practices.
+5. Estimation scales and work mix differ; metrics can drive local optimization.
+6. A small defined experiment or increment with a testable outcome.
+7. Facilitate shared goal, visibility, decision authority and bounded unblock action.
+8. Not established; compare quality, customer value, risk and delivery evidence.
 
 ## Key terms and phrases
 

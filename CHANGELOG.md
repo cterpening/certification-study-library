@@ -1,3 +1,4 @@
+- December 31, 2026: Expanded ClearPass, Jira Service Management Agent Essentials, PMI-ACP and PMI-CPMAI with role-specific applied learning and 32 original scenario checks, preserving source limitations and repairing PMI objective-table rendering.
 - December 31, 2026: Expanded three ITIL Version 5 AI Governance, Experience and Product guides with oversight, experience measurement and lifecycle lessons plus 24 original questions; clarified individual exam eligibility versus designation.
 - December 31, 2026: Expanded four DevOps and DevSecOps guides with flow and security measurement examples, deployment and control distinctions, and 32 original click-to-reveal questions; retain public scope limitations.
 - December 31, 2026: Deepened four PeopleCert DevOps Institute AIOps, observability and SRE guides with worked reliability and detection calculations, practical telemetry and automation distinctions, and 32 original click-to-reveal questions.

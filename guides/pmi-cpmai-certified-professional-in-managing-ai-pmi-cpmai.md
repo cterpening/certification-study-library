@@ -26,6 +26,7 @@ upcoming_change_checked: 2026-12-24
 ## Objective map
 
 | Published domain | Weight | Study focus |
+|---|---:|---|
 | [Business understanding](#topic-1) | 20% | Frame AI business questions, value, feasibility, scope, stakeholders and project justification. |
 | [Data understanding](#topic-2) | 15% | Assess data sources, quality, access, representativeness and readiness for the intended use. |
 | [Data preparation](#topic-3) | 13% | Prepare, transform and govern data for model development while protecting privacy and integrity. |
@@ -59,11 +60,11 @@ Preparation decisions affect leakage, bias and reproducibility. Keep transformat
 
 ## Topic 4: Model development — 13%
 
-Choose model complexity based on risk, data and required performance. Distinguish prediction from inference and document trade-offs.
+Choose model complexity based on risk, data and required performance. Distinguish prediction as a task from inference as applying a trained model and document trade-offs.
 
 **Worked scenario and failure mode:** A complex model improves a benchmark slightly but is hard to explain in a high-impact decision. Compare simpler models and escalation controls.
 
-**Practice:** Choose a model approach and state the prediction/inference distinction relevant to the case.
+**Practice:** Choose a model approach and state the prediction task and inference-stage distinction relevant to the case.
 
 ## Topic 5: Model evaluation — 18%
 
@@ -89,9 +90,46 @@ A support team proposes an AI classifier to route customer cases. Define service
 
 **Check:** What evidence would stop deployment even if aggregate accuracy exceeds target?
 
+## Applied learning and worked examples
+
+### Business and data readiness before selecting a model
+Start with the decision to improve, present process, agreed value, constraints and simpler alternatives. A fictional support classifier should route requests accurately, not merely create compelling demos. Define baseline handling effort, acceptable errors, privacy/security, latency, cost, human override and approval. Review data access rights, collection conditions, provenance, missing values, label agreement, representation of affected cohorts and deployment drift. Separate training, validation and held-out data; split by relevant customer/time/entity to avoid duplicated information crossing boundaries. Fit transformations using training data, maintain lineage and protect restricted information.
+
+### Model development and evaluation
+Compare deterministic rules with a learned model and choose complexity proportionate to the problem and risk. Training learns parameters; inference applies a trained model to inputs. Prediction is a task/output, not a separate stage from inference. For a synthetic evaluation, 100 true urgent cases are among 1,000. The model predicts urgent on 90: 80 correct, 10 false alarms and 20 missed urgent cases. Precision 80/90≈88.9%; recall 80/100=80%; accuracy is (80+890)/1000=97%. Accuracy conceals missed high-impact cases. Review error costs, subgroup performance, representative held-out tests, human escalation, robustness and operational constraints. Choose thresholds around actual outcome and risk, not benchmark prestige.
+
+### Worked value and operationalization
+A pilot handles 1,000 requests; baseline 8 minutes per request, new workflow 6 minutes including human review. Modeled reduction 2,000 minutes or 33.3 staff-hours, not automatically cash. At assumed $40/h labor value, illustrative released capacity worth $1,333; if the incremental costs for that period are $500, modeled net benefit $833 if capacity is actually used at that value. State assumptions, costs, volume, quality and uncertainty. Set production owner, model/feature/data versions, monitoring, service/quality indicators, drift and incident triggers, rollback and approval. Monitor actual outcomes; retrain/release only after validated evidence. Agentic actions require scoped tools, explicit authorization and controlled human review. No live system or real financial decision used.
+
 ## Readiness check
 
 Choose a scenario and explain the domain, evidence, assumption, decision and follow-up measure. State one alternative explanation and how you would test it.
+
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam questions. Calculations and situations are fictional.
+
+### Knowledge checks
+
+1. What should be defined before selecting an AI model?
+2. How can duplicate entities across data splits mislead?
+3. 80 true positives and 10 false positives: precision?
+4. 100 actual urgent cases, 80 caught: recall?
+5. Why can 97% accuracy be misleading?
+6. 1,000 requests save two minutes each: time released?
+7. What distinguishes training, inference and prediction?
+8. What should a deployment plan include beyond model performance?
+
+### Answer checkpoints
+
+1. Business outcome, baseline, alternatives, constraints, data feasibility, success criteria and accountable owner.
+2. Leakage makes held-out metrics overly optimistic; group/time-split and deduplicate appropriately.
+3. 80/90≈88.9%.
+4. 80%: 20 missed.
+5. Class imbalance hides missed high-impact urgent cases; use appropriate error and cohort measures.
+6. 2,000 minutes or about 33.3 hours under the assumptions.
+7. Training learns parameters; inference applies the trained model; prediction is one kind of output/task.
+8. Version, integration, owner, monitoring, drift/incident triggers, controls, fallback, approval and recovery.
 
 ## Key terms and phrases
 

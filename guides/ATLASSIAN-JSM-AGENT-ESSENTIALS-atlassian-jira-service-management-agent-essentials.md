@@ -53,6 +53,17 @@ Knowledge articles can support consistent answers, but the agent should check th
 
 Work through a fictional service outage reported by three customers. Create one incident record, link the three requests, state the customer update and internal note separately, and identify the queue filter/priority needed for agent triage. Define an SLA start/stop condition and a problem follow-up. If a controlled repair is proposed, describe the change approval and post-change validation. Finish by stating what evidence belongs in the report. This is a paper exercise; no JSM subscription or tenant is assumed.
 
+## Applied learning and worked examples
+
+### Worked agent triage and customer communication
+Three fictional customers report an unavailable payroll service. Gather impact, affected cohort, starting time, service and symptoms. Follow local priority criteria; connect related reports to a single incident for coordinated restoration instead of creating contradictory investigations. Keep diagnosis and sensitive details in authorized internal notes; provide customer-facing status, known impact, workaround if approved and next update. Use a problem record for underlying causes and a change record for an approved modification, rather than treating incident closure as root-cause resolution. A standard access request follows its own fulfillment and approval path.
+
+### Queue and SLA arithmetic
+A queue displays open high-priority work for a project: a missing item might be excluded by filter, status, priority, assignment or permissions. A service-level clock depends on configured calendar, start, pause, stop and goal. Suppose a synthetic always-on four-hour response target starts at 09:00; an explicitly configured pause starts 10:00 and ends 11:30; the response occurs 13:00. Count 09:00–10:00 and 11:30–13:00: 2.5 measured hours, 1.5 hours under the target. If no pause condition applies, the elapsed time is four hours. Confirm actual configuration and calendar before interpreting the timer. A report scoped to one project cannot establish network-wide performance.
+
+### Knowledge and automation with evidence
+A knowledge article may resolve a common request; verify applicability, freshness and customer access. A rule that routes tickets by category should have explicit trigger, condition, scoped action, audit and exception handling. Test with a sample eligible and ineligible record, check assignment and duplicate notification risk, and verify whether an external integration has permissions. The current public role and prep course do not establish all objective weights or licensed features. No real tenant, customer message or automation executed.
+
 ## Readiness check
 
 - Distinguish a customer request from internal agent work and communicate to the correct audience.
@@ -61,6 +72,32 @@ Work through a fictional service outage reported by three customers. Create one 
 - Distinguish incident, problem, change and service request purposes.
 - Verify knowledge content, report scope and automation outcomes before relying on them.
 - Label the detailed current objective-map gap and treat 2024 topic descriptions as dated context.
+
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam questions. Calculations and situations are fictional.
+
+### Knowledge checks
+
+1. What differs between a customer reply and an internal note?
+2. Three customers report the same outage. What should the agent do?
+3. What is the difference between an incident and a problem?
+4. A ticket is not in the expected queue. What to inspect?
+5. 09:00 start, pause 10:00–11:30, response 13:00, always-on calendar: counted time?
+6. Why isn't a green SLA timer proof of good experience?
+7. How should a new automation rule be tested?
+8. Can a zero-incident dashboard prove no issues exist?
+
+### Answer checkpoints
+
+1. Audience and visibility; use approved customer-safe status and retain sensitive diagnostics internally.
+2. Coordinate via one incident under local process, link related requests and maintain updates.
+3. Restore disrupted service versus investigate underlying cause.
+4. Filter, status/priority/assignment fields, project scope and access permissions.
+5. 2.5 hours with that pause, four hours without it; compare configured target.
+6. It measures configured conditions/goals, not every customer outcome or quality.
+7. Verify trigger, conditions, scoped action, eligible/ineligible cases and audit results in a test context.
+8. No; check filters, project scope, classification, data and time range.
 
 ## Key terms and phrases
 
