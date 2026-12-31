@@ -58,6 +58,38 @@ Plan a two-minute onboarding video for a fictional tool. Write audience, outcome
 - Check video currency and link it to a maintained procedure where appropriate.
 - State that public certificate materials do not expose detailed objectives/weights.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Public certificate covers creating, editing and sharing video for communication, collaboration and productivity; the page header/metadata varies between Essentials and Fundamentals, body uses Fundamentals. [Issuer scope](https://community.atlassian.com/learning/certifications/loom-fundamentals). The following scenarios are original learning aids, not actual exam items.
+
+**Asynchronous communication exercise.** Plan a fictional two-minute support walkthrough: identify the audience, desired action, safe demonstration data, concise sequence, access setting and follow-up. Record in a clean environment, remove unintended confidential information, verify audio/visual clarity and availability to the intended audience. Keep useful titles and accessible captions/transcripts where supported. Share a verified link instead of assuming a forwarded link is appropriately authorized. Do not infer exact feature entitlement from a general product description.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A recording includes an API token visible for two seconds. Is cropping the title enough?
+2. A support walkthrough explains the issue but never says what to do next. What improves it?
+3. A recording is shared broadly by mistake. What should be checked?
+4. Why provide captions or a transcript where supported?
+5. A teammate says the recording is unclear. What is a useful remedy?
+6. A video link points to a superseded procedure. What should be done?
+
+### Answer checkpoints
+
+1. No. Remove exposure from the video, review credential revocation/rotation under policy, and verify the output before sharing.
+2. Clear audience-specific action, verification and escalation if the procedure fails.
+3. Actual link visibility, access controls and any exposure; restrict or remove according to policy.
+4. Accessibility, searching/review and comprehension without audio.
+5. Edit or rerecord focused segments; check playback and incorporate concrete feedback.
+6. Update the canonical knowledge record, clearly supersede the old recording and confirm the new link.
+
+### Readiness checklist
+
+- Explain the concept in your own words and apply it to a permitted fictional example.
+- Verify source, identity, scope, and observed outcome rather than assume a feature works.
+- Check the current issuer outline and product documentation before a real assessment or deployment.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

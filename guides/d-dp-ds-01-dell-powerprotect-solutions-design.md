@@ -42,6 +42,38 @@ A fictional customer has a retention target, a recovery objective, a compliance 
 
 The official exam PDF labels multiple objective bullets “Dell Security portfolio” / “Dell Security Solution” although the exam is titled PowerProtect Solutions Design. Preserve the issuer wording and ask Dell to clarify the domain labels; do not silently replace them with an assumed PowerProtect map. The technical source scan located official documentation indexes, but not a complete objective-by-objective release-matched manual mapping for this guide. No Dell product, account-only training, exam appointment, or lab was accessed. These are limited drafts, not operational runbooks.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Issuer document is internally inconsistent: overview and courses concern data protection, while page-two weighted blueprint uses Dell Security portfolio terminology. Retain exact published map; the role-bounded design exercise does not resolve the discrepancy. [Issuer scope](https://learning.dell.com/content/dam/dell-emc/documents/en-us/DellPowerProtectSolutionsDesign_ExamDescription.pdf). These original fictional examples are learning aids, not actual exam items or completed live labs.
+
+**Protect the business outcome.** Define data classes, workload locations/consistency, required recovery points, recovery time, retention, restoration dependencies and security isolation. Dell's public course list names PowerProtect Data Manager, Data Domain and Cyber Recovery; the course titles do not settle the published blueprint mismatch. Consider backup orchestration, target retention/storage, and isolated recovery as distinct responsibilities. Compare permitted cloud and on-prem locations, backup/restore bandwidth and capacity, failure scenarios, identity and administrative separation.
+
+**Illustrative sizing/economics.** Assume 3 TiB logical changed data per day and a two-day interruption to backup processing. A catch-up target of 6 TiB cannot be equated directly to physical stored capacity because reduction, retention and metadata vary. Compare total cost, operational impact and measured recoverability. No Dell pricing or product claims are implied. Verify issuer clarification before relying on this guide as complete exam preparation.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A business requires recovery point of 15 minutes and recovery within an hour. Which are RPO and RTO?
+2. A design meets backup schedule but restore takes four hours against a one-hour target. Is it accepted?
+3. 3 TiB of logical daily changes accumulate for two days. What amount is queued before any transfer/reduction assumptions?
+4. A recovery solution uses the same privileged identity as production. What risk remains?
+5. A stakeholder requests a cheaper backup device. Which costs are missing from purchase price?
+6. Why include cloud/account/region constraints in discovery?
+7. The public description and weighted objectives disagree. Should a learner invent an updated objective map?
+8. How do you defend a design recommendation?
+
+### Answer checkpoints
+
+1. RPO is 15 minutes; RTO one hour.
+2. No; the measured recovery time fails.
+3. 6 TiB logical changes; actual network and physical costs depend on supported behavior and data.
+4. Compromise may reach the recovery path; examine isolation and administrative separation.
+5. Licensing, storage growth, transfers, operations, recovery tests and downtime consequences.
+6. Residency, access, service compatibility, transfer economics and recovery dependencies differ.
+7. No. Preserve both and seek issuer clarification; treat practice as role-based.
+8. Trace requirements to supported capabilities, sizing assumptions, cost, risk and measurable acceptance tests.
+
 ## Key terms and phrases
 
 | Term | Meaning for this exam |

@@ -43,6 +43,38 @@ A fictional server alerts on a storage component after a firmware maintenance wi
 
 The v2 PDF describes iDRAC 10 training. Hardware generation and management-interface behavior must be checked against the target PowerEdge model. The technical source scan located official documentation indexes, but not a complete objective-by-objective release-matched manual mapping for this guide. No Dell product, account-only training, exam appointment, or lab was accessed. These are limited drafts, not operational runbooks.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Public blueprint covers management 22%, maintenance 16%, troubleshooting 22%, monitoring 20%, system administration 20%; iDRAC 10 is named in training. [Issuer scope](https://learning.dell.com/content/dam/dell-emc/documents/en-us/D-PE-OE-01_PowerEdgeOperateV2ExamDescription.pdf). These original fictional examples are learning aids, not actual exam items or completed live labs.
+
+**Operations layers.** Distinguish out-of-band hardware controller management from host operating system and application monitoring. iDRAC provides a management path independent of ordinary OS administration; Lifecycle Controller, RACADM, iDRAC Service Module and OpenManage Enterprise serve different workflows and exact release/entitlement must be verified. Inventory BIOS/firmware, storage/controller state, network, fans and power before changing anything. Compare logged symptoms and hardware evidence with the service outage timeline.
+
+**Maintenance plan.** For a fictional server upgrade, establish compatible firmware/driver/BIOS baseline, approved image and console path, redundancy and change window, recovery and rollback. Move workloads or schedule interruption appropriately; validate boot, controller and OS, network and applications afterward. Store authorized logs while avoiding unnecessary sensitive content.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. The OS is unreachable but iDRAC responds. What does that tell you?
+2. Why capture firmware inventory before an update?
+3. A disk failure overlaps increased application latency. Should the disk be swapped immediately?
+4. A hardware dashboard is green but a server cannot serve requests. Which layer needs validation?
+5. What should a remote server management account have?
+6. A replacement component is physically compatible. What more matters?
+7. The server booted after an update. Is maintenance complete?
+8. A management tool is unavailable after changing network access. Which check first?
+
+### Answer checkpoints
+
+1. Out-of-band access works; inspect hardware/boot and OS state separately.
+2. Identify dependencies, supported baseline and rollback/verification requirements.
+3. Confirm exact affected device, redundancy and approved service procedure; preserve evidence before changes.
+4. OS, network, application and dependencies; hardware health alone is insufficient.
+5. Specific necessary rights, approved MFA/access isolation where supported and audit.
+6. Supported model, firmware, hardware generation and service policy.
+7. No: confirm storage/network/service health, baseline comparisons and documented results.
+8. Confirm approved management address/path and identity, then service and firewall state; avoid broad exposure.
+
 ## Key terms and phrases
 
 | Term | Meaning for this exam |

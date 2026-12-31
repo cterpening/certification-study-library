@@ -58,6 +58,38 @@ For a fictional product release, find the latest runbook, ask Chat to summarize 
 - Protect restricted information and follow current organizational policy.
 - State that the public exam summary does not expose detailed objectives or weights.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Issuer describes Search, Chat and Agents across Atlassian and connected applications, not full weighted exam detail. [Issuer scope](https://community.atlassian.com/learning/certifications/rovo-fundamentals). The following scenarios are original learning aids, not actual exam items.
+
+**Choose the right Rovo mode.** For a fictional team, distinguish locating an existing policy, asking a contextual question, and running a repeatable task. Use the approved source set and identity permissions; check cited records, freshness and ambiguities rather than trusting a fluent answer. Define agent purpose, instructions, boundaries, responsible owner and approval for consequential actions. A connected source is not proof that all information is available to every user; test role-specific access and avoid sensitive prompts in unapproved contexts.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. You want the latest approved travel policy. Which initial task fits Search?
+2. You want a synthesized answer from permitted documents. Which mode is a natural candidate?
+3. A repeatable intake workflow needs review before filing records. How should an agent be bounded?
+4. A result cites a restricted source the requester should not see. What is the right action?
+5. A generated summary appears plausible but gives two contradictory dates. How resolve?
+6. An agent drafts a change but no external action occurred. Should reporting say it completed the change?
+
+### Answer checkpoints
+
+1. Find the authoritative source and verify its date and owner.
+2. Chat, then verify source references and important claims.
+3. Specify eligible input, actions, approval requirement, permitted identities and escalation.
+4. Stop and review permission/connector configuration; never redistribute restricted information.
+5. Check original authorized sources and acknowledge unresolved uncertainty.
+6. No; distinguish draft, approved execution and verified outcome.
+
+### Readiness checklist
+
+- Explain the concept in your own words and apply it to a permitted fictional example.
+- Verify source, identity, scope, and observed outcome rather than assume a feature works.
+- Check the current issuer outline and product documentation before a real assessment or deployment.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

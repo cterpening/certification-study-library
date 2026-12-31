@@ -42,6 +42,38 @@ A fictional site is preparing an additional node and has a pending hardware main
 
 Do not silently substitute later OneFS procedures for the version stated in the exam blueprint. Installation and maintenance are live hardware operations and were not performed. The technical source scan located official documentation indexes, but not a complete objective-by-objective release-matched manual mapping for this guide. No Dell product, account-only training, exam appointment, or lab was accessed. These are limited drafts, not operational runbooks.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** 2024 issuer outline lists four 25% domains for hardware concepts, maintenance, installation and implementation; OneFS up to 9.8 is the historical exam context, not a current support claim. [Issuer scope](https://learning.dell.com/content/dam/dell-emc/documents/D-PSC-MN-01-MAINTENANCE_POWERSCALE_Exam.pdf). These original fictional examples are learning aids, not actual exam items or completed live labs.
+
+**PowerScale hardware maintenance tabletop.** For a fictional scale-out storage cluster distinguish node category, cluster network, client access path, rack/cabling, site and software prerequisites. Inventory physical components and servicing classification; FRUs and CRUs may have different authorized service procedures, not interchangeable access rights. Before any maintenance, confirm cluster and node state, current alerts, supported replacement parts and software combinations, service authorization, resiliency, site safety and change owner. Establish a stop point if redundancy is already degraded.
+
+**Installation vs cluster change.** Creating a separate cluster is not joining a node to an existing cluster. Compare the network/addressing plan, node eligibility, capacity balance and expected data access. Plan upgrades against the exact supported path and validate node membership, client operations and cluster health after any approved change. Study release-matched guidance; paper exercise only.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A cluster is already degraded and a node requires service. What should happen before removal?
+2. What distinction matters between a new-cluster installation and adding a node?
+3. A rack installation has enough U-space but no verified power or cooling capacity. Is site preparation complete?
+4. FRU and CRU are listed on a part record. What should you determine?
+5. A new node responds to management but clients experience errors. What must be checked?
+6. Why not skip a OneFS intermediate version just because another cluster did?
+7. What evidence confirms maintenance rather than only physical replacement?
+8. A hardware type is supported in one deployment. Can it be mixed into any cluster?
+
+### Answer checkpoints
+
+1. Review redundancy/health, risk, support procedure and authorization; stop if required safety boundaries are not met.
+2. Existing membership, network, compatibility, data distribution and operational impact.
+3. No; confirm approved power, cooling, access and cabling requirements.
+4. Authorized replacement classification and precise service procedure for that model.
+5. Cluster participation, data/client access paths, protocol and health.
+6. Upgrade paths depend on current version and supported configurations.
+7. Recognized component, cluster health, client tests and cleared/understood alerts.
+8. No; use current supportability/compatibility guidance and approved design.
+
 ## Key terms and phrases
 
 | Term | Meaning for this exam |

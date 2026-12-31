@@ -60,6 +60,38 @@ Create a fictional team backlog with three work items: a customer request, a def
 - Treat Rovo output as a suggestion and verify the record in Jira.
 - State that the detailed current exam objective map was not visible in public text.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Issuer public role covers work items, spaces, boards, collaboration and agile team workflows including Rovo; preserve existing scope caveat. [Issuer scope](https://community.atlassian.com/learning/landing/certification-detail/jira-software-essentials). The following scenarios are original learning aids, not actual exam items.
+
+**Work-item flow.** A fictional team takes in six requests. Create a work item per independently trackable result, assign owners and acceptance criteria, prioritize the backlog and use board views to inspect flow. Distinguish a Scrum planning cadence from a Kanban flow practice; boards visualize work rather than automatically changing its meaning. Use status changes consistent with actual work and team policy. AI suggestions can help drafting or discovery but need review; verify plan and tenant details before relying on them.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A work item has no acceptance criteria, yet it is moved to done. What should be clarified?
+2. A card is missing from a filtered board. Is it necessarily deleted?
+3. Two tasks depend on a shared service change. How can this be represented?
+4. What distinguishes a backlog from active work?
+5. A kanban flow has too much in-progress work. What can the team inspect?
+6. Rovo suggests rewriting acceptance criteria. Is this automatically a permanent change?
+
+### Answer checkpoints
+
+1. Confirm the expected outcome and actual acceptance evidence; reconcile status with facts.
+2. No; inspect filters, space/workflow mapping and authorized visibility.
+3. Use appropriate work links/dependencies and explicit owner/sequence.
+4. The backlog is ordered unstarted/future work; active status represents current execution under team policy.
+5. Work-in-progress limits, blockers, aging and throughput; improve flow rather than merely relabeling cards.
+6. No; review it and apply only the authorized and agreed update.
+
+### Readiness checklist
+
+- Explain the concept in your own words and apply it to a permitted fictional example.
+- Verify source, identity, scope, and observed outcome rather than assume a feature works.
+- Check the current issuer outline and product documentation before a real assessment or deployment.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

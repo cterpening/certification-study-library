@@ -40,6 +40,38 @@ A fictional workload has capacity, latency, protection, security and growth requ
 
 Official PDF and page show a schedule route and objective weights; live booking and actual design-tool execution were not tested. The technical source scan located official documentation indexes, but not a complete objective-by-objective release-matched manual mapping for this guide. No Dell product, account-only training, exam appointment, or lab was accessed. These are limited drafts, not operational runbooks.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Issuer public blueprint: architecture/design 84%, expansion 16%; scope covers workload-driven sizing, protection, migration, security and scaling. [Issuer scope](https://learning.dell.com/content/dam/dell-emc/documents/en-english/D-PST-DS-00_Exam%20Description.pdf). These original fictional examples are learning aids, not actual exam items or completed live labs.
+
+**Design from workload evidence.** A fictional application has 40 TiB of current data, 25% expected growth, and requires recovery within two hours. Planning raw capacity is not as simple as buying 50 TiB: distinguish usable capacity, protection overhead, workload growth, expected reduction under measured data characteristics, snapshots and reserve. Assess throughput, latency distribution, IOPS, host protocols, connectivity and resiliency. For expansion, compare additional physical capacity in an appliance with a supported scale-out option that may change processing capacity/failure domains. Use current sizing tools and supported configurations before making a procurement commitment.
+
+**Design handoff.** Document RPO/RTO, consistency, encryption/access requirements, intended migration source/destination, cutover/rollback and performance acceptance. A local recovery point and remote replication cover different failure scenarios. These choices require exact supported topology and workload validation, not marketing ratios.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A 40 TiB dataset grows 25%. What logical capacity is needed before overhead and reserves?
+2. Why is a promised reduction ratio insufficient alone?
+3. A customer needs more I/O headroom but has adequate capacity. What should be evaluated?
+4. A customer wants a recovery point after file deletion and continuity after site loss. Are they one failure case?
+5. For a storage migration, what proves readiness before cutover?
+6. A storage design has encryption but shared administrator credentials. What is missing?
+7. What should be in a performance sizing worksheet?
+8. A cluster can accept another component physically. Does that prove supported expansion?
+
+### Answer checkpoints
+
+1. 50 TiB; 40 × 1.25. Size actual usable and physical capacity separately.
+2. Reduction depends on the data/workload; model conservatively using measured characteristics and validation.
+3. Controller/compute/network bottlenecks versus media; compare supported scale-up and scale-out, not just capacity.
+4. No; plan local recovery and independent recovery/replication as appropriate.
+5. Supported source/target access, consistency, data and app validation, performance, owner-approved rollback.
+6. Individual authorized identities, least privilege, audit and credential lifecycle.
+7. Workload mix, IOPS, throughput, latency, growth, peaks, protocol, failure assumptions and supported estimates.
+8. No. Verify software, model, compatibility, limits, required resources and planned acceptance.
+
 ## Key terms and phrases
 
 | Term | Meaning for this exam |

@@ -53,6 +53,38 @@ Plan a small Forge app that displays one project/work-item summary. Draw the req
 - Diagnose a missing app surface by checking environment, installation, authorization and execution evidence.
 - Avoid claiming the learning course’s detailed modules are a complete exam objective map.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Public certificate role covers Forge architecture and application build/deploy fundamentals; detailed weighted objectives not established. [Issuer scope](https://community.atlassian.com/learning/certifications/forge-fundamentals). The following scenarios are original learning aids, not actual exam items.
+
+**A tiny Forge app on paper.** Design a fictional Jira app that reads a work-item summary and shows an internal label. Separate module placement, runtime, backend function, data access and manifest permissions. Use isolated development/test deployments, synthetic data, minimal permission and code review before approved installation. Consider retries, execution limits, logging and user-facing failure behavior; treat all exact deployment commands and runtime quotas as current-documentation checks, not universal facts.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. An app only reads an issue summary. Should it request broad write access?
+2. The user interface is visible but data retrieval fails. Which layers are distinct?
+3. An app change works locally but not after testing deployment. What must be compared?
+4. Why use synthetic data in a development app?
+5. An API call fails intermittently. How should retry behavior be designed?
+6. Does an app's successful deployment prove every user may run it?
+
+### Answer checkpoints
+
+1. No; define the minimum supported permission needed for the intended operation.
+2. UI module, execution/backend, authorization and API/service path.
+3. Actual deployment environment/version, manifest/install state, permissions and runtime logs.
+4. It avoids needless disclosure and supports repeatable testing of expected and failure cases.
+5. Follow current service limits; use bounded retries where safe, and do not duplicate side-effects.
+6. No. Verify installation, permissions, user scope and intended behavior.
+
+### Readiness checklist
+
+- Explain the concept in your own words and apply it to a permitted fictional example.
+- Verify source, identity, scope, and observed outcome rather than assume a feature works.
+- Check the current issuer outline and product documentation before a real assessment or deployment.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

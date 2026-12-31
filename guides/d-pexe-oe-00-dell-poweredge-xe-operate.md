@@ -44,6 +44,38 @@ A fictional GPU node has a warning, lower-than-expected workload throughput and 
 
 The objective PDF names PowerEdge XE and includes AI/HPC use cases. It is not the separate D-PEXE-IN-A-00 installation achievement. Hardware models, firmware and partner compatibility are volatile. The technical source scan located official documentation indexes, but not a complete objective-by-objective release-matched manual mapping for this guide. No Dell product, account-only training, exam appointment, or lab was accessed. These are limited drafts, not operational runbooks.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Issuer six areas: scaling 19%, continuity 10%, firmware 14%, monitoring 26%, troubleshooting 26%, security 5%; focus AI/HPC operational role. [Issuer scope](https://learning.dell.com/content/dam/dell-emc/documents/en-us/D-PEXE-OE-00_PowerEdgeXEOperate.pdf). These original fictional examples are learning aids, not actual exam items or completed live labs.
+
+**GPU node operation.** An illustrative AI cluster has eight approved GPU nodes. To expand, inventory accelerator, host, fabric, firmware/driver/software versions, thermal/power and scheduler requirements, then confirm compatibility and site readiness. Node power-on, iDRAC/BMC health and cluster registration are different states. System continuity means jobs and dependent services actually work; monitor workload telemetry, GPU utilization, memory pressure, temperature, fabric communication, errors and job behavior together.
+
+**Incident tabletop.** A new node repeatedly fails one synthetic compute job. Capture hardware-management and cluster events with correlated timestamps; distinguish node-local issue, shared fabric/service, software configuration and workload behavior. Isolate a suspect node through the approved scheduler/process rather than disrupt working jobs. Establish compatible firmware baseline and evidence for recovery; no actual stress testing or system changes were performed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A new node has a healthy BMC response but is not scheduled for jobs. What else matters?
+2. A training job is slow with low GPU usage. Does this alone prove defective GPUs?
+3. A cluster has mixed driver/firmware baselines. What should be checked before changing them?
+4. GPU temperatures rise while power and job throughput fluctuate. Which evidence is useful?
+5. One node fails but others are healthy. How should impact be bounded?
+6. A scaling proposal adds accelerators without rack/network planning. Is it ready?
+7. A diagnostic log includes customer identifiers. What before sharing with support?
+8. An operator requires monitoring, not reconfiguration. What control applies?
+
+### Answer checkpoints
+
+1. Cluster enrollment, scheduler readiness, drivers/fabric and workload compatibility.
+2. No; examine input pipeline, memory, CPU, fabric and workload metrics.
+3. Supported combination and partner compatibility, staging and rollback.
+4. Timestamp-correlated cooling, environmental, workload and hardware measurements.
+5. Use approved node isolation/maintenance path and preserve affected job/status evidence.
+6. No; confirm power, cooling, fabric, supported hardware and integration.
+7. Follow authorized support/data-handling policy and minimize sensitive data.
+8. Least-privilege access and authenticated authorized management channels.
+
 ## Key terms and phrases
 
 | Term | Meaning for this exam |
