@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "offers": [
+    {
+      "id": "sap-joule",
+      "exam_codes": [
+        "SAP-JSD"
+      ],
+      "label": "SAP Joule Studio launch campaign",
+      "benefit": "one free exam attempt",
+      "eligibility": "Public: SAP Universal ID with two emails; acceptance of terms; mandatory hands-on practice",
+      "timing": "Claim by December 31, 2026; complete by January 31, 2027; 24-hour exam window starts upon practice enrollment",
+      "checked_on": "2026-12-31",
+      "show_through": "2026-12-31",
+      "source_url": "https://learning.sap.com/joule-studio-certification",
+      "directory_anchor": "sap-joule-studio-agentic-development"
+    },
+    {
+      "id": "oracle-oci",
+      "exam_codes": [
+        "1Z0-1072-26",
+        "1Z0-1085-26"
+      ],
+      "label": "Oracle University",
+      "benefit": "no-cost learning and exam",
+      "eligibility": "Public: select the appropriate free path in MyLearn",
+      "timing": "No fixed promotion deadline published",
+      "checked_on": "2026-12-30",
+      "show_through": null,
+      "source_url": "https://blogs.oracle.com/oracleuniversity/oci-certification-learning-paths-and-exams-2026-updates-now-available",
+      "directory_anchor": "oracle-free-certification-paths"
+    },
+    {
+      "id": "fortinet-intro",
+      "exam_codes": [
+        "NSE-1-CYBERSECURITY",
+        "NSE-2-CYBERSECURITY"
+      ],
+      "label": "Fortinet introductory credential",
+      "benefit": "no-cost course completion; not a proctored exam voucher",
+      "eligibility": "Public: complete the required online course",
+      "timing": "Standing route; no fixed deadline verified",
+      "checked_on": "2026-12-31",
+      "show_through": null,
+      "source_url": "https://helpdesk.training.fortinet.com/support/solutions/articles/73000665753-what-are-the-new-certification-requirements-",
+      "directory_anchor": "fortinet-introductory-credentials"
+    },
+    {
+      "id": "mongodb-python",
+      "exam_codes": [
+        "MONGODB-ASSOCIATE-DEVELOPER"
+      ],
+      "label": "MongoDB University Python Developer path",
+      "benefit": "50% off the corresponding exam attempt",
+      "eligibility": "Public: complete the specified free self-paced learning path",
+      "timing": "No fixed deadline published; check voucher terms",
+      "checked_on": "2026-12-31",
+      "show_through": null,
+      "source_url": "https://learn.mongodb.com/learning-paths/mongodb-python-developer-path",
+      "directory_anchor": "mongodb-university-learning-paths"
+    },
+    {
+      "id": "mongodb-atlas",
+      "exam_codes": [
+        "MONGODB-ASSOCIATE-ATLAS-ADMINISTRATOR"
+      ],
+      "label": "MongoDB University Atlas Administrator path",
+      "benefit": "50% off the corresponding exam attempt",
+      "eligibility": "Public: complete the specified free self-paced learning path",
+      "timing": "No fixed deadline published; check voucher terms",
+      "checked_on": "2026-12-31",
+      "show_through": null,
+      "source_url": "https://learn.mongodb.com/learning-paths/mongodb-atlas-administrator-path",
+      "directory_anchor": "mongodb-university-learning-paths"
+    },
+    {
+      "id": "mongodb-modeler",
+      "exam_codes": [
+        "MONGODB-ASSOCIATE-DATA-MODELER"
+      ],
+      "label": "MongoDB University Data Modeling path",
+      "benefit": "50% off the corresponding exam attempt",
+      "eligibility": "Public: complete the specified free self-paced learning path",
+      "timing": "No fixed deadline published; check voucher terms",
+      "checked_on": "2026-12-31",
+      "show_through": null,
+      "source_url": "https://learn.mongodb.com/learning-paths/mongodb-data-modeling-certification-learning-path",
+      "directory_anchor": "mongodb-university-learning-paths"
+    },
+    {
+      "id": "fabric-50",
+      "exam_codes": [
+        "PL-300",
+        "DP-900",
+        "DP-420",
+        "DP-300"
+      ],
+      "label": "Fabric Data Days",
+      "benefit": "50% of exam fee",
+      "eligibility": "Community account; event ended; new request availability and stock unverified",
+      "timing": "Complete exam by January 31, 2027; issuance can take up to two weeks",
+      "checked_on": "2026-12-31",
+      "show_through": "2027-01-31",
+      "source_url": "https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271",
+      "directory_anchor": "microsoft-fabric-data-days-50"
+    },
+    {
+      "id": "auth0-december",
+      "exam_codes": [
+        "ADEV1"
+      ],
+      "label": "Auth0 December promotion",
+      "benefit": "US$75 certification exam price",
+      "eligibility": "Public-listed offer; confirm regional price and eligibility",
+      "timing": "Advertised through January 13, 2027",
+      "checked_on": "2026-12-30",
+      "show_through": "2027-01-13",
+      "source_url": "https://community.auth0.com/t/auth0-community-news-december-2026/206699",
+      "directory_anchor": "okta-and-auth0-december-offer"
+    },
+    {
+      "id": "gitlab-duo",
+      "exam_codes": [
+        "GITLAB-DUO-AGENT-PLATFORM"
+      ],
+      "label": "GitLab University",
+      "benefit": "US$120 instead of US$150",
+      "eligibility": "Public-listed price; confirm at checkout",
+      "timing": "No fixed promotion deadline verified",
+      "checked_on": "2026-12-30",
+      "show_through": null,
+      "source_url": "https://university.gitlab.com/learn/course/certified-duo-agent-platform-associate",
+      "directory_anchor": "gitlab-duo-agent-platform-associate"
+    },
+    {
+      "id": "levelup-role",
+      "exam_codes": [
+        "AB-100",
+        "AB-210",
+        "AB-250",
+        "AB-410",
+        "AB-620",
+        "AI-200",
+        "AZ-305",
+        "DP-600",
+        "MB-800",
+        "MD-102",
+        "MS-700",
+        "MS-721",
+        "SC-200",
+        "SC-401",
+        "SC-500"
+      ],
+      "label": "LevelUp qualifying course",
+      "benefit": "100% discounted advanced role-based voucher may be available after qualifying preparation",
+      "eligibility": "Partner-only approved work domain, allocation and stock; one voucher per learner per offer; first practice test at least 80%; confirm the issued voucher covers this exam",
+      "timing": "Active while stocks last; redeem within 60 days of issuance",
+      "checked_on": "2026-12-31",
+      "show_through": null,
+      "source_url": "https://skillupwithlevelup.com/cert-terms-and-conditions",
+      "directory_anchor": "microsoft-partner-certification-week"
+    },
+    {
+      "id": "levelup-gh",
+      "exam_codes": [
+        "GH-600"
+      ],
+      "label": "LevelUp qualifying course",
+      "benefit": "100% discounted GitHub voucher may be available after qualifying preparation",
+      "eligibility": "Partner-only approved work domain, allocation and stock; one voucher per learner per offer; first practice test at least 80%; confirm the issued voucher covers this exam",
+      "timing": "Active while stocks last; redeem within 60 days of issuance",
+      "checked_on": "2026-12-31",
+      "show_through": null,
+      "source_url": "https://skillupwithlevelup.com/cert-terms-and-conditions",
+      "directory_anchor": "microsoft-partner-certification-week"
+    },
+    {
+      "id": "github-student",
+      "exam_codes": [
+        "GH-900"
+      ],
+      "label": "GitHub Education",
+      "benefit": "100% Foundations exam voucher listed",
+      "eligibility": "Verified students only; remaining supply not confirmed",
+      "timing": "No fixed offer deadline verified",
+      "checked_on": "2026-12-30",
+      "show_through": null,
+      "source_url": "https://education.github.com/experiences/foundations_certificate",
+      "directory_anchor": "github-education-foundations"
+    },
+    {
+      "id": "google-india",
+      "exam_codes": [
+        "GOOGLE-PROFESSIONAL-AGENTIC-ARCHITECT"
+      ],
+      "label": "Google Cloud India Agentic Architect Accelerator",
+      "benefit": "100% exam fee on qualification",
+      "eligibility": "India-based eligible professionals only; selection and training completion required",
+      "timing": "Register by January 31, 2027; certify by April 20, 2027",
+      "checked_on": "2026-12-30",
+      "show_through": "2027-01-31",
+      "source_url": "https://hack2skill.com/event/agentic-architect-accelerator-in/",
+      "directory_anchor": "google-cloud-india-agentic-architect-accelerator"
+    },
+    {
+      "id": "nutanix-nca",
+      "exam_codes": [
+        "NCA"
+      ],
+      "label": "Nutanix User Group",
+      "benefit": "advertised 50% NCA discount",
+      "eligibility": "Requires community membership; current member benefit and eligible exam unverified",
+      "timing": "No fixed deadline verified",
+      "checked_on": "2026-12-31",
+      "show_through": null,
+      "source_url": "https://next.nutanix.com/education-blog-153/accelerate-certification-with-nutanix-training-events-and-user-groups-33998",
+      "directory_anchor": "nutanix-user-group"
+    }
+  ]
+}

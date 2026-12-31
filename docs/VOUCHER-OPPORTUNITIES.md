@@ -52,7 +52,7 @@ Fortinet's [free NSE 1–3 self-paced training](https://helpdesk.training.fortin
 
 **Public self-paced training · 50% after completing an eligible path**
 
-MongoDB University's free paths advertise a half-price related exam attempt upon completion. Examples are [Python Developer](https://learn.mongodb.com/learning-paths/mongodb-python-developer-path), [Database Administrator (Self-Managed)](https://learn.mongodb.com/learning-paths/mongodb-dba-certification-learning-path), and [Data Modeling](https://learn.mongodb.com/learning-paths/mongodb-data-modeling-certification-learning-path). Check the selected path for the precise exam offer and conditions before enrolling. No fixed campaign end or voucher validity was independently established.
+MongoDB University's free paths advertise a half-price related exam attempt upon completion. Examples are [Python Developer](https://learn.mongodb.com/learning-paths/mongodb-python-developer-path), [Atlas Administrator](https://learn.mongodb.com/learning-paths/mongodb-atlas-administrator-path), [Database Administrator (Self-Managed)](https://learn.mongodb.com/learning-paths/mongodb-dba-certification-learning-path), and [Data Modeling](https://learn.mongodb.com/learning-paths/mongodb-data-modeling-certification-learning-path). Check the selected path for the precise exam offer and conditions before enrolling. No fixed campaign end or voucher validity was independently established.
 
 **Source and status:** Official course listings checked Dec. 31, 2026; no code issuance or checkout tested.
 

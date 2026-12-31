@@ -89,6 +89,24 @@ rather than retaining an active claim. Update the check date only for reviewed
 evidence and run normal repository and site validation before merging. Do not
 record personal voucher codes or employer-specific entitlements.
 
+For offers that explicitly cover a guide's exact exam (or a qualifying exam
+preparation course), maintain `config/voucher-notices.json` alongside the
+directory. Scope each notice to the exact registered exam codes; do not infer
+an applicable exam from a vendor-wide, course-only or ambiguous offer. Include
+the benefit, restrictions, distinct timing/deadlines, official source URL
+already linked in that directory section, directory anchor and checked date.
+Use `show_through` for the last relevant date to obtain the offer, or for the
+exam deadline if no earlier claim cutoff is known; null means no fixed deadline
+verified. The site builder adds a separate offer notice before Start here,
+without altering source guides, content-review dates, exam scope or learning
+time estimates. It skips retired exams, notices beyond the stated cutoff, and
+notices whose evidence is over 30 days old. Recheck current offers before that
+30-day boundary, update the checked date only after actual source review,
+remove closed notices and archive the directory entry while preserving any
+existing-voucher deadline. Rebuild and verify both the affected guide and
+directory. The build is static: known cutoff dates are printed on each notice,
+and expired notices disappear on the next successful deployment.
+
 ## Subagent refresh workflow
 
 The repository's [agent instructions](../AGENTS.md) request delegation for substantial
