@@ -69,6 +69,47 @@ An overlay carries logical network traffic over an underlay. Encapsulation adds 
 
 Explain NFV versus SDN, VM versus container, hypervisor versus orchestration, underlay versus overlay and encapsulation versus encryption. Trace a cross-host virtual flow. Explain how MTU and endpoint learning can break an overlay path. List which version statements in this guide are stale-baseline warnings.
 
+
+## Applied learning and practical examples
+
+### Worked cross-layer incident
+
+The [JNCIA-Cloud outline](https://networking-training.hpe.com/content/user_activity_info.aspx?id=14348) includes cloud models, NFV/SDN, network virtualization, hosts/containers and three orchestration environments. IaaS, PaaS and SaaS divide operational responsibility; public/private/hybrid describe deployment context. NFV places network functions on virtualized software infrastructure, SDN controls/coordinates forwarding and network virtualization presents logical networks. They can coexist but are not interchangeable.
+
+A fictional application has a VM in OpenStack and a Kubernetes service. For a VM reaching its gateway but not a peer, inspect guest IP/interface, virtual port attachment, security groups, route and overlay reachability. An Active compute instance doesn't prove a permitted network path. HEAT templates describe orchestrated resources; policy objects control allowed traffic in the appropriate environment. Consult [OpenStack documentation](https://docs.openstack.org/) for supported version-specific behavior.
+
+For containers, a Deployment and ReplicaSet manage desired replicas, while a Service offers a stable access abstraction. Check labels/selectors, endpoint readiness and Pod networking when an app has healthy-looking replicas but no reachable endpoints. Namespaces scope objects; they are not by themselves network isolation. CNI supplies network integration; verify supported network policy for actual restrictions. Consult [Kubernetes documentation](https://kubernetes.io/docs/) and the OpenShift release documentation before using operational procedures. KVM/QEMU virtualize machines; containers share the host kernel model with runtime/isolation boundaries.
+
+### Paper lab
+
+Draw the VM-to-VM and Pod-Service-Pod paths, label management state, route, overlay, policy and application evidence on each. Model a healthy instance with a denied peer and a Deployment with no eligible Service endpoint. Name the next read-only checks. Historical exam versions are not deployment recommendations. No infrastructure executed. **VERIFY CURRENT:** releases, APIs and feature support.
+
+## Scenario checks and exam distinctions
+
+Original study questions, not recalled exam items.
+
+### Knowledge checks
+
+1. Does a private cloud necessarily mean IaaS?
+2. What is the distinction between NFV and SDN?
+3. Endpoint mapping exists but the host-to-host transport fails. Which layer is missing?
+4. A VM reports Active but its peer cannot reach it. Which independent states matter?
+5. HEAT and a security group: what does each solve?
+6. Deployment desired replicas are present but no Service targets. What should be checked?
+7. Do Kubernetes namespaces automatically isolate traffic?
+8. An older product baseline appears in an exam guide. Can it be recommended for current deployment?
+
+### Answer checkpoints
+
+1. No; deployment location and service responsibility are separate dimensions.
+2. NFV implements network functions in software infrastructure; SDN programs or coordinates network control and forwarding.
+3. Underlay transport reachability; inspect route and MTU before overlay repair.
+4. Virtual port, addresses, route, security group and actual end-to-end path.
+5. HEAT describes orchestration/resources; a security group expresses network access rules.
+6. Selectors/labels, readiness and endpoint state, Pod health and networking.
+7. No; verify supported enforcement and actual network policies.
+8. No; separate exam versions from current support, lifecycle and documentation.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

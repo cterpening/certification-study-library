@@ -64,6 +64,47 @@ Capacity and scale estimates should include port speeds, oversubscription, failu
 
 **Readiness checks:** Turn an ambiguous request into measurable requirements; identify assumptions and proposal boundaries; map security and failure domains; compare campus LAN/WLAN/WAN options; calculate a clearly defined oversubscription ratio; and sketch an IP-fabric underlay/overlay with a testable failure case.
 
+
+## Applied learning and practical examples
+
+### Worked design: campus refresh and a constrained WAN
+
+The [JNCIA-Design outline](https://networking-training.hpe.com/content/user_activity_info.aspx?id=14353) connects requirements to security, reliability, campus, WAN and data center. Build a requirement trace from business outcome to technical constraint, measurable acceptance and owner. In a hypothetical branch, 24 access ports at 1 Gbit/s share two 10 Gbit/s uplinks. Simple offered-port capacity ratio is 24:20 or 1.2:1 under both links, and 24:10 or 2.4:1 with one surviving. This is not measured throughput or proof that all flows distribute evenly. Document busy-hour traffic, path capacity, failure and growth.
+
+In wireless design, signal coverage, client density, interference, roaming and application latency are distinct. A dense classroom with strong signal can be overloaded. Collect client counts, channel utilization and workload patterns before proposing extra APs. WAN design considers site transport, secure access, local internet dependencies and application performance. A tunnel can encrypt traffic but does not by itself demonstrate availability or latency.
+
+Map management/user planes independently. Identity controls, segmentation, policy enforcement and monitoring answer different requirements. Dual uplinks can share the same switch or power source. For a data center, confirm underlay routing and overlay reachability independently using the [EVPN-VXLAN documentation](https://www.juniper.net/documentation/us/en/software/junos/evpn-vxlan/index.html). A brownfield change must preserve existing application flows, identity dependencies and rollback. A greenfield estimate may need testing because there is no measured baseline.
+
+### Paper lab
+
+A customer needs a campus refresh for 500 staff, guests and telephony. Draw two candidate designs, state busy-hour and failure assumptions, identify each dependency and expected denial path, specify management access and rollout/rollback. Do not claim performance without a site survey and measurements; **VERIFY CURRENT** exact support and licensing.
+
+## Scenario checks and exam distinctions
+
+Original study questions, not recalled exam items.
+
+### Knowledge checks
+
+1. 24 one-Gbit access ports share two 10-Gbit uplinks. What are normal and single-link ratios?
+2. Two links terminate on the same switch. Which fault remains shared?
+3. Strong Wi-Fi signal but poor performance in a crowded classroom: first measure?
+4. Greenfield site has no traffic history. What must the proposal distinguish?
+5. Brownfield upgrade must keep network authentication. Which change artifacts matter?
+6. An encrypted VPN is connected. Does that establish latency and availability?
+7. Why cannot a healthy EVPN route compensate for unreachable VTEPs?
+8. Why not treat a preferred SKU as the customer requirement?
+
+### Answer checkpoints
+
+1. 1.2:1 and 2.4:1 respectively, an offered-capacity model rather than measured app throughput.
+2. The upstream switch, its power/control path and other shared dependencies.
+3. Concurrency, channel utilization/interference, application demand and RF observations. Distinguish capacity from coverage.
+4. Estimated workload and growth assumptions versus actual measured facts, along with acceptance tests.
+5. Current dependencies, service mappings, staged change, owner, rollback and verification.
+6. No. Validate transport metrics, failure behavior and application response separately.
+7. The underlay must carry the overlay traffic; verify transport and MTU.
+8. Translate needs into measurable outcomes, then validate capability, scale, support and operational cost.
+
 ## Key terms and phrases
 
 | Term | Meaning here |

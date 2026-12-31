@@ -63,6 +63,47 @@ WebSocket connections support a different interaction pattern from REST requests
 
 Location objectives include Wi-Fi location and vBLE uses such as engagement and asset visibility. Location quality depends on configuration, supported APs, floor-plan data, physical placement and the chosen application path. The same radio may support different features under different entitlements. Validate product conditions before promising a location outcome.
 
+
+## Applied learning and practical examples
+
+### Worked service-level incident
+
+The [JNCIA-MistAI outline](https://networking-training.hpe.com/content/user_activity_info.aspx?id=14358) includes cloud management objects, assurance, analytics, Marvis, location and APIs. An organization contains administrative and subscription context; sites identify deployment groupings. Device onboarding, roles, certificates and subscriptions do not imply user traffic is working. Templates and labels help scope configuration; inspect inherited states and blast radius before editing shared settings.
+
+Suppose 20 of 200 clients sampled in one school fail to complete onboarding. The simple sample error rate is 10%; vendor SLE calculations, time window and population may differ. Compare affected and known-good clients by association, authentication, address assignment, DNS and service path. SLE summarizes user experience; events and captures help identify underlying facts. Marvis recommendations should be corroborated. Supported Marvis Minis synthetic checks provide proactive path/service evidence, but synthetic success does not prove every real identity or app workflow works. Check [Mist documentation](https://www.juniper.net/documentation/product/us/en/mist/) for availability.
+
+REST provides supported request/response resource operations; WebSocket supports a persistent communication channel; a webhook delivers subscribed events. Confirm authenticated resource scope, event timestamps and delivery behavior using [Mist API documentation](https://www.juniper.net/documentation/product/us/en/mist/api/). An event is a signal to reconcile current state, not permission to change unrelated infrastructure. Location/vBLE supports use cases within hardware and software constraints; do not assume precision or identity from position alone.
+
+### Paper lab
+
+For clients associating without app access, map site, time, identity/role, assigned network, address, DNS, route and app evidence. Compare SLE, audit/change records, read-only events and synthetic tests. No production tenant/customer data accessed. **VERIFY CURRENT:** features, roles, subscriptions and privacy settings.
+
+## Scenario checks and exam distinctions
+
+Original study questions, not recalled exam items.
+
+### Knowledge checks
+
+1. Why avoid modifying a shared template to fix one site immediately?
+2. 20 of 200 clients fail. Does that equal the vendor's enterprise SLE?
+3. The client associates but cannot reach an app. Which next states matter?
+4. Can a Marvis recommendation alone establish root cause?
+5. A synthetic test passes in a VLAN. Does that establish every real client's access?
+6. Which interfaces fit resource query, persistent channel and event delivery?
+7. A webhook conflicts with current device state. Next action?
+8. Does asset-position evidence uniquely establish a user identity?
+
+### Answer checkpoints
+
+1. Inspect effective inheritance, site/device scope and blast radius; shared changes can impact many sites.
+2. The selected sample failure rate is 10%; compare vendor metric definition, population and timeframe.
+3. Authentication, assigned network, DHCP/address, DNS, routing and app path.
+4. No; compare actual event/path evidence and the same timeframe with a known-good path.
+5. No; verify identity, policy and actual application paths represented in the test.
+6. REST, supported WebSocket connection and webhooks respectively; confirm exact API capabilities.
+7. Reconcile timestamp, device/site identity, stale or duplicate event and current verified state.
+8. No; understand location estimate, device association and privacy boundaries.
+
 ## Key terms and phrases
 
 | Term | Meaning here |
