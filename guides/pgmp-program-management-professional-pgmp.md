@@ -39,7 +39,7 @@ A program coordinates related work to deliver benefits and outcomes that exceed 
 
 **Worked scenario and failure mode:** A regulatory change shifts the deadline for one component. Assess effects on the program’s intended outcomes and options before treating local project completion as the only priority.
 
-**Practice:** Identify the evidence, decision owner, trade-off and review condition; explain why an alternative could fail.
+**Practice: establish the program rationale.** A regional digital service program combines identity, application delivery, training and operating-process improvements. Its strategic objective is shorter service time at acceptable risk. Each component has its own deliverables, but the program coordinates interdependencies to deliver shared outcomes. Map the strategy to a measurable program objective and confirm sponsorship, scope, constraints and strategic benefits. If strategy changes, assess the effect on planned benefits and reauthorize material changes rather than continuing solely because work was started.
 
 ## Topic 2: Program life cycle management — 44%
 
@@ -47,7 +47,7 @@ Manage dependencies and integration across projects and other change work. Coord
 
 **Worked scenario and failure mode:** Two systems must cut over together. Define integration evidence, readiness owners and a fallback; a green status in each component does not prove joint readiness.
 
-**Practice:** Identify the evidence, decision owner, trade-off and review condition; explain why an alternative could fail.
+**Practice: define, deliver, transition and close.** Create a program roadmap from the desired benefits and dependencies. Identity authorization must precede the application pilot; training can start from stable workflow designs but final operational readiness depends on tested integration. Align component release milestones and interface ownership with the program's transition plan. Review performance, aggregate risks and integration evidence across components. At closure, transfer capability, unresolved obligations, measurement responsibility and operational support rather than declaring benefits complete when the last project closes.
 
 ## Topic 3: Benefits management — 11%
 
@@ -55,7 +55,7 @@ Business alignment requires active involvement from affected operations and meas
 
 **Worked scenario and failure mode:** A service redesign is technically ready but staffing is not. Replan transition with the operational owner and measure adoption after go-live.
 
-**Practice:** Identify the evidence, decision owner, trade-off and review condition; explain why an alternative could fail.
+**Practice: identify, plan, deliver and sustain benefits.** An original program measures 10,000 requests per quarter, with a baseline average processing time of 30 minutes and an intended target of 20 minutes. At 25 minutes, measured time reduction is 5×10,000/60=833.3 staff-hours under constant volume. This is capacity, not guaranteed cash savings. Confirm consistent samples, quality, cost, adoption and benefits owner. Define when to reassess assumptions and how operations will sustain results after program closure. The current credential page uses Business Alignment for this 11% area; the March 2024 ECO calls it Benefits Management. Study both connections rather than inferring an additional domain.
 
 ## Topic 4: Stakeholder engagement — 16%
 
@@ -63,7 +63,7 @@ Stakeholder engagement is two-way: surface concerns early, identify who can deci
 
 **Worked scenario and failure mode:** A regional team resists a shared process because local rules differ. Validate the constraint and involve the authorized owner in resolving or documenting the exception.
 
-**Practice:** Identify the evidence, decision owner, trade-off and review condition; explain why an alternative could fail.
+**Practice: manage relationships as a program.** Map stakeholders by impact, interest, influence and responsibility. A business unit has different local obligations; ask for evidence, involve the authorized decision owner, negotiate an option and track its effect on program benefits. Use communications plans, targeted feedback and escalation, not one identical status report for all stakeholders.
 
 ## Topic 5: Governance — 14%
 
@@ -71,31 +71,52 @@ Governance sets decision rights, escalation paths and evidence needs. It should 
 
 **Worked scenario and failure mode:** A cross-program risk exceeds tolerance. Present impact, options and recommendation to the correct authority, then record decision and follow-up owner.
 
-**Practice:** Identify the evidence, decision owner, trade-off and review condition; explain why an alternative could fail.
+**Practice: align oversight and risk decisions.** A cross-component dependency threatens a program benefit, but each project is locally on schedule. Present integrated impact, options and recommendation to the steering authority. Define delegated thresholds, change controls and decision evidence; governance supplies accountability rather than replacing the program manager's coordination. Track decisions and follow-up owners.
 
 ## Readiness check
 
 Choose one scenario above. Explain which domain it tests, what evidence supports your choice, what assumption remains, and how you would validate the decision or outcome.
 
+## Scenario checks and exam distinctions
+
+Original study checks, not actual exam items. All numerical examples use fictional assumptions.
+
+### Knowledge checks
+
+1. Two related projects each meet scope but fail their integration test. What should the program manager do?
+2. What distinguishes a program objective from a project deliverable?
+3. Training can start but access cannot be used until authorization. How does this appear in the roadmap?
+4. 10,000 quarterly requests fall from 30 to 25 minutes each. How much measured capacity is released?
+5. What should be transferred at program closure so benefits continue?
+6. The business objective changes mid-program. What should be reassessed?
+7. A regional stakeholder objects to shared process due to legal constraints. First response?
+8. A risk exceeds the program manager's tolerance. What should be presented to governance?
+
+### Answer checkpoints
+
+1. Address cross-component interfaces and joint readiness; local project acceptance is not proof of program outcomes.
+2. A program objective expresses the shared strategic result or benefit; component deliverables contribute to it.
+3. Explicit dependencies, preparatory work, integration gates, ownership and transition criteria.
+4. 50,000 minutes, or about 833.3 staff-hours per quarter under the assumptions; not automatically realized cash.
+5. Operational ownership, benefits measurement plan, unresolved commitments, support capability and sustainment responsibilities.
+6. Strategic fit, business case, roadmap, dependencies, benefit forecast, risk and authorization.
+7. Validate the constraint and its impact, engage the authorized owner, consider compliant options and document the decision.
+8. Integrated impact, evidence, feasible options, recommendation and accountable follow-up rather than merely a red status.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
 |---|---|
-| output | Deliverable produced by work. |
-| outcome | Observed effect relevant to a stated goal. |
-| benefit | Measurable advantage expected from change. |
-| baseline | Approved or measured reference used for comparison. |
-| assumption | Accepted condition that still needs confirmation. |
-| dependency | Relationship that can affect timing, value or risk. |
-| governance | Responsibilities and decisions used to direct and oversee work. |
-| stakeholder | Person or group that makes or is affected by a decision. |
-| tolerance | Agreed boundary used to determine when escalation is required. |
-| forecast | Estimate of future results based on evidence and assumptions. |
-| portfolio | Coordinated set of investments considered together. |
-| program | Coordinated related work managed to achieve outcomes and benefits. |
-| contract notice | Formal communication required by the relevant contract terms. |
-| evidence | Information used to support a conclusion, with source and limits stated. |
-| risk | Uncertain event or condition that could affect objectives. |
+| Program | Related components managed together for shared benefits. |
+| Strategic objective | Desired organizational result. |
+| Program roadmap | Integrated high-level sequence and relationships. |
+| Component dependency | Requirement linking work or outcomes across projects. |
+| Benefits register | Tracked intended benefits, measures, owners and status. |
+| Benefit sustainment | Continued measurement and ownership after delivery. |
+| Operational transition | Transfer of capability and support to operations. |
+| Stakeholder engagement | Two-way participation and communication. |
+| Steering authority | Authorized oversight and decision body. |
+| Tolerance | Agreed boundary guiding escalation. |
 
 ## Places to learn
 
