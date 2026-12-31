@@ -12,6 +12,7 @@ import re
 PRIORITY_VENDORS = frozenset({"microsoft", "github", "aws", "google-cloud"})
 # For other vendors, opt in individual guides during their normal reviewed refresh.
 OPT_IN_EXAMS: frozenset[str] = frozenset({
+    "LIB-PC-CONTINUOUS-TESTING-FOUNDATION", "LIB-PC-VSM-FOUNDATION-V2", "CLOUDFLARE-ZERO-TRUST-ASSOCIATE", "ARCHIMATE-3-PRACTITIONER",
     "GCFA", "GCFE", "GCTI", "GEIR", "GNFA",
     "PMI-PBA", "PMI-PMOCP", "PMI-RMP", "PMI-SP",
     "HPE6-A88", "ATLASSIAN-JSM-AGENT-ESSENTIALS", "PMI-ACP", "PMI-CPMAI",
