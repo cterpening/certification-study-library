@@ -32,25 +32,29 @@ upcoming_change_checked: 2026-12-23
 
 Explain architecture’s role in digital transformation and apply stated axioms to a bounded decision.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Intentional architecture and emergent design
+Deliver architecture as part of digital transformation rather than a gate isolated from teams. A fictional platform has an agreed identity boundary, data residency and service reliability goals; these are deliberate constraints. Allow teams to evolve interface and internal design choices as they learn, within guardrails. Too much upfront prescription can delay feedback; too little shared direction can create inconsistent security and duplicated dependencies. Tailor the balance to risk and reversibility.
 
 ## Topic 2: Strategy and business agility
 
 Connect architecture choices to strategy, adaptive planning and business agility.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Strategy, agility and flow
+Translate a strategy into a measurable product outcome. A team asked to improve onboarding should establish a baseline (completion time, abandonment, support burden), then identify flow blockers. A value-stream observation is about delay and value, not simply team busyness. Distinguish lead time from active processing time. If a request takes ten days but active work totals two days, investigate eight days of wait/queue/handoff before optimizing minutes of work.
 
 ## Topic 3: Design thinking and product architecture
 
 Use stakeholder needs and iterative learning to shape product and solution architecture.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Design thinking and product architecture
+Start with users and their actual tasks, define the problem, explore alternatives and test a small prototype. For a new self-service platform, user interviews may reveal that unclear role approval, not interface speed, is the barrier. Compare capability boundaries, API contracts, data ownership, integration dependencies and team autonomy. Use a modular solution when it supports change and reliability; avoid declaring every service needs microservices. Test hypotheses with representative users rather than asserting preference as fact.
 
 ## Topic 4: Operations and agile security
 
 Account for operational feedback, security and resilience throughout delivery.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Operations and agile security
+Design operational evidence, deployment rollback, monitoring, security threat modeling and explicit ownership into the delivery loop. Before release, verify authorized and denied access, failure behavior and recovery. After release, compare actual service-level indicators and feedback with expected outcomes. For a fictional product with sensitive data, make least privilege and data boundary design intentional, evolving the implementation through automated tests and change review. No production security configuration executed.
 
 > **Related item:** The issuer program pages provide current route and candidate context; they do not expand the public scope map.
 
@@ -62,20 +66,46 @@ Account for operational feedback, security and resilience throughout delivery.
 
 **Answer checkpoint:** Establish the current state and stakeholder concern, map the relevant architecture or risk concepts, make assumptions explicit, identify decision ownership and define evidence that would show whether the change achieved its goal.
 
+## Scenario checks and exam distinctions
+
+Original learning scenarios, not actual exam items.
+
+### Knowledge checks
+
+1. Why set identity and data-residency constraints before team design?
+2. Ten days elapsed, two days active work. What should be investigated?
+3. What distinguishes intentional architecture from emergent design?
+4. A proposed new portal is based on assumed user need. What is the next low-risk step?
+5. Does every modular product require microservices?
+6. How can architecture keep security aligned with agile delivery?
+7. The team releases weekly. Is a business benefit established?
+8. An outage exposes a failed design assumption. What does agile architecture do?
+
+### Answer checkpoints
+
+1. They are material risk/operating guardrails while reversible internal decisions may evolve.
+2. Eight days of waiting/handoffs; optimizing task duration alone may not address flow.
+3. Intentional establishes shared direction; emergent adapts detailed design as learning arrives.
+4. Observe actual user tasks, test problem and prototype hypotheses, then evaluate evidence.
+5. No; use boundaries and deployment choices suited to scale, dependencies and operational capability.
+6. Embed threat/access modeling, least privilege, acceptance tests and feedback within iteration.
+7. No; compare adoption, service quality, user outcome and measured baseline.
+8. Capture evidence, prioritize adjustment, update decisions/guardrails and verify improvement.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
 |---|---|
-| baseline | Current state used for comparison. |
-| capability | An ability an organization needs to achieve an outcome. |
-| concern | A stakeholder interest that shapes what an architecture view should show. |
-| evidence | An observable record that supports or challenges a claim. |
-| governance | Responsibilities and decisions used to direct and oversee change. |
-| model | A purposeful representation of selected system concepts and relationships. |
-| risk | Uncertain effect on objectives, including likelihood and consequence. |
-| stakeholder | Person or group that makes or is affected by an architecture or risk decision. |
-| trade-off | A decision balancing competing objectives and constraints. |
-| value stream | Activities that create and deliver an outcome. |
+| Intentional architecture | Deliberate architectural direction and constraints. |
+| Emergent design | Design evolution from learning and delivery feedback. |
+| Guardrail | Explicit control or boundary supporting safe autonomy. |
+| Lead time | Elapsed time from request to outcome. |
+| Processing time | Time work is actively performed. |
+| Hypothesis | Testable statement of expected outcome. |
+| Product architecture | Structure and interactions supporting a product's value. |
+| Operations architecture | Responsibilities, dependencies and evidence for running the product. |
+| Agile security | Security designed and tested throughout iteration. |
+| Reversibility | Ability to unwind a decision at tolerable cost. |
 
 ## Places to learn
 

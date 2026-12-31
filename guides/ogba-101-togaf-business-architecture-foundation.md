@@ -32,25 +32,29 @@ upcoming_change_checked: 2026-12-23
 
 Relate business architecture to strategy, operating model and change.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Business architecture as an outcome map
+A capability describes what an organization can do regardless of a particular department or implementation. A value stream describes how value is created for a stakeholder; an organization map identifies roles and units. A business process provides more detailed behavior. For an insurance organization, Claims Assessment is a capability, Customer Claim Resolution is an illustrative value stream, and a claims operations team is an organizational unit. Avoid equating all four.
 
 ## Topic 2: ADM and business modeling
 
 Place business architecture work in the ADM and explain its inputs, outputs and iteration.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Connect business architecture to ADM work
+Beginning with stakeholders, drivers, scope and vision helps prevent a solution from becoming the objective. Business architecture work supplies baseline and target capability/operating views, requirements and gaps that inform later information-system and technology work. Requirements management and governance connect analysis with change decisions. A business architecture model is useful for identifying consequences, not a declaration that a tool was approved or implemented.
 
 ## Topic 3: Capabilities and value streams
 
 Describe capability and value-stream views and how they help prioritize change.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Capability and value-stream mapping
+Map a fictional claims workflow: submit claim, validate evidence, assess claim, agree resolution and communicate outcome. For each stage identify beneficiary, value contribution, outcomes and enabling capabilities; for each capability record evidence, owner, maturity/performance assumptions and priority. A weak capability may affect multiple value-stream stages, so improvements should be prioritized by business outcome instead of departments lobbying independently. Map information needs (claim, policy, evidence, decision) separately from database schema.
 
 ## Topic 4: Scenarios and mapping
 
 Use scenario analysis, information mapping and organization mapping to surface consequences and dependencies.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Business scenarios and organization maps
+Frame the problem in operational context: claims take too long and customers cannot see status. Identify stakeholders, affected stages, business and technical constraints, current evidence and desired outcome such as reduced wait time with equivalent decision quality. Use organization mapping to clarify ownership and decisions, including handoffs. A proposed automation is one option, not the requirement itself. Record assumptions, competing options, acceptance measures and what would invalidate them. This original exercise is conceptual; no customer or official exam material.
 
 > **Related item:** The issuer program pages provide current route and candidate context; they do not expand the public scope map.
 
@@ -62,20 +66,47 @@ Use scenario analysis, information mapping and organization mapping to surface c
 
 **Answer checkpoint:** Establish the current state and stakeholder concern, map the relevant architecture or risk concepts, make assumptions explicit, identify decision ownership and define evidence that would show whether the change achieved its goal.
 
+## Scenario checks and exam distinctions
+
+Original learning scenarios, not actual exam items.
+
+### Knowledge checks
+
+1. Is Claims Assessment capability the same as the Claims Operations team?
+2. How does a value stream differ from a capability?
+3. A new application is specified before business needs. What's missing?
+4. What does an information map expose before selecting a database?
+5. A weak capability supports three stages. Why might improvement be high priority?
+6. Which map helps identify unclear handoff ownership?
+7. Where does business architecture inform later ADM domains?
+8. An automation proposal claims 30% faster processing. What evidence is needed?
+
+### Answer checkpoints
+
+1. No; capability describes what can be done, team describes organizational responsibility.
+2. Value stream shows how value is created across stages; capabilities enable the work.
+3. Stakeholder outcome, current state, constraints, requirements and decision criteria.
+4. Business concepts, meaning, dependencies and information needs; not necessarily physical schema.
+5. Its effect spans several outcomes and bottlenecks; evaluate business impact, cost and risk.
+6. Organization mapping combined with value-stream stages and accountable roles.
+7. Baseline/target capability and business requirements/gaps inform information systems and technology choices.
+8. Baseline, comparable quality, measured outcome and constraints; proposed solution is not proof.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
 |---|---|
-| baseline | Current state used for comparison. |
-| capability | An ability an organization needs to achieve an outcome. |
-| concern | A stakeholder interest that shapes what an architecture view should show. |
-| evidence | An observable record that supports or challenges a claim. |
-| governance | Responsibilities and decisions used to direct and oversee change. |
-| model | A purposeful representation of selected system concepts and relationships. |
-| risk | Uncertain effect on objectives, including likelihood and consequence. |
-| stakeholder | Person or group that makes or is affected by an architecture or risk decision. |
-| trade-off | A decision balancing competing objectives and constraints. |
-| value stream | Activities that create and deliver an outcome. |
+| Capability | What the business needs to be able to do. |
+| Value stream | End-to-end value creation from a stakeholder perspective. |
+| Business process | Ordered behavior supporting an outcome. |
+| Information map | Business information concepts and their relationships. |
+| Organization map | Units, roles and responsibilities relevant to change. |
+| Business scenario | Structured account of problem, stakeholders, constraints and outcomes. |
+| Baseline | Existing capability or operating state. |
+| Target | Desired future state. |
+| Gap | Difference between current and target conditions. |
+| ADM | Architecture Development Method. |
+| Stakeholder concern | Interest or requirement shaping views and decisions. |
 
 ## Places to learn
 

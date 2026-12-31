@@ -32,25 +32,29 @@ upcoming_change_checked: 2026-12-23
 
 Use IT4IT 3.0 terms and explain the reference architecture’s purpose.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Reference architecture, not a mandated tool chain
+IT4IT 3.0 provides a functional and information architecture for managing digital products through their lifecycle. A capability says what the organization must be able to do; a functional component describes a responsibility within the reference architecture; a data object records information needed across the lifecycle. Do not treat the architecture as a vendor product inventory or prescribe one platform for every organization.
 
 ## Topic 2: Value streams
 
 Relate value streams to the lifecycle of digital products and services.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Value stream perspective
+A value stream captures how activities produce an outcome with information passing across participants. For a fictional digital identity product, strategy and exploration establish why to invest and what to deliver; integration, deployment and release establish an operable change; consumption and operations connect users, service performance and feedback. This is a conceptual lifecycle example, not a claim about exact official names or a replacement for the version-specific value-stream map. Record inputs, outcomes, owners, feedback and dependencies.
 
 ## Topic 3: Digital product lifecycle
 
 Explain how product lifecycle activities and information connect across organizational functions.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Product lifecycle evidence
+An identity service is not complete at deployment. Track demand, prioritized requirements, design/release records, approved configuration, service access, incidents, user experience, costs and retirement. A release record says what is available; a deployment record says where a version was installed; telemetry says what actually happened. Maintain traceability between product decisions, delivery artifacts and operational evidence. If an incident reveals a reliability gap, route the observation back into prioritization and architecture decisions.
 
 ## Topic 4: Architecture application
 
 Use the reference architecture to locate a capability or information flow while stating version and scope.
 
-**Worked exercise:** Apply this topic to a fictional organization. State the goal, assumptions, evidence, one trade-off and a testable next step. Label any design choice that is your own example rather than issuer wording.
+### Worked exercise: shared platform
+Two teams use separate incident tools and release pipelines; operations repeatedly loses the relationship between a service incident and deployment version. Define the needed functional responsibilities and shared identifiers before selecting integration tooling. A sample record links product ID, release/version, deployment environment, service dependency, owner and incident reference. Check whether this supports traceability and change impact without imposing a single vendor stack. No live implementation performed.
 
 > **Related item:** The issuer program pages provide current route and candidate context; they do not expand the public scope map.
 
@@ -62,20 +66,45 @@ Use the reference architecture to locate a capability or information flow while 
 
 **Answer checkpoint:** Establish the current state and stakeholder concern, map the relevant architecture or risk concepts, make assumptions explicit, identify decision ownership and define evidence that would show whether the change achieved its goal.
 
+## Scenario checks and exam distinctions
+
+Original learning scenarios, not actual exam items.
+
+### Knowledge checks
+
+1. Must a company purchase a specific tool to implement IT4IT?
+2. A deployment succeeded but users cannot access the release. What differs?
+3. What do a functional component and data object describe?
+4. An incident has no product or deployment identifier. What capability is missing?
+5. Why include feedback in digital-product lifecycle management?
+6. Two teams use different tools. Does reference architecture require consolidation?
+7. A team counts completed tickets as product value. What else should it measure?
+8. What distinguishes a product lifecycle from a one-off project?
+
+### Answer checkpoints
+
+1. No; map required functional and information responsibilities and select supporting implementations.
+2. Installation state versus release/consumption and actual entitlement or service access.
+3. Responsibility versus the information needed or exchanged.
+4. Lifecycle traceability, making it harder to connect service evidence to product changes.
+5. Operational/customer outcomes inform subsequent investment and design rather than treating deployment as the finish.
+6. Not necessarily; assess common functional responsibilities, information identity and interfaces.
+7. Intended outcome, user/service experience, quality, cost and supporting evidence.
+8. A product has ongoing ownership, delivery, consumption, operation, improvement and eventual retirement.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
 |---|---|
-| baseline | Current state used for comparison. |
-| capability | An ability an organization needs to achieve an outcome. |
-| concern | A stakeholder interest that shapes what an architecture view should show. |
-| evidence | An observable record that supports or challenges a claim. |
-| governance | Responsibilities and decisions used to direct and oversee change. |
-| model | A purposeful representation of selected system concepts and relationships. |
-| risk | Uncertain effect on objectives, including likelihood and consequence. |
-| stakeholder | Person or group that makes or is affected by an architecture or risk decision. |
-| trade-off | A decision balancing competing objectives and constraints. |
-| value stream | Activities that create and deliver an outcome. |
+| Digital product | Managed offering with a lifecycle and value outcome. |
+| Value stream | Activity sequence organized around a value outcome. |
+| Functional component | Logical responsibility in a reference architecture. |
+| Data object | Information entity used by lifecycle functions. |
+| Reference architecture | Reusable functional and information model, not one implementation. |
+| Release | Version made available for consumption. |
+| Deployment | Placement of a version in an environment. |
+| Product feedback | Evidence used to prioritize further improvement. |
+| Traceability | Relationship between decisions, changes, evidence and outcomes. |
 
 ## Places to learn
 
