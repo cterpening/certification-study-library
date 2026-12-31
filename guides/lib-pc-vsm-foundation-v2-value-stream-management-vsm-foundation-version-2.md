@@ -15,7 +15,7 @@ upcoming_change_checked: 2026-12-23
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The public PeopleCert listing and blueprint support this limited topic outline. A complete weighted objective map and an issuer exam code were not publicly readable; this identifier is local, not an issuer code. The vendor source is authoritative.
 
-**Scope limit:** no hidden objectives or weights are inferred. Verify current exam logistics, prerequisites and edition details with PeopleCert.
+**Scope limit:** no hidden objectives or weights are inferred. Verify current exam logistics, prerequisites and edition details with PeopleCert. The public credential listing describes 40 multiple-choice questions in 60 minutes, open book, with a 65% pass mark; confirm permitted materials before sitting.
 
 ## How to use this guide
 
@@ -84,10 +84,58 @@ Write down the system boundary, assumptions, owner, evidence needed and a safe n
 
 **Answer checkpoint:** Validate the states and wait intervals with people doing the work, inspect handoffs and missing data, and test one bottleneck hypothesis against a baseline. A simulation can structure assumptions but does not predict the exact result. The public outline does not establish hidden objective details or weighting beyond explicitly printed syllabus percentages. Do not infer them.
 
+## Applied learning and worked examples
+
+### Map flow and customer outcomes
+
+Choose a customer outcome and a start/end boundary. For a fictional access-request service, work enters as an approved demand and ends when the employee can successfully use the service. Map discovery, approval, implementation, review and confirmation; capture work time, queues, rework and accountable teams. An application team alone cannot remove waits imposed by a shared security dependency. A development stream changes a product; an operational stream enables its use; enabling teams and suppliers contribute across streams. A map is a hypothesis about reality, not proof that the workflow always follows its documented route.
+
+### Worked flow and value example
+
+A single comparable request takes 20 hours elapsed: 2 hours active analysis, 3 implementation, 1 validation, and 14 waiting. If these states partition the same elapsed window, active-time ratio is 6/20 = 30%. Reducing approval wait by 5 hours, holding everything else constant, produces 15 hours elapsed and 6/15 = 40%. This is a fictional improvement hypothesis, not observed savings. Measure repeated comparable requests and check success rate, errors and customer experience. Local utilization may increase queues elsewhere: completing more items in a stage is not the same as more successful customer outcomes.
+
+### From map to management and evidence
+
+Join work item, commit, build, deployment and service outcome events with stable identifiers and timestamp semantics; record gaps, privacy/access rules, duplicate events and lineage. DORA delivery measures and SPACE dimensions answer different questions; use several signals alongside customer outcomes instead of using them as individual performance targets. A hypothesis backlog names a suspected constraint, owner, intervention, baseline, outcome and guardrails. A value-stream platform can surface evidence but cannot fix a missing approval or misaligned incentives by itself. Capability assessment, simulation and digital twins should expose their assumptions and be checked against observations; AI-generated explanations need review and cannot substitute for trustworthy event data. Decide with the people who own the end-to-end flow, inspect and adapt.
+
+## Scenario checks and exam distinctions
+
+Original study scenarios, not actual exam items. Any numerical examples are fictional.
+
+### Knowledge checks
+
+1. Where should a value stream begin and end?
+2. 20 hours elapsed, 6 active. What is the active ratio?
+3. Remove five waiting hours, with all else unchanged. New elapsed time and ratio?
+4. A team completes more tasks while customer waiting increases. Has flow improved?
+5. Why join issue, build and deploy events carefully?
+6. What makes a useful flow hypothesis?
+7. Can a faster delivery metric alone establish better customer value?
+8. A simulation predicts faster work. What next?
+
+### Answer checkpoints
+
+1. At explicit demand and customer outcome boundaries, with the people doing the work verifying the map.
+2. 6/20 = 30%; only for consistent nonoverlapping states in the defined interval.
+3. 15 hours and 6/15 = 40%; predicted, not observed.
+4. Not necessarily; inspect end-to-end queues and outcome measures rather than local throughput alone.
+5. Stable identifiers and time semantics allow meaningful flow histories; missing or duplicate data can bias measures.
+6. A named constraint, proposed test, baseline, expected result, guardrails, owner and review point.
+7. No. Pair delivery measures with quality, reliability, user outcome and relevant team signals.
+8. Check assumptions against real observations and run a bounded improvement experiment; do not treat prediction as proof.
+
 ## Key terms and phrases
 
 | Term | Context |
 |---|---|
+| Flow time | Elapsed duration across a defined workflow. |
+| Active time | Time when work advances rather than waits. |
+| Queue | Work waiting for a constrained resource. |
+| Value realization | Customer outcome achieved, not merely work completed. |
+| Value stream map | Representation of work, handoffs and delays. |
+| Hypothesis backlog | Prioritized improvement experiments. |
+| Event lineage | Origin and derivation of recorded workflow events. |
+| Digital twin | Model used to explore assumptions about a system. |
 | assess current state | Assess the current state by mapping a work item from demand to customer outcome. |
 | Lean, DORA and SPACE flow | Lean, DORA and SPACE frame different aspects of flow and work. |
 | value streams, chains and networks | A value stream follows value delivery; chains and networks describe connected streams and dependencies. |

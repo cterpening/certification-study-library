@@ -15,7 +15,7 @@ upcoming_change_checked: 2026-12-23
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The public PeopleCert listing and blueprint support this limited topic outline. A complete weighted objective map and an issuer exam code were not publicly readable; this identifier is local, not an issuer code. The vendor source is authoritative.
 
-**Scope limit:** no hidden objectives or weights are inferred. Verify current exam logistics, prerequisites and edition details with PeopleCert.
+**Scope limit:** no hidden objectives or weights are inferred. Verify current exam logistics, prerequisites and edition details with PeopleCert. The public credential listing describes 40 multiple-choice questions in 60 minutes, open book, with a 65% pass mark; confirm permitted materials before sitting.
 
 ## How to use this guide
 
@@ -79,10 +79,58 @@ Write down the system boundary, assumptions, owner, evidence needed and a safe n
 
 **Answer checkpoint:** Classify the risk each test covers, stabilize or quarantine unreliable tests with clear ownership, put fast deterministic checks near change, and retain slower integration or UI evidence where it adds distinct value. Compare feedback delay and escaped defects. The public outline does not establish hidden objective details or weighting beyond explicitly printed syllabus percentages. Do not infer them.
 
+## Applied learning and worked examples
+
+### Pipeline evidence and test placement
+
+A test strategy states the risks, quality objectives, coverage and decision boundaries; a test plan turns these into concrete cases, environments, data, timing and ownership. In a fictional billing API, a unit test checks arithmetic, a contract test checks payload compatibility, an integration test checks a disposable database and an end-to-end test checks invoice creation. Performance, accessibility and security tests address separate risks; a passing unit suite does not answer those questions. Execute short deterministic checks before merge, richer integration checks before promotion, and carefully controlled production verification with defined rollback thresholds. Shift-left means getting useful feedback earlier, not eliminating operational validation.
+
+### Worked feedback-time example
+
+Assume 40 commits in a day, each repeatedly running a 15-minute gate. Splitting it into a 4-minute fast gate and a 15-minute later integration gate reduces earliest feedback by 11 minutes per commit, or 440 commit-minutes across that sample; it does not necessarily save 440 minutes of engineer time or shared runner consumption. If a flaky check intermittently fails, retain its risk coverage using a tracked remediation or justified alternative, identify whether the code, test data, environment or dependency caused the result, and keep a named owner. Record test version, artifact identity, result, environment, timestamps and acceptance criteria. Distinguish re-running a known flaky check from treating a real regression as harmless.
+
+### Validate a release with bounded evidence
+
+Blue-green switching gives a prepared alternative deployment and a way to revert traffic; canary exposes a limited cohort before expanding; A/B comparison helps evaluate alternatives under a suitable experimental design. None automatically preserves database compatibility or proves business benefit. Plan test isolation, data handling, non-functional requirements, release evidence, stop criteria and recovery. For a test-driven development example, write a failing assertion about a fictional calculation, implement the minimal behavior and refactor while retaining passing tests. Track test execution burden, time to actionable feedback and escaped defects across comparable releases. All figures and scenarios here are illustrative rather than issuer exam methods.
+
+## Scenario checks and exam distinctions
+
+Original study scenarios, not actual exam items. Any numerical examples are fictional.
+
+### Knowledge checks
+
+1. A billing arithmetic check is green but an API consumer fails contract validation. Is promotion justified?
+2. What is the difference between strategy and plan?
+3. 40 commits move first feedback from 15 to 4 minutes. What changes?
+4. A gate has intermittent failures. How should it be handled?
+5. Does shift-left mean no production verification?
+6. How do canary and blue-green differ?
+7. What does a passing suite establish?
+8. What evidence belongs to a failed test?
+
+### Answer checkpoints
+
+1. No; the unit check covers arithmetic, not interface compatibility. Require the relevant contract evidence.
+2. Strategy sets risk, coverage and decision goals; the plan identifies cases, data, environments, owners and execution.
+3. 11 minutes earlier per commit; 440 commit-minutes across the sample, not necessarily employee or runner time saved.
+4. Diagnose code, test and environment; retain risk coverage and assign remediation. Do not silently ignore failures.
+5. No. Early evidence accelerates feedback; production health and customer outcome verification still matter.
+6. Canary exposes a limited cohort; blue-green switches between prepared deployments. Both need compatibility and recovery plans.
+7. Evidence against the tested conditions of a particular artifact, not unlimited quality or zero risk.
+8. Artifact/test versions, inputs, environment, result, timestamp, expected behavior and actionable failure context.
+
 ## Key terms and phrases
 
 | Term | Context |
 |---|---|
+| Test strategy | Risk and coverage decisions guiding quality evidence. |
+| Test plan | Concrete cases, data, resources and execution criteria. |
+| Contract test | Checks agreement across an interface. |
+| Flakiness | Intermittent test outcome without a relevant intentional change. |
+| Shift-left | Moving useful feedback earlier. |
+| Canary | Bounded rollout for evaluating change. |
+| Blue-green | Switchable alternative deployments. |
+| Artifact provenance | Identity and history of the tested build. |
 | CT concepts | Continuous testing organizes timely evidence about change risk across delivery. |
 | test engineering culture | A test engineering culture treats failures as shared information. |
 | frameworks and tools | Choose frameworks and tools for the layer and behavior being checked, the team skills available and the cost of maintenance. |
