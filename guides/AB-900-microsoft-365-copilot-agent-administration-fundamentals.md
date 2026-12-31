@@ -8,7 +8,7 @@ authority: unofficial
 review_status: source-validated
 last_verified: 2026-10-28
 upcoming_change_status: none-announced
-upcoming_change_checked: 2026-10-28
+upcoming_change_checked: 2026-12-31
 ---
 
 # AB-900 Microsoft 365 Copilot and Agent Administration Fundamentals Study Guide
@@ -23,6 +23,8 @@ upcoming_change_checked: 2026-10-28
 **Official source:** [AB-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900)
 
 ## How to use this guide
+
+**Current scope check — December 31, 2026:** All 53 published English objective bullets and all three weights match the accepted October 14 outline. No new scope revision was shown. The [December 20 scoped product and learning review](../docs/research/2026-12-20-azure-ai.md) and [December 31 review evidence](../docs/research/2026-12-31-ab-900-scope-and-practice-refresh.md) distinguish later checks from the underlying full source/objective validation record. The official practice route is available through the [Microsoft certification page](https://learn.microsoft.com/en-us/credentials/certifications/copilot-and-agent-administration-fundamentals/) in AI Skills Navigator; sign-in is needed and no assessment content was accessed.
 
 AB-900 connects ordinary Microsoft 365 administration with data governance and the new Copilot/agent control plane. For every scenario, trace the user or agent identity, license, data permission, policy, action, evidence, and administrator. “Copilot respects permissions” is a starting principle, not a substitute for fixing oversharing.
 
@@ -39,7 +41,7 @@ Avoid “fixes” that erase evidence or lower protection broadly. If one user c
 
 > **About related items:** A `Related item:` callout adds prerequisite, operational, architectural, or adjacent context that makes the current topic easier to understand. It is useful supporting knowledge, not a claim that the item appears verbatim in the published exam objectives.
 
-### Living-guide watch — September 27, 2026
+### Living-guide watch
 
 Microsoft [announced Agent 365 generally available](https://www.microsoft.com/en-us/security/blog/2026/05/01/microsoft-agent-365-now-generally-available-expands-capabilities-and-integrations/), but product-level GA does not make every registry, connector, identity, or governance feature generally available in every tenant. Follow the [Microsoft 365 Copilot release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes), preserve feature-specific preview and rollout labels, and confirm the owning admin surface before changing a tenant.
 
@@ -336,7 +338,7 @@ Users can save, share, schedule, and delete prompts or prompt-related content in
 
 **Worked example.** A user loses the scheduling icon after an administrator disables Connected Experiences. Does the Monday report stop? The [scheduled prompts guidance](https://learn.microsoft.com/en-us/microsoft-365/copilot/scheduled-prompts) distinguishes two systems. Legacy Power Platform prompts can keep running despite the policy change. New scheduled tasks run within Microsoft 365 and are outside that policy. Check the actual schedule and its next run. Earlier responses remain in chat history.
 
-**VERIFY CURRENT.** Inventory public-preview prompts in Power Automate. Microsoft says these expire before December 31, 2026 and do not appear on the current scheduled prompts page. Separately, recreate needed Power Platform prompts as scheduled tasks before January 25, 2027. Check the Work IQ tab, owner, recurrence and next run. Avoid duplicate deliveries during the transition.
+**Current status — December 31, 2026.** Microsoft's [scheduled prompts guidance](https://learn.microsoft.com/en-us/microsoft-365/copilot/scheduled-prompts) states the earlier public-preview prompts in Power Automate expire before December 31; do not count on them continuing. The separate legacy Power Platform scheduled prompts retire January 25, 2027. Recreate needed schedules as new scheduled tasks before that date. New tasks run in the Microsoft 365 compliance boundary, outside the legacy Connected Experiences policy; earlier responses remain in chat history. Check the Work IQ tab, owner, recurrence and next run; avoid duplicate deliveries. **VERIFY CURRENT:** licensing, supported surfaces and exact tenant behavior; no tenant test was executed.
 
 For legacy prompts, the supporting [Microsoft 365 Power Platform environment](https://learn.microsoft.com/en-us/microsoft-365/copilot/scheduled-prompts-environment) is automatically provisioned, has a fixed connector/DLP policy and does not accept ordinary tenant/environment DLP customization. Users do not receive general Environment Maker rights by default. Deleting the environment is not a durable disablement control because later use can recreate it. Keep this special environment distinct from an ordinary Copilot Studio development environment.
 
@@ -475,6 +477,8 @@ Use synthetic actors and a read-only/tabletop tenant map. Record a domain-verifi
 
 ## 9. Knowledge checks and distinctions
 
+These are independently authored study scenarios; no actual exam or practice-assessment items are reproduced.
+
 1. A terminated employee's sign-in is blocked, but their shared content must remain discoverable. Which separate lifecycle actions are needed?
 2. A user can open a source document and Copilot cites it. Why is this not a Copilot permission bypass, and what should be reviewed?
 3. DLP allows a connector, but an agent's action receives HTTP 403. Which separate control likely denied it?
@@ -483,6 +487,34 @@ Use synthetic actors and a read-only/tabletop tenant map. Record a domain-verifi
 6. A sensitivity label protects a file, while retention preserves it. Why are both controls valid?
 7. Data Explorer shows a sensitive item. What does that prove, which roles expose its list or content, and why does Activity Explorer answer a different question?
 8. You tested a private FAQ agent successfully. Which separate creation, sharing, approval, deployment, source-permission, and cleanup decisions remain?
+
+### Current administration checks
+
+9. Does adding Cy to a restricted-access group grant file access?
+10. Should a $100 PAYG budget stop usage at $100?
+11. Does removing an agent user remove their separately shared source-file access?
+12. Does disabling Connected Experiences stop Monday’s report?
+13. Does rejecting an agent update remove the approved version?
+14. Can ordinary environment DLP policy govern the legacy scheduled-prompts Microsoft 365 environment?
+15. Does a verified domain prove inbound mail works?
+16. Does Limited Access imply site-wide Read?
+17. Does a ten-point Identity Secure Score rise prove a ten-point drop in breach probability?
+18. Does running Content search preserve the content under a hold?
+
+### Additional scenario checks
+
+19. A user is added to a licensed group, but Copilot entitlement has not appeared. Which three states should the administrator check before changing access?
+20. An Entra enterprise application appears in the tenant with no matching locally owned app registration. Is this necessarily an error?
+21. A service desk sees only a report-only Conditional Access failure and a separately successful sign-in. Can it conclude the policy blocked access?
+22. A team creates a distribution group for notifications and expects its members to receive a SharePoint collaboration workspace. What should be distinguished?
+23. A compliance analyst wants to find which files contain a sensitive information type and then see who downloaded one. Which evidence sources serve each need?
+24. A user has ordinary permission to a SharePoint document but is outside the site's restricted access group. Should the user be able to access it merely because a link was shared?
+25. A policy owner wants to prevent exfiltration of sensitive content and preserve a historical copy from deletion. Which distinct purposes must be considered?
+26. A team wants to assess sensitive AI interactions, then investigate the detailed event trail. Which tools are complementary?
+27. In a hypothetical comparison, a monthly option costs $180 and expected consumption is 800 units at $0.20 each. Which estimated bill is lower, and what else matters?
+28. A legacy Power Platform scheduled prompt is scheduled beyond January 25, 2027. What must the owner do to preserve recurring delivery?
+29. One user needs a source-backed briefing across documents; another needs to interpret a dataset and compare trends. What are the relevant Copilot use cases?
+30. A tenant admin needs to review agent inventory and audience, while a maker team needs environment-level insights and connector governance. Why consult two admin surfaces?
 
 ### Answer checkpoints
 
@@ -494,21 +526,30 @@ Use synthetic actors and a read-only/tabletop tenant map. Record a domain-verifi
 6. Sensitivity protection governs classification and permitted use; retention governs preservation/deletion. Neither automatically supplies the other's function.
 7. It proves an item appears in the supported classified/labeled snapshot, subject to coverage and timing. List and content viewer rights are separate; Activity Explorer describes events over time.
 8. Decide audience, sharing or catalog publication, approval/deployment path, source/tool rights, ownership, monitoring and cleanup. A private successful test is not authorization for broader release.
+9. No. Cy must also have ordinary site/content permission. Both gates must pass.
+10. No. The documented budget notifies; it does not impose a hard spending cap.
+11. No. Review and revoke the source grant separately when appropriate.
+12. Check the runtime. Legacy prompts can continue, and new scheduled tasks are outside this policy. Manage the schedule directly and verify future runs.
+13. No. Users can continue using the previous version; containment is a separate action.
+14. No. This special environment has its own fixed policy; do not apply an ordinary maker-environment assumption.
+15. No. Verify DNS/mail-routing and prepared mailboxes separately.
+16. No. It can permit navigation to an individually shared item.
+17. No. Explain the recommendation/configuration change and assess risk independently.
+18. No. Search, preservation, role authorization and any export are separate decisions.
+19. Confirm group's assigned product/service plans, the user's actual group-based license assignment including processing errors, and the user's relevant service/permission and sign-in evidence. Membership alone is not successful entitlement.
+20. No. The tenant can have a service principal for an application registered in another tenant. Identify both object types, ownership, permissions and consent before changing anything.
+21. No. Report-only shows predicted effect, not enforcement. Match the event to the requested resource and timestamp and inspect the actual failure or downstream entitlement/resource access.
+22. The distribution group manages email distribution; a Microsoft 365 group can underpin collaboration resources. Choose the correct object and verify resource access separately.
+23. Use the supported classification snapshot and Data Explorer to locate items with the required permissions; use Activity Explorer or appropriate audit records for activity evidence. Classification is not an event log.
+24. No. Restricted site access imposes the additional group gate. Membership alone also does not grant ordinary content permission; verify both and test as the intended user.
+25. DLP controls sensitive-data handling, sharing and applicable risk signals; retention/preservation manages content lifecycle. Choose controls for each requirement and verify applicable scopes.
+26. DSPM for AI provides risk and activity insights under supported scope; use appropriate activity/audit and investigation tools for detailed evidence, permitted access and retention.
+27. The hypothetical consumption bill is $160 (800 × $0.20), $20 below the fixed $180. These are invented study inputs, not Microsoft prices. Check actual eligibility, included capabilities, consumption definition, variability, billing scope and budget notifications before choosing.
+28. Create a new scheduled task before January 25 and verify owner, recurrence and next run, avoiding duplicate runs. Previous response history remains. The separate public-preview Power Automate prompts had an earlier expiry.
+29. Researcher is suited to a research-oriented synthesis; Analyst to analytical reasoning over data. Confirm current availability, license and allowed sources, and validate citations or calculations rather than treating generated output as proof.
+30. The Microsoft 365 admin center handles tenant/user-facing agent management and governance; Power Platform administration provides environment, capacity, connector and supported agent operational controls. Verify which surface owns the particular setting and check effective state.
 
-### Current administration checks
-
-9. **Does adding Cy to a restricted-access group grant file access?** No. Cy must also have ordinary site/content permission. Both gates must pass.
-10. **Should a $100 PAYG budget stop usage at $100?** No. The documented budget notifies; it does not impose a hard spending cap.
-11. **Does removing an agent user remove their separately shared source-file access?** No. Review and revoke the source grant separately when appropriate.
-12. **Does disabling Connected Experiences stop Monday’s report?** Check the runtime. Legacy prompts can continue, and new scheduled tasks are outside this policy. Manage the schedule directly and verify future runs.
-13. **Does rejecting an agent update remove the approved version?** No. Users can continue using the previous version; containment is a separate action.
-14. **Can ordinary environment DLP policy govern the legacy scheduled-prompts Microsoft 365 environment?** No. This special environment has its own fixed policy; do not apply an ordinary maker-environment assumption.
-
-15. **Does a verified domain prove inbound mail works?** No. Verify DNS/mail-routing and prepared mailboxes separately.
-16. **Does Limited Access imply site-wide Read?** No. It can permit navigation to an individually shared item.
-17. **Does a ten-point Identity Secure Score rise prove a ten-point drop in breach probability?** No. Explain the recommendation/configuration change and assess risk independently.
-18. **Does running Content search preserve the content under a hold?** No. Search, preservation, role authorization and any export are separate decisions.
-
+### Distinctions to explain without notes
 
 | Contrast | Remember |
 |---|---|
