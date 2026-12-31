@@ -40,18 +40,66 @@ Translate the public role summary into a decision checklist: identify the worklo
 - Which claims depend on current model, release, service access, permission or entitlement? Name the first-party source and role that would verify them.
 - Explain why a course or older exam guide cannot fill an undisclosed current objective map.
 
+
+## Applied learning and practical examples
+
+### Design around access patterns and bottlenecks
+
+The [FBAP_004 issuer page](https://www.everpuredata.com/partners/certifications/flashblade-architect-professional.html) describes presales design, integration and scalable/high-performance architecture; the public 2024 exam guide is supplementary and cannot guarantee current detailed scope. This deeper section is practical professional-role context. Assess file and object access requirements, total data footprint, growth, client count, metadata pressure, read/write ratio, network routes and data protection. Map application semantics to a supported interface using [current FlashBlade documentation](https://support.everpuredata.com/p/flashblade). If two workloads share infrastructure, do not assume resource isolation or fair performance without a documented supported mechanism and test.
+
+For a fictional multi-user analysis service, 120 concurrent clients each expect up to 35 MiB/s. Requested combined rate is 4,200 MiB/s (about 4.10 GiB/s). If one shared upstream path can carry only 3,000 MiB/s under the same assumptions, the path cannot sustain all requested demand even if storage can. Recheck feasible concurrency, network capacity, client behavior and peak/failure headroom. The arithmetic deliberately excludes protocol overhead and vendor-specific sizing commitments.
+
+### Integration, security and protection
+
+Inventory client networks, namespace or bucket boundaries, authentication and authorization, tenancy concerns, data retention, lifecycle and operational owners. Separate user identity from service access; verify positive authorized reads/writes and denied access for unauthorized identities. Network segmentation alone does not prove access authorization. A migration can preserve data yet break permissions or application paths; define metadata/permissions verification, data integrity checks, a transition plan and rollback point. For object workloads, verify candidate application API semantics rather than promising feature parity across every implementation.
+
+A protection design must define failure types: node/path unavailability, site interruption, accidental deletion, corruption and retention. Set RPO and RTO with application owners; identify the required supported mechanisms and verify restoration independently. If throughput tests only cover the healthy system, they do not establish acceptable behavior while a component is unavailable. Document exact requirements, compare designs and emphasize validated results over marketing claims.
+
+### Paper lab: architecture review board
+
+Present two candidate file/object architectures for a shared research and backup environment. Include workload evidence, bottleneck map, security boundaries, growth/reserve assumptions, protection/recovery plan, cutover criteria, monitoring and support compatibility. Provide a measured test matrix (normal, peak, component loss, denied access, restore), but do not execute disruptive tests without authorization. **VERIFY CURRENT:** capacity, network/interface limits, models, release and commercial terms; no hardware or validated performance measurements are available here.
+
+## Scenario checks and exam distinctions
+
+These are original learning questions, not recalled or reconstructed exam items. Use the public role/domain boundaries above when interpreting them.
+
+### Knowledge checks
+
+1. 120 clients each expect 35 MiB/s; a shared path supports 3,000 MiB/s. What's the mismatch?
+2. A large-file benchmark passes but an analytics job with millions of tiny files fails. What changed?
+3. An app is migrated from file to object access without changes. What assumption is risky?
+4. A network ACL prevents one client subnet reaching storage. Does that alone prove data isolation?
+5. A restore pilot validates copies after failure but no tests check permissions. What is missing?
+6. A healthy-system throughput test passed. Why include a failed-path scenario?
+7. A proposal claims zero data loss for every situation. What must be qualified?
+8. Does the public older FBAP guide establish today's hardware support or product limit?
+
+### Answer checkpoints
+
+1. Requested 4,200 MiB/s exceeds the assumed path by 1,200 MiB/s. Verify concurrency, path performance and headroom before sizing.
+2. Metadata/operation pressure, request concurrency, file size and access patterns. Validate the representative workload, not just peak throughput.
+3. File and object interface semantics, metadata/permissions and client operations are not automatically interchangeable; confirm supported app behavior.
+4. No. Confirm identity, authorization, namespace/bucket policy, permitted and explicitly denied paths.
+5. Functional recovery of application paths and expected access/denial behavior in addition to data integrity.
+6. Normal-state throughput doesn't prove degraded availability/performance; document tolerated failure, recovery and supported testing.
+7. Failure scope, protection topology, exact product support, retained history, actual RPO evidence and the contractual guarantee.
+8. No. Retain it as dated version-specific context; verify current documentation and authorized detailed guide.
+
 ## Key terms and phrases
 
-| Term | Meaning in this credential context |
+| Term | Meaning in this guide |
 |---|---|
-| [Workload qualification](#study-guide) | A role concept in the public issuer summary; verify exact release-specific meaning and support in current documentation. |
-| [Architecture fit](#study-guide) | A role concept in the public issuer summary; verify exact release-specific meaning and support in current documentation. |
-| [Product positioning](#study-guide) | A role concept in the public issuer summary; verify exact release-specific meaning and support in current documentation. |
-| [Evergreen](#study-guide) | A role concept in the public issuer summary; verify exact release-specific meaning and support in current documentation. |
-| [Pure1](#study-guide) | A role concept in the public issuer summary; verify exact release-specific meaning and support in current documentation. |
-| [Support matrix](#study-guide) | A role concept in the public issuer summary; verify exact release-specific meaning and support in current documentation. |
-| [Release baseline](#study-guide) | A role concept in the public issuer summary; verify exact release-specific meaning and support in current documentation. |
-| [Operator permission](#study-guide) | A role concept in the public issuer summary; verify exact release-specific meaning and support in current documentation. |
+| Namespace | Bounded logical structure of named data. |
+| Object API | Interface through which applications operate on objects. |
+| Metadata pressure | Load from operations on file/object descriptive state. |
+| Concurrency | Number of active operations or clients. |
+| Bottleneck | The constrained stage of an end-to-end path. |
+| RPO | Maximum tolerable loss interval. |
+| RTO | Maximum tolerable restoration time. |
+| Failure domain | Set of resources potentially affected by a common fault. |
+| Authorization | Decision whether an identity may perform an operation. |
+| Acceptance test | Evidence that agreed requirements are satisfied. |
+| Degraded mode | Operation during loss of some expected components. |
 
 ## Places to learn
 

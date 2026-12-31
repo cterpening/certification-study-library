@@ -1,3 +1,4 @@
+- December 31, 2026: Continued the short-guide depth pass with two Juniper data-center and five Everpure architecture/management guides, adding practical explanations, 56 original scenario questions and role-specific terminology while retaining dated and access-controlled source caveats.
 - December 31, 2026: Deepened seven short Dell and seven Atlassian paths with 98 original scenario checks; kept Dell PowerProtect blueprint conflict, PowerMax weighting discrepancy, and Atlassian public scope limits explicit.
 - December 31, 2026: Expanded eight HPE Aruba Networking paths with role-specific design, troubleshooting and 48 original scenario checks; retained objective snapshots and public-source limitations.
 - December 31, 2026: Deepened ten active NetApp guides with 62 original scenario checks and role-specific practice, retaining the FlexPod and E-Series source caveats and existing review states.
