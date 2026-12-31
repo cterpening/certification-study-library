@@ -38,7 +38,7 @@ A contract allocates obligations and establishes processes for notice, change, p
 
 **Worked scenario and failure mode:** A design change affects procurement and schedule. Record notice timing, authority, cost/time evidence and affected parties before directing work; informal approval may not satisfy contract requirements.
 
-**Practice:** Identify the evidence, decision owner, trade-off and review condition; explain why an alternative could fail.
+**Practice: contract records and change authorization.** Distinguish request for information (RFI), proposed change and approved change order. An RFI requests clarification; it is not automatically authorization to change price, scope or timing. A fictional drawing revision adds work: review the actual contract's notice terms, document the condition and affected scope, estimate schedule and cost consequences with responsible specialists, and obtain authorized direction. Record potential claims and unresolved issues distinctly from approved changes. Different payment/risk arrangements (fixed price, unit price, reimbursable) allocate risks differently; the contract text and applicable law control. No universal notice deadline, legal entitlement or legal advice is implied.
 
 ## Topic 2: Stakeholder engagement — 30%
 
@@ -46,7 +46,7 @@ Engagement should identify interests, decision rights, communication needs and c
 
 **Worked scenario and failure mode:** A utility relocation affects a public road closure. Bring the utility, contractor, authority and community liaison together early and record constraints and decision owners.
 
-**Practice:** Identify the evidence, decision owner, trade-off and review condition; explain why an alternative could fail.
+**Practice: manage interfaces and commitments.** Create an interface register for design information, procurement release, equipment delivery, installation and inspection. For each, specify provider, receiver, deliverable, required date, acceptance and escalation. A daily coordination meeting can expose field issues, but commitment records should survive the meeting. Keep document revision control and approved information distinct from informal chat; capture affected stakeholders and confirm decisions with the accountable party.
 
 ## Topic 3: Strategy and scope management — 15%
 
@@ -54,7 +54,7 @@ Define scope boundaries, interfaces, acceptance and assumptions. Strategy choice
 
 **Worked scenario and failure mode:** A site survey reveals an unknown underground condition. Compare contingency and redesign options against safety, schedule and owner requirements before expanding scope.
 
-**Practice:** Identify the evidence, decision owner, trade-off and review condition; explain why an alternative could fail.
+**Practice: scope and change-order cost.** In an educational scenario, approved unit rate for a particular item is $200/unit and agreed quantity rises from 40 to 50. The incremental arithmetic at that unchanged rate is 10×$200=$2,000. Actual entitlement, rates, time impacts, indirect costs and taxes depend on contract and authorization; this is not a contract pricing recommendation. Establish scope, assumptions, design interfaces, constraints and acceptance checks, then evaluate impact through the agreed change-control process. Keep schedule forecast distinct from an approved baseline.
 
 ## Topic 4: Project governance — 5%
 
@@ -62,31 +62,52 @@ Governance should make approvals and accountability clear across the delivery ch
 
 **Worked scenario and failure mode:** A schedule recovery proposal changes a safety-critical sequence. Route it to authorized technical and safety review; schedule pressure alone is not approval evidence.
 
-**Practice:** Identify the evidence, decision owner, trade-off and review condition; explain why an alternative could fail.
+**Practice: governance and safe escalation.** Define responsibility for technical approvals, safety, quality, commercial authority and owner decisions. When a proposal affects unsafe conditions or required permits, refer to qualified personnel and established site procedures rather than improvising a field solution. A review record should distinguish issue, evidence, authorized decision, affected documents and follow-up. Governance supports traceable and timely decisions; it does not override law, contract or site safety.
 
 ## Readiness check
 
 Choose one scenario above. Explain which domain it tests, what evidence supports your choice, what assumption remains, and how you would validate the decision or outcome.
 
+## Scenario checks and exam distinctions
+
+Original study checks, not actual exam items. All numerical examples use fictional assumptions.
+
+### Knowledge checks
+
+1. A contractor submits an RFI about conflicting drawings. Does it authorize extra work?
+2. A proposed scope change may delay procurement. What records should accompany assessment?
+3. At unchanged approved $200/unit, quantity changes 40 to 50. What is arithmetic difference?
+4. What is an interface register useful for?
+5. A schedule is updated to reflect actual delay. Does the approved baseline automatically change?
+6. A meeting note suggests a drawing revision that is not in controlled records. What should the team use?
+7. An acceleration proposal compromises a safety-critical sequence. Who must assess it?
+8. Why separate unresolved claims and approved changes in reporting?
+
+### Answer checkpoints
+
+1. No. It requests clarification; follow the applicable contract and authorized change process.
+2. Current approved documents, requested change, affected work/interfaces, estimated cost/time, notice and authorized decision path.
+3. 10×$200=$2,000 under the assumptions; actual entitlement and additional costs require contract-specific review.
+4. Tracking the deliverable and handoff, provider/receiver, required date, acceptance, owner and escalation.
+5. No. Forecast reflects evidence; revise baseline only through approved governance/change control.
+6. Verify the authorized document/revision and applicable instruction route; do not substitute informal notes for controlled direction.
+7. Authorized qualified technical and safety personnel via the established procedures; schedule pressure is not approval.
+8. They have different status, authorization and uncertainty; mixing them conceals exposure and can misstate commitments.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
 |---|---|
-| output | Deliverable produced by work. |
-| outcome | Observed effect relevant to a stated goal. |
-| benefit | Measurable advantage expected from change. |
-| baseline | Approved or measured reference used for comparison. |
-| assumption | Accepted condition that still needs confirmation. |
-| dependency | Relationship that can affect timing, value or risk. |
-| governance | Responsibilities and decisions used to direct and oversee work. |
-| stakeholder | Person or group that makes or is affected by a decision. |
-| tolerance | Agreed boundary used to determine when escalation is required. |
-| forecast | Estimate of future results based on evidence and assumptions. |
-| portfolio | Coordinated set of investments considered together. |
-| program | Coordinated related work managed to achieve outcomes and benefits. |
-| contract notice | Formal communication required by the relevant contract terms. |
-| evidence | Information used to support a conclusion, with source and limits stated. |
-| risk | Uncertain event or condition that could affect objectives. |
+| RFI | Request for clarification or information. |
+| Change order | Authorized contract change under applicable terms. |
+| Contract notice | Formal communication required by the agreement. |
+| Interface register | Tracked handoffs, deliverables, parties and acceptance. |
+| Commitment | Agreed action with owner and timing. |
+| Scope baseline | Approved reference for deliverable scope. |
+| Forecast | Current expected future performance based on evidence. |
+| Unit rate | Price per agreed unit under specified terms. |
+| Claim | Asserted entitlement that may remain unresolved. |
+| Governance | Defined authority, controls and escalation. |
 
 ## Places to learn
 
