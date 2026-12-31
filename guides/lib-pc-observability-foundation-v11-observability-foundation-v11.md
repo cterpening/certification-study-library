@@ -73,6 +73,17 @@ AI-curated grouping or summaries should be treated as hypotheses. Retain links t
 
 Time, topology, traces and telemetry (4Ts) is the blueprint’s organizing phrase. Use it to connect when an issue occurred, which components relate and what signals exist; do not present it as an industry-standard set of pillars.
 
+## Applied learning and worked examples
+
+### Decide what each signal can answer
+Metrics summarize values and counts across time, logs record discrete events and context, traces represent relationships and timing across operations. A slow request can be traced from web edge through API, database and downstream call; spans with a shared trace context help correlate operations. A histogram preserves a distribution view from which latency percentiles can be estimated; average latency may hide severe tails. A counter of requests is not a percentage unless the denominator and window are defined. High-cardinality attributes (such as unbounded request IDs) can make metrics expensive; keep IDs in appropriate logs/traces and select bounded dimension sets. Sampling may reduce cost but can omit rare failures.
+
+### Worked investigation
+Synthetic data: 950 out of 1,000 eligible requests finish within 300 ms and 980 complete successfully. Latency attainment=95%, success=98%; these are different SLIs. Averages alone cannot establish either. An alert signals p95 latency rose after a release. Scope the impacted service, workload and time; compare pre/post patterns for the same operation, trace slow paths, correlate version and dependency metrics, then examine errors and resource use. A long database span may indicate slow query, pool wait or dependency behavior; validate the hypothesis rather than blaming the database indiscriminately.
+
+### OpenTelemetry and the four contexts
+Instrument using APIs/SDKs or supported automatic instrumentation; configure propagation between services and export signals through supported collectors or endpoints. The collector can receive, process and export signals; a telemetry backend stores/queries them. OpenTelemetry is not itself the monitoring backend. Review attribute schema, export failure, sampling, sensitive-data handling, access and retention. Time, topology, traces and telemetry together identify what was connected when, whether a request reached it, and what signals were measured. Container IDs and node placement may change; correlate stable service identity and deployment version. eBPF may provide kernel-level visibility subject to platform capability and permissions; it does not replace every application signal. AI summaries are hypotheses backed by evidence, not guaranteed root cause.
+
 ## Applied practice
 
 Use synthetic or fictional data. State a goal and constraints, describe a baseline, propose one bounded change, define an outcome measure, and name a review or rollback condition.
@@ -89,10 +100,44 @@ Write down the system boundary, assumptions, owner, evidence needed and a safe n
 
 **Answer checkpoint:** Use a latency metric to establish scope and time, a trace to follow the request path, and logs for contextual events. Check sampling, timestamps and instrumentation gaps before inferring a cause; signals complement rather than replace one another. The public outline does not establish hidden objective details or weighting beyond explicitly printed syllabus percentages. Do not infer them.
 
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items. Numerical illustrations are synthetic.
+
+### Knowledge checks
+
+1. What does a trace show that a service-level gauge usually does not?
+2. 950 of 1,000 requests meet a latency threshold; what is attainment?
+3. 980 of 1,000 complete successfully but 950 are fast. Are the SLIs the same?
+4. What is the danger of relying only on average latency?
+5. What does an OpenTelemetry collector do?
+6. Why avoid request IDs as high-cardinality metric labels?
+7. What is a limitation of sampling traces?
+8. A slow database span appears after release. What next?
+
+### Answer checkpoints
+
+1. Relationships and timing of individual request operations across components.
+2. 95%, with the stated eligible population and window.
+3. No; success is 98%, threshold latency attainment 95%.
+4. Tail latency and subsets can be hidden; use distributions and appropriate cohort measures.
+5. Receives, processes and exports configured signals; backend handles storage/querying.
+6. Unbounded labels increase time series and cost; use appropriate trace/log correlation.
+7. Rare and important requests may be omitted; validate coverage and sampling policy.
+8. Correlate trace, workload, version, dependency metrics/logs and alternative causes before acting.
+
 ## Key terms and phrases
 
 | Term | Context |
 |---|---|
+| Span | Timed operation within a trace. |
+| Trace context | Identifiers propagated between related operations. |
+| Histogram | Distribution summary for measured values. |
+| Cardinality | Number of distinct label combinations. |
+| Collector | Receives, processes and exports telemetry. |
+| Sampling | Select subset of records, with coverage trade-offs. |
+| SLI | Defined measurement of service behavior. |
+| eBPF | Platform-dependent kernel instrumentation technology. |
 | observability principles | Observability asks what a system output can reveal about internal behavior and where evidence is missing. |
 | telemetry | Telemetry includes emitted measurements and records used to understand a system. |
 | resilience | Resilience concerns how a service behaves and recovers when components or dependencies fail. |

@@ -68,6 +68,17 @@ Impact evaluation needs a baseline, an outcome measure and a review period. Cons
 
 Roll out data and model changes in stages, log recommendations, collect operator feedback and define rollback triggers. Keep consequential remediation behind explicit authorization until evidence supports a safer level of automation.
 
+## Applied learning and worked examples
+
+### Data before automation
+Collect service-specific events and topology, ownership, deployment, workload and incident labels. Align timestamps/timezones, normalize identifiers, track data provenance and ingestion delay, and restrict sensitive data. A detector trained on prior incidents may not generalize to a changed deployment or rare outage. Use chronological or appropriately grouped holdout data to avoid leakage, compare with a rules-based benchmark, check operator feedback and monitor distribution/performance drift. Classifying alert severity, clustering similar notifications and predicting likely abnormal behavior are different tasks.
+
+### Worked alert-quality calculation
+On a fictional set of 200 labeled operational events, 20 are genuinely actionable. A detector flags 18 as actionable; 15 are true positives, 3 false positives, 5 false negatives, 177 true negatives. Precision=15/18≈83.3%; recall=15/20=75%; accuracy=(15+177)/200=96%. The high accuracy hides five missed real events. A detector that always says no incident would be 90% accurate yet miss all incidents. Costs of misses and nuisance alerts differ by service and severity; never choose thresholds on accuracy alone. Repeat comparisons across relevant incident categories, time windows and workload conditions.
+
+### Roll out a bounded AIOps use case
+Start with advisory incident grouping, not automatic remediation. Define an alert-to-owner workflow, current SLI, incident detection latency, triage time, duplication rate, missed incident count and human disagreement. Deploy in shadow mode; compare recommendation against independently labeled examples and operational evidence, then pilot with an accountable owner. A fall in alert volume is not proof of improved reliability; check coverage and outcome measures. Keep consequential infrastructure actions behind approved runbooks and explicit authorization; retain audit, rollback/disable and data-access limits. If the detector fails or confidence is low, return to deterministic/manual triage. No live remediation or sensitive records were used.
+
 ## Applied practice
 
 Use synthetic or fictional data. State a goal and constraints, describe a baseline, propose one bounded change, define an outcome measure, and name a review or rollback condition.
@@ -84,10 +95,44 @@ Write down the system boundary, assumptions, owner, evidence needed and a safe n
 
 **Answer checkpoint:** Define current duplicate volume and missed-incident baseline, test recommendations on representative historical or synthetic data, inspect false negatives and operator corrections, and keep remediation behind human approval until the measured risk is acceptable. The public outline does not establish hidden objective details or weighting beyond explicitly printed syllabus percentages. Do not infer them.
 
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items. Numerical illustrations are synthetic.
+
+### Knowledge checks
+
+1. What should precede selection of an AIOps platform?
+2. What is precision in the example?
+3. What is recall in the example?
+4. Why can 96% accuracy be misleading?
+5. Why use chronological or grouped holdout data?
+6. Alerts fall by 40% but missed incidents increase. Is noise reduction a success?
+7. What is shadow mode?
+8. When an AI recommendation proposes restarting a critical service, what is needed?
+
+### Answer checkpoints
+
+1. A clearly scoped operational problem, baseline, data quality/ownership, decision owner and success evidence.
+2. 15/(15+3)=83.3%; of flagged events, the fraction confirmed actionable.
+3. 15/(15+5)=75%; of all actual actionable events, the fraction detected.
+4. Rare incidents make true negatives dominate; five actionable events were missed.
+5. Reduce future-data and repeated-event leakage; evaluate generalization under realistic conditions.
+6. Not on its own; compare risk, detection quality and actual reliability against prior baseline.
+7. Run recommendations without acting on production and measure them against independent evidence.
+8. Validate evidence, risk, authorized runbook and approval; assess narrower action and recovery path.
+
 ## Key terms and phrases
 
 | Term | Context |
 |---|---|
+| True positive | Correctly identified actionable event. |
+| False positive | Non-actionable event identified as actionable. |
+| False negative | Actual actionable event missed. |
+| Precision | TP/(TP+FP). |
+| Recall | TP/(TP+FN). |
+| Drift | Change in data or model effectiveness over time. |
+| Shadow mode | Evaluate model output without production action. |
+| Data lineage | Origin, transformations and ownership of data. |
 | AIOps fundamentals | AIOps combines operational data and analytic methods to support monitoring and response decisions. |
 | organization | An organizational AIOps design needs data ownership, service context, operator workflow and escalation responsibility. |
 | big data | Operational data can be high-volume and heterogeneous, but scale does not guarantee useful evidence. |

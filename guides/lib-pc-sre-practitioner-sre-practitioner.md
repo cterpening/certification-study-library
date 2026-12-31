@@ -68,6 +68,17 @@ AIOps and DataOps depend on data lineage, quality and ownership. Monitor drift a
 
 Proactive incident signals are prompts for investigation, not guarantees of prediction. Define what the signal means, how it is verified and who escalates when it appears.
 
+## Applied learning and worked examples
+
+### Distributed service failure modes
+A request may traverse multiple services with partial failure, uneven latency, timeout, retries, backpressure and degraded dependencies. A retry is not always safe: operations that create effects need idempotency and bounded retry, and retries during overload can worsen it. Timeouts bound waiting; circuit breaking and load shedding may protect a service if scoped and validated. Compare request budgets with dependency policies, fallback semantics and security constraints. Availability of two required independent dependencies each at 99.9% is 0.999×0.999≈99.8001% under the simplified serial model; correlated failures, redundant paths and user-level behavior change that result. Do not assume independence or treat a calculator as actual service SLI.
+
+### Worked change decision with burn rate
+A fictional service targets 99.95% good eligible requests in 30 days; 4,000,000 requests allow 2,000 bad. In a recent measurement window 100,000 eligible requests include 200 bad, observed bad rate 0.2%. Relative to 0.05% allowed bad rate, burn rate is 4×. This comparison is a rate, not four times total budget already used; review multiple windows, traffic volumes, current budget and local policy. A release candidate must compare against a stable cohort with error, latency and critical feature measures; roll back or pause under the authorized criteria. One green dashboard is not enough.
+
+### Agentic automation and platform ownership
+A platform team offers standard telemetry, deployment, access and recovery interfaces; service owners still define correct service objectives and verify results. Use versioned runbooks, typed validated tool inputs, scoped identity, read-only evidence first, approval for consequential actions, idempotent operations, observable action logs and rollback or stop. An AI agent's summary can be misleading if telemetry is incomplete or stale; link recommendations to source traces and known current topology. Treat predictive alerts as investigation candidates, not guaranteed incidents; evaluate false negatives and operator corrections through shadow/pilot rollout. Maintain data lineage and ownership for AIOps. A fictional dependency timeout coincides with a suggested restart: verify queue/saturation and impacted scope, consider a bounded authorized response, insist on evidence and approval before disruptive action. No actual remediation was performed.
+
 ## Applied practice
 
 Use synthetic or fictional data. State a goal and constraints, describe a baseline, propose one bounded change, define an outcome measure, and name a review or rollback condition.
@@ -84,10 +95,44 @@ Write down the system boundary, assumptions, owner, evidence needed and a safe n
 
 **Answer checkpoint:** Check the trace and dependency signals, validate the suggested action against service and security constraints, and keep authorization with an accountable responder. Record the hypothesis and outcome; do not assume generated advice is reliable. The public outline does not establish hidden objective details or weighting beyond explicitly printed syllabus percentages. Do not infer them.
 
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items. Numerical illustrations are synthetic.
+
+### Knowledge checks
+
+1. Why can retries amplify a dependency incident?
+2. Two required independent dependencies at 99.9% each: modeled serial availability?
+3. A 99.95% request SLO over 4M requests allows how many bad?
+4. Recent bad rate 0.2%, permitted 0.05%. What is burn rate?
+5. Why doesn't a platform team alone own every service SLO?
+6. An AI agent recommends restarting a service. What precedes execution?
+7. How can one evaluate a predictive alert?
+8. What makes a controlled canary meaningful?
+
+### Answer checkpoints
+
+1. They consume extra capacity under overload and can repeat side effects; bound attempts and use safe idempotent behavior.
+2. 0.999×0.999=0.998001, or 99.8001%, provided assumptions hold.
+3. 2,000 bad eligible requests.
+4. 4×; compare time windows and overall budget before deciding.
+5. Service owners know user outcomes, valid population and risk; platform supplies shared capabilities.
+6. Verify source evidence, scope/dependencies and safe runbook, permissions, authorized approval, rollback/stop.
+7. Compare held-out or shadow evidence with independently confirmed events; evaluate misses, false alarms and operational outcome.
+8. Comparable stable/candidate cohorts, explicit metrics and duration, bounded exposure and stop/rollback criteria.
+
 ## Key terms and phrases
 
 | Term | Context |
 |---|---|
+| Idempotency | Repeating an operation has the intended effect without duplicate side effects. |
+| Backpressure | Mechanism that slows input when downstream cannot keep up. |
+| Burn rate | Observed bad-event rate relative to allowed rate. |
+| Circuit breaker | Bound repeated calls to a failing dependency. |
+| Load shedding | Reject selected work to protect system health. |
+| Paved path | Supported reusable infrastructure/workflow. |
+| Scoped identity | Only required system permissions. |
+| Shadow mode | Evaluate recommendations without changing production. |
 | distributed systems | Distributed systems can fail partially: a dependency may be slow, unavailable or inconsistent while other components continue. |
 | SLI, SLO and error budgets | Connect SLI event definitions to SLO targets and an error-budget policy. |
 | secure and resilient design | Secure and resilient design considers trust boundaries, dependency failures, recovery paths and access controls together. |
