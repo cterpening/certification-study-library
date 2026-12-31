@@ -5301,8 +5301,8 @@
       "code": "AZ-401",
       "level": "expert",
       "vendor_id": "microsoft",
-      "title": "Microsoft Certified: Agentic DevOps Engineer Expert (beta)",
-      "status": "beta",
+      "title": "Microsoft Certified: Agentic DevOps Engineer Expert",
+      "status": "active",
       "study_guide_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401",
       "guide_path": "guides/AZ-401-designing-implementing-microsoft-agentic-devops-solutions.md",
       "blueprint_last_checked": "2026-12-20",
@@ -5310,7 +5310,7 @@
       "upcoming_change_checked": "2026-12-20",
       "review_status": "source-validated",
       "content_basis": "public-sources-only",
-      "study_prerequisites": "For the expert credential, Microsoft requires AZ-401 and either GH-300 or AZ-104. DevOps engineering experience supports the guide exercises."
+      "study_prerequisites": "For the expert credential, Microsoft requires AZ-401 and either the GitHub Copilot or Azure Administrator Associate certification. DevOps engineering experience supports the guide exercises."
     },
     {
       "code": "AZ-700",

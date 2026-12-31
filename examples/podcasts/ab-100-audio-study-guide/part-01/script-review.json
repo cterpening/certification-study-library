@@ -2,9 +2,9 @@
   "schema_version": 1,
   "reviewer": "Codex",
   "kind": "ai",
-  "notes": "December 30 source catalog and new-source health additions only; all package artifact hashes, regenerated script and transcript, and MP3 bytes verified unchanged. Original recorded audio and prior listening status preserved. This is a source-binding reconciliation, not new listening or human review. Earlier review: AB-100 ROI reference and original Q&A 27–34 extend the written guide. Prior worked cost example, all authored audio units, regenerated pack artifacts, script, transcript and MP3 bytes remain consistent and unchanged; only the guide fingerprint changed. The recording is the earlier focused overview, not a recording of the new exercises. No new listening or human review.",
-  "reviewed_at": "2026-12-30T17:05:37.083723+00:00",
+  "notes": "AZ-401 delivery metadata and canonical source note correction only; all package artifacts, scripts, transcripts, and MP3 bytes verified unchanged. Original recording and listening status retained. Not new listening or human review. Earlier review: December 30 source catalog and new-source health additions only; all package artifact hashes, regenerated script and transcript, and MP3 bytes verified unchanged. Original recorded audio and prior listening status preserved. This is a source-binding reconciliation, not new listening or human review. Earlier review: AB-100 ROI reference and original Q&A 27–34 extend the written guide. Prior worked cost example, all authored audio units, regenerated pack artifacts, script, transcript and MP3 bytes remain consistent and unchanged; only the guide fingerprint changed. The recording is the earlier focused overview, not a recording of the new exercises. No new listening or human review.",
+  "reviewed_at": "2026-12-31T04:05:17.795162+00:00",
   "script_sha256": "168828da99049c895882814b112f341893f391c840bcd2912c49a02a85974cfd",
-  "package_manifest_sha256": "bddf4e94f24f39e9d0de8cde94c10fb8a395e33716686f4070ed0547c1d25f02",
+  "package_manifest_sha256": "eb02e8b5f3c7d24b7efe3a41bbf72f12e4ed08cc2f4fa7df3c136eb4488ee04c",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
 }
