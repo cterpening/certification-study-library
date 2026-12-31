@@ -1,3 +1,4 @@
+- December 31, 2026: Added public-first exam voucher and discount directory with independently accessible offers, official terms, eligibility, separate claim and exam deadlines, upcoming events, and closed promotions. Added MongoDB training-path discounts and Fortinet introductory credentials, with restricted offers separated. Linked the directory from site navigation and the home page.
 - December 30, 2026: Corrected AZ-401 delivery status and prerequisites against the current Microsoft exam and credential pages; the official detailed objective snapshot is unchanged. The exact general-availability date and appointment inventory were not verified.
 - December 30, 2026: Expanded 5 Nutanix guides with 35 original checks and practical study distinctions; retained issuer availability and delivery caveats.
 - December 30, 2026: Expanded 10 Nutanix guides with 70 original checks and practical study distinctions; retained issuer availability and delivery caveats.
