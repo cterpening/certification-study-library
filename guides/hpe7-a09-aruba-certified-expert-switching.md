@@ -62,6 +62,38 @@ Use a disposable authorized environment to practice reading topology, isolating 
 - Confirm current exam registration sequence, duration and practical environment requirements with HPE.
 - Do not infer current scope from the predecessor ACSX credential.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Official written role covers complex wired designs, operation and security; the separate HPE4-A53 practical issuer page says written pass required before registration. Do not treat paper practice as practical readiness. [Issuer source](https://certification-learning.hpe.com/tr/datacard/exam/HPE7-A09). The following synthetic exercises are original learning aids, not actual exam questions.
+
+**Expert design and incident exercise.** For a fictional multi-building campus, define required failure behavior, scale, segmented access, addressing, routing and management ownership. Create a matrix of expected traffic and redundant paths, then simulate a path loss and an incorrect route advertisement on paper. Explain likely evidence at each layer and state an explicit stop condition for unsafe changes. For the separately delivered practical assessment, rehearsing implementation and validation in an authorized disposable lab is important; paper cases do not certify hands-on readiness. Verify current lab and written requirements before scheduling.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A backup link exists but the selected route never moves after failure. What must be proven?
+2. Two teams propose different topology designs with similar throughput. What distinguishes them?
+3. A route leak affects multiple sites. What is a safe first diagnostic step?
+4. Security policy is consistently designed but one switch applies a different result. Which evidence matters?
+5. Why must expert practice include negative test cases?
+6. Does passing the written exam itself establish completion of the practical pathway?
+
+### Answer checkpoints
+
+1. Actual control-plane convergence and forwarding behavior for the affected prefix, not just physical redundancy.
+2. Failure-domain containment, security, operations, interoperability, lifecycle and growth requirements.
+3. Identify affected prefixes and neighbors, compare expected routing policy and recent approved changes before remediation.
+4. Compare intended and actual configuration, mapped roles and device enforcement with flow tests.
+5. They demonstrate intended isolation/failure response rather than just successful nominal traffic.
+6. No. Confirm the issuer's separate written and practical requirements and availability.
+
+### Readiness checklist
+
+- Explain the role and required behavior before choosing a feature.
+- Identify the relevant layer, failure domain and authorized test scope.
+- Validate current platform documentation and supported combinations before hands-on work.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

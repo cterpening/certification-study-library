@@ -81,6 +81,38 @@ Monitoring is most useful when each alert has an owner, expected threshold and r
 - Separate a troubleshooting hypothesis from a tested result.
 - Verify current model, AOS-CX release, feature support and course/exam information with HPE.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Official public exam role covers configuring and validating small/medium wired AOS-CX solutions; a public versioned extract provides objective detail. Retain prior weights pending full accepted revision comparison. [Issuer source](https://certification-learning.hpe.com/tr/datacard/Exam/HPE6-A86). The following synthetic exercises are original learning aids, not actual exam questions.
+
+**Small-enterprise switching exercise.** Draw redundant access-to-distribution links for two business VLANs. Label the tagged link VLANs, untagged endpoint VLANs, gateway addresses and required permitted traffic. Decide whether the proposed redundancy is a supported aggregated link or independent links managed by spanning tree; do not treat both as interchangeable. Plan an isolated management subnet and use inventory/read-only interface, MAC, VLAN and routing observations from a fictional deployment. Write an acceptance test for the expected traffic and unintended cross-VLAN access. Confirm exact product/version documentation before any real commands.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A trunk carries the staff VLAN but omits the voice VLAN. What symptom would you expect?
+2. A device appears in a switch MAC table but cannot reach another subnet. What should be examined?
+3. Two physical ports are intended as one logical link but are not consistently configured at both ends. What should be validated?
+4. A configuration backup is saved successfully. Is the new service validated?
+5. A switch can be pinged from management, but clients cannot use their gateway. Why?
+6. Interface error counters climb after a cable move. What should be compared?
+
+### Answer checkpoints
+
+1. Clients in the omitted VLAN may fail across that link even though other VLANs work.
+2. Address/prefix/gateway, routed interfaces and routes, policy and path in addition to L2 reachability.
+3. Supported aggregation protocol and partner configuration; confirm actual members and logical interface state.
+4. No; test the intended traffic and negative access cases and preserve interface/routing evidence.
+5. The management path and client data path differ; validate the affected VLAN, gateway, route and policy.
+6. Physical media/port compatibility, link and error counters over the same interval, with a known-good baseline.
+
+### Readiness checklist
+
+- Explain the role and required behavior before choosing a feature.
+- Identify the relevant layer, failure domain and authorized test scope.
+- Validate current platform documentation and supported combinations before hands-on work.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

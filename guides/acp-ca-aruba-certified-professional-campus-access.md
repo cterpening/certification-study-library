@@ -38,6 +38,38 @@ The issuer-published role summary remains the only claimed certification scope. 
 - List the client, AP, switch/uplink and gateway observations you would capture before and after a planned access change.
 - Choose an acceptance check and a rollback condition for a campus access change; state the exact platform and release assumptions.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Official certification and HPE7-A01 exam card describe intermediate wired/wireless implementation, RF, security, troubleshooting and risk. Role-based examples; no new weights claimed. [Issuer source](https://certification-learning.hpe.com/tr/datacard/Certification/ACP-CamAcss). The following synthetic exercises are original learning aids, not actual exam questions.
+
+**Campus implementation and operations.** Assume a fictional office with wired workstations, managed wireless and guest wireless. Start from approved design requirements, not a preferred device. Translate those into onboarding groups, VLANs/security roles, permitted traffic, expected radio coverage, service monitoring and firmware compatibility. Differentiate successful association, authentication and IP acquisition before testing applications. Collect latency, retries, utilization and relevant AP/client telemetry in similar conditions. A controlled staged change must include validation and rollback evidence, not just successful provisioning.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A client associates to Wi-Fi but receives no IP. Which stages are distinct?
+2. Only guests cannot reach the internet after a policy change. What scope matters?
+3. A wireless survey shows acceptable signal but busy-channel retries rise. What should be evaluated?
+4. A device is visible in management inventory but no users can use it. What should be checked?
+5. A proposed firmware rollout is successful on one AP model. Can it be generalized?
+6. A new optimization is proposed on busy floors. How can improvement be judged?
+
+### Answer checkpoints
+
+1. Association/authentication and address acquisition; verify DHCP path and assigned role/VLAN.
+2. Guest role, gateway, DNS and allowed egress; avoid changing working staff access.
+3. Channel reuse, contention, interference, client load, rates and actual user outcomes.
+4. Provisioning, actual access/data plane, role and endpoint tests.
+5. Not without checking each product, compatibility, site constraints and rollout validation.
+6. Compare controlled baseline and post-change measurements and user impact; retain rollback.
+
+### Readiness checklist
+
+- Explain the role and required behavior before choosing a feature.
+- Identify the relevant layer, failure domain and authorized test scope.
+- Validate current platform documentation and supported combinations before hands-on work.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

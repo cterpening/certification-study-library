@@ -38,6 +38,38 @@ The issuer-published role summary remains the only claimed certification scope. 
 - Name the logs needed to explain why a device received its current role and which policy input should be reviewed.
 - Identify one case where device profiling alone would be insufficient to grant a sensitive role.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Public exam card covers network threats, hardening, AAA, roles, edge enforcement, segmentation and endpoint classification. Credential-level detailed PDF not readable; role-limited learning only. [Issuer source](https://certification-learning.hpe.com/tr/datacard/exam/HPE6-A78). The following synthetic exercises are original learning aids, not actual exam questions.
+
+**Access-edge security exercise.** Create a fictional small office with staff, unmanaged visitor and connected building sensor. Map each endpoint to identity signals, role, permitted network services and denied traffic. Authentication, authorization and accounting are different; distinguish what network access control does from service-level authentication. Document how network segmentation, device hardening, access policy and logging combine, and how to handle devices whose identity cannot be established without bypassing protection. Use current platform references for exact configuration.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. An authentication event succeeds but authorization denies a requested resource. Is this inconsistent?
+2. A guest should only access the internet. Which test proves isolation better than browsing alone?
+3. An endpoint is categorized as a printer. Should that imply broad staff access?
+4. A default management credential remains on an approved device. What is the problem?
+5. A user reports an access failure. Which evidence helps first?
+6. A network event is permitted but no record is available. Which AAA-related control should be assessed?
+
+### Answer checkpoints
+
+1. No; proof of identity and permission for a resource are separate decisions.
+2. Successful allowed internet traffic and denied access to internal resources, with policy evidence.
+3. No; classification informs a least-privilege policy for its function.
+4. Hardening and credential lifecycle are incomplete, irrespective of ordinary data-plane function.
+5. Authentication result, intended role, enforcement policy and affected endpoint/path.
+6. Accounting/logging and monitoring coverage, while respecting privacy and retention requirements.
+
+### Readiness checklist
+
+- Explain the role and required behavior before choosing a feature.
+- Identify the relevant layer, failure domain and authorized test scope.
+- Validate current platform documentation and supported combinations before hands-on work.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

@@ -98,6 +98,38 @@ Central is an HPE Aruba management platform. Deployment and monitoring depend on
 - Distinguish association, authentication, IP assignment and application access.
 - Confirm current HPE3-U01 requirements and the course version before relying on preparation details.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Issuer seven-domain scope includes basic wireless, communication, switching and management. The public PDF is dated October 2024; verify delivery separately. [Issuer source](https://certification-learning.hpe.com/tr/datasheet/exam/HPE3-U01?version=4). The following synthetic exercises are original learning aids, not actual exam questions.
+
+**Follow a packet, then examine a wireless cell.** Sketch a client, access switch, gateway, DHCP/DNS service and remote web service. Assign one address and prefix to each routed segment. When a new client joins, distinguish obtaining an address, resolving a name, finding the next-hop link-layer address and establishing a transport connection. In a fictional wireless map, two nearby access points use the same channel, while a far client has weak signal. Compare channel utilization and signal/noise independently before recommending a change. Collect a baseline, change one approved variable and repeat the outcome test. These are synthetic exercises, not configuration instructions.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A client can reach a remote server by IP but cannot resolve its hostname. Which service is a leading suspect?
+2. A device in 192.0.2.0/24 wants to reach 198.51.100.8. Which link-layer target does it seek locally?
+3. Two clients are connected to access ports on different VLANs. Why does ordinary Layer 2 forwarding not connect them?
+4. A wireless client has strong received signal but poor throughput during busy hours. What else should be checked?
+5. A cloud management interface cannot reach a switch, but local traffic still works. What distinction matters?
+6. A switch port is up but no application traffic succeeds. Which checks come after physical link?
+
+### Answer checkpoints
+
+1. DNS; verify resolution configuration and path before changing routing.
+2. Its configured next-hop gateway, not the remote server's link-layer address.
+3. The VLANs are distinct broadcast domains; permitted Layer 3 forwarding is needed.
+4. Channel utilization, contention/interference, retries, client rates and upstream capacity.
+5. Management-plane reachability is separate from data-plane forwarding; verify both.
+6. VLAN and MAC forwarding, IP/prefix/gateway, name resolution, transport and applicable policy.
+
+### Readiness checklist
+
+- Explain the role and required behavior before choosing a feature.
+- Identify the relevant layer, failure domain and authorized test scope.
+- Validate current platform documentation and supported combinations before hands-on work.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

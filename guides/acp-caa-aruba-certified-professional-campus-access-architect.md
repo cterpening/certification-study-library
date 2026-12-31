@@ -38,6 +38,38 @@ The issuer-published role summary remains the only claimed certification scope. 
 - Order a multi-building migration by dependencies and identify a rollback owner and service-impact checkpoint.
 - Review a sample bill of materials and list which requirement and compatibility evidence each item supports.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Public certification role emphasizes translating requirements into architecture and bill of materials. No claim about hidden detailed objective weightings. [Issuer source](https://certification-learning.hpe.com/tr/datacard/Certification/ACP-CamAccArc). The following synthetic exercises are original learning aids, not actual exam questions.
+
+**Architecture-to-BOM tabletop.** A fictional customer requests segmented employee/guest networks, room coverage for 300 users, guest isolation and resilient access. Clarify simultaneous occupancy, application throughput, roaming, site construction, endpoint types, regulatory constraints and support ownership. From measurable requirements derive candidate coverage and switching topology, management/security dependencies, supported licenses and a bill of materials with assumptions. Do not select AP count solely from total user count; validate by survey and capacity model. Document alternatives with their impact on cost, resiliency, deployment complexity and lifecycle.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A stakeholder asks for ten APs without a floor plan or load profile. What should the architect do?
+2. A guest access request says only 'secure'. What should be captured?
+3. Two designs differ in operational complexity. Is the lower purchase price automatically best?
+4. A bill of materials has switches but omits optics, power and support/license needs. Why review?
+5. A requirement says no interruption for a single uplink failure. What should be supplied?
+6. Who should approve the final design assumptions before implementation?
+
+### Answer checkpoints
+
+1. Collect survey/coverage, client concurrency and application requirements before committing sizing.
+2. Identity/onboarding, isolation, allowed destinations, prohibited access and success criteria.
+3. No; compare lifecycle operating cost, requirements, resilience and support.
+4. The architecture may not be deployable or operable; validate complete supported dependencies.
+5. Supported topology and measurable failover acceptance criteria; avoid universal promises.
+6. Relevant technical and business owners; record scope, acceptance, risk and unresolved requirements.
+
+### Readiness checklist
+
+- Explain the role and required behavior before choosing a feature.
+- Identify the relevant layer, failure domain and authorized test scope.
+- Validate current platform documentation and supported combinations before hands-on work.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
