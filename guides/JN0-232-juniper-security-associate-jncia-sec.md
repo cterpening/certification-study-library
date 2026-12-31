@@ -66,6 +66,45 @@ Use a hypothesis chain: identify the affected flow, verify the policy and zones,
 
 Explain the difference between an interface, zone, address object, application object, policy and NAT rule. Trace a sample flow from ingress through policy and translation. For a denied flow, list evidence that distinguishes routing failure, zone mismatch, policy miss and service failure. Explain why device model, entitlement and software version affect claims about content-security features.
 
+
+## Applied learning and practical examples
+
+### Worked firewall decision and validation
+
+The [JNCIA-SEC outline](https://networking-training.hpe.com/content/user_activity_info.aspx?id=14362) spans SRX platform, security objects, policy, NAT, content inspection and monitoring. A fictional branch needs staff to reach an approved external app and a separate published service. Identify source, destination, purpose, protocol/port, zone and intended policy decision first. Reason about route and translation separately; source NAT changes source addressing, destination NAT maps a destination, static NAT provides a defined mapping in its supported scope. Neither translation nor a valid route authorizes access. Verify platform-specific processing order in the [Junos security](https://www.juniper.net/documentation/us/en/software/junos/security-services/index.html) and [NAT documentation](https://www.juniper.net/documentation/us/en/software/junos/nat/topics/topic-map/security-nat.html).
+
+Security objects describe match criteria and scope. Actual traffic must match effective objects and policy, not merely an intuitively named rule. Logs and counters reflect observed behavior. A permitted flow may still fail due to endpoint availability, route or path symmetry. A screen protects against selected traffic patterns; content filtering, malware inspection and spam controls have different inspection/remediation scopes. Check attached policy, supported traffic, subscriptions and actual service evidence instead of assuming a permit means all security controls evaluated the traffic.
+
+### Paper lab
+
+Create a four-row matrix of authorized outbound, unapproved outbound, permitted inbound service and unrelated denied inbound traffic. Mark intended zone/direction, policy, translation (where expected) and read-only evidence; include an explicit negative case. Avoid broad temporary allow rules or private packet collection. No live appliance, traffic or settings accessed. **VERIFY CURRENT:** product, license, release and exact processing order.
+
+## Scenario checks and exam distinctions
+
+Original study questions, not recalled exam items.
+
+### Knowledge checks
+
+1. A destination translation rule exists. Does it automatically permit external traffic?
+2. A source NAT rule matches. Which other decision must be valid?
+3. An interface is up. What determines if a specific flow is accepted?
+4. Why inspect the address/application object contents rather than the rule names?
+5. A session permits traffic. Does that prove malware inspection also ran?
+6. A broad allow would make one failing test pass. What is a safer learning plan?
+7. Difference between content filter and security screen?
+8. An established session remains after editing policy. What should be compared?
+
+### Answer checkpoints
+
+1. No; verify route, translation, security policy, service reachability and authorized test.
+2. Security permission and a valid route/session; NAT does not authorize.
+3. Addressing/zone, route, effective policy, translation if applicable, session and service response.
+4. Names do not establish actual matching; compare the precise addresses, protocol/port and direction.
+5. No; inspect attached service, supported traffic, subscription and corresponding evidence.
+6. Trace the existing intended policy and session evidence in a disposable example; preserve denied cases.
+7. Different inspection/protection purposes; use documented scope and evidence for each.
+8. Existing and new-session observations in the specific release, not the assumption of instant rematch.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

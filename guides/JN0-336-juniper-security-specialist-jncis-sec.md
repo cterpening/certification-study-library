@@ -61,6 +61,47 @@ Security Director adds centralized onboarding and policy management. The [Cloud 
 
 **Readiness checks:** Explain where IDP signatures differ from IDP policy; separate IPsec negotiation from routed traffic; describe ATP Cloud dependencies; trace identity data to policy; explain certificate trust on both sides of SSL proxy; distinguish chassis-cluster health from service availability; and reconcile Security Director intent with device state.
 
+
+## Applied learning and practical examples
+
+### Worked multi-service incident
+
+The [JNCIS-SEC outline](https://networking-training.hpe.com/content/user_activity_info.aspx?id=14363) covers IDP, VPN, ATP Cloud, HA, identity, SSL proxy and Security Director. A branch loses one permitted application after a central policy update. Build a timeline from approved change, centrally published policy, device-installed state, session outcome and underlying dependency. Signature database presence is not evidence that traffic uses an IDP policy. Investigate current signatures, actual attachment and match/result against the [IDP policy documentation](https://www.juniper.net/documentation/us/en/software/junos/idp-policy/topics/topic-map/security-idp-policies-overview.html). A match is a lead for defensive triage, not proof of compromise.
+
+For a VPN, peer reachability, negotiation and security association precede actual route, selector and policy decisions. One working subnet does not prove a different subnet's traffic matches. Compare precise flow evidence with the [IPsec documentation](https://www.juniper.net/documentation/us/en/software/junos/vpn-ipsec/index.html). Do not change crypto because a route is missing.
+
+Identity-aware access requires valid identity context and actual enforcement. ATP Cloud and IDP have distinct scope and dependencies; correlate telemetry with policy action and affected asset. Forward SSL proxy applies to the authorized outbound client context; reverse proxy applies to an authorized server-side service. Certificate/trust and key handling must follow the documented policy. Do not disable validation. Chassis clustering addresses supported node/session synchronization and redundancy, not all upstream failure domains. Security Director saved intent differs from installed device policy; inspect deployment receipt and observed device state.
+
+### Paper lab
+
+Trace a working and failing subnet through permitted VPN, firewall and service. State each hypothesis, supporting read-only observation and what would invalidate it. Document an authorized non-production test with rollback and positive/negative cases. No devices, incidents or private traffic accessed. **VERIFY CURRENT:** hardware, exact release, licensed feature set and support.
+
+## Scenario checks and exam distinctions
+
+Original study questions, not recalled exam items.
+
+### Knowledge checks
+
+1. An IDP signature database is current. Does it prove every flow is inspected?
+2. A VPN SA is established but one subnet fails. Which evidence comes first?
+3. A threat alert appears. What establishes the affected scope?
+4. The identity mapping is unavailable. Can identity-aware policy behavior be assumed?
+5. Forward versus reverse SSL proxy in the architecture?
+6. Two healthy cluster nodes share a failed upstream route. Does HA guarantee service?
+7. Security Director reports saved policy. Does that prove installed behavior?
+8. A fleet-wide inspection disablement is proposed for one app test. What is safer?
+
+### Answer checkpoints
+
+1. No; confirm policy attachment, supported traffic, matching and actual action evidence.
+2. Routes, selectors, policy/session evidence, translated addresses if applicable and endpoint reachability.
+3. Observed time, source/device, relevant policy/enforcement result and authorized response owner.
+4. No; establish actual identity and mapping freshness, intended permissions and documented behavior.
+5. Forward for authorized outbound client context; reverse for authorized service-side protection. Validate trust/certificate policy.
+6. No. Node/session redundancy does not eliminate shared upstream or service dependency failure.
+7. No. Verify deployment success, device scope/version and observed matches.
+8. Narrow read-only investigation and an explicitly authorized bounded non-production test with rollback and denial checks.
+
 ## Key terms and phrases
 
 | Term | Meaning here |
