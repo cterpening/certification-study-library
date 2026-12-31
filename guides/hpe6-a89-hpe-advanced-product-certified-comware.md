@@ -21,11 +21,14 @@ upcoming_change_checked: 2026-12-23
 
 ## Objective map
 
-| Published topic group | Weight | HPE-described scope |
+**December 31 source check:** [HPE exam preparation PDF](https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A89#page=2). January 2025 revision 3. 50 questions, 90 minutes, 70% published pass score; the dated objective table lists topics, not weights. The map below summarizes that revision; recheck the latest issuer release and candidate route.
+
+| Published topic group | Weight | Study focus |
 |---|---:|---|
-| Layer 2 | Not published | MSTP and trunking concepts. |
-| Layer 3 | Not published | Static routes, OSPF and BGP. |
-| Multicast | Not published | PIM multicast concepts. |
+| Initial setup and management | Not published | Configuration, protected administrative access, management software. |
+| VLANs and Layer 2 | Not published | VLAN behavior, STP/MSTP, link aggregation and IRF. |
+| IP services and routing | Not published | IP services, static routing, multi-area OSPF and BGP. |
+| Traffic policy and delivery | Not published | ACL, QoS and multicast. |
 
 ## Study guide
 
@@ -47,11 +50,22 @@ Static routes are explicitly configured; OSPF and BGP exchange routes using diff
 
 ### PIM multicast {#domain-3}
 
-Protocol Independent Multicast supports multicast routing using information from unicast routing and multicast group state. The exam page identifies PIM, but detailed current task-level weights were not exposed in the reviewed summary.
+Protocol Independent Multicast supports multicast routing using information from unicast routing and multicast group state. The dated preparation PDF identifies multicast among its objective topics; no published weights appear in that revision.
 
 **Original scenario:** A receiver does not receive a subscribed stream. List the source, receiver membership, routed path and group-state evidence needed before changing multicast configuration.
 
 **Related item:** Multicast troubleshooting should include both sender and receiver observations.
+
+## Applied study and worked examples
+
+### Establish and protect management
+Plan management address, authorized users/roles, backup/restore, logging and time synchronization. Restrict administration to approved networks and secure protocols; keep management reachability distinct from traffic transit. A configuration record does not prove forwarding state. Inventory current model and Comware release before looking up syntax or license details.
+
+### Layer 2 decisions and independent fault domains
+A trunk can carry multiple VLANs; a link aggregation groups physical members into a logical link and must be correctly configured at both ends. MSTP maps VLANs to spanning-tree instances; consistent region parameters and root placement matter. IRF combines supported physical devices into a logical switching system with its own topology, compatibility and fault considerations. An aggregation or virtual system is not a substitute for a tested independent upstream, power and recovery design. If one VLAN cannot cross a link, check actual VLAN membership and tagging, spanning-tree state, MAC learning and interface errors. Use bounded testing, not an unrestricted topology change.
+
+### Route selection, policy and multicast
+Static routes are manually selected; OSPF builds a link-state view inside the routing domain. Area boundaries and summarization can limit scope but must preserve reachability. BGP exchange is policy-driven across peers, not a simple replacement for OSPF. Compare route source, prefix length, next hop, route installation, adjacency and return path. For a fictional 10.0.0.0/16 route and a more specific 10.0.2.0/24 route, forwarding to 10.0.2.5 uses the matching /24 if that forwarding entry is valid. ACL order and direction matter; verify approved good and denied traffic. QoS allocates treatment under contention, not new bandwidth. A multicast receiver needs membership and forwarding state; PIM sparse mode relies on a supported rendezvous-point design for relevant shared-tree groups, while dense mode initially assumes broad distribution and prunes unneeded paths. Check source, receiver membership, reverse path and group state before altering routing. All examples are conceptual and not device or command labs.
 
 ## Readiness check
 
@@ -59,6 +73,32 @@ Protocol Independent Multicast supports multicast routing using information from
 - Separate route selection from layer-2 forwarding and multicast membership.
 - Name the exact Comware platform and release before consulting a technical procedure.
 - Verify current exam details and scope directly with HPE.
+
+## Scenario checks and exam distinctions
+
+Original study scenarios, not vendor exam items.
+
+### Knowledge checks
+
+1. One VLAN is unreachable after adding a trunk. Where investigate?
+2. How is link aggregation different from MSTP?
+3. What is IRF used for?
+4. Destination 10.0.2.5 matches valid /16 and /24 routes. Which wins?
+5. How do OSPF and BGP differ?
+6. Does QoS create capacity?
+7. A multicast receiver is subscribed but no traffic arrives. What evidence?
+8. Why isolate management access?
+
+### Answer checkpoints
+
+1. Correct tagging/allowed VLAN, STP instance/state, MAC learning, interface health, gateway and policy.
+2. Aggregation bundles links; MSTP selects loop-free Layer-2 forwarding paths and instances.
+3. Combines supported devices into a logical system; verify topology, compatibility and failure behavior.
+4. The longer matching /24 in the forwarding table.
+5. OSPF uses link-state routing within a domain; BGP exchanges prefixes with policy-driven path selection.
+6. No. It prioritizes or schedules traffic and manages congestion within available capacity.
+7. Source transmission, membership, group and PIM state, reverse-path reachability and policy.
+8. Reduce administrative exposure and retain appropriately authorized recovery paths; validate both control and data plane.
 
 ## Key terms and phrases
 

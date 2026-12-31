@@ -13,7 +13,7 @@ upcoming_change_checked: 2026-12-23
 
 # HPE Advanced Product Certified, CX10000 Study Guide
 
-> **Independent AI-assisted resource — review required.** HPE identifies an exam for the CX10000 Switch Series. The checked public exam description supports the scope summary below but does not expose weighted objective domains. No exam questions are reproduced.
+> **Independent AI-assisted resource — review required.** HPE identifies an exam for the CX10000 Switch Series. The November 2026 revision 3 public preparation PDF supports a dated weighted domain summary, with full-current scope and product compatibility still requiring review. No exam questions are reproduced.
 
 > **About related items:** A `Related item:` callout adds useful product context beyond HPE’s published objective wording; it is not an additional exam claim.
 
@@ -21,12 +21,17 @@ upcoming_change_checked: 2026-12-23
 
 ## Objective map
 
-| Published scope group | Weight | Summary |
+**December 31 source check:** [HPE exam preparation PDF](https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A87?version=2#page=2). November 2026 revision 3. 50 questions, 90 minutes, 70% published pass score. The map below summarizes that revision; recheck the latest issuer release and candidate route.
+
+| Published preparation area | Weight | Study focus |
 |---|---:|---|
-| Product purpose | Not published | Data-center security and performance use cases for the CX10000 series. |
-| Installation and deployment | Not published | Install and deploy the switch in a supported environment. |
-| Fabric Composer | Not published | Network and policy configuration, including microsegmentation concepts. |
-| Pensando PSM | Not published | AMD Pensando Policy and Services Manager integration and monitoring. |
+| CX10000 overview | 10% | Distributed switching/services architecture. |
+| Installation and setup | 10% | Management plane deployment, availability and retention. |
+| Fabric Composer management | 10% | Network orchestration and administrative roles. |
+| Fabric Composer network services | 15% | Fabric lifecycle, underlay/overlay, redundancy, DNS/NTP. |
+| Fabric Composer security | 15% | Policy development, stateful filtering and workload segmentation. |
+| Pensando PSM | 18% | Management, roles, virtual routing and policy. |
+| Network monitoring | 22% | Host views, statistics, logs and monitoring. |
 
 ## Study guide
 
@@ -40,7 +45,7 @@ Treat the CX10000 as a specific product family. Determine where switching and di
 
 ### Installation and deployment {#domain-2}
 
-Deployment planning includes physical connectivity, management access, addressing, software compatibility and post-change acceptance. The HPE page does not provide detailed weighted task groups in the checked variant.
+Deployment planning includes physical connectivity, management access, addressing, software compatibility and post-change acceptance. The dated preparation PDF identifies installation/setup and role-specific areas; check required release details before implementation.
 
 **Original scenario:** A deployment checklist is missing both management connectivity and a tested recovery plan. Identify the missing owners and acceptance evidence before authorizing installation.
 
@@ -62,12 +67,49 @@ The exam description includes AMD Pensando PSM integration and monitoring. Verif
 
 **Related item:** Monitoring gaps may reflect access or licensing context as well as device health.
 
+## Applied study and worked examples
+
+### Distinguish architecture, policy intent, and enforcement
+The CX10000 combines data-center switching with distributed services at a network attachment point. Fabric Composer models and orchestrates a fabric and related configuration. AMD Pensando PSM provides services and policy management/visibility; its integration and supported feature set depend on named versions and licenses. Keep the switch forwarding plane, distributed services and the management systems distinct. Design east-west controls close to workloads when appropriate, but identify where traffic actually enters and leaves the enforcement boundary, including traffic that follows another path. Stateful filtering tracks connection context; a stateless ACL matches parameters without necessarily tracking connection state. A policy object in a management UI is intent, not proof of enforcement.
+
+### Plan deployment and availability
+Inventory hardware, transceiver/cabling support, management IP/DNS/NTP, administration access, required hypervisor/storage resources, retention, availability and recovery. Check the supported Fabric Composer/PSM combination and documented installation formats for the chosen release. A management-plane outage can affect visibility or ability to change policy without necessarily stopping all existing data-plane traffic; verify the specific supported fail behavior. Define management backup, roles, changes, health checks and restore owner. A fabric design may combine routed underlay, EVPN reachability and VXLAN transport; separate fabric identity, node role, routing segments and workload policy. Never apply example settings to production without review.
+
+### Worked policy and monitoring exercise
+A fictional application permits frontend-to-api on an agreed service and api-to-database on an agreed database service. Frontend-to-database and unrelated east-west paths should be denied. Document source/destination groups, purpose, service, direction, return-flow expectation and owner. Compare observed permitted and denied flow evidence with the policy matrix, including workload placement and alternative paths. Inspect logs with timestamps, source/destination and rule result; correlate with application measurements and interface counters. If a policy shows installed but a flow is denied unexpectedly, verify matching identity/group, VRF, effective rule and connection state. If visibility is absent, investigate management connectivity, privileges, integration health and log retention before changing security. No production configuration, attack testing or lab executed.
+
 ## Readiness check
 
 - Explain the published CX10000 product, deployment, Fabric Composer and PSM scope.
-- Keep domain weights unclaimed; the checked page does not publish them.
+- Use the seven dated published weights as a planning guide; recheck current issuer scope.
 - Identify model, release, license, platform integration and management access assumptions.
 - Separate policy design from verification of actual traffic behavior.
+
+## Scenario checks and exam distinctions
+
+Original study scenarios, not vendor exam items.
+
+### Knowledge checks
+
+1. How do Fabric Composer and Pensando PSM differ from the switch data plane?
+2. What makes microsegmentation useful?
+3. What differs between stateful filtering and a stateless ACL?
+4. A policy object says allow, but application traffic fails. What evidence matters?
+5. Why verify DNS and NTP during onboarding?
+6. What should a deployment readiness review include?
+7. A management dashboard shows no data. What should be investigated before modifying the firewall?
+8. How do you validate a frontend/API/database segmentation policy?
+
+### Answer checkpoints
+
+1. They manage/orchestrate fabric or distributed-service policies and visibility; forwarding and enforcement occur in supported dataplane components.
+2. Restrict workload-to-workload access to intended flows, including east-west traffic; validate enforcement at attachment points.
+3. Stateful filtering can use session/connection context; a stateless rule matches packet conditions without relying on session state.
+4. Effective group/VRF, rule matching, path and connection/flow evidence; configuration alone is insufficient.
+5. Management discovery, name resolution and trustworthy correlated timestamps can depend on them.
+6. Compatible product/release, entitlements, compute/storage, management reachability, HA/backup, acceptance and recovery.
+7. Telemetry time, permissions, collector/integration health, connectivity and retention; lack of observation is not proof of packet loss.
+8. Document allowed and denied flows, observe both in an authorized test, correlate with rule logs and application service health.
 
 ## Key terms and phrases
 
@@ -104,8 +146,8 @@ The exam description includes AMD Pensando PSM integration and monitoring. Verif
 | [Source of truth](#domain-2) | Current authoritative HPE documentation for a specific supported fact. |
 | [Interoperability](#domain-1) | Supported operation between named products and versions. |
 | [Policy verification](#domain-3) | Evidence that observed traffic matches intended policy. |
-| [Current objective map](#domain-1) | HPE-published task scope; detailed weights are not exposed on the checked page. |
-| [Assessment weight](#domain-1) | Percentage assigned by HPE to a published domain; not available here. |
+| [Current objective map](#domain-1) | HPE-published task scope; seven weights appear in the November 2026 revision. |
+| [Assessment weight](#domain-1) | Percentage assigned by HPE to a published preparation area; see dated map. |
 | [Product scope](#domain-1) | The bounded tasks and concepts named by the issuer for this certification. |
 | [Change window](#domain-2) | Approved time for a planned device change. |
 
