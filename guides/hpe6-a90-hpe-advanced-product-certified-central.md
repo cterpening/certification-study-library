@@ -13,20 +13,23 @@ upcoming_change_checked: 2026-12-23
 
 # HPE Advanced Product Certified, HPE Aruba Networking Central Study Guide
 
-> **Independent AI-assisted resource — limited guide, review required.** HPE identifies a Central certification and exam. The current checked exam page’s detailed objective table is empty, so this guide uses only the stated role/course summary and explicitly marks the scope gap.
+> **Independent AI-assisted resource — limited guide, review required.** HPE identifies a Central certification and exam. The earlier checked exam page had no objective table; a separately located revision-3 PDF gives a broad weighted module split, but its date footer is invalid and detailed current task coverage remains unverified.
 
 > **About related items:** A `Related item:` callout adds useful product context beyond HPE’s published objective wording; it is not an additional exam claim.
 
 **Credential mapping:** The provider path lists “Advanced Product Certified, HPE Networking Central,” with no public path code. HPE maps the credential to HPE6-A90. Current exam description emphasizes managing, monitoring and optimizing wired networks with Central; HPE’s credential summary also mentions wireless.
 
-**Scope gap:** HPE’s checked page lists no objective rows or weights. Preparation references include Network Management with Central, Managing Wired Networks with Central and Introduction to AOS-10, all Rev. 25.41. These course references support a bounded learning route but do not replace the missing exam objective map.
+**Scope gap:** the revision-3 preparation PDF supplies three broad module weights; its invalid date footer and missing detailed tasks mean neither a current effective date nor a complete objective map is established. Course Rev. 25.41 labels are training revisions, not exam effective dates.
 
 ## Objective map
 
-| Published scope | Weight | Boundary |
+**December 31 source check:** [HPE exam preparation PDF](https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A90#page=1). Revision 3 PDF has an invalid date footer (January 0001); it shows 50 questions, 90 minutes and 70% pass score. Treat as dated-revision evidence, not confirmed current effective date. The map below summarizes that revision; recheck the latest issuer release and candidate route.
+
+| Published preparation area in revision 3 | Weight | Study focus |
 |---|---:|---|
-| Managing, monitoring and optimizing wired networks with Central | Not published | Exam description summary; no detailed current domains or weights exposed. |
-| Wired and wireless Central management | Not published | Credential summary includes both; exact exam split remains unknown. |
+| Network management with Central | 34% | Inventory, management scope, status and operational evidence. |
+| Managing wired networks with Central | 33% | Wired configuration, monitoring, change and troubleshooting. |
+| Introduction to AOS-10 | 33% | Supported architecture, client connectivity and operational context. |
 
 ## Study guide
 
@@ -48,18 +51,55 @@ The exam description points to managing, monitoring and optimizing wired network
 
 ### Wireless context {#domain-3}
 
-The credential summary spans wired and wireless management, but the current exam page does not expose the assessment’s detailed wireless scope or weighting.
+The credential summary spans wired and wireless management; the AOS-10 module in the PDF does not expose a separate wired/wireless subtask or weight breakdown.
 
 **Original scenario:** A user cannot connect to a WLAN. Distinguish Central visibility, access-point state, RF/client association, authentication and routed reachability.
 
 **Related item:** Client troubleshooting should follow the endpoint journey from radio to application.
 
+## Applied study and worked examples
+
+### Understand the management context before acting
+Central associates managed devices with an account and authorized management context. Inventory, site/group membership, entitlement, assigned roles, last contact and device software matter when interpreting what a user sees. Compare device health with client/service health; a device may be registered and online while an access VLAN, upstream route or policy is wrong. A missing widget may reflect permission, product capability, license, telemetry lag or absence of connected equipment. Do not infer that changing a dashboard will change the appropriate network.
+
+### Wired management and troubleshooting
+Use an approved change record: current state, intended template or configuration, affected devices, expected outcomes, validation, rollback and decision authority. Group or template-level changes can affect many devices; determine inheritance and scope first. A site reports all clients in one floor switch cannot reach the application. Compare switch power/link health, local client status, VLANs, trunk/tagging, IP addressing, DHCP/ARP, gateway routes and authorization. A management uplink can remain reachable even if the user path is broken. Observe link utilization, errors, drops, and client service experience over comparable intervals before and after a change. Distinguish a configuration push from acceptance of the intended outcome.
+
+### AOS-10 and the client journey
+AOS-10 refers to a particular HPE Aruba networking architecture and release family. Check whether the intended deployment uses supported access points, gateways and Central management; a wireless device's connectivity can depend on RF, association, authentication, authorization, DHCP, routing, DNS and app reachability. An SSID is a wireless network name, not proof of successful admission or segmentation. If association is successful and DHCP fails, do not immediately blame RF; inspect authorization/VLAN, address setup and gateway path. If many clients on the same AP lose service, compare shared wired/power and telemetry conditions. Confirm explicit role and supported configuration before making changes, and validate an authorized denied path as well as permitted client access. The revision-3 PDF maps three broad preparation modules, not a complete subtask inventory. No Central tenant or lab was used.
+
 ## Readiness check
 
-- Confirm the current HPE6-A90 exam description and note that detailed objective rows remain unavailable in the checked version.
+- Compare current HPE6-A90 scope with the revision-3 module summary and verify any detailed objective updates.
 - Separate the credential’s broad wired/wireless description from the exam’s wired-focused summary.
 - Treat course Rev. 25.41 as preparation context, not a current exam baseline.
 - Identify account, license, device and Central-version assumptions before relying on a workflow.
+
+## Scenario checks and exam distinctions
+
+Original study scenarios, not vendor exam items.
+
+### Knowledge checks
+
+1. Central shows a device online but users cannot reach a service. What does this prove?
+2. What should precede a group-level configuration change?
+3. One view is missing from Central. What may account for it?
+4. Association succeeds but IP setup fails. Which scope should be checked?
+5. Why compare utilization and error data across comparable time windows?
+6. How do you judge a configuration push's success?
+7. What distinction applies to AOS-10 architecture and Central?
+8. Can the revision-3 PDF establish current effective exam date?
+
+### Answer checkpoints
+
+1. Management contact only. Check client access, VLAN, address/gateway, routes and policy.
+2. Confirm affected scope, inheritance, approval, baseline, expected outcome and recovery path.
+3. Role, entitlement, supported device/release, data availability or telemetry timing.
+4. Authentication/authorization, VLAN assignment, DHCP and routed path, plus observed client state.
+5. Avoid attributing workload changes or transient effects to a configuration change.
+6. Verify applied state, authorized client/service behavior and rollback/acceptance criteria, not just push completion.
+7. AOS-10 is a networking architecture/software family; Central provides supported management and visibility. Verify specific integration.
+8. No. Its invalid date footer prevents that conclusion; use the published high-level module split as revision evidence and verify live.
 
 ## Key terms and phrases
 
@@ -90,7 +130,7 @@ The credential summary spans wired and wireless management, but the current exam
 | [License boundary](#domain-1) | Entitlement that controls feature access. |
 | [Role-based access](#domain-1) | Permissions assigned to a user based on management role. |
 | [Course revision](#domain-1) | Version of a training course, not an exam blueprint. |
-| [Objective weight](#domain-1) | Percentage assigned to an exam domain; not published in the checked page. |
+| [Objective weight](#domain-1) | Percentage assigned to a preparation area; see revision-3 module split above. |
 | [Exam summary](#domain-1) | High-level intent statement that does not expose complete tasks. |
 | [Wired optimization](#domain-2) | Improving wired operations based on observed needs and constraints. |
 | [Client evidence](#domain-3) | Observations from an endpoint used to verify its access path. |
