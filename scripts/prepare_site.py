@@ -18,6 +18,7 @@ from build_guide_diagram import build_diagram, guide_lines
 from study_material import exam_context
 from knowledge_checks import OPT_IN_EXAMS, PRIORITY_VENDORS, render_knowledge_checks
 from voucher_notices import load_notices, render_notices
+from guide_intro_cleanup import VENDORS as CLEANUP_VENDORS, clean_intro, load_cleanup
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -729,6 +730,8 @@ def render_guide_start(exam: dict[str, object], markdown: str) -> str:
         else ""
     )
 
+    checked_label = "Latest recorded blueprint check" if exam.get("vendor_id") in CLEANUP_VENDORS else "Blueprint checked"
+
     return f"""<section class="guide-start" aria-labelledby="guide-start-heading">
   <div class="guide-start__heading">
     <div>
@@ -738,7 +741,7 @@ def render_guide_start(exam: dict[str, object], markdown: str) -> str:
     <a class="guide-start__report" href="{escape(issue_url, quote=True)}">Report an issue with {escape(code)}</a>
   </div>
   <div class="guide-start__facts">
-    <div><span>Blueprint checked</span><strong>{escape(str(exam['blueprint_last_checked']))}</strong></div>
+    <div><span>{checked_label}</span><strong>{escape(str(exam['blueprint_last_checked']))}</strong></div>
     <div><span>Review state</span><strong>{escape(review_label)}</strong>{review_detail}</div>
     <div><span>Guide-only active reading</span><strong>{escape(active_reading_estimate(markdown))}</strong></div>
   </div>
@@ -813,9 +816,12 @@ def render_ab100_knowledge_checks(markdown: str) -> str:
 
 
 def prepare_guide_markdown(markdown: str, exam: dict[str, object],
-                           voucher_notices: list[dict] | None = None) -> str:
+                           voucher_notices: list[dict] | None = None,
+                           intro_cleanup: dict | None = None) -> str:
     """Add generated discovery metadata and navigation to a published guide copy."""
 
+    original_markdown = markdown
+    markdown = clean_intro(markdown, exam, intro_cleanup or {})
     lines = markdown.splitlines()
     if not lines or lines[0] != "---":
         raise ValueError(f"Guide {exam['code']} is missing front matter")
@@ -836,7 +842,7 @@ def prepare_guide_markdown(markdown: str, exam: dict[str, object],
         raise ValueError(f"Guide {exam['code']} is missing its visible disclosure")
     insertion = disclosure.end()
     notice = render_notices(exam, voucher_notices or [])
-    start = (notice + "\n\n" if notice else "") + render_guide_start(exam, markdown)
+    start = (notice + "\n\n" if notice else "") + render_guide_start(exam, original_markdown)
     markdown = markdown[:insertion] + "\n" + start + "\n\n" + markdown[insertion:]
     # Objective-map links use stable #topic-N targets, while Markdown's
     # automatic heading slugs also include the topic title. Add explicit
@@ -1639,6 +1645,7 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
             )
 
     notices_by_exam = load_notices(root, exams)
+    intro_cleanup = load_cleanup(root, exams)
     audio_codes = write_index(root, docs_dir, exams, PUBLIC_DOCUMENTS)
     published_sources: list[str] = []
     for exam in exams:
@@ -1648,7 +1655,7 @@ def prepare_site(root: Path = ROOT, build_dir: Path | None = None) -> dict[str, 
         destination.parent.mkdir(parents=True, exist_ok=True)
         guide_markdown = source.read_text(encoding="utf-8")
         destination.write_text(
-            stage_case(root, docs_dir, exam, prepare_guide_markdown(guide_markdown, exam, notices_by_exam.get(str(exam["code"]), [])),
+            stage_case(root, docs_dir, exam, prepare_guide_markdown(guide_markdown, exam, notices_by_exam.get(str(exam["code"]), []), intro_cleanup),
                        audio_codes), encoding="utf-8"
         )
         published_sources.append(relative_path)

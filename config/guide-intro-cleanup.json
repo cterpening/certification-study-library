@@ -1,0 +1,783 @@
+{
+  "schema_version": 1,
+  "guides": {
+    "GH-100": {
+      "intro_sha256": "9e673e9d541141d9c396b0306d8ceb129e4511f310568850a42aff5393c5cea1",
+      "archive": [],
+      "promote": [
+        1
+      ],
+      "replacements": {
+        "0": "> **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-100) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "1": "**Current baseline:** Skills measured as of July 2026<br>\n**Upcoming blueprint change:** None announced on the official study guide at the recorded check.<br>\n**Official source:** [GH-100 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-100)"
+      }
+    },
+    "GH-200": {
+      "intro_sha256": "f9f8c57699eec1a7f172726b1e39bcc41822f5244c28ec8a45665964c4a5f121",
+      "archive": [],
+      "promote": [
+        1
+      ],
+      "replacements": {
+        "0": "> **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-200) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "1": "**Current baseline:** Skills measured as of January 2026<br>\n**Upcoming blueprint change:** None announced on the official study guide at the recorded check.<br>\n**Official source:** [GH-200 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-200)"
+      }
+    },
+    "GH-300": {
+      "intro_sha256": "1e8c0f9fa4f0c7d5bf1636aea9cbf12ea1c4c15193cc5c87fa9e73b7ded7f285",
+      "archive": [],
+      "promote": [],
+      "replacements": {
+        "0": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "GH-500": {
+      "intro_sha256": "0a17a3334a9f3770f298ee932f7b69e26c222f990f25f7228e172215010c46bc",
+      "archive": [],
+      "promote": [
+        1
+      ],
+      "replacements": {
+        "0": "> **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-500) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "1": "**Current baseline:** Skills measured as of July 2026<br>\n**Upcoming blueprint change:** None announced on the official study guide at the recorded check.<br>\n**Official source:** [GH-500 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-500)"
+      }
+    },
+    "GH-600": {
+      "intro_sha256": "58029830b1797df13cb36f1dc7b8544ed6c6a5b839ec0032f0c1cf21dab5f226",
+      "archive": [],
+      "promote": [
+        1
+      ],
+      "replacements": {
+        "1": "**Current baseline:** Published skills outline (July 2026)\n**Upcoming blueprint change:** None separately announced; check the current Microsoft Learn study guide before booking.\n**Credential status:** [GitHub Certified: Agentic AI Developer](https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/)"
+      }
+    },
+    "GH-900": {
+      "intro_sha256": "9ffd6def056c824cf32dc60ee034cfbca7d7f4c06eb8b187b01d5ca7fda5959e",
+      "archive": [],
+      "promote": [
+        1
+      ],
+      "replacements": {
+        "0": "> **Independent AI-assisted resource — SOURCES + OBJECTIVES CHECKED; HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "1": "**Current baseline:** Skills at a glance as of January 2026<br>\n**Upcoming blueprint change:** None announced on the official study guide at the recorded check.<br>\n**Official source:** [GH-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900)<br>\n**Primary certification alignment:** GitHub Foundations (GH-900)<br>\n**Secondary benefit:** The GitHub platform knowledge assumed by GitHub Copilot (GH-300)"
+      }
+    },
+    "AB-100": {
+      "intro_sha256": "1b7e7e922f800ca9076a17829d97a65aa3461c5b2f64d529148b84800d761a5a",
+      "archive": [
+        0,
+        1,
+        2,
+        8
+      ],
+      "promote": [
+        4
+      ],
+      "replacements": {
+        "3": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "4": "**Current English outline:** November 16, 2026. Plan 35–40%, design 30–35%, deploy 20–25%; 74 detailed tasks.<br>\n**Next English outline — January 11, 2027:** Five tasks have wording changes; no tasks were added or removed, and weights are unchanged. Use the November outline for earlier English appointments, and the [January outline and change log](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100#change-log) on or after January 11. Check appointment language; localized updates may follow later. [Official exam page](https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-100/).<br>\n**Official source:** [AB-100 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100)",
+        "5": "> **Credential title and award requirement:** Microsoft now lists **Agentic AI Business Solutions Architect Expert**. The exam code remains AB-100. Passing the exam and earning the credential are separate: the existing associate-certification prerequisite still needs to be satisfied. Check the [current credential page](https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/) for accepted prerequisites; a name change does not establish a new exam."
+      }
+    },
+    "AB-210": {
+      "intro_sha256": "f0036757b5cf4cc44dc67120e27808f1065b56ebd9284f58a3319c64053fed75",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210) now lists these skills. **VERIFY CURRENT** for other languages. The recorded check covers scope, with full technical and human review pending.<br>\n**Lifecycle.** The [credential page](https://learn.microsoft.com/en-us/credentials/certifications/d365-sales-ai-consultant-associate/) lists a 120-minute assessment with Pearson VUE scheduling and no longer shows the earlier beta or delayed-scoring notice. **VERIFY CURRENT** for appointment language and result timing. The listing does not establish an exact general availability date.<br>\n**Transition:** AB-210 replaced the retired MB-280 credential in [Microsoft partner skilling changes](https://learn.microsoft.com/en-us/partner-center/announcements/2026-july). This partner mapping does not make the objectives identical; use the AB-210 course and blueprint for its current scope.<br>\n**Official source:** [AB-210 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-210)"
+      }
+    },
+    "AB-250": {
+      "intro_sha256": "54522d5e395986feb8b57846caad7346ac4262f2db0367996b75527e1dc9ea5f",
+      "archive": [
+        0,
+        5
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250) now lists these skills. **VERIFY CURRENT** for other languages. The recorded check covers scope, with full technical and human review pending.<br>\n**Lifecycle:** The [Dynamics 365 Contact Center AI Engineer Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-contact-center-ai-engineer-associate/) lists a 120-minute exam in seven languages. **VERIFY CURRENT:** Microsoft now lists a Practice Assessment through AI Skills Navigator; sign-in is required to launch it. The public [credential page](https://learn.microsoft.com/en-us/credentials/certifications/d365-contact-center-ai-engineer-associate/) establishes availability. The signed-in assessment and its questions were not accessed.<br>\n**Transition:** Microsoft added AB-250 to partner skilling after MB-240 retired, but [explicitly says it is not a direct replacement](https://learn.microsoft.com/en-us/partner-center/announcements/2026-july).<br>\n**Official source:** [AB-250 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-250)"
+      }
+    },
+    "AB-410": {
+      "intro_sha256": "18518854c02dd74b48eea80e19628baee3efbc46cbe20f6fc0ddcf6f3fbd64a9",
+      "archive": [
+        0,
+        1
+      ],
+      "promote": [
+        3
+      ],
+      "replacements": {
+        "2": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "3": "**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410) now lists these skills. **VERIFY CURRENT** for other languages. The recorded check covers scope, with full technical and human review pending.<br>\n**Lifecycle:** The 120-minute exam, currently listed in 13 languages, and [Intelligent Applications Builder Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/intelligent-applications-builder-associate/) are active. The adjacent Power Platform Functional Consultant Associate credential [retired August 31, 2026](https://learn.microsoft.com/en-us/credentials/support/credential-retirement); Microsoft's [retired-course catalog](https://learn.microsoft.com/en-us/credentials/certifications/retired-courses) names AB-410T00 as the replacement for the retired PL-200T00 course, not as a one-to-one replacement statement for every PL-200 credential outcome.<br>\n**Official source:** [AB-410 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-410)"
+      }
+    },
+    "AB-620": {
+      "intro_sha256": "c7fc66640c835592eb55fb555d6897644149a9467cedbe4fab08f0701ff71a25",
+      "archive": [
+        0,
+        1
+      ],
+      "promote": [
+        3
+      ],
+      "replacements": {
+        "2": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "3": "**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620) now lists these skills. **VERIFY CURRENT** for other languages. The recorded check covers scope, with full technical and human review pending.<br>\n**Exam state:** Active (no longer labeled beta on the credential page) as verified September 28, 2026.<br>\n**Training availability:** The official self-paced paths and three-day English AB-620T00-A course page are live as checked October 28, 2026. Provider delivery dates and availability vary; the earlier September 30 scheduled-date note is historical.<br>\n**Official source:** [AB-620 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620)"
+      }
+    },
+    "AB-650": {
+      "intro_sha256": "9cccc1a67ee184f8dcbf2440d1614f1367bfa85b874d76b2db1fbd44eb266393",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-650) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "AB-730": {
+      "intro_sha256": "57b196a6600ff3f64d7874b26d924bd1ba79d4f91d74db64b75539094d317b8a",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current English baseline:** Skills measured as of October 20, 2026. Earlier objective snapshots are preserved in the review history.<br>\n**English update effective January 11, 2027.** Compare Copilot Chat, Cowork and prebuilt agents. Microsoft now uses Microsoft Copilot in the prompts and collaboration domains. The four weights stay the same. Use the [new outline](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730) for appointments from that date. Verify localized versions separately.<br>\n**Lifecycle:** The [AI Business Professional credential](https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/) and 45-minute exam are active; the credential page currently lists 13 languages. Recheck the revision date for your exam language.<br>\n**Official source:** [AB-730 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730)"
+      }
+    },
+    "AB-731": {
+      "intro_sha256": "ef258d5124bb9284a4073d710b471701585e6852f6c322209b713407a4def92f",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-731) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "AB-900": {
+      "intro_sha256": "41ac4e183f7702cd460bee9e500302fbe0288d5d4baeed08b911d1a1863c2fe6",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current English baseline:** Skills measured as of October 14, 2026. Earlier objective snapshots are preserved in the review history.<br>\n**Scope status:** October 14 is now effective English scope. The revision changes Enterprise applications terminology without changing the three domain weights. No later revision is announced on the checked study guide; verify localized appointment scope separately.<br>\n**Official source:** [AB-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900)"
+      }
+    },
+    "AI-103": {
+      "intro_sha256": "babff3d93b07c8e134ae7ec96efe59f2422d7b29ab6ab34e21b7227a8018c021",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "AI-200": {
+      "intro_sha256": "30e0b0f4a65293fe06e8e4ac2e0f4f36216d07fc2005062ecb1887753c84e8f3",
+      "archive": [
+        0,
+        3
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current English outline.** Both the overview and detailed heading give data management 25–30%. All 27 detailed tasks remain. Microsoft shows an October 30 page update and supplies no effective date for this edition.<br>\n**Upcoming blueprint change:** No later revision announced on the official study guide checked October 28, 2026; localized exam updates may lag English.<br>\n**Lifecycle status:** Active; no retirement or replacement was announced on the official pages checked.<br>\n**Exam page:** [Azure AI Cloud Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/) · 120-minute assessment · 13 languages on the page checked; course-language availability is separate.<br>\n**Official course:** [AI-200T00 Develop AI cloud solutions on Azure](https://learn.microsoft.com/en-us/training/courses/ai-200t00) · five instructor-led days; 12 course languages.<br>\n**Practice (checked December 20, 2026):** The credential page also lists this option. The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200) advertises a Practice Assessment through AI Skills Navigator with sign-in. The assessment itself was not opened or tested. The September 28 observation of unavailability is historical. Use the [exam sandbox](https://aka.ms/examdemo) for interface familiarity."
+      }
+    },
+    "AI-300": {
+      "intro_sha256": "5eff4ff96ba8dec29cef9b19b67b29c37659d278eee13f2a373f80c111694535",
+      "archive": [
+        0,
+        3
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "AI-500": {
+      "intro_sha256": "aac6ff6d2a37d61fa6a5bdf3bdc53356eeac837be2a8df8f6240edec4c41e9cd",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-500) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "AI-901": {
+      "intro_sha256": "be0437806de8b6302cda8d27e018c2e54c1a7aba914c034cc9bb48ec313ab1b9",
+      "archive": [
+        0,
+        4
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of April 15, 2026<br>\n**Upcoming blueprint change:** None announced on the official study guide at the recorded check. Current detailed objective text is unchanged.<br>\n**Official source:** [AI-901 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901)"
+      }
+    },
+    "AZ-104": {
+      "intro_sha256": "3e3c939038597825390b18d5e78d7646262752d34c44da3353bdd782d704aaca",
+      "archive": [
+        0,
+        4
+      ],
+      "promote": [
+        1,
+        3
+      ],
+      "replacements": {
+        "2": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "AZ-120": {
+      "intro_sha256": "f3d7760f159d0f7fd058e08e2df68b4cffffafc202155b32747e7f1623258661",
+      "archive": [
+        0,
+        1
+      ],
+      "promote": [
+        3
+      ],
+      "replacements": {
+        "2": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "AZ-140": {
+      "intro_sha256": "46febb2b28d33a6cba7b1abcd4c5c0910ced3c4e92a60b9e09727c6147f0a4e0",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of July 20, 2026<br>\n**Upcoming blueprint change:** None announced on the official study guide at the recorded check. Current detailed objective text is unchanged.<br>\n**Certification lifecycle:** Active; no retirement or replacement is announced on the [official credential page](https://learn.microsoft.com/en-us/credentials/certifications/azure-virtual-desktop-specialty/) as of September 28, 2026.<br>\n**Official source:** [AZ-140 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140)"
+      }
+    },
+    "AZ-305": {
+      "intro_sha256": "2d2c956ec4d6fec4091a5f85a4f0ecd918bdd9b209ba0fa9d4a8527c53ac0a1c",
+      "archive": [
+        0,
+        3
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of April 17, 2026<br>\n**Upcoming blueprint change:** None announced on the official study guide at the recorded check. Current detailed objective text is unchanged.<br>\n**Certification prerequisite:** Azure Administrator Associate is required for the Azure Solutions Architect Expert certification; it is not a prerequisite merely to sit AZ-305.<br>\n**Official source:** [AZ-305 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305)"
+      }
+    },
+    "AZ-400": {
+      "intro_sha256": "d5f7b3936f48ac1519f1ed5650b0e71198466392dbdf410e3ad98dd8df8d9941",
+      "archive": [
+        0,
+        3
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of July 27, 2026<br>\n**Upcoming blueprint change:** None announced on the official study guide at the recorded check. Current detailed objective text is unchanged.<br>\n**Certification lifecycle.** AZ-400 and [DevOps Engineer Expert](https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/) retire February 1, 2027. Microsoft identifies AZ-401 as the successor route for the separate Agentic DevOps Engineer Expert award. Check its additional exam requirement. [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-03.md#az-400).<br>\n**Credential prerequisite — checked October 28, 2026:** The [DevOps Engineer Expert profile](https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/) still accepts Azure Administrator Associate or Azure Developer Associate. [Azure Developer Associate and its renewal assessment are retired](https://learn.microsoft.com/en-us/credentials/certifications/azure-developer/), with July 31, 2026 recorded in the [retirement list](https://learn.microsoft.com/en-us/credentials/support/credential-retirement). New candidates can use the currently offered Azure Administrator Associate route; holders of an earlier Developer credential should verify its accepted status with Microsoft. Do not infer that an AI/cloud developer replacement is automatically an accepted prerequisite or that this retires AZ-400.\n**Official source:** [AZ-400 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400)"
+      }
+    },
+    "AZ-401": {
+      "intro_sha256": "4b2b3ee3987e6a79aa2968c6db46d8d8b60d9e97a5d58ae9d1f87f254d1f0afb",
+      "archive": [
+        0
+      ],
+      "promote": [],
+      "replacements": {}
+    },
+    "AZ-700": {
+      "intro_sha256": "34e1acedc848fd17f8c63a232f45bf34463dc9c496def234f95ecc885e5d76fc",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-700) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of July 27, 2026<br>\n**Upcoming blueprint change:** None announced on the official study guide at the recorded check. Current detailed objective text is unchanged.<br>\n**Official source:** [AZ-700 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-700)"
+      }
+    },
+    "AZ-800": {
+      "intro_sha256": "06a200b5feec43c4bf9753ac6edd8af2df0ab7321f0f9c28c5dcd5d06e7c8559",
+      "archive": [
+        0
+      ],
+      "promote": [
+        1,
+        3
+      ],
+      "replacements": {
+        "3": "**Archived outline:** Skills measured as of January 21, 2026<br>\n**Upcoming blueprint change:** None tracked for the retired exam; the accepted objective snapshot is archived.<br>\n**Certification lifecycle:** AZ-800 and AZ-801 are retired. New learners should use AZ-802; no automatic transition credit or individual credential status is inferred.<br>\n**Course lifecycle:** The AZ-800T00/AZ-801T00 courseware retired September 30, 2026; Microsoft identifies AZ-802T00 as successor training.<br>\n**Official sources:** [AZ-800 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-800) · [exam page](https://learn.microsoft.com/en-us/credentials/certifications/exams/az-800/) · [retirement list](https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams) · [replacement credential](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-administrator-associate/)"
+      }
+    },
+    "AZ-801": {
+      "intro_sha256": "c065dbb59169ff35ca78dde851c516eea7b211630339afa7fbe79ed11aaccb04",
+      "archive": [
+        0,
+        1
+      ],
+      "promote": [
+        2,
+        4
+      ],
+      "replacements": {
+        "4": "**Archived outline:** Skills measured as of October 6, 2025<br>\n**Upcoming blueprint change:** None tracked for the retired exam; the accepted objective snapshot is archived.<br>\n**Certification lifecycle:** AZ-800 and AZ-801 are retired. New learners should use AZ-802; no automatic transition credit or individual credential status is inferred.<br>\n**Course lifecycle:** The AZ-800T00/AZ-801T00 courseware retired September 30, 2026; Microsoft identifies AZ-802T00 as successor training.<br>\n**Blueprint discrepancy:** The canonical study guide assigns **15–20%** to high availability and **15–20%** to monitoring/troubleshooting. At verification time, the separate exam page displayed **10–15%** and **20–25%** respectively. This guide uses the canonical study guide because it is the objective source monitored by this library; budget flexibly and recheck both pages before scheduling.<br>\n**Official sources:** [AZ-801 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-801) · [exam page](https://learn.microsoft.com/en-us/credentials/certifications/exams/az-801/) · [retirement list](https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams) · [replacement credential](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-administrator-associate/)"
+      }
+    },
+    "AZ-802": {
+      "intro_sha256": "84a680b87f398bda2953e5de17e4915c25386aaa18888126c2d6ad65b140d6b6",
+      "archive": [
+        0
+      ],
+      "promote": [
+        4
+      ],
+      "replacements": {
+        "3": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-802) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "AZ-900": {
+      "intro_sha256": "df3fb1fab7f874369139fd5e001ac362236e13c20997ecc992a1b06ab6e61c41",
+      "archive": [
+        0,
+        4
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of July 20, 2026<br>\n**Upcoming blueprint change:** None announced on the official study guide at the recorded check. Current detailed objective text is unchanged.<br>\n**Official source:** [AZ-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900)"
+      }
+    },
+    "DP-300": {
+      "intro_sha256": "bb78886fc5c37a7febe8215056a4b5fd135458b6b5a6f7f4ecde82cb9a194cd1",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of October 27, 2026.<br>\n**Scope notes:** The October 27 English outline is now the accepted teaching baseline. Its Always Encrypted objective says secure enclaves rather than specifically VBS enclaves; domain weights are unchanged. Compare the enclave, attestation, driver and migration options supported by the actual SQL platform. Earlier April objective bytes and dated reviews remain archived. No later revision is announced on the checked official page.<br>\n**Lifecycle status:** Active; no retirement or replacement was announced on the official pages checked.<br>\n**Exam page:** [Azure Database Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/) · 100-minute assessment · ten exam languages · annual renewal for the earned role-based certification.<br>\n**Official course:** [DP-300T00 Implement scalable database solutions using Azure SQL](https://learn.microsoft.com/en-us/training/courses/dp-300t00) · four instructor-led days.<br>\n**Practice routing — VERIFY CURRENT (December 20, 2026):** The [credential page](https://learn.microsoft.com/en-us/credentials/certifications/azure-database-administrator-associate/) routes Practice Assessment to AI Skills Navigator with sign-in. No assessment was launched or its question content inspected. Recheck the vendor launch route before relying on an older direct link below; a practice result does not establish coverage of another exam code.<br>"
+      }
+    },
+    "DP-420": {
+      "intro_sha256": "3ae82203032b28e0dc31c66727cc7c6cb5bda8ace240290ce5ad368f9dbcf767",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-420) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of October 6, 2026; the current three-domain outline is accepted.<br>\n**Scope notes:** The October 6 outline governs current preparation. Database development is 40–45%, secure/optimized deployment 30–35%, and AI/analytics 20–25%. The old July domain organization below is retained as a labeled foundation, not current exam weighting. The live study guide still contains future-tense transition copy; the effective-date heading and credential notice are recorded separately. Historical objective bytes and review records are preserved.<br>\n**Lifecycle status:** Active. The credential changed to **Azure Cosmos DB AI Developer Associate** on October 6, 2026; DP-420 remains the exam code. See the [official credential notice](https://learn.microsoft.com/en-us/credentials/certifications/azure-cosmos-db-developer-specialty/).<br>\n**Exam page:** [Azure Cosmos DB AI Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-cosmos-db-developer-specialty/) · 100-minute assessment · annual renewal.<br>\n**Official course:** [DP-420T00 Build AI applications with Azure Cosmos DB](https://learn.microsoft.com/en-us/training/courses/dp-420t00) · four instructor-led days.<br>\n**Practice routing — VERIFY CURRENT (December 20, 2026):** The [credential page](https://learn.microsoft.com/en-us/credentials/certifications/azure-cosmos-db-developer-specialty/) routes Practice Assessment to AI Skills Navigator with sign-in. No assessment was launched or its question content inspected. Recheck the vendor launch route before relying on an older direct link below; a practice result does not establish coverage of another exam code.<br>"
+      }
+    },
+    "DP-600": {
+      "intro_sha256": "e6206656805750a3f767a28995bd7112936cc32f420408af968f72f234249088",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of October 19, 2026<br>\n**Scope notes:** The October 19 English outline is now accepted. The revision capitalizes Visual query editor differently; domain weights and the other extracted objectives are unchanged. No later revision is announced on the checked official page.<br>\n**Official source:** [DP-600 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600)\n**Practice routing — VERIFY CURRENT (October 28, 2026):** The [credential page](https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/) routes Practice Assessment to AI Skills Navigator with sign-in. No assessment was launched or its question content inspected. Recheck the vendor launch route before relying on an older direct link below; a practice result does not establish coverage of another exam code.<br>"
+      }
+    },
+    "DP-700": {
+      "intro_sha256": "79238f0fd19e2c9bd1aae2775ee49458fe8b9d80ac347f65faf992d86248dfc0",
+      "archive": [
+        0
+      ],
+      "promote": [
+        1,
+        3
+      ],
+      "replacements": {
+        "2": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "3": "**Current baseline:** Skills measured as of October 19, 2026<br>\n**Scope notes:** The October 19 English outline is now accepted. The revision uses Eventstream/Eventhouse terminology; domain weights and the other extracted objectives are unchanged. No later revision is announced on the checked official page.<br>\n**Official source:** [DP-700 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700)\n**Practice routing, checked November 20, 2026.** The [credential page](https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/) routes Practice Assessment to AI Skills Navigator with sign-in. No assessment was launched or its question content inspected. Microsoft labels the older Learn assessment legacy and no longer updates it; a practice result does not establish coverage of another exam code.<br>"
+      }
+    },
+    "DP-750": {
+      "intro_sha256": "612d152de1890b3659a56a3795ebae7f591da28f2deb6904af74e9880d35d193",
+      "archive": [
+        0
+      ],
+      "promote": [
+        1,
+        3
+      ],
+      "replacements": {
+        "2": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "3": "**Current baseline:** Skills measured as of October 19, 2026. The March teaching snapshot is preserved in the objective archive.<br>\n**Scope notes:** The accepted English revision uses Declarative Automation Bundles and Databricks CLI terminology, and removes deletion vectors from the clustering-strategy objective. Domain weights are unchanged. Deletion vectors remain useful technical context, not a clustering strategy. <br>\n**English update effective January 14, 2027.** The revised outline names Genie One instructions for data discovery and compares managed with external tables. Practice identifying who manages storage and what happens to the files if you drop the table. Use the [new outline](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750) for appointments from that date. Verify localized versions separately.<br>\n**Lifecycle status:** Active; no retirement or replacement was announced on the official pages checked.<br>\n**Exam page:** [Azure Databricks Data Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/implementing-data-engineering-solutions-using-azure-databricks/) · 120-minute assessment · ten listed languages: English, Japanese, Simplified and Traditional Chinese, Korean, German, French, Italian, Brazilian Portuguese and Spanish. Recheck language-specific revision timing when booking.<br>\n**Official course:** [DP-750T00 Implement data engineering solutions using Azure Databricks](https://learn.microsoft.com/en-us/training/courses/dp-750t00) · four instructor-led days.<br>\n**Practice:** Microsoft’s Practice Assessment is on [AI Skills Navigator](https://aiskillsnavigator.microsoft.com/en-us/certifications/microsoft-certified-associate/azure-databricks-data-engineer); sign-in is required to launch it."
+      }
+    },
+    "DP-800": {
+      "intro_sha256": "710ff1f7a7463e0325d9faf66d82c205287aa46e1b0d57131f4b65d3f94431b9",
+      "archive": [
+        0
+      ],
+      "promote": [
+        1,
+        3
+      ],
+      "replacements": {
+        "2": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "3": "**Current baseline:** Skills measured as of October 19, 2026.<br>\n**Scope notes:** The October 19, 2026 English outline is the accepted current scope. The revised outline uses columnstore and Copilot naming and ANN versus KNN terminology. CES remains in the general data-change objective but is omitted from the embedding-maintenance-method bullet; these are separate scope observations. Domain weights are unchanged. Recheck localized appointment timing separately.<br>\n**Lifecycle status:** Active; no retirement or replacement was announced on the official pages checked.<br>\n**Exam page:** [Microsoft Certified: SQL AI Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/developing-ai-enabled-database-solutions/) · 120-minute assessment · ten listed languages: English, Japanese, Simplified and Traditional Chinese, Korean, German, French, Italian, Brazilian Portuguese and Spanish. Check language-specific revision timing when booking.<br>\n**Official course:** [DP-800T00 Develop AI-enabled database solutions](https://learn.microsoft.com/en-us/training/courses/dp-800t00) · three instructor-led days.<br>\n**Practice:** Microsoft's free Practice Assessment is on [AI Skills Navigator](https://aiskillsnavigator.microsoft.com/credentials/cert-f7c226fff388981b97e2bafd239786aba2d62e74bf8e3d50b04d341899bd55f4); sign-in is required to launch it."
+      }
+    },
+    "DP-900": {
+      "intro_sha256": "e3604fe29ae23c6fa595a41f0380a31b2203a3a9b5473aad56091e99f83a4021",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "MB-230": {
+      "intro_sha256": "68a0582644d126792024f177e5a62f51f0d95355fd3ccb27f36361d7f10397c0",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-230) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of March 11, 2026.<br>\n**Upcoming blueprint change:** None announced on the official study guide at the recorded check. Current detailed objective text is unchanged.<br>\n**Edition check, December 20, 2026.** The credential page shows a November 3 update. The study guide still uses the March 11, 2026 outline and all 50 detailed tasks match the accepted snapshot.<br>\n**Lifecycle:** The [Dynamics 365 Customer Service Functional Consultant Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-customer-service-v3/) is active. The exam is 100 minutes, available in seven languages, lists no retirement date, and links a free Practice Assessment. Renewal is every 12 months; the direct practice endpoint returned no substantive text in this review.<br>\n**Official source:** [MB-230 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-230)"
+      }
+    },
+    "MB-310": {
+      "intro_sha256": "62ba006d140c3fa1ce249322984403c27ce49c9e824ce8f1ccddf0c61060c5ec",
+      "archive": [
+        0,
+        3
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-310) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "MB-330": {
+      "intro_sha256": "01c31e119f9579cb948f246a31348ea3b429b89f5bc67d2f09a3f161aa70f65c",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-330) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of October 21, 2026.<br>\n**Scope notes:** The October 21, 2026 English outline is the accepted current scope. The current exact outline is mapped to the teaching, including Planning Optimization. The earlier June snapshot used condensed manual wording; a larger extracted bullet count does not by itself prove every bullet is a newly added capability. Domain weights remain unchanged. Recheck localized appointment timing separately.<br>\n**Lifecycle.** The [Dynamics 365 Supply Chain Management Functional Consultant Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-functional-consultant-supply-chain-management/) and MB-330 retire February 1, 2027. The successor, AB-330, currently has its own beta outline and scheduling. [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-05.md#mb-330).<br>\n**Freshness note:** The current October 21 outline governs preparation; June 2025 scope and earlier appointment guidance are historical. Recheck current Planning Optimization, warehouse mobile, Copilot and product-specific behavior independently of the exam-date change.<br>\n**Official source:** [MB-330 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-330)"
+      }
+    },
+    "MB-500": {
+      "intro_sha256": "15110dce78d0f7d2828456ee448ae09b70cb64dfe121d1d24efa1c4b6c63f682",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500) now lists these skills. **VERIFY CURRENT** for other languages. The recorded check covers scope, with full technical and human review pending.<br>\n**Lifecycle:** The [Finance and Operations Apps Developer Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-finance-and-operations-apps-developer-associate/) is active. The exam is 100 minutes, offered in English and Japanese, lists no retirement date, and links a free Practice Assessment. Renewal is every 12 months; the direct practice endpoint returned no substantive body during this review.<br>\n**Platform transition:** Current objectives explicitly include Unified Developer Experience (UDE) environments in Power Platform admin center and the Implementation portal. Treat older LCS/VM-only instructions as context and verify current ownership for each environment action.<br>\n**Official source:** [MB-500 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500)"
+      }
+    },
+    "MB-800": {
+      "intro_sha256": "64ba1875122ddd0c5009993c9ae8132c9efbec33b7bd9e40c79247610debc1da",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800) now lists these skills. **VERIFY CURRENT** for other languages. The recorded check covers scope, with full technical and human review pending.<br>\n**Lifecycle:** The [Business Central Functional Consultant Associate credential](https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-functional-consultant-associate/) is active, renews every 12 months, and has no announced retirement. The exam is 100 minutes, is offered in eight languages, and has a free Practice Assessment.<br>\n**Recent blueprint change:** The June 2026 update removed the standalone integration objective, added Copilot and agent setup, substantially revised core setup/basic operations, increased operations weighting, and added inventory transactions. Older courses remain useful only after this gap check.<br>\n**Official source:** [MB-800 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800)"
+      }
+    },
+    "MB-820": {
+      "intro_sha256": "6625c676bcb662c4dcb32768c9a1bdfab037d38cf2d7b3f733754c3384062d28",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {}
+    },
+    "MD-102": {
+      "intro_sha256": "105240b2ffec0c7c776d169c1450cdd54b105d3b848bae54514165888eb7baa5",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of October 27, 2026.<br>\n**Scope notes:** The October 27, 2026 English outline is the accepted current scope. The revision clarifies Android work-profile ownership and current Windows Backup, Microsoft Tunnel VPN Gateway, Microsoft 365 apps, Apple Business Manager, Managed Google Play and Remediations wording. It corrects local-administrator-password terminology; weights are unchanged. Recheck localized appointment timing separately.<br>\n**Exam:** 100 minutes; seven exam languages; annual certification renewal. The official instructor-led course is five days."
+      }
+    },
+    "MS-102": {
+      "intro_sha256": "593625e1e8629256cf8f6dc11706b37e1defc9da751804a87c7217c1edaa6714",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-102) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "MS-700": {
+      "intro_sha256": "abbda97ad17620424c1fae189f0216e5fd4759b651945300d0ac059cae64eb62",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-700) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of October 27, 2026.<br>\n**Scope notes:** The October 27, 2026 English outline is the accepted current scope. The revision uses Teams Network planner, Teams Advisor and Teams admin center naming. These changes do not create a new weighted domain. Recheck localized appointment timing separately.<br>\nThe [deep-review report](../docs/research/2026-09-28-ms-700-deep-review.md) records the evidence and limitations. The credential page lists **100 minutes** and seven exam languages; do not use a practice vendor’s question count as a promise about the exam."
+      }
+    },
+    "MS-721": {
+      "intro_sha256": "1ace3fc90764c5cbeb7a8c8c9b3bd9404a3e0d7bc1c980eba6e2a37343c83c47",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-721) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current English baseline:** Skills measured as of October 29, 2026.<br>\n**Scope notes.** Identify which meeting features require Teams Premium or Microsoft 365 Copilot, plan appointments with Teams, and assign policies to groups. The live edition matches the October 29 outline previously mapped here. [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-04.md#ms-721).<br>\n**Official source:** [MS-721 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-721)"
+      }
+    },
+    "PL-300": {
+      "intro_sha256": "ed4e379611050a1cbe4750485567400064cfe9c4e66f00fa3ffcebcd0cbe2000",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of April 20, 2026<br>\n**Upcoming blueprint change:** None announced on the official study guide at the recorded check. Current detailed objective text is unchanged.<br>\n**Official source:** [PL-300 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300)"
+      }
+    },
+    "PL-400": {
+      "intro_sha256": "b7b9724cb4845452f811fc589750787ad6236f16061a391eb93c5c89a681609c",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-400) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "PL-900": {
+      "intro_sha256": "c7a694140ca040477d97dfa250658687b303cbba4cb039a1a11f0efbad08cf70",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**English outline effective December 18, 2026.** The [official study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900) now lists these skills. **VERIFY CURRENT** for other languages. The recorded check covers scope, with full technical and human review pending.<br>\n**Official source:** [PL-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900)"
+      }
+    },
+    "SC-100": {
+      "intro_sha256": "65ba980f31f70dd3a95d62828b56dc0cbb5421e321c307fec8500f089d56737a",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of October 21, 2026.<br>\n**Exam state:** Active; the official exam page lists no retirement date.<br>\n**Scope notes:** The October 21, 2026 English outline is the accepted current scope. The revision expands SOAR as security orchestration, automation, and response and uses Microsoft 365 Copilot naming. Domain weights are unchanged. Recheck localized appointment timing separately.<br>\n**Localized exams:** Microsoft says localized versions normally follow the English update by approximately eight weeks; verify the language version before scheduling.<br>\n**Official source:** [SC-100 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100)"
+      }
+    },
+    "SC-200": {
+      "intro_sha256": "6a67a3c8862368e06899b5b1264c1866023cf559645d0f6fb96accf76d06bc31",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2,
+        3
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of October 21, 2026.<br>\n**Exam state:** Active; the official credential page lists no retirement date.<br>\n**Scope notes:** The October 21, 2026 English outline is the accepted current scope. The collection objective now explicitly names Azure activity logs. Keep control-plane activity, resource logs and their collection mechanisms distinct. Domain weights are unchanged. Recheck localized appointment timing separately.<br>\n**Localized exams:** Microsoft says localized versions normally follow the English update by approximately eight weeks; verify your language version before scheduling.<br>\n**Platform transition:** Microsoft says Sentinel in the Azure portal stops being supported after March 31, 2027. Learn the unified Microsoft Defender portal experience and understand where current Azure-portal workflows still differ. **VERIFY CURRENT** before planning a migration.<br>\n**Official source:** [SC-200 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200)"
+      }
+    },
+    "SC-300": {
+      "intro_sha256": "7583bd7a9088460275f1603e271b8f39254eeef7681cbecb4f1728795985d7e3",
+      "archive": [
+        0
+      ],
+      "promote": [
+        4,
+        2,
+        3
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of October 28, 2026.<br>\n**Exam state:** Active; the official credential page lists no retirement date.<br>\n**Scope notes:** The October 28, 2026 English outline is the accepted current scope. The revision removes OAuth 2.0 tokens from the authentication-method list, uses current Global Secure Access names, and says emergency access accounts. Token/protocol knowledge remains useful foundation. The official authentication/access weighting conflict is retained. Recheck localized appointment timing separately.<br>\n**Published weighting discrepancy:** The study guide's “Skills at a glance” assigns authentication and access management 25–30%, while its detailed heading says 20–25%. Both published values remain visible; this guide does not choose one as authoritative. **VERIFY CURRENT** before allocating study time.<br>\n**Localized exams:** Microsoft says localized versions normally follow the English update by approximately eight weeks; verify your language version before scheduling.<br>\n**Official source:** [SC-300 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300)"
+      }
+    },
+    "SC-401": {
+      "intro_sha256": "16a0e4ad84fcf95e76ca9bae30383daf9fc1ab645cb94d5365be197a631df168",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of October 28, 2026.<br>\n**Exam state:** Active; the credential page lists no retirement date.<br>\n**Scope notes:** The October 28, 2026 English outline is the accepted current scope. The revision distinguishes labels for Teams/Groups/SharePoint containers from labels for Power BI items. An earlier review treated the credential page’s October 14 metadata update as a conflicting scope date. The current credential page does not make a separate October 14 effective-scope announcement; the study-guide heading states October 28. Keep page-update metadata and objective-effective dates distinct. No new weighting is inferred. Recheck localized appointment timing separately.<br>\n**Practice Assessment:** Use the [Practice Assessment on AI Skills Navigator](https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/) through the credential page. Microsoft no longer updates the legacy Learn assessments.<br>\n**Official source:** [SC-401 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401)"
+      }
+    },
+    "SC-500": {
+      "intro_sha256": "437747112218d17d1bc17506eaedb5d5b49f8225087340c7b84930ee90a20aaf",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "SC-900": {
+      "intro_sha256": "1674cfcf142cbf5f21fad1e9773a90010d0a8e92a22f698dd88a36ca113d2c17",
+      "archive": [
+        0
+      ],
+      "promote": [
+        2
+      ],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
+        "2": "**Current baseline:** Skills measured as of October 21, 2026.<br>\n**Scope notes:** The October 21, 2026 English outline is the accepted current scope. The revised identity objective names workload identities, and the threat-intelligence objective uses Microsoft Threat Intelligence. Study service principals and managed identities as well as agent identities; weights are unchanged. Recheck localized appointment timing separately.<br>\n**Official source:** [SC-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900)"
+      }
+    },
+    "MO-110": {
+      "intro_sha256": "9e0b031c12ed31e1030822361ca0b8db2a4bad1811f75ec8943e3b84dff42840",
+      "archive": [
+        0
+      ],
+      "promote": [],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/mos-word-associate-m365-apps/) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "MO-111": {
+      "intro_sha256": "36d6fef7344eb59e758c5b3ea8632d6608265a54e72df962eea302d7d9ccdafd",
+      "archive": [
+        0
+      ],
+      "promote": [],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/mos-word-expert-m365-apps/) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "MO-210": {
+      "intro_sha256": "587449a21dcb421a8f5c1c8c4d8bf90f6e4ed07e678083021a41cb2fb65a12e4",
+      "archive": [
+        0
+      ],
+      "promote": [],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-associate-m365-apps/) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "MO-211": {
+      "intro_sha256": "aa617875bcfdb2c7edaba470470f41ac9e5d689dc26c3b9fac559ca21907d612",
+      "archive": [
+        0
+      ],
+      "promote": [],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-expert-m365-apps/) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    },
+    "MO-310": {
+      "intro_sha256": "62a283ffd11648047038ebc0eafca2d4f6dabbf478c41912aacddde5e2686a54",
+      "archive": [
+        0
+      ],
+      "promote": [],
+      "replacements": {
+        "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/mos-powerpoint-associate-m365-apps/) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide."
+      }
+    }
+  }
+}

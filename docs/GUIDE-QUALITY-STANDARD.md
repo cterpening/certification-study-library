@@ -88,6 +88,19 @@ verified dates simply because the site rebuilt or a different section changed.
 Advance a check date only when the corresponding source and scope were
 actually checked.
 
+For the initial Microsoft, Microsoft Office and GitHub presentation cleanup,
+`config/guide-intro-cleanup.json` records exact reviewed introduction hashes,
+the earlier source paragraphs that belong in a closed review-history note,
+and the current outline/transition paragraphs to promote. The published copy
+keeps the authoritative scope, upcoming effective dates, current cautions,
+retirement status and original historical evidence accessible. Authored
+teaching guides and their last-verified dates are untouched. If an introduction
+changes on a later refresh, the builder conservatively falls back to its
+authored wording; re-evaluate or remove its cleanup record after verifying the
+new introduction. Do not blindly regenerate a hash to accept a changed scope
+or move a newly announced effective date into historical notes. Other vendors
+adopt the standard during their normal refreshes.
+
 ## Scenario checks and exam distinctions
 
 Use the AB-100 pattern as the standard when creating or substantively refreshing a guide. Near the end of the teaching material, before **Key terms and phrases** and **Places to learn**, add **Scenario checks and exam distinctions** when there is enough verified content. Within that section, use **Knowledge checks**, worked **Answer checkpoints**, a distinctions table when meaningful, and a readiness checklist. Existing guides may preserve their numbered headings and anchors; this is a study experience standard, not a forced renumbering.
