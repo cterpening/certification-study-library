@@ -72,6 +72,38 @@ Monitoring trends, analytics and policy can reveal change or capacity pressure. 
 - Identify platform-series, release, license and interoperability facts that need current validation.
 - Describe a troubleshooting sequence without presenting untested production commands.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Issuer role covers enterprise switching across branch, edge and core. Current official course describes dynamic segmentation; versioned PDF unavailable through source reader, prior objective snapshot retained. [Issuer source](https://certification-learning.hpe.com/tr/datacard/Exam/HPE7-A08). The following synthetic exercises are original learning aids, not actual exam questions.
+
+**Multi-site operations scenario.** A fictional branch has redundant uplinks and a campus core uses routed interfaces. Define failure domains before selecting a redundant topology. Avoid extending a VLAN across sites solely for convenience; identify broadcast scope, routing boundaries, failover requirements and supported features. Trace north-south and east-west paths, determine which telemetry proves the selected behavior and capture pre/post-change evidence. In a change review, include compatibility, dependency, ownership, coordination window and rollback conditions. For policy-driven segmentation, document identity class and allowed/denied flow; never infer policy from reachability alone.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. All branch users lose WAN access while local switching works. Where should diagnosis focus first?
+2. A redundant topology shares one upstream power source. Is it independent?
+3. A routing neighbor is up but a required prefix is missing. Which evidence is needed?
+4. A segmentation change reduces reachability for a business app. How should you isolate it?
+5. A second site is connected to a stretched Layer 2 domain. Why review its design?
+6. After an upgrade, a dashboard reports green. What validates the change?
+
+### Answer checkpoints
+
+1. The common routed WAN path, gateway and routing/transport dependencies rather than unrelated endpoints.
+2. No; map physical failure domains and test a supported alternate path.
+3. Advertised/received routes, route selection and policies, plus actual forwarded path.
+4. Compare identity/role, applied policy and exact flow before and after, then path and application state.
+5. The broadcast/failure domain expands; evaluate routing boundaries, resilience and legitimate mobility needs.
+6. Baseline-comparable user traffic, redundant path behavior, policy checks and operational telemetry.
+
+### Readiness checklist
+
+- Explain the role and required behavior before choosing a feature.
+- Identify the relevant layer, failure domain and authorized test scope.
+- Validate current platform documentation and supported combinations before hands-on work.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

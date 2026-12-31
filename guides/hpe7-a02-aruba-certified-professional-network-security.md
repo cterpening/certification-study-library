@@ -44,6 +44,38 @@ Use the current credential and exam pages to confirm exam identity and any chang
 - Keep the old version 3 outline visibly historical until HPE confirms whether it still applies.
 - Separate course preparation from the exam contract and from tested product behavior.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** Issuer role describes intermediate Zero Trust, ClearPass authentication/context, role mapping, policies and Device Insight. The versioned PDF was not readable; do not infer weights. [Issuer source](https://certification-learning.hpe.com/tr/datacard/Exam/HPE7-A02). The following synthetic exercises are original learning aids, not actual exam questions.
+
+**Identity-driven access case.** Model three endpoint types: managed employee laptop, guest and noninteractive printer. For each, define available identity signals, expected authentication path, permitted services and behavior for unknown or failed authentication. Separate authentication (who/what), authorization (what may happen), and enforcement (where policy is applied). In a synthetic ClearPass case, capture the request context, matched mapping, resulting enforcement and observed permitted/denied tests. Device visibility is evidence, not automatically authorization. Account for certificate expiry, network connectivity to required services and a narrowly defined failure policy. No real access-control change is needed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A user successfully authenticates but receives an unexpected guest role. Which policy stages should be examined?
+2. How should an unknown noninteractive endpoint be handled?
+3. A certificate expires and many otherwise healthy managed clients cannot connect. Which distinction matters?
+4. Device Insight learns a new device type. Is that alone permission to reach sensitive resources?
+5. A policy allows authenticated employee traffic to a service. How would you demonstrate least privilege?
+6. The policy manager record shows a permitted role but traffic is blocked. What should be investigated?
+
+### Answer checkpoints
+
+1. Context, role mapping and enforcement decisions, then the network device's received/applied result.
+2. Apply approved restricted enrollment/unknown-device policy rather than inventing identity or granting broad trust.
+3. Authentication dependency failure versus general network connectivity; validate certificate/time/trust.
+4. No; classification contributes context, but authorization/enforcement must be explicitly defined.
+5. Test intended success, unrelated access denial and the corresponding enforced role/policy evidence.
+6. Confirm the enforcement result reached the correct device and inspect downstream path and policies.
+
+### Readiness checklist
+
+- Explain the role and required behavior before choosing a feature.
+- Identify the relevant layer, failure domain and authorized test scope.
+- Validate current platform documentation and supported combinations before hands-on work.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

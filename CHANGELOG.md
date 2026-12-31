@@ -1,3 +1,4 @@
+- December 31, 2026: Expanded eight HPE Aruba Networking paths with role-specific design, troubleshooting and 48 original scenario checks; retained objective snapshots and public-source limitations.
 - December 31, 2026: Deepened ten active NetApp guides with 62 original scenario checks and role-specific practice, retaining the FlexPod and E-Series source caveats and existing review states.
 - December 31, 2026: Expanded eight active F5 guides with 47 original scenario checks and 52 total closed answer reveals, preserving OSS-only NGINX scope, the five-exam BIG-IP pathway and current source gaps; F5 LTM held pending confirmed availability.
 - December 31, 2026: Began a best-effort depth pass across minimum-band guides; expanded nine Confluent, VMware and Zscaler guides with 68 original scenario checks and closed answer reveals. Kept unavailable Confluent objectives and ZDXA source gap explicit; retained existing review states and dates.
