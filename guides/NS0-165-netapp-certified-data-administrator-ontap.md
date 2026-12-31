@@ -137,6 +137,44 @@ Align a synthetic client-latency spike with volume and network metrics. Why coul
 
 For each case, identify the platform and SVM boundary, map the protocol path, state the recovery target, name the security question and the documentation needed to answer it, and cite a measurement that supports the performance diagnosis. Use a disposable and authorized ONTAP environment for any operational exercise. Do not treat this selected practice set as a substitute for the issuer's full current skill outline.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** The issuer still lists eight public domains for administering ONTAP; exact platform features and scheduling details remain version-specific. [Issuer scope](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/ontap-data-administration/). The following original synthetic exercises are learning aids, not actual exam questions or evidence of a newly validated full guide.
+
+**Runbook mental model.** An ONTAP cluster manages nodes and physical/virtual resources; storage virtual machines define logical data-service context; logical volume, LUN or object configuration defines the exposed storage; networking and protocol-specific authorization determine which client can consume it. Always trace identity and traffic from the client to the intended resource. A reachable management endpoint is not proof the data path works. Use the existing ONTAP references for precise release steps.
+
+For a fictional storage incident, compare similar workloads and time windows and preserve authorized evidence before a change. Protection, availability, security hardening and performance are separate design outcomes. A test plan should prove an authorized access success, a prohibited access denial, appropriate recovery and meaningful performance evidence. **VERIFY CURRENT:** exact versions, supported configurations and commands; no live cluster was accessed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A logical SVM is visible but an app cannot mount a file share. What must be checked beyond management visibility?
+2. A volume has capacity but one path fails. What does the administrator need to establish?
+3. A backup exists on a source failure domain. Why might recovery be incomplete?
+4. A host requests encrypted storage but only client network traffic is encrypted. Which distinction matters?
+5. A new host requires different protocol support. What should be verified before applying a configuration?
+6. Latency rises after a new workload is added. How should the administrator investigate?
+7. A role can manage every storage service but the user only needs to inspect one. What control principle applies?
+8. A thin-provisioned design shows ample logical allocation but physical space is growing rapidly. Why monitor both?
+
+### Answer checkpoints
+
+1. The intended SVM data interface and route, protocol/share/export configuration, client identity and file permission.
+2. Actual protocol/client path health and authorization, storage state and affected scope; capacity does not establish connectivity.
+3. Availability/protection copies may share failure risk. Confirm independent recovery, retained point and restore evidence.
+4. Encryption in transit and at rest are separate requirements. Verify appropriately supported configuration for each.
+5. Exact supported platform/ONTAP/host version, protocol, connectivity and access/security scope.
+6. Compare same-window per-workload, host, network and storage measurements, errors and resource demand; avoid assigning causation from timing alone.
+7. Least privilege: scope role/resource and permitted actions; verify access without granting broad mutation rights.
+8. Logical reservations/allocation and actual physical consumption have different risks. Validate growth, protection overhead and alerting before making capacity commitments.
+
+### Readiness checklist
+
+- Identify the applicable objective, product and version boundary.
+- Separate configuration intent from observed behavior and test both expected success and expected denial/failure.
+- For a live task, use exact current product documentation and an approved disposable environment.
+
 ## Key terms and phrases
 
 ### Terms: Security

@@ -87,6 +87,40 @@ These first-party pages support bounded product context only, not exam scope. **
 
 Choose one realistic scenario from each published domain. For each, submit a one-page decision record with: assumptions; chosen approach and rejected alternative; dependency/compatibility evidence; expected success signal; failure/rollback path; and the exact source/version checked. Score yourself on traceability and evidence, not memorized commands. Do not use production systems for unreviewed practice.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** The public page title/body and five task domains describe implementation and administration, but its intro still incorrectly names Design Specialist. The prior identity caveat stands; do not overwrite the exam code or present the conflicting names as aliases. [Issuer scope](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/flexpod-implementation-administration-specialist/). The following original synthetic exercises are learning aids, not actual exam questions or evidence of a newly validated full guide.
+
+**Component-to-service dependency map.** For a synthetic FlexPod host profile, record compute identity, boot method, network attachment, storage target/mapping, switch path, and expected management ownership. Separate discovery of a physical server from a successful configured service profile and boot. SAN boot success requires the intended storage/host/fabric relationships, not just power-on. Refer to the existing [supported versus validated configurations](https://docs.netapp.com/us-en/flexpod/fp-def/dc-tech-spec_supported_versus_validated_flexpod_configurations.html) for exact platform baselines.
+
+**Maintenance and handoff.** Capture before/after versions, fabric and storage paths, backup/rollback, approved workload impact and verification results. For a failed boot, start with scoped evidence, no destructive resets. **VERIFY CURRENT:** platform release and supported upgrade order; fictional paper design only.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A discovery inventory has physical models but omits firmware and optics. What is incomplete?
+2. A UCS profile is assigned, but a host cannot reach its expected boot device. What should you trace?
+3. A management tool displays all hardware as present. Is application readiness proven?
+4. An upgrade would change only one component from the validated combination. What evidence gates it?
+5. A host works on one fabric but not the other. What should support collect?
+6. An implementation is complete but no recovery or ownership notes are delivered. What does handoff require?
+
+### Answer checkpoints
+
+1. Current compatibility evidence. Gather exact versions, connectivity and component data before configuration.
+2. Profile and boot configuration, initiator identity, fabric/target path, storage mapping and appropriate host settings; verify supported choices.
+3. No. Validate the configured service paths, storage/boot, network, application and failure cases.
+4. Current support matrix for the entire combination and a documented upgrade/rollback plan; do not rely on outdated CVD scope.
+5. Compare intended vs observed identity, switch paths, storage mapping and health on both fabrics, and isolate the failure.
+6. Version/inventory, intended roles and access, validation, support boundaries, recovery steps and accountable owner.
+
+### Readiness checklist
+
+- Identify the applicable objective, product and version boundary.
+- Separate configuration intent from observed behavior and test both expected success and expected denial/failure.
+- For a live task, use exact current product documentation and an approved disposable environment.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

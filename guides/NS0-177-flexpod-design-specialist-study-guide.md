@@ -76,6 +76,40 @@ These first-party pages support bounded product context only, not exam scope. **
 
 Choose one realistic scenario from each published domain. For each, submit a one-page decision record with: assumptions; chosen approach and rejected alternative; dependency/compatibility evidence; expected success signal; failure/rollback path; and the exact source/version checked. Score yourself on traceability and evidence, not memorized commands. Do not use production systems for unreviewed practice.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** The public FlexPod Design detail page still lists design, networking, security and tools; the issuer does not establish a universal version baseline. [Issuer scope](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/flexpod-design-specialist/). The following original synthetic exercises are learning aids, not actual exam questions or evidence of a newly validated full guide.
+
+**Workload-to-design sizing.** Consider a fictional workload needing 384 GiB of memory after a single compute node failure. Four identical hosts each have 160 GiB usable memory before reservations. After one fails, 480 GiB remains, giving 96 GiB arithmetic headroom. This is illustrative, not a product sizing recommendation. Validate CPU/NUMA, memory reservations, I/O, storage/network throughput and failure domain conditions with current tools. A supported component list is not proof of an end-to-end validated design. The [FlexPod supported versus validated configuration reference](https://docs.netapp.com/us-en/flexpod/fp-def/dc-tech-spec_supported_versus_validated_flexpod_configurations.html) describes the distinction.
+
+**Multitenancy design record.** For two synthetic tenants, map compute, storage and network boundaries, identities, administrative roles and independent remediation paths. Compare redundant links with actual independent failure domains. **VERIFY CURRENT:** exact CVD/NVA, model, firmware and support status; no live sizing tool or system was exercised.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. Four hosts provide 160 GiB usable each; one fails and demand is 384 GiB. What is arithmetic headroom, ignoring overhead?
+2. A substitute switch is individually supported but not in the selected validated configuration. Is the original CVD proof for the new design?
+3. Two links share the same upstream chassis. Do they necessarily represent independent failure domains?
+4. Two tenants share a management service. What else is needed to show isolation?
+5. A design meets peak CPU needs but does not account for data protection or storage I/O. What is missing?
+6. Which evidence should accompany a component selection recommendation?
+
+### Answer checkpoints
+
+1. 3 × 160 − 384 = 96 GiB. It is not proof of failover; validate reservations, placement and dependencies.
+2. No. It covers its named combination. Confirm the changed design's overall support and validation evidence.
+3. No. Trace physical dependency and power/upstream path; redundancy count alone is not independence.
+4. Role, resource access and network/storage boundaries, audit evidence, and appropriate positive/negative tests.
+5. End-to-end workload performance, growth, protection and failure requirements; sizing one component is insufficient.
+6. Exact model/version, relevant compatibility matrix and validated reference or documented support deviation, plus workload requirements.
+
+### Readiness checklist
+
+- Identify the applicable objective, product and version boundary.
+- Separate configuration intent from observed behavior and test both expected success and expected denial/failure.
+- For a live task, use exact current product documentation and an approved disposable environment.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

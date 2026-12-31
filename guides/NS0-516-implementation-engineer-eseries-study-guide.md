@@ -111,6 +111,40 @@ These first-party pages support bounded product context only, not exam scope. **
 
 Choose one realistic scenario from each published domain. For each, submit a one-page decision record with: assumptions; chosen approach and rejected alternative; dependency/compatibility evidence; expected success signal; failure/rollback path; and the exact source/version checked. Score yourself on traceability and evidence, not memorized commands. Do not use production systems for unreviewed practice.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** The public E-Series implementation page still publishes nine domains. The event catalog contains an ambiguous code-to-role row elsewhere; retain original E-Series mapping and verify actual scheduling before buying. [Issuer scope](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/implementation-engineer-eseries/). The following original synthetic exercises are learning aids, not actual exam questions or evidence of a newly validated full guide.
+
+**Block storage layout and host path.** In a fictional E-Series design, select an appropriate supported storage organization before creating volumes, then map approved host access and validate operating-system multipath. SANtricity System Manager and Unified Manager address management; host network and fabric requirements are separate. Compare physical hardware, logical storage organization, volume/host mapping and service health instead of assuming a visible volume is redundant. The published issuer scope names DDP and volume groups; the exact choice depends on supported product, workload and recovery constraints.
+
+Capture synthetic I/O and expected alert, path failure evidence, and return to healthy state in a paper test. **VERIFY CURRENT** supported controller/drive, cabling, host protocol, software and security; no live configuration or downgrade performed.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A volume is created but not visible to a host. What layers should be inspected?
+2. A user sees two storage paths but both use the same vulnerable network component. Is independent resilience established?
+3. A design chooses a volume group or dynamic disk pool without workload/protection criteria. What should precede selection?
+4. A management interface responds but host I/O is unavailable. What is the diagnostic distinction?
+5. An implementation handoff includes a screenshot but omits version and host configuration. What makes it usable?
+6. Why must alerts and data protection features be tested rather than merely enabled?
+
+### Answer checkpoints
+
+1. Correct host/volume mapping, identity and target/network connectivity, then supported host driver/multipath state.
+2. No. Map failure domains and verify supported independent connectivity and actual path behavior.
+3. Expected I/O, capacity, failure/recovery and supported options for the precise model/release; distinguish the two organization concepts.
+4. Management plane vs client data path; inspect host, fabric/network, mapping and storage health independently.
+5. Exact supported inventory, intended storage and paths, access, validated tests, monitoring, rollback and owner information.
+6. Configuration is not outcome evidence. Verify expected notifications/protective behavior and a recoverable copy appropriate to the workload.
+
+### Readiness checklist
+
+- Identify the applicable objective, product and version boundary.
+- Separate configuration intent from observed behavior and test both expected success and expected denial/failure.
+- For a live task, use exact current product documentation and an approved disposable environment.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

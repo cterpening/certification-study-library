@@ -83,6 +83,40 @@ These first-party pages support bounded product context only, not exam scope. **
 
 Choose one realistic scenario from each published domain. For each, submit a one-page decision record with: assumptions; chosen approach and rejected alternative; dependency/compatibility evidence; expected success signal; failure/rollback path; and the exact source/version checked. Score yourself on traceability and evidence, not memorized commands. Do not use production systems for unreviewed practice.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** The issuer's five public domains cover deployment, protection, automation, troubleshooting and operations. Hybrid Cloud Administrator remains recommended, not a formal prerequisite in the visible description. [Issuer scope](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/implementation-engineer/). The following original synthetic exercises are learning aids, not actual exam questions or evidence of a newly validated full guide.
+
+**Dependency-first hybrid cloud implementation.** Build a paper plan for moving a fictional workload from an on-premises storage endpoint to an approved cloud location. Record network path and DNS, identities, compatible storage/service, data access semantics, transfer/protection and target operations. Provisioning discovery and service availability are not equivalent to app connectivity or data consistency. For automation, use planned identity scope and idempotent/reconcilable operations; separate inputs, actual provisioned state and the intended handoff.
+
+For protection, specify source/destination, recovery point and time, retention and restore test rather than equating a replication status with the ability to recover. Use the product references already mapped above; **VERIFY CURRENT** provider, service, feature, role and release. No actual tenant or chargeable resource used.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A cloud storage endpoint is provisioned but the app cannot connect. Where should implementation evidence focus?
+2. A replicated target exists, but the recovery time objective has not been tested. Is DR accepted?
+3. An automation retry times out after a target was already provisioned. What is the safer workflow?
+4. A hybrid transfer is slow, but one dashboard shows adequate capacity. What signals help distinguish cause?
+5. A test/dev team needs a data copy without access to extra production content. What should you design?
+6. After deployment, what does the handoff need beyond a successful provisioning status?
+
+### Answer checkpoints
+
+1. Check permitted network/DNS/route, identity authorization, protocol and endpoint configuration from the approved workload path.
+2. No. Validate a restore/cutover exercise, application consistency, recovery time and retained recovery points.
+3. Read actual state, correlate operation/resource identity and reconcile missing actions; avoid blindly creating duplicates.
+4. Source and target rates/health, network throughput/errors, credentials, service constraints and workload context for the same interval.
+5. Narrow authorized dataset, location, identities, retention, protection and tested access controls; keep data governance explicit.
+6. Validated data/app path, configuration/inputs, owners, monitoring, operational limitations, recovery and permitted rollback evidence.
+
+### Readiness checklist
+
+- Identify the applicable objective, product and version boundary.
+- Separate configuration intent from observed behavior and test both expected success and expected denial/failure.
+- For a live task, use exact current product documentation and an approved disposable environment.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

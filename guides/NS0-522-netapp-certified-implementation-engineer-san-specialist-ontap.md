@@ -52,6 +52,40 @@ Separate zoning, host discovery, initiator mapping, path health and application 
 
 Design a fictional two-fabric ONTAP SAN for two Linux hosts with distinct workload owners. Show the host initiators, supported adapter/OS lookup, SVM, LUN/igroup mapping and expected multipath view. List the exact compatibility checks still required in IMT. Use only a diagram and fictional identifiers; perform no zoning or storage changes.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** The issuer still publishes assessment, SAN concepts, implementation/configuration, and testing/troubleshooting scopes, with NCDA required. Confirm the exact scheduling record and compatibility independently. [Issuer scope](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/implementation-engineer-san-specialist/). The following original synthetic exercises are learning aids, not actual exam questions or evidence of a newly validated full guide.
+
+**Separate visibility, permission and path redundancy.** In a synthetic dual-fabric FC design, each host initiator must have an appropriate supported physical path to target interfaces, permitted fabric zoning, correct storage mapping, and host multipath configuration. Map the initiator/target identifiers and storage recipient. For iSCSI use the appropriate IP path and initiator identifier; for NVMe use supported namespace and subsystem concepts rather than blindly reusing SCSI LUN assumptions. The [ONTAP SAN configuration reference](https://docs.netapp.com/us-en/ontap/san-config/index.html) and [host multipathing reference](https://docs.netapp.com/us-en/ontap/san-config/host-support-multipathing-concept.html) explain the release-specific behaviors.
+
+**Acceptance test.** Verify authorized discovery, expected paths, permitted workload access, controlled loss of a path and recovery evidence, then validate data integrity. Do not perform fabric disruption or host rescans on a production system. **VERIFY CURRENT** host OS, adapters, firmware, protocol and deployed ONTAP release in the compatibility matrix.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A host sees a LUN but only one fabric path is presented. Is redundancy acceptance complete?
+2. A host can reach a target but cannot see the correct LUN. Which other boundary is needed?
+3. A team is replacing FC with iSCSI. Can it copy WWPN zoning to the IP design unchanged?
+4. A design uses a new adapter not verified with the ONTAP and OS release. What should gate implementation?
+5. A planned migration has valid target connectivity but no verified recoverable copy or rollback. Is it ready?
+6. An NVMe design is described solely with mapped SCSI LUNs. What needs reconsideration?
+
+### Answer checkpoints
+
+1. No. Verify intended initiator/target connectivity, zoning, mapping, and host multipath state for all required supported paths.
+2. Check target/storage configuration and the authorized mapping between the initiator identity and the LUN; connectivity alone is insufficient.
+3. No. The transport, connectivity/identity and supported host configuration differ. Use current protocol-specific guidance and IMT.
+4. Match the exact model, firmware, driver, OS and storage release in the interoperability evidence; resolve deviations first.
+5. No. Define protection, application/data-consistency validation, change window and rollback before migration.
+6. The chosen protocol and supported storage constructs; verify NVMe subsystem/namespace, host attachment, multipath and target requirements.
+
+### Readiness checklist
+
+- Identify the applicable objective, product and version boundary.
+- Separate configuration intent from observed behavior and test both expected success and expected denial/failure.
+- For a live task, use exact current product documentation and an approved disposable environment.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

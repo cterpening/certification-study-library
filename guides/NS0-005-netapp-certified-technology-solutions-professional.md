@@ -49,6 +49,40 @@ Compare the stated recovery, mobility, security and consumption goals. A recover
 
 A fictional organization needs block storage for a database, object access for retained reports, a second-site recovery copy, and the ability to shift some analytics to a cloud environment. Produce a one-page comparison of the required protocols, data-protection objective, mobility direction, product family and unresolved support-matrix questions. Cite current issuer documentation; do not choose hardware or estimate production capacity from this exercise.
 
+## Applied study decisions
+
+**Public scope recheck, December 31, 2026:** The public role page still shows Infrastructure 25%, Data Storage Software 37%, and Intelligent Data Infrastructure 38%; no new delivery terms or exact exam code were obtained. [Issuer scope](https://www.netapp.com/support-and-training/netapp-learning-services/certifications/certified-technology-solutions/). The following original synthetic exercises are learning aids, not actual exam questions or evidence of a newly validated full guide.
+
+**Compare the required data interface, not just capacity.** A database that expects a block device, a department that expects shared file access, and an archival service that expects object operations have different client contracts. In a fictional portfolio design, label E-Series and SANtricity as a block-storage family, ONTAP as the storage OS with supported file/block and other capabilities, and StorageGRID as the object-storage family. Do not assume all products offer the same protocol or data services. Use [NetApp documentation](https://docs.netapp.com/) to check the exact product and release.
+
+**Recovery versus consumption.** High availability addresses service interruptions; replication copies data between defined endpoints; backup enables recovery of a retained point; mobility changes data placement; consumption describes commercial use. A 20-minute recovery point objective means acceptable data loss is bounded to 20 minutes, while a 60-minute recovery time objective constrains restoration time. A faster hardware choice does not by itself achieve either. Record workload, growth, security and tested recovery before selecting the service. **VERIFY CURRENT:** product, region, compatibility and pricing.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
+
+1. A database expects a block device while an archive service expects S3 operations. Should they be selected based only on total terabytes?
+2. A company needs a retained copy from before an accidental deletion. Is HA by itself a backup policy?
+3. A recovery exercise returns service in 50 minutes and restores data from 30 minutes before the event. Requirements: RTO 60 minutes and RPO 20 minutes. Which requirement met?
+4. A new solution promises hybrid mobility. What should be documented before moving data?
+5. A storage subscription appears cheaper upfront. Does that prove lower total cost over a three-year workload?
+6. A virtualized workload's hosts have spare CPU but the storage path is saturated. Is a compute upgrade sufficient evidence of a storage solution?
+
+### Answer checkpoints
+
+1. No. Determine the required protocol and workload behavior, evaluate appropriate storage families and verify supported capabilities.
+2. No. Availability and historical recovery are separate. Define retention, recovery workflows and target evidence.
+3. RTO met (50 ≤ 60); RPO missed (30 > 20). Evaluate the actual loss interval and restoration process separately.
+4. Source/destination ownership, protocol, identity/network path, compatibility, data residency, protection, cost and cutover criteria.
+5. No. Compare consumption units, expected growth, protection, operations and support, with current terms.
+6. No. Evaluate bottleneck, I/O profile and storage/network dependencies; compute and storage capacity solve different constraints.
+
+### Readiness checklist
+
+- Identify the applicable objective, product and version boundary.
+- Separate configuration intent from observed behavior and test both expected success and expected denial/failure.
+- For a live task, use exact current product documentation and an approved disposable environment.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
