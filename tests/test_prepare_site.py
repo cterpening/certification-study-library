@@ -155,6 +155,7 @@ class SitePreparationTests(unittest.TestCase):
         self.assertNotIn("GH-999 — Example Exam", nav)
         self.assertNotIn("guides/GH-999-example.md", nav)
         self.assertIn('"Examples": "collections/examples.md"', nav)
+        self.assertIn("Exam vouchers and discounts: docs/VOUCHER-OPPORTUNITIES.md", nav)
         self.assertIn("Partner learning journeys:", nav)
         self.assertIn(
             "Frontier Transformation Engineer: docs/learning-journeys/frontier-transformation-engineer.md",
@@ -299,6 +300,7 @@ class SitePreparationTests(unittest.TestCase):
     def test_publication_allowlist_excludes_background_conversation(self) -> None:
         self.assertNotIn("docs/initialChat.md", prepare_site.PUBLIC_DOCUMENTS)
         self.assertIn("docs/AI-AUDIT.md", prepare_site.PUBLIC_DOCUMENTS)
+        self.assertIn("docs/VOUCHER-OPPORTUNITIES.md", prepare_site.PUBLIC_DOCUMENTS)
         self.assertIn("docs/SSH-DIRECT-EVIDENCE.md", prepare_site.PUBLIC_DOCUMENTS)
         self.assertIn(
             "docs/learning-journeys/frontier-transformation-engineer.md",

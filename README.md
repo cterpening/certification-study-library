@@ -10,7 +10,7 @@ The project was created by [Chris Terpening](https://www.linkedin.com/in/christo
 
 The [November 23, 2026 refresh](docs/research/2026-11-23-library-refresh.md) covers 240 certification records across 26 providers, with sources and review status for each.
 
-**Website:** [Browse the searchable study library](https://cterpening.github.io/certification-study-library/)
+**Website:** [Browse the searchable study library](https://cterpening.github.io/certification-study-library/) · [Exam vouchers and discounts](docs/VOUCHER-OPPORTUNITIES.md) (dated, source-linked offers and eligibility caveats)
 
 **December 23, 2026** — The library tracks 765 certification inventory entries and 759 published study guides across 54 providers. The generated site includes 8,035 registered public sources, and reports 460 of 759 published guide blueprints monitored. A source-backed review of provider-path gaps has dispositioned the remaining 26 unmapped rows; see the dated [catalog gap-fill audit](docs/research/2026-12-22-catalog-gap-fill-audit.md) for evidence and held entries. [Explore provider research](docs/references/README.md), [compare AI credentials](docs/partner-ai/README.md), see [recent changes](CHANGELOG.md) or review the [recurring maintenance process](docs/AUTOMATION.md#complete-recurring-maintenance-review).
 

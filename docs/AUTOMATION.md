@@ -63,6 +63,27 @@ the distinction between a matching extraction and a completed technical review.
 See the [September 27 repository review](research/2026-09-27-repository-maintenance.md)
 for the first combined evidence ledger, current updates, and remaining limitations.
 
+## Voucher watchlist
+
+The [exam voucher and discount directory](VOUCHER-OPPORTUNITIES.md) is a
+source-linked editorial list, separate from the automated exam/objective and
+source registries. Review time-limited offers at least weekly when candidates
+are open, and on or before a known deadline; stock-limited campaigns may require
+more frequent checks. Revisit standing benefits during the normal review cycle.
+
+For each candidate, open the sponsor's current public terms. Record the exact
+offer URL, checked date, amount, eligible exams and audience, restrictions, and
+claim, redemption, and exam-taking dates separately, with time zone when known.
+Distinguish advertised active, upcoming, account-dependent, closed to new
+claims, and expired offers. Never infer stock or eligibility from page
+reachability. If a claim window or stock check requires authentication, record
+that limitation rather than submitting a request. On closure or expiry, move
+the item to the closed section and keep existing-voucher deadlines where relevant.
+If the terms are no longer available, mark the offer unverified or archive it
+rather than retaining an active claim. Update the check date only for reviewed
+evidence and run normal repository and site validation before merging. Do not
+record personal voucher codes or employer-specific entitlements.
+
 ## Subagent refresh workflow
 
 The repository's [agent instructions](../AGENTS.md) request delegation for substantial

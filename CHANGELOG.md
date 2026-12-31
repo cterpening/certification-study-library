@@ -1,3 +1,4 @@
+- December 30, 2026: Added a dated exam voucher and discount directory with sponsor terms, eligibility, separate offer and exam deadlines, upcoming events, and closed promotions. Linked the directory from site navigation and the home page.
 - December 30, 2026: Expanded 5 Nutanix guides with 35 original checks and practical study distinctions; retained issuer availability and delivery caveats.
 - December 30, 2026: Expanded 10 Nutanix guides with 70 original checks and practical study distinctions; retained issuer availability and delivery caveats.
 - December 30, 2026: Expanded five Palo Alto and two Veeam guides with 56 original paired checks, recovered three published weighted datasheets, and clarified the VMCSE scheduling route. Retained accepted snapshots and review states.
