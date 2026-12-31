@@ -1,0 +1,5 @@
+# December 31, 2026 — DevOps and DevSecOps depth audit
+
+Four related thin PeopleCert/DevOps Institute guides gain original workflow, measurement, architecture and security-control examples and eight new questions each (32 total). Public [DevOps Foundation](https://www.peoplecert.org/-/media/aca28f7694e5488094737a3042a09772.ashx), [DevOps Leader](https://www.peoplecert.org/-/media/0256260BAC5E4E39B171DD9393BE8387.ashx), [DevSecOps Foundation](https://www.peoplecert.org/-/media/01D77A1AFFA74617A7CC6607AF1DD87A.ashx) sheets and the [DevSecOps Practitioner v1.1 syllabus](https://www.peoplecert.jp/doc/DOI_DSO_PRT_Syllabus_EN_v1_1.pdf) were opened December 31. The three one-page blueprints are summary scope only; retain the existing v1.1 weighted map from the public syllabus and do not claim newly verified full objective or route status.
+
+Examples teach flow, feedback, safety, control and evidence decisions; numerical values are fictional. No exam items, paid instructional text, real credentials, attacks or production changes are reproduced/performed. Preserve source-gate dates, local keys, metadata and formal review limitations.

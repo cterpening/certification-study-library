@@ -68,6 +68,17 @@ For each heading, explain the model, a decision it informs, what evidence would 
 
 [PeopleCert public topic scope](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/devsecops-foundation-3778) provides the heading; the explanation below is independent study guidance. Learning programmes use feedback to improve security capability as requirements change. Choose a learning method for the audience and risk, then check whether participants can apply the practice in their workflow.
 
+## Applied learning and worked examples
+
+### Security as early feedback and shared ownership
+DevSecOps integrates risk and security work into delivery, rather than treating a final review as the only control. Map threats to assets, trust boundaries and impacts; distinguish risk from a vulnerability and from a confirmed incident. Use threat modeling, access control, security tests and runtime monitoring to provide evidence at appropriate points. Security specialists guide risk decisions and standards, product teams own code and delivery, operations own runtime response and risk owners approve exceptions. Do not make a tool's severity label the only decision input.
+
+### Pipeline evidence and policy
+SAST examines source or code structure; software composition analysis examines dependencies and known vulnerabilities/licenses; secrets scanning identifies possible exposed credentials; DAST tests an executing application in an authorized environment. IaC and container scanning examine configuration and artifacts. An SBOM inventories components but is not proof of absence of vulnerabilities. Signing/provenance attest what artifact was built or approved; verify trust and retain evidence rather than assuming signing guarantees safe code. Map controls to applicable requirements. A finding should record artifact/version, affected component, evidence, exposure, remediation owner and decision. An exception should be scoped, authorized, expiring and tracked, not a silent bypass.
+
+### Worked value stream
+A fictional release must pass code review, build tests, dependency checks, IaC policy validation and deployment approval for a regulated workload. Move repeatable checks toward development feedback, retain required approval and evaluate actual control effectiveness. An updated component triggers a finding: verify affected version and reachable context, fix or use formal exception as permitted, rebuild and test the immutable candidate, confirm the deployed artifact and runtime evidence. Measure time-to-feedback, verified finding remediation, unresolved risk and customer outcome together; a fall in scanner counts can reflect missing coverage. No attack testing, production deployment or real secrets used.
+
 ## Applied practice
 
 Use a fictional, non-sensitive scenario. State a baseline and assumptions, choose a bounded action, define success evidence and identify a safe review or rollback condition. Do not modify production systems as part of this exercise.
@@ -82,10 +93,44 @@ Use a fictional, non-sensitive scenario. State a baseline and assumptions, choos
 
 **Answer checkpoint:** A strong answer identifies threat context, affected stakeholders, control evidence and decision ownership, then chooses a safe feedback loop. The public blueprint provides eight components; it does not publish hidden weights or a complete task list.
 
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items; calculations are fictional.
+
+### Knowledge checks
+
+1. How do a vulnerability and an incident differ?
+2. What distinguishes SAST, SCA and DAST?
+3. Does an SBOM prove a component has no vulnerabilities?
+4. What does artifact provenance establish?
+5. What belongs in a formal security exception?
+6. Why integrate security before final release?
+7. Finding counts fall after a scanner update. Does risk necessarily fall?
+8. A build passes but deployed artifact differs. What is needed?
+
+### Answer checkpoints
+
+1. A weakness versus an observed confirmed event; risk considers likelihood/impact within context.
+2. Code structure, dependency inventory/findings, and runtime application testing in authorized environments.
+3. No; inventory helps identify components and evaluate exposure.
+4. Evidence of source/build process or artifact identity; it does not guarantee safe behavior.
+5. Scope, rationale, evidence, risk owner approval, expiry, compensating controls and follow-up.
+6. Earlier actionable feedback and less late rework while retaining required governance.
+7. No; confirm coverage, configuration, unresolved exposure and outcome.
+8. Verify artifact identity, deployment traceability and effective runtime controls.
+
 ## Key terms and phrases
 
 | Term | Context |
 |---|---|
+| Threat model | Structured analysis of assets, boundaries, threats and mitigations. |
+| SAST | Static application security testing. |
+| SCA | Software composition analysis. |
+| DAST | Dynamic application security testing. |
+| SBOM | Software bill of materials. |
+| Provenance | Evidence of artifact origin/build. |
+| Exception | Authorized bounded control deviation. |
+| Risk owner | Accountable decision authority for risk. |
 | scope boundary | The stated limits of the system, workflow or role being analyzed. |
 | baseline | A measured starting point used to compare later observations. |
 | evidence | An observable result or record that supports or challenges a claim. |
