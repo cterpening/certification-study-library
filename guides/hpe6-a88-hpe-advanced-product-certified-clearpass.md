@@ -19,6 +19,8 @@ upcoming_change_checked: 2026-12-23
 
 **Credential mapping:** The provider path labels this Advanced Product Certified, ClearPass and has no public path code. HPE maps the exam to HPE6-A88.
 
+**December 31 scope check:** The [June 2025 revision 4 HPE exam preparation PDF](https://certification-learning.hpe.com/tr/datasheet/exam/HPE6-A88?version=1#page=2) confirms the eight existing published weights and lists 50 questions, 90 minutes and 70% passing. This is a dated scope confirmation, not a full-current release or lab review.
+
 ## Objective map
 
 | Published domain | Weight | Scope summary |
@@ -98,6 +100,17 @@ Administration includes service health, capacity, reporting, changes and integra
 
 **Related item:** Keep an auditable record of policy changes and administrator access.
 
+## Applied learning and worked examples
+
+### Follow a network access request end to end
+A typical network access design separates the supplicant (client), authenticator (network access device), and AAA service. RADIUS carries requests/results between compatible network equipment and the AAA server; directories or certificate services may validate identity. Authentication identifies a claimant, authorization determines permitted role/access, and accounting provides session/event evidence. ClearPass Policy Manager evaluates configured services and enforcement logic. Guest supports visitor access, Onboard supports device credential provisioning, and OnGuard provides posture-related context; exact licensing, feature behavior and integration depend on supported current versions. Device profiling is context, not independent identity proof.
+
+### Policy selection and segmentation
+A fictional employee connects through a wired port. Compare observed request attributes, selected service, authentication method, identity source, role mapping, enforcement result and effective network access. A certificate-based method depends on trust chain, validity, identity and configuration; do not bypass trust to fix an error. A managed device may qualify for employee role, guest for limited internet access, and unidentified endpoints for restricted access according to approved policy. Dynamic assignment is only meaningful if switches/gateways support the returned enforcement attributes and apply them. Test approved permitted and denied flows in an authorized sandbox; do not equate an accept response with end-to-end success.
+
+### Guest, posture, availability and operations
+Successful guest portal registration does not prove correct VLAN/role or upstream reachability. Onboarding establishes credentials and supported configuration; a posture check can assess device compliance context, not establish identity alone. Compare access-request logs and policy decision evidence with network/client state before changing policy. Plan server/cluster compatibility, DNS/NTP, certificates, directory connectivity, authorized administrators, backups and recovery; a failed AAA dependency should have an explicitly approved failure behavior, not automatic unrestricted access. Manage retention and least-privilege access to diagnostics. No actual account, network, configuration or lab was used.
+
 ## Readiness check
 
 - Explain the eight weighted domains and the distinct AAA responsibilities.
@@ -105,6 +118,32 @@ Administration includes service health, capacity, reporting, changes and integra
 - Distinguish guest, onboarding, posture and role/segmentation workflows.
 - Identify product release, directory, RADIUS, license and infrastructure dependencies.
 - Validate behavior only in a current, authorized test environment.
+
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam questions. Calculations and situations are fictional.
+
+### Knowledge checks
+
+1. What's the difference between authentication and authorization?
+2. ClearPass accepts the session but client cannot reach an approved app. What should be verified?
+3. Is device profiling proof of identity?
+4. Which product areas support guest, device onboarding and posture?
+5. A request selects an unexpected service. First evidence?
+6. A certificate has expired. Should trust validation be disabled?
+7. Portal registration succeeded but no internet access. Why?
+8. Why plan AAA failure conditions?
+
+### Answer checkpoints
+
+1. Identity validation versus the resulting permitted actions/access.
+2. Returned role, effective enforcement, VLAN/route and client path; accept alone does not prove authorization.
+3. No; it provides contextual classification and risk evidence.
+4. Guest, Onboard, OnGuard respectively; check current capabilities and entitlements.
+5. Request attributes and matched service conditions/order, then role and enforcement results.
+6. No; correct supported certificate/trust configuration via authorized process.
+7. Check resulting role/VLAN, address, gateway, forwarding and policy; portal and network admission differ.
+8. Identity dependency downtime can affect access; use approved restricted fallback and management recovery, not broad bypass.
 
 ## Key terms and phrases
 
