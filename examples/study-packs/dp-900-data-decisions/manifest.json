@@ -13,7 +13,7 @@
   "objective_path": "data/objective-snapshots/dp-900-official-objectives.txt",
   "content_path": "data/study-content/dp-900-data-decisions.json",
   "input_fingerprints": {
-    "config/exams.json": "6b14215fdd69367e4dafb2149dfe119e51b28705aa319ddd5c10fe9f53f138a9",
+    "config/exams.json": "c93baa754cd973e6dae8e78e99091e9d9cdf8a5c9cfdc1a85b7ae846f0878445",
     "data/objective-snapshots/dp-900-official-objectives.txt": "7cef780d1a9e8e88b587fba89acb994985c4aedbd491710e814686ce5dc6559f",
     "data/objective-snapshots/dp-900-official-status.json": "ef35a98bc74c2cf998b4c131ec8c9936b80c4b42997b9bd708c48ad0bb9e38e5",
     "data/source-health.json": "f6f083c2a4c478eced67176861847c56da4913df77fb3d54361b3583a7d7ffbd",

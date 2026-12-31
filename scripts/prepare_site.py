@@ -318,6 +318,7 @@ PUBLIC_DOCUMENTS = (
     "docs/research/2026-12-20-microsoft-next.md",
     "docs/research/2026-12-20-microsoft-fabric-business.md",
     "docs/research/2026-12-20-azure-ai.md",
+    "docs/research/2026-12-31-ab-900-scope-and-practice-refresh.md",
     "docs/research/2026-12-20-data-dynamics.md",
     "docs/research/2026-12-20-office-teams.md",
     "ADLC_Docs/operations/2026-12-20-microsoft-development.json",
@@ -731,6 +732,11 @@ def render_guide_start(exam: dict[str, object], markdown: str) -> str:
     )
 
     checked_label = "Latest recorded blueprint check" if exam.get("vendor_id") in CLEANUP_VENDORS else "Blueprint checked"
+    checked_date = str(exam["blueprint_last_checked"])
+    status_checked = str(exam.get("upcoming_change_checked") or "")
+    if status_checked > checked_date:
+        checked_label = "Latest exam-status check"
+        checked_date = status_checked
 
     return f"""<section class="guide-start" aria-labelledby="guide-start-heading">
   <div class="guide-start__heading">
@@ -741,7 +747,7 @@ def render_guide_start(exam: dict[str, object], markdown: str) -> str:
     <a class="guide-start__report" href="{escape(issue_url, quote=True)}">Report an issue with {escape(code)}</a>
   </div>
   <div class="guide-start__facts">
-    <div><span>{checked_label}</span><strong>{escape(str(exam['blueprint_last_checked']))}</strong></div>
+    <div><span>{checked_label}</span><strong>{escape(checked_date)}</strong></div>
     <div><span>Review state</span><strong>{escape(review_label)}</strong>{review_detail}</div>
     <div><span>Guide-only active reading</span><strong>{escape(active_reading_estimate(markdown))}</strong></div>
   </div>
@@ -922,6 +928,11 @@ def render_exam_card(
     guide_path = escape(page_prefix + guide_source_path.removesuffix(".md") + "/")
     blueprint = escape(str(exam["study_guide_url"]), quote=True)
     reviewed = escape(str(exam["blueprint_last_checked"]))
+    review_date_label = "Official objectives checked"
+    status_checked = str(exam.get("upcoming_change_checked") or "")
+    if status_checked > str(exam["blueprint_last_checked"]):
+        reviewed = escape(status_checked)
+        review_date_label = "Exam status checked"
     review_status = "retired" if exam.get("status") == "retired" else str(exam["review_status"])
     review_label = escape(REVIEW_LABELS.get(review_status, review_status))
     if exam.get("status") == "announced":
@@ -950,7 +961,7 @@ def render_exam_card(
     <span class="review-badge review-badge--{review_class}">{review_label}</span>
     <span>{escape(change_label)}</span>
   </div>
-  <p class="exam-card__date">Official objectives checked {reviewed}</p>
+  <p class="exam-card__date">{review_date_label} {reviewed}</p>
   <div class="exam-card__actions">
     <a class="exam-card__primary" href="{guide_path}">Open guide</a>
     <a href="{blueprint}" target="_blank" rel="noopener">Official blueprint ↗</a>

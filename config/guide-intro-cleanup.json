@@ -182,7 +182,7 @@
       ],
       "replacements": {
         "1": "> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The [official blueprint](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900) is authoritative. See the source and review history for dated evidence, scope and validation limits; verify current requirements before relying on this guide.",
-        "2": "**Current English baseline:** Skills measured as of October 14, 2026. Earlier objective snapshots are preserved in the review history.<br>\n**Scope status:** October 14 is now effective English scope. The revision changes Enterprise applications terminology without changing the three domain weights. No later revision is announced on the checked study guide; verify localized appointment scope separately.<br>\n**Official source:** [AB-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900)"
+        "2": "**Current English baseline:** Skills measured as of October 14, 2026. Earlier objective snapshots are preserved in the review history.<br>\n**Current scope (checked December 31, 2026):** The 53 English objective bullets and three domain weights match the October 14 outline. No newer revision was listed. Verify localized appointment scope separately.<br>\n**Official source:** [AB-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900)"
       }
     },
     "AI-103": {

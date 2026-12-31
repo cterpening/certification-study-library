@@ -122,6 +122,25 @@ class SitePreparationTests(unittest.TestCase):
         self.assertNotIn("GH-999-example.md", card)
         self.assertIn("Intermediate", card)
 
+    def test_scoped_status_check_does_not_mislabel_full_review(self) -> None:
+        exam = dict(self.exams[0], upcoming_change_checked="2026-12-31")
+        card = prepare_site.render_exam_card(exam)
+        header = prepare_site.render_guide_start(exam, "# Example\n\n## Objective map\n")
+        self.assertIn("Exam status checked 2026-12-31", card)
+        self.assertNotIn("Official objectives checked 2026-12-31", card)
+        self.assertIn("Latest exam-status check</span><strong>2026-12-31", header)
+        baseline = prepare_site.render_exam_card(self.exams[0])
+        self.assertIn("Official objectives checked 2026-08-31", baseline)
+
+    def test_ab900_knowledge_checks_reveal_all_thirty(self) -> None:
+        guide = (ROOT / "guides/AB-900-microsoft-365-copilot-agent-administration-fundamentals.md").read_text(
+            encoding="utf-8"
+        )
+        prepared = prepare_site.render_knowledge_checks(guide, "AB-900")
+        self.assertEqual(prepared.count('??? question "Show answer for question '), 30)
+        self.assertIn("### Current administration checks", prepared)
+        self.assertIn("### Answer checkpoints", prepared)
+
     def test_exam_sort_uses_level_then_natural_exam_code(self) -> None:
         exams = [
             dict(self.exams[0], code="GH-10", level="intermediate"),

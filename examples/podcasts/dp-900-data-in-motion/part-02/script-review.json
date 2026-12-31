@@ -2,9 +2,9 @@
   "schema_version": 1,
   "reviewer": "Codex",
   "kind": "ai",
-  "notes": "AZ-401 delivery metadata and canonical source note correction only; all package artifacts, scripts, transcripts, and MP3 bytes verified unchanged. Original recording and listening status retained. Not new listening or human review. Earlier review: December 30 source catalog and new-source health additions only; all package artifact hashes, regenerated script and transcript, and MP3 bytes verified unchanged. Original recorded audio and prior listening status preserved. This is a source-binding reconciliation, not new listening or human review. Earlier review: Rebuilt and compared all package artifacts after catalog changes. Script and transcript match regenerated content. MP3 bytes match the existing recording hash. Only package dependencies changed. No new listening or human review.",
-  "reviewed_at": "2026-12-31T04:05:21.704979+00:00",
+  "notes": "December 31 AB-900 targeted scope/status and practice refresh only; recompiled and compared all package artifacts and regenerated script/transcript, and verified existing MP3 SHA-256 unchanged. Original recording and listening status retained. No new listening or human review. Earlier review: AZ-401 delivery metadata and canonical source note correction only; all package artifacts, scripts, transcripts, and MP3 bytes verified unchanged. Original recording and listening status retained. Not new listening or human review. Earlier review: December 30 source catalog and new-source health additions only; all package artifact hashes, regenerated script and transcript, and MP3 bytes verified unchanged. Original recorded audio and prior listening status preserved. This is a source-binding reconciliation, not new listening or human review. Earlier review: Rebuilt and compared all package artifacts after catalog changes. Script and transcript match regenerated content. MP3 bytes match the existing recording hash. Only package dependencies changed. No new listening or human review.",
+  "reviewed_at": "2026-12-31T20:27:01.641011+00:00",
   "script_sha256": "e3f1df827ba4f55a4e707e8c5095b81992fcfc9e991f4f5f8884b2560d487f28",
-  "package_manifest_sha256": "762e3b8341a5f0e8c4f14dc8aeeb716af2d83afe27f90a3eb2739f7071d37d98",
+  "package_manifest_sha256": "99a8477a10344bf0a92da76f935d4e9ffe89d17db19a3ad73c03ba458b88b44b",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
 }

@@ -4,10 +4,10 @@
   "exam_code": "DP-900",
   "content_status": "ai-generated-draft",
   "package_path": "examples/study-packs/dp-900-data-decisions",
-  "package_manifest_sha256": "26884ed8603aafa29f16e99c43883207d7e555fa038fcd98a9f70e3d5867144a",
+  "package_manifest_sha256": "cffb3aa4e186f127673f38801e55df4ef322efbf92667c2cffb6c2b522aa27e3",
   "hash_normalization": "UTF-8 text; CRLF/CR normalized to LF",
   "artifacts": {
     "instructions.txt": "5ce58a2aa616318a0db9ad7af049b61c3b483c47307f526a41d54249598b534b",
-    "source.txt": "14fa2e5744aa6b92ce27dbd29878d430aa21a6a73c99afa91980073b133a485c"
+    "source.txt": "9ff9c927133df65b53d2808ea83857d4f62856ce4f67ed538d54df355dc39c04"
   }
 }
