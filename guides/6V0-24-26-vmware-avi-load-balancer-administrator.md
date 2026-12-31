@@ -242,6 +242,51 @@ A virtual service serves two pools. The main pool has two healthy members while 
 - [ ] Explain [Upgrade planning](#topic-11) and defend your choice using the evidence in the example.
 - [ ] Explain [Avi automation](#topic-12) and defend your choice using the evidence in the example.
 
+## Scenario checks and exam distinctions
+
+**Scope check, December 31, 2026:** The official PDF still identifies the November 2026 VMware Avi Load Balancer 32.x Administrator outline. These are original, synthetic discussion exercises keyed to the visible objectives, not actual exam items. No hands-on validation or exact version-specific configuration was performed in this pass.
+
+### Knowledge checks
+
+1. **1 · Application delivery:** Client DNS resolves to the intended virtual IP, but all backends are marked down. What layer is suspect?
+2. **2 · Controller:** A traffic capacity issue prompts a proposal for more controller nodes. Is this the same as adding forwarding capacity?
+3. **3 · Service Engines:** New Service Engines are healthy but cannot reach a server subnet. What should you inspect?
+4. **4 · Cloud integration:** Cloud inventory discovery works, but the controller cannot provision an engine. What might differ?
+5. **5 · Health:** A TCP port monitor passes, but HTTP requests return application errors. What would be a stronger signal?
+6. **6 · Analytics:** Client latency and backend service time diverge. What should troubleshooting distinguish?
+7. **7 · GSLB:** A site has healthy local pool members but the global policy stops sending new clients there. What distinction matters?
+8. **8 · Kubernetes:** Ingress resources exist but clients cannot reach a Kubernetes service. What should be checked?
+9. **9 · TLS:** A virtual service terminates client TLS and separately connects to upstream servers. Why assess the two connections?
+10. **10 · Application security:** A request is blocked by a web application firewall while the backend remains healthy. Is this an outage of the pool?
+11. **11 · Upgrade:** Controller and Service Engine upgrades are proposed during a busy period. What should a plan contain?
+12. **12 · Automation:** An automation script needs to inspect a known pool before adjusting its desired state. What is a safe API pattern?
+
+### Answer checkpoints
+
+1. The virtual service is reachable at one layer but pool/backend availability, health-monitor behavior and network path must be checked; DNS success alone says nothing about backend health.
+2. No. Separate controller management/orchestration from Service Engine traffic processing. Use current sizing/licensing guidance for each plane.
+3. Service Engine group placement, relevant attachments/routes and the return path before adding more engines.
+4. Read/list rights versus write/provisioning rights and required cloud connectivity or configuration; verify the exact supported integration.
+5. An appropriate application-level monitor reflecting the intended application health, alongside backend logs and metrics; do not make arbitrary health checks too strict.
+6. Client/network path, load balancer processing and backend behavior, using scoped metrics and logs. Review metric availability and analytics settings for the deployed version.
+7. Global site/health/DNS policy and local pool health are distinct decisions. Check GSLB service and global site selection evidence, not just one local pool.
+8. The relevant integration/controller status, resource mappings, selected endpoints, virtual service and network path. Resource existence is not evidence of successful traffic handling.
+9. Client-facing certificate/trust and upstream encryption/trust are independently configured boundaries; verify both against policy and supported profiles.
+10. Not necessarily. Examine the protection policy, request evidence and logs, and make a narrowly reviewed adjustment only when justified.
+11. Approved version/compatibility checks, backups and recovery, traffic and management availability requirements, supported upgrade order and verification at each stage.
+12. Use an authorized read such as documented GET pool by UUID, compare the actual and desired state, validate versions and required ownership, then perform only an approved change.
+
+### Distinctions to explain without notes
+
+| Concept | Do not confuse with |
+|---|---|
+| Controller orchestration | Service Engine forwarding capacity |
+| Local health | Global DNS/site routing policy |
+| Client TLS | Upstream/server TLS |
+| Successful resource GET | Authorization to mutate or deploy |
+
+Revisit the original [official blueprint](https://docs.broadcom.com/doc/vmw-avi-load-balancer-administrator-exam-guide) and the cited study resources for the precise objective and version.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

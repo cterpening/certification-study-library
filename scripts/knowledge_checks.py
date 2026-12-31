@@ -12,10 +12,11 @@ import re
 PRIORITY_VENDORS = frozenset({"microsoft", "github", "aws", "google-cloud"})
 # For other vendors, opt in individual guides during their normal reviewed refresh.
 OPT_IN_EXAMS: frozenset[str] = frozenset({
+    "2V0-16-25", "2V0-18-25", "3V0-21-25", "6V0-24-26",
     "1Z0-1067-26", "1Z0-1072-26", "1Z0-1084-26", "1Z0-1085-26", "1Z0-1104-26", "1Z0-1109-26",
     "1Z0-1111-26", "1Z0-1124-26", "1Z0-171", "1Z0-182", "1Z0-830", "ADEV1",
     "BCP", "C1000-156", "C1000-175", "C1000-184", "C1000-185", "C1000-197",
-    "C1000-206", "CAPA", "CBA", "CCA", "CCAO-F", "CCAR-F",
+    "C1000-206", "CAPA", "CBA", "CCA", "CCAO-F", "CCAR-F", "CCAAK", "CCAC", "CCDAK",
     "CCAR-P", "CCCS", "CCDV-F", "CCFA", "CCFH", "CCFP",
     "CCFR", "CCIS", "CCSA", "CCSE", "CGOA", "CKNE",
     "CNPA", "CNPE", "CODE", "ELASTIC-CERTIFIED-ANALYST", "ELASTIC-CERTIFIED-ENGINEER", "ELASTIC-CERTIFIED-OBSERVABILITY-ENGINEER",
@@ -27,7 +28,7 @@ OPT_IN_EXAMS: frozenset[str] = frozenset({
     "OKAG3", "OKCON1", "OKDEV1", "OKPRO1", "OKTA-TECHNICAL-ARCHITECT", "OKWF1",
     "OSCA", "OTCA", "PANW-EPM-ENGINEER", "PANW-IAM-ENGINEER", "PANW-IDIRA-PAM-SH", "PANW-PAM-SAAS-ENGINEER",
     "PANW-PAM-SH-ENGINEER", "PCA", "PTCA", "RVFA", "SAIA", "VMCE-PLUS",
-    "VMCSE",
+    "VMCSE", "ZDTA", "ZDTE",
 })
 COMPACT_NUMBERED = frozenset({
     "GOOGLE-ASSOCIATE-CLOUD-ENGINEER", "GOOGLE-PROFESSIONAL-CLOUD-ARCHITECT",

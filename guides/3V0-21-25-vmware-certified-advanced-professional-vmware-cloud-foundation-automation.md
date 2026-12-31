@@ -182,6 +182,42 @@ The catalog records request R17 as timed out at 10:04. The target lists one mach
 - [ ] Explain [Catalog and orchestration](#topic-5) and defend your choice using the evidence in the example.
 - [ ] Explain [Operational diagnosis](#topic-6) and defend your choice using the evidence in the example.
 
+## Scenario checks and exam distinctions
+
+**Scope check, December 31, 2026:** The official PDF still identifies the November 2026 Advanced VMware Cloud Foundation 9 Automation outline. These are original, synthetic discussion exercises keyed to the visible objectives, not actual exam items. No hands-on validation or exact version-specific configuration was performed in this pass.
+
+### Knowledge checks
+
+1. **2.1 · Supervisor architecture:** The provider management endpoint responds, but a namespace workload cannot reach its target network. Which paths need separate verification?
+2. **3.1 · Tenancy:** A team has a usable image but a deployment is rejected by project quota or placement. Is the image necessarily bad?
+3. **4.1 · Provider lifecycle:** A provider admin can log in, but an organization onboarding action fails. What must be confirmed?
+4. **4.2 · Governance:** An All Apps project has spare CPU quota but no allocatable IP addresses. Why can provisioning fail?
+5. **4.3 · Catalog:** An orchestration callback times out after creating a deployment. What changes a safe retry decision?
+6. **5.1 · Diagnosis:** An operations metric rises immediately after a catalog update. Is that proof the update caused the issue?
+7. **4.3 · Versioning:** A catalog item is updated with a new image and network schema. What should be recorded before publishing?
+8. **3.1 · Organization design:** Two teams require different governance and can use different placement targets. What is a better design than a common unrestricted administrator?
+
+### Answer checkpoints
+
+1. The management/API path and actual workload data path. Trace namespace placement, network attachment, routing and return traffic before blaming provider availability.
+2. No. Review organization type, tenancy/region/cloud zone placement, service entitlement, quota and permitted size independently of the image.
+3. Check delegated access, tenant identity and endpoint trust, required prerequisites, service configuration and exact lifecycle step. Provider login alone is not tenant authorization.
+4. Quotas and network capacity bound distinct resources. Review IP allocation, class, namespace/project policies and VPC/transit-network plan; extra CPU cannot create IP availability.
+5. Query the intended deployment and request ID, determine which steps completed, reconcile state, and retry or compensate only the missing work. Avoid generating duplicates.
+6. No. Compare old/new inputs, scoped logs, actual placement and timeline, and gather independent evidence. Test a known safe previous or controlled request if authorized.
+7. Record versioned inputs/outputs, dependencies, access scope, rollback criteria, anticipated existing deployment impact and a controlled validation result.
+8. Identify organization/project boundaries and supported delegation, placement constraints and roles. Keep independent consumption governance while reusing shared provider services where appropriate.
+
+### Distinctions to explain without notes
+
+| Concept | Do not confuse with |
+|---|---|
+| Governance and project quota | Physical capacity and network IP availability |
+| Catalog item definition | Successfully provisioned deployment |
+| Provider identity | Organization/user delegation |
+
+Revisit the original [official blueprint](https://docs.broadcom.com/doc/VCAP-Automation-exam-guide) and the cited study resources for the precise objective and version.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

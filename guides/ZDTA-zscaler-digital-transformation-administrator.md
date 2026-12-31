@@ -106,7 +106,19 @@ Compare mock identity, device, policy and event records at the same timestamp. W
 
 This is a tabletop exercise. No live deployment, account access or paid service was tested. Use synthetic data and record observations separately from predictions.
 
-## Knowledge checks
+## Worked administrator triage
+
+**Scope checked December 31, 2026.** The public [ZDTA blueprint](https://www.zscaler.com/resources/brochures/digital-transformation-admin-blueprint.pdf) still lists six weighted domains with policy/security the largest. It points to a more expansive study guide; no complete task-level map was established in this pass. The following synthetic examples reinforce the published domains without predicting exam questions.
+
+**Forwarding versus authorization.** A fixed office may use a supported routed or tunneled forwarding method; a roaming managed endpoint may use Client Connector, while a PAC file can direct proxy-aware traffic. These are choices for getting traffic to the enforcement path, not permission grants. Record the traffic types, path, users and supported forwarding options before choosing. In the [ZIA forwarding reference](https://help.zscaler.com/downloads/zia/reference-architecture/traffic-forwarding-zscaler-internet-access/traffic-forwarding-in-zscaler-internet-access.pdf), fixed-site and remote-user approaches are separate. **VERIFY CURRENT:** network methods, entitlements and federal-cloud configuration.
+
+**Private application access.** In a small design exercise, payroll users should reach only an approved private application. Define the narrow application entry and its dependencies, required identity/device context, relevant authorized connection path, and rule decisions separately. Use a controlled synthetic test for an allowed and denied user. A broad discovery stage is not a reason to leave permanent broad permission in place. Read the [ZPA segmentation architecture](https://www.zscaler.com/resources/reference-architectures/zero-trust-user-to-app-segmentation-zpa.pdf) for context.
+
+**Evidence matrix.** A sign-in succeeds, a private application fails and a web app succeeds. For each symptom record timestamp, user/device cohort, traffic type, access decision, connector/forwarding health and application response. This separates endpoint identity, traffic steering, authorization, connector and destination issues. Use an approved test tenant and avoid collecting real user data.
+
+## Scenario checks and exam distinctions
+
+### Knowledge checks
 
 1. [Practice 1](#practice-1) — Why might one user receive different results on two managed devices?
 2. [Practice 2](#practice-2) — Why might a branch report contain office activity but omit remote staff?
@@ -114,8 +126,14 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 4. [Practice 4](#practice-4) — Why could a drop in event volume coincide with unchanged demand?
 5. [Practice 5](#practice-5) — Why might a permitted session still fail to reach the application?
 6. [Practice 6](#practice-6) — Why could usable Internet access still fail an integration acceptance test?
+7. A branch can reach the Internet even when its ZIA report shows no matching traffic. Does that prove the intended inspection path is working?
+8. A roaming user's proxy-aware browser is covered but another app is not. What should you inspect before broadening policy?
+9. A user can authenticate but their private payroll application is denied. What is different about authorization?
+10. An administrator wants to validate a new private application segmentation policy. Name one positive and one negative test.
+11. A filter change causes a sudden reported drop in blocked events. What conclusion is not justified?
+12. A policy change affects a narrowly scoped authorized test but the team cannot verify other users remain denied. Is the validation complete?
 
-## Answers and reasoning
+### Answers and reasoning
 
 1. A matching username does not ensure matching device context. Verify enrollment, freshness and applicable policy conditions.
 2. Remote clients may use another forwarding context. Compare endpoint status and report scope before declaring missing coverage.
@@ -123,6 +141,12 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 4. A reporting filter or coverage change can reduce observed events. Establish collection continuity before attributing the drop to usage.
 5. The policy decision establishes authorization. Verify connector availability and application health, then escalate with the correlated evidence.
 6. Connectivity alone leaves policy attribution and reporting unverified. Reconcile the observed path and identity context with the intended design.
+7. No. Confirm forwarding path, policy attribution and telemetry for a known authorized synthetic request. Ordinary connectivity alone is not proof of inspection.
+8. Identify traffic type and actual forwarding path, including which supported method covers it. Policy cannot inspect traffic that is not sent through the intended service.
+9. Review the app segment, user/group and device conditions, and policy decision; successful identity verification does not grant resource access.
+10. Use authorized synthetic users with the intended matching and nonmatching entitlement or policy conditions, and record expected outcomes, path and evidence. Do not expose real application data.
+11. A drop in the report alone does not demonstrate lower threat activity. Compare equivalent time windows, population, forwarding and collection scope.
+12. No. Include both allowed/denied cases and unintended impact checks; retain change scope, evidence and rollback criteria.
 
 ## Readiness checklist
 

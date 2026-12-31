@@ -205,6 +205,44 @@ Cover the explanations above. For each situation, choose the next check and expl
 - [ ] Explain [Monitoring and cost attribution](#topic-8) and defend your choice using the evidence in the example.
 - [ ] Explain [Service delivery and workflows](#topic-9) and defend your choice using the evidence in the example.
 
+## Scenario checks and exam distinctions
+
+**Scope check, December 31, 2026:** The official PDF still identifies the November 2026 vSphere Foundation 9.0 Administrator outline. These are original, synthetic discussion exercises keyed to the visible objectives, not actual exam items. No hands-on validation or exact version-specific configuration was performed in this pass.
+
+### Knowledge checks
+
+1. **2.1 · Capacity after maintenance:** A four-host cluster has identical 96 GiB usable memory per host and 240 GiB simultaneous workload demand. Ignoring overhead, how much memory headroom remains if one host is offline?
+2. **2.2 · Lifecycle:** A cloned VM powers on but its intended network differs between hosts. Should you infer the template itself is defective?
+3. **2.3 · Storage policy:** A vSAN object reports noncompliant even though the datastore has free space. What distinction matters?
+4. **2.4 · Switching:** Two hosts each have a port group named AppNet, but only one reaches the gateway. What should be checked?
+5. **2.5 · Supervisor:** A developer can view a namespace but cannot create a persistent workload. Where do you look?
+6. **4.1 · Cluster rollout:** A proposed new host differs in hardware/firmware and network setup. What evidence precedes joining it?
+7. **4.2 · Least privilege:** A support operator needs read-only inventory and monitoring rather than cluster mutation. What is the more appropriate access approach?
+8. **4.3 · Monitoring:** CPU scheduling symptoms and storage latency rise at different times. Does a single dashboard average establish root cause?
+9. **4.4 · Service workflow:** A workflow timed out but left a VM in inventory. Should you submit the same provisioning action again immediately?
+
+### Answer checkpoints
+
+1. Three hosts × 96 = 288 GiB; headroom 48 GiB. Validate real reservations, overhead and HA admission policy separately; arithmetic alone cannot certify failover.
+2. No. Compare compute placement, guest, virtual NIC, port group and host network dependencies before repeating the clone.
+3. Capacity and policy compliance are separate. Check object placement, failure domains, required protection and component health rather than simply adding the free space totals.
+4. Trace both virtual and physical paths: VLAN, port group/switch settings, uplinks and upstream configuration. Identical names do not prove identical connectivity.
+5. Check authorization, supported service/class, quota, storage policy and placement. Namespace visibility is distinct from permission and resource feasibility.
+6. Verify supported versions and hardware, intended networking and storage, lifecycle image compatibility and placement policy; use current prechecks and a staged plan.
+7. Grant the narrowly scoped role needed for the task, verify propagation and record the authorization boundary; avoid assigning broad administrative rights.
+8. No. Establish a baseline and correlate VM/host resource metrics and task timestamps; distinguish demand, contention, storage path and service health.
+9. No. Reconcile the observed deployment state and workflow ID, verify owning resources and cleanup, then use a safe retry strategy to avoid duplicates.
+
+### Distinctions to explain without notes
+
+| Concept | Do not confuse with |
+|---|---|
+| Management-plane inventory | Actual guest application health |
+| Available raw storage | Policy-compliant data placement |
+| Total capacity | Eligible capacity after constraints |
+
+Revisit the original [official blueprint](https://docs.broadcom.com/doc/vmware-vsphere-foundation-administrator-exam-guide) and the cited study resources for the precise objective and version.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
