@@ -15,7 +15,7 @@ upcoming_change_checked: 2026-12-23
 
 > **Independent AI-assisted resource — review required.** The [official GIAC credential page](https://www.giac.org/certifications/certified-forensic-analyst-gcfa) is authoritative for public objectives. GIAC controls candidate-specific attempt terms. This bounded guide was prepared from public sources on 2026-12-23; scenarios are original, not recalled exam questions.
 
-No objective weights are inferred. Verify exact version, format and score in the GIAC account. SANS preparation is optional and does not grant the GIAC credential.
+**December 31 scope check:** The public GIAC listing was readable (public listing: 82 questions, three hours, 71% for stated version); these are published examples of version-dependent terms, not a guarantee for every attempt. No objective weights are inferred. Verify exact version, format and score in the GIAC account. SANS preparation is optional and does not grant the GIAC credential.
 
 > **About related items:** Product or evidence context helps apply a public scope cluster but does not add objectives beyond the official GIAC page.
 
@@ -85,21 +85,42 @@ Connect findings to response without overstating certainty. Preserve decision ra
 
 Use a synthetic dataset or isolated system you are authorized to inspect. Define scope and authority, record versions and provenance, preserve original evidence, test a competing explanation, and separate observations from inferences. No customer data, live product, paid course lab, candidate account or exam was accessed for this guide.
 
-## Knowledge checks
+## Applied learning and worked examples
 
-1. Which observation best supports the conclusion, and what context could change its meaning?
-2. What plausible alternative fits the same evidence?
-3. Which source, period, system or version is missing?
-4. What safe authorized check would distinguish the alternatives?
-5. How should confidence and limits be reported?
+### Evidence integrity and competing explanations
+An enterprise incident may require volatile and persistent evidence. RAM can contain transient process/network/session state that disk evidence does not retain; acquisition itself can modify state, and shutting down can lose volatile material. Coordinate with authorized incident leadership and forensic procedures; record collector, device identity, tool/version, acquisition time, scope and integrity checks, then preserve original evidence and analyze verified copies. Memory parser output is an observation, not automatic proof of malicious intent. Legitimate updates, administrators and monitoring can produce unusual activity. Corroborate with host, identity, file and network logs and baseline context. No collection commands or live devices are used here.
 
-## Answers and reasoning
+### Synthetic timeline investigation
+A fictional workstation's normalized UTC records show 14:02 identity sign-in, 14:03 application start, 14:05 outbound connection, and 14:07 detection. A separate host event originally reads 09:04 with local UTC−05:00 offset; its normalized time is 14:04 UTC before considering clock skew. Record raw values, timezones, timestamp meaning and uncertainty. Application execution, file creation/modification, connection state and user identity records represent different observations. Do not infer that the sign-in caused the connection merely because they occur in sequence. If one source is missing, identify coverage and retention rather than assuming no event. File metadata values may differ from actual human activity, and changes can result from ordinary tools or data handling; preserve competing explanations and corroborate. This is evidence analysis, not instructions for concealing activity.
 
-1. Prefer a contextualized observation; record source, time, version and collection boundary.
-2. Name a competing explanation and the evidence that would separate it.
-3. Identify a concrete coverage gap.
-4. Choose a low-risk authorized check tied to the disputed claim.
-5. Separate observation, inference, confidence and unresolved limits.
+### Response and reporting
+Scope affected endpoints, accounts, systems and time boundaries. A report separates confirmed observations, inferred hypotheses, certainty, missing evidence, business impacts and decisions. Determine evidence preservation and authorized containment trade-offs; recovery checks include expected identity, application, data and service behavior, with accountable sign-off. Maintain evidence and incident decision records separately when appropriate. If the situation has potential legal or employment consequences, use approved legal/forensic procedures and avoid conclusions beyond evidence.
+
+## Scenario checks and exam distinctions
+
+Original defensive study scenarios, not actual exam items. In your reasoning identify the observation, alternative explanation, missing source, authorized evidence check and confidence.
+
+### Knowledge checks
+
+1. Why consider volatile evidence before power changes?
+2. What does an acquisition hash help verify?
+3. 09:04 at UTC−05:00 equals what UTC time?
+4. A sign-in precedes an outbound connection. Does that prove causation or actor attribution?
+5. A parser reports an unusual process. What is the next analytical step?
+6. A log source has no matching event. What conclusion is safe?
+7. What distinguishes original evidence from an analytical working copy?
+8. What should an incident report separate?
+
+### Answer checkpoints
+
+1. Transient process and session data may be lost; coordinate approved collection and preservation with incident leadership.
+2. Integrity of the acquired record or copy when compared to a trusted recorded hash; it does not establish provenance or intent alone.
+3. 14:04 UTC, before clock-skew correction.
+4. No; correlate identity, device, process and network context, and state alternative explanations.
+5. Verify parser/version and independent evidence, compare normal context, and record uncertainty.
+6. The event was not observed within that source's available coverage; assess retention, collection and filters.
+7. Original is preserved with provenance and integrity; validated copy can be analyzed under procedures.
+8. Confirmed facts, inference, confidence, gaps, impact, authorized decisions and follow-up.
 
 ## Readiness checklist
 - [ ] I can explain **Investigation and hunting** with an original scenario, evidence boundary and safe next step.

@@ -15,7 +15,7 @@ upcoming_change_checked: 2026-12-23
 
 > **Independent AI-assisted resource — review required.** The [official GIAC credential page](https://www.giac.org/certifications/cyber-threat-intelligence-gcti) is authoritative for public objectives. GIAC controls candidate-specific attempt terms. This bounded guide was prepared from public sources on 2026-12-23; scenarios are original, not recalled exam questions.
 
-No objective weights are inferred. Verify exact version, format and score in the GIAC account. SANS preparation is optional and does not grant the GIAC credential.
+**December 31 scope check:** The public GIAC listing was readable (public listing: 82 questions, three hours, 71% for stated version); these are published examples of version-dependent terms, not a guarantee for every attempt. No objective weights are inferred. Verify exact version, format and score in the GIAC account. SANS preparation is optional and does not grant the GIAC credential.
 
 > **About related items:** Product or evidence context helps apply a public scope cluster but does not add objectives beyond the official GIAC page.
 
@@ -96,21 +96,42 @@ State audience, confidence, handling and actionable recommendation. TLP does not
 
 Use a synthetic dataset or isolated system you are authorized to inspect. Define scope and authority, record versions and provenance, preserve original evidence, test a competing explanation, and separate observations from inferences. No customer data, live product, paid course lab, candidate account or exam was accessed for this guide.
 
-## Knowledge checks
+## Applied learning and worked examples
 
-1. Which observation best supports the conclusion, and what context could change its meaning?
-2. What plausible alternative fits the same evidence?
-3. Which source, period, system or version is missing?
-4. What safe authorized check would distinguish the alternatives?
-5. How should confidence and limits be reported?
+### Requirements, collection and confidence
+Begin with an intelligence requirement tied to an authorized defensive decision: for example, whether current logs suggest exposure relevant to an approved service. Strategic reporting explains organizational risk and options; operational reporting supports incident or campaign context; tactical reporting supplies validated technical indicators and their limits. Collection plans identify relevant sources, legality/access, data owners, refresh timing, provenance and handling rules. An indicator from a vendor feed and a local confirmed observation have different evidentiary weight. A source may be credible while a particular claim is unverified; track both separately.
 
-## Answers and reasoning
+### Fictional analysis and attribution
+Two public-style reports mention the same illustrative identifier, but both cite one original account. They are not independent corroboration. A shared network address or infrastructure provider can relate unrelated activities; a relationship is a lead, not attribution. Build a small evidence table: observation, origin/time, relationship, confidence and plausible alternatives. Use the issuer-described analytical models to organize observed events and possible links, not invent missing stages. An authorized analyst can compare already available defensive evidence and benign context; no target scanning or malware execution is needed for this exercise. Distinguish confidence in underlying activity from confidence in actor attribution.
 
-1. Prefer a contextualized observation; record source, time, version and collection boundary.
-2. Name a competing explanation and the evidence that would separate it.
-3. Identify a concrete coverage gap.
-4. Choose a low-risk authorized check tied to the disputed claim.
-5. Separate observation, inference, confidence and unresolved limits.
+### Intelligence sharing and feedback
+Before distributing a finding, validate relevance, currency, affected assets and permissible audience. Redact personal or sensitive data as needed; follow approved classification/sharing policies. Report what is confirmed, why it matters to recipients, uncertainty, what would change assessment, and appropriate defensive action. A detection rule or block based on weak indicators can cause false positives; require validation and proportional escalation. Reassess indicators when their ownership or relevance changes. Measure decision usefulness, timeliness and correction rate rather than report count. No operational malware analysis, adversary instructions, live targets or restricted sources used.
+
+## Scenario checks and exam distinctions
+
+Original defensive study scenarios, not actual exam items. In your reasoning identify the observation, alternative explanation, missing source, authorized evidence check and confidence.
+
+### Knowledge checks
+
+1. What should an intelligence requirement specify?
+2. Two reports cite the same original source. Is that independent confirmation?
+3. Why is a shared address weak actor attribution by itself?
+4. How do source reliability and claim confidence differ?
+5. What is the distinction between tactical and strategic reporting?
+6. What should be attached to a proposed indicator-driven control?
+7. What should a relationship in a link graph represent?
+8. What is a useful intelligence quality measure?
+
+### Answer checkpoints
+
+1. Decision, stakeholder, scope, timeliness and evidence needed.
+2. No; track shared provenance and seek independent evidence.
+3. Infrastructure can be shared or reassigned; multiple unrelated activities can produce the same indicator.
+4. Source history/credibility versus evidence strength for the particular assertion.
+5. Technical defensive indicators/context versus organizational risk, choices and impact.
+6. Time/scope, confidence, validation, expected impact and authorized review to manage false positives.
+7. An observed or inferred connection with provenance and confidence clearly marked.
+8. Decision relevance, validated timeliness, errors/corrections and follow-through, not publication volume.
 
 ## Readiness checklist
 - [ ] I can explain **Requirements and intelligence levels** with an original scenario, evidence boundary and safe next step.

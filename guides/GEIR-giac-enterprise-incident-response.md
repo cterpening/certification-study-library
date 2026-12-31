@@ -15,7 +15,7 @@ upcoming_change_checked: 2026-12-23
 
 > **Independent AI-assisted resource — review required.** The [official GIAC credential page](https://www.giac.org/certifications/enterprise-incident-responder-geir) is authoritative for public objectives. GIAC controls candidate-specific attempt terms. This bounded guide was prepared from public sources on 2026-12-23; scenarios are original, not recalled exam questions.
 
-No objective weights are inferred. Verify exact version, format and score in the GIAC account. SANS preparation is optional and does not grant the GIAC credential.
+**December 31 scope check:** The public GIAC listing was readable (public listing: 82 questions, three hours, 72% for stated version); these are published examples of version-dependent terms, not a guarantee for every attempt. No objective weights are inferred. Verify exact version, format and score in the GIAC account. SANS preparation is optional and does not grant the GIAC credential.
 
 > **About related items:** Product or evidence context helps apply a public scope cluster but does not add objectives beyond the official GIAC page.
 
@@ -85,21 +85,42 @@ NIST SP 800-61 Rev. 3 integrates response into risk management; tailor it to aut
 
 Use a synthetic dataset or isolated system you are authorized to inspect. Define scope and authority, record versions and provenance, preserve original evidence, test a competing explanation, and separate observations from inferences. No customer data, live product, paid course lab, candidate account or exam was accessed for this guide.
 
-## Knowledge checks
+## Applied learning and worked examples
 
-1. Which observation best supports the conclusion, and what context could change its meaning?
-2. What plausible alternative fits the same evidence?
-3. Which source, period, system or version is missing?
-4. What safe authorized check would distinguish the alternatives?
-5. How should confidence and limits be reported?
+### Coordinate enterprise response
+A major incident crosses service, identity, infrastructure and business owners. Establish an accountable incident lead, technical investigation roles, communication cadence, approvals, evidence custodian, decision log and scope. Triage material disruption and safety/continuity obligations first. An alert is a signal, not confirmed incident attribution; record severity, confirmed effects and unknowns. Use a source coverage map with collection owners, time windows, retention, asset IDs and known gaps. Keep technical details in authorized channels and provide stakeholders decision-ready impact and next update.
 
-## Answers and reasoning
+### Cloud and container evidence boundaries
+Cloud incidents may involve identity/account activity, management-plane actions, resource configuration and workload/data-plane evidence. The cloud provider's controls, customer responsibilities and tenant entitlements affect what is available. Kubernetes/container environments can have control-plane, node, runtime, workload and application records; short-lived workloads may disappear while centralized telemetry persists. Correlate stable resource and workload identities, namespace/context, deployment version and timestamps. A fictional pod restart, application error and identity token alert coincide; compare separate sources and expected deployment changes before asserting compromise. Do not infer cloud or container evidence from one infrastructure log.
 
-1. Prefer a contextualized observation; record source, time, version and collection boundary.
-2. Name a competing explanation and the evidence that would separate it.
-3. Identify a concrete coverage gap.
-4. Choose a low-risk authorized check tied to the disputed claim.
-5. Separate observation, inference, confidence and unresolved limits.
+### Containment, recovery and learning
+For an authorized incident, compare containment options by effect on affected services, preservation of evidence, credential scope and recovery path; obtain required decision authority. Record actions, times, owners, affected resources and acceptance checks. Rebuild or restore from approved known-good state, validate access, service health and data integrity, then monitor recurrence. A containment action that stops one alert is not proof the issue is resolved. A post-incident review examines contributing conditions, detection gaps and owned follow-ups with measurable review. No actual infrastructure changes, credentials or incident records used.
+
+## Scenario checks and exam distinctions
+
+Original defensive study scenarios, not actual exam items. In your reasoning identify the observation, alternative explanation, missing source, authorized evidence check and confidence.
+
+### Knowledge checks
+
+1. Who owns an enterprise incident's coordination?
+2. Which cloud evidence families should be considered?
+3. Why might container evidence disappear quickly?
+4. A pod restarts at the time of an alert. Does timing prove cause?
+5. What belongs in an incident decision log?
+6. What should containment balance?
+7. What evidence supports recovery?
+8. What does a post-incident review need beyond root-cause speculation?
+
+### Answer checkpoints
+
+1. An authorized incident leader with defined technical, communication and evidence roles.
+2. Identity, management/control plane, resource configuration and workload/data-plane records within available scope.
+3. Workloads are transient; preserve approved centralized/runtime evidence and correlate stable IDs.
+4. No; compare deployment, workload, identity, runtime and service context.
+5. Time, rationale, evidence, decision, authority, impact, owner and follow-up.
+6. Risk reduction, service impact, evidence preservation, permissions and recovery.
+7. Validated service/identity/data behavior, known-good state, monitoring and accountable acceptance.
+8. Evidence, contributing conditions, detection/response gaps and owned measurable actions.
 
 ## Readiness checklist
 - [ ] I can explain **Command and coordination** with an original scenario, evidence boundary and safe next step.
