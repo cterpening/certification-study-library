@@ -3,7 +3,7 @@
   "exam_code": "DP-900",
   "content_status": "ai-generated-draft; human review pending",
   "source_package": "examples/study-packs/dp-900-data-decisions",
-  "source_package_manifest_sha256": "2c85dc71f7b26d4c80fb9b667b0eb3d2ed30e2ae3c6f3333b45841e1683411d1",
+  "source_package_manifest_sha256": "59e81f6e63bb3ee071c8a4f121c510c58a27615fb6054042031074e40378ba6c",
   "source_units": {
     "relational-management": "e507e0e26816ca2acd4009f4e537a9538d8638e86a399c7744edeed6db05ac22"
   },

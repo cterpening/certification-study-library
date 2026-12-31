@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "episode.mp3",
   "mp3_sha256": "6d290e0d0266fe04ed6ebfce1d737f21ec824452db70e3730749ef69d7ef135b",
-  "package_manifest_sha256": "85f5aaba504f6778babb3f8ebc7703c9092c9a6e7cecb79afa73a9ce2411f96c",
+  "package_manifest_sha256": "82dcf98199754ad58ac196538e90de74ea945e8cc373a3ddf98d3423ea6eda2c",
   "script_sha256": "dc05cff6ccef090f8e9a243d4162ce8027a69a0894d642aad7f135b22666a232",
   "transcript_sha256": "57605e310d4afdd6cdae53472e803ccf043ca686938ef6e2d9ecf329e8097861",
   "duration_seconds": 575.1446,
@@ -81,5 +81,10 @@
     "date": "2026-12-30",
     "original_package_manifest_sha256": "b34ea97a6e7cefcb71aee08e21c4c395f816f01969d4058a12afcbe8f681a082",
     "scope": "Source catalog and health only; exact artifact, script, transcript and MP3 integrity checked. No new listening or human review."
+  },
+  "az401_catalog_reconciliation": {
+    "date": "2026-12-30",
+    "original_package_manifest_sha256": "85f5aaba504f6778babb3f8ebc7703c9092c9a6e7cecb79afa73a9ce2411f96c",
+    "scope": "AZ-401 delivery metadata and canonical source note correction only; all package artifacts, scripts, transcripts, and MP3 bytes verified unchanged. Original recording and listening status retained. Not new listening or human review."
   }
 }

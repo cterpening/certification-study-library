@@ -15,9 +15,9 @@ upcoming_change_checked: 2026-12-20
 
 [November 20 source check and study resources](../docs/research/2026-11-20-microsoft-refresh-group-03.md#az-401)
 
-> **Independent AI-assisted resource — BETA; sources and objectives checked; human review pending.** Microsoft labels the credential and AZ-401 exam beta. The current [dedicated exam page](https://learn.microsoft.com/en-us/credentials/certifications/exams/az-401/) and [official AZ-401 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401) agree on five DevOps domains. The [credential landing page](https://learn.microsoft.com/en-us/credentials/certifications/agentic-devops-engineer-expert/) currently displays unrelated AB-100 objectives in an “Assessed on this exam” block; use AZ-401-specific sources for scope. The vendor source is authoritative. **VERIFY CURRENT** before scheduling or using Preview/AI features.
+> **Independent AI-assisted resource — sources and objectives checked; human review pending.** On December 30, 2026, Microsoft’s [credential page](https://learn.microsoft.com/en-us/credentials/certifications/agentic-devops-engineer-expert/) and [dedicated exam page](https://learn.microsoft.com/en-us/credentials/certifications/exams/az-401/) no longer label AZ-401 beta and list normal scheduling. Both show the five DevOps domains; use the [official AZ-401 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401) for detailed scope. The exact date of general availability was not established. The vendor source is authoritative. **VERIFY CURRENT** before scheduling or using Preview/AI features.
 
-**Current baseline, checked December 20, 2026:** Credential and exam are beta; the study-guide page says it was updated October 13, 2026. The exam page lists English, a passing score of 700, delayed beta results, and no retirement date. It does not state an exam duration or item count; Microsoft says exam prices vary by country or region, so check the current local amount when scheduling. To earn the expert credential, pass AZ-401 and either GH-300 or AZ-104. Microsoft states the combination in its [launch announcement](https://techcommunity.microsoft.com/blog/skills-hub-blog/new-microsoft-certified-agentic-devops-engineer-expert/4528356). [November source notes](../docs/research/2026-11-20-microsoft-refresh-group-03.md#az-401). These are observations, not guarantees; see the [coverage record](../docs/SOURCE-VALIDATION.md#az-401-coverage-record).
+**Current delivery check, December 30, 2026:** The latest objective extraction matches the accepted December 20 snapshot exactly; the official study-guide page still shows October 13, 2026 as its last update, not a skills-effective date. The exam page lists English and no retirement date; the practice assessment is not yet available. Its local price, duration, item count and actual appointment availability were not verified. To earn the expert credential, pass AZ-401 and hold either GitHub Copilot (GH-300) or Azure Administrator Associate (AZ-104), as the current credential page specifies. The [launch announcement](https://techcommunity.microsoft.com/blog/skills-hub-blog/new-microsoft-certified-agentic-devops-engineer-expert/4528356) confirms the combination and planned December availability, but does not establish the actual launch date. See the [coverage record](../docs/SOURCE-VALIDATION.md#az-401-coverage-record).
 
 ## How to use this guide
 
@@ -34,9 +34,9 @@ AZ-401 combines established DevOps engineering with AI-assisted and agentic work
 
 At each step identify the human or workload principal, exact permissions, data crossing a boundary, policy that allows the action, evidence retained, and rollback path. An agent suggestion, green pipeline, passing scanner, or healthy dashboard is one signal—not proof that the release is safe.
 
-The official study guide says its bullets illustrate assessment and related topics may appear; English is updated first, and commonly used Preview features may be tested. Do not infer scope from another credential’s prerequisites or a broad agentic-AI course. The credential page’s unrelated AB-100 objective block is documented in the [research report](../docs/research/2026-10-29-az401-refresh.md) and excluded from this exam map.
+The official study guide says its bullets illustrate assessment and related topics may appear; English is updated first, and commonly used Preview features may be tested. Do not infer scope from another credential’s prerequisites or a broad agentic-AI course. The earlier credential-page mismatch is documented in the [October research report](../docs/research/2026-10-29-az401-refresh.md); the credential page now shows the five DevOps domains.
 
-Use disposable repositories, organizations, projects, and subscriptions for exercises. Agentic MCP tools, GitHub workflows, runners, Azure Monitor, Key Vault, and cloud labs can read or mutate resources and may incur cost. No tenant, Azure resource, MCP server, production pipeline, or beta exam was accessed or executed for this guide.
+Use disposable repositories, organizations, projects, and subscriptions for exercises. Agentic MCP tools, GitHub workflows, runners, Azure Monitor, Key Vault, and cloud labs can read or mutate resources and may incur cost. No tenant, Azure resource, MCP server, production pipeline, or exam was accessed or executed for this guide.
 
 ## Objective map
 
@@ -48,7 +48,7 @@ Use disposable repositories, organizations, projects, and subscriptions for exer
 | Design and implement a security and compliance plan | 15–20% | Are identities, secrets, permissions, scanning and exceptions scoped and evidenced? |
 | Implement an instrumentation strategy | 15–20% | Can teams connect delivery signals to workload telemetry and validate AI investigations? |
 
-The full objective snapshot is [stored in the repository](../data/objective-snapshots/az-401-official-objectives.txt). Microsoft’s [AZ-401 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401) and [exam-specific page](https://learn.microsoft.com/en-us/credentials/certifications/exams/az-401/) are authoritative. The credential page’s mismatched block is not used as scope evidence.
+The full objective snapshot is [stored in the repository](../data/objective-snapshots/az-401-official-objectives.txt). Microsoft’s [AZ-401 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401) and [exam-specific page](https://learn.microsoft.com/en-us/credentials/certifications/exams/az-401/) are authoritative.
 
 ## 1. Design and implement processes and communications — 15–20%
 
@@ -257,7 +257,7 @@ For cloud labs that provision resources, estimate cost, set a budget/alert, capt
 22. **What can Copilot agent logs reveal?** Sensitive prompts, outputs, code context and tool activity; define access, redaction and retention.
 23. **What follows an SRE agent action?** First distinguish an infrastructure operation from an external tool call. Check the applicable approval or tool policy before execution, then validate recovery and record the result.
 24. **How distinguish missing telemetry from health?** Check collection, time range, sampling and expected data volume.
-25. **What is safe beta preparation?** Recheck official scope/assessment availability; confirm the additional GH-300 or AZ-104 exam requirement and current Preview steps.
+25. **What should a candidate verify before preparing for AZ-401?** Recheck official scope/assessment availability; confirm the qualifying GitHub Copilot or Azure Administrator Associate credential requirement and current Preview steps.
 26. **When is an upstream package available to ordinary feed readers?** After a collaborator or higher has installed/saved it into the feed; distinguish feed views and reader permissions.
 27. **A test task passed, but the pipeline shows no test results or coverage. What do you inspect?** Agent/task compatibility, result and coverage file creation/format/path, publish-task inputs and run evidence; execution alone does not publish a gate signal.
 28. **Which reusable pipeline elements work in YAML?** Templates and variable templates/groups; Classic task groups are not supported in YAML. Check template provenance/parameters and explicitly authorize protected variable groups.
@@ -373,8 +373,8 @@ This is a curated starting point, not a complete list or a requirement to consum
 
 ## Source and freshness notes
 
-- Scope is bound to the Microsoft AZ-401 study-guide page rechecked December 20, 2026; it displayed a last-updated date of October 13. The objective snapshot is at ../data/objective-snapshots/az-401-official-objectives.txt.
-- The certification page’s AB-100 objective block and unrelated exam-page related-certification copy are an issuer-page content conflict. AZ-401-specific exam and study-guide pages agree; see the [research note](../docs/research/2026-10-29-az401-refresh.md).
-- Beta scoring, assessment availability, languages, product stages, GitHub Agentic Workflows, MCP clients, identity federation and Azure agent capabilities are volatile. **VERIFY CURRENT** against linked official pages.
+- Scope is bound to the Microsoft AZ-401 study-guide page rechecked December 30, 2026; its extraction matches the accepted December 20 snapshot, and it displays a last-updated date of October 13. The objective snapshot is at ../data/objective-snapshots/az-401-official-objectives.txt.
+- The certification page’s earlier AB-100 objective block has been corrected. The exam page still contains unrelated copy under Related certifications; use the dedicated scope and prerequisite evidence. See the historical [research note](../docs/research/2026-10-29-az401-refresh.md).
+- Exam logistics, assessment availability, languages, product stages, GitHub Agentic Workflows, MCP clients, identity federation and Azure agent capabilities are volatile. **VERIFY CURRENT** against linked official pages.
 - One Microsoft Learn view displayed an authorization-required notice while objectives remained readable in the web reader. Source health records automated access state; it does not imply the page is missing.
 - Labs are proposed. No product behavior, cloud resource, external tenant, exam question or paid course was executed/accessed. No recalled or live exam material is used.

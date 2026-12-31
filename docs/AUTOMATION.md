@@ -67,9 +67,14 @@ for the first combined evidence ledger, current updates, and remaining limitatio
 
 The [exam voucher and discount directory](VOUCHER-OPPORTUNITIES.md) is a
 source-linked editorial list, separate from the automated exam/objective and
-source registries. Review time-limited offers at least weekly when candidates
-are open, and on or before a known deadline; stock-limited campaigns may require
-more frequent checks. Revisit standing benefits during the normal review cycle.
+source registries. Include a voucher pass in every normal certification-library
+refresh: search vendor blogs, official learning event/community calendars and
+issuer terms for new or changed public training-and-exam campaigns. Prioritize
+individual learners without employer, partner or institutional access; keep
+restricted eligibility and events in separately labeled sections. Review
+open offers at least weekly and on or before a known deadline, with frequent
+checks for stock-limited or urgent opportunities. Revisit standing benefits
+during the normal review cycle.
 
 For each candidate, open the sponsor's current public terms. Record the exact
 offer URL, checked date, amount, eligible exams and audience, restrictions, and

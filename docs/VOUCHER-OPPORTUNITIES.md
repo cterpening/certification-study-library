@@ -1,37 +1,36 @@
 # Exam vouchers and discounts
 
-**Public-source check: December 30, 2026.** This independent, AI-assisted directory tracks certification exam fee offers, not exam content. No individual eligibility, remaining allocation, authenticated claim form, code issuance or checkout has been verified on behalf of a learner.
+**Initial public-source review: December 30, 2026. Targeted update: December 31, 2026.** This independent, AI-assisted directory tracks certification exam fee offers, not exam content. No individual eligibility, remaining allocation, authenticated claim form, code issuance or checkout has been verified on behalf of a learner.
 
 !!! warning "VERIFY CURRENT before spending time or money"
     Offers can end early, exhaust their allocation or change eligibility. Use the linked sponsor terms, sign in to the appropriate program yourself, and confirm the actual discount at the authorized exam checkout. An advertised 100% exam voucher is not a promise of free membership, training or certification renewal. Do not buy a code from an unofficial reseller or post a personal voucher, account details or employer allocation publicly.
 
-## Offers to check now
+## Public opportunities first
+
+Start here if you are learning independently and do not have access through a partner, employer, college or exclusive organization. Public eligibility does not guarantee availability or individual qualification. Course-based credentials are explicitly labeled separately from paid-exam vouchers.
 
 | Program | Exam fee covered | Who may qualify | Deadline / timing |
 |---|---:|---|---|
 | [SAP Joule Studio Agentic Development](#sap-joule-studio-agentic-development) | One free exam attempt | SAP Universal ID with two email addresses; hands-on exam | **Claim by Dec. 31, 2026; complete by Jan. 31, 2027** |
 | [Oracle free certification paths](#oracle-free-certification-paths) | No exam fee on listed paths | Learners with Oracle MyLearn access; confirm selected path | No fixed promotion deadline published |
-| [Microsoft partner Certification Week (LevelUp)](#microsoft-partner-certification-week) | 100% | Eligible Microsoft partner learners only; subject to stock and domain allocation | Advertised active; redeem within 60 days of issue |
+| [Fortinet introductory credentials](#fortinet-introductory-credentials) | Free course-based NSE 1 and NSE 2 | Individual learner; not a proctored exam voucher | Standing route; separate NSE 3 exam fee unverified |
+| [MongoDB University learning paths](#mongodb-university-learning-paths) | 50% | Individual learner completing eligible free course path | No fixed promotion deadline published |
 | [Microsoft Fabric Data Days: partial voucher](#microsoft-fabric-data-days-50) | 50% | Fabric Community account; current eligibility and stock unverified | Take exam by Jan. 31, 2027 |
-| [AWS Student Rewards](#aws-student-rewards) | US$100 foundational exam voucher | Verified higher education students 18+ | Confirm current program conditions |
-| [Google Cloud India Agentic Architect Accelerator](#google-cloud-india-agentic-architect-accelerator) | 100% of US$200 exam fee | Eligible India-based working professionals only; selection and completion required | Register by Jan. 31; certify by Apr. 20, 2027 |
-| [GitHub Education Foundations voucher](#github-education-foundations) | 100% | Verified students only; subject to remaining stock | No fixed deadline verified |
 | [Okta and Auth0 December offer](#okta-and-auth0-december-offer) | US$75 exam price | Confirm eligible exams and checkout | Jan. 13, 2027 |
-| [Microsoft UK Get Tech Certified](#microsoft-uk-get-tech-certified) | Free exam voucher | Eligible UK public-sector workers only | No fixed claim deadline verified |
 | [GitLab Duo Agent Platform Associate](#gitlab-duo-agent-platform-associate) | US$120 vs US$150 (20% off) | Confirm exam purchase terms | No end date verified |
-| [Google Cloud Partner Certification Kickstart](#google-cloud-partner-certification-kickstart) | Exam fee voucher | Google Cloud partner employee; organization-level eligibility | Confirm program and voucher dates after registration |
+| [Nutanix User Group](#nutanix-user-group) | 50% NCA or NCP | User group member; current benefit unverified | Check individual offer |
 
-**Looking for AB-900?** No generally available free AB-900 exam voucher was verified in this pass. The active LevelUp offer specifically excludes Fundamentals exams; its previous Frontier Transformation Engineer and Sales Certification Week promotions have ended. Free preparation or an Applied Skills assessment is not a free certification exam.
+**Looking for AB-900?** No generally available free AB-900 exam voucher was verified in this pass. Two earlier Microsoft public AI skills sweepstakes covered AB-900 (see closed offers below); the current partner offer excludes Fundamentals exams. Free preparation and Applied Skills credentials are not free certification exams.
 
 ### SAP Joule Studio Agentic Development
 
-**Claim deadline imminent · Public eligibility · One free exam attempt**
+**Claim deadline Dec. 31, 2026 · Public eligibility · One free exam attempt**
 
 SAP's [Joule Studio certification offer](https://learning.sap.com/joule-studio-certification) and [certification support FAQ](https://learning.sap.com/helpcenter/certification-support/free-joule-studio) offer a free attempt at the [SAP Certified – Joule Studio Developer (C_JSD) certification](https://learning.sap.com/certifications/sap-certified-joule-studio-developer). Claim the attempt by **December 31, 2026** and complete the certification by **January 31, 2027**. The program is open to learners with an SAP Universal ID, two linked email addresses, and acceptance of the terms. A paid SAP Learning Hub subscription is not required.
 
-This is a hands-on certification: the required practice system has a 24-hour window to complete the exercises and exam after enrollment. Claim by the deadline, but avoid starting the practice system before you are ready to complete the assessment within its window. One attempt is covered, not an unlimited retake benefit. Check the actual claim and enrollment terms before beginning.
+This is a hands-on certification: the required practice system has a 24-hour window to complete the exercises and exam after enrollment. Claim by the deadline, but avoid starting the practice system before you are ready to complete the assessment within its window. One attempt is covered, not an unlimited retake benefit. Registration confirmation appears on the campaign page, rather than in a separate sign-up email. Save that confirmation and check your attempt before beginning the practice system.
 
-**Source and status:** SAP official offer and support FAQ checked Dec. 30, 2026. Individual access and successful claim not verified.
+**Source and status:** SAP official offer and support FAQ rechecked Dec. 31, 2026. Individual access and successful claim not verified.
 
 ### Oracle free certification paths
 
@@ -40,6 +39,63 @@ This is a hands-on certification: the required practice system has a 24-hour win
 Oracle University's [2026 OCI certification update](https://blogs.oracle.com/oracleuniversity/oci-certification-learning-paths-and-exams-2026-updates-now-available) (Aug. 10, 2026) confirms that Foundations courses and certifications remain free, including the new **Agentic AI Foundations** path. It also announces a change for **OCI Architect Associate**: preparation and the certification exam are offered without charge.
 
 Visit [Oracle Certification](https://www.oracle.com/education/certification/), follow its free training and certification links, and select the appropriate path in MyLearn. This is a normal no-cost certification route rather than a time-limited code promotion. The free offer does not extend to every Associate, Professional or Oracle exam; confirm the specific selected path is free before scheduling. The public pages were checked Dec. 30, 2026; login and exam booking were not tested.
+
+### Fortinet introductory credentials
+
+**Public no-cost course-based certifications · Not a proctored exam voucher**
+
+Fortinet's [free NSE 1–3 self-paced training](https://helpdesk.training.fortinet.com/support/solutions/articles/73000524101-are-all-courses-available-online-) and [current certification requirements](https://helpdesk.training.fortinet.com/support/solutions/articles/73000665753-what-are-the-new-certification-requirements-) indicate that completing the specified courses earns NSE 1 and NSE 2. NSE 3 also requires an online FortiGate Operator exam; its separate exam fee, if any, has not been verified. NSE 4 and higher proctored exams have fees listed in the [November 2 fee update](https://helpdesk.training.fortinet.com/support/solutions/articles/73000672897-nse-certification-program-notice-changes-to-exam-fees). These introductory credentials are not vouchers for higher-level exams.
+
+**Source and status:** Fortinet Training Institute guidance checked Dec. 31, 2026.
+
+### MongoDB University learning paths
+
+**Public self-paced training · 50% after completing an eligible path**
+
+MongoDB University's free paths advertise a half-price related exam attempt upon completion. Examples are [Python Developer](https://learn.mongodb.com/learning-paths/mongodb-python-developer-path), [Database Administrator (Self-Managed)](https://learn.mongodb.com/learning-paths/mongodb-dba-certification-learning-path), and [Data Modeling](https://learn.mongodb.com/learning-paths/mongodb-data-modeling-certification-learning-path). Check the selected path for the precise exam offer and conditions before enrolling. No fixed campaign end or voucher validity was independently established.
+
+**Source and status:** Official course listings checked Dec. 31, 2026; no code issuance or checkout tested.
+
+### Microsoft Fabric Data Days: 50%
+
+**Limited offer listed; claim availability not verified · Community program · 50%**
+
+Microsoft's Data Days AI @ Work event ran November 2 to December 15, 2026. Its [official voucher announcement](https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271) still describes a partial voucher for **PL-300, DP-900, DP-420 or DP-300**, with the exam to be completed by January 31, 2027. It provides links to the request form and detailed terms. The event itself has ended; new requests and stock could not be confirmed.
+
+The published process requires a free Fabric Community account. The announcement says codes arrive through the community's private-message inbox, may take as long as two weeks, and are limited to one voucher per person. The redemption and exam dates cannot be extended. The public announcement specifies an exam-taking deadline, not a separate confirmed final request date. Check the form and actual voucher expiry before arranging study or booking.
+
+**Source and status:** [Microsoft Fabric Community, Data Days voucher announcement](https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271), rechecked Dec. 31, 2026. Individual eligibility and remaining allocation unknown.
+
+### Okta and Auth0 December offer
+
+**Advertised promotion · Discounted exam, not free · Through Jan. 13, 2027**
+
+The [Okta December community update](https://support.okta.com/help/s/blog/a67WR00000d0bcDYAQ/okta-community-monthly-buzz-december-2026?language=en_US) advertises eligible certification exams at US$75 through January 13, 2027. The [Auth0 December update](https://community.auth0.com/t/auth0-community-news-december-2026/206699) explicitly lists the Auth0 Certified Developer exam at US$75. Verify the specific exam, regional pricing, eligibility and actual checkout terms. The earlier US$50 offer is expired. Practice exams advertised as free are not certification attempts.
+
+### GitLab Duo Agent Platform Associate
+
+**Published discounted price · Not free · No fixed deadline verified**
+
+[GitLab University](https://university.gitlab.com/learn/course/certified-duo-agent-platform-associate) lists the Duo Agent Platform Associate certification at US$120 rather than US$150, a 20% reduction. Confirm current registration price and scope; no fixed end date verified.
+
+### Nutanix User Group
+
+**Open community membership · Advertised 50% exam benefit · Confirm current eligibility**
+
+The [Nutanix education announcement](https://next.nutanix.com/education-blog-153/accelerate-certification-with-nutanix-training-events-and-user-groups-33998), updated April 2025, describes a 50% NCA or NCP exam discount for user group members. The [User Group signup](https://www.nutanix.com/nutanix-user-group) remains available. Confirm the current benefit and participating exams before joining or planning your exam; member allocation and code terms were not verified. Checked Dec. 31, 2026.
+
+## Restricted opportunities: partner, student and regional programs
+
+These have additional eligibility requirements, such as a particular employer, approved partner domain, student status or location. They are not general-public vouchers.
+
+| Program | Exam fee covered | Who may qualify | Deadline / timing |
+|---|---:|---|---|
+| [Microsoft partner Certification Week (LevelUp)](#microsoft-partner-certification-week) | 100% | Eligible Microsoft partner learners only; subject to stock and domain allocation | Advertised active; redeem within 60 days of issue |
+| [AWS Student Rewards](#aws-student-rewards) | US$100 foundational exam voucher | Verified higher education students 18+ | Confirm current program conditions |
+| [Google Cloud India Agentic Architect Accelerator](#google-cloud-india-agentic-architect-accelerator) | 100% of US$200 exam fee | Eligible India-based working professionals only; selection and completion required | Register by Jan. 31; certify by Apr. 20, 2027 |
+| [GitHub Education Foundations voucher](#github-education-foundations) | 100% | Verified students only; subject to remaining stock | No fixed deadline verified |
+| [Microsoft UK Get Tech Certified](#microsoft-uk-get-tech-certified) | Free exam voucher | Eligible UK public-sector workers only | No fixed claim deadline verified |
+| [Google Cloud Partner Certification Kickstart](#google-cloud-partner-certification-kickstart) | Exam fee voucher | Google Cloud partner employee; organization-level eligibility | Confirm program and voucher dates after registration |
 
 ### Microsoft partner Certification Week
 
@@ -59,17 +115,7 @@ These are **courses qualifying for issuance**, not an independently confirmed li
 3. If approved and available, expect the voucher by email in approximately five to seven business days. The promotion limits awards to one voucher per learner per offer, not one per course.
 4. Follow the voucher's own terms and redeem within 60 days of issue; confirm the separate exam-taking deadline and scheduling rules at checkout.
 
-**Source and status:** [Technofocus LevelUp organizer terms](https://skillupwithlevelup.com/cert-terms-and-conditions), checked Dec. 30, 2026. Offer is publicly listed but actual stock, employer allocation, and a particular learner's qualification are unknown.
-
-### Microsoft Fabric Data Days: 50%
-
-**Limited offer listed; claim availability not verified · Community program · 50%**
-
-Microsoft's Data Days AI @ Work event ran November 2 to December 15, 2026. Its [official voucher announcement](https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271) still describes a partial voucher for **PL-300, DP-900, DP-420 or DP-300**, with the exam to be completed by January 31, 2027. It provides links to the request form and detailed terms. The event itself has ended; new requests and stock could not be confirmed.
-
-The published process requires a free Fabric Community account. The announcement says codes arrive through the community's private-message inbox, may take as long as two weeks, and are limited to one voucher per person. The redemption and exam dates cannot be extended. The public announcement specifies an exam-taking deadline, not a separate confirmed final request date. Check the form and actual voucher expiry before arranging study or booking.
-
-**Source and status:** [Microsoft Fabric Community, Data Days voucher announcement](https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271), checked Dec. 30, 2026. Individual eligibility and remaining allocation unknown.
+**Source and status:** [Technofocus LevelUp organizer terms](https://skillupwithlevelup.com/cert-terms-and-conditions), rechecked Dec. 31, 2026. Offer is publicly listed but actual stock, employer allocation, and a particular learner's qualification are unknown.
 
 ### AWS Student Rewards
 
@@ -89,23 +135,11 @@ The [Google Cloud and Hack2skill program](https://hack2skill.com/event/agentic-a
 
 [GitHub Education's Foundations experience](https://education.github.com/experiences/foundations_certificate) advertises a free GitHub Foundations (GH-900) exam for students whose education status has been verified. Eligible learners can look for the offer in their Student Developer Pack and apply the issued code when registering for the exam. The page does not establish remaining supply or a specific current expiration date. It is not an offer to all GitHub users.
 
-### Okta and Auth0 December offer
-
-**Advertised promotion · Discounted exam, not free · Through Jan. 13, 2027**
-
-The [Okta December community update](https://support.okta.com/help/s/blog/a67WR00000d0bcDYAQ/okta-community-monthly-buzz-december-2026?language=en_US) advertises eligible certification exams at US$75 through January 13, 2027. The [Auth0 December update](https://community.auth0.com/t/auth0-community-news-december-2026/206699) explicitly lists the Auth0 Certified Developer exam at US$75. Verify the specific exam, regional pricing, eligibility and actual checkout terms. The earlier US$50 offer is expired. Practice exams advertised as free are not certification attempts.
-
 ### Microsoft UK Get Tech Certified
 
 **Regional offer · Eligible UK public-sector learners only · 100% voucher**
 
 [Microsoft UK's Get Tech Certified](https://www.microsoft.com/en-gb/get-tech-certified) advertises a free certification exam voucher for eligible UK public-sector workers achieving at least 80% in the qualifying practice assessment. The offer lists qualifying UK work email domains (such as gov.uk, gov.scot, ac.uk, nhs.net and police.uk, or related eligible addresses). This is not a US government-worker voucher, and no generally applicable claim deadline or current stock is verified.
-
-### GitLab Duo Agent Platform Associate
-
-**Published discounted price · Not free · No fixed deadline verified**
-
-[GitLab University](https://university.gitlab.com/learn/course/certified-duo-agent-platform-associate) lists the Duo Agent Platform Associate certification at US$120 rather than US$150, a 20% reduction. Confirm current registration price and scope; no fixed end date verified.
 
 ### Google Cloud Partner Certification Kickstart
 
@@ -132,9 +166,8 @@ These are eligibility-based routes, not generally redeemable public promotion co
 | Red Hat Academy | 75% instructor and 50% student exam discounts | [Academy FAQ](https://www.redhat.com/en/services/red-hat-academy-faq) describes eligible institution participants. |
 | Splunk Academic Alliance | One free exam voucher per student | [Academic Alliance](https://www.splunk.com/en_us/resources/splunk-academic-alliance.html) is for participating nonprofit educational institutions; enrollment is through the institution administrator or faculty. |
 | Splunk bulk registration | US$500 for five registrations versus US$130 individually | [Training FAQ](https://www.splunk.com/en_us/training/faq.html) lists prepaid bulk pricing; not a free exam or single-person voucher. |
-| Fortinet | Restricted academic or veteran-transition vouchers | [Veteran support](https://helpdesk.training.fortinet.com/support/solutions/articles/73000666535-i-m-an-veteran-interested-in-fortinet-training-how-do-i-get-started-) and [Academic Partner Program](https://training.fortinet.com/local/staticpage/view.php?page=fnsa) describe eligibility. Free training for NSE 1–3 alone does not establish certification or an unrestricted exam voucher. |
+| Fortinet | Restricted academic or veteran-transition vouchers | [Veteran support](https://helpdesk.training.fortinet.com/support/solutions/articles/73000666535-i-m-an-veteran-interested-in-fortinet-training-how-do-i-get-started-) and [Academic Partner Program](https://training.fortinet.com/local/staticpage/view.php?page=fnsa) describe eligibility. See the introductory public credentials above; free training is not a voucher for higher-level exams. |
 | Anthropic services partner track | Tier-dependent first-attempt exam discounts | [Partner certification guidance](https://www.anthropic.com/news/services-track-partner-hub) and [Academy FAQ](https://academy.claude.com/help/faq); not a public exam coupon. |
-| Nutanix User Group | 50% NCA or NCP exam discount | [Nutanix education announcement](https://next.nutanix.com/education-blog-153/accelerate-certification-with-nutanix-training-events-and-user-groups-33998) describes the benefit for members of the free [User Group](https://www.nutanix.com/nutanix-user-group); confirm current member benefit and eligible exams. |
 | MongoDB Academia | One free exam after completing a learning path | [MongoDB student](https://www.mongodb.com/students) and [educator](https://www.mongodb.com/academia) programs describe verified academic eligibility; check selected exam and program requirements. |
 | CNCF Kubestronaut | Five annual 50% certification coupons; Golden Kubestronaut 60% on new CNCF certifications | [Program details](https://training.linuxfoundation.org/resources/kubestronaut-program/) and [CNCF FAQ](https://www.cncf.io/training/kubestronaut/kubestronaut-faq/) describe the respective earned credential benefits, not general-public codes. |
 | Salesforce partner/customer/nonprofit benefits | Select consulting partner organizations: 12 free exams/year; Select ISV partner organizations: 10/year; eligible customer/Premier 25%; eligible nonprofits 50% by request | [Discount eligibility](https://help.salesforce.com/s/articleView?id=005461883&language=en_US&type=1) and [current partner allocation](https://help.salesforce.com/s/articleView?id=000391154&language=en_US&type=1) (current key-contact allocation expires Mar. 1, 2027). Organization-based benefits and exclusions; not individual guaranteed vouchers. |
@@ -182,6 +215,12 @@ The [Americas event registration page](https://certweeks.fastlane.net/amer/aibs-
 
 **Source and status:** [Fast Lane's Americas event page](https://certweeks.fastlane.net/amer/aibs-sales-en), checked Dec. 30, 2026.
 
+### MongoDB .local event attendee benefit
+
+**Event-based · Not restricted to partners · Attendance required**
+
+MongoDB University's [event learning-path offer](https://learn.mongodb.com/pages/certification-learning-paths-local-promo) advertises 25% off a certification exam for .local attendees, or 75% after finishing an eligible free learning path within six months of the event. Verify the specific event's registration cost, eligibility and redemption terms. No currently open event with confirmed free attendance and voucher was established on Dec. 31, 2026.
+
 ### NVIDIA GTC São Paulo
 
 **Upcoming event · In-person attendee benefit · January 28, 2027**
@@ -200,19 +239,21 @@ An unexpired voucher already received may have an exam-taking deadline later tha
 
 | Offer | Scope | Status at last check |
 |---|---|---|
-| Microsoft Fabric Data Days: 100% | DP-800, DP-700 or DP-600 | Exam must be completed by **Dec. 31, 2026**; issuance can take up to two weeks. Not a practical new request on Dec. 30. Existing recipients should check their own deadline and appointment. [Announcement](https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271) |
+| Microsoft Fabric Data Days: 100% | DP-800, DP-700 or DP-600 | Exam must be completed by **Dec. 31, 2026**; issuance can take up to two weeks. Not a practical new request on Dec. 31. Existing recipients should check their own deadline and appointment. [Announcement](https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271) |
 | ISC2 One Million Certified in Cybersecurity (CC) | Free CC exam for program participants | [ISC2 program conclusion](https://www.isc2.org/landing/1mcc): new enrollments ended May 20, 2026. Only already-issued, unexpired exam codes may be used to take the exam by **Dec. 31, 2026**. No new free exam seats under this program. The published regular exam fee is US$199; successful candidates also pay a US$50 annual maintenance fee after completing the application. Verify current fees. |
 | Pearson VUE free retake campaign | Eligible failed paid first exam; same-exam retake only | [Official campaign](https://www.pearsonvue.com/us/en/test-takers/free-retake.html): first paid attempt and opt-in window was Sep. 29–Nov. 17, 2026; eligible retake Jan. 4–Apr. 7, 2027. Verify participating program's rules. Not a new free first attempt. |
 | Databricks Advanced Learning Festival | 50% vouchers for qualifying participants | [Festival](https://community.databricks.com/t5/learning-events/databricks-advanced-learning-festival-november-10-december-08/ev-p/172328) ended Dec. 8; vouchers scheduled to be sent Dec. 14. Watch for a future learning cohort. |
 | DataCamp GitHub Foundations | Legacy qualifying student-track participants only | [Offer ended](https://support.datacamp.com/en-us/articles/17598775-github-foundations-certification-voucher-through-datacamp-offer-ended) Nov. 3, 2026; distinct from the GitHub Education tile still advertised while supplies last. |
 | Microsoft AZ-401 beta | Limited 80% offer | [Beta announcement](https://techcommunity.microsoft.com/blog/skills-hub-blog/new-microsoft-certified-agentic-devops-engineer-expert/4528356) expired Nov. 9, 2026. Watch new beta announcements, not old codes. |
+| Microsoft Credentials AI Challenge | 50% prize vouchers including AB-900 | [Official campaign](https://learn.microsoft.com/en-us/credentials/microsoft-credentials-ai-challenge) closed Mar. 2, 2026; exam deadline Jun. 30, 2026. Watch for a new challenge instead of old entry forms. |
+| Microsoft AI Agent Skills Sweepstakes | 100% prize vouchers for AB-100, AB-900 or AB-620 | [Official rules](https://learn.microsoft.com/en-us/credentials/support/microsoft-ai-agent-skills-sweepstakes-official-rules) closed Jul. 15, 2026; redemption and exam deadline Nov. 30, 2026. 900 prizes; not guaranteed for all entrants. |
 | LevelUp Frontier Transformation Engineer | AI-103, AB-100, GH-300 | Claim campaign closed Sep. 16, 2026. [Organizer terms](https://skillupwithlevelup.com/cert-terms-and-conditions) |
 | LevelUp Sales Certification Week | AB-730, AB-731 | Claim campaign closed Nov. 30, 2026. [Organizer terms](https://skillupwithlevelup.com/cert-terms-and-conditions) |
 | Linux Foundation December 40% sale | Eligible certification and training purchases | [Promotion](https://training.linuxfoundation.org/december-2026-promo/) ended Dec. 18, 2026 at 23:59 UTC; do not reuse old promo codes. |
 
 ## Where to watch for new offers
 
-The list is a bounded check, not an exhaustive search. Start from the issuer or program organizer rather than reposts or coupon aggregators:
+Prioritize public, self-service training/event campaigns and free or reduced-price exams that individuals can access without an employer or academic affiliation. The list is a bounded check, not an exhaustive search. Start from the issuer or program organizer rather than reposts or coupon aggregators:
 
 - Microsoft: [Certification offers](https://learn.microsoft.com/en-us/credentials/certifications/deals), [Microsoft events](https://www.microsoft.com/en-us/events), [Skills Hub blog](https://techcommunity.microsoft.com/category/skills-hub/blog/skills-hub-blog), [Microsoft partner blog](https://partner.microsoft.com/en-us/blog), [Fabric voucher announcement](https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271), [LevelUp terms](https://skillupwithlevelup.com/cert-terms-and-conditions) and [partner Certification Weeks calendar](https://certweeks.fastlane.net/).
 - AWS: [Certification](https://aws.amazon.com/certification/), [voucher campaign terms](https://aws.amazon.com/certification/bulk-voucher/terms-and-conditions/) and [certified-individual benefits](https://aws.amazon.com/certification/benefits/).
@@ -226,7 +267,7 @@ The list is a bounded check, not an exhaustive search. Start from the issuer or 
 
 Independent lead trackers may surface new opportunities sooner, but do not establish availability or issuer authorization. Treat [MSFTHub](https://msfthub.com/certs/vouchers/), [LatentData](https://latentdata.org/), [Cloud Study Network](https://free-certifications.com/) and [VoucherBot](https://github.com/Devathmaj/VoucherBot) only as leads, and verify every offer against current sponsor terms before listing it.
 
-Regional or cohort announcements are not automatically claimable (for example, [Microsoft and YES in South Africa](https://news.microsoft.com/source/emea/2026/05/from-potential-to-opportunity-how-microsoft-and-yes-are-reshaping-south-africas-digital-future/) and [Google Cloud GEAR](https://developers.google.com/profile/help/gear)). No currently open exam voucher for either program was verified in this review.
+Regional or cohort announcements are not automatically claimable (for example, [Microsoft and YES in South Africa](https://news.microsoft.com/source/emea/2026/05/from-potential-to-opportunity-how-microsoft-and-yes-are-reshaping-south-africas-digital-future/) and [Google Cloud GEAR](https://developers.google.com/profile/help/gear)). No currently open exam voucher for either program was verified in this review. Google's [Data Fast Track 2026 hub](https://cloud.google.com/resources/datafasttrack26) advertises a four-week Professional Data Engineer training cohort with a free voucher, but the cohort registration details, dates, eligibility and open enrollment could not be verified on Dec. 31. Treat it as a lead, not a current claimable offer.
 
 This review did not verify a currently actionable public voucher campaign for IBM, Snowflake, Python/JavaScript/C++ Institute, CrowdStrike, Elastic, Veeam or Palo Alto Networks. That is a bounded negative result, not proof that employer, academic, regional or future opportunities do not exist.
 

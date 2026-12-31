@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "package_path": "examples/study-packs/ab-100-audio-study-guide",
-  "package_manifest_sha256": "bddf4e94f24f39e9d0de8cde94c10fb8a395e33716686f4070ed0547c1d25f02",
+  "package_manifest_sha256": "eb02e8b5f3c7d24b7efe3a41bbf72f12e4ed08cc2f4fa7df3c136eb4488ee04c",
   "script_sha256": "168828da99049c895882814b112f341893f391c840bcd2912c49a02a85974cfd",
   "transcript_sha256": "f37ad8dec487f02f0bea1727792f20715676a57367e3b7a77f529994804c3787",
   "word_count": 6394,
