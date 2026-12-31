@@ -68,6 +68,17 @@ For each heading, explain the model, a decision it informs, what evidence would 
 
 [PeopleCert public topic scope](https://www.peoplecert.org/browse-certifications/devops/DevOps-13/sre-foundation-3782) provides the heading; the explanation below is independent study guidance. Compare SRE with DevOps, Agile, ITSM, VSM and platform engineering by purpose and assumptions. Treat future spinoffs as neighboring concepts, not synonyms or guaranteed exam extensions.
 
+## Applied learning and worked examples
+
+### Worked SLI, SLO and error budget
+Choose a user-facing service with well-defined valid requests, good outcomes, time window and measurement. A fictional 30-day request SLO is 99.9% successful out of 2,000,000 eligible requests. Allowed bad events are 2,000. If 1,500 are bad, SLI=99.925%, 75% of the allowed failures consumed and 500 remain. A 99.9% time-based availability target over exactly 30 days instead allows 43.2 minutes; that is a different denominator, not directly convertible to the request budget. Define exclusions and why. A service-level agreement can have contractual consequences; an internal SLO is a reliability target; SLI is its measured input. Local change policy, not an arbitrary universal freeze, determines decisions when budget is low.
+
+### Toil and measured improvement
+Repetitive work that is manual, automatable, tactical and grows with service activity may be toil. An operator spends 15 minutes on each of 12 repetitive tasks weekly: 3 hours/week. A safe automation requires 20 hours to build and 0.5 hours weekly to maintain; ideal modeled net capacity 2.5 hours/week, simple payback eight weeks. That is time released, not guaranteed cash. Compare recurrent workload, approvals, monitoring and failure handling, and prefer removing underlying causes where possible. Use small changes with tests, audit, least privilege, rollback and an accountable owner.
+
+### Reliability and incident learning
+Define user-facing latency, error, throughput and saturation signals with scope and thresholds. Prefer actionable alerts, owned runbooks and escalation for urgent user impact rather than paging for every component warning. A canary exposes a bounded share of traffic; compare relevant signals with a stable cohort and stop/rollback if criteria fail. Post-incident analysis records timeline, contributing conditions, detection, response and owned actions without blaming individuals; validate improvement afterwards. Resilience experiments need explicit authorization, scope, monitoring and abort criteria, preferably nonproduction initially. Engineering reliability is complementary to delivery flow, platform reuse and ITSM governance. No live system accessed.
+
 ## Applied practice
 
 Use a fictional, non-sensitive scenario. State a baseline and assumptions, choose a bounded action, define success evidence and identify a safe review or rollback condition. Do not modify production systems as part of this exercise.
@@ -82,10 +93,44 @@ Use a fictional, non-sensitive scenario. State a baseline and assumptions, choos
 
 **Answer checkpoint:** A strong answer defines an SLI/SLO boundary, explains toil or failure learning, and names a local owner and evidence source. Google SRE examples are supplementary; the issuer’s public headings are the guide’s limited scope.
 
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items. Numerical illustrations are synthetic.
+
+### Knowledge checks
+
+1. How many bad requests are allowed for 99.9% of 2,000,000?
+2. 1,500 bad requests out of 2,000,000, remaining error budget?
+3. How many minutes does 99.9% time availability allow in exactly 30 days?
+4. What distinguishes SLI, SLO and SLA?
+5. Twelve 15-minute tasks weekly, automation needs 0.5h/week maintenance. Net capacity?
+6. Why does a canary need explicit stop criteria?
+7. What makes an alert actionable?
+8. What should a postmortem produce?
+
+### Answer checkpoints
+
+1. 2,000, assuming exactly that population and success criterion.
+2. 500; 75% consumed; success SLI 99.925%.
+3. 30×24×60×0.001=43.2 minutes; not the same as request-based SLO.
+4. Measured indicator, target for it, and agreement with specified consequences/conditions.
+5. 3−0.5=2.5 hours/week; 20h up-front effort has illustrative 8-week payback.
+6. To limit exposure and restore known good behavior if service indicators deteriorate.
+7. Clear actionable symptom, severity, owner, scope, evidence and defined response path.
+8. Evidence-oriented causal/contributing factors and prioritized owned follow-ups with review, not blame.
+
 ## Key terms and phrases
 
 | Term | Context |
 |---|---|
+| SLI | Measurement of defined service behavior. |
+| SLO | Target for an SLI over a window. |
+| SLA | Service agreement with defined obligations. |
+| Error budget | Tolerated unreliability within an SLO. |
+| Toil | Repetitive operational work with limited enduring value. |
+| Canary | Bounded exposure of a candidate release. |
+| Saturation | Degree of resource pressure. |
+| Postmortem | Evidence-led incident learning. |
 | scope boundary | The stated limits of the system, workflow or role being analyzed. |
 | baseline | A measured starting point used to compare later observations. |
 | evidence | An observable result or record that supports or challenges a claim. |
