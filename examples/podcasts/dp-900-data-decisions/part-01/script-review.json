@@ -2,9 +2,9 @@
   "schema_version": 1,
   "reviewer": "Codex",
   "kind": "ai",
-  "notes": "December 30 source catalog and new-source health additions only; all package artifact hashes, regenerated script and transcript, and MP3 bytes verified unchanged. Original recorded audio and prior listening status preserved. This is a source-binding reconciliation, not new listening or human review. Earlier review: Rebuilt and compared all package artifacts after catalog changes. Script and transcript match regenerated content. MP3 bytes match the existing recording hash. Only package dependencies changed. No new listening or human review.",
-  "reviewed_at": "2026-12-30T17:05:39.283655+00:00",
+  "notes": "AZ-401 delivery metadata and canonical source note correction only; all package artifacts, scripts, transcripts, and MP3 bytes verified unchanged. Original recording and listening status retained. Not new listening or human review. Earlier review: December 30 source catalog and new-source health additions only; all package artifact hashes, regenerated script and transcript, and MP3 bytes verified unchanged. Original recorded audio and prior listening status preserved. This is a source-binding reconciliation, not new listening or human review. Earlier review: Rebuilt and compared all package artifacts after catalog changes. Script and transcript match regenerated content. MP3 bytes match the existing recording hash. Only package dependencies changed. No new listening or human review.",
+  "reviewed_at": "2026-12-31T04:05:20.122562+00:00",
   "script_sha256": "6de74c826eb667126c7e4707265c68656ddd92583de35e010a4dbd7bcbbcdcc6",
-  "package_manifest_sha256": "2c85dc71f7b26d4c80fb9b667b0eb3d2ed30e2ae3c6f3333b45841e1683411d1",
+  "package_manifest_sha256": "59e81f6e63bb3ee071c8a4f121c510c58a27615fb6054042031074e40378ba6c",
   "scope": "Script meaning, source agreement, two-speaker delivery and spoken visual explanations; not audio listening or full guide validation"
 }

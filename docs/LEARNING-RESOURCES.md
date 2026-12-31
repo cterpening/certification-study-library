@@ -5698,7 +5698,7 @@ This is a starting sequence, not a complete list. Times below are editorial esti
 
 The two selected paths total 21 hours 1 minute across ten module entries in the December 20 Learn catalog. Budget separately for hands-on practice.
 
-### AZ-401 — Microsoft Certified: Agentic DevOps Engineer Expert (beta)
+### AZ-401 — Microsoft Certified: Agentic DevOps Engineer Expert
 
 Resource details from the [AZ-401 guide](../guides/AZ-401-designing-implementing-microsoft-agentic-devops-solutions.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 

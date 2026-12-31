@@ -69729,11 +69729,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-10-29",
+      "last_checked": "2026-12-30",
       "supported_exams": [
         "AZ-401"
       ],
-      "notes": "Credential identity and beta state. The current assessed-domain block repeats unrelated AB-100 objectives; do not use it to define AZ-401 scope."
+      "notes": "Credential identity, prerequisite and status: December 30 check shows no beta label, either GitHub Copilot or Azure Administrator Associate required in addition to AZ-401, and five correct DevOps domains. October mismatch resolved."
     },
     {
       "id": "microsoft-az-401-exam",
@@ -69743,11 +69743,11 @@
       "authority_class": 1,
       "source_type": "official-reference",
       "access_model": "public",
-      "last_checked": "2026-10-29",
+      "last_checked": "2026-12-30",
       "supported_exams": [
         "AZ-401"
       ],
-      "notes": "Dedicated AZ-401 beta exam page: scope/status/logistics. October 29, 2026 check; unrelated related-certification prose is not exam scope."
+      "notes": "Dedicated AZ-401 exam page; December 30 check shows no beta label, normal scheduling, English, no retirement date and unavailable practice assessment. Unrelated Related certifications prose is not exam scope."
     },
     {
       "id": "microsoft-az-401-study-guide",
@@ -69757,11 +69757,11 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-10-29",
+      "last_checked": "2026-12-30",
       "supported_exams": [
         "AZ-401"
       ],
-      "notes": "Current AZ-401 objective source; page displays last updated October 13, 2026. Objectives were directly readable in web reader despite authorization notice in one view."
+      "notes": "Current AZ-401 objective source; December 30 extraction matches accepted December 20 snapshot exactly. Last updated October 13, 2026; no exact skills-effective date established."
     },
     {
       "id": "microsoft-az-900-certification-page",

@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/certification-seed-catalog.schema.json",
   "schema_version": 1,
-  "lifecycle_as_of": "2026-12-24",
+  "lifecycle_as_of": "2026-12-30",
   "catalog_sources": [
     {
       "id": "github-published-guides",
@@ -7763,7 +7763,7 @@
             "source_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400"
           }
         ],
-        "notes": "The official credential is Microsoft Certified: DevOps Engineer Expert. Retirement lists and AZ-401 launch announce exam and credential retirement February 1, 2027. The earned-credential prerequisite is still one of Azure Administrator Associate or Azure Developer Associate. Azure Developer Associate retired July 31. AZ-401 is a separate beta expert credential."
+        "notes": "The official credential is Microsoft Certified: DevOps Engineer Expert. Retirement lists and AZ-401 launch announce exam and credential retirement February 1, 2027. The earned-credential prerequisite is still one of Azure Administrator Associate or Azure Developer Associate. Azure Developer Associate retired July 31. AZ-401 is a separate expert credential; on December 30, its official pages no longer labeled it beta."
       },
       "retirement_date": "2027-02-01",
       "retirement_source_url": "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams",
@@ -7773,18 +7773,18 @@
     {
       "vendor_id": "microsoft",
       "exam_code": "AZ-401",
-      "title": "Microsoft Certified: Agentic DevOps Engineer Expert (beta)",
+      "title": "Microsoft Certified: Agentic DevOps Engineer Expert",
       "official_url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-devops-engineer-expert/",
-      "status": "beta",
+      "status": "active",
       "source_id": "microsoft-october-discovery-2026",
       "lifecycle": {
-        "checked_on": "2026-11-20",
+        "checked_on": "2026-12-30",
         "source_urls": [
           "https://learn.microsoft.com/en-us/credentials/certifications/agentic-devops-engineer-expert/",
           "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-401/",
           "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-401"
         ],
-        "notes": "The official credential is Microsoft Certified: Agentic DevOps Engineer Expert (beta). The credential and precise exam page both label it beta. Microsoft launch announcement explicitly requires passing AZ-401 plus GH-300 or AZ-104. AZ-400 retires February 1, 2027; December is a GA target."
+        "notes": "On December 30 the credential and dedicated exam pages no longer label this exam beta and present normal scheduling; no exact general-availability date was confirmed. Credential requires AZ-401 and either GitHub Copilot or Azure Administrator Associate. The practice assessment is not yet available. The official detailed outline matches the accepted December 20 snapshot; AZ-400 retires February 1, 2027."
       }
     },
     {
