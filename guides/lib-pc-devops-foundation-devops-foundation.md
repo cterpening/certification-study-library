@@ -53,6 +53,17 @@ CALMS groups cultural, automation, lean, measurement and sharing concerns. Treat
 
 Translate principles into a small experiment with an observable outcome. DORA delivery measures can help discuss delivery performance, but they do not rank individual productivity or explain causality on their own.
 
+## Applied learning and worked examples
+
+### Flow, feedback and continual learning in practice
+The Three Ways are complementary: improve flow across the end-to-end system, provide rapid feedback to people who can act, and continually test how work is done. For a fictional change, coding takes 1 day, tests 0.5 day, review queue 3 days, release 0.5 day. Total elapsed time is 5 days while active work is 2 days (40% flow efficiency under these simplified assumptions). Halving build time improves only a small part of elapsed time; reducing the review queue responsibly may matter more. Identify what risk a review addresses, automate evidence rather than blindly removing controls, and measure quality and cycle time.
+
+### CI, delivery and deployment
+Continuous integration means regularly integrating changes with meaningful automated validation. Continuous delivery keeps a validated change in a releasable state; release to users can remain a business decision. Continuous deployment automatically deploys changes that pass the agreed controls. Infrastructure as code makes desired infrastructure reviewable and repeatable, but plan and actual runtime state can differ. Small batches, peer review, test feedback, observability and recovery paths reduce uncertainty without eliminating risk. A build succeeding does not prove the user outcome.
+
+### CALMS and shared accountability
+Culture, automation, lean, measurement and sharing help evaluate a proposed improvement. Team ownership should include operation and outcomes, with security and governance partners involved early. Lean emphasizes eliminating waste and improving flow; Agile emphasizes iterative learning and adaptation; ITSM helps organize service relationships and management practices; SRE focuses engineering effort on reliability. These overlap and are not mutually exclusive. Measure throughput/elapsed time alongside stability and user outcome; avoid treating team rankings or counts of deployments as value. Hold a blameless review, create one hypothesis for an improvement and assign owner, outcome measure and review date. No production experiment was performed.
+
 ## Applied practice
 
 Use synthetic or fictional data. State a goal and constraints, describe a baseline, propose one bounded change, define an outcome measure, and name a review or rollback condition.
@@ -69,10 +80,44 @@ Write down the system boundary, assumptions, owner, evidence needed and a safe n
 
 **Answer checkpoint:** Map end-to-end flow and queue time, ask what risk the approval controls, shorten feedback and learn from a bounded change. Automation alone may have moved the bottleneck; discuss the evidence and avoid optimizing an isolated team. The public outline does not establish hidden objective details or weighting beyond explicitly printed syllabus percentages. Do not infer them.
 
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items; calculations are fictional.
+
+### Knowledge checks
+
+1. Coding 1d, tests .5d, queue 3d, release .5d: elapsed time and active-work fraction?
+2. Which of the Three Ways addresses an approval queue?
+3. How do continuous delivery and continuous deployment differ?
+4. A pipeline passes but a customer cannot use the feature. What is missing?
+5. How does infrastructure as code help?
+6. What does measurement in CALMS seek?
+7. Does DevOps require abandoning ITSM?
+8. A team automates more deployments but rework rises. What next?
+
+### Answer checkpoints
+
+1. 5 days, 2 days of active work, 40% under the stated assumptions.
+2. Flow across the system, supported by fast feedback and experiments that preserve control.
+3. Delivery keeps validated changes ready for release; deployment automatically deploys qualifying changes under local policy.
+4. End-to-end outcome/acceptance evidence, not just CI success.
+5. Versioned, reviewable and repeatable intent; validate plans, actual state and safe access.
+6. Evidence for continuous improvement and shared outcomes, not ranking individuals.
+7. No; adapt service and risk controls to enable flow and feedback.
+8. Investigate causes and measure stability, quality and value before claiming improvement.
+
 ## Key terms and phrases
 
 | Term | Context |
 |---|---|
+| Flow efficiency | Active work divided by elapsed time under defined boundary. |
+| CI | Frequent integration with automated feedback. |
+| Continuous delivery | Maintain a validated releasable state. |
+| Continuous deployment | Automate qualifying deployment. |
+| CALMS | Culture, automation, lean, measurement, sharing. |
+| Value stream | Activities from demand to delivered outcome. |
+| Batch size | Amount of work moved together. |
+| Recovery path | Planned return to acceptable service. |
 | Three Ways | The Three Ways are lenses for improving flow: understand the whole system, shorten feedback cycles and create continual learning. |
 | organization | Organization design affects how quickly teams can coordinate and learn. |
 | related frameworks | Lean, Agile, ITSM, SRE and VSM overlap with DevOps in some concerns but serve different purposes. |

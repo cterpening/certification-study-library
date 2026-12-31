@@ -68,6 +68,17 @@ Practical Third-Way applications carry 15 percent. Use shared feedback and learn
 
 Future topics carry 10 percent. Separate current supported practice from emerging or speculative ideas, and state the evidence needed before a concept can guide production decisions. NIST SSDF is a high-level reference, not the complete syllabus.
 
+## Applied learning and worked examples
+
+### Architect controls through the delivery system
+The accessible v1.1 syllabus's weighted areas remain the existing map; it distinguishes practical application from recollection. Start with the threat and compliance requirements, system boundaries, data classification, environment separation and authority. Use short-lived/scoped identities for CI and deployment, controlled artifact registries, review and policy gates. Build once and promote an immutable artifact when feasible, verifying integrity and relevant environment policy. Design trust boundaries between build workers, repositories, artifact storage and deployment targets. Avoid equating an enterprise product purchase with a functioning control.
+
+### Instrument risk and delivery evidence
+Compare security coverage, validated findings, remediation time, change failure and quality, without incentivizing suppression of alerts. A fictional scan inspects 300 candidate artifacts; 30 have verified blocking findings and 24 of those are repaired/reverified within the agreed 7-day window: 80% timely remediation for that cohort. That does not mean the remaining 270 artifacts are secure; coverage and limitations matter. Track artifact versions, pipeline runs, tests, evidence and exception owners. Distinguish SBOM from vulnerability analysis, signed provenance from policy compliance, and configuration checks from effective runtime behavior. Use authorized change approval and expiry for exceptions.
+
+### Secure infrastructure and continuous learning
+IaC plans and policy checks surface intended changes before apply; compare actual deployment and runtime signals to intended controls. Secrets belong in controlled stores, not logs/artifact metadata; revoke and rotate exposed credentials via authorized incident process. Review permissions, network paths, dependency pinning, patch decisions and controls on shared build resources. A release gate flags a policy finding: verify baseline and artifact, scope affected environment, determine risk decision/approval or repair, test both positive and negative authorized cases, and record deployment acceptance. Investigate post-release failures with telemetry and evidence; learn through small bounded experiments, improve reusable controls, and record follow-ups and safeguards. AI assistance can propose a change but cannot replace verification, scope and approval. No actual credentials, attack exercises or production modifications.
+
 ## Applied practice
 
 Use synthetic or fictional data. State a goal and constraints, describe a baseline, propose one bounded change, define an outcome measure, and name a review or rollback condition.
@@ -84,10 +95,44 @@ Write down the system boundary, assumptions, owner, evidence needed and a safe n
 
 **Answer checkpoint:** Identify affected artifact and exposure, map owners and evidence at each boundary, use risk-based containment and a recorded exception if needed, and verify the deployed outcome. The public v1.1 syllabus weights outcomes at 15%; it does not specify a universal tool or response. The public outline does not establish hidden objective details or weighting beyond explicitly printed syllabus percentages. Do not infer them.
 
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items; calculations are fictional.
+
+### Knowledge checks
+
+1. Why separate build and deploy identities?
+2. What makes an immutable promoted artifact helpful?
+3. 24 of 30 blocking artifacts remediated in window: rate?
+4. Can 270 artifacts without blocking findings be considered secure?
+5. What distinguishes IaC pre-apply checks and runtime compliance?
+6. Where should secrets appear?
+7. A policy check blocks a release. What is a valid response?
+8. An AI assistant suggests disabling a gate. What is the correct decision?
+
+### Answer checkpoints
+
+1. Limit privileges and separate responsibilities/trust boundaries; verify exact needed scope.
+2. Consistent identity from validated build to deployment; verify integrity and environment policy.
+3. 80% of the specified verified-finding cohort.
+4. No; tests have coverage and false-negative limitations.
+5. Desired configuration/plan versus actual deployed state and effective controls.
+6. In approved controlled storage and authorized runtime access, not public logs or build artifacts.
+7. Investigate evidence and impact; remediate or use authorized scoped expiring exception, then verify acceptance.
+8. Assess risk and evidence, keep authorization with accountable owner; do not silently bypass policy.
+
 ## Key terms and phrases
 
 | Term | Context |
 |---|---|
+| Trust boundary | Boundary where identity, privileges or control assumptions change. |
+| Immutable artifact | Versioned artifact unchanged during promotion. |
+| Attestation | Verifiable statement about provenance or evidence. |
+| Short-lived identity | Access credential with bounded lifetime/scope. |
+| Policy gate | Enforced rule at defined decision point. |
+| Runtime evidence | Observed effective system behavior. |
+| Remediation cohort | Defined population/time period for fixing findings. |
+| Continuous compliance | Ongoing control validation and evidence, not one pass. |
 | basics (10%) | The syllabus assigns basics 10 percent. |
 | metrics (12.5%) | Metrics carry 12.5 percent. |
 | architecture and planning (12.5%) | Architecture and planning carry 12.5 percent. |

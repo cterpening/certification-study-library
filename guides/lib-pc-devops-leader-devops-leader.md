@@ -68,6 +68,17 @@ Organization models are comparison tools. Evaluate interactions, dependencies, c
 
 Unlearning means noticing a habit that creates delay, fear or blame and testing a safer alternative with the people affected. Review the consequences rather than assuming intention equals impact.
 
+## Applied learning and worked examples
+
+### Lead change with shared purpose
+A transformation needs a concrete outcome, a baseline and an explanation of why change matters to affected roles. A leader connects sponsor, engineers, operations and assurance teams around an end-to-end service goal; asks people closest to work to identify bottlenecks and risk; provides resources and psychological safety to report problems. Mandating deployment frequency as an individual target can encourage small meaningless changes and conceal risk. Use a balanced view of delivery speed, change failure, recovery and customer outcome, with consistent definitions and appropriate cohorts.
+
+### Worked learning experiment
+A fictional software group takes a median 10 days from approved request to production and 4 days are queue time. A pilot uses pre-agreed risk categories, automated evidence and faster reviewer feedback; its median becomes 7 days but change-related reruns increase from 2/20 to 5/20. The elapsed median improved 30%; observed rerun fraction rose from 10% to 25%. The small cohorts and changing work mix limit causal conclusions. Investigate rework categories and user impact, ask reviewers and delivery teams what changed, and adjust before wider rollout. Declare neither success nor failure based on one proxy.
+
+### Organization forms and durable habits
+Cross-functional service teams own product outcomes; shared platforms may reduce repeated tool/operational work with reusable supported interfaces; enabling teams can transfer skills; specialist assurance supports risk and governance. These are possible arrangements, not a single required org chart. Identify handoffs, decision authority, constraints and feedback paths. Build momentum through safe experiments, transparent outcomes, communities of practice, mentoring and removing recurring bottlenecks. Replace blame-led reviews with facts, contributing conditions and owned corrective actions. Explain the vision in terms of audience needs and show what leaders will change, not merely what teams must do. No real organizational survey or experiment performed.
+
 ## Applied practice
 
 Use synthetic or fictional data. State a goal and constraints, describe a baseline, propose one bounded change, define an outcome measure, and name a review or rollback condition.
@@ -84,10 +95,44 @@ Write down the system boundary, assumptions, owner, evidence needed and a safe n
 
 **Answer checkpoint:** Treat both signals as evidence, check definitions and affected groups, identify rework sources, and run a small change with a review point. Do not declare success from one proxy or use the measures to rank individuals. The public outline does not establish hidden objective details or weighting beyond explicitly printed syllabus percentages. Do not infer them.
 
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items; calculations are fictional.
+
+### Knowledge checks
+
+1. What should a DevOps transformation start with?
+2. Median lead time from 10 to 7 days: percent decrease?
+3. Reruns 2/20 to 5/20: what is observed change?
+4. Why not rank individuals by deployment frequency?
+5. What does a shared platform team provide?
+6. How should a leader treat frontline feedback contradicting a dashboard?
+7. What does a blameless review produce?
+8. How can improvement momentum become sustainable?
+
+### Answer checkpoints
+
+1. Clear service/business outcome, current evidence, stakeholder constraints and a credible learning plan.
+2. 30%, if comparing equivalent boundary and population.
+3. 10% to 25%, a 15 percentage-point rise; small samples limit causal claims.
+4. It can reward local proxy optimization, hide quality/context and erode trust.
+5. Supported reusable capabilities that reduce friction; service teams retain service ownership.
+6. As evidence to reconcile; evaluate definitions, cohorts and underlying conditions.
+7. Contributing conditions, actionable system improvements and owners.
+8. Small credible experiments, visible evidence, skill sharing, leadership support and review.
+
 ## Key terms and phrases
 
 | Term | Context |
 |---|---|
+| Transformation vision | Shared purpose and intended outcome. |
+| Psychological safety | Ability to surface concerns and learn without unfair blame. |
+| Median | Middle observed value in an ordered sample. |
+| Percentage point | Arithmetic difference between percentages. |
+| Enabling team | Group helping other teams gain capability. |
+| Paved path | Supported reusable workflow. |
+| Local optimization | Improving a part at system expense. |
+| Learning experiment | Bounded hypothesis test with review. |
 | transformational leadership | Transformational leadership connects purpose, participation and change. |
 | becoming a DevOps organization | Becoming a DevOps organization is a change in how work, responsibility and feedback operate. |
 | energy and momentum | Energy and momentum come from credible progress and learning. |

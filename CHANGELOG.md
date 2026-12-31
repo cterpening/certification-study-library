@@ -1,3 +1,4 @@
+- December 31, 2026: Expanded four DevOps and DevSecOps guides with flow and security measurement examples, deployment and control distinctions, and 32 original click-to-reveal questions; retain public scope limitations.
 - December 31, 2026: Deepened four PeopleCert DevOps Institute AIOps, observability and SRE guides with worked reliability and detection calculations, practical telemetry and automation distinctions, and 32 original click-to-reveal questions.
 - December 31, 2026: Expanded CX10000, Comware and Central product guides using issuer preparation PDFs, practical network management examples and 24 original scenario checks; retained the Central PDF date and missing task-map caveats.
 - December 31, 2026: Added dated HPE written-exam domain summaries and practical design, switching, mobility, security and data-center lessons to six Aruba short guides, plus 48 original click-to-reveal scenarios; practical and full-current review limitations remain.
