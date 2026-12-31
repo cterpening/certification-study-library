@@ -17,15 +17,16 @@ upcoming_change_checked: 2026-12-24
 
 **Route:** PMI lists education-dependent routes: secondary degree plus 36 months of risk experience and 40 education hours; bachelor’s degree plus 24 months and 30 hours; or a GAC-accredited degree route with 12 months and 30 hours. Verify all current alternatives with PMI.
 
-**Assessment:** 100 scored items and 15 pretest items, 150 minutes; current 2024 ECO. Verify current exam terms.
+**Assessment:** 100 scored items and 15 pretest items, 150 minutes; linked ECO internally labeled January 2023. Verify current exam terms.
 
 **Objective map:** Current public PMI domains and weights are recorded below. PMI’s current Exam Content Outline controls detailed tasks and exact requirements; this guide does not claim full task-by-task coverage.
 
-**Source and version:** The weights below follow PMI’s [2024 PMI-RMP ECO](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/risk-management-exam-outline_updated-2024.pdf). See the [current RMP page](https://www.pmi.org/certifications/risk-management-rmp) for route and booking terms.
+**Source and version:** The weights below follow PMI’s [PMI-RMP ECO (internally labeled updated January 2023; the URL filename contains 2024)](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/risk-management-exam-outline_updated-2024.pdf). See the [current RMP page](https://www.pmi.org/certifications/risk-management-rmp) for route and booking terms.
 
 ## Objective map
 
 | Published domain | Weight | Study focus |
+|---|---:|---|
 | [Risk Strategy and Planning](#topic-1) | 22% | Set risk approach, roles, appetite/tolerance, methods and communication. |
 | [Risk Identification](#topic-2) | 23% | Identify threats and opportunities with stakeholders and suitable techniques. |
 | [Risk Analysis](#topic-3) | 23% | Analyze probability, impact, urgency and aggregate exposure using qualitative or quantitative methods. |
@@ -80,9 +81,46 @@ A supplier delay has an estimated 30% probability and $200,000 schedule impact. 
 
 **Check:** State the assumption that most affects the decision and evidence that would update it.
 
+## Applied learning and worked examples
+
+### Structure strategy, identification and response
+Risk expresses uncertainty affecting objectives. Distinguish a cause, uncertain event and effect: supplier capacity is tight; delivery may slip; integration could miss its milestone. An issue has already occurred. Establish risk appetite, tolerances and triggers, categories, impact dimensions and decision authority. Engage diverse stakeholders and review assumptions, constraints and dependencies; shared suppliers and resource pools can create correlated risks. A risk register should record cause/event/effect, date, owner, estimated likelihood/impact, trigger, response and review evidence. Separate threat from opportunity.
+
+### Worked quantitative examples
+A fictional threat has 30% probability and $80,000 adverse impact. Simplified expected monetary loss is $24,000. A mitigation costing $6,000 reduces assumed probability to 10% with unchanged impact: residual EMV loss $8,000, reduction $16,000 and modeled net expected benefit $10,000 after cost. Neither outcome is certain; check uncertainty, timing, constraints, correlations, risk tolerance and secondary risks. An opportunity has 50% chance of $12,000 benefit: expected benefit $6,000 under assumptions. Do not add mutually dependent exposures without accounting for relationships. Qualitative rankings can prioritize assessment; numeric labels on an ordinal matrix are not necessarily monetary values. Monte Carlo modeling uses specified probability distributions and dependencies to estimate ranges; sensitivity analysis tests which assumptions affect outputs. No financial recommendation.
+
+### Responses, monitoring and closure
+Avoid removes an exposure by changing the plan; mitigate lowers probability or impact; transfer shifts defined consequences via agreement, not all accountability; accept retains exposure with monitoring as appropriate. For opportunities, consider exploit, enhance, share or accept within authority. Validate owners, resources, triggers and contingency. A risk response can introduce secondary risks; residual risk remains. If a trigger occurs and the risk materializes, record and manage the issue and response rather than leaving it as an uncertain event. Close a risk only with evidence its exposure ended or was accepted/transferred under governance. Report risk profile and uncertainty to stakeholders at an agreed cadence. No real risk data or insurance quote.
+
 ## Readiness check
 
 Choose a scenario and explain the domain, evidence, assumption, decision and follow-up measure. State one alternative explanation and how you would test it.
+
+## Scenario checks and exam distinctions
+
+Original scenarios, not actual exam items. Calculations are illustrative.
+
+### Knowledge checks
+
+1. Supplier constraints may delay delivery. Write a risk statement.
+2. When does a risk become an issue?
+3. 30% probability × $80,000 impact: simple EMV loss?
+4. After $6,000 mitigation risk is 10% × $80k. Residual EMV and modeled net benefit?
+5. Opportunity 50% × $12,000: modeled expected benefit?
+6. What distinguishes residual and secondary risk?
+7. What should a risk trigger contain?
+8. Why not simply add independent risk estimates for a shared supplier?
+
+### Answer checkpoints
+
+1. Cause: supplier capacity; uncertain event: delivery slips; effect: integration/milestone impact.
+2. When the uncertain event has occurred; record actual condition and follow the issue/response process.
+3. $24,000 under the stated assumptions.
+4. $8,000 residual expected loss; reduction $16,000; net $10,000 after cost.
+5. $6,000; not guaranteed return.
+6. Residual remains after response; secondary arises because of the response.
+7. Observable condition/threshold, timing, owner and response or escalation path.
+8. Shared causes may correlate exposures; model dependencies and uncertainty before aggregating.
 
 ## Key terms and phrases
 
