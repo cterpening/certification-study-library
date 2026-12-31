@@ -1,3 +1,4 @@
+- December 31, 2026: Expanded three ITIL Version 5 AI Governance, Experience and Product guides with oversight, experience measurement and lifecycle lessons plus 24 original questions; clarified individual exam eligibility versus designation.
 - December 31, 2026: Expanded four DevOps and DevSecOps guides with flow and security measurement examples, deployment and control distinctions, and 32 original click-to-reveal questions; retain public scope limitations.
 - December 31, 2026: Deepened four PeopleCert DevOps Institute AIOps, observability and SRE guides with worked reliability and detection calculations, practical telemetry and automation distinctions, and 32 original click-to-reveal questions.
 - December 31, 2026: Expanded CX10000, Comware and Central product guides using issuer preparation PDFs, practical network management examples and 24 original scenario checks; retained the Central PDF date and missing task-map caveats.
