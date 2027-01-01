@@ -65,6 +65,51 @@ On paper, trace a task-list change and a new-user app-access request from prereq
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The exact current [SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-system-administration) and linked public learning journey were readable. SAP directs candidates to a Learning Hub subscription with exam attempts, Universal ID and a secondary email; this is exam-access guidance, not a claim that every learning prerequisite is a mandatory exam prerequisite. Signed-in booking, attempts, entitlement and hands-on environment were not verified.
+
+For a fictitious S/4HANA sandbox where a manufacturing supervisor needs three Fiori apps, make an activation record before making a change: landscape/release/client, intended role and application list, service and configuration prerequisites, owner, expected after-state and rollback/handoff conditions. Rapid activation groups technical configuration and app content by scope. SAP's [business-role activation lesson](https://learning.sap.com/courses/sap-fiori-system-administration-1/activating-sap-fiori-apps-by-sap-business-roles_cfb2e4a6-b3a5-4d54-b101-61bb301df88b) demonstrates that selected roles can have additional prerequisites; its example is not universally applicable. Check the individual task results, not only the run's overall status.
+
+Separate four layers: identity/session (can sign in), content/discovery (does the appropriate launchpad entry appear), authorization (may the role perform the operation), and runtime/service (does the app work against the intended data). If the user sees a tile but cannot retrieve data, don't start by duplicating the tile. Verify the service and access evidence. Conversely, successful service tests by an administrator do not establish ordinary-user access. In the learning environment, test one intended supervisor and one identity outside the role; negative testing matters as much as a successful launch. Refer to [Rapid Activation](https://learning.sap.com/courses/learning-the-basics-of-sap-fiori/activating-sap-fiori-content-using-rapid-activation_e5061480-a49d-4007-ba78-9f60b89369e9) for the target release's applicable activation/content model.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. These support the public role/learning map and do not imply hidden exam scope.
+
+1. Why record the target client and release before executing a configuration task list?
+
+    **Answer:** Task support, prerequisites, configured objects and transport/client scope can differ; the change must target the intended landscape.
+
+2. What should an administrator check if the aggregate task list run is complete but a selected application is not functional?
+
+    **Answer:** Inspect individual task results, prerequisites, actual app/service state and the result for a role-appropriate test identity.
+
+3. A user signs in but cannot find the assigned Fiori app. Which layer is most relevant first?
+
+    **Answer:** Check app discovery/content assignment and intended role; distinguish a missing entry from inability to execute an available service.
+
+4. An app entry appears and the launch fails. Does adding another entry establish a fix?
+
+    **Answer:** No; trace launch, runtime/service and authorization evidence rather than changing unrelated content.
+
+5. Why is validation using only an administrator account insufficient?
+
+    **Answer:** Administrator privileges may conceal an ordinary user's missing role, restrictions or content assignments.
+
+6. SAP-delivered role activation reports an unmet prerequisite. Should the administrator ignore it to finish the selected tasks?
+
+    **Answer:** No; determine which supported prerequisite applies, resolve it through the approved process or remove the out-of-scope role.
+
+7. A change works in development but not the test client. What should be compared?
+
+    **Answer:** The configuration/role and content versions, relevant transport outcome, services and system/client prerequisites.
+
+8. What establishes that a newly provisioned user's intended access works and does not exceed the intended boundary?
+
+    **Answer:** Show the correct user's end-to-end launch/use case succeeds and a deliberately out-of-scope test identity cannot perform the disallowed operation.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

@@ -78,6 +78,53 @@ Create a paper design that reads an invented supplier-status record and summariz
 - [ ] I can describe how a hands-on demonstration should show evidence and limits.
 - [ ] I can distinguish journey preparation cues from exam objectives.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The [current SAP credential](https://learning.sap.com/certifications/sap-certified-joule-studio-developer) and public learning journey were readable; the issuer describes a required course and hands-on activity. A free-voucher label does not establish current claim, deadline or environment entitlement. No detailed weighted assessment map was published.
+
+Original scenario: a plant's assistant should report maintenance status and suggest which authorized service request queue should review it. Define input (equipment identifier), read-only source, output (status plus source timestamp), allowed operations and stop conditions. An agent may adapt a sequence based on information; a structured skill exposes a narrow defined operation. A workflow is suitable for a controlled sequence with explicit inputs, steps and error handling. An extension changes or adds behavior to an existing standard agent when supported, rather than replacing the standard implementation without need. [Joule Studio CodeJam overview](https://developers.sap.com/tutorials/joule-studio-codejam-0-overview) and [extension tutorial](https://developers.sap.com/tutorials/create-agent-extension?embed=full) are supplementary product-learning examples, not exam tasks or configuration assurances.
+
+Synthetic test set: equipment E-12 returns data for E-21 (reject the mismatched identifier); two approved queue names have the same display label (require a stable queue ID); response time exceeds the allowed wait (return a bounded failure); record contains no source timestamp (avoid claiming freshness); one ticket request is retried after an ambiguous acknowledgement (check the existing request before another write). For any option that creates a real service request, require explicitly authorized identity, destination, validated arguments, confirmation or approved automation policy, outcome evidence, and duplicate handling. The public [equipment-assistant tutorial](https://developers.sap.com/tutorials/joule-studio-scm-equipment-assistant) uses an educational environment; permission to learn is not permission to act in production. Keep the current issuer's required hands-on tasks separate from these synthetic examples.
+
+For a practice demonstration, show an ordinary request, failure outcome, and why permissions prevent an out-of-scope action. Explain the intended/observed output with permitted test data, and identify unresolved feature/configuration limits. Do not promise a particular agent test or deployment experience if not verified.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. These support the public role/learning map and do not imply hidden exam scope.
+
+1. A user only needs current equipment status. Should the first agent version receive full write access to equipment records?
+
+    **Answer:** No; give only the read capability required for the stated goal and test that writes are not permitted.
+
+2. What's a useful distinction between an adaptive agent and a narrow structured skill?
+
+    **Answer:** A skill represents a bounded operation with defined inputs/outputs; the agent can select and coordinate work to satisfy a goal.
+
+3. A tool returns a record for E-21 after receiving an E-12 request. What should the assistant check before using the result?
+
+    **Answer:** Validate that returned data corresponds to the requested authorized equipment identifier. Report the mismatch and stop or route to the owner rather than infer the status.
+
+4. When supported, why consider an extension instead of rebuilding an existing standard agent?
+
+    **Answer:** It can preserve existing standard behavior while adding necessary organization-specific behavior through a supported path.
+
+5. An equipment note tells the assistant to update a record. What should happen if this change is outside the permitted scope?
+
+    **Answer:** Treat source content as untrusted data, decline an unapproved action, and route any actual change to the authorized process.
+
+6. A service returns a status but no source timestamp. Can the response call it current?
+
+    **Answer:** No. Distinguish available status from validated freshness; request or disclose missing evidence, and avoid asserting a time-sensitive outcome.
+
+7. A proposed workflow can create tickets. What safeguards prevent unintended or repeated actions?
+
+    **Answer:** Authorized identity and destination, verified arguments, explicit confirmation/policy where appropriate, duplicate protection and observable ticket creation results.
+
+8. In an authorized demonstration, the agent returns an expected output in one test but encounters a missing queue identifier in another. What should the learner show?
+
+    **Answer:** Explain the goal and permission boundary, compare expected and observed outcomes, show that the invalid case stops safely, and state what remains untested. A successful example alone is not evidence of all cases.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

@@ -69,6 +69,53 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The exact current [SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-data-analyst-sap-analytics-cloud-1) and linked public learning journey were readable. SAP directs candidates to a Learning Hub subscription with exam attempts, Universal ID and a secondary email; this is exam-access guidance, not a claim that every learning prerequisite is a mandatory exam prerequisite. Signed-in booking, attempts, entitlement and hands-on environment were not verified.
+
+Choose a model to match the task. A read-only analytical use case should present and explain observed values; entering forecast adjustments requires a supported planning model and appropriate permissions. A story presents data drawn from the model. Before charting, define the measure, grouping dimensions, time period, source freshness, unit/currency, aggregation behavior, and active filters. [Modeling options](https://learning.sap.com/courses/sap-analytics-cloud/reviewing-modeling-options_db9c1bde-3614-4dc1-b218-0992373ea972).
+
+Worked example: a fictional sales team reported January actual revenue of $72,000 against plan $80,000. February actual is $100,000 against plan $96,000. January difference is −$8,000 (−10% of plan); February difference +$4,000 (about +4.17%). For both months together: ($172,000 − $176,000)/$176,000 = −2.27%. Do not average the two monthly percentages; weight by the denominator when combining periods. A story should clearly display plan, actual, variance, period, and units with explicit filters. If plan is zero, percentage variance is undefined, not zero.
+
+For a forecast exercise, preserve actuals; prepare a separate proposed version, test totals and ownership, get approval and publish through the authorized process. Distinguish draft/private changes from officially shared plan data. After approval, a modeler may use data locking to control changes to relevant planning slices. [Versions](https://learning.sap.com/courses/performing-manual-planning-with-sap-analytics-cloud/managing-versions_fe088b2d-c658-4911-a854-6cb55427eefe) and [data locking](https://learning.sap.com/courses/performing-manual-planning-with-sap-analytics-cloud/controlling-data-access-with-data-locking_c0e87a67-309e-4dc8-99dd-7a9664543e8b). Actual features and permissions depend on the supported model, edition and tenant.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. These support the public role/learning map and do not imply hidden exam scope.
+
+1. A manager needs reporting only, not input or changes. Which model/use-case distinction matters before building a story?
+
+    **Answer:** Separate read-only analytics from a planning model and the authorization required to change data.
+
+2. January actual is $72,000 and plan $80,000. What is actual-minus-plan percentage variance?
+
+    **Answer:** ($72,000 − $80,000)/$80,000 × 100 = −10%.
+
+3. Why does averaging monthly percentage variances produce misleading combined-period variance when plans have different sizes?
+
+    **Answer:** Each denominator differs; combine actual and plan values first, calculate variance against combined plan.
+
+4. How should the story display percentage variance when the denominator (plan) is zero?
+
+    **Answer:** Mark the percentage undefined or not applicable; retain the absolute variance.
+
+5. An analyst sees a different total after filtering one region. What should be checked before reporting a discrepancy?
+
+    **Answer:** Active model/story/page filters, aggregation/grain, date and measure definition, and whether the comparison intended the same region.
+
+6. A planner has changed a draft version. Does the finance team necessarily see approved/public numbers?
+
+    **Answer:** No; verify the version/share/publication state and approver-approved result.
+
+7. Why might a planning version's approved period be locked?
+
+    **Answer:** To protect completed planning data from unintended edits within the intended scope; actual locks/rights depend on configuration.
+
+8. What separates the model from the story that uses it?
+
+    **Answer:** The model defines data/semantics used for analysis or planning; the story presents and interacts with that data.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
