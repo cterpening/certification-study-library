@@ -4,7 +4,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from guide_inventory import FLOOR, body_words, inventory, signals, next_step
+from guide_inventory import FLOOR, body_words, inventory, signals, next_step, depth_progress
 from study_material import ROOT, read_json
 from topic_lesson import load, verify
 
@@ -38,6 +38,16 @@ class LessonTests(unittest.TestCase):
                          "Check public evidence")
         self.assertEqual(next_step("active", "Review required", [], FLOOR, 2, True),
                          "Compare exam versions")
+
+    def test_depth_progress(self):
+        html = depth_progress()
+        ledger = read_json(ROOT / "data/short-guide-depth-progress.json")
+        self.assertEqual(len(ledger["entries"]), 113)
+        self.assertIn("of 113 candidates assessed", html)
+        self.assertEqual(html.count("<tr>"), 114)
+        self.assertIn('href="https://cterpening.github.io/certification-study-library/guides/', html)
+        self.assertNotIn('href="../guides/', html)
+        self.assertIn("source-limited", html)
 
     def test_every_catalog_entry(self):
         rows = inventory()

@@ -11,6 +11,8 @@ table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:ta
 th{position:sticky;top:0;background:#173952;color:white}th button{padding:0;border:0;background:none;font-weight:600}
 td:nth-child(2){white-space:normal;min-width:225px;max-width:390px}td:nth-child(n+8){text-align:right}tr:nth-child(even){background:#f5f9fb}tr:hover{background:#e6f5f4}.short{color:#8c4704;background:#fff1d8;font-weight:650}#count{font-weight:bold;margin-bottom:8px}
 
+.depth-progress{display:block;background:white;border-left:4px solid #16897e;padding:12px 16px}
+.depth-progress h2{margin:0 0 8px;font-size:20px}.depth-progress aside{max-height:40vh}.depth-progress td:last-child{white-space:normal;min-width:250px;text-align:left}
 .md-skip{position:absolute;left:-9999px}.md-skip:focus{left:0;background:white}
 header a{color:#7de3cf}#views{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 td:first-child,th:first-child{position:sticky;left:0;z-index:1}td:first-child{background:#fff}th:first-child{z-index:2}
@@ -22,6 +24,7 @@ td:nth-child(2){max-width:310px}td select{font-size:13px;padding:5px}.info{white
 Choose a study stage to save an exam in this browser. Exam codes open the guide or, for unpublished entries, the official listing.</header>
 <main id="content"><div id="views"><button id="all">All credentials</button><button id="ms">Microsoft</button><button id="mine">My study list</button><button id="priority">Short active guides</button><button id="gated">Restricted resources</button></div>
 <div id="notice" role="status"></div><section id="stats"></section>
+@DEPTH_PROGRESS@
 <input id="q" type="search" placeholder="Find an exam or topic" aria-label="Search"> <button id="toggle" aria-expanded="true" aria-controls="options">Filters</button><nav id="options" style="margin-top:10px">
 <select id="vendor" aria-label="Vendor"><option value="">All vendors</option></select>
 <select id="status" aria-label="Lifecycle"><option value="">All lifecycle states</option></select>

@@ -1,0 +1,913 @@
+{
+  "baseline_date": "2026-12-31",
+  "baseline_commit": "3834e96449591c75ca9051d87fbff76d21a3db1e",
+  "updated_on": "2026-12-31",
+  "initial_guides_updated": 116,
+  "initial_original_questions_authored": 863,
+  "entries": [
+    {
+      "vendor_id": "dell",
+      "code": "D-VXR-OE-02",
+      "guide_path": "guides/d-vxr-oe-02-dell-vxrail-operate.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "giac",
+      "code": "GAWN",
+      "guide_path": "guides/GAWN-giac-assessing-auditing-wireless-networks.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "giac",
+      "code": "GBFA",
+      "guide_path": "guides/GBFA-giac-battlefield-forensics-acquisition.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "giac",
+      "code": "GDAT",
+      "guide_path": "guides/GDAT-giac-defending-advanced-threats.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "giac",
+      "code": "GIME",
+      "guide_path": "guides/GIME-giac-ios-macos-examiner.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "giac",
+      "code": "GLIR",
+      "guide_path": "guides/GLIR-giac-linux-incident-responder.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "giac",
+      "code": "GMOB",
+      "guide_path": "guides/GMOB-giac-mobile-device-security-analyst.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "giac",
+      "code": "GPEN",
+      "guide_path": "guides/GPEN-giac-penetration-tester.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "giac",
+      "code": "GRTP",
+      "guide_path": "guides/GRTP-giac-red-team-professional.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "giac",
+      "code": "GWAPT",
+      "guide_path": "guides/GWAPT-giac-web-application-penetration-tester.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "giac",
+      "code": "GX-FA",
+      "guide_path": "guides/GX-FA-giac-experienced-forensics-analyst.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "giac",
+      "code": "GX-FE",
+      "guide_path": "guides/GX-FE-giac-experienced-forensics-examiner.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "giac",
+      "code": "GXPN",
+      "guide_path": "guides/GXPN-giac-exploit-researcher-advanced-penetration-tester.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "google-education",
+      "code": "GEMINI-CERTIFIED-FACULTY",
+      "guide_path": "guides/gemini-certified-faculty-gemini-certified-faculty.md",
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public credential and linked training checked; added role-specific examples and original practice. No detailed exam weighting or complete source gate claimed."
+    },
+    {
+      "vendor_id": "google-education",
+      "code": "GEMINI-CERTIFIED-STUDENT-K12",
+      "guide_path": "guides/gemini-certified-student-k12-gemini-certified-student-k-12-ages-13-17.md",
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public credential and linked training checked; added role-specific examples and original practice. No detailed exam weighting or complete source gate claimed."
+    },
+    {
+      "vendor_id": "google-education",
+      "code": "GEMINI-CERTIFIED-STUDENT-UNIVERSITY",
+      "guide_path": "guides/gemini-certified-student-university-gemini-certified-student-university-ages-18.md",
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public credential and linked training checked; added role-specific examples and original practice. No detailed exam weighting or complete source gate claimed."
+    },
+    {
+      "vendor_id": "juniper",
+      "code": "JN0-650",
+      "guide_path": "guides/JN0-650-juniper-enterprise-routing-and-switching-professional-jncip-ent.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "juniper",
+      "code": "JPR-946",
+      "guide_path": "guides/JPR-946-juniper-enterprise-routing-and-switching-expert-jncie-ent.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "juniper",
+      "code": "JPR-962",
+      "guide_path": "guides/JPR-962-juniper-service-provider-routing-and-switching-expert-jncie-sp.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "meta",
+      "code": "META-BMS",
+      "guide_path": "guides/meta-bms-business-marketing-strategy.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "meta",
+      "code": "META-COMMUNITY",
+      "guide_path": "guides/meta-community-community-management.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "meta",
+      "code": "META-CSP",
+      "guide_path": "guides/meta-csp-creative-strategy-professional.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "meta",
+      "code": "META-DMA",
+      "guide_path": "guides/meta-dma-digital-marketing-associate.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "meta",
+      "code": "META-MBP",
+      "guide_path": "guides/meta-mbp-media-buying-professional.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "meta",
+      "code": "META-MPP",
+      "guide_path": "guides/meta-mpp-media-planning-professional.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "meta",
+      "code": "META-MSP",
+      "guide_path": "guides/meta-msp-marketing-science-professional.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "netapp",
+      "code": "NS0-015",
+      "guide_path": "guides/ns0-015-netapp-certified-implementation-engineer-metrocluster-specialist-study-guide.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "netapp",
+      "code": "NS0-077",
+      "guide_path": "guides/ns0-077-netapp-certified-storagegrid-administrator-study-guide.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-ECDL-COMPUTER-ESSENTIALS",
+      "guide_path": "guides/pc-ecdl-computer-essentials-ecdl-computer-essentials.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-ECDL-PRESENTATION",
+      "guide_path": "guides/pc-ecdl-presentation-ecdl-presentation.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-IASSC-ICBB",
+      "guide_path": "guides/pc-iassc-icbb-iassc-certified-black-belt-icbb.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-IASSC-ICGB",
+      "guide_path": "guides/pc-iassc-icgb-iassc-certified-green-belt-icgb.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-IASSC-ICYB",
+      "guide_path": "guides/pc-iassc-icyb-iassc-certified-yellow-belt-icyb.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-IASSC-LEAN-EXPERT",
+      "guide_path": "guides/pc-iassc-lean-expert-iassc-lean-expert.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-IASSC-LEAN-LEADER",
+      "guide_path": "guides/pc-iassc-lean-leader-iassc-lean-leader.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-IASSC-LEAN-PRACTITIONER",
+      "guide_path": "guides/pc-iassc-lean-practitioner-iassc-lean-practitioner.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-MOP-FOUNDATION",
+      "guide_path": "guides/pc-mop-foundation-mop-foundation.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-MOP-PRACTITIONER",
+      "guide_path": "guides/pc-mop-practitioner-mop-practitioner.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-MOR3-FOUNDATION",
+      "guide_path": "guides/pc-mor3-foundation-m-o-r-foundation-3rd-edition.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-MOR3-PRACTITIONER",
+      "guide_path": "guides/pc-mor3-practitioner-m-o-r-practitioner.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-MOR4-PRACTITIONER",
+      "guide_path": "guides/pc-mor4-practitioner-m-o-r-4-practitioner.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-MSP5-FOUNDATION",
+      "guide_path": "guides/pc-msp5-foundation-msp-foundation-5th-edition.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-MSP5-PRACTITIONER",
+      "guide_path": "guides/pc-msp5-practitioner-msp-practitioner-5th-edition.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-P3O-FOUNDATION",
+      "guide_path": "guides/pc-p3o-foundation-p3o-foundation.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-P3O-PRACTITIONER",
+      "guide_path": "guides/pc-p3o-practitioner-p3o-practitioner.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-PRINCE2-7-FOUNDATION",
+      "guide_path": "guides/pc-prince2-7-foundation-prince2-project-management-foundation-version-7.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-SDI-SDA-V8",
+      "guide_path": "guides/pc-sdi-sda-v8-service-desk-analyst-v8-sda.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-SDI-SDM-V8",
+      "guide_path": "guides/pc-sdi-sdm-v8-service-desk-manager-v8-sdm.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "peoplecert",
+      "code": "PC-TRIM-FOUNDATION",
+      "guide_path": "guides/pc-trim-foundation-trim-foundation.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "pmi",
+      "code": "CSPP",
+      "guide_path": "guides/cspp-certified-sustainable-project-professional-cspp.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "pure-storage",
+      "code": "CRP",
+      "guide_path": "guides/CRP-everpure-certified-cyber-resilience-professional.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "pure-storage",
+      "code": "FAIS",
+      "guide_path": "guides/FAIS-everpure-certified-flasharray-implementation-specialist.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "pure-storage",
+      "code": "MGS",
+      "guide_path": "guides/MGS-everpure-certified-migration-specialist.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "pure-storage",
+      "code": "PAE",
+      "guide_path": "guides/PAE-everpure-certified-platform-architect-expert.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "pure-storage",
+      "code": "PEP",
+      "guide_path": "guides/PEP-everpure-certified-portworx-enterprise-professional.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_BRSOM",
+      "guide_path": "guides/SAP-C_BRSOM-sap-certified-sap-billing-and-revenue-innovation-mgmt-subscription-order-management.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_BRU2C",
+      "guide_path": "guides/SAP-C_BRU2C-sap-certified-sap-billing-and-revenue-innovation-management-usage-to-cash.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_C4H22",
+      "guide_path": "guides/SAP-C_C4H22-sap-certified-implementation-consultant-sap-engagement-cloud-emarsys-edition.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_C4H27",
+      "guide_path": "guides/SAP-C_C4H27-sap-certified-implementation-consultant-sap-engagement-cloud-enterprise-edition.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_C4H47",
+      "guide_path": "guides/SAP-C_C4H47-sap-certified-implementation-consultant-sap-sales-cloud-version-2.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_C4H56",
+      "guide_path": "guides/SAP-C_C4H56-sap-certified-implementation-consultant-sap-service-cloud-version-2.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_C4H63",
+      "guide_path": "guides/SAP-C_C4H63-sap-certified-implementation-consultant-sap-customer-data-platform.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_C4HCX",
+      "guide_path": "guides/SAP-C_C4HCX-sap-certified-solution-architect-sap-customer-experience.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_CI325",
+      "guide_path": "guides/SAP-C_CI325-sap-certified-configuration-consultant-concur-invoice-professional-edition.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_CPI",
+      "guide_path": "guides/SAP-C_CPI-sap-certified-integration-developer.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_CT325",
+      "guide_path": "guides/SAP-C_CT325-sap-certified-configuration-consultant-legacy-concur-travel-professional-edition.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_FIOAD",
+      "guide_path": "guides/SAP-C_FIOAD-sap-certified-sap-fiori-system-administration.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_FIORD",
+      "guide_path": "guides/SAP-C_FIORD-sap-certified-sap-fiori-application-developer.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_FSM",
+      "guide_path": "guides/SAP-C_FSM-sap-certified-sap-field-service-management.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_HAMOD",
+      "guide_path": "guides/SAP-C_HAMOD-sap-certified-data-engineer-sap-hana.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_HCMP",
+      "guide_path": "guides/SAP-C_HCMP-sap-certified-sap-hcm-payroll-for-sap-s-4hana.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_HRHPC",
+      "guide_path": "guides/SAP-C_HRHPC-sap-certified-sap-successfactors-employee-central-payroll.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_IBP",
+      "guide_path": "guides/SAP-C_IBP-sap-certified-sap-integrated-business-planning.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_INISR",
+      "guide_path": "guides/SAP-C_INISR-sap-certified-implementation-consultant-sap-s-4hana-cloud-public-edition-professional-services.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_MDG",
+      "guide_path": "guides/SAP-C_MDG-sap-certified-sap-master-data-governance.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_SAC",
+      "guide_path": "guides/SAP-C_SAC-sap-certified-data-analyst-sap-analytics-cloud.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_SCMES",
+      "guide_path": "guides/SAP-C_SCMES-sap-certified-manufacturing-operations-and-shopfloor-execution-consultant.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_SEC",
+      "guide_path": "guides/SAP-C_SEC-sap-certified-security-administrator.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_SIGDA",
+      "guide_path": "guides/SAP-C_SIGDA-sap-certified-process-data-analyst-sap-signavio.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_SIGPM",
+      "guide_path": "guides/SAP-C_SIGPM-sap-certified-process-management-consultant-sap-signavio.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_STC",
+      "guide_path": "guides/SAP-C_STC-sap-certified-solution-transformation-consultant-with-sap-cloud-alm.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_TB120",
+      "guide_path": "guides/SAP-C_TB120-sap-certified-sap-business-one.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR104",
+      "guide_path": "guides/SAP-C_THR104-sap-certified-smartrecruiters-for-sap-successfactors.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR70",
+      "guide_path": "guides/SAP-C_THR70-sap-certified-sap-incentive-management.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR81",
+      "guide_path": "guides/SAP-C_THR81-sap-certified-sap-successfactors-employee-central-core-and-position-management.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR82",
+      "guide_path": "guides/SAP-C_THR82-sap-certified-sap-successfactors-performance-and-goals.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR83",
+      "guide_path": "guides/SAP-C_THR83-sap-certified-sap-successfactors-recruiting-recruiter-experience.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR84",
+      "guide_path": "guides/SAP-C_THR84-sap-certified-sap-successfactors-recruiting-candidate-experience.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR85",
+      "guide_path": "guides/SAP-C_THR85-sap-certified-sap-successfactors-succession-management.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR86",
+      "guide_path": "guides/SAP-C_THR86-sap-certified-sap-successfactors-compensation.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR87",
+      "guide_path": "guides/SAP-C_THR87-sap-certified-sap-successfactors-variable-pay.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR88",
+      "guide_path": "guides/SAP-C_THR88-sap-certified-sap-successfactors-learning.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR92",
+      "guide_path": "guides/SAP-C_THR92-sap-certified-sap-successfactors-platform-reporting.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR94",
+      "guide_path": "guides/SAP-C_THR94-sap-certified-sap-successfactors-time-and-workforce-management.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR95",
+      "guide_path": "guides/SAP-C_THR95-sap-certified-sap-successfactors-career-development-planning.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_THR97",
+      "guide_path": "guides/SAP-C_THR97-sap-certified-sap-successfactors-onboarding.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "C_WME",
+      "guide_path": "guides/SAP-C_WME-sap-certified-walkme-digital-adoption-consultant.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "E_BW4HE",
+      "guide_path": "guides/SAP-E_BW4HE-sap-certified-sap-bw-4hana-delta.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "P_SAPEA",
+      "guide_path": "guides/SAP-P_SAPEA-sap-certified-sap-enterprise-architect.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-ABAPD",
+      "guide_path": "guides/SAP-ABAPD-sap-backend-developer-abap-cloud-beta.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-ARCIG",
+      "guide_path": "guides/SAP-ARCIG-sap-managed-gateway-spend-network.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-ARCON",
+      "guide_path": "guides/SAP-ARCON-sap-ariba-contracts-implementation-consultant.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-ARP2P",
+      "guide_path": "guides/SAP-ARP2P-sap-ariba-procurement-implementation-consultant.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-ARSCC",
+      "guide_path": "guides/SAP-ARSCC-sap-business-network-supply-chain.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-ARSOR",
+      "guide_path": "guides/SAP-ARSOR-sap-ariba-sourcing-implementation-consultant.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-ARSUM",
+      "guide_path": "guides/SAP-ARSUM-sap-ariba-supplier-management-implementation-consultant.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-BCAIP",
+      "guide_path": "guides/SAP-BCAIP-positioning-sap-business-ai-platform.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-CE325",
+      "guide_path": "guides/SAP-CE325-concur-expense-configuration-consultant.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-CR125",
+      "guide_path": "guides/SAP-CR125-concur-request-configuration-administrator.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-JSD",
+      "guide_path": "guides/SAP-JSD-sap-joule-studio-developer.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-LCNC",
+      "guide_path": "guides/SAP-LCNC-sap-build-developer.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-TFG51",
+      "guide_path": "guides/SAP-TFG51-sap-fieldglass-contingent-workforce-management.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    },
+    {
+      "vendor_id": "sap",
+      "code": "SAP-TFG61",
+      "guide_path": "guides/SAP-TFG61-sap-fieldglass-services-procurement.md",
+      "disposition": "pending",
+      "questions_authored": 0,
+      "note": ""
+    }
+  ]
+}
