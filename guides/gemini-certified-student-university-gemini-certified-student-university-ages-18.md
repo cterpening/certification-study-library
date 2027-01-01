@@ -21,40 +21,40 @@ upcoming_change_checked: 2026-12-23
 
 | Public topic or task group | Study prompt |
 |---|---|
-| [AI-assisted study](#topic-1) | Use AI to plan study steps or generate questions, then verify important information in course readings and primary sources.. |
-| [Prompting and context](#topic-2) | State a learning goal, provide non-sensitive context, request a useful format and evaluate the result against the task.. |
-| [Gemini and NotebookLM](#topic-3) | Treat tools as different ways to work with prompts and sources. |
-| [Academic integrity and privacy](#topic-4) | Follow course policy, disclose assistance when required, protect personal and research data, and keep responsibility for submitted work.. |
+| [AI-assisted study](#topic-1) | Use AI to plan study steps or generate questions, then verify important information in course readings and primary sources. |
+| [Prompting and context](#topic-2) | State a learning goal, provide non-sensitive context, request a useful format and evaluate the result against the task. |
+| [Gemini and Gemini Notebook (formerly NotebookLM)](#topic-3) | Treat tools as different ways to work with prompts and sources. |
+| [Academic integrity and privacy](#topic-4) | Follow course policy, disclose assistance when required, protect personal and research data, and keep responsibility for submitted work. |
 
-Do not infer undisclosed tasks or weighting. Verify current product interfaces and exam contract with the issuer.
+**Public scope recheck (December 31, 2026):** Google’s directory identifies the university route as age 18 and older, currently free and valid for three years. Its linked training page describes study, writing and career support, but no detailed credential-specific skills map or weightings were accessible. The product is now called Gemini Notebook (previously NotebookLM) according to the linked training page. See the [Google’s student AI training](https://grow.google/students/). Do not infer undisclosed tasks or weighting. Verify current product interfaces and exam contract with the issuer.
 
 ## Topic 1: AI-assisted study
 
 Use AI to plan study steps or generate questions, then verify important information in course readings and primary sources.
 
-Use a fictional or sample-data example to identify the relevant boundary, decision, evidence and failure mode. Keep account-specific settings and current UI details marked **VERIFY CURRENT**.
+For an introductory statistics course, ask for two new examples distinguishing mean and median. Try the examples before viewing feedback and compare them with lecture notes. A model may calculate incorrectly or silently change a definition; independently work a small example.
 
 ## Topic 2: Prompting and context
 
 State a learning goal, provide non-sensitive context, request a useful format and evaluate the result against the task.
 
-Use a fictional or sample-data example to identify the relevant boundary, decision, evidence and failure mode. Keep account-specific settings and current UI details marked **VERIFY CURRENT**.
+Give a goal, level, allowed source and feedback format: “Quiz me on these fictional lecture-summary points, one question at a time. Wait for my attempt, and distinguish facts from my interpretation.” Review whether the questions actually cover the assigned material instead of unrelated topics.
 
-## Topic 3: Gemini and NotebookLM
+## Topic 3: Gemini and Gemini Notebook (formerly NotebookLM)
 
 Treat tools as different ways to work with prompts and sources. Confirm what the university account enables and verify output citations in the original material.
 
-Use a fictional or sample-data example to identify the relevant boundary, decision, evidence and failure mode. Keep account-specific settings and current UI details marked **VERIFY CURRENT**.
+Gemini can brainstorm an outline or provide a general explanation. A source-grounded Gemini Notebook can help navigate a set of permitted documents. Cite the actual underlying materials, not generated output; even a grounded answer can be incomplete or misunderstand a passage. Confirm what your account allows.
 
 ## Topic 4: Academic integrity and privacy
 
 Follow course policy, disclose assistance when required, protect personal and research data, and keep responsibility for submitted work.
 
-Use a fictional or sample-data example to identify the relevant boundary, decision, evidence and failure mode. Keep account-specific settings and current UI details marked **VERIFY CURRENT**.
+University work may contain licensed readings, personal information or restricted research. Obtain permission for the data and use only approved systems. Follow the course’s rules about AI-generated text, code, editing and disclosure; maintain your own notes and be able to defend your submission.
 
 ## Applied practice
 
-Use synthetic, fictional or vendor sample data only. Record a baseline, one bounded change, an outcome measure, permissions required and a review or rollback condition. Do not alter production settings or use student/customer information.
+Using two publicly available short articles and an invented course task, make a claim-evidence table with claim, source passage, page or section, and confidence. Ask an AI aid to propose two questions, answer them independently, and check how accurately the generated feedback reflects the articles. Keep the table and your own reasoning rather than relying on a generated bibliography.
 
 > **Related item:** [Google AI student training](https://grow.google/students/) is supplementary technical or learning context and does not expand the published scope.
 
@@ -65,6 +65,43 @@ Use synthetic, fictional or vendor sample data only. Record a baseline, one boun
 **Scenario:** A student receives an AI-generated explanation with citations for a research paper. How should they validate it?
 
 **Answer checkpoint:** Open each cited source, verify that it supports the specific claim, check for omitted context, and follow course disclosure rules. The certification’s detailed exam objective map remains unavailable in public sources.
+
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. You receive a useful quiz with one answer that contradicts the assigned lecture. What should you do?
+
+    **Answer:** Check the lecture, note the discrepancy, and correct the answer with actual evidence instead of memorizing the generated result.
+
+2. What makes a tutoring prompt more effective than asking for “the answer”?
+
+    **Answer:** Request an explanation or an analogous question at the relevant level, specify constraints, and ask for feedback after trying it.
+
+3. A notebook answer includes a citation. Does that eliminate the need for validation?
+
+    **Answer:** No. Open the cited source and confirm that the passage supports the precise claim and its context.
+
+4. When should you choose a source-grounded notebook rather than broad brainstorming?
+
+    **Answer:** When the task centers on a known set of permitted sources; for open-ended idea generation the general app may suffice, subject to policy.
+
+5. The syllabus prohibits generated text in an essay but permits brainstorming. Which workflow fits?
+
+    **Answer:** Use AI for permitted ideas only, then independently research, write and cite the essay; disclose assistance if required.
+
+6. A lab team handles sensitive participant data. Is a student-facing AI tool automatically permitted?
+
+    **Answer:** No. Follow research and university policy, consent and data handling rules, and use public or synthetic data for practice.
+
+7. A generated summary quotes a nonexistent page. What is the proper source for the citation?
+
+    **Answer:** Locate the actual passage in the underlying document. Remove or correct unsupported quotations rather than inventing references.
+
+8. What remains unknown about the certification itself?
+
+    **Answer:** The detailed exam objective weighting and question-level assessment contract were not found publicly. Treat these as learning exercises, not predictions.
 
 ## Key terms and phrases
 
@@ -101,10 +138,14 @@ Use synthetic, fictional or vendor sample data only. Record a baseline, one boun
 | automation | A repeatable software action under defined conditions and controls. |
 | governance | Responsibilities and processes used to oversee decisions. |
 | continuous improvement | Repeated use of evidence to test and refine work. |
-| AI-assisted study | Use AI to plan study steps or generate questions, then verify important information in course readings and primary sources.. |
-| Prompting and context | State a learning goal, provide non-sensitive context, request a useful format and evaluate the result against the task.. |
-| Gemini and NotebookLM | Treat tools as different ways to work with prompts and sources. |
-| Academic integrity and privacy | Follow course policy, disclose assistance when required, protect personal and research data, and keep responsibility for submitted work.. |
+| AI-assisted study | Use AI to plan study steps or generate questions, then verify important information in course readings and primary sources. |
+| Prompting and context | State a learning goal, provide non-sensitive context, request a useful format and evaluate the result against the task. |
+| Gemini and Gemini Notebook (formerly NotebookLM) | Treat tools as different ways to work with prompts and sources. |
+| Academic integrity and privacy | Follow course policy, disclose assistance when required, protect personal and research data, and keep responsibility for submitted work. |
+| retrieval/source grounding | Using permitted documents as context for an answer, not a guarantee that every claim is true. |
+| claim-evidence table | A record linking an assertion to a specific supporting passage. |
+| disclosure | Stating AI assistance according to course requirements. |
+| academic integrity | Taking responsibility for submitted work and following the rules. |
 
 ## Places to learn
 

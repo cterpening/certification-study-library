@@ -2,6 +2,7 @@
 from collections import Counter, defaultdict
 from datetime import date
 import json
+from html import escape
 from pathlib import Path
 import re
 import sys
@@ -120,10 +121,84 @@ def inventory(root=ROOT):
     return sorted(rows, key=lambda r: (r["status"] != "active", r["reading"] != FLOOR, r["words"], r["code"]))
 
 
+
+DEPTH_STATES = {
+    "pending": "Pending",
+    "expanded": "Expanded",
+    "concise": "Assessed — concise scope",
+    "limited": "Source/identity limitation",
+}
+
+
+def depth_progress(root=ROOT):
+    """Track a fixed editorial queue separately from reading time and review gates."""
+    ledger_path = root / "data/short-guide-depth-progress.json"
+    ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
+    exams = {(e["vendor_id"], e["code"]): e["guide_path"]
+             for e in json.loads((root / "config/exams.json").read_text())["exams"]}
+    vendors = {v["id"]: v["name"] for v in json.loads(
+        (root / "data/vendors.json").read_text())["vendors"]}
+    for field in ("initial_guides_updated", "initial_original_questions_authored"):
+        if type(ledger[field]) is not int or ledger[field] < 0:
+            raise ValueError(f"Invalid depth progress total: {field}")
+    date.fromisoformat(ledger["baseline_date"])
+    date.fromisoformat(ledger["updated_on"])
+    if not re.fullmatch(r"[0-9a-f]{40}", ledger["baseline_commit"]):
+        raise ValueError("Invalid depth progress baseline")
+    counts = Counter()
+    total_questions = 0
+    rows = []
+    seen = set()
+    for entry in ledger["entries"]:
+        key = entry["vendor_id"], entry["code"]
+        state = entry["disposition"]
+        questions = entry["questions_authored"]
+        if (key in seen or state not in DEPTH_STATES or type(questions) is not int or questions < 0
+                or (state != "expanded" and questions)
+                or (state != "pending" and not entry["note"].strip())):
+            raise ValueError(f"Invalid depth progress entry: {key}")
+        seen.add(key)
+        counts[state] += 1
+        total_questions += questions
+        # Resolve a current path if still listed; a removed/rekeyed credential retains
+        # a link to the immutable baseline instead of breaking the portable tracker.
+        current = exams.get(key)
+        href = ("https://cterpening.github.io/certification-study-library/" +
+                quote(current.removesuffix(".md")) + "/" if current else
+                "https://github.com/cterpening/certification-study-library/blob/" +
+                quote(ledger["baseline_commit"], safe="") + "/" + quote(entry["guide_path"]))
+        cells = [f'<a href="{escape(href, quote=True)}">{escape(entry["code"])}</a>',
+                 escape(vendors.get(key[0], key[0])), escape(DEPTH_STATES[state]), str(questions),
+                 escape(entry["note"]) or "—"]
+        rows.append("<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>")
+    total = len(seen)
+    assessed = total - counts["pending"]
+    return (
+        '<section class="depth-progress" aria-label="Short-guide depth refresh">'
+        '<div><h2>Short-guide depth refresh</h2>'
+        f'<p><strong>{assessed} of {total} candidates assessed</strong> · '
+        f'{counts["expanded"]} expanded · {counts["concise"]} concise · '
+        f'{counts["limited"]} source-limited · {counts["pending"]} pending · '
+        f'{total_questions} original checks authored in this continuation.</p>'
+        f'<p>Baseline: {escape(ledger["baseline_date"])}. Updated: {escape(ledger["updated_on"])}. '
+        f'Before this queue, {ledger["initial_guides_updated"]} guides were updated and '
+        f'{ledger["initial_original_questions_authored"]} original questions authored (including replacements). '
+        'The fixed queue flagged active/beta, non-retiring guides with fewer than 900 whitespace-separated words before Key terms and neither the exact level-three Knowledge checks nor level-two Scenario checks and exam distinctions heading. Other practice formats may already exist. '
+        'It is not a completeness score, and the reading estimate may remain at its minimum. '
+        'A source-limited or expanded item does not imply a passed formal review or executed lab.</p>'
+        '<details><summary>See candidate-by-candidate progress</summary>'
+        '<aside><table aria-label="Depth refresh candidate progress"><thead><tr>'
+        '<th scope="col">Exam</th><th scope="col">Vendor</th><th scope="col">Disposition</th>'
+        '<th scope="col">Original checks</th><th scope="col">Notes</th></tr></thead><tbody>'
+        + "".join(rows) + '</tbody></table></aside></details></div></section>'
+    )
+
+
 def build(path, root=ROOT):
     rows = inventory(root)
     template = (root / "templates/guide-inventory.html").read_text(encoding="utf-8")
-    page = template.replace("@DATE@", date.today().isoformat()).replace("@FLOOR@", FLOOR)
+    page = (template.replace("@DATE@", date.today().isoformat()).replace("@FLOOR@", FLOOR)
+            .replace("@DEPTH_PROGRESS@", depth_progress(root)))
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(page.replace("@DATA@", json.dumps(rows).replace("<", r"\u003c")), encoding="utf-8")
     print(len(rows), "entries,", sum(r["reading"] == FLOOR for r in rows), "in the minimum band")
