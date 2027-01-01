@@ -7251,7 +7251,7 @@
       "exam_code": "META-COMMUNITY",
       "title": "Meta Community Management",
       "official_url": "https://business-auth.facebook.com/business/learn/certification",
-      "status": "active",
+      "status": "retirement-announced",
       "source_id": "meta-seed-meta-community",
       "reference": {
         "section": "references",
@@ -7262,6 +7262,15 @@
           "https://business.facebook.com/business/learn/digital-skills-programs/agency-and-brand-marketers?locale=en_GB"
         ],
         "kind": "certification"
+      },
+      "retirement_date": "2026-12-31",
+      "retirement_scope": "600-101 registration closes on this date; credential not offered afterward",
+      "retirement_source_url": "https://business.facebook.com/business/learn/certification/exams/600-101-exam",
+      "lifecycle": {
+        "checked_on": "2026-12-31",
+        "source_urls": [
+          "https://business.facebook.com/business/learn/certification/exams/600-101-exam"
+        ]
       }
     },
     {

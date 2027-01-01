@@ -43,6 +43,48 @@ A six-hour enterprise lab scenario spans system management, L2 controls, OSPF/BG
 
 The current issuer page identifies software baseline **vEX/vSRX 25.2R1; vMX 23.2R2**; that exam baseline is not necessarily the newest product release. No conflicting current code was found in the examined current issuer page. Recheck the page and exam code before scheduling. Recommended training is described in HPE’s current curriculum, but course availability, price, language and access terms can change. No device, paid course, lab or exam appointment was accessed.
 
+## Applied learning and worked example
+
+**Public scope recheck (December 31, 2026):** The current issuer overview confirms six-hour English practical assessment and JNCIP-ENT prerequisite, with vEX/vSRX 25.2R1 and vMX 23.2R2. The issuer public lab schedule displayed remote-proctored regional sessions; actual candidate booking and availability not established. Sources: [Current HPE lab registration information](https://networking-training.hpe.com/content/user_activity_info.aspx?id=EDU-JUN-CERT-EXAM-JNCIE-ENT), [Junos commit and rollback](https://networkingdocs.hpe.com/documentation/us/en/software/junos/cli/topics/topic-map/junos-configuration-commit.html), [HPE validated design, control-plane filter and storm control rationale](https://networkingdocs.hpe.com/documentation/us/en/software/jvd/jvd-3-stage-datacenterdesign-with-juniper-apstra/junos_os_configuration_overview.html), [MAC-VRF overview](https://www.juniper.net/documentation/us/en/software/junos/evpn/topics/concept/mac-vrf-routing-instance-overview.html), [OSPF monitoring](https://networkingdocs.hpe.com/documentation/us/en/software/junos/ospf/topics/topic-map/verifying-and-monitoring-ospf-configuration.html), [BGP troubleshooting](https://networkingdocs.hpe.com/documentation/us/en/software/junos/bgp/topics/topic-map/troubleshooting-bgp-sessions.html), [PIM sparse mode](https://networkingdocs.hpe.com/documentation/us/en/software/junos/multicast/topics/topic-map/mcast-pim-sparse-mode.html), [MSTP](https://networkingdocs.hpe.com/documentation/us/en/software/junos/stp-l2/topics/topic-map/spanning-tree-configuring-mstp.html), [CoS concepts](https://networkingdocs.hpe.com/documentation/us/en/software/junos/cos-security-devices/topics/concept/cos-security-understanding.html), [BGP EVPN route types guide](https://www.juniper.net/documentation/us/en/software/junos/evpn/evpn.pdf#page=72).
+
+Practical rehearsal in an authorized isolated topology: two campus buildings, independent access segments, redundant uplinks, routing underlay and one synthetic EVPN application segment. Instead of memorizing command order, write an acceptance table: requirement, dependency, expected control plane, expected forwarding, negative test, rollback. Start with management reachability, config backup and authenticated management; apply a reversible control-plane change and verify authorized access and intended deny behavior before confirming. Verify aggregated Ethernet member state and frame tagging/untagging; prove loop prevention and intended access-edge security with valid/invalid endpoints, never disable safety on a real network. Build underlay adjacency and reachability; then examine BGP received/active/advertised routes and policy; if SRX NAT is needed, include a return path/service test. For EVPN identify which segment belongs to which tenant/VLAN/VNI and expected MAC/IP reachability, then test intended L2 communication and isolation across buildings. Decide whether routing is centralized or occurs at edge based on the network requirements; compare route/IRB behavior, failure domains and path selection. Test failure and recovery in the lab as separate stages: remove one redundant path, capture convergence and traffic loss, restore it, check that isolation still holds. Check multicast membership and RPF along the path. For CoS generate authorized synthetic congestion and compare queues, loss and jitter to a baseline. Capture expected and actual output per device. A successful commit is not the acceptance test. Practice with version-matched official docs; no lab results asserted.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. You're rehearsing a change to a remote management filter. What makes a confirmed commit useful?
+
+    **Answer:** It creates a bounded rollback window if the change is broken. First keep a management recovery path, validate candidate config, verify approved management and protocol reachability, then confirm only after evidence passes.
+
+2. An aggregate is up but one physical member is not actually forwarding. Which evidence demonstrates resilience?
+
+    **Answer:** Aggregate and per-member operational state, intended link aggregation partner/membership and actual traffic during an isolated member failure/recovery. A working aggregate alone is insufficient.
+
+3. An endpoint behind an edge switch is allowed by tagging but appears on the wrong VLAN; the network uses intended loop prevention and Layer 2 security. Which checks come before rebuilding EVPN?
+
+    **Answer:** Check physical port mode, VLAN membership and tag translation if relevant, STP forwarding and endpoint authentication/security policy. Verify local correct admission before testing the overlay.
+
+4. OSPF neighbors are Full, but remote prefixes are missing from a BGP neighbor's advertised routes. What do you compare?
+
+    **Answer:** Expected local and remote prefixes, next-hop resolution, route eligibility and export policy results; separately inspect what is learned, selected and advertised.
+
+5. A branch user's translated Internet traffic reaches an external synthetic service but return traffic fails. What is the acceptance criterion?
+
+    **Answer:** Correct intended NAT/security-policy match and bidirectional forwarding with a verified translated/return path, while unintended traffic stays blocked. Configuration presence is not proof.
+
+6. For several VLANs needing separate bridge tables in one EVPN instance, when is VLAN-aware MAC-VRF a reasonable choice?
+
+    **Answer:** Where supported, VLAN-aware service can represent multiple VLANs with distinct bridge domains. Verify VLAN/VNI mappings, route-target membership, endpoint isolation and exact platform syntax; a single VLAN-based instance serves a different organization.
+
+7. Two multihomed leaf paths are visible in the routing database. Is ECMP proven?
+
+    **Answer:** No. Check installed forwarding next hops and their usability; observe authorized traffic distribution and failover in the lab. A control-plane entry and a working ECMP forwarding set are different.
+
+8. Voice and bulk traffic meet targets with no contention, but fail with traffic added. What must change in the practice plan?
+
+    **Answer:** Add controlled contention and measure queues, drops, delay/jitter and policy consistency along the path, compare against baseline, and check the egress scheduler and shaping assumptions before declaring success.
+
 ## Key terms
 
 | Term | Study use |
@@ -50,6 +92,12 @@ The current issuer page identifies software baseline **vEX/vSRX 25.2R1; vMX 23.2
 | Objective domain | Issuer-defined grouping of required knowledge or performance. |
 | Exam baseline | Software/platform version named by the issuer for this exam. |
 | Observable evidence | A documented result, state or diagnostic that can support a decision. |
+| Confirmed commit | Supported rollback safety mechanism if not confirmed within its configured window. |
+| Underlay | Transport connectivity supporting the overlay. |
+| IRB | Routed interface linking a bridged domain to layer-three routing. |
+| EVPN route type | Control-plane advertisement with distinct purpose; endpoint reachability is not BUM membership. |
+| Failure domain | Resources that share a possible disruption. |
+| Acceptance test | Observable requirement-related evidence, not just a successful commit. |
 
 ## Readiness checklist
 

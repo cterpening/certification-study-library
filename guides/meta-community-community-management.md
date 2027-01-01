@@ -7,8 +7,8 @@ generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
-upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-23
+upcoming_change_status: retirement-announced
+upcoming_change_checked: 2026-12-31
 ---
 
 # Meta Community Management Study Guide
@@ -16,6 +16,8 @@ upcoming_change_checked: 2026-12-23
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** This local library key is not an issuer exam code. Confirm the exact current certification title and exam route with Meta.
 
 **Scope limit:** Meta’s public certification catalog gives role/skill summaries and says courses, study guides and practice tests may be available. This map is limited to the visible summary; no full weighted objective map or exam contract is claimed.
+
+**Retirement notice (issuer checked December 31, 2026):** The [official 600-101 page](https://business.facebook.com/business/learn/certification/exams/600-101-exam) states registration closes December 31, 2026, and no certification exam is offered after that date. Existing candidates should confirm individual arrangements with Meta. Its separately listed Coursera Community Management Professional Certificate is a distinct learning credential, not a confirmed equivalent replacement. The guide remains an historical learning reference; no new exam-preparation depth is claimed.
 
 ## Objective map
 
@@ -83,4 +85,4 @@ This is a curated starting point, not a complete list.
 - [Meta learning programs overview](https://business.facebook.com/business/learn/digital-skills-programs/agency-and-brand-marketers?locale=en_GB) — context for role-based learning. **About 15 minutes**; not a detailed objective map.
 - Meta lists courses, study guides and practice tests for some paths. Check the current credential page and account availability; no exam length, passing score or prerequisite is inferred here.
 
-**VERIFY CURRENT** exact certification title, exam availability, prerequisites, exam format and included study resources before registering.
+**Historical reference:** Do not plan a future 600-101 exam based on this guide. Confirm any existing registration and credential validity or renewal arrangements with Meta.

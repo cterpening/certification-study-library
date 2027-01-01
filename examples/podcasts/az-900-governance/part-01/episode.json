@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "package_path": "examples/study-packs/az-900-governance",
-  "package_manifest_sha256": "a9074b79515311748c9795231e2166e6088b9382b03da713f09781329e8eb617",
+  "package_manifest_sha256": "36a8e7019ac70bd6db20f99237fb0e0044121a92aaf02953b2e86f6abab96537",
   "script_sha256": "dc05cff6ccef090f8e9a243d4162ce8027a69a0894d642aad7f135b22666a232",
   "transcript_sha256": "57605e310d4afdd6cdae53472e803ccf043ca686938ef6e2d9ecf329e8097861",
   "word_count": 1349,

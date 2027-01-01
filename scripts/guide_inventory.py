@@ -127,6 +127,7 @@ DEPTH_STATES = {
     "expanded": "Expanded",
     "concise": "Assessed — concise scope",
     "limited": "Source/identity limitation",
+    "retirement": "Retirement / closure",
 }
 
 
@@ -178,7 +179,7 @@ def depth_progress(root=ROOT):
         '<div><h2>Short-guide depth refresh</h2>'
         f'<p><strong>{assessed} of {total} candidates assessed</strong> · '
         f'{counts["expanded"]} expanded · {counts["concise"]} concise · '
-        f'{counts["limited"]} source-limited · {counts["pending"]} pending · '
+        f'{counts["limited"]} source-limited · {counts["retirement"]} retirement/closure · {counts["pending"]} pending · '
         f'{total_questions} original checks authored in this continuation.</p>'
         f'<p>Baseline: {escape(ledger["baseline_date"])}. Updated: {escape(ledger["updated_on"])}. '
         f'Before this queue, {ledger["initial_guides_updated"]} guides were updated and '
