@@ -19,6 +19,8 @@ Public clusters are mapped below without guessed weights. Verify format and curr
 
 > **About related items:** Technical context helps apply the public objective and does not add issuer objectives.
 
+**Public scope recheck (December 31, 2026; VERIFY CURRENT):** [Official GIAC credential](https://www.giac.org/certifications/penetration-tester-gpen) — 82 questions, three hours, 73% minimum (issuer marks versions on or after July 12, 2025); CyberLive label. Candidate-specific terms, booking, and exact unseen tasks remain issuer-controlled. No exam weightings inferred.
+
 ## Objective map
 
 | Public cluster | Practice focus |
@@ -37,8 +39,6 @@ A penetration test needs written permission, target boundaries, time windows, pr
 
 **Try it** — Complete a fictional scope sheet for a local lab, including excluded IPs and stop conditions.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Reconnaissance and scanning {#reconnaissance-and-scanning}
 
 [Official objective source](https://www.giac.org/certifications/penetration-tester-gpen)
@@ -46,8 +46,6 @@ A penetration test needs written permission, target boundaries, time windows, pr
 Scanning output reflects tool versions, rate, network position and filters; it is not proof of exploitability. Validate an observation safely within scope.
 
 **Try it** — Review synthetic scan results and rank which require manual confirmation; do not scan a public target.
-
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
 
 ## Vulnerability validation {#vulnerability-validation}
 
@@ -57,8 +55,6 @@ A finding should connect affected version/configuration, reachability, evidence 
 
 **Try it** — Given fictional service metadata and a scanner claim, list evidence needed before severity is assigned.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Identity, privilege and cloud paths {#identity-privilege-and-cloud-paths}
 
 [Official objective source](https://www.giac.org/certifications/penetration-tester-gpen)
@@ -66,8 +62,6 @@ A finding should connect affected version/configuration, reachability, evidence 
 Directory and cloud identity paths depend on roles, policies, tenant configuration and time. Use diagrams and synthetic logs; do not treat one environment as universal.
 
 **Try it** — Trace a toy access graph and identify the least-privilege change that breaks the path.
-
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
 
 ## Reporting and remediation {#reporting-and-remediation}
 
@@ -77,27 +71,49 @@ Communicate affected assets, evidence, likelihood, business impact, remediation 
 
 **Try it** — Write a concise fictional finding with a safe retest and rollback plan.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Hands-on lab
 
 Use only an isolated synthetic lab or a system you are explicitly authorized to assess. Define scope, versions and stop conditions; preserve evidence; separate observations from inference; and identify one alternative explanation. No live exam, customer environment, candidate account or paid lab was accessed for this guide.
 
-## Knowledge checks
+## Applied learning — original tabletop
 
-1. What observation most directly supports the claim?
-2. What alternative explanation also fits?
-3. What system, version or time range was not observed?
-4. Which safe, authorized check could distinguish the explanations?
-5. How would you state confidence and limitations?
+A fictional company commissions a review of a single staging application and its approved test identity. The engagement charter specifically excludes production, shared tenant administration and external supplier services. A configuration report lists a risky permission on a staging identity, but does not prove access to any real resource. Create a scope matrix with asset, owner, allowed review activity, excluded actions, evidence and stop condition. Then record one defensive finding: expected least-privilege boundary, observed permission from the authorized export, business consequence if confirmed and recommended access review by the identity owner. A safe retest compares the approved role configuration and expected permission boundaries after remediation without attempting unauthorized access.
 
-## Answers and reasoning
+These are original, synthetic learning exercises. No actual exam material, paid courseware or live environment accessed. This companion focuses on authorized scope, defense, risk reasoning, detection and remediation; it does not cover executable offensive techniques.
 
-1. Name the contextualized source, time and method.
-2. Identify a plausible competing cause and what evidence would distinguish it.
-3. State a concrete coverage gap.
-4. Choose a low-risk check within explicit authority.
-5. Separate observations, inference, confidence and unresolved issues.
+## Scenario checks and exam distinctions
+
+1. An approved staging review reveals a connected supplier's endpoint. Is the supplier automatically part of scope?
+
+    **Answer:** No. A technical connection is not authorization. Exclude it unless its owner and the engagement sponsor establish explicit scope and permitted activities.
+
+2. A service inventory reports a potentially outdated version. How should it be represented in the assessment?
+
+    **Answer:** Record the observation and its source, verify product/build and relevant vendor advisory with the authorized owner, and separate suspected exposure from confirmed impact.
+
+3. An Entra app's documented role grants permission broader than its expected task. What should the reviewer recommend?
+
+    **Answer:** Validate current role assignments against the approved access model; involve the identity/application owner in least-privilege remediation and a controlled configuration retest.
+
+4. A service stores password representations. What aspects belong in a defensive control review?
+
+    **Answer:** The use of an approved, appropriate credential-protection method, access restrictions, handling and rotation policy, and relevant current identity guidance; never collect or test live passwords.
+
+5. A security review finds an authentication policy exception. Does a single screenshot establish the business impact?
+
+    **Answer:** No. Confirm the exact controlled resource, affected role, conditions, approved exception owner and applicability before rating potential impact.
+
+6. A system becomes unstable during an authorized validation task. Which responsibility takes precedence?
+
+    **Answer:** Follow the predefined stop conditions, notify the engagement/asset owner, preserve authorized observations and let the owner decide recovery and whether any retest is appropriate.
+
+7. A reviewer sees a high-risk finding in two distinct environments. Why document them separately?
+
+    **Answer:** Different assets, exposure, version, controls, scope and business impact can require different risk decisions and remediation evidence.
+
+8. What information should make a final assessment finding reproducible and useful without giving an attack recipe?
+
+    **Answer:** Scope, asset/version, clear expected versus observed evidence, permitted method context, risk, uncertainty, owner, recommended remediation and measurable authorized retest criteria.
 
 ## Readiness checklist
 - [ ] I can explain **Scope and planning** using an original scenario, boundary and safe next step.

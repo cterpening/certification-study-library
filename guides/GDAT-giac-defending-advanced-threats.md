@@ -19,6 +19,8 @@ No objective weights are inferred. Verify exact version, format and score in the
 
 > **About related items:** Product or evidence context helps apply a public scope cluster but does not add objectives beyond the official GIAC page.
 
+**Public scope recheck (December 31, 2026; VERIFY CURRENT):** [Official GIAC credential](https://www.giac.org/certifications/defending-advanced-threats-gdat) — 75 questions, two hours, 70% minimum (issuer marks versions on or after October 1, 2018). Candidate-specific terms, booking, and exact unseen tasks remain issuer-controlled. No exam weightings inferred.
+
 ## Objective map
 
 | Public scope cluster | Study action |
@@ -85,21 +87,45 @@ An emulation plan states authorization, scope, safety limits, expected signals a
 
 Use a synthetic dataset or isolated system you are authorized to inspect. Define scope and authority, record versions and provenance, preserve original evidence, test a competing explanation, and separate observations from inferences. No customer data, live product, paid course lab, candidate account or exam was accessed for this guide.
 
-## Knowledge checks
+## Applied learning — original tabletop
 
-1. Which observation best supports the conclusion, and what context could change its meaning?
-2. What plausible alternative fits the same evidence?
-3. Which source, period, system or version is missing?
-4. What safe authorized check would distinguish the alternatives?
-5. How should confidence and limits be reported?
+A fictional SOC receives an email gateway warning at 09:00, an endpoint alert at 09:03 and an unusual sign-in at 09:06. These related times do not alone prove a full intrusion chain. Create a decision table: Which assets and identities match? Was an attachment delivered or blocked? Was execution observed or merely attempted? Is sign-in from the user's ordinary environment? Is there network evidence of disclosure? Compare independent logs, test a benign administration hypothesis, and coordinate owner-approved containment while preserving evidence. The containment decision should weigh impact and uncertainty; the tabletop ends with a single evidence-based finding and recovery criteria, not an emulation procedure.
 
-## Answers and reasoning
+These are original, synthetic learning exercises. No actual exam material, paid courseware or live environment accessed.
 
-1. Prefer a contextualized observation; record source, time, version and collection boundary.
-2. Name a competing explanation and the evidence that would separate it.
-3. Identify a concrete coverage gap.
-4. Choose a low-risk authorized check tied to the disputed claim.
-5. Separate observation, inference, confidence and unresolved limits.
+## Scenario checks and exam distinctions
+
+1. A blocked email matches an adversary behavior framework label. Can the SOC mark endpoint compromise confirmed?
+
+    **Answer:** No. The label categorizes a hypothesis and the gateway event may show attempted delivery only; check correlated endpoint and identity evidence before concluding compromise.
+
+2. An alert shows unusual administrative activity during a maintenance window. What should an analyst check before categorizing it as malicious?
+
+    **Answer:** Approved maintenance records, the account's expected role, timing, asset and independent security telemetry, documenting competing explanations.
+
+3. An asset has a known vulnerability, but the available logs contain no corroborated intrusion indicators. What distinction matters?
+
+    **Answer:** Exposure or susceptibility is separate from exploitation. Prioritize authorized remediation based on risk and examine relevant evidence; do not claim an observed breach without proof.
+
+4. A deception system receives a novel access event. Why should its ownership and isolation be confirmed?
+
+    **Answer:** A high-confidence canary interaction can justify investigation only when its intended audience, deployment context and telemetry quality are known; routine service activity or test jobs can create lookalikes.
+
+5. A hunt returns no matches but endpoint logs are missing for part of the time window. Is a negative finding comprehensive?
+
+    **Answer:** No. State the observed systems/time and blind spots, seek other authorized evidence, and avoid converting absence of detections into proof of absence.
+
+6. A report claims data was disclosed because a network transfer occurred. What further facts matter?
+
+    **Answer:** The destination, expected business use, authorized data classification and reliable source/volume context. Transfer alone does not establish sensitive-data disclosure.
+
+7. A purple-team tabletop wishes to validate an alert. What is the minimum useful test plan?
+
+    **Answer:** Define owner authorization, approved evidence/data, precisely bounded simulated event, expected alert and response, stop conditions, and how to record results without real malicious activity.
+
+8. Why is recovery success not established merely by closing an alert?
+
+    **Answer:** Recovery requires owner-approved validation of service integrity, risk reduction or remediation, continued monitoring and documented closure criteria; an alert status alone is only workflow state.
 
 ## Readiness checklist
 - [ ] I can explain **Adversary models and evidence** with an original scenario, evidence boundary and safe next step.

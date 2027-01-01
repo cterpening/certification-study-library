@@ -19,6 +19,8 @@ No objective weights are inferred. Verify exact version, format and score in the
 
 > **About related items:** Product or evidence context helps apply a public scope cluster but does not add objectives beyond the official GIAC page.
 
+**Public scope recheck (December 31, 2026; VERIFY CURRENT):** [Official GIAC credential](https://www.giac.org/certifications/experienced-forensics-examiner-gxfe) — Applied Knowledge; 25 practical CyberLive tasks, four hours, open book and notes. Experienced GCFE holders are an intended audience, not a separately confirmed prerequisite. No passing threshold displayed publicly. Candidate-specific terms, booking, and exact unseen tasks remain issuer-controlled. No exam weightings inferred.
+
 ## Objective map
 
 | Public scope cluster | Study action |
@@ -85,21 +87,45 @@ Organize a scenario around question, provenance and repeatable validation; do no
 
 Use a synthetic dataset or isolated system you are authorized to inspect. Define scope and authority, record versions and provenance, preserve original evidence, test a competing explanation, and separate observations from inferences. No customer data, live product, paid course lab, candidate account or exam was accessed for this guide.
 
-## Knowledge checks
+## Applied learning — original tabletop
 
-1. Which observation best supports the conclusion, and what context could change its meaning?
-2. What plausible alternative fits the same evidence?
-3. Which source, period, system or version is missing?
-4. What safe authorized check would distinguish the alternatives?
-5. How should confidence and limits be reported?
+A fictional Windows host investigation asks whether an account interacted with a document or a connected device. A source record indicates a USB device was connected, a file listing shows a document name and a local cloud-storage artifact shows synchronization metadata. A browser record references an unrelated URL. Build an evidence table distinguishing presence of device, file existence, possible interaction, account attribution, and provider-side event not available. Time and device IDs are synthetic and may be ambiguous; corroborating records can strengthen a claim but do not automatically establish who held a device or what information was transferred. Use a privacy-limited scope and record which claims remain hypotheses.
 
-## Answers and reasoning
+These are original, synthetic learning exercises. No actual exam material, paid courseware or live environment accessed.
 
-1. Prefer a contextualized observation; record source, time, version and collection boundary.
-2. Name a competing explanation and the evidence that would separate it.
-3. Identify a concrete coverage gap.
-4. Choose a low-risk authorized check tied to the disputed claim.
-5. Separate observation, inference, confidence and unresolved limits.
+## Scenario checks and exam distinctions
+
+1. A document's filename is present in one collected dataset. Does this establish that a user read its contents?
+
+    **Answer:** No. A filename may indicate file existence or reference; proof of interaction or access needs independently interpreted activity artifacts.
+
+2. A USB connection entry is present but no record of copying exists. Can it establish a data transfer?
+
+    **Answer:** No. Device connection and actual file transfer are different observations; identify the collection scope and seek corroboration within authority.
+
+3. A cloud-storage cache includes a file name. Is that equivalent to an audit event from the provider?
+
+    **Answer:** No. Local client/cache and provider audit differ in provenance, time and coverage; report the observed local artifact and identify the separately authorized source needed.
+
+4. A browser history entry references a website. Does it conclusively prove which individual visited the site?
+
+    **Answer:** No. It may indicate browser/account activity in the asset context, but shared profiles, automated activity and source interpretation affect personal attribution.
+
+5. A recovered fragment includes parts of a file. What can the examiner state confidently?
+
+    **Answer:** Report the recovered bytes/metadata and recovery source as observed, while documenting missing portions and not assuming complete original contents.
+
+6. A network-associated location artifact seems precise. Why is uncertainty necessary?
+
+    **Answer:** Network identifiers can be reused, geolocation may be imprecise, timestamps or data retention may differ, and shared users may complicate attribution; corroborate before claiming physical presence.
+
+7. Boot artifacts and session records have different timestamps. What should be included in the timeline?
+
+    **Answer:** Preserve each timestamp and source meaning, time basis and relevant host/account context. Distinguish system startup from session activity rather than collapsing them.
+
+8. What difference separates a GX-FE-style user activity question from GX-FA-style incident analysis?
+
+    **Answer:** The former emphasizes demonstrable Windows device/user activity, while the latter emphasizes broader enterprise host threat investigation; both require defensible provenance and uncertainty, and public scope doesn't prescribe every tool.
 
 ## Readiness checklist
 - [ ] I can explain **Applied Knowledge scope** with an original scenario, evidence boundary and safe next step.

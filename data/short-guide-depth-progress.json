@@ -17,97 +17,97 @@
       "vendor_id": "giac",
       "code": "GAWN",
       "guide_path": "guides/GAWN-giac-assessing-auditing-wireless-networks.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Official public scope rechecked; replaced five generic questions with eight role-specific defensive/authorized learning checks. No formal source gate advanced."
     },
     {
       "vendor_id": "giac",
       "code": "GBFA",
       "guide_path": "guides/GBFA-giac-battlefield-forensics-acquisition.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Official public scope rechecked; replaced five generic questions with eight role-specific defensive/authorized learning checks. No formal source gate advanced."
     },
     {
       "vendor_id": "giac",
       "code": "GDAT",
       "guide_path": "guides/GDAT-giac-defending-advanced-threats.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Official public scope rechecked; replaced five generic questions with eight role-specific defensive/authorized learning checks. No formal source gate advanced."
     },
     {
       "vendor_id": "giac",
       "code": "GIME",
       "guide_path": "guides/GIME-giac-ios-macos-examiner.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Official public scope rechecked; replaced five generic questions with eight role-specific defensive/authorized learning checks. No formal source gate advanced."
     },
     {
       "vendor_id": "giac",
       "code": "GLIR",
       "guide_path": "guides/GLIR-giac-linux-incident-responder.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current issuer format and detailed public outcomes reopened; eight original defensive checks replace five generic questions. Candidate-specific booking and full lab coverage remain unverified; no formal source gate advanced."
     },
     {
       "vendor_id": "giac",
       "code": "GMOB",
       "guide_path": "guides/GMOB-giac-mobile-device-security-analyst.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Official public scope rechecked; replaced five generic questions with eight role-specific defensive/authorized learning checks. No formal source gate advanced."
     },
     {
       "vendor_id": "giac",
       "code": "GPEN",
       "guide_path": "guides/GPEN-giac-penetration-tester.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Official public scope rechecked; replaced five generic questions with eight role-specific defensive/authorized learning checks. No formal source gate advanced."
     },
     {
       "vendor_id": "giac",
       "code": "GRTP",
       "guide_path": "guides/GRTP-giac-red-team-professional.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Official public scope rechecked; replaced five generic questions with eight role-specific defensive/authorized learning checks. No formal source gate advanced."
     },
     {
       "vendor_id": "giac",
       "code": "GWAPT",
       "guide_path": "guides/GWAPT-giac-web-application-penetration-tester.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Official public scope rechecked; replaced five generic questions with eight role-specific defensive/authorized learning checks. No formal source gate advanced."
     },
     {
       "vendor_id": "giac",
       "code": "GX-FA",
       "guide_path": "guides/GX-FA-giac-experienced-forensics-analyst.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Official public scope rechecked; replaced five generic questions with eight role-specific defensive/authorized learning checks. No formal source gate advanced."
     },
     {
       "vendor_id": "giac",
       "code": "GX-FE",
       "guide_path": "guides/GX-FE-giac-experienced-forensics-examiner.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Official public scope rechecked; replaced five generic questions with eight role-specific defensive/authorized learning checks. No formal source gate advanced."
     },
     {
       "vendor_id": "giac",
       "code": "GXPN",
       "guide_path": "guides/GXPN-giac-exploit-researcher-advanced-penetration-tester.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Official public scope rechecked; replaced five generic questions with eight role-specific defensive/authorized learning checks. No formal source gate advanced."
     },
     {
       "vendor_id": "google-education",

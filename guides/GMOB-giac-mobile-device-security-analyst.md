@@ -19,6 +19,8 @@ Public clusters are mapped below without guessed weights. Verify format and curr
 
 > **About related items:** Technical context helps apply the public objective and does not add issuer objectives.
 
+**Public scope recheck (December 31, 2026; VERIFY CURRENT):** [Official GIAC credential](https://www.giac.org/certifications/mobile-device-security-analyst-gmob) — 75 questions, two hours, 71% minimum (issuer marks versions on or after December 24, 2016). Candidate-specific terms, booking, and exact unseen tasks remain issuer-controlled. No exam weightings inferred.
+
 ## Objective map
 
 | Public cluster | Practice focus |
@@ -37,8 +39,6 @@ Mobile controls vary by device, OS release, boot state, MDM and vendor support. 
 
 **Try it** — Compare synthetic iOS/Android device facts and list which tests depend on OS or management state.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Application permissions and storage {#application-permissions-and-storage}
 
 [Official objective source](https://www.giac.org/certifications/mobile-device-security-analyst-gmob)
@@ -46,8 +46,6 @@ Mobile controls vary by device, OS release, boot state, MDM and vendor support. 
 Permissions, local storage, backups and key handling depend on platform APIs and app design. Use current platform docs; never inspect another person’s device or data without authority.
 
 **Try it** — Review a fictional permission/storage inventory and identify least-privilege concerns.
-
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
 
 ## App behavior and malware {#app-behavior-and-malware}
 
@@ -57,8 +55,6 @@ Observe app behavior in an isolated emulator or authorized test device. A packag
 
 **Try it** — Write a safe test plan for a toy app with synthetic data and no production credentials.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Reverse engineering and resilience {#reverse-engineering-and-resilience}
 
 [Official objective source](https://www.giac.org/certifications/mobile-device-security-analyst-gmob)
@@ -66,8 +62,6 @@ Observe app behavior in an isolated emulator or authorized test device. A packag
 Static and dynamic observations can reveal control flow and protections, but obfuscation and platform updates affect results. State tool/device versions and avoid claims of universal bypass.
 
 **Try it** — Compare two synthetic app manifests and describe what additional evidence would be needed for a security conclusion.
-
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
 
 ## Network and transport testing {#network-and-transport-testing}
 
@@ -77,27 +71,49 @@ Traffic inspection depends on test proxy configuration, certificate trust and ap
 
 **Try it** — Design a local app test using test credentials and a controlled proxy; include privacy and reset steps.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Hands-on lab
 
 Use only an isolated synthetic lab or a system you are explicitly authorized to assess. Define scope, versions and stop conditions; preserve evidence; separate observations from inference; and identify one alternative explanation. No live exam, customer environment, candidate account or paid lab was accessed for this guide.
 
-## Knowledge checks
+## Applied learning — original tabletop
 
-1. What observation most directly supports the claim?
-2. What alternative explanation also fits?
-3. What system, version or time range was not observed?
-4. Which safe, authorized check could distinguish the explanations?
-5. How would you state confidence and limitations?
+A fictional clinic receives a report that an enrolled and managed mobile device was lost. The device inventory marks it encrypted and requires a screen-lock policy, but the last compliance check was seven days ago. The security team should verify assignment, last-management contact, platform policy and owner-approved response steps, preserve relevant device-management and identity records, and distinguish enabled controls from demonstrated protection at loss. The same clinic's fictional app inventory flags unnecessary contact access for a scheduling app; assess against clearly defined data needs and permission boundaries. Do not attempt access, interception, unlocking, or wiping a real device.
 
-## Answers and reasoning
+These are original, synthetic learning exercises. No actual exam material, paid courseware or live environment accessed.
 
-1. Name the contextualized source, time and method.
-2. Identify a plausible competing cause and what evidence would distinguish it.
-3. State a concrete coverage gap.
-4. Choose a low-risk check within explicit authority.
-5. Separate observations, inference, confidence and unresolved issues.
+## Scenario checks and exam distinctions
+
+1. An application requests contacts although its stated function is appointment scheduling with fictional IDs. What is the review concern?
+
+    **Answer:** Permission scope may exceed business need. Review the data-flow/design and owner-approved application requirements and recommend least-privilege permissions.
+
+2. An enrolled phone was lost; its compliance report is one week old. Can encryption and lock policy be assumed effective at loss?
+
+    **Answer:** They are recorded expected controls, not a current observation. Check permitted recent compliance/management evidence and follow the established lost-device decision process.
+
+3. An Android app and an iOS app advertise the same function. Are their storage and permission models identical?
+
+    **Answer:** No. Platform versions, entitlements/permissions, sandbox and application configuration vary; review actual platform documentation and application needs.
+
+4. A scan flags a suspicious application name. What should determine whether it becomes a malware incident?
+
+    **Answer:** Verified package and source identity, management/protection telemetry, expected behavior and authorized analysis records, rather than name similarity alone.
+
+5. A fictional app claims encrypted network traffic. What should an assurance reviewer assess conceptually?
+
+    **Answer:** Whether its actual design authenticates peers, uses supported transport protection and handles sensitive data according to approved standards; verify through authorized assurance evidence, not traffic interception.
+
+6. A modified test device lacks a normal platform security feature. Why must it be described separately from production devices?
+
+    **Answer:** Its security assumptions differ. Findings from modified or lab environments do not automatically generalize to normally managed supported devices.
+
+7. What is the value of using MASVS during mobile app assessment?
+
+    **Answer:** It provides a structured set of mobile security verification areas. Tie evidence to a specific control and current standard, record applicability and limitations.
+
+8. A failed device compliance check and an unrelated app warning occur the same day. Does timing alone prove a common cause?
+
+    **Answer:** No. Compare actual affected assets/accounts, timestamps and trustworthy sources; maintain separate investigation hypotheses if evidence does not connect them.
 
 ## Readiness checklist
 - [ ] I can explain **Device and platform security** using an original scenario, boundary and safe next step.
