@@ -233,65 +233,65 @@
       "vendor_id": "peoplecert",
       "code": "PC-ECDL-COMPUTER-ESSENTIALS",
       "guide_path": "guides/pc-ecdl-computer-essentials-ecdl-computer-essentials.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public role/module scope and source boundary rechecked; added worked example and original checks. Detailed/current local contract not established."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-ECDL-PRESENTATION",
       "guide_path": "guides/pc-ecdl-presentation-ecdl-presentation.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public role/module scope and source boundary rechecked; added worked example and original checks. Detailed/current local contract not established."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-IASSC-ICBB",
       "guide_path": "guides/pc-iassc-icbb-iassc-certified-black-belt-icbb.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current official weighted syllabus opened; added exact phase weights, worked example and original checks. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-IASSC-ICGB",
       "guide_path": "guides/pc-iassc-icgb-iassc-certified-green-belt-icgb.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current official weighted syllabus opened; added exact phase weights, worked example and original checks. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-IASSC-ICYB",
       "guide_path": "guides/pc-iassc-icyb-iassc-certified-yellow-belt-icyb.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current official weighted syllabus opened; added exact phase weights, worked example and original checks. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-IASSC-LEAN-EXPERT",
       "guide_path": "guides/pc-iassc-lean-expert-iassc-lean-expert.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public role/module scope and source boundary rechecked; added worked example and original checks. Detailed/current local contract not established."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-IASSC-LEAN-LEADER",
       "guide_path": "guides/pc-iassc-lean-leader-iassc-lean-leader.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public role/module scope and source boundary rechecked; added worked example and original checks. Detailed/current local contract not established."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-IASSC-LEAN-PRACTITIONER",
       "guide_path": "guides/pc-iassc-lean-practitioner-iassc-lean-practitioner.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public role/module scope and source boundary rechecked; added worked example and original checks. Detailed/current local contract not established."
     },
     {
       "vendor_id": "peoplecert",
