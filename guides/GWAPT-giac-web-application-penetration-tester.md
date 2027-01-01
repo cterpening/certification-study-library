@@ -19,6 +19,8 @@ Public clusters are mapped below without guessed weights. Verify format and curr
 
 > **About related items:** Technical context helps apply the public objective and does not add issuer objectives.
 
+**Public scope recheck (December 31, 2026; VERIFY CURRENT):** [Official GIAC credential](https://www.giac.org/certifications/web-application-penetration-tester-gwapt) — 82 questions, three hours, 71% minimum (issuer marks versions on or after May 16, 2016); CyberLive label. Candidate-specific terms, booking, and exact unseen tasks remain issuer-controlled. No exam weightings inferred.
+
 ## Objective map
 
 | Public cluster | Practice focus |
@@ -37,8 +39,6 @@ Map routes, roles, trust boundaries and session lifecycle before testing. Authen
 
 **Try it** — Draw a toy app flow and identify where identity, session and object-level authorization are checked.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Configuration and session management {#configuration-and-session-management}
 
 [Official objective source](https://www.giac.org/certifications/web-application-penetration-tester-gwapt)
@@ -46,8 +46,6 @@ Map routes, roles, trust boundaries and session lifecycle before testing. Authen
 Cookie attributes, token handling, transport security and cache behavior depend on framework and deployment. Confirm with current standards and application context.
 
 **Try it** — Review a fictional response header set and explain which security question each field can answer.
-
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
 
 ## Injection and input handling {#injection-and-input-handling}
 
@@ -57,8 +55,6 @@ Injection occurs when data changes how an interpreter processes a command or que
 
 **Try it** — Use a non-executable pseudocode example to distinguish data from query structure and identify a safe fix.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Cross-site scripting and request forgery {#cross-site-scripting-and-request-forgery}
 
 [Official objective source](https://www.giac.org/certifications/web-application-penetration-tester-gwapt)
@@ -66,8 +62,6 @@ Injection occurs when data changes how an interpreter processes a command or que
 Browser protections, origin rules and anti-forgery controls depend on request context. A scanner finding needs validation in an authorized test app.
 
 **Try it** — Map a toy cross-origin form flow and identify the server-side check that prevents unintended state change.
-
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
 
 ## Fuzzing, logic and reporting {#fuzzing-logic-and-reporting}
 
@@ -77,27 +71,49 @@ Fuzzing explores inputs but does not establish business impact alone. Reproduce 
 
 **Try it** — Create a small local test matrix for malformed input and business-rule boundaries, then write one validated finding.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Hands-on lab
 
 Use only an isolated synthetic lab or a system you are explicitly authorized to assess. Define scope, versions and stop conditions; preserve evidence; separate observations from inference; and identify one alternative explanation. No live exam, customer environment, candidate account or paid lab was accessed for this guide.
 
-## Knowledge checks
+## Applied learning — original tabletop
 
-1. What observation most directly supports the claim?
-2. What alternative explanation also fits?
-3. What system, version or time range was not observed?
-4. Which safe, authorized check could distinguish the explanations?
-5. How would you state confidence and limitations?
+A fictional library management app has readers, librarians and administrators. Its threat model says only librarians can edit availability, while readers can view their own loans. Review a paper matrix of role, intended operation and data boundary. One design review records that a change operation has a browser-visible button but does not establish a server-side access check. Another notes that user input reaches a data query; request code-owner evidence of secure data/command separation and approved application validation, not payload testing. Document expected control, uncertainty, owner and a controlled assurance test with synthetic accounts/data only. No actual request, exploit string or login attack is performed.
 
-## Answers and reasoning
+These are original, synthetic learning exercises. No actual exam material, paid courseware or live environment accessed. This companion focuses on authorized scope, defense, risk reasoning, detection and remediation; it does not cover executable offensive techniques.
 
-1. Name the contextualized source, time and method.
-2. Identify a plausible competing cause and what evidence would distinguish it.
-3. State a concrete coverage gap.
-4. Choose a low-risk check within explicit authority.
-5. Separate observations, inference, confidence and unresolved issues.
+## Scenario checks and exam distinctions
+
+1. The app hides the administration button from readers. Does that prove readers are unauthorized to invoke the operation at the server?
+
+    **Answer:** No. UI visibility is not the access-control boundary. The server must enforce authorization for each protected operation and resource.
+
+2. The application verifies a user identity before returning a record. What separate decision remains?
+
+    **Answer:** Whether that authenticated principal is authorized to access that particular record and operation, not merely whether it has signed in.
+
+3. A developer puts user input into a query. What defensive design principle protects against interpreting data as instructions?
+
+    **Answer:** Use appropriate parameterization or safe APIs that maintain separation between query structure and untrusted data, and verify according to the selected technology and code review.
+
+4. An application renders user-written text in a web page. Why is input checking alone not enough assurance?
+
+    **Answer:** Rendering context matters. Use appropriate safe output encoding and approved sanitization where rich content is intentionally allowed, and assess against relevant security requirements.
+
+5. A legitimate signed-in browser can submit a sensitive operation. Why may a server need a request-forgery protection mechanism?
+
+    **Answer:** Authentication establishes a session but does not by itself establish the user's intended state-changing request. Verify suitable anti-forgery controls for the app design.
+
+6. A developer says HTTPS makes session design secure. What should a reviewer separate?
+
+    **Answer:** Transport security protects communication but doesn't establish secure session creation, expiration, invalidation and role/authorization policies. Review each appropriate control.
+
+7. A failed operation produces a detailed error. What evidence is needed before rating disclosure risk?
+
+    **Answer:** Determine the exact information exposed, audience, authorization, operational context and sensitivity, then recommend controlled error handling and approved validation.
+
+8. What is a useful finding and safe retest for a potentially missing access check?
+
+    **Answer:** State affected synthetic role, intended access rule, observed design evidence and uncertainty; fix authorization with the code owner and verify the accepted behavior in an approved test environment.
 
 ## Readiness checklist
 - [ ] I can explain **Application mapping and authentication** using an original scenario, boundary and safe next step.

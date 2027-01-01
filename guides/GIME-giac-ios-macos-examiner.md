@@ -19,6 +19,8 @@ No objective weights are inferred. Verify exact version, format and score in the
 
 > **About related items:** Product or evidence context helps apply a public scope cluster but does not add objectives beyond the official GIAC page.
 
+**Public scope recheck (December 31, 2026; VERIFY CURRENT):** [Official GIAC credential](https://www.giac.org/certifications/ios-macos-examiner-gime) — 75 questions, two hours, 67% minimum (issuer marks versions on or after June 2, 2022). Candidate-specific terms, booking, and exact unseen tasks remain issuer-controlled. No exam weightings inferred.
+
 ## Objective map
 
 | Public scope cluster | Study action |
@@ -85,21 +87,45 @@ Preserve baseline, isolate safely and correlate system, app and network evidence
 
 Use a synthetic dataset or isolated system you are authorized to inspect. Define scope and authority, record versions and provenance, preserve original evidence, test a competing explanation, and separate observations from inferences. No customer data, live product, paid course lab, candidate account or exam was accessed for this guide.
 
-## Knowledge checks
+## Applied learning — original tabletop
 
-1. Which observation best supports the conclusion, and what context could change its meaning?
-2. What plausible alternative fits the same evidence?
-3. Which source, period, system or version is missing?
-4. What safe authorized check would distinguish the alternatives?
-5. How should confidence and limits be reported?
+In a synthetic Mac incident, a managed application record reports a file opened at 11:00 UTC, a local filesystem record reports modified metadata at 11:01 UTC, and an iCloud synchronization report records a transfer at 11:07 UTC. A second application record uses local time without offset. Build a timeline that preserves each raw value, known clock zone, source, host/account attribution and parser/build metadata. Identify the smallest statement supported: an application record indicates access on the examined account/host, and synchronization occurred later in the observed provider record. Do not infer which person used the account or whether synchronization proves disclosure. No personal Apple account or device is required.
 
-## Answers and reasoning
+These are original, synthetic learning exercises. No actual exam material, paid courseware or live environment accessed.
 
-1. Prefer a contextualized observation; record source, time, version and collection boundary.
-2. Name a competing explanation and the evidence that would separate it.
-3. Identify a concrete coverage gap.
-4. Choose a low-risk authorized check tied to the disputed claim.
-5. Separate observation, inference, confidence and unresolved limits.
+## Scenario checks and exam distinctions
+
+1. A filesystem view contains one APFS snapshot, but an expected later artifact is missing. What is the first limitation to record?
+
+    **Answer:** The view represents a specific snapshot, volume/container and acquisition context; it may not include later state or all user/application data.
+
+2. Two Apple systems are running different OS versions. Can a parser known to work on one be assumed complete on both?
+
+    **Answer:** No. Record OS/build, device architecture and parser version, validate assumptions against current documentation and flag unrecognized output.
+
+3. A Mac event is timestamped in local time while a provider-side audit uses UTC. How should you combine them?
+
+    **Answer:** Preserve the original values and offsets when known, normalize explicitly, account for clock uncertainty, and avoid ordering events when time context is missing.
+
+4. An iCloud record suggests an account performed a sync. Does it show who physically operated the device?
+
+    **Answer:** Not by itself. The source indicates account/service activity; corroborate device identity, session/user and other evidence before personal attribution.
+
+5. An encrypted container is unavailable to a permitted acquisition process. Should the report just assume its contents were benign?
+
+    **Answer:** No. State the unavailable data boundary, reason and relevant policy, and request a separately authorized path or leave the contents unknown.
+
+6. One application database records recent document references, but the corresponding document file is not in the collected image. What is the evidence distinction?
+
+    **Answer:** A reference may establish application-level knowledge or history, not current file possession or exact contents. Check source and timestamp context.
+
+7. A file is associated with a malware warning but its application provenance has not been verified. What is a sound next decision?
+
+    **Answer:** Preserve the indicator and affected asset context, consult authorized incident records and approved protection telemetry, and avoid declaring malicious behavior from a filename alone.
+
+8. What distinguishes a traditional user-activity timeline from an intrusion investigation?
+
+    **Answer:** The investigative question and claim differ; a timeline documents supported user/account/device actions, while intrusion analysis seeks corroborated evidence of unauthorized behavior. Both require privacy-conscious scope and uncertainty.
 
 ## Readiness checklist
 - [ ] I can explain **Authority and acquisition limits** with an original scenario, evidence boundary and safe next step.

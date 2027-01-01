@@ -19,6 +19,8 @@ Public clusters are mapped below without guessed weights. Verify format and curr
 
 > **About related items:** Technical context helps apply the public objective and does not add issuer objectives.
 
+**Public scope recheck (December 31, 2026; VERIFY CURRENT):** [Official GIAC credential](https://www.giac.org/certifications/red-team-professional-grtp) — 82 questions, three hours, 76% minimum (issuer marks versions on or after January 20, 2024); CyberLive label. Candidate-specific terms, booking, and exact unseen tasks remain issuer-controlled. No exam weightings inferred.
+
 ## Objective map
 
 | Public cluster | Practice focus |
@@ -37,8 +39,6 @@ A red-team exercise starts with written authority, objectives, scope, exclusions
 
 **Try it** — Draft rules for a fictional isolated engagement, including stop words, prohibited systems and cleanup owners.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Threat-informed emulation {#threat-informed-emulation}
 
 [Official objective source](https://www.giac.org/certifications/red-team-professional-grtp)
@@ -46,8 +46,6 @@ A red-team exercise starts with written authority, objectives, scope, exclusions
 Use a dated behavior framework to design a hypothesis and expected telemetry. MITRE ATT&CK Enterprise v19 (April 2026) split the former Defense Evasion tactic into Stealth and Defense Impairment; record the version and verify current labels. Emulation represents selected behaviors, not an actor exactly. [ATT&CK v19 update](https://attack.mitre.org/resources/updates/updates-april-2026/)
 
 **Try it** — Map a synthetic behavior to expected defensive evidence and define how to report an unobserved signal.
-
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
 
 ## Access, identity and movement {#access-identity-and-movement}
 
@@ -57,8 +55,6 @@ Initial access and movement examples belong only in isolated, explicitly authori
 
 **Try it** — Use a toy network diagram to identify trust boundaries and defensive observations without giving executable intrusion steps.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Persistence, staging and exfiltration concepts {#persistence-staging-and-exfiltration-concepts}
 
 [Official objective source](https://www.giac.org/certifications/red-team-professional-grtp)
@@ -66,8 +62,6 @@ Initial access and movement examples belong only in isolated, explicitly authori
 Discuss these as defender-observable phases and risk decisions. Do not provide an operational playbook or use external callbacks; scope and data-minimization rules take priority.
 
 **Try it** — Create a synthetic detection matrix for file staging and unusual outbound volume in a local mock dataset.
-
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
 
 ## Reporting and retesting {#reporting-and-retesting}
 
@@ -77,27 +71,49 @@ Report objective, actions at a safe abstraction level, evidence, impact, limitat
 
 **Try it** — Write a sample finding with reproduction conditions confined to a toy environment and measurable retest evidence.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Hands-on lab
 
 Use only an isolated synthetic lab or a system you are explicitly authorized to assess. Define scope, versions and stop conditions; preserve evidence; separate observations from inference; and identify one alternative explanation. No live exam, customer environment, candidate account or paid lab was accessed for this guide.
 
-## Knowledge checks
+## Applied learning — original tabletop
 
-1. What observation most directly supports the claim?
-2. What alternative explanation also fits?
-3. What system, version or time range was not observed?
-4. Which safe, authorized check could distinguish the explanations?
-5. How would you state confidence and limitations?
+A fictional purple-team sponsor asks whether the incident response team can identify a sensitive-resource access event from an approved test identity. The signed exercise charter allows tabletop analysis of prebuilt synthetic identity and application records only; external infrastructure, real credential use, sensitive material, production changes and any live attack activity are excluded. Define the success evidence: SOC associates the synthetic event with the correct fictional resource and owner, files an incident ticket with context, and states a containment recommendation within the target time. In debrief, compare intended signal, observed evidence, response time and gap owner; repeat the same synthetic evaluation after a control improvement. This is an exercise in engagement design and assurance, not an execution playbook.
 
-## Answers and reasoning
+These are original, synthetic learning exercises. No actual exam material, paid courseware or live environment accessed. This companion focuses on authorized scope, defense, risk reasoning, detection and remediation; it does not cover executable offensive techniques.
 
-1. Name the contextualized source, time and method.
-2. Identify a plausible competing cause and what evidence would distinguish it.
-3. State a concrete coverage gap.
-4. Choose a low-risk check within explicit authority.
-5. Separate observations, inference, confidence and unresolved issues.
+## Scenario checks and exam distinctions
+
+1. A sponsor wants to learn whether an important control is effective. Does that broad request authorize any technical activity needed to find out?
+
+    **Answer:** No. Define allowed assets, identities, activity, window, exclusions, data handling, safety and stop conditions in the approved engagement charter first.
+
+2. A public threat report describes an activity that does not match the organization's relevant exposure. Should it automatically become the exercise objective?
+
+    **Answer:** No. Map threat intelligence to realistic assets, business risk and the defensible control question within authorized scope.
+
+3. Which objective makes a tabletop more measurable: "act like an attacker" or "SOC identifies a synthetic high-risk application event within 15 minutes"?
+
+    **Answer:** The second defines specific expected evidence and response timing, allowing a bounded comparison, agreed owner and a practical debrief.
+
+4. A synthetic identity event indicates a privileged role assignment. Is it necessary to use a real credential to validate incident-response recognition?
+
+    **Answer:** No. A tabletop can assess recognition and escalation using properly designed fictional records; actual control efficacy would require separately authorized safe evidence.
+
+5. A data-protection exercise proposes using genuine customer records. What should the exercise owner decide?
+
+    **Answer:** Preserve data minimization and use approved synthetic markers or equivalent non-sensitive material. Do not use real sensitive data merely for realism.
+
+6. A monitoring alert did not fire in a tabletop. What distinguishes the result from proof the live control failed?
+
+    **Answer:** The synthetic evidence and observation method, coverage of the simulated signal, and the actual live configuration were distinct. Confirm control behavior only within independent authorized validation.
+
+7. A safety limit may have been exceeded. What should happen?
+
+    **Answer:** Stop the activity, invoke designated incident/engagement contacts, preserve permitted evidence and resolve the boundary before any continuation.
+
+8. What should a debrief and retest plan include?
+
+    **Answer:** Objective and scope, observed synthetic evidence, measured response, gap and impact, assigned remediation owner, confidence and limits, and comparable approved acceptance criteria.
 
 ## Readiness checklist
 - [ ] I can explain **Engagement planning and rules** using an original scenario, boundary and safe next step.

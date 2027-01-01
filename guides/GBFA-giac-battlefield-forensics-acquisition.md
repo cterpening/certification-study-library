@@ -19,6 +19,8 @@ No objective weights are inferred. Verify exact version, format and score in the
 
 > **About related items:** Product or evidence context helps apply a public scope cluster but does not add objectives beyond the official GIAC page.
 
+**Public scope recheck (December 31, 2026; VERIFY CURRENT):** [Official GIAC credential](https://www.giac.org/certifications/battlefield-forensics-acquisition-gbfa) — 75 questions, two hours, 69% minimum (issuer marks versions on or after August 1, 2020). Candidate-specific terms, booking, and exact unseen tasks remain issuer-controlled. No exam weightings inferred.
+
 ## Objective map
 
 | Public scope cluster | Study action |
@@ -85,21 +87,45 @@ Separate confirmed observations, likely explanations and open questions. Preserv
 
 Use a synthetic dataset or isolated system you are authorized to inspect. Define scope and authority, record versions and provenance, preserve original evidence, test a competing explanation, and separate observations from inferences. No customer data, live product, paid course lab, candidate account or exam was accessed for this guide.
 
-## Knowledge checks
+## Applied learning — original tabletop
 
-1. Which observation best supports the conclusion, and what context could change its meaning?
-2. What plausible alternative fits the same evidence?
-3. Which source, period, system or version is missing?
-4. What safe authorized check would distinguish the alternatives?
-5. How should confidence and limits be reported?
+A fictional business incident team receives an offline laptop disk and a management-approved export of relevant application logs. Record each evidence object's unique case ID, original location, responsible officer, authorized purpose, collection timestamp and method. For the offline disk, preserve the original under approved evidence policy; for the application log export, record provider, export window, filters and resulting file count. A checksum verified at handoff is evidence of unchanged bytes, not whether all relevant records were included. An urgent preliminary report may identify a suspicious event at a known time while explicitly noting unavailable context and requesting a separately approved examination. This exercise uses only an invented ledger and records, not real devices or accounts.
 
-## Answers and reasoning
+These are original, synthetic learning exercises. No actual exam material, paid courseware or live environment accessed.
 
-1. Prefer a contextualized observation; record source, time, version and collection boundary.
-2. Name a competing explanation and the evidence that would separate it.
-3. Identify a concrete coverage gap.
-4. Choose a low-risk authorized check tied to the disputed claim.
-5. Separate observation, inference, confidence and unresolved limits.
+## Scenario checks and exam distinctions
+
+1. The manager wants a fast preliminary finding, while counsel requests preservation of a larger dataset. Are these necessarily conflicting goals?
+
+    **Answer:** No. Rapid triage answers a time-sensitive bounded question, while full acquisition/preservation addresses evidentiary needs. Plan both under authorized scope and document what was omitted in the preliminary report.
+
+2. Two analysts receive a disk image whose checksum matches the recorded handoff value. What does that verify?
+
+    **Answer:** That the image bytes match the previously hashed image, assuming reliable method and record. It does not establish original completeness, authority, or accurate interpretation.
+
+3. A storage device is received powered off. Should an analyst routinely start its installed operating system to see what's there?
+
+    **Answer:** No. Follow the approved acquisition and preservation plan, consult qualified evidence personnel, and avoid unnecessary alteration of source state.
+
+4. A live endpoint may have information that will disappear if power is removed. Why is a decision record required?
+
+    **Answer:** Preserving volatile information can be valuable, but any live work alters state and may pose safety or operational risks. Record authorized decision, rationale, method and limits.
+
+5. A remote application export contains one day's events although the investigation covers a week. Is the export equivalent to a full device acquisition?
+
+    **Answer:** No. It represents the account/application, filters, retention and permissions used. Record scope and the missing dates; request additional evidence only within authorization.
+
+6. Two evidence disks are nearly identical in capacity and labeling. What documentation prevents confusion?
+
+    **Answer:** Unique evidence identifiers and custody records tied to source location, authorized collection, timestamps and verified handoff, rather than capacity or appearance alone.
+
+7. A mobile backup lacks an expected file. Does that establish deliberate deletion?
+
+    **Answer:** No. Backup scope, device state, synchronization selection, encryption and application storage may explain omission. Report absence from that collected dataset, not deletion without corroboration.
+
+8. What should a rapid forensic report say when its first hypothesis is plausible but not verified?
+
+    **Answer:** List confirmed observations, provenance, alternative explanations, confidence and limitations; state what further authorized evidence would resolve the uncertainty.
 
 ## Readiness checklist
 - [ ] I can explain **Authority and preparation** with an original scenario, evidence boundary and safe next step.

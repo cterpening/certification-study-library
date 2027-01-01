@@ -19,6 +19,8 @@ Public clusters are mapped below without guessed weights. Verify format and curr
 
 > **About related items:** Technical context helps apply the public objective and does not add issuer objectives.
 
+**Public scope recheck (December 31, 2026; VERIFY CURRENT):** [Official GIAC credential](https://www.giac.org/certifications/assessing-auditing-wireless-networks-gawn) — 75 questions, two hours, 70% minimum (issuer marks exam versions on or after August 14, 2013). Candidate-specific terms, booking, and exact unseen tasks remain issuer-controlled. No exam weightings inferred.
+
 ## Objective map
 
 | Public cluster | Practice focus |
@@ -38,8 +40,6 @@ Wireless assessments can affect nearby users and safety-critical systems. Obtain
 
 **Try it** — Write a fictional controlled test plan with a shielded/isolated test setting and explicit exclusions.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## 802.11 security and collection {#802-11-security-and-collection}
 
 [Official objective source](https://www.giac.org/certifications/assessing-auditing-wireless-networks-gawn)
@@ -47,8 +47,6 @@ Wireless assessments can affect nearby users and safety-critical systems. Obtain
 Wi-Fi security depends on protocol generation, client behavior, configuration and capture position. A capture does not establish that a key is weak or a client is vulnerable.
 
 **Try it** — Compare synthetic network settings and identify which current standards documentation would settle each question.
-
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
 
 ## Bluetooth and personal-area systems {#bluetooth-and-personal-area-systems}
 
@@ -58,8 +56,6 @@ Bluetooth profiles, pairing and device behavior vary by version and implementati
 
 **Try it** — Create a paper threat model for a fictional paired accessory, focusing on trust, data and update boundaries.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## RFID/NFC and SDR {#rfid-nfc-and-sdr}
 
 [Official objective source](https://www.giac.org/certifications/assessing-auditing-wireless-networks-gawn)
@@ -67,8 +63,6 @@ Bluetooth profiles, pairing and device behavior vary by version and implementati
 RFID/NFC and software-defined radio cover different protocols and regulatory constraints. Hardware support and regional bands vary; course examples are not universally applicable.
 
 **Try it** — Inventory fictional lab hardware, frequency/legal limits and safe test boundaries without transmitting.
-
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
 
 ## Rogue infrastructure and client risk {#rogue-infrastructure-and-client-risk}
 
@@ -78,8 +72,6 @@ Rogue access-point and client attack concepts belong in a controlled RF environm
 
 **Try it** — Design a detection tabletop using synthetic wireless logs and identify evidence needed before declaring an incident.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Audit findings and remediation {#audit-findings-and-remediation}
 
 [Official objective source](https://www.giac.org/certifications/assessing-auditing-wireless-networks-gawn)
@@ -88,27 +80,49 @@ Report configuration, collection vantage, client impact, evidence and retest cri
 
 **Try it** — Write a fictional wireless audit finding with a safe retest and privacy-preserving evidence plan.
 
-**Failure check** — State what the evidence cannot show. Keep activity authorized, and do not turn course examples into issuer requirements.
-
 ## Hands-on lab
 
 Use only an isolated synthetic lab or a system you are explicitly authorized to assess. Define scope, versions and stop conditions; preserve evidence; separate observations from inference; and identify one alternative explanation. No live exam, customer environment, candidate account or paid lab was accessed for this guide.
 
-## Knowledge checks
+## Applied learning — original tabletop
 
-1. What observation most directly supports the claim?
-2. What alternative explanation also fits?
-3. What system, version or time range was not observed?
-4. Which safe, authorized check could distinguish the explanations?
-5. How would you state confidence and limitations?
+A fictional library discovers an unregistered access-point identity in its wireless monitoring report. The approved inventory lists two corporate APs and one guest AP. The alert resembles the guest's network name; device identity, switch topology, collection location and owner are not yet confirmed. A monitoring observation proves only what was observed, not an unauthorized device or successful client compromise. Compare the report with the managed inventory and permitted switch/management records, avoid capturing unrelated personal data, and ask the network owner to reconcile the asset. A controlled audit report should describe observed identity, time, collection boundary, missing evidence, potential consequence, owner and approved remediation/retest criteria. Do not transmit or interfere with radio traffic.
 
-## Answers and reasoning
+These are original, synthetic learning exercises. No actual exam material, paid courseware or live environment accessed.
 
-1. Name the contextualized source, time and method.
-2. Identify a plausible competing cause and what evidence would distinguish it.
-3. State a concrete coverage gap.
-4. Choose a low-risk check within explicit authority.
-5. Separate observations, inference, confidence and unresolved issues.
+## Scenario checks and exam distinctions
+
+1. A similar network name appears beside the library's legitimate guest wireless network. Can the name alone establish impersonation?
+
+    **Answer:** No. The name is a label that different APs may share. Review authorized inventory and owner-confirmed device identity with scoped monitoring records before making an incident finding.
+
+2. An audit is approved for a particular room; the radio report includes devices outside it. What is the appropriate next action?
+
+    **Answer:** Limit collection to approved boundaries, minimize or discard unrelated identifiers according to policy, and confirm scope with the owner before continuing.
+
+3. A legacy wireless encryption mode appears in configuration export. Why is the finding useful even without demonstrating access?
+
+    **Answer:** Weak or deprecated protection is a configuration risk. Document the exact mode and affected approved asset, compare it with the organization's current baseline and vendor guidance, and recommend a supported replacement and safe retest.
+
+4. A portable accessory is paired to a shared workstation. Which controls should its owner review?
+
+    **Answer:** The device pairing policy, permitted accessory roles, authorization to access data, software updates, and procedures for removing unexpected or retired pairings.
+
+5. A project uses access badges and nearby mobile contactless payments. Why not treat them as one identical technology?
+
+    **Answer:** RFID, NFC, operating frequency, application protocols, security mechanisms and regional restrictions differ. Inventory actual devices and approved documentation before determining risk.
+
+6. Indoor radio coverage drops during a busy period. What prevents over-attributing the cause to a security attack?
+
+    **Answer:** Capacity, interference, physical obstruction, client roaming and equipment faults are plausible alternatives. Compare owner-authorized telemetry, time and location; escalate without interference or unauthorized testing.
+
+7. An external guest asks if they can test a hotspot using the organization's name. Does resemblance grant permission?
+
+    **Answer:** No. The actual infrastructure and network owner must authorize assessment; avoid interacting with an unverified or out-of-scope system.
+
+8. What makes an audit retest meaningful after a wireless policy update?
+
+    **Answer:** A documented expected configuration, the exact authorized asset and firmware context, a bounded non-disruptive observation method, and evidence that the defined risk has been reduced.
 
 ## Readiness checklist
 - [ ] I can explain **Wireless scope and RF safety** using an original scenario, boundary and safe next step.
