@@ -5,7 +5,7 @@
   "content_status": "ai-generated-draft; human review pending",
   "source_package": "examples/study-packs/dp-900-data-decisions",
   "source_unit_sha256": "68289c5b5f879ea8f6c2db3d0cd21172f6853e053bd5d7905b51a1e60e9ae845",
-  "source_package_manifest_sha256": "fbd2f7111bfcb2866d45058b64f96301e603d692fcb00688d35c9f973157b5a0",
+  "source_package_manifest_sha256": "dacd53fa24f775c8d32646750117e41930b7842ffbb63f3865015ac327cea76b",
   "builder_sha256": "453008b6925ea7596284f98b197f47cc3f6dea799fbd6724d7f6240086f314a3",
   "hash_normalization": "UTF-8 text; CRLF/CR normalized to LF",
   "artifacts": {

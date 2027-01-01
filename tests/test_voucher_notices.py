@@ -36,8 +36,12 @@ class VoucherNoticeTests(unittest.TestCase):
     def test_deadline_inclusive_and_stale_evidence(self):
         sap = self.exams["SAP-JSD"]
         rows = self.mapped["SAP-JSD"]
-        self.assertIn("Claim by December 31, 2026", render_notices(sap, rows, as_of=date(2026, 12, 31)))
-        self.assertEqual("", render_notices(sap, rows, as_of=date(2027, 1, 1)))
+        self.assertIn("existing C_JSD voucher holders only", render_notices(sap, rows, as_of=date(2026, 12, 31)))
+        self.assertIn("no new claim advertised", render_notices(sap, rows, as_of=date(2027, 1, 1)))
+        self.assertNotIn("C_DEVJS", self.mapped)
+        fresh = [{**row, "checked_on": "2027-01-01"} for row in rows]
+        self.assertIn("January 31", render_notices(sap, fresh, as_of=date(2027, 1, 31)))
+        self.assertEqual("", render_notices(sap, fresh, as_of=date(2027, 2, 1)))
         r = self.mapped["SC-500"]
         self.assertEqual("", render_notices(self.exams["SC-500"], r, as_of=date(2027, 2, 1)))
         self.assertEqual("", render_notices(self.exams["SC-500"], r, as_of=date(2026, 12, 30)))

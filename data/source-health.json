@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/source-health.schema.json",
   "schema_version": 1,
-  "generated_on": "2026-12-30",
+  "generated_on": "2026-12-31",
   "sources": [
     {
       "id": "1z0-1067-26-blueprint",
@@ -111055,6 +111055,37 @@
       "error": ""
     },
     {
+      "id": "sap-devjs-learning-journey",
+      "url": "https://learning.sap.com/learning-journeys/discovering-ai-development-with-joule-studio",
+      "checked_at": "2027-01-01T02:18:38+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/learning-journeys/discovering-ai-development-with-joule-studio",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Discovering AI Development with Joule Studio",
+      "canonical_url": "https://learning.sap.com/learning-journeys/discovering-ai-development-with-joule-studio",
+      "duration_signals": [],
+      "signal_fingerprint": "b6a713478edbf90da9ae35f1df0c8fdb3e164d81cc249d660a1c3f408d2a27ac",
+      "error": ""
+    },
+    {
+      "id": "sap-devjs-official-scope",
+      "url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1",
+      "checked_at": "2027-01-01T02:18:38+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "SAP Certified - Joule Studio Developer",
+      "canonical_url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1",
+      "duration_signals": [
+        "2 hr",
+        "2hr"
+      ],
+      "signal_fingerprint": "c326ace2cbca869ea94a9c7dc5ead05d885fde07e5d7b83470ba65559b453c15",
+      "error": ""
+    },
+    {
       "id": "sap-e-actai-course",
       "url": "https://learning.sap.com/courses/discovering-sap-activate-agile-project-delivery",
       "checked_at": "2026-12-24T19:20:31+00:00",
@@ -111244,6 +111275,36 @@
         "5 min"
       ],
       "signal_fingerprint": "11e8dd4f979200c137f5a1930659b67b6f16191812baa2ebda5c4b4a38b0307a",
+      "error": ""
+    },
+    {
+      "id": "sap-joule-campaign-faq",
+      "url": "https://learning.sap.com/helpcenter/certification-support/free-joule-studio",
+      "checked_at": "2027-01-01T02:18:38+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/helpcenter/certification-support/free-joule-studio",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Free Joule Studio Certification FAQs",
+      "canonical_url": "https://learning.sap.com/helpcenter/certification-support/free-joule-studio",
+      "duration_signals": [
+        "24 hours"
+      ],
+      "signal_fingerprint": "97900a0e6551a380c1e053f215cacff6db50689332250cafbede0c854c83562b",
+      "error": ""
+    },
+    {
+      "id": "sap-joule-campaign-status",
+      "url": "https://learning.sap.com/joule-studio-certification",
+      "checked_at": "2027-01-01T02:18:38+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://learning.sap.com/joule-studio-certification",
+      "content_type": "text/html; charset=utf-8",
+      "page_title": "Joule Studio certification attempt",
+      "canonical_url": "https://learning.sap.com/joule-studio-certification",
+      "duration_signals": [],
+      "signal_fingerprint": "072d8e71c353c1758d020f42b840c18977c155f8c7b29bff783a2dcb1777165a",
       "error": ""
     },
     {

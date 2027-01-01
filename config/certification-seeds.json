@@ -1234,6 +1234,13 @@
       "catalog_url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/TRIM-11/trim-foundation-2154",
       "selection": "Official public scope supports a limited review-required guide; verify exact current candidate terms.",
       "last_verified": "2026-12-23"
+    },
+    {
+      "id": "sap-devjs-direct",
+      "vendor_id": "sap",
+      "catalog_url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1",
+      "selection": "Exact issuer C_DEVJS credential page separately verified 2026-12-31; not part of the December 20 directory snapshot. Does not establish broader current inventory or booking.",
+      "last_verified": "2026-12-31"
     }
   ],
   "certifications": [
@@ -14200,7 +14207,7 @@
       "exam_code": "SAP-JSD",
       "title": "SAP Certified - Joule Studio Developer (C_JSD)",
       "official_url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer",
-      "status": "active",
+      "status": "retirement-announced",
       "source_id": "sap-intake",
       "aliases": [
         "C_JSD"
@@ -14208,19 +14215,53 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Public SAP credential page checked 2026-12-21; confirm current enrollment, exam version, eligibility, and attempts with SAP.",
+        "access": "Public sources checked 2026-12-31. Existing activated C_JSD voucher holders only; verify actual attempt validity and practice access with SAP.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-joule-studio-developer",
-          "https://learning.sap.com/learning-journeys/developing-with-joule-studio"
+          "https://learning.sap.com/learning-journeys/developing-with-joule-studio",
+          "https://learning.sap.com/joule-studio-certification",
+          "https://learning.sap.com/helpcenter/certification-support/free-joule-studio",
+          "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1"
         ],
         "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-21",
+        "checked_on": "2026-12-31",
         "source_urls": [
+          "https://learning.sap.com/certifications/sap-certified-joule-studio-developer",
+          "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1",
+          "https://learning.sap.com/joule-studio-certification",
+          "https://learning.sap.com/helpcenter/certification-support/free-joule-studio"
+        ],
+        "notes": "C_JSD retires February 1, 2027 and SAP recommends distinct C_DEVJS. The campaign page is now for previously activated vouchers only; its terms and FAQ say January 31 completion, while the C_JSD credential notice says February 1. Use the earlier January 31 deadline unless SAP confirms the individual attempt. New claim, entitlement and booking not verified."
+      },
+      "retirement_date": "2027-02-01",
+      "retirement_scope": "C_JSD retirement; existing voucher deadline differs across issuer pages; recommends distinct C_DEVJS",
+      "retirement_source_url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer"
+    },
+    {
+      "vendor_id": "sap",
+      "exam_code": "C_DEVJS",
+      "title": "SAP Certified - Joule Studio Developer (C_DEVJS)",
+      "official_url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1",
+      "status": "active",
+      "source_id": "sap-devjs-direct",
+      "reference": {
+        "section": "references",
+        "slug": "sap",
+        "access": "Public summary checked 2026-12-31; subscription and attempt eligibility/mandatory practice system are specified; actual signed-in entitlement unverified.",
+        "source_urls": [
+          "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1",
+          "https://learning.sap.com/learning-journeys/discovering-ai-development-with-joule-studio"
+        ]
+      },
+      "lifecycle": {
+        "checked_on": "2026-12-31",
+        "source_urls": [
+          "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1",
           "https://learning.sap.com/certifications/sap-certified-joule-studio-developer"
         ],
-        "notes": "Credential page directs learners to a required journey and hands-on environment and displays Free voucher. Personal environment entitlement and booking were not established."
+        "notes": "Distinct subscription-route exam C_DEVJS, separate from campaign C_JSD. SAP recommends C_DEVJS as alternative on the C_JSD retirement notice. No equivalent blueprint or new voucher verified."
       }
     },
     {

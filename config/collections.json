@@ -1051,6 +1051,7 @@
         "SAP-BAIPA",
         "SAP-BCAIP",
         "SAP-JSD",
+        "C_DEVJS",
         "SAP-LCNC"
       ],
       "exercise": "Choose a fictional business process and map its user need, information, AI or workflow capability, permissions, human oversight, and success evidence. Keep published exam topics separate from product and learning-journey cues.",
@@ -1117,6 +1118,7 @@
         "SAP-BCBDC",
         "SAP-BDCDA",
         "SAP-JSD",
+        "C_DEVJS",
         "SAP-LCNC",
         "SAP-LIXEA",
         "SAP-ACT",
