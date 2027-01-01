@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-24
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-field-service-management).
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
+**Access and prerequisites — VERIFY CURRENT.** SAP's current public credential page directs candidates to a Learning Hub subscription that includes certification exam attempts, a valid SAP Universal ID with a secondary email, and a technical readiness check. This is exam-access guidance; a Learning Journey prerequisite, recommended experience, product entitlement or partner provisioning requirement does not by itself establish a mandatory exam prerequisite. Individual exam attempts, booking, account entitlement and hands-on environment access were not verified. No separate named prior credential was stated on the page reviewed.
 
-**Issuer-reported assessment format (page checked December 24, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (public page rechecked December 31, 2026):** One scenario-based assessment, 2 hours, 60% pass score; multilingual AI-guided roleplay or English-only recorded video as listed. No weighted topic map is published. Recheck with SAP; this does not establish live booking.
 
 ## Public role evidence
 
@@ -63,6 +63,48 @@ Plan a fictional HVAC repair visit for an asset with a time-bound service agreem
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+## Applied learning and worked examples
+
+These are original synthetic role-learning examples, not actual exam items or a promise of undisclosed exam coverage.
+
+A fictional lift-maintenance provider receives two maintenance activities at the same location: a routine inspection (one hour) and a fault repair (90 minutes plus travel), with a specialist certification and a replacement part required for the repair. Engineer A has the required skill but is available 13:00–16:00 and can reach the site at 13:30; engineer B has an open slot but lacks the required authorization for the repair. A's planned 13:30–15:00 repair is only feasible if the part, access, travel and safety prerequisites are confirmed; B may take the routine inspection if appropriately eligible. Validate service-call/activity details and technician availability in planning/dispatch rather than assigning by calendar free time alone. Use an approved SmartForm for the correct equipment, with required inspection results and exception handling. The technician records work/time/parts and customer confirmation separately; a failed mobile sync calls for checking local vs server state before duplicate dispatch or edits. First-level support should capture application/tenant/version, timing and example IDs without customer-sensitive data. [Planning and dispatching](https://learning.sap.com/courses/managing-sap-field-service-management/implementing-planning-and-dispatching-in-sap-field-service-management), [SmartForms](https://learning.sap.com/courses/managing-sap-field-service-management/creating-and-managing-smartforms), [mobile service](https://learning.sap.com/courses/managing-sap-field-service-management/utilizing-sap-mobile-field-service).
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. Separate the visible issuer scope from preparation and product behavior.
+
+1. Engineer B has immediate availability but lacks the required authorization for the repair. Is the slot alone sufficient for dispatch?
+
+    **Answer:** No. Availability is one criterion; required skills/authorization, site, parts, travel and work prerequisites must all be checked under the approved dispatch rules.
+
+2. Engineer A arrives at 13:30 and the 90-minute repair proceeds without interruption. What is the illustrative scheduled completion time?
+
+    **Answer:** 15:00, within the stated availability window. It is a plan, not proof of actual completion or feasibility if required parts/site access are missing.
+
+3. The dispatcher releases a work assignment but the technician has not accepted or started the task. What distinction is important?
+
+    **Answer:** Dispatch/assignment is a scheduling state; acceptance/execution and confirmed closure are distinct events. Verify the actual workflow state rather than claiming service completion.
+
+4. A form template already knows the linked equipment. Should it require the technician to type an unrelated equipment ID separately?
+
+    **Answer:** Prefer reuse and validation of the linked equipment reference to avoid conflicting data; collect additional identifiers only when genuinely required by an approved workflow.
+
+5. What separates a generic SmartForm template from evidence for a particular visit?
+
+    **Answer:** A template defines the expected fields/checks. The completed instance supplies responses and linkage to the specific activity/equipment; approval or authoritative sync must be validated separately.
+
+6. The mobile app records a visit as locally complete but the server still shows it active. Should the dispatcher immediately create a duplicate activity?
+
+    **Answer:** No. Check connection/sync and conflict state, preserve local evidence, and follow object/version-specific recovery before creating or changing work records.
+
+7. A repair uses one replacement part and records 90 minutes. Why capture labor, items and actual work outcome separately?
+
+    **Answer:** They are different operational/financial facts supporting reporting, billing or follow-up; merely closing the activity does not imply accurate consumed resources.
+
+8. What would make a concise first-level support issue actionable without exposing customer data?
+
+    **Answer:** Provide app/tenant/version context, authorized synthetic or masked identifiers, expected vs observed state, timestamps, reproduction steps, and the relevant workflow/connection status.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -77,6 +119,11 @@ Plan a fictional HVAC repair visit for an asset with a time-bound service agreem
 | Provisioning | Access to configure or deliver a solution; SAP may restrict it separately from earning a credential. |
 | Prerequisite | An issuer-stated condition for taking an exam or receiving access; distinguish it from recommended experience. |
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
+| Service call | Recorded field-service request or work requirement. |
+| Activity | Specific work item to plan, dispatch, perform and confirm. |
+| Dispatcher | Role coordinating assignment of work to an eligible technician. |
+| SmartForm | Structured form template or completed instance used to collect service evidence. |
+| Synchronization | Exchange or reconciliation of local and server data, with object/version-specific conflict handling. |
 
 ## Places to learn
 

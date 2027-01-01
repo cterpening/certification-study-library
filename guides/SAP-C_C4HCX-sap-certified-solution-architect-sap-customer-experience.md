@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-24
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-solution-architect-customer-experience).
 
-**Access and prerequisites — VERIFY CURRENT.** The page's “two or more years” describes the associate architect profile; it is not stated as a formal exam prerequisite. Confirm current eligibility, attempt access and booking with SAP.
+**Access and prerequisites — VERIFY CURRENT.** SAP's current public credential page directs candidates to a Learning Hub subscription that includes certification exam attempts, a valid SAP Universal ID with a secondary email, and a technical readiness check. This is exam-access guidance; a Learning Journey prerequisite, recommended experience, product entitlement or partner provisioning requirement does not by itself establish a mandatory exam prerequisite. Individual exam attempts, booking, account entitlement and hands-on environment access were not verified. The description's two or more years of experience refers to the associate architect profile. The linked Learning Journey targets architects with CX implementation experience; neither statement establishes a mandatory prior certificate.
 
-**Issuer-reported assessment format (page checked December 24, 2026):** No detailed topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (public page rechecked December 31, 2026):** One scenario-based assessment, 2 hours, 60% pass score; multilingual AI-guided roleplay or English-only recorded video as listed. No weighted topic map is published. Recheck with SAP; this does not establish live booking.
 
 ## Public role evidence
 
@@ -55,6 +55,48 @@ Draw an architecture for a customer who orders online and later contacts service
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+## Applied learning and worked examples
+
+These are original synthetic role-learning examples, not actual exam items or a promise of undisclosed exam coverage.
+
+A fictional home-equipment distributor wants web orders to appear in customer service quickly and qualified inquiries to reach sales. Build a requirements-to-component matrix: Commerce may own web shopping/checkout; CRM Sales tracks sales activities; Service manages customer cases; backend ERP owns fulfillment/invoices; CDP may unify approved customer profiles and Engagement Cloud executes permitted campaigns. These are candidate architecture boundaries, not assumed default integrations. Define stable customer/order IDs and source-of-truth ownership for each data type; separate synchronous reads where immediate response is necessary from event-driven or queued updates where short propagation delays are acceptable. Use SAP Integration Suite or a documented standard connector where appropriate and assess side-by-side/extensibility on SAP BTP/Build only for unmet needs. Validate authentication, authorization, mapping, consent and data minimization at the specific interfaces. Example: a 30-second customer-case display target and five-minute back-office synchronization target motivate separate tests rather than requiring every operation to be synchronous. Plan test data, end-to-end trace, retry ownership and cutover/hypercare. No exact license, region, services or interface support assumed. [CX architect journey](https://learning.sap.com/learning-journeys/becoming-a-certified-solution-architect-in-sap-customer-experience), [integration lesson](https://learning.sap.com/courses/integrating-sap-sales-and-service-cloud-version-2-with-sap-s-4hana-private-cloud/identifying-the-involved-systems_bad805dc-6554-4b1c-9400-a248f91a69d0).
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. Separate the visible issuer scope from preparation and product behavior.
+
+1. A web order is created; service representatives need to see its fulfillment status. Should Service Cloud necessarily become the owner of fulfillment/invoice data?
+
+    **Answer:** No. Determine source-of-truth ownership and expose or synchronize the required read context by an approved interface. A consumer view need not own every field.
+
+2. A user-facing operation must show a current value before proceeding, while a report can be minutes behind. Which architectural distinction matters?
+
+    **Answer:** User-visible latency and consistency requirements inform a verified synchronous or asynchronous pattern. Don't force all integrations to use the same approach.
+
+3. A custom BTP extension duplicates a supported standard feature. What would persuade an architect to keep the customization?
+
+    **Answer:** A documented unmet business/nonfunctional requirement that justifies the ownership, security, support and upgrade costs after fit-to-standard analysis.
+
+4. Two systems update the same customer attribute without a declared owner. What risk does this introduce?
+
+    **Answer:** Conflicting updates and unclear reconciliation responsibility. Establish authoritative ownership, allowed write paths and synchronization rules.
+
+5. An integration successfully transmits an order identifier but reveals personal data not necessary to the receiving system. What design correction is needed?
+
+    **Answer:** Minimize transmitted fields to the authorized purpose and enforce interface access/permissions. Verify actual payload and logging against approved policy.
+
+6. During testing, a delayed event is delivered after a more recent event. What should the architecture test establish?
+
+    **Answer:** Whether consumers can reconcile event ordering/freshness and protect the intended authoritative state, using agreed IDs, timestamps and recovery policy.
+
+7. Before go-live, an integrated user journey works in isolation but fails across Sales and Service boundaries. What evidence should guide release readiness?
+
+    **Answer:** End-to-end traces, expected data/ownership at each handoff, authorization and error handling, and regression/hold criteria; component success alone is insufficient.
+
+8. The official credential describes an architect profile with two years of relevant experience. Does that prove a mandatory prior certificate or hard entry requirement?
+
+    **Answer:** No. It describes intended experience. Check current candidate rules with SAP; do not invent eligibility barriers, and treat the linked journey as preparation context.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -69,6 +111,11 @@ Draw an architecture for a customer who orders online and later contacts service
 | Provisioning | Access to configure or deliver a solution; SAP may restrict it separately from earning a credential. |
 | Prerequisite | An issuer-stated condition for taking an exam or receiving access; distinguish it from recommended experience. |
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
+| System of record | Declared authoritative owner of a type of information. |
+| Integration contract | Interface definition and expectations about exchanged data and behavior. |
+| Synchronous request | Request whose caller needs a response in the immediate interaction. |
+| Asynchronous event | Notification that may be processed after the sending interaction. |
+| Fit-to-standard | Evaluating available supported capabilities against business needs before customizing. |
 
 ## Places to learn
 

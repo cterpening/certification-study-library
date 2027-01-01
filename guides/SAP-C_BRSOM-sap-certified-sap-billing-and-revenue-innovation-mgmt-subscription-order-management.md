@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-24
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the topic labels below, but not detailed task statements. Use these labels as the current public scope map; do not infer hidden objectives or exam tasks. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-mgmt-subscription-order-management).
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
+**Access and prerequisites — VERIFY CURRENT.** SAP's current public credential page directs candidates to a Learning Hub subscription that includes certification exam attempts, a valid SAP Universal ID with a secondary email, and a technical readiness check. This is exam-access guidance; a Learning Journey prerequisite, recommended experience, product entitlement or partner provisioning requirement does not by itself establish a mandatory exam prerequisite. Individual exam attempts, booking, account entitlement and hands-on environment access were not verified. The linked Learning Journey lists preliminary quote-to-cash business-user preparation.
 
-**Issuer-reported assessment format (page checked December 24, 2026):** System Based, 3h, 64%. SAP publishes the four weighted groups below without detailed task statements; verify the current issuer page before booking.
+**Issuer-reported assessment format (public page rechecked December 31, 2026):** One system-based assessment, 3 hours, 64% pass score, English; public weighted topic groups appear below, but no detailed task list is published. Recheck with SAP; this does not establish live booking.
 
 ## Public topic map
 
@@ -79,6 +79,48 @@ On paper, trace a mid-term subscription amendment from order entry through contr
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+## Applied learning and worked examples
+
+These are original synthetic role-learning examples, not actual exam items or a promise of undisclosed exam coverage.
+
+A print services provider sells a fictional monthly subscription with a $30 base charge, a 100-page included allowance, and $0.10 per excess page. Map the offer and customer master to a subscription order, review the customer/contract-account relationship, and record the effective start of the provider contract. One customer has separate business and personal contract accounts, so the financial account must be chosen before downstream billing. At 130 pages, a hypothetical bill under these simplified terms is $33 (before tax, credits and any proration). A mid-month plan amendment is a separate lifecycle event: document the old/new contract periods and the downstream charging handoff rather than applying two monthly base fees without a verified business rule. Compare order and contract identifiers, effective dates and the downstream references that connect the order state with financial and service consequences. If a contract is created but a downstream replication handoff fails, investigate the handoff and intended destination before attempting a retry; don't recreate the order. The exact charge plan, proration, integration and retry behaviors must be verified for the target BRIM release and configured business rules. [Subscription Order Management course](https://learning.sap.com/courses/implementing-sap-subscription-order-management) and [contract account lesson](https://learning.sap.com/courses/implementing-sap-subscription-order-management/using-the-contract-account) supply public preparation context.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. Separate the visible issuer scope from preparation and product behavior.
+
+1. An order includes a subscription start date and a selected service plan. Which document records the continuing service agreement rather than simply capturing the sales request?
+
+    **Answer:** The provider/subscription contract carries the ongoing contractual period and service/billing terms. Link it back to the source order; verify the exact lifecycle behavior in the target system.
+
+2. One business partner has a monthly consumer account and a separately invoiced corporate account. Why is the partner ID alone not sufficient to determine billing?
+
+    **Answer:** The contract account identifies the relevant financial relationship, such as payment arrangements. Check the contract's actual assigned account rather than defaulting to an unrelated account.
+
+3. For the fictional print subscription, 130 pages are consumed in a full billing month. What is the simplified pre-tax charge?
+
+    **Answer:** $33: $30 plus 30 excess pages at $0.10. Do not assume the actual BRIM tariff or rating settings match this arithmetic example.
+
+4. A requested upgrade is effective on day 20 but service provisioning begins on day 1. What requires review?
+
+    **Answer:** Reconcile requested and approved effective dates, provisioning state and contract terms before posting or reprocessing. Determine the correct business rule for the date mismatch.
+
+5. Why test contract amendment and downstream financial behavior independently of an initial order?
+
+    **Answer:** An initial order confirms only the starting path. Amendments must also preserve historical terms and correctly communicate changed dates or product selections.
+
+6. The order is present; the provider contract is missing from a dependent charging system. Would a second order be the first corrective action?
+
+    **Answer:** No. Identify whether the expected contract exists in the originating system, inspect the failed transfer, and follow version-specific recovery and duplicate prevention guidance.
+
+7. A product catalog lists the desired service plan but the chosen contract account is not available. What type of error does this illustrate?
+
+    **Answer:** A master-data dependency issue rather than necessarily a product-price failure. Check the customer/account relationship and validity before changing transaction or rating rules.
+
+8. Can an order status marked complete establish that the customer has been correctly invoiced?
+
+    **Answer:** No; verify downstream contract, billable items, invoice and account references as separate handoffs. A local process completion does not prove financial correctness.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -96,6 +138,10 @@ On paper, trace a mid-term subscription amendment from order entry through contr
 | Management | A term in SAP's public topic label “Order Management”; use the linked SAP learning material for the product-specific meaning. |
 | Overview | A term in SAP's public topic label “Overview”; use the linked SAP learning material for the product-specific meaning. |
 | Data | A term in SAP's public topic label “Master Data”; use the linked SAP learning material for the product-specific meaning. |
+| Provider contract | The ongoing agreement covering subscribed service and its effective contractual terms. |
+| Contract account | Financial relationship for a business partner, including the applicable payment arrangement. |
+| Effective date | Business date from which a specified contract term or change is valid. |
+| Fulfillment handoff | Transfer of accepted order or resulting service requirements to the accountable downstream process. |
 
 ## Places to learn
 
@@ -110,4 +156,4 @@ No exact public O’Reilly or Pluralsight match surfaced in the bounded catalog 
 
 This is a curated starting point, not a complete list of preparation resources.
 
-**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the published weighted map and add task-level objective statements if SAP publishes them.
