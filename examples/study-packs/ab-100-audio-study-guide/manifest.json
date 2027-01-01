@@ -13,7 +13,7 @@
   "objective_path": "data/objective-snapshots/ab-100-official-objectives.txt",
   "content_path": "data/study-content/ab-100-audio-study-guide.json",
   "input_fingerprints": {
-    "config/exams.json": "1a8c3aa375a5fd253fac9b05bfa18ed6d5598d41281ec3f42acfd1c62bfdbd79",
+    "config/exams.json": "d458ee0c967f6ebdb23a83fa3df83d766ef3e3514a0c5c025df2b3cc2d7c6838",
     "data/objective-snapshots/ab-100-official-objectives.txt": "cbe7ecb510ab59d0da6f89dbc8f22e7ded45b008d0750c13ee07388ca3717526",
     "data/objective-snapshots/ab-100-official-status.json": "40ae3ced35731157ec8b2d4c5746ebfc960324cad59833e8be7d9c52c95d2d23",
     "data/source-health.json": "67f05cc2ce97b125d992627ffc4c2cfa7f231aaba8ee7fddbce3a422c61e8069",

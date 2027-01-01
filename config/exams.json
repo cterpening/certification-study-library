@@ -4897,15 +4897,15 @@
       "vendor_id": "meta",
       "title": "Meta Community Management",
       "level": "expert",
-      "status": "changing",
+      "status": "retired",
       "study_guide_url": "https://business-auth.facebook.com/business/learn/certification",
       "guide_path": "guides/meta-community-community-management.md",
       "blueprint_last_checked": "2026-12-23",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
-      "study_prerequisites": "Issuer states registration for 600-101 closes December 31, 2026 and the certification is not offered afterward. Confirm any existing candidate arrangements with Meta; historical reference only thereafter. The distinct Coursera program is not a confirmed equivalent credential.",
-      "upcoming_change_status": "retirement-announced",
-      "upcoming_change_checked": "2026-12-31"
+      "study_prerequisites": "Historical 600-101 reference. Meta announced registration closing December 31, 2026 and no credential offered afterward. Existing credential holders should confirm validity and any renewal arrangements with Meta. The separate Coursera learning certificate is not a confirmed equivalent replacement.",
+      "upcoming_change_status": "none-announced",
+      "upcoming_change_checked": "2027-01-01"
     },
     {
       "code": "META-CSP",

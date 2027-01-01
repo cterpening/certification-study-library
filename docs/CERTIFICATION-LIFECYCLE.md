@@ -1,6 +1,6 @@
 # Certification lifecycle and name history
 
-**Dated view: 2026-12-30.** Of 766 research-inventory entries, 70 have a recorded dated lifecycle event; 696 still need date research. This is a generated repository snapshot. The published page changes when the site is deployed; it is not a live vendor feed.
+**Dated view: 2027-01-01.** Of 766 research-inventory entries, 70 have a recorded dated lifecycle event; 696 still need date research. This is a generated repository snapshot. The published page changes when the site is deployed; it is not a live vendor feed.
 
 The event tables show only source-backed dates. A missing row means this inventory has no confirmed dated event for that exam; it does not mean the exam has never changed. The coverage table below shows the research gap by vendor.
 
@@ -12,8 +12,6 @@ Conflicting sources and unavailable labs remain visible in study-guide review no
 
 | Date | Credential / exam | Event | Scope | Source | Checked |
 |---|---|---|---|---|---|
-| 2026-12-31 | [ANS-C01 — AWS Certified Advanced Networking - Specialty](<https://docs.aws.amazon.com/aws-certification/latest/advanced-networking-specialty-01/advanced-networking-specialty-01.html>) | Retirement | Scope not specified | [Official source](<https://aws.amazon.com/certification/certified-advanced-networking-specialty/>) | Catalog 2026-09-01 |
-| 2026-12-31 | [META-COMMUNITY — Meta Community Management](<https://business-auth.facebook.com/business/learn/certification>) | Retirement | 600-101 registration closes on this date; credential not offered afterward | [Official source](<https://business.facebook.com/business/learn/certification/exams/600-101-exam>) | 2026-12-31 |
 | 2027-01-11 | [AB-100 — Microsoft Certified: Agentic AI Business Solutions Architect Expert](<https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/>) | Skills measured as of | en | [Official source](<https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100>) | 2026-12-20 |
 | 2027-01-11 | [AB-730 — Microsoft Certified: AI Business Professional](<https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/>) | Skills measured as of | en | [Official source](<https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730>) | 2026-12-20 |
 | 2027-01-11 | [AB-731 — Microsoft Certified: AI Transformation Leader](<https://learn.microsoft.com/en-us/credentials/certifications/ai-transformation-leader/>) | Skills measured as of | en | [Official source](<https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-731>) | 2026-11-20 |
@@ -40,6 +38,8 @@ Conflicting sources and unavailable labs remain visible in study-guide review no
 
 | Date | Credential / exam | Event | Scope | Source | Checked |
 |---|---|---|---|---|---|
+| 2026-12-31 | [META-COMMUNITY — Meta Community Management](<https://business-auth.facebook.com/business/learn/certification>) | Retirement | 600-101 registration closed December 31, 2026; credential no longer offered afterward | [Official source](<https://business.facebook.com/business/learn/certification/exams/600-101-exam>) | 2027-01-01 |
+| 2026-12-31 | [ANS-C01 — AWS Certified Advanced Networking - Specialty](<https://docs.aws.amazon.com/aws-certification/latest/advanced-networking-specialty-01/advanced-networking-specialty-01.html>) | Retirement | Scope not specified | [Official source](<https://aws.amazon.com/certification/certified-advanced-networking-specialty/>) | Catalog 2026-09-01 |
 | 2026-12-18 | [PL-900 — Microsoft Certified: Power Platform Fundamentals](<https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/>) | Skills measured as of | en | [Official source](<https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900>) | 2026-12-20 |
 | 2026-12-18 | [MB-800 — Microsoft Certified: Dynamics 365 Business Central Functional Consultant Associate](<https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-functional-consultant-associate/>) | Skills measured as of | en | [Official source](<https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800>) | 2026-12-20 |
 | 2026-12-18 | [MB-500 — Microsoft Certified: Dynamics 365 Finance and Operations Apps Developer Associate](<https://learn.microsoft.com/en-us/credentials/certifications/d365-finance-and-operations-apps-developer-associate/>) | Skills measured as of | en | [Official source](<https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500>) | 2026-12-20 |

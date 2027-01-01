@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/certification-seed-catalog.schema.json",
   "schema_version": 1,
-  "lifecycle_as_of": "2026-12-30",
+  "lifecycle_as_of": "2027-01-01",
   "catalog_sources": [
     {
       "id": "github-published-guides",
@@ -7258,7 +7258,7 @@
       "exam_code": "META-COMMUNITY",
       "title": "Meta Community Management",
       "official_url": "https://business-auth.facebook.com/business/learn/certification",
-      "status": "retirement-announced",
+      "status": "retired",
       "source_id": "meta-seed-meta-community",
       "reference": {
         "section": "references",
@@ -7271,10 +7271,10 @@
         "kind": "certification"
       },
       "retirement_date": "2026-12-31",
-      "retirement_scope": "600-101 registration closes on this date; credential not offered afterward",
+      "retirement_scope": "600-101 registration closed December 31, 2026; credential no longer offered afterward",
       "retirement_source_url": "https://business.facebook.com/business/learn/certification/exams/600-101-exam",
       "lifecycle": {
-        "checked_on": "2026-12-31",
+        "checked_on": "2027-01-01",
         "source_urls": [
           "https://business.facebook.com/business/learn/certification/exams/600-101-exam"
         ]

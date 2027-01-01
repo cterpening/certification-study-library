@@ -1809,7 +1809,7 @@
   },
   "meta": {
     "catalog": "https://www.facebook.com/business/learn/certification",
-    "scope": "Seven public Blueprint marketing certifications. Specialist badges, including AI and Performance Marketing Specialist, and Coursera certificates are separate. No Llama developer certification established.",
+    "scope": "Seven Blueprint certification entries from the December 20 snapshot, including the subsequently retired 600-101 (issuer closure rechecked January 1, 2027). Specialist badges, including AI and Performance Marketing Specialist, and Coursera certificates are separate. No Llama developer certification established.",
     "items": [
       {
         "title": "Meta Digital Marketing Associate",
@@ -1858,12 +1858,12 @@
       },
       {
         "title": "Meta Community Management",
-        "code": null,
+        "code": "600-101",
         "group": "Skill-based",
-        "status": "listed",
-        "url": "https://www.facebook.com/business/learn/certification",
+        "status": "retired",
+        "url": "https://business.facebook.com/business/learn/certification/exams/600-101-exam",
         "guide_code": "META-COMMUNITY",
-        "review_note": "Limited guide from public role/skill summary; full objectives and exam contract are not claimed."
+        "review_note": "Historical learning reference only: Meta announced registration closure December 31, 2026 and no credential afterward; source rechecked January 1, 2027. Distinct Coursera certificate not a confirmed equivalent. No full objective map claimed."
       },
       {
         "title": "Meta Business Marketing Strategy",

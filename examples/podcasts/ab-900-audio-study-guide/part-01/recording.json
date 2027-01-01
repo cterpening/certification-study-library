@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "ab-900-audio-study-guide.mp3",
   "mp3_sha256": "3388e58a1eba28863f28c2081dca167028cbe14710730a6ce3f6ccd4441cc952",
-  "package_manifest_sha256": "33dcb9a63d7031fc18f1ae8737e5f0b5cc0cce84e70d94088297fdefb673ca19",
+  "package_manifest_sha256": "b525ce60aca33df839b7bbdc0687ad92c93970cf82a093e5222ffb9609cee8ae",
   "script_sha256": "83a88d87deb6fbe61367ac6ca63bb2af342e9d36224742b8960bcda7b0f18fe2",
   "transcript_sha256": "bbb217fe997134001fa436e326a31a7155dbced68b462f112413f1aa511d06fe",
   "duration_seconds": 660.6415,
@@ -99,9 +99,9 @@
     "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
   },
   "catalog_reconciliation": {
-    "date": "2026-12-31",
-    "original_package_manifest_sha256": "6d2f5efb5a5acbc02823c8c18aabacb2e5d65c4b6ad3d2b207d76f868a24b6fd",
-    "scope": "SAP Joule credential catalog and source metadata only. Exact study artifacts, regenerated script and transcript, and MP3/audio-check hashes verified unchanged; no new listening or human review."
+    "date": "2027-01-01",
+    "original_package_manifest_sha256": "33dcb9a63d7031fc18f1ae8737e5f0b5cc0cce84e70d94088297fdefb673ca19",
+    "scope": "Meta Community Management lifecycle metadata only. Exact study artifacts, regenerated script and transcript, and MP3/audio-check hashes verified unchanged; no new listening or human review."
   },
   "az401_catalog_reconciliation": {
     "date": "2026-12-30",
