@@ -60,6 +60,55 @@ This is an original planning exercise based on the public journey topics. It doe
 - [ ] I can trace information ownership and evidence in a supplier review scenario.
 - [ ] I can separate performance, risk, and reporting questions.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The exact [issuer credential](https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-supplier-management) and linked public learning journey were opened. SAP directs candidates to a Learning Hub subscription including exam attempts and SAP Universal ID with a secondary email. Signed-in booking, individual entitlement, practice systems and assessment execution were not verified. Learning preparation is not a separate mandatory examination prerequisite. The linked journey states no learning prerequisites. Qualification and engagement risk are distinct public learning concepts, not additional exam objectives.
+
+### One supplier, different qualification and risk scopes
+
+In a fictional manufacturing organization, Supplier M is registered centrally. It is qualified for bearings sold in North America, but the company begins purchasing electronic components in Europe. A registration record alone does not establish qualification for this specific commodity/region combination. Obtain applicable requirements, evidence, review owner and date, and decide whether a new qualification is needed. Separate this decision from engagement risk on an individual project. A quality-control certification with a valid expiry can be relevant qualification evidence; a historical 98% on-time delivery rate is performance evidence; a new unresolved ownership or jurisdictional risk alert is risk evidence. Do not combine these into a misleading single approval flag.
+
+For the North America bearings review, synthetic data shows 47 of 50 deliveries on time (94%), three late; in another category it shows 18 of 20 (90%). Report denominators, time windows and commodity/region. Combining gives 65/70 ≈ 92.9% only if scopes and delivery definitions are comparable and the combined view is purposeful. The [SAP qualification lesson](https://learning.sap.com/courses/sap-ariba-supplier-management-supplier-lifecycle-management/understanding-supplier-qualification-process) supports separating scoped supplier qualification from risk assessment; no actual scoring workflow or current configuration was executed. Confirm supplier profile source, evidence expiry, accountable reviewer and downstream handoff before marking the outcome approved.
+
+**Terms to review:** registration, supplier profile, qualification scope, commodity, region, preferred supplier, performance observation, engagement risk, evidence expiry.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled assessment items. The cases illustrate public role and learning context; they do not establish hidden examination tasks.
+
+1. Supplier M is registered and qualified for bearings in North America. What should the team verify before sourcing electronic components in Europe?
+
+    **Answer:** Verify qualification scope for the new commodity, region and relevant department; apply current evidence/review rules and separately assess engagement-specific risk.
+
+2. How do registration, qualification and a preferred-supplier designation differ?
+
+    **Answer:** Registration establishes supplier information; qualification evaluates suitability for a defined scope; preferred designation supports purchasing preference within applicable rules. None implies universal authorization.
+
+3. Does a valid qualification guarantee a specific new engagement is low risk?
+
+    **Answer:** No. Risk assessment considers exposure of the particular proposed engagement and controls; check it independently from qualification status.
+
+4. 47 of 50 deliveries are on time. Calculate the observed performance rate and state two necessary report qualifiers.
+
+    **Answer:** 94%; specify period, delivery definition, scope/category/region and actual count or denominator.
+
+5. A risk alert concerns an ownership change, but last quarter's delivery score is excellent. Should the alert be dismissed?
+
+    **Answer:** No. Performance and risk answer different questions. Investigate dated risk evidence through the authorized review process.
+
+6. A qualification certificate expires during a new sourcing project. Which review actions preserve decision quality?
+
+    **Answer:** Check current status, validity period, affected scope, renewal evidence and owner; route to the defined qualification/risk authority and record any approved exception.
+
+7. Two categories have 47/50 and 18/20 on-time deliveries; when is the pooled 65/70 rate meaningful?
+
+    **Answer:** Only when definitions, periods and grouping meaning are comparable; keep underlying segment metrics and denominators visible to avoid hiding variation.
+
+8. An implementation team finds a lesson referring to classic supplier-management processes. What must they establish before applying its configuration in a next-generation tenant?
+
+    **Answer:** Verify current product architecture, feature flags/entitlements, local operating model, role/configuration requirements and official release documentation; do not infer migration equivalence.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

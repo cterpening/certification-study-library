@@ -99791,11 +99791,11 @@
       "authority_class": 1,
       "source_type": "exam-blueprint",
       "access_model": "public",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-31",
       "supported_exams": [
         "SAP-LCNC"
       ],
-      "notes": "Page lists Process Automation (100%) and announces C_LCNC_2601 as under development, planned H2 2026; launch is unconfirmed. Assessment contract and scope are limited to visible page text; booking was not checked."
+      "notes": "Page lists Process Automation (100%). SAP announces C_LCNC retirement on January 26, 2027 and recommends C_DEVJS (Joule Studio Developer). The earlier C_LCNC_2601 plan is historical; its public launch or equivalence is not established. C_DEVJS explicitly distinguishes itself from the free-voucher C_JSD exam. Signed-in booking is unverified."
     },
     {
       "id": "sap-leanix-ai-agent-legacy",

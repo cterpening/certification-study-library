@@ -13,9 +13,11 @@ upcoming_change_checked: 2026-12-23
 
 # ZDXA Zscaler Digital Experience Administrator Study Guide
 
-> **Independent AI-assisted resource — review required.** The [official ZDXA blueprint](https://www.zscaler.com/resources/brochures/zdxa-exam-blueprint.pdf) defines the published scope. Zscaler's [certification page](https://www.zscaler.com/zscaler-academy/digital-experience-administrator) and 2026 [candidate handbook](https://www.zscaler.com/it/resources/brochures/certification-candidate-handbook-2026.pdf) are authoritative for program information. This guide uses public material checked December 23, 2026. All scenarios are original practice, not recalled exam items.
+> **Independent AI-assisted resource — review required.** The [official ZDXA blueprint](https://www.zscaler.com/resources/brochures/zdxa-exam-blueprint.pdf) defines the published scope. Zscaler's [certification page](https://www.zscaler.com/zscaler-academy/digital-experience-administrator) and 2026 [candidate handbook](https://www.zscaler.com/it/resources/brochures/certification-candidate-handbook-2026.pdf) are authoritative for program information. Original public material was checked December 23, 2026; see the targeted December 31 scope recheck below. All scenarios are original practice, not recalled exam items.
 
 The currently linked [blueprint](https://www.zscaler.com/resources/brochures/zdxa-exam-blueprint.pdf) describes a 60-question, 90-minute professional exam and four weighted areas. The handbook says EDU-310 eLearning and lab are recommended, not mandatory prerequisites, since February 1, 2026. The detailed ZDXA study guide has a different published domain map and older prerequisite/delivery wording; see the scope note below. Use the candidate's current exam account and the latest blueprint when preparing.
+
+**December 31, 2026 — source recheck:** The current two-page [exam blueprint](https://www.zscaler.com/resources/brochures/zdxa-exam-blueprint.pdf) was readable through the [Academy credential page](https://www.zscaler.com/zscaler-academy/digital-experience-administrator) and supports the four-area scope. The [2026 candidate handbook (p. 4)](https://www.zscaler.com/resources/brochures/certification-candidate-handbook-2026.pdf#page=4) supports the updated training/scheduling policy. Preserve the older study-guide discrepancy; account-specific booking and exact availability were not tested. This targeted public recheck is not a full formal source gate or a new review date.
 
 **VERIFY CURRENT:** ZDX scores, probes, diagnostics, integrations and dashboards depend on available services, role, subscription, client version and configuration. Telemetry and diagnostic data can contain sensitive user, device, application or network information. Follow organizational access, consent, retention and incident-handling rules.
 
@@ -83,6 +85,10 @@ Review administrative authentication settings and align them with the organizati
 This is a synthetic-data tabletop; no Zscaler tenant, live diagnostic, customer telemetry or product workflow was accessed. Review a mock incident table with timestamps, user/site, application, device health, Web Probe result, Cloud Path result, ISP segment and hosted-probe outcome. Identify the smallest affected group, state two competing causes, and list the observation that would distinguish them. Finish with a least-privilege alert and a privacy-safe evidence-sharing note.
 
 **Expected reasoning:** Keep each vantage point visible, compare equivalent time windows, and avoid declaring root cause from the score alone. A remediation should follow the evidence and have an owner and validation step.
+
+## Additional applied example
+
+A fictional enterprise sees digital-experience scores decline for the HQ cohort at 11:20 while remote workers and a hosted probe remain stable. Endpoint resource measurements are normal; the office Web Probe is lower, and Cloud Path suggests a change in an ISP segment. First scope the affected population and matching time windows. Compare affected and unaffected HQ devices, before/after path observations, and client/application dependencies; a site-path explanation is a hypothesis, not a proven cause. An aggregate score, isolated path change or healthy hosted probe by itself cannot establish root cause. Escalate evidence with the appropriate owner and privacy controls; no production probes or scripts were run.
 
 ## Knowledge checks
 

@@ -4025,7 +4025,7 @@
         "group": "Business Technology Platform",
         "status": "listed",
         "guide_code": "SAP-LCNC",
-        "scope_note": "Checked 2026-12-23. SAP currently lists 3h system-based assessment, 83% pass, with Process Automation at 100%. The page also says successor C_LCNC_2601 is under development and planned H2 2026; that target has elapsed but current page still presents C_LCNC. Resolve lifecycle/successor identity before asserting bookability or applying this map to a successor."
+        "scope_note": "Checked 2026-12-31. SAP lists 3h system-based assessment, 83% pass, Process Automation 100%. SAP announces C_LCNC retirement on January 26, 2027 and recommends C_DEVJS (Joule Studio Developer). The earlier C_LCNC_2601 plan is historical; its public launch or equivalence is not established. C_DEVJS explicitly distinguishes itself from the free-voucher C_JSD exam. Signed-in booking is unverified."
       },
       {
         "title": "SAP Certified - SAP Business AI Platform Administrator",

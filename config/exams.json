@@ -10282,15 +10282,15 @@
       "vendor_id": "sap",
       "title": "SAP Certified – SAP Build Developer (C_LCNC)",
       "level": "intermediate",
-      "status": "active",
+      "status": "changing",
       "study_guide_url": "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build",
       "guide_path": "guides/SAP-LCNC-sap-build-developer.md",
       "blueprint_last_checked": "2026-12-24",
-      "upcoming_change_status": "unverified",
-      "upcoming_change_checked": "2026-12-24",
+      "upcoming_change_status": "retirement-announced",
+      "upcoming_change_checked": "2026-12-31",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
-      "study_prerequisites": "Journey prerequisites link to Exploring SAP Business Technology Platform and Experiencing End-To-End SAP Build; these are learning-path prerequisites, not exam eligibility."
+      "study_prerequisites": "Journey prerequisites link to Exploring SAP Business Technology Platform and Experiencing End-To-End SAP Build; these are learning-path prerequisites, not exam eligibility. SAP announces C_LCNC retirement on January 26, 2027 and recommends C_DEVJS (Joule Studio Developer). The earlier C_LCNC_2601 plan is historical; its public launch or equivalence is not established. C_DEVJS explicitly distinguishes itself from the free-voucher C_JSD exam. Signed-in booking is unverified."
     },
     {
       "code": "SAP-LIXAI",

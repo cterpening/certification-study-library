@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-24
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the topic labels below, but not detailed task statements. Use these labels as the current public scope map; do not infer hidden objectives or exam tasks. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-specialist-sap-bw-4hana-delta).
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
+**Access and prerequisites — VERIFY CURRENT.** SAP directs candidates to a Learning Hub subscription including exam attempts and SAP Universal ID with a secondary email. Signed-in booking, individual entitlement, practice systems and assessment execution were not verified. Learning preparation is not a separate mandatory examination prerequisite.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** System Based, 3h, 70%. SAP publishes the three weighted groups below, without detailed task statements; verify the current issuer page before booking.
+**Issuer-reported assessment format (public page rechecked December 31, 2026):** System Based, 3h, 70%. SAP publishes the three weighted groups below, without detailed task statements; verify the current issuer page before booking.
 
 ## Public topic map
 
@@ -71,6 +71,55 @@ On paper, model a BW/4HANA data flow from source to report and introduce one lat
 4. Which claims in your notes depend on the current release, edition, or partner provisioning?
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
+
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The exact [issuer credential](https://learning.sap.com/certifications/sap-certified-specialist-sap-bw-4hana-delta) and linked public learning journey were opened. SAP directs candidates to a Learning Hub subscription including exam attempts and SAP Universal ID with a secondary email. Signed-in booking, individual entitlement, practice systems and assessment execution were not verified. Learning preparation is not a separate mandatory examination prerequisite. The current page confirms the existing three weighted groups, system-based format in English, three hours and 70% pass score. The linked journey assumes existing SAP BW skills as preparation.
+
+### Lifecycle classification and delta reconciliation
+
+Consider a fictional sales-detail data warehouse with three source rows: order A 120 USD, B 90 USD and C 40 USD. Prior control total is 250 USD. A subsequent source change modifies B to 95 USD, adds D 25 USD and cancels C (assuming the source provides authorized after-image/cancellation semantics for this exercise). Expected target total is 120 + 95 + 25 = 240 USD, with three active orders. Blindly adding B's new amount without replacing/correcting its previous value produces double counting. Validate the extraction/change semantics, target keys, activation and downstream report before committing a correction. Stamp synthetic reconciliation with source period, currency and cancellation definition.
+
+Distinguish transformation rules (derive a target date key or normalize a code) from the data transfer process defining selection and transfer behavior. Study dependency order, status and evidence using [SAP's transformation and DTP lesson](https://learning.sap.com/courses/implementing-a-data-warehouse-using-sap-bw-4hana/creating-transformations-and-data-transfer-processes_f772de2b-15ca-41ae-993d-da2e00e748b3); no live data transfer attempted. For archived historical sales, classify hotter/cooler periods by query latency, retention and usage before considering DTO. Measure query behavior and reconciliation after moving a partition; do not assume storage temperature changes its business meaning or automatically permits deletion.
+
+**Terms to review:** DataStore Object (advanced), transformation, Data Transfer Process, delta, active record, cancellation, partition, data temperature, DTO, reconciliation.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled assessment items. The cases illustrate public role and learning context; they do not establish hidden examination tasks.
+
+1. Source order A is 120, B becomes 95, C is canceled and D is added at 25. The earlier B value was 90. Under the after-image active-order assumptions, what target total should the report show?
+
+    **Answer:** 240 USD = 120 + 95 + 25; the active-order count is three, with C excluded under the stated cancellation semantics.
+
+2. What is the consequence of treating B's after-image as an additional active order?
+
+    **Answer:** B would appear twice or inflate totals. Use correct keys and supported delta semantics; investigate duplicate loads before replay.
+
+3. Where should a rule translating an input organization code to a standardized target value be reasoned about: transformation mapping or transfer schedule?
+
+    **Answer:** The transformation controls the meaning/mapping of target fields; transfer selection and execution behavior are separate DTP concerns.
+
+4. Why is the extraction mode or delta boundary relevant when replaying a failed run?
+
+    **Answer:** It determines what change set was processed. Replaying the wrong range or mode can omit or duplicate changes; reconcile source and target before an authorized restart.
+
+5. A completed transfer run counts all rows but a report shows old values. Which downstream validation steps matter?
+
+    **Answer:** Validate target update/activation, downstream dependencies and query filters/refresh, plus business-key samples/control totals. Transfer success alone does not establish report freshness.
+
+6. Historical sales are seldom accessed but remain legally retained. Does cooler data classification imply it may be deleted?
+
+    **Answer:** No. Data temperature is a placement/access consideration, distinct from retention, legal hold and deletion policies.
+
+7. A DTO placement changes only some older partitions. How should the consultant demonstrate the report remains reliable?
+
+    **Answer:** Use the same reference period and query filters before/after, reconcile record counts and business totals, assess actual latency and verify retention and supported placement.
+
+8. The journey names ODP and HANA remote connections. What evidence determines whether either is appropriate for a concrete source-to-target design?
+
+    **Answer:** Source capabilities, release/architecture support, extraction versus access needs, freshness, integration and recovery evidence. A journey title is not a deployment guarantee.
 
 ## Key terms and phrases
 

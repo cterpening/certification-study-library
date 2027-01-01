@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-23
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-process-data-analyst-sap-signavio-1).
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
+**Access and prerequisites — VERIFY CURRENT.** SAP directs candidates to a Learning Hub subscription including exam attempts and SAP Universal ID with a secondary email. Signed-in booking, individual entitlement, practice systems and assessment execution were not verified. Learning preparation is not a separate mandatory examination prerequisite.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** No topic map; Scenario Based, 2h, 50%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (public page rechecked December 31, 2026):** No topic map; Scenario Based, 2h, 50%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -40,7 +40,7 @@ Process analysis starts with an event log whose rows describe activity events. F
 
 Write a process question before looking for a pattern. Example: “Where do approved purchase requests spend the most time before an order is issued?” Define a start event, end event, population and measure. Then compare the observed paths and durations, check whether exceptional cases or missing events change the result, and record a counter-explanation. A difference in event-log duration is an observation; it does not establish why the delay occurred.
 
-The [Analyzing Business Processes with SAP Signavio Solutions journey](https://learning.sap.com/learning-journeys/run-business-processes-with-sap-signavio-solutions) is official preparation and is listed as 9 hours 41 minutes / 10 units in the researched course listing. Treat its content as learning material, not a public exam map.
+The [Analyzing Business Processes with SAP Signavio Solutions journey](https://learning.sap.com/learning-journeys/run-business-processes-with-sap-signavio-solutions) is official preparation. The separate [course](https://learning.sap.com/courses/analyzing-business-processes-with-sap-signavio-solutions) is 9 hours 41 minutes / 10 units; a complete journey runtime was not established. Treat its content as learning material, not a public exam map.
 
 ### Validate a process hypothesis
 
@@ -66,6 +66,55 @@ This is an original analysis exercise using synthetic data, not a recalled exam 
 4. Which claims in your notes depend on the current release, edition, or partner provisioning?
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
+
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The exact [issuer credential](https://learning.sap.com/certifications/sap-certified-associate-process-data-analyst-sap-signavio-1) and linked public learning journey were opened. SAP directs candidates to a Learning Hub subscription including exam attempts and SAP Universal ID with a secondary email. Signed-in booking, individual entitlement, practice systems and assessment execution were not verified. Learning preparation is not a separate mandatory examination prerequisite. The linked journey lists no learning prerequisites. The course, not the entire journey, is 9h41m across 10 units.
+
+### Denominator, cohort and conformance evidence
+
+A process analyst studies a fictional service-return flow. In the same 20-case cohort, 16 cases have both opening and closing events, four remain open, and two of the 16 completed cases show a second quality inspection. Thus observed reinspection among completed cases is 2/16 = 12.5%, while observed reinspection in the entire current cohort is 2/20 = 10%; the second figure may change as open returns progress. A report should label numerator, denominator, cohort dates, current completion condition and the meaning of reinspection. Duration measures using completed cases omit still-open cases, which may be the longest-running ones. Use a separate backlog view for those open cases instead of assigning them zero duration.
+
+A process owner supplies the intended model with approval before refund. One observed trace shows refund before recorded approval. Investigate whether source timestamps, event semantics, approval variants, or data completeness account for the observation before recommending a change. [SAP's conformance lesson](https://learning.sap.com/courses/analyzing-business-processes-with-sap-signavio-solutions/analyzing-process-conformance_edfc8858-28cc-4c50-8dbd-5f35ad337e03) supports using model-versus-observed comparisons; this is synthetic reasoning, not a product-run result. Distinguish a deviation from a demonstrated policy breach. Agree with the process owner on an improvement experiment and a stable comparison metric.
+
+**Terms to review:** cohort, denominator, incomplete case, reinspection rate, conformance, trace, backlog aging, selection bias.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled assessment items. The cases illustrate public role and learning context; they do not establish hidden examination tasks.
+
+1. A report shows two reinspection cases among sixteen completed returns and twenty total returns. What completed-case reinspection rate should be shown?
+
+    **Answer:** 2 divided by 16 = 12.5%, labeled as the completed-return cohort; disclose the four open cases and avoid presenting this as the final rate for all twenty.
+
+2. Why should the four open returns not be assigned a zero end-to-end duration?
+
+    **Answer:** They have an opening event but no observed end; zero would understate duration. Track current age separately using a defined as-of timestamp.
+
+3. A dashboard shows shorter lead times after a filter removes all pending cases. Is that sufficient evidence of an operational improvement?
+
+    **Answer:** No; the population changed. Compare like-for-like cohorts, backlog age and completion rates, and verify the reason for the filter.
+
+4. Three observed traces omit a required approval. What different interpretations should be investigated before escalating?
+
+    **Answer:** Missing source events or timestamps, a legitimate exception, or actual noncompliance. Inspect the decision record and validate the current model with the process owner.
+
+5. A quality-inspection event occurs twice because two physical inspections were necessary. Should the analyst automatically delete the second event during cleansing?
+
+    **Answer:** No; distinguish legitimate repeated activity from ingestion duplication using original event identity and source records. Preserve true rework.
+
+6. One country uses a different refund process due to an approved legal requirement. How should a conformance comparison handle this?
+
+    **Answer:** Compare against the correct approved model/variant for the country and time period; distinguish authorized exceptions from uncontrolled deviations.
+
+7. A proposed automation removes a review step. Which evidence will show whether quality or compliance deteriorates as throughput improves?
+
+    **Answer:** Success measures must include both time and adverse outcomes such as reinspection, disputed refunds, policy exceptions and approval findings; use comparable before/after cohorts.
+
+8. Why should the analyst version the model and metric definitions when comparing this month's process performance to last month's?
+
+    **Answer:** A changed model or metric definition can change the apparent rate independently of operations. Version and reconcile definitions before attributing the trend to improvement.
 
 ## Key terms and phrases
 

@@ -13,11 +13,11 @@
   "objective_path": "data/objective-snapshots/ab-900-official-objectives.txt",
   "content_path": "data/study-content/ab-900-audio-study-guide.json",
   "input_fingerprints": {
-    "config/exams.json": "6fe30df21c2fbd531e90fed68b3d14f810312cf64fc71dec1c15e99be33cbfe0",
+    "config/exams.json": "7392a0bac52b20fe7c4c07e7832a1eb98a562771842301ceaf4b5a9d39d5880c",
     "data/objective-snapshots/ab-900-official-objectives.txt": "018108511a1adc2906066d50ff9d8a3459e702b1b61f4e973653d6d75ed591ba",
     "data/objective-snapshots/ab-900-official-status.json": "60a9791bd471ef3a8b134c72653039291e1a19a4cc3b6063deb095efc809b16d",
     "data/source-health.json": "f6f083c2a4c478eced67176861847c56da4913df77fb3d54361b3583a7d7ffbd",
-    "data/sources.json": "1acf48a4406aa629b5f859cf828e205930da08dd4fa17860da39f79b6a8bf4e3",
+    "data/sources.json": "dca39888a1cc3cd632510d937e6c61dbe250b102d337e782649d6a1c4e25036f",
     "data/study-content/ab-900-audio-study-guide.json": "d5301da73663207c8121c27f6aef046f78c14fcdbd52c9000b8b82cd7f1b408d",
     "guides/AB-900-microsoft-365-copilot-agent-administration-fundamentals.md": "e416b16ef4fea1242c1b92686e1b466842ed2a14453eec215cfc90477a2a2922"
   },
