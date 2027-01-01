@@ -23,6 +23,8 @@ SAP lists one scenario-based assessment activity, two hours, and a 60% pass scor
 
 The recommended learning journey describes core components and architecture, configuration and implementation, integration, governance, catalogs, workflows, deployment practices, and scenario-based preparation. Treat those as journey topics rather than an official weighted exam map. [Implementing SAP Ariba Procurement](https://learning.sap.com/learning-journeys/implementing-sap-ariba-procurement)
 
+**Public evidence follow-up (2026-12-31):** The [current SAP credential](https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-procurement) and [exact issuer-linked Ariba Procurement learning journey](https://learning.sap.com/learning-journeys/implementing-sap-ariba-procurement) were opened. SAP lists one two-hour scenario-based assessment activity, 60% passing score, and a Learning Hub subscription including exam attempts with SAP Universal ID and a secondary email. Roleplay language choices vary; the public recorded-video option lists English. No public weighted or task-level map or objective revision date was exposed, and actual account access and booking were not verified. The journey covers core components, configuration, integration, governance, catalogs, workflows and deployment; these are learning topics, not an objective map.
+
 ## Public preparation map
 
 | Journey cue | Study task |
@@ -49,12 +51,57 @@ Use a fictional purchase request for a standard office item. Describe the design
 
 This is an original design exercise around the public journey topics. It does not assert a specific Ariba Procurement configuration or approval sequence.
 
-## Knowledge checks and readiness
+## Applied learning — connect purchasing control to fulfillment and payment
 
-1. Does SAP publish a weighted C_ARP2P task list on the public page? — No.
-2. What is the status of the journey subjects in this guide? — They are public learning cues, not confirmed exam domains or weights.
-3. Why record the owner and evidence for each design decision? — It makes governance and validation explicit without assuming a product workflow.
-4. What must be checked before applying a configuration idea? — Current first-party product documentation and customer-specific requirements.
+A fictional manufacturing team requests 30 safety helmets from an approved catalog at $40 each; expected amount is $1,200. Company policy (invented) adds Finance review above $1,000 and requires a purchasing specialist to evaluate non-catalog requests. The PR represents the requested expenditure and must be approved before the resulting order; price or commodity changes can alter the appropriate approval process. [SAP approval lesson](https://learning.sap.com/courses/sap-ariba-procurement-overview/understanding-approvals_a96013ec-4add-446a-92cc-15281839e296) and [Guided Buying requisition lesson](https://learning.sap.com/courses/sap-ariba-procurement-overview-1/exploring-catalog-requisition-in-guided-buying) provide this conceptual boundary.
+
+The supplier fulfills 25 helmets now and five later but invoices all 30 immediately. The fictional buyer uses three-way validation. Accepted receipt value is 25 × $40 = $1,000; five helmets ($200) currently lack receipt evidence. The original invoice remains an audit artifact. A reconciliation document allows controlled resolution of its discrepancy. Test a full receipt, partial receipt, wrong unit price and missing/incomplete identifier; the resulting policy exception treatment is configured, not predetermined. [Invoice Reconciliation](https://learning.sap.com/courses/sap-ariba-procurement-overview/invoice-reconciliation_f6626dc3-c731-4428-8c8e-329e18936f24) documents original invoice preservation and discrepancy reconciliation.
+
+After approved reconciliation, ERP payment request and remittance visibility are separate evidence. Do not infer cash payment from a PR approval, purchase order, receipt or reconciliation approval alone. [PO lifecycle lesson](https://learning.sap.com/courses/managing-purchase-orders-in-sap-ariba-buying-and-invoicing/define-the-purchase-order-lifecycle) traces typical handoffs. Use synthetic examples only, validate product generation/tenant specific catalog types, workflow conditions and payment integration before actual setup.
+
+**Role-specific terms to recall:** Guided Buying, catalog, ad hoc requisition, PR, PO, receipt, invoice, reconciliation, payment request, remittance.
+
+## Scenario checks and exam distinctions
+
+The first eight questions are new, original study exercises based on the public role and product-learning context, not SAP assessment items. Previously authored role-specific checks follow where applicable.
+
+1. Should the 30 × $40 request reach Finance under the fictional approval rule?
+    **Answer:** Yes. The total is $1,200, exceeding the invented $1,000 threshold.
+
+2. Why is an ad hoc non-catalog item a separate review condition?
+    **Answer:** It may lack approved catalog product/price/supplier information and the fictional organization requires specialized review. Exact rules are customer-dependent.
+
+3. Does PR approval establish that the supplier delivered the goods?
+    **Answer:** No. PR approval authorizes the procurement request; fulfillment and receiving evidence are later boundaries.
+
+4. What receipt-backed value is documented for the 25 delivered helmets?
+    **Answer:** $1,000, from 25 × $40.
+
+5. How much of the $1,200 invoice currently lacks receipt evidence under the hypothetical policy?
+    **Answer:** $200 for five units.
+
+6. Why preserve the original supplier invoice when resolving the variance?
+    **Answer:** Keep supplier's actual submission and audit history intact; handle discrepancies through controlled reconciliation.
+
+7. Which document should be examined when reconciling the difference between ordered, delivered and invoiced quantities?
+    **Answer:** Compare PO, receipt and the original invoice in the reconciliation workflow; use documented quantity and price, not just one document.
+
+8. Does an approved reconciliation prove the supplier's bank account was credited?
+    **Answer:** No. Payment request/ERP processing and actual remittance are separate outcomes requiring evidence.
+
+9. Does SAP publish a weighted C_ARP2P task list on the public page?
+    **Answer:** No.
+
+10. What is the status of the journey subjects in this guide?
+    **Answer:** They are public learning cues, not confirmed exam domains or weights.
+
+11. Why record the owner and evidence for each design decision?
+    **Answer:** It makes governance and validation explicit without assuming a product workflow.
+
+12. What must be checked before applying a configuration idea?
+    **Answer:** Current first-party product documentation and customer-specific requirements.
+
+## Readiness checklist
 
 - [ ] I can separate the credential's broad public description from the learning journey's study cues.
 - [ ] I can reason about components, catalogs, workflows, governance, and integrations without inventing product behavior.

@@ -23,6 +23,8 @@ SAP lists one scenario-based assessment activity, two hours, and a 60% pass scor
 
 The recommended learning journey is titled **Configuring SAP Business Network Supply Chain Collaboration**. SAP describes it as configuration and administration of base modules for consultants, technical leads, and others involved in deployment or administration. The public journey page did not expose the full unit outline during this check. [Learning journey](https://learning.sap.com/learning-journeys/configuring-sap-business-network-supply-chain-collaboration)
 
+**Public evidence follow-up (2026-12-31):** The [current SAP credential](https://learning.sap.com/certifications/sap-certified-associate-sap-business-network-supply-chain-collaboration) and [exact issuer-linked Business Network Supply Chain Collaboration learning journey](https://learning.sap.com/learning-journeys/configuring-sap-business-network-supply-chain-collaboration) were opened. SAP lists one two-hour scenario-based assessment activity, 60% passing score, and a Learning Hub subscription including exam attempts with SAP Universal ID and a secondary email. Roleplay language choices vary; the public recorded-video option lists English. No public weighted or task-level map or objective revision date was exposed, and actual account access and booking were not verified. The journey covers configuring and administering collaboration base modules; these are learning topics, not an objective map.
+
 ## Public preparation map
 
 | Public cue | Preparation focus |
@@ -48,12 +50,55 @@ Imagine a buyer and supplier need to coordinate a change that affects an order. 
 
 The scenario is a generic collaboration exercise, not a claim that a particular order-change function or message is available in SAP Business Network Supply Chain.
 
-## Knowledge checks and readiness
+## Applied learning — separate supplier promises, shipment and receipt
 
-1. What does the public learning journey establish? — It addresses configuration and administration of base modules for deployment or administration roles.
-2. Does that establish the C_ARSCC task list? — No; SAP publishes no weighted or task-level outline on the reviewed credential page.
-3. What should be recorded for each party in a collaboration scenario? — Its decision, needed information, owner, and observable confirmation.
-4. Where should you verify a product-specific message or module? — In a readable, current first-party SAP product reference.
+A hypothetical buyer orders 500 electronic connectors due on March 10. The supplier submits a confirmation that 450 can arrive on March 10 and 50 on March 17. This confirmation is the supplier's response to the PO; it reports a deviation but does not itself prove the buyer agreed to a changed contract. The buyer's fictional collaboration policy permits at most a 5% shortfall on the original date without extra review. The original-date shortfall is 50/500 = 10%, so the synthetic exception requires review. [SAP Business Network configuration lesson](https://learning.sap.com/courses/sap-ariba-supply-chain-collaboration-core-configuration-and-administration/configuring-sap-business-network_bf6a19fc-7885-45eb-ae39-ccc7638824ad) supports configurable deviation tolerances and rules, not this example's threshold. Verify actual rule configuration (including whether exceptions may be submitted for review or are prevented).
+
+The supplier later sends an advance ship notice for 450 parts. Warehouse records show only 442 accepted at arrival and eight quarantined. Connect the PO line, confirmed delivery plan, shipment notice, and goods receipt; the ASN predicts or communicates shipment, not physical acceptance. The accepted quantity is 442, not the confirmed/announced 450. If the invoice uses 450, investigate mismatch and buyer-approved disposition rather than update receipts just to match. [Purchase Order Collaboration flow](https://learning.sap.com/courses/sap-business-network-supply-chain-collaboration-purchase-order-collaboration-features-and-functions/explaining-the-high-level-business-process-flow-for-purchase-order-collaboration_c8b3d066-23be-40aa-a4cd-68ad75e89d74) describes the document roles. Maintain buyer/supplier ownership, exact line IDs, policy version and dates; verify actual installed modules, integration and customer-specific rules before implementation.
+
+**Role-specific terms to recall:** buyer PO, order confirmation, deviation, tolerance, buyer review, advance ship notice, goods receipt, physical acceptance, supplier invoice, line reconciliation.
+
+## Scenario checks and exam distinctions
+
+The first eight questions are new, original study exercises based on the public role and product-learning context, not SAP assessment items. Previously authored role-specific checks follow where applicable.
+
+1. What shortfall in quantity occurs on the original March 10 date?
+    **Answer:** 50 units.
+
+2. What percent shortfall is this relative to the contractual quantity of 500?
+    **Answer:** 10% (50/500 × 100).
+
+3. Does the example exceed the fictional 5% no-extra-review threshold?
+    **Answer:** Yes. A 10% shortfall exceeds the stated threshold. Actual SAP behavior depends on configured transaction rules.
+
+4. Is an order confirmation equivalent to a buyer-approved contract modification?
+    **Answer:** No. It expresses the supplier's fulfillment plan/deviation. Buyer approval or change control is a distinct condition.
+
+5. An ASN announces 450 connectors. Is 450 established as the physically accepted quantity?
+    **Answer:** No. A ship notice communicates shipment, not verified received/accepted goods.
+
+6. Why distinguish the 442 accepted and eight quarantined quantities instead of assuming usable stock of 450?
+    **Answer:** Only 442 have acceptance evidence in this synthetic case; quarantined stock has different disposition and may not be available for use.
+
+7. A supplier invoice requests all 450. What documents and policy should the buyer reconcile before possible acceptance?
+    **Answer:** Align PO and its approved changes, supplier confirmation, ASN, actual receipt/acceptance, invoice and buyer discrepancy handling.
+
+8. Does this original PO collaboration example establish that every SAP Business Network module and rule is covered by the C_ARSCC assessment?
+    **Answer:** No. It develops role-based learning grounded in a public feature lesson. Detailed exam objectives and exact module coverage remain unavailable.
+
+9. What does the public learning journey establish?
+    **Answer:** It addresses configuration and administration of base modules for deployment or administration roles.
+
+10. Does that establish the C_ARSCC task list?
+    **Answer:** No; SAP publishes no weighted or task-level outline on the reviewed credential page.
+
+11. What should be recorded for each party in a collaboration scenario?
+    **Answer:** Its decision, needed information, owner, and observable confirmation.
+
+12. Where should you verify a product-specific message or module?
+    **Answer:** In a readable, current first-party SAP product reference.
+
+## Readiness checklist
 
 - [ ] I can describe the public learning journey's broad role and configuration cues.
 - [ ] I can map the parties, decisions, information, and confirmation evidence in a scenario.

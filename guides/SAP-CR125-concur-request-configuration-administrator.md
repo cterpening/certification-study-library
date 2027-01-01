@@ -13,7 +13,7 @@ upcoming_change_checked: 2026-12-24
 
 # SAP-CR125 SAP Certified – Configuration Administrator – Concur Request Professional Edition (C_CR125) Study Guide
 
-## Current public scope check (2026-12-23)
+## Current public scope check (2026-12-31)
 
 Configure and manage Concur Request Professional Edition. No weighted objective map/date. Contract: 60%, scenario-based, 2 hours. Page permission and partner delivery statements are operational caveats, not exam prerequisites. SAP Go to exam required login, so appointment availability and regional seats were not verified. No objective revision date was displayed. Learning journeys are preparation resources, not exam blueprints. [Official credential page](https://learning.sap.com/certifications/sap-certified-configuration-administrator-concur-request-professional-edition)
 
@@ -25,9 +25,11 @@ Configure and manage Concur Request Professional Edition. No weighted objective 
 
 **VERIFY CURRENT — exam and access.** SAP lists one scenario-based assessment activity, two hours, and a 60% pass score; language varies by format. SAP describes a Learning Hub subscription with exam attempts and SAP Universal ID. The booking route was login-gated. Partner delivery authorization and post-certification site permissions are separate from stated exam prerequisites. [Official C_CR125 page](https://learning.sap.com/certifications/sap-certified-configuration-administrator-concur-request-professional-edition)
 
+**Public evidence follow-up (2026-12-31):** The [current SAP credential](https://learning.sap.com/certifications/sap-certified-configuration-administrator-concur-request-professional-edition) and [exact issuer-linked Request Professional learning journey](https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-administrator-in-concur-request-professional-edition) were opened. SAP lists one two-hour scenario-based assessment activity, 60% passing score, and a Learning Hub subscription including exam attempts with SAP Universal ID and a secondary email. Roleplay language choices vary; the public recorded-video option lists English. No public weighted or task-level map or objective revision date was exposed, and actual account access and booking were not verified. The recommended journey covers creating, managing and approving requests, including travel segments, expected expenses and approval workflows. It recommends the Expense consultant journey and lists Support Accreditation for learning preparation; these are not established formal exam eligibility requirements.
+
 ## Public scope and administration boundary
 
-The official About description covers configuring and managing Concur Request Professional Edition as a project-team contributor. It does not publish task-level objectives. A local SAP learning record names request configuration and management; that record is context, not a blueprint.
+The official About description covers configuring and managing Concur Request Professional Edition as a project-team contributor. It does not publish task-level objectives. The [directly linked Request Professional journey](https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-administrator-in-concur-request-professional-edition) describes request creation, management and approval. The Expense consultant journey and Support Accreditation provide preparation context, not an established exam prerequisite or blueprint.
 
 SAP's Request Professional Edition administration reference describes a workflow configuration sequence: create approval statuses if needed, copy a workflow, modify steps/rules, and assign the workflow to a policy. That procedure is versioned (`2026_09` in the captured page). Use it as an example and confirm the current release before executing. [Configuration Steps](https://help.sap.com/docs/concur-request/concur-request-professional-edition-administration-guides/configuration-steps-3241f1596f341014879cefa2448390e3)
 
@@ -47,13 +49,58 @@ A fictional company wants requests above a set amount to reach a second approver
 
 No Concur tenant was accessed and no live approval workflow was configured.
 
-## Knowledge checks and readiness
+## Applied learning — authorization of estimates rather than approval of actual charges
 
-1. What is the documented high-level configuration sequence? — Create statuses if needed, copy a workflow, update steps/rules, then assign it to a policy.
-2. Why confirm workflow assignment after editing steps? — The policy must use the intended workflow for the change to affect its requests.
-3. Is Authorized Approval a known exam objective? — No; it is a documented feature example, but no public task-level objective list is available.
-4. Are unrestricted Request admin permissions an exam prerequisite? — No such prerequisite was stated; the page describes permission requests after certification.
-5. Can Concur Expense configuration procedures be substituted? — No. Request and Expense have separate product administration references and scopes.
+A fictional department requests pre-authorization for a conference trip: airfare $420, hotel $350 and registration $180 = $950 estimated. The company allows travel segments and expected non-travel expenses within its travel-request policy; for a separate non-travel authorization request, only expected expenses are needed. Its locally invented rule routes estimates greater than $800 to a second approval. The policy must be connected to the intended workflow and relevant forms, segment choices and expected expense types. [SAP's Request policy lesson](https://learning.sap.com/courses/integrating-concur-request-with-concur-expense-professional-configuration/working-with-request-policies_bbc68584-3099-4553-b382-4e2729b139af) describes those configuration areas. [SAP's Request policy example](https://learning.sap.com/courses/integrating-concur-request-with-concur-expense-professional-configuration/configuring-request-policies_ffa6e820-8613-4b2c-97fb-2cbf6fdb9932) illustrates distinct request types.
+
+Check that $950 follows the intended approval path, that $800 exactly is treated according to the fictional greater-than rule, and that a non-travel purchase never exposes an inappropriate travel-segment form. If an integrated Expense report ultimately contains $1,020 of actual expense, the $70 difference requires review against the configured company rules; the previous $950 request is neither a receipt nor automatic approval of $1,020. Compare policy association, actual workflow evidence and permitted integration behavior before correcting routing. Use synthetic data and do not open a live request or modify approvals.
+
+**Role-specific terms to recall:** Request policy, travel segment, expected expense, authorization request, estimate, actual expense, assigned workflow, approval status, threshold, integration.
+
+## Scenario checks and exam distinctions
+
+The first eight questions are new, original study exercises based on the public role and product-learning context, not SAP assessment items. Previously authored role-specific checks follow where applicable.
+
+1. What is the estimated total from $420 airfare, $350 lodging and $180 registration?
+    **Answer:** $950.
+
+2. Under the fictional greater-than $800 rule, which approval path should $950 take?
+    **Answer:** It should follow the configured extra approval because $950 is higher than $800.
+
+3. How should the exact $800 case be treated in this specific rule example?
+    **Answer:** Exactly $800 does not meet the provided greater-than condition; verify the implemented condition actually matches this rule.
+
+4. A non-travel office-supply request incorrectly displays airfare entry. What would you review first?
+    **Answer:** Review the Request type, policy's segment/expense choices and applicable forms rather than changing the user's permission broadly.
+
+5. The workflow exists and its threshold is correct, but new requests never reach the second approver. What dependency may be wrong?
+    **Answer:** Check the request's actual policy-to-workflow assignment and any approval condition or routing owner.
+
+6. Actual expense is $1,020 and the approved estimate $950. Does Request approval establish the final amount is payable?
+    **Answer:** No. The difference is $70 and the actual expense needs its own required validation/approval according to current company policy and integration.
+
+7. Why compare the relevant expected-expense type with its entry form and policy?
+    **Answer:** The type establishes the business category; the form captures appropriate data and depends on configuration and permitted context.
+
+8. Is the recommended Expense learning journey proof of an exam prerequisite for C_CR125?
+    **Answer:** No. The issuer-linked journey describes that preparation recommendation; it does not establish mandatory assessment eligibility.
+
+9. What is the documented high-level configuration sequence?
+    **Answer:** Create statuses if needed, copy a workflow, update steps/rules, then assign it to a policy.
+
+10. Why confirm workflow assignment after editing steps?
+    **Answer:** The policy must use the intended workflow for the change to affect its requests.
+
+11. Is Authorized Approval a known exam objective?
+    **Answer:** No; it is a documented feature example, but no public task-level objective list is available.
+
+12. Are unrestricted Request admin permissions an exam prerequisite?
+    **Answer:** No such prerequisite was stated; the page describes permission requests after certification.
+
+13. Can Concur Expense configuration procedures be substituted?
+    **Answer:** No. Request and Expense have separate product administration references and scopes.
+
+## Readiness checklist
 
 - [ ] I can trace a Request policy to its assigned workflow and approval rules.
 - [ ] I can explain a route failure using configuration evidence rather than changing roles blindly.

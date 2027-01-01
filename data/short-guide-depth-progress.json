@@ -513,9 +513,9 @@
       "vendor_id": "sap",
       "code": "C_CI325",
       "guide_path": "guides/SAP-C_CI325-sap-certified-configuration-consultant-concur-invoice-professional-edition.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public SAP credential, exact linked journey and role-specific official lessons checked; worked examples and eight original scenario checks added. No public weighted/task-level map, signed-in booking or full source gate claimed."
     },
     {
       "vendor_id": "sap",
@@ -529,9 +529,9 @@
       "vendor_id": "sap",
       "code": "C_CT325",
       "guide_path": "guides/SAP-C_CT325-sap-certified-configuration-consultant-legacy-concur-travel-professional-edition.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public SAP credential, exact linked journey and role-specific official lessons checked; worked examples and eight original scenario checks added. No public weighted/task-level map, signed-in booking or full source gate claimed."
     },
     {
       "vendor_id": "sap",
@@ -809,33 +809,33 @@
       "vendor_id": "sap",
       "code": "SAP-ARCIG",
       "guide_path": "guides/SAP-ARCIG-sap-managed-gateway-spend-network.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public SAP credential, exact linked journey and role-specific official lessons checked; worked examples and eight original scenario checks added. No public weighted/task-level map, signed-in booking or full source gate claimed."
     },
     {
       "vendor_id": "sap",
       "code": "SAP-ARCON",
       "guide_path": "guides/SAP-ARCON-sap-ariba-contracts-implementation-consultant.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public SAP credential, exact linked journey and role-specific official lessons checked; worked examples and eight original scenario checks added. No public weighted/task-level map, signed-in booking or full source gate claimed."
     },
     {
       "vendor_id": "sap",
       "code": "SAP-ARP2P",
       "guide_path": "guides/SAP-ARP2P-sap-ariba-procurement-implementation-consultant.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public SAP credential, exact linked journey and role-specific official lessons checked; worked examples and eight original scenario checks added. No public weighted/task-level map, signed-in booking or full source gate claimed."
     },
     {
       "vendor_id": "sap",
       "code": "SAP-ARSCC",
       "guide_path": "guides/SAP-ARSCC-sap-business-network-supply-chain.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public SAP credential, exact linked journey and role-specific official lessons checked; worked examples and eight original scenario checks added. No public weighted/task-level map, signed-in booking or full source gate claimed."
     },
     {
       "vendor_id": "sap",
@@ -865,17 +865,17 @@
       "vendor_id": "sap",
       "code": "SAP-CE325",
       "guide_path": "guides/SAP-CE325-concur-expense-configuration-consultant.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public SAP credential, exact linked journey and role-specific official lessons checked; worked examples and eight original scenario checks added. No public weighted/task-level map, signed-in booking or full source gate claimed."
     },
     {
       "vendor_id": "sap",
       "code": "SAP-CR125",
       "guide_path": "guides/SAP-CR125-concur-request-configuration-administrator.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public SAP credential, exact linked journey and role-specific official lessons checked; worked examples and eight original scenario checks added. No public weighted/task-level map, signed-in booking or full source gate claimed."
     },
     {
       "vendor_id": "sap",
@@ -897,17 +897,17 @@
       "vendor_id": "sap",
       "code": "SAP-TFG51",
       "guide_path": "guides/SAP-TFG51-sap-fieldglass-contingent-workforce-management.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public SAP credential, exact linked journey and role-specific official lessons checked; worked examples and eight original scenario checks added. No public weighted/task-level map, signed-in booking or full source gate claimed."
     },
     {
       "vendor_id": "sap",
       "code": "SAP-TFG61",
       "guide_path": "guides/SAP-TFG61-sap-fieldglass-services-procurement.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public SAP credential, exact linked journey and role-specific official lessons checked; worked examples and eight original scenario checks added. No public weighted/task-level map, signed-in booking or full source gate claimed."
     }
   ]
 }
