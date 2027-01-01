@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-24
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management).
 
-**Access and prerequisites — VERIFY CURRENT.** SAP says on the [credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management) that only registered SAP partner consultants receive provisioning rights after certification. This is a solution-access restriction, not an exam eligibility condition. The same issuer page says the next version is expected around mid-June 2027; this is a future forecast, not an effective exam change. Recheck the issuer page before relying on these details.
+**Access and prerequisites — VERIFY CURRENT (December 31, 2026 public-page recheck).** The [official credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management) directs candidates to a Learning Hub subscription covering exam attempts, SAP Universal ID with a secondary email, and a check of the available attempts. Training prerequisites belong to the indicated journey or course; they are not automatically mandatory exam prerequisites. Signed-in exam booking, account entitlements and practice-system access were not verified. SAP also reserves solution Provisioning for certified registered SAP partner consultants; certification alone does not confer Provisioning, and this solution-access boundary is distinct from exam access. SAP forecasts the next exam version around mid-June 2027; this is not an effective exam change today. The Time journey lists Employee Central Core and the Academy lists THR80 and THR81 as learning prerequisites.
 
-**Issuer-reported assessment format (page checked December 24, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 31, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -55,6 +55,53 @@ For a synthetic worker, record a scheduled shift, a missing clock-out and a subm
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The [exact SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-time-and-workforce-management) and its linked official Learning Journey were readable. The current page describes several AI-guided roleplay languages and English-only recorded video; verify available delivery in the candidate account. No detailed weighted public exam map was shown; the applied learning below supports role preparation only. Formal guide review date and source gate remain unchanged.
+
+Time Off manages absence/entitlement context; timesheets hold working-time entries and valuation derives results according to configured policy. A time account can be valid for one whole year while monthly rules post earned entitlement during that year. The account's validity is not its accrual interval. See [Accrual Rules](https://learning.sap.com/courses/sap-successfactors-time-and-workforce-management-academy/configuring-basic-accrual-rules_d28061f2-4daf-45c1-9c03-e2edff3e8314). [Time valuation](https://learning.sap.com/courses/sap-successfactors-time-and-workforce-management-academy/introducing-time-valuation-and-valuation-types_d7be388e-f083-413e-a3ba-ad9bb0b030bf) separates recorded hours from calculated categories that support payroll.
+
+Paper example: an annual fictional account starts at zero, accrues eight hours at each completed month, and has a confirmed 12-hour deduction after three months. With no other adjustments, expected balance is 24−12 = 12 hours. A second synthetic test uses a deliberately simplified daily policy: up to eight hours regular, additional hours overtime. A valid approved 10-hour entry yields eight regular plus two overtime hours. If an effective-dated policy changes the overtime threshold to nine hours next week, the same 10-hour entry under that later rule yields nine regular and one overtime. These are illustrative assumptions, not universal employment or SAP default rules. If a missing punch leaves recorded time incomplete, don't invent the elapsed time; hold and resolve with the authorized worker/manager.
+
+Trace period, employee time profile and policy validity, recorded input, approved correction, valuation output, and payroll receipt. Use expected versus observed results in a permitted environment. Check localization, labor agreement, absence rules and integration release; no system access.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. These support the known public role or topic map and do not imply hidden exam scope.
+
+1. Can an annual time account have monthly accrual postings?
+
+    **Answer:** Yes. Account creation/validity and frequency of earning/posting accrual are distinct settings.
+
+2. What is the fictional three-month balance after the 12-hour absence?
+
+    **Answer:** Twelve hours: 3 × 8 − 12 = 12, under the stated conditions.
+
+3. Under the first sample threshold, how are ten hours classified?
+
+    **Answer:** Eight regular and two overtime hours under the fictional daily threshold.
+
+4. Which rule should apply if the threshold change is effective next week, but today's time was recorded before the cutover?
+
+    **Answer:** Use the applicable rule for the recorded work period under the configured effective-date and recalculation rules; in the fictional example, ten hours before the cutover remain eight regular and two overtime, not the later nine-plus-one.
+
+5. Does a recorded ten-hour entry establish that overtime has been approved and accepted by payroll?
+
+    **Answer:** No. Verify applicable policy, valuation, approval and payroll integration/result separately.
+
+6. A scheduled shift lacks a clock-out entry. What should the reviewer do first?
+
+    **Answer:** Identify the missing record, obtain the authorized correction and preserve its approval and evidence rather than invent times.
+
+7. An approved correction made after submission is not reflected downstream. What evidence distinguishes a valuation problem from an integration issue?
+
+    **Answer:** Compare the corrected source record, valuation output and approval timing with downstream transfer/receipt and error evidence.
+
+8. Is the THR81 training prerequisite an automatic exam prerequisite or permission to provision a Time tenant?
+
+    **Answer:** No; the linked learning path's prerequisites, assessment entitlement and registered partner provisioning are separate.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -69,6 +116,12 @@ For a synthetic worker, record a scheduled shift, a missing clock-out and a subm
 | Provisioning | Access to configure or deliver a solution; SAP may restrict it separately from earning a credential. |
 | Prerequisite | An issuer-stated condition for taking an exam or receiving access; distinguish it from recommended experience. |
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
+| Time account | A balance container for a defined entitlement and validity period. |
+| Accrual | An entitlement posted according to the configured amount and cadence. |
+| Recorded time | Entered or captured working-time evidence, distinct from a calculated pay category. |
+| Time valuation | Policy-based processing of time inputs into output categories for downstream handling. |
+| Effective date | The date controlling which applicable record or rule is valid. |
+| Payroll handoff | Authorized transfer and reconciliation of the relevant approved time result. |
 
 ## Places to learn
 

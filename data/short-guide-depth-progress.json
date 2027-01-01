@@ -585,17 +585,17 @@
       "vendor_id": "sap",
       "code": "C_IBP",
       "guide_path": "guides/SAP-C_IBP-sap-certified-sap-integrated-business-planning.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current SAP credential and linked public learning sources rechecked; eight original role-specific checks and applied example added. Formal review gate, booking, detailed task-scope and access limitations retained. Reconfirmed published fixed-plus-range weights; retained values without pretending the mixed map is contradictory or the full task list is known."
     },
     {
       "vendor_id": "sap",
       "code": "C_INISR",
       "guide_path": "guides/SAP-C_INISR-sap-certified-implementation-consultant-sap-s-4hana-cloud-public-edition-professional-services.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current SAP credential and linked public learning sources rechecked; eight original role-specific checks and applied example added. Formal review gate, booking, detailed task-scope and access limitations retained. Reconfirmed 64% and two published ranges without a false anomaly; replaced generic study notes and practice with Public Edition project role learning."
     },
     {
       "vendor_id": "sap",
@@ -617,9 +617,9 @@
       "vendor_id": "sap",
       "code": "C_SCMES",
       "guide_path": "guides/SAP-C_SCMES-sap-certified-manufacturing-operations-and-shopfloor-execution-consultant.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current SAP credential and linked public learning sources rechecked; eight original role-specific checks and applied example added. Formal review gate, booking, detailed task-scope and access limitations retained. Replaced generic notes and example with manufacturing execution, quality and synthetic OEE learning; kept local safety/control boundary and Joule learning expectation."
     },
     {
       "vendor_id": "sap",
@@ -729,57 +729,57 @@
       "vendor_id": "sap",
       "code": "C_THR87",
       "guide_path": "guides/SAP-C_THR87-sap-certified-sap-successfactors-variable-pay.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current SAP credential and linked public learning sources rechecked; eight original role-specific checks and applied example added. Formal review gate, booking, detailed task-scope and access limitations retained. Replaced sales-incentive crossover with eligible employee history, weighted goals, bonus targets and proration; preserves the partner provisioning restriction and the lack of a task-level map."
     },
     {
       "vendor_id": "sap",
       "code": "C_THR88",
       "guide_path": "guides/SAP-C_THR88-sap-certified-sap-successfactors-learning.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current SAP credential and linked public learning sources rechecked; eight original role-specific checks and applied example added. Formal review gate, booking, detailed task-scope and access limitations retained."
     },
     {
       "vendor_id": "sap",
       "code": "C_THR92",
       "guide_path": "guides/SAP-C_THR92-sap-certified-sap-successfactors-platform-reporting.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current SAP credential and linked public learning sources rechecked; eight original role-specific checks and applied example added. Formal review gate, booking, detailed task-scope and access limitations retained. Corrected current Reporting journey/academy titles despite their legacy URL; exact credential identity, scope and formal review state preserved."
     },
     {
       "vendor_id": "sap",
       "code": "C_THR94",
       "guide_path": "guides/SAP-C_THR94-sap-certified-sap-successfactors-time-and-workforce-management.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current SAP credential and linked public learning sources rechecked; eight original role-specific checks and applied example added. Formal review gate, booking, detailed task-scope and access limitations retained."
     },
     {
       "vendor_id": "sap",
       "code": "C_THR95",
       "guide_path": "guides/SAP-C_THR95-sap-certified-sap-successfactors-career-development-planning.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current SAP credential and linked public learning sources rechecked; eight original role-specific checks and applied example added. Formal review gate, booking, detailed task-scope and access limitations retained."
     },
     {
       "vendor_id": "sap",
       "code": "C_THR97",
       "guide_path": "guides/SAP-C_THR97-sap-certified-sap-successfactors-onboarding.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current SAP credential and linked public learning sources rechecked; eight original role-specific checks and applied example added. Formal review gate, booking, detailed task-scope and access limitations retained. Separated Employee Central Core journey prerequisite from THR80 academy prerequisite, plus candidate subscription and partner provisioning constraints."
     },
     {
       "vendor_id": "sap",
       "code": "C_WME",
       "guide_path": "guides/SAP-C_WME-sap-certified-walkme-digital-adoption-consultant.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current SAP credential and linked public learning sources rechecked; eight original role-specific checks and applied example added. Formal review gate, booking, detailed task-scope and access limitations retained."
     },
     {
       "vendor_id": "sap",
