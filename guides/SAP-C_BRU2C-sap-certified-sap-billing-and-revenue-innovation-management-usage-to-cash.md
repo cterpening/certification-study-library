@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-24
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the topic labels below, but not detailed task statements. Use these labels as the current public scope map; do not infer hidden objectives or exam tasks. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-billing-and-revenue-innovation-management-usage-to-cash).
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
+**Access and prerequisites — VERIFY CURRENT.** SAP's current public credential page directs candidates to a Learning Hub subscription that includes certification exam attempts, a valid SAP Universal ID with a secondary email, and a technical readiness check. This is exam-access guidance; a Learning Journey prerequisite, recommended experience, product entitlement or partner provisioning requirement does not by itself establish a mandatory exam prerequisite. Individual exam attempts, booking, account entitlement and hands-on environment access were not verified. The linked Learning Journey lists preliminary quote-to-cash business-user preparation.
 
-**Issuer-reported assessment format (page checked December 24, 2026):** System Based, 3h, 61%. SAP publishes the three weighted groups below but no detailed task list; verify the current issuer page before booking.
+**Issuer-reported assessment format (public page rechecked December 31, 2026):** One system-based assessment, 3 hours, 61% pass score, English; public weighted topic groups appear below, but no detailed task list is published. Recheck with SAP; this does not establish live booking.
 
 ## Public topic map
 
@@ -72,6 +72,48 @@ On paper, trace a fictional usage event through customer/contract resolution, bi
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+## Applied learning and worked examples
+
+These are original synthetic role-learning examples, not actual exam items or a promise of undisclosed exam coverage.
+
+A utility-style service has a hypothetical $12 standing fee plus $0.04 per recorded minute. The input for an invoice period contains 1,000 distinct event IDs totaling 8,000 minutes; 980 events totaling 7,900 minutes pass upstream validation and 20 events totaling 100 minutes remain rejected. If the contract allows billing only validated usage, usage charges before taxes and discounts total $316 and the separately stated standing fee gives $328. The full unvalidated usage would imply $320 in variable charges; the $4 difference must appear in an exception register, not silently vanish. Map the approved events into rating/charging, receiving billable items in Convergent Invoicing (CI), then the billing/invoice process and contract account receivables in FI-CA. Distinguish consumed quantities, rate results, billable amounts, grouped billing documents and receivables; counts need not be one-to-one because transactions may be aggregated. Reconcile by keys and financial totals rather than document counts alone. Define a duplicate event/retry case and a rate-period boundary test. The actual rate engine, aggregation, tax, general-ledger summarization and accounting configuration depend on release/scope. [BRIM FI-CA overview](https://learning.sap.com/courses/implementing-sap-financial-contract-accounting/describing-sap-billing-and-revenue-innovation-management-sap-brim-) and [billing and invoicing](https://learning.sap.com/courses/integrating-revenue-accounting-and-reporting-with-sap-brim/billing-and-invoicing).
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. Separate the visible issuer scope from preparation and product behavior.
+
+1. In the conceptual usage-to-cash flow, which process calculates the value of an incoming consumption event before the invoice is prepared?
+
+    **Answer:** Rating/charging determines the applicable charge. Convergent Invoicing receives billable information and builds the billing/invoicing path; FI-CA manages the resulting contract-account receivables and payments.
+
+2. What is the simplified accepted usage charge plus the standing fee in this example?
+
+    **Answer:** $328 = 7,900 × $0.04 + $12, excluding tax, discounts and other rules. The 100 rejected minutes represent a $4 potential usage exception pending resolution.
+
+3. The source has 1,000 usage records, but the invoice has only two lines. Is that alone evidence of loss?
+
+    **Answer:** No. Aggregation may produce fewer lines than source events. Verify the configured grouping, source-event lineage, accepted volume and amounts, and reconcile rejected events.
+
+4. Two events have identical IDs after a source retransmission. How should a consultant investigate before billing the second?
+
+    **Answer:** Identify whether the second is a duplicate, check the approved deduplication or recovery policy and original posting state, then process according to that policy; avoid charging twice without evidence.
+
+5. An event is valid syntactically but references a contract that expired yesterday. What should be examined first?
+
+    **Answer:** The event time and applicable effective contract and account mappings. Don't change pricing or force an expired relationship just to clear an exception.
+
+6. An invoicing document exists, but a payment is not allocated to the intended customer account. Which boundary needs investigation?
+
+    **Answer:** The invoice-to-FI-CA account/payment relationship, including document references, applicable account and payment/reconciliation state. The invoice's existence does not prove cash application.
+
+7. A change in CI grouping leads to more billing documents even though consumption is unchanged. What must a regression test compare?
+
+    **Answer:** Source coverage, grouped document lineage, accepted quantities, charge/invoice totals and expected contract-account effects under the authorized grouping rule.
+
+8. Why compare a sample tariff change across both old and new effective periods?
+
+    **Answer:** It tests correct selection of rate/contract dates and avoids accidentally rerating unrelated historical events. Determine adjustments using the actual approved configuration, not a presumed universal rule.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -89,6 +131,11 @@ On paper, trace a fictional usage event through customer/contract resolution, bi
 | maintenance | A term in SAP's public topic label “Master Data maintenance”; use the linked SAP learning material for the product-specific meaning. |
 | postings | A term in SAP's public topic label “Documents and postings”; use the linked SAP learning material for the product-specific meaning. |
 | customizing | A term in SAP's public topic label “FI-CA/CI customizing”; use the linked SAP learning material for the product-specific meaning. |
+| Consumption item | Information representing usage before it is translated into a relevant rated or billable charge. |
+| Rating | Determining an applicable charge from usage and configured rate rules. |
+| Billable item | Information for downstream billing of an amount or charge. |
+| FI-CA | Financial Contract Accounting for contract-account receivables/payables and related financial processes. |
+| Reconciliation | Comparing quantities, references, amounts and exceptions across handoffs. |
 
 ## Places to learn
 
@@ -105,4 +152,4 @@ No exact public O’Reilly or Pluralsight match surfaced in the bounded catalog 
 
 This is a curated starting point, not a complete list of preparation resources.
 
-**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the official page and add a detailed objective map if SAP publishes one.
+**Review status:** Review required. No exam booking, paid enrollment, partner provisioning, or product lab was performed. Recheck the published weighted map and add task-level objective statements if SAP publishes them.

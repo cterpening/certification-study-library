@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-23
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-business-one).
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
+**Access and prerequisites — VERIFY CURRENT.** SAP's current public credential page directs candidates to a Learning Hub subscription that includes certification exam attempts, a valid SAP Universal ID with a secondary email, and a technical readiness check. This is exam-access guidance; a Learning Journey prerequisite, recommended experience, product entitlement or partner provisioning requirement does not by itself establish a mandatory exam prerequisite. Individual exam attempts, booking, account entitlement and hands-on environment access were not verified. No separate named prior credential was stated on the page reviewed.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** Broad areas implementation, logistics, financials, Web client; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (public page rechecked December 31, 2026):** One scenario-based assessment, 2 hours, 60% pass score; multilingual AI-guided roleplay or English-only recorded video as listed. The role names implementation, logistics, financials and Web client, but no weighted topic map is published. Recheck with SAP; this does not establish live booking.
 
 ## Public role evidence
 
@@ -63,6 +63,48 @@ On paper, configure a fictional distributor's process: receive 20 units of an it
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+## Applied learning and worked examples
+
+These are original synthetic role-learning examples, not actual exam items or a promise of undisclosed exam coverage.
+
+A fictional office-supply distributor begins with 30 units valued under an explicitly hypothetical, constant $20 unit cost. A purchase order for 20 is approved; when 20 units actually arrive, the goods receipt PO raises physical stock to 50. A later sales order commits 8 units; physical stock remains 50 until delivery. Ship 8 units using the documented sales process; on-hand stock becomes 42. Assume perpetual inventory and no tax, fees, returns, opening adjustments or valuation changes. The receipt adds $400 illustrative inventory value, delivery removes $160, leaving $840. The 8-unit sale at $50 each gives a $400 invoice amount, separate from the stock-cost effect; incoming payment is another document/accounting event. Check base/target document references, approval, inventory movements and financial postings according to account determination and localization. In nonperpetual inventory, don't assume the same automatic stock-value posting. No real journal entries or posting formulas were verified in a tenant; actual valuation, Web client feature parity and database/version support must be confirmed. [Sales process](https://learning.sap.com/courses/managing-logistics-in-sap-business-one/running-the-sales-process-in-sap-business-one), [purchasing](https://learning.sap.com/courses/managing-logistics-in-sap-business-one/purchasing-items), [inventory valuation](https://learning.sap.com/courses/managing-logistics-in-sap-business-one/exploring-the-inventory-valuation-methods-in-sap-business-one).
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. Separate the visible issuer scope from preparation and product behavior.
+
+1. What is the difference between an approved purchase order and the subsequent goods receipt PO?
+
+    **Answer:** The purchase order represents the approved procurement commitment; the receipt records goods actually received and affects physical inventory (and inventory-value postings where perpetual inventory applies).
+
+2. After the approved purchase and actual receipt of 20 units, how many units are physically on hand?
+
+    **Answer:** 50, using the 30-unit opening quantity plus the 20 received.
+
+3. A sales order commits eight units but nothing has shipped. How should physical and committed inventory be distinguished?
+
+    **Answer:** On hand remains 50, while eight units are committed; availability calculations may reflect committed or incoming quantities. A sales order does not itself issue stock in this documented sales flow.
+
+4. After delivering the eight units, what is the simplified on-hand quantity and value at the stated constant unit cost?
+
+    **Answer:** 42 units and $840 (42 × $20), under the hypothetical assumptions. Actual valuation method, costs and postings depend on the company setup.
+
+5. In the example, should a $400 invoice be reconciled as $400 of stock cost?
+
+    **Answer:** No. The fictitious selling price yields an invoice amount of $400, while the constant $20 cost of eight shipped units gives $160 removed from stock. Sales and inventory valuation are different measures.
+
+6. Why distinguish a delivery, invoice and incoming payment?
+
+    **Answer:** They represent fulfillment, a billing/receivable event, and settlement respectively. Trace related documents and accounting according to the configured process rather than treating all as one event.
+
+7. A company without perpetual inventory expects automatic stock-value posting at every goods receipt. What's missing in that assumption?
+
+    **Answer:** Inventory valuation/accounting mode. The supported postings differ between perpetual and nonperpetual inventory, so verify the company settings before setting accounting expectations.
+
+8. A Web client workflow or SQL query appears in an older product-version training course. Can that prove it behaves identically on a customer's current HANA-based deployment?
+
+    **Answer:** No. Confirm product version, supported client features, underlying database/schema, permissions and localization before adapting the example; don't copy release-specific steps as current behavior.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -77,6 +119,11 @@ On paper, configure a fictional distributor's process: receive 20 units of an it
 | Provisioning | Access to configure or deliver a solution; SAP may restrict it separately from earning a credential. |
 | Prerequisite | An issuer-stated condition for taking an exam or receiving access; distinguish it from recommended experience. |
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
+| Goods receipt PO | Receipt document recording goods received against procurement. |
+| Committed stock | Quantity allocated to unfulfilled demand; not necessarily physically issued. |
+| Delivery | Fulfillment document recording goods issued to the customer. |
+| A/R invoice | Customer billing and receivable document. |
+| Perpetual inventory | Accounting method that tracks inventory value during relevant inventory transactions. |
 
 ## Places to learn
 Estimated **about 15–30 minutes** to inspect the public journey page and choose modules; this is a planning estimate based on page/module review, not an SAP-published course runtime.

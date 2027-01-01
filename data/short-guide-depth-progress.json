@@ -449,65 +449,65 @@
       "vendor_id": "sap",
       "code": "C_BRSOM",
       "guide_path": "guides/SAP-C_BRSOM-sap-certified-sap-billing-and-revenue-innovation-mgmt-subscription-order-management.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact SAP credential and linked public journey reviewed; original role-specific worked learning and eight scenario checks. Formal review, lab, and individualized access gates remain unchanged."
     },
     {
       "vendor_id": "sap",
       "code": "C_BRU2C",
       "guide_path": "guides/SAP-C_BRU2C-sap-certified-sap-billing-and-revenue-innovation-management-usage-to-cash.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact SAP credential and linked public journey reviewed; original role-specific worked learning and eight scenario checks. Formal review, lab, and individualized access gates remain unchanged."
     },
     {
       "vendor_id": "sap",
       "code": "C_C4H22",
       "guide_path": "guides/SAP-C_C4H22-sap-certified-implementation-consultant-sap-engagement-cloud-emarsys-edition.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact SAP credential and linked public journey reviewed; original role-specific worked learning and eight scenario checks. Formal review, lab, and individualized access gates remain unchanged. Issuer explicitly distinguishes exam access from project experience, which is not required."
     },
     {
       "vendor_id": "sap",
       "code": "C_C4H27",
       "guide_path": "guides/SAP-C_C4H27-sap-certified-implementation-consultant-sap-engagement-cloud-enterprise-edition.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact SAP credential and linked public journey reviewed; original role-specific worked learning and eight scenario checks. Formal review, lab, and individualized access gates remain unchanged. Issuer explicitly distinguishes exam access from project experience, which is not required."
     },
     {
       "vendor_id": "sap",
       "code": "C_C4H47",
       "guide_path": "guides/SAP-C_C4H47-sap-certified-implementation-consultant-sap-sales-cloud-version-2.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact SAP credential and linked public journey reviewed; original role-specific worked learning and eight scenario checks. Formal review, lab, and individualized access gates remain unchanged. Exact current topic labels and literal 58% weight retained."
     },
     {
       "vendor_id": "sap",
       "code": "C_C4H56",
       "guide_path": "guides/SAP-C_C4H56-sap-certified-implementation-consultant-sap-service-cloud-version-2.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact SAP credential and linked public journey reviewed; original role-specific worked learning and eight scenario checks. Formal review, lab, and individualized access gates remain unchanged."
     },
     {
       "vendor_id": "sap",
       "code": "C_C4H63",
       "guide_path": "guides/SAP-C_C4H63-sap-certified-implementation-consultant-sap-customer-data-platform.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact SAP credential and linked public journey reviewed; original role-specific worked learning and eight scenario checks. Formal review, lab, and individualized access gates remain unchanged. Newly visible weighted topic map and consultant role wording reconciled; no detailed exam task map."
     },
     {
       "vendor_id": "sap",
       "code": "C_C4HCX",
       "guide_path": "guides/SAP-C_C4HCX-sap-certified-solution-architect-sap-customer-experience.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact SAP credential and linked public journey reviewed; original role-specific worked learning and eight scenario checks. Formal review, lab, and individualized access gates remain unchanged."
     },
     {
       "vendor_id": "sap",
@@ -553,9 +553,9 @@
       "vendor_id": "sap",
       "code": "C_FSM",
       "guide_path": "guides/SAP-C_FSM-sap-certified-sap-field-service-management.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact SAP credential and linked public journey reviewed; original role-specific worked learning and eight scenario checks. Formal review, lab, and individualized access gates remain unchanged."
     },
     {
       "vendor_id": "sap",
@@ -657,9 +657,9 @@
       "vendor_id": "sap",
       "code": "C_TB120",
       "guide_path": "guides/SAP-C_TB120-sap-certified-sap-business-one.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact SAP credential and linked public journey reviewed; original role-specific worked learning and eight scenario checks. Formal review, lab, and individualized access gates remain unchanged."
     },
     {
       "vendor_id": "sap",
