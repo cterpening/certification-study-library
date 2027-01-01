@@ -9,9 +9,9 @@
       "vendor_id": "dell",
       "code": "D-VXR-OE-02",
       "guide_path": "guides/d-vxr-oe-02-dell-vxrail-operate.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Official exam page remains inaccessible directly; indexed objective corroboration and directly read Dell troubleshooting documentation support role-level examples. Formal exam-scope gate remains open."
     },
     {
       "vendor_id": "giac",
@@ -217,17 +217,17 @@
       "vendor_id": "netapp",
       "code": "NS0-015",
       "guide_path": "guides/ns0-015-netapp-certified-implementation-engineer-metrocluster-specialist-study-guide.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current issuer listing NS0-015 conflicts with detail page NS0-014. Added bounded role learning and original questions, not a verified exact objective map."
     },
     {
       "vendor_id": "netapp",
       "code": "NS0-077",
       "guide_path": "guides/ns0-077-netapp-certified-storagegrid-administrator-study-guide.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Public 12.0 training and current 12.1 documentation support role learning, not exact exam map. Clarified ILM first-rule and multiple active-policy distinction."
     },
     {
       "vendor_id": "peoplecert",
@@ -409,41 +409,41 @@
       "vendor_id": "pure-storage",
       "code": "CRP",
       "guide_path": "guides/CRP-everpure-certified-cyber-resilience-professional.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Direct official weighted scope opened; added recovery reasoning exercise and original checks, no full source gate advanced."
     },
     {
       "vendor_id": "pure-storage",
       "code": "FAIS",
       "guide_path": "guides/FAIS-everpure-certified-flasharray-implementation-specialist.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current official weighted objective map newly readable, corrected previously missing weights. Eight authored checks include replacements; formal gate unchanged."
     },
     {
       "vendor_id": "pure-storage",
       "code": "MGS",
       "guide_path": "guides/MGS-everpure-certified-migration-specialist.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current exact official weighted scope opened; 99% issuer total preserved, original role-specific learning."
     },
     {
       "vendor_id": "pure-storage",
       "code": "PAE",
       "guide_path": "guides/PAE-everpure-certified-platform-architect-expert.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact published objective map opened; added design scenarios using measurable conditions and original checks."
     },
     {
       "vendor_id": "pure-storage",
       "code": "PEP",
       "guide_path": "guides/PEP-everpure-certified-portworx-enterprise-professional.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Direct exact objective scope opened; added safe storage/operations examples and original checks."
     },
     {
       "vendor_id": "sap",

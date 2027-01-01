@@ -37,7 +37,7 @@ Use Grid Manager and current product docs to connect observed health to nodes, s
 
 **Topology:** Storage nodes store object data and metadata; gateway services provide client-facing request paths; administration services support management. Check the current [nodes and services model](https://docs.netapp.com/us-en/storagegrid/primer/nodes-and-services.html) and [network requirements](https://docs.netapp.com/us-en/storagegrid/network/general-networking-requirements.html) before diagnosing an endpoint.
 
-**Information lifecycle management:** ILM rules and policies determine object placement, duration and ingest behavior. The active policy is ordered; verify which rule matches and what the placement means before concluding that an object is missing. See [current ILM concepts](https://docs.netapp.com/us-en/storagegrid/primer/using-information-lifecycle-management.html).
+**Information lifecycle management:** ILM rules and policies determine object placement, duration and ingest behavior. Active policies can be ordered sets of rules; current 12.1 product documentation permits multiple active policies. For a given object, identify the assigned policy, evaluate the rules in order, and distinguish object data placement from metadata storage before interpreting an unexpected location. See [current ILM concepts](https://docs.netapp.com/us-en/storagegrid/primer/using-information-lifecycle-management.html).
 
 **S3 and access:** A tenant, S3 user, bucket, key/permission and client endpoint are separate parts of access. A successful DNS or network check does not prove authorization; a valid key does not establish that the request reaches the intended endpoint. Use current API and security references for the installed release. **VERIFY CURRENT** role names and interface behavior.
 
@@ -51,6 +51,49 @@ Use Grid Manager and current product docs to connect observed health to nodes, s
 - Explain how to distinguish a topology/access issue from a service or policy issue in the scenario.
 - State which scope statement is official exam evidence and which comes from course or product documentation.
 - Identify what remains unconfirmed and who could resolve it.
+
+
+## Applied learning and worked example
+
+Grid administrator reviews an active policy with first rule matching tenant Z's regulated archive, second rule matching all large objects, and a final unfiltered default. A fictional tenant Z regulated archive object is also large, so both rules match; the first rule applies, so expected placement follows archive policy, not the size rule. Confirm active policy tag, filter ordering, placement/ingest conditions, and observation time. StorageGRID's product docs distinguish data placement from separately protected metadata and allow more than one active policy; don't assume a single grid-wide policy.
+
+**Evidence boundary (December 31, 2026):** Public 12.0 training and current 12.1 documentation support role learning, not exact exam map. Clarified ILM first-rule and multiple active-policy distinction.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. An S3 client gets a network timeout; another gets a permission error. How do you separate the investigations?
+
+    **Answer:** Timeout: validate endpoint reachability, DNS, listener/network/service health. Authorization: validate identity, credentials, bucket actions and tenant policy.
+
+2. A regulated 12 MB object matches both the first tenant rule and second size rule. Which applies?
+
+    **Answer:** The first matching rule in its active policy, not whichever is more specific or last.
+
+3. Can the last default rule have a filter restricting objects to one tenant?
+
+    **Answer:** No; the default rule covers objects not matched by earlier rules and must be unfiltered.
+
+4. An administrator changes an ILM data placement rule expecting to relocate all object metadata with it. Is this correct?
+
+    **Answer:** No; object metadata has separate storage/protection behavior; ILM controls object data placement.
+
+5. An object is accepted during a site outage but not immediately in the final intended location. Does that alone prove data loss?
+
+    **Answer:** No; ingest behavior can allow interim placement when final placement is temporarily unavailable. Check the rule, protection copies, placement progress and system health.
+
+6. A client receives HTTP responses at a gateway endpoint but has access denied. Should the grid admin change the network design?
+
+    **Answer:** Not without evidence; confirm endpoint target, tenant user permissions, credentials and bucket policy independently.
+
+7. Why separate Grid Manager administration from Tenant Manager access?
+
+    **Answer:** Grid-level infrastructure and individual tenant resources are different trust and ownership boundaries; grant only required scope.
+
+8. Can StorageGRID 12.0 course topics and 12.1 docs be presented as exact NS0-077 tested objectives?
+
+    **Answer:** No; they support professional preparation only. Obtain official exam blueprint to establish exact scope, version and weights.
 
 ## Key terms and phrases
 

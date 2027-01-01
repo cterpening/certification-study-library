@@ -56,6 +56,49 @@ For each task family on the detail page, state the prerequisite, current referen
 - State which scope statement is official exam evidence and which comes from course or product documentation.
 - Identify what remains unconfirmed and who could resolve it.
 
+
+## Applied learning and worked example
+
+Team plans an FC-to-IP architecture change while an existing synchronous MetroCluster is protecting workloads. Inventory source and target topology and versions, site interconnects, switches and bridges, supported hardware/release relationships, health on both sides, recovery ownership and approved transition procedure. NetApp documents FC-to-IP conversion as distinct from ONTAP upgrades; do not improvise or assume transferability of FC procedures.
+
+**Evidence boundary (December 31, 2026):** Current issuer listing NS0-015 conflicts with detail page NS0-014. Added bounded role learning and original questions, not a verified exact objective map. Sources: [INSIGHT 2026 list](https://www.netapp.com/insight/certification/).
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. Why distinguish MetroCluster from a nightly off-site copy?
+
+    **Answer:** MetroCluster combines clustering and synchronous replication for availability; delayed copies may have different recovery points and don't by themselves provide cluster continuity.
+
+2. A design proposes reusing FC switch and bridge instructions for an IP deployment. What is wrong?
+
+    **Answer:** The network architecture and supported components differ; select the official IP procedure for the exact released topology.
+
+3. What prerequisite evidence is needed before a conversion?
+
+    **Answer:** Supported source/target release, complete hardware/topology inventory, transport/interconnect dependencies, both sites' health, protection state, change window and recovery plan.
+
+4. A planning document labels Mediator as a universal MetroCluster component. How would you review it?
+
+    **Answer:** The current product documentation presents Mediator installation specifically for MetroCluster IP; validate the selected deployment type and release before requiring it.
+
+5. During a site-link problem one site reports healthy local storage. Does it prove the complete protection relationship is healthy?
+
+    **Answer:** No; compare site and interconnect health, replication state, time and service impact on both sides.
+
+6. Why keep a planned switchover test distinct from an automatic fault response?
+
+    **Answer:** Its trigger, authorization and expected service state differ; define the controlled test and documented healing/switchback validation.
+
+7. A customer wants to add nodes and upgrade ONTAP simultaneously. What planning distinction matters?
+
+    **Answer:** Expansion, software upgrade and architecture conversion have separate supported procedures; confirm valid sequence and hold conditions before combining actions.
+
+8. Does the catalog's NS0-015 listing prove the older NS0-014 detail page objectives apply exactly?
+
+    **Answer:** No. Product docs support role learning and the detail page supplies named topic families; issuer confirmation is needed to resolve code/prerequisite alignment.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

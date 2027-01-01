@@ -27,7 +27,7 @@ upcoming_change_checked: 2026-12-24
 | [Virtualization](#domain-4) | 13% | Migration strategies and configuration for virtual environments. |
 | [Methodology](#domain-5) | 15% | Discovery, analysis, planning, design, preparation and execution. |
 
-**Weight note:** The displayed issuer weights do not total 100% (FBSS 105%; MGS 99%). Figures are retained as published and not normalized; verify with Everpure.
+**Weight note:** The displayed issuer weights total 99%, not 100%. Figures are retained as published and not normalized; verify with Everpure.
 
 ## Study guide
 
@@ -94,6 +94,49 @@ Use a pilot to validate assumptions, then group waves by dependency and rollback
 **Failure mode:** scheduling by volume alone while overlooking shared identity or application dependencies.
 
 **Self-check:** Name the evidence that would show the issue is resolved, the responsible owner and one current product-version detail to verify. This is a conceptual exercise; no product procedure was executed.
+
+
+## Applied learning and worked example
+
+Fictional 10 TB online data set (decimal TB), sustained measured transfer 100 MB/s. Ignoring changes and overhead, lower bound = 10,000,000 MB / 100 MB/s = 100,000 seconds = ~27.8 h. If data changes at 20 MB/s during transfer, simplified catch-up net 80 MB/s gives ~34.7 h; not a guaranteed finish time. Use pilot measurements, identity/permissions sample, app acceptance and agreed rollback checkpoint.
+
+**Evidence boundary (December 31, 2026):** Current exact official weighted scope opened; 99% issuer total preserved, original role-specific learning.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. Why might a block copy succeed while the host still cannot mount the target?
+
+    **Answer:** Confirm host identity, fabric/multipath, presentation, device discovery and filesystem/volume consistency.
+
+2. An SMB migration shows matching file counts and byte totals, but users can't access files; what's next?
+
+    **Answer:** Compare source/target identities, ACLs, inheritance and representative access tests, not just contents.
+
+3. Object transfer misses multiple versions of a key. What inventory is needed?
+
+    **Answer:** Source and target versioning, identifiers, permissions, transfer semantics, logs and expected delete/version behavior.
+
+4. A successful ping occurs between storage endpoints but SAN I/O paths are intermittent. Does it prove the FC fabric healthy?
+
+    **Answer:** No; examine actual storage transport, zoning/path state, host and array mapping, counters and event timeline.
+
+5. What does 10 TB at 100 MB/s imply for the best-case copy time?
+
+    **Answer:** About 27.8 h (decimal units), excluding overhead and ongoing changed data; use measured pilots to revise.
+
+6. VM compute moves successfully but its target datastore is not protected. Has migration acceptance passed?
+
+    **Answer:** No; validate workload data, storage placement, recovery policy, connectivity and application health.
+
+7. Two databases depend on a shared transactional service. Why group their waves carefully?
+
+    **Answer:** Independent cutovers may violate shared consistency or rollback assumptions; plan dependency order and application-owner acceptance.
+
+8. A pilot fails the access-control acceptance test. Should you start the next wave because throughput is excellent?
+
+    **Answer:** No; diagnose and fix semantic/authorization mismatch, revalidate pilot and agree rollback before expansion.
 
 ## Key terms and phrases
 

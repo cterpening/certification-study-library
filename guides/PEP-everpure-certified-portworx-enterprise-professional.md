@@ -80,6 +80,49 @@ Correlate Kubernetes events, Portworx state, capacity and logs. Start with read-
 
 **Self-check:** Name the evidence that would show the issue is resolved, the responsible owner and one current product-version detail to verify. This is a conceptual exercise; no product procedure was executed.
 
+
+## Applied learning and worked example
+
+Synthetic cluster has three independent eligible storage nodes, a workload requests a 100 GiB logical volume and three replicas. Simplified raw replica allocation is 300 GiB before metadata, overhead, reserve, compression and snapshots; cannot equate requested size to actual available capacity or guarantee three distinct site failures. With only two eligible nodes, strict placement may be unsatisfiable; inspect scheduling/provisioning events and topology before redesign.
+
+**Evidence boundary (December 31, 2026):** Direct exact objective scope opened; added safe storage/operations examples and original checks. Sources: [current StorageClass reference](https://docs.portworx.com/portworx-enterprise/reference/storageclass), [storage pool concepts](https://docs.portworx.com/portworx-enterprise/concepts/storage-pools).
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. Operator pods are Running but StorageNode status reports unavailable storage. Is installation accepted?
+
+    **Answer:** No; verify storage cluster health/quorum and representative volume provisioning, not only pod lifecycle.
+
+2. Air-gapped nodes cannot pull images. What should pre-install planning establish?
+
+    **Answer:** Compatible offline artifacts/mirror, dependencies, supported release, credentials, network reachability, resource and device readiness.
+
+3. PVC is Bound and app pods are rescheduled onto several hosts; multiple writers fail. What should be compared?
+
+    **Answer:** Application concurrency requirements, access mode, StorageClass/provisioner behavior, mount support and actual identity/placement.
+
+4. A 100 GiB volume requests 3 replicas; what capacity should you plan in the simple model?
+
+    **Answer:** 300 GiB replica space before other overhead or optimizations; verify actual eligible capacity and failure domains.
+
+5. Deleting a PVC with reclaimPolicy Retain means what at the policy level?
+
+    **Answer:** Released storage is retained instead of automatically deleted; verify actual workflow and ownership for final cleanup and recovery.
+
+6. A high priority_io tier did not deliver expected bandwidth. Why?
+
+    **Answer:** Tier expresses a provisioning preference and isn't a guarantee of runtime throughput; measure pool, device, network and application bottlenecks.
+
+7. A replicated volume has all copies in a common failure domain. What's the limitation?
+
+    **Answer:** Copy count alone doesn't establish site/rack isolation. Validate actual placement and support against recovery goals.
+
+8. A rising pool utilization chart coincides with slow stateful workloads. Should you restart storage components?
+
+    **Answer:** Not based on this alone; correlate PVC events, volume placement, pool/node/device metrics and logs, then choose a supported approved action.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
