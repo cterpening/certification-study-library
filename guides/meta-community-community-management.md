@@ -7,17 +7,17 @@ generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
 last_verified: 2026-12-23
-upcoming_change_status: retirement-announced
-upcoming_change_checked: 2026-12-31
+upcoming_change_status: none-announced
+upcoming_change_checked: 2027-01-01
 ---
 
 # Meta Community Management Study Guide
 
-> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** This local library key is not an issuer exam code. Confirm the exact current certification title and exam route with Meta.
+> **Independent AI-assisted resource — HUMAN REVIEW PENDING.** This local library key is not an issuer exam code. Historical learning reference for the retired issuer exam 600-101; confirm any existing credential or renewal arrangements with Meta.
 
 **Scope limit:** Meta’s public certification catalog gives role/skill summaries and says courses, study guides and practice tests may be available. This map is limited to the visible summary; no full weighted objective map or exam contract is claimed.
 
-**Retirement notice (issuer checked December 31, 2026):** The [official 600-101 page](https://business.facebook.com/business/learn/certification/exams/600-101-exam) states registration closes December 31, 2026, and no certification exam is offered after that date. Existing candidates should confirm individual arrangements with Meta. Its separately listed Coursera Community Management Professional Certificate is a distinct learning credential, not a confirmed equivalent replacement. The guide remains an historical learning reference; no new exam-preparation depth is claimed.
+**Retired credential (issuer closure rechecked 2027-01-01):** The [official 600-101 page](https://business.facebook.com/business/learn/certification/exams/600-101-exam) announced registration closure on December 31, 2026 and that the certification would no longer be offered afterward. The announced date has passed. Existing credential holders should confirm individual validity and any renewal arrangements with Meta. Its separately listed Coursera Community Management Professional Certificate is a distinct learning credential, not a confirmed equivalent replacement. The guide remains a historical learning reference; no new exam-preparation depth is claimed.
 
 ## Objective map
 

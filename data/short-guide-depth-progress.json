@@ -1,7 +1,7 @@
 {
   "baseline_date": "2026-12-31",
   "baseline_commit": "3834e96449591c75ca9051d87fbff76d21a3db1e",
-  "updated_on": "2026-12-31",
+  "updated_on": "2027-01-01",
   "initial_guides_updated": 116,
   "initial_original_questions_authored": 863,
   "entries": [
@@ -171,7 +171,7 @@
       "guide_path": "guides/meta-community-community-management.md",
       "disposition": "retirement",
       "questions_authored": 0,
-      "note": "Issuer announces last registration December 31, 2026 and no exam offered afterwards. Historical reference retained rather than expanding outgoing exam prep."
+      "note": "Issuer announced last registration December 31, 2026 and no exam afterward; closure date passed and exact notice rechecked January 1, 2027. Historical reference retained rather than expanding outgoing exam prep."
     },
     {
       "vendor_id": "meta",

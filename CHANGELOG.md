@@ -95,6 +95,8 @@
 - December 23, 2026: Reconciled SAP provider indices 40–49 to ten existing limited guides and recorded current role/objective/access evidence. Repaired C_TFG20 Fieldglass lifecycle teaching and C_CPI Integration Suite objective consistency after fresh-context review. Both repaired guides passed final exact-hash fresh review with notes; all ten remain review-required. Provider-path audit is 249/518 linked, with 269 rows still unreviewed. No exam, booking, tenant, product or lab execution is claimed.
 # Changelog
 
+- January 1, 2027: Marked Meta Community Management 600-101 retired after the issuer-announced registration cutoff; preserved its historical guide and distinct course/credential boundary.
+
 - December 31, 2026: Reconciled the C_JSD campaign conclusion and conflicting completion dates, registered its February 1 retirement and added the distinct subscription-route C_DEVJS study guide.
 
 - December 31, 2026: Recorded SAP C_LCNC retirement announced for January 26, 2027 and the issuer’s distinct C_DEVJS alternative; retained current guide scope and formal review metadata.
