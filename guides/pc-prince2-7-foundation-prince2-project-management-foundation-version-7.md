@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-24
 
 **Route:** No prerequisite was captured in this pass. Verify current candidate terms.
 
-**Assessment:** 40 MCQ, 60 minutes, closed book, 60% (verify current page).
+**Assessment:** 60 multiple-choice questions, 60 minutes, closed book, 60% (verify current page).
 
 This is a limited guide based on the public issuer summary. It does not claim a complete weighted syllabus. Confirm current terms and obtain the official learner materials before relying on exact exam coverage.
 
@@ -72,6 +72,49 @@ Practice: distinguish a measured sustainability result from a forecast and state
 
 **Answer checkpoint:** Separate observation from assumption; name the relevant scope boundary, compare the likely trade-off, identify the authorized owner, and state a review or fallback condition.
 
+
+
+## Applied learning and worked example
+
+**Public scope recheck:** Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Current public page confirms 60 questions, 60 minutes, closed book, 60%; prior 40-question wording corrected. Sources: [PRINCE2 Project Management Foundation Version 7](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2-7-foundation-3579), [PeopleCert official edition article](https://www.peoplecert.org/news-and-announcements/2023/Prince2-7-new-chapter), [issuer FAQ](https://www.peoplecert.org/help-and-support/FAQ).
+
+A council is replacing its room-booking application. The delivery team estimates user training and support, migration error rates, hosting cost and response times before proceeding. The project board or other explicitly assigned authority decides whether the revised business case still justifies investment. Project manager coordinates approved work and escalates forecast exceptions rather than change the agreed scope silently. Team leads create outputs that satisfy defined product acceptance criteria; business users supply acceptance and operational feedback. For this fictional project, a two-week stage has an approved maximum extra cost of $5k. A supplier change forecasts $8k additional spend, so escalate it under the agreed tolerance rather than commit the whole cost without approval. A stakeholder demands that staff records be migrated into the test environment; protect privacy through documented data management rules, appropriate permissions and synthetic or approved test data. Use a simple decisions/risk/issue log and targeted communications for a small project, but preserve separation of authority, decision history and quality evidence. Compare hosting providers by operational performance, cost and defined sustainability measure; forecast energy is not measured consumption. People affected by changed work need involvement and training, not only notification. Principles guide decisions, recurring practices cover ongoing management concerns, processes organize activity over the life of the project, and project information provides evidence for decisions. This is an independent scenario; use exact official Version 7 labels from authorized study resources.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. The project has already spent $100k but the benefits are now much smaller. Why is expenditure to date not enough to justify continuation?
+
+    **Answer:** Reassess prospective benefit, remaining cost, risk, constraints and alternatives against the original objective, then obtain a decision from the authorized governing role.
+
+2. Forecast extra cost is $8k against agreed stage tolerance of $5k. What is the safe governance action?
+
+    **Answer:** The forecast is outside allowed variance; report the exception, evidence, choices and impact to the relevant authority before unauthorized extra commitment.
+
+3. How do ongoing management practices differ from lifecycle processes?
+
+    **Answer:** Practices address recurring management responsibilities throughout work; processes coordinate sequences of activities and decisions over the lifecycle. They interact, rather than substitute for one another.
+
+4. A vendor says its application is complete; users cannot complete a representative booking. What evidence is missing?
+
+    **Answer:** Demonstration against user/product acceptance criteria, representative workflow and relevant quality requirements, plus correction and retest where appropriate.
+
+5. Which part of the method is implicated when users resist a changed work process despite technically successful delivery?
+
+    **Answer:** The people dimension, communications, change/adoption and stakeholder participation; involve users and plan training/support.
+
+6. Why should test-data design and permission rules be considered alongside delivery schedule?
+
+    **Answer:** Data access, privacy, provenance and quality affect risk and acceptance; synthetic or permitted data protects users and preserves test validity.
+
+7. A small project proposes deleting all documented approvals as “tailoring.” What is wrong?
+
+    **Answer:** Tailor form and burden to context while retaining necessary governance, accountability, escalation, decision evidence and quality controls.
+
+8. What is the difference between a sustainability forecast and a realized result, and how should it affect review?
+
+    **Answer:** A forecast estimates future performance under assumptions; a realized result is measured with a defined boundary and method. Compare actual evidence with forecast and revise decisions if needed.
 
 ## Key terms and phrases
 

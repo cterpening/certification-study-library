@@ -100,6 +100,49 @@ A portfolio review finds one initiative has strong benefits but consumes scarce 
 
 **Answer checkpoint:** State the baseline and assumptions, compare relevant evidence and dependencies, identify decision authority, then record an owner, review condition and safe next action.
 
+
+## Applied learning and worked example
+
+**Public scope recheck:** Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Sources: [current MoP Practitioner page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-practitioner-2646).
+
+A regional utility must decide whether to continue a customer modernization portfolio after a vendor delay. Initiative A (service accessibility, remaining spend $200k, expected attributable annual benefit $400k) needs 8 specialist-weeks; B (billing correction, $300k, benefit $500k) needs 12; C (shared integration dependency, $100k, benefit enables both) needs 6. Only $400k and 16 specialist-weeks remain before the customer-service deadline. C plus A uses $300k and 14 specialist-weeks; C plus B uses $400k and 18 specialist-weeks, which exceeds current specialist capacity by two. C plus A is the feasible near-term option on these estimates, but challenge assumption quality, legal obligations and why C is critical. Check whether B can be safely phased or capacity added with a realistic cost and utilization estimate. Assess implications for overlapping customers and avoid double counting the same savings in A and B. The portfolio board authorizes revised components and exposure while individual teams update delivery plans. Assign each business benefit owner, review at the next vendor milestone, retain the rejected option and its trigger, and communicate consequences to operational owners. Sunk expenditure should not determine forward value.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. Which package fits both the original cost and specialist capacity limits?
+
+    **Answer:** C plus A costs $300k and needs 14 specialist-weeks. C plus B requires 18, exceeding capacity despite meeting cost.
+
+2. A sponsor proposes C plus B because its forecast benefit is greater. What evidence must the portfolio board request?
+
+    **Answer:** Confirm the two-week capacity gap, whether work can safely be phased or capacity funded, critical deadlines, confidence in benefit and risk, and ownership.
+
+3. Two benefit forecasts count the same reduced customer contact. What adjustment is needed?
+
+    **Answer:** Allocate distinct attributable effects or deduplicate common savings; show assumptions and measure realized outcomes, not claimed totals.
+
+4. A mandatory regulatory deadline emerges for B. How should the earlier ranking change?
+
+    **Answer:** Reassess B as an obligation rather than discretionary benefit; explore additional capacity or deferral of another component under authorized decision rights.
+
+5. C's estimate rises from 6 to 9 specialist-weeks. Is C plus A still feasible under the original limit?
+
+    **Answer:** No. A's 8 plus C's revised 9 equals 17, beyond 16.
+
+6. A wants to borrow the shared engineer informally from B. Why is this a governance issue?
+
+    **Answer:** It reallocates shared resources and may invalidate another approved commitment; use the portfolio capacity and governance process and communicate the revised baseline.
+
+7. Why can pilot adoption data alter the continue/stop recommendation despite positive project status?
+
+    **Answer:** Project completion can coexist with low adoption, so updated benefit evidence and risk may change continued justification.
+
+8. What would make a recommendation traceable rather than merely a new ranking score?
+
+    **Answer:** Record alternatives, quantified constraints, assumptions, decision authority, rejected option, benefits owners, next review date/trigger and measures.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

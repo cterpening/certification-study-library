@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-24
 
 **Route:** Requires P3O Foundation; PeopleCert’s current page lists this prerequisite. Verify current eligibility and booking terms.
 
-**Assessment:** Not captured; do not infer from Foundation.
+**Assessment:** Four multipart scenario questions (80 marks), 150 minutes, open book, 50% pass, per current issuer page. Verify permitted references and candidate terms.
 
 Public summary only; the guide does not claim a complete weighted objective map. Obtain current official learner material for exact terminology and full scope.
 
@@ -69,6 +69,49 @@ Business intelligence needs definitions, lineage, refresh timing and ownership. 
 ## Readiness check
 
 A programme or office reports progress, but the outcome or decision quality is worsening. Identify the relevant baseline, scope, owner, uncertainty and next controlled action. Explain how the result will be reviewed.
+
+
+## Applied learning and worked example
+
+**Public scope recheck:** Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Sources: [P3O Practitioner current product page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/P3O-7/p3o-practitioner-800).
+
+An organization must improve governance without increasing administration across ten projects. Current month-end report compilation takes 12 analyst-hours, decision evidence arrives ten working days after reporting cutoff and the sponsor cannot compare capacity across teams. A proposed centralized office costs $60k/year; a federated design retains local analysts with shared data definitions and two quality reviews costing $30k/year; a one-off dashboard costs $10k but lacks ongoing ownership. Determine whether the actual problem is data definitions, service capacity, or unclear decisions; use these to derive services. The sponsor values reduction in decision latency to five days, comparable resource forecasts and a consistent escalation path. Pilot common definitions and centralized support with two teams rather than adopt the most expensive model by default. Record implementation staffing, service ownership, annual cost, time savings assumptions, dependencies and benefits. If a pilot reduces compilation to six analyst-hours, compare effect across a representative month before extrapolating. Assign business case approval to authorized senior management, allow office staff to advise rather than usurp delivery/governance accountability, and set a review trigger for expansion or change.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. A sponsor requests a large centralized office before the problem is diagnosed. What evidence should be obtained?
+
+    **Answer:** Confirm the decision gap, existing services, user needs, data/reporting failures, workload, baseline performance and decision authority; do not choose the model first.
+
+2. Which cost comparison matters when choosing between centralized, federated and one-time dashboard options?
+
+    **Answer:** Compare recurring/one-time cost, capacity, service levels, transition risk, governance value, local flexibility and expected measurable benefits; funding alone does not establish suitability.
+
+3. The two-team pilot cuts 12 compilation hours to six. What cautions apply before claiming organization-wide savings?
+
+    **Answer:** The sample may not represent all teams/periods or data complexity; validate units, effort scope, adoption/quality and effect before scaling.
+
+4. How should the business case quantify an outcome other than activity count?
+
+    **Answer:** Define a measurable decision outcome such as cutoff-to-decision delay, baseline ten days/target five, owner and observation cadence.
+
+5. A new review step creates a growing queue. Should all projects be forced through it equally?
+
+    **Answer:** No; verify value and risk of reviews, trial proportionate thresholds and compare queue time, missed issues and decision quality.
+
+6. The office forecasts resource shortages while project leads disagree with its definitions. What is the correct governance response?
+
+    **Answer:** Resolve data definitions and provenance; present transparent uncertainty and allocation options to authorized decision-makers, preserving project responsibilities.
+
+7. Who should approve the office business case and who owns day-to-day service?
+
+    **Answer:** The authorized senior governing sponsor/body approves investment on evidence; designated office lead/service owners manage delivery, capacity and review.
+
+8. Why is an initial Practitioner exam distinct from a retired re-registration route?
+
+    **Answer:** Current product specifies initial P3O Practitioner with Foundation prerequisite; a separate retired renewal assessment does not invalidate this route.
 
 ## Key terms and phrases
 

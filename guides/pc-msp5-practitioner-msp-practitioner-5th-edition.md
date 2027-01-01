@@ -70,6 +70,49 @@ Separate a risk event from an issue already occurring. Compare response options 
 
 A programme or office reports progress, but the outcome or decision quality is worsening. Identify the relevant baseline, scope, owner, uncertainty and next controlled action. Explain how the result will be reviewed.
 
+
+## Applied learning and worked example
+
+**Public scope recheck:** Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Sources: [MSP Practitioner fifth edition](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MSP-6/msp-practitioner-5th-edition-2932).
+
+A public transport programme will deploy payment terminals, reconciled finance systems and passenger-support training. A pilot shows only 70% of eligible passengers use the new payment route (target 90%) while transaction failure is 2% (limit 1%). Vendor support needs three extra specialist-weeks, and one team has four such weeks allocated to data-conversion tests before next rollout. The programme board needs a decision, not just a green deployment schedule. Compare option A, delay rollout and remediate/test support issues before further passenger impact; option B, narrow next phase to one small route with documented contingency and quality criteria; option C, proceed unchanged, which exposes more users despite failing both targets. Forecast benefit and cost for each, identify time-dependent dependencies and resource effect, and retain the business accountability for adoption. The approved decision must specify who owns remediation, measurable readiness, communications for passengers/staff and when to escalate. Validate the next pilot against comparable samples and update the benefit realization forecast; don't count payments completed as satisfaction or cost savings without evidence. Tailor quality and governance by risk while retaining authorization and auditability.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. The deployment status is green; adoption and failure measures fail thresholds. What should the board conclude?
+
+    **Answer:** Delivery progress is not evidence of acceptable outcomes; review failed readiness criteria and decide controlled corrective action or scope/timing change.
+
+2. Which option minimizes risk while preserving learning if a delay harms the programme objective?
+
+    **Answer:** A small controlled next phase may be reasonable only with authorized acceptance, representative tests, fallback and explicit exit conditions; otherwise delay and remediate.
+
+3. Three extra specialist-weeks are needed. Why is taking them from data-conversion tests not simply a project decision?
+
+    **Answer:** It shifts the programme-wide constraint and risks dependent capability/timing; assess consequences, ownership and alternatives through programme governance.
+
+4. A new incentive increases payment adoption but transaction failures rise. How should benefits be assessed?
+
+    **Answer:** Consider both target outcome and unintended impacts. Reassess causal attribution, failure rate, cost and customer experience rather than optimize adoption alone.
+
+5. What evidence makes a readiness threshold meaningful and comparable across routes?
+
+    **Answer:** Define numerator/denominator, eligible population, time window, failure criteria, sample size/quality and evidence owner.
+
+6. One passenger group cannot access the new route. Who should be involved before a progression decision?
+
+    **Answer:** Operational/accessibility specialists, affected passenger representatives, support and business change owners, plus the authorized programme decision body.
+
+7. A high-quality deliverable still yields low benefits. What should the programme owner examine?
+
+    **Answer:** Business adoption, dependency readiness, operational process, measurements, benefit owner and any change in baseline/assumptions.
+
+8. Distinguish the current MSP5 Practitioner prerequisite from eligibility to sit the discontinued MSP4 exam.
+
+    **Answer:** MSP5 Foundation or an existing MSP4 Practitioner credential is accepted per current page; the latter is a prior qualification route, not proof of booking MSP4 today.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
