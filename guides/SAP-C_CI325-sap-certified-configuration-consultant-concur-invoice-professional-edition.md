@@ -19,11 +19,13 @@ upcoming_change_checked: 2026-12-24
 
 **Access and prerequisites — VERIFY CURRENT.** Customer permission eligibility requires Concur Invoice to be enabled and an authorized support contact. Partner project delivery has a separate SAP Concur Service Partner approval requirement. These are operational access caveats, not exam prerequisites; verify current access with SAP.
 
-**Issuer-reported assessment format (page checked December 24, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 31, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
-## Current public scope check (2026-12-24)
+## Current public scope check (2026-12-31)
 
 SAP Concur Invoice configuration and management. Contract: 60%, one scenario-based assessment, 2 hours. Customer permissions and partner delivery are operational caveats, not exam prerequisites. No detailed public task map. No objective revision date was displayed. SAP Learning Hub and SAP Universal ID apply to exam attempts; appointment availability was not independently verified. Learning journeys and product documentation are preparation context, not exam task maps. [Official credential page](https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition)
+
+**Public evidence follow-up (2026-12-31):** The [current SAP credential](https://learning.sap.com/certifications/sap-certified-configuration-consultant-concur-invoice-professional-edition) and [exact issuer-linked Invoice Professional learning journey](https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-consultant-in-concur-invoice-professional-edition) were opened. SAP lists one two-hour scenario-based assessment activity, 60% passing score, and a Learning Hub subscription including exam attempts with SAP Universal ID and a secondary email. Roleplay language choices vary; the public recorded-video option lists English. No public weighted or task-level map or objective revision date was exposed, and actual account access and booking were not verified. The recommended journey lists Invoice business-user training and Support Accreditation as learning prerequisites; these are not established exam prerequisites.
 
 ## Public role evidence
 
@@ -60,12 +62,48 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 
-## Readiness check
+## Applied learning — distinguish value, receipt and authorization
 
-1. What exact role or topic labels does SAP currently show for this credential?
-2. Does SAP publish detailed tasks or weights on the page? If it does not, what scope boundary must stay visible?
-3. Which Learning Journey is recommended, and what access or hands-on environment does it require?
-4. Which claims in your notes depend on the current release, edition, or partner provisioning?
+A matching policy answers whether a supplier's request for payment agrees with purchasing records. A two-way comparison tests invoice versus purchase order; adding receipt evidence is a distinct control. Configuration decides what difference becomes an exception and whether an exception blocks or permits further approval. In a fictional company the AP policy permits a 2% upper unit-price variance for ordinary supplies; a PO requests 40 boxes at $25 each ($1,000). An invoice requests 40 at $25.75 ($1,030). The price variance is $0.75/$25 = 3%; it exceeds this synthetic threshold. If only 30 boxes have an accepted receipt, matching price or approving the PO cannot prove the other ten arrived. The fictional exception owner must reconcile both price and receipt discrepancies before release.
+
+Make a small test matrix with exactly matching quantity/price, permitted variance, excessive variance, and no receipt where required. Test a nearby boundary ($25.50 is exactly 2% over $25) against the documented inclusive/exclusive rule and expected action, not an assumed product default. Compare line and document totals only after checking document ID, currency, item and unit of measure. Retain the original invoice and expected rule evidence; do not bypass exception policy or duplicate payment when correcting the case. [SAP Professional PO matching rules](https://learning.sap.com/courses/working-with-secondary-configuration-and-administrative-tools-in-concur-invoice-professional-edition/configuring-purchase-order-matching-rules_bc6ab1b7-9b4f-41e7-adec-7698d263eaa1) documents configurable rule comparisons and tolerances. The AP policy, numbers and corrective review are invented.
+
+**Role-specific terms to recall:** purchase order, invoice, receipt, price variance, matching rule, rule tolerance, exception, approval, shared configuration, authorized support contact.
+
+## Scenario checks and exam distinctions
+
+The first eight questions are new, original study exercises based on the public role and product-learning context, not SAP assessment items. Previously authored role-specific checks follow where applicable.
+
+1. A PO has 40 units at $25. An invoice has 40 at $25.75. Is the 2% hypothetical upper tolerance exceeded?
+    **Answer:** Yes; (25.75 − 25)/25 × 100 = 3%, exceeding the fictional 2%.
+
+2. The invoice exactly matches the PO, but the policy requires receipt confirmation and only 30 out of 40 units arrived. Is there enough evidence to clear all 40?
+    **Answer:** No; only 30 have receipt evidence. Resolve the unreceived quantity under the configured policy.
+
+3. Why compare price after aligning currency and unit of measure?
+    **Answer:** Apples-to-apples value comparison is impossible if units or currencies differ; validate business identifiers, conversions and record scope first.
+
+4. Why test an exact threshold separately from a just-over-threshold invoice?
+    **Answer:** This tests the actual comparison operator and tolerance rule; don't assume the boundary is automatically treated as an exception.
+
+5. What is the distinction between a matching rule finding a discrepancy and a policy deciding the exception response?
+    **Answer:** Detection compares records; exception policy defines warning, hold, further approval or other allowed action.
+
+6. A business user asks to relax tolerance for all vendors after one disputed invoice. What should a consultant do?
+    **Answer:** Review existing policy intent, affected scope and owner authorization, and test targeted changes before altering wider controls.
+
+7. A corrected record is sent to payment processing after a prior uncertain result. What evidence should be checked first?
+    **Answer:** Check whether the first invoice/payment request already succeeded and prevent duplicate processing; reconcile original and corrected identifiers.
+
+8. Does earning C_CI325 itself enable Invoice or Shared Configuration Administrator permissions on any tenant?
+    **Answer:** No. Certification is eligibility to request those named roles; enabled product, authorized support contact and permission grant are separate.
+
+## Preparation review
+
+- What exact role or topic labels does SAP currently show for this credential?
+- Does SAP publish detailed tasks or weights on the page? If it does not, what scope boundary must stay visible?
+- Which Learning Journey is recommended, and what access or hands-on environment does it require?
+- Which claims in your notes depend on the current release, edition, or partner provisioning?
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 

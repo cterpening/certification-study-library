@@ -23,6 +23,8 @@ SAP lists one scenario-based assessment activity, two hours, and a 65% pass scor
 
 The public journey describes contract workspaces, task approval, authoring contract documents, and system setup. These are learning topics; SAP does not publish them as weighted exam domains. [Implementing SAP Ariba Contracts](https://learning.sap.com/learning-journeys/implementing-sap-ariba-contracts)
 
+**Public evidence follow-up (2026-12-31):** The [current SAP credential](https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-contracts) and [exact issuer-linked Ariba Contracts learning journey](https://learning.sap.com/learning-journeys/implementing-sap-ariba-contracts) were opened. SAP lists one two-hour scenario-based assessment activity, 65% passing score, and a Learning Hub subscription including exam attempts with SAP Universal ID and a secondary email. Roleplay language choices vary; the public recorded-video option lists English. No public weighted or task-level map or objective revision date was exposed, and actual account access and booking were not verified. The journey covers contract workspaces, task approval, authoring and system setup; these are learning topics, not an objective map.
+
 ## Public preparation map
 
 | Learning-journey cue | Study question |
@@ -48,12 +50,57 @@ For a fictional business contract, create a preparation brief before opening any
 
 This exercise uses the journey's public topic names and original scenario reasoning. It does not assert a particular Ariba Contracts workflow, role model, approval state, or UI sequence.
 
-## Knowledge checks and readiness
+## Applied learning — control the approved version of a supplier agreement
 
-1. Which subjects are explicitly named by the public learning journey? — Contract workspaces, task approval, document authoring, and system setup.
-2. Does the journey's topic list prove exam weights? — No; the credential page publishes no weighted task outline.
-3. What should a contract implementation plan separate? — The document being prepared, the tasks and approvals, their owners, and evidence of completion.
-4. Can this guide establish current configuration steps? — No. Confirm those steps against a readable, current SAP product guide.
+Consider a fictional supplier agreement covering replacement parts. The workspace represents a project with supplier, term and team information, working documents and implementation tasks. The procurement analyst drafts the commercial schedule, legal reviews clauses, a buyer approves the commercial budget, and required signatures are gathered separately. A negotiation task coordinates changes between parties; it is not equivalent to internal approval. [Contract task lesson](https://learning.sap.com/courses/contract-workspace-creation/working-with-contract-tasks) distinguishes these roles and confirms a denied approval must go through another approval round.
+
+Assume an approval task was denied because draft v2 requires 90-day payment but the agreed term is 45 days. The owner reconciles the draft against negotiation evidence and submits a corrected document for required review rather than marking the prior denial successful. Compare document version, relevant attachments and approval history before publication. A draft v3 with the desired text but incomplete approval does not yet demonstrate an approved contract.
+
+Suppose after publication a supplier and buyer negotiate a new $120 per-unit price instead of $110. This is a change in contractual terms, not a cosmetic correction. Select the supported amendment route for the actual workspace, establish whether renewed approvals are required, preserve prior executed terms/version history and verify what became effective. [Editing Contract Workspaces](https://learning.sap.com/courses/contract-amendments/editing-contract-workspaces) confirms amendments and controlled version increments; not every administrative amendment changes terms. Verify site permissions, template and amendment type; no actual contract authored, signed or changed.
+
+**Role-specific terms to recall:** contract workspace, project team, document version, negotiation task, approval task, watcher, denial, amendment, effective date, published workspace.
+
+## Scenario checks and exam distinctions
+
+The first eight questions are new, original study exercises based on the public role and product-learning context, not SAP assessment items. Previously authored role-specific checks follow where applicable.
+
+1. Why does a supplier negotiation task not prove an internal approval was obtained?
+    **Answer:** Negotiation captures agreement/collaboration; approvals are a separate authorized decision with its own evidence.
+
+2. A watcher can view the approval task. May they substitute for an authorized approver?
+    **Answer:** No. View/watch access is not approval authority.
+
+3. A buyer denies draft v2 due to conflicting payment term. What path provides new approval evidence?
+    **Answer:** Review denial reasons, create appropriate corrected document/version and submit a new approval round to authorized approvers.
+
+4. Corrected draft v3 has the right clause but approval remains pending. Can it be described as approved?
+    **Answer:** No; document correctness and completion of required approval are different checks.
+
+5. Would a newly negotiated price be the same as a cosmetic administrative correction?
+    **Answer:** No. Price changes contractual terms; verify allowable amendment type and reapproval requirements rather than use an inappropriate administrative change.
+
+6. A published workspace needs a term change. What process boundary must the consultant respect?
+    **Answer:** Use the supported amendment mechanism instead of direct alteration, and revalidate required approvals and version/effective-date evidence.
+
+7. What metadata/evidence is useful for proving the effective contract was actually approved?
+    **Answer:** Workspace and document identifiers/version, latest approved draft, decision records/tasks, executed or applicable sign-off and publication/effective status.
+
+8. Does the journey's public topic list show which exact configuration steps are tested?
+    **Answer:** No. It supplies role-preparation cues; public issuer weighted/task-level blueprint missing.
+
+9. Which subjects are explicitly named by the public learning journey?
+    **Answer:** Contract workspaces, task approval, document authoring, and system setup.
+
+10. Does the journey's topic list prove exam weights?
+    **Answer:** No; the credential page publishes no weighted task outline.
+
+11. What should a contract implementation plan separate?
+    **Answer:** The document being prepared, the tasks and approvals, their owners, and evidence of completion.
+
+12. Can this guide establish current configuration steps?
+    **Answer:** No. Confirm those steps against a readable, current SAP product guide.
+
+## Readiness checklist
 
 - [ ] I can explain the four public learning-journey cues in my own words.
 - [ ] I can create an approval and evidence plan without inventing product states.

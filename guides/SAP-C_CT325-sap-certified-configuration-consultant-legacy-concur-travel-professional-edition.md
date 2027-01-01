@@ -17,13 +17,15 @@ upcoming_change_checked: 2026-12-24
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition).
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP. The issuer title includes “legacy”; current retirement and booking status were not established.
+**Access and prerequisites — VERIFY CURRENT.** No exam-specific knowledge or training prerequisite was stated; confirm the separately listed candidate-account, subscription and available-attempt requirements. The issuer title includes “legacy”; current retirement and booking status were not established.
 
-**Issuer-reported assessment format (page checked December 22, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 31, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
-## Current public scope check (2026-12-23)
+## Current public scope check (2026-12-31)
 
-SAP Concur Travel configuration and management. Contract: 60%, one scenario-based assessment, 2 hours. “Legacy” is issuer title wording, not confirmed retirement or replacement. The newly found “new Concur Travel” journey may not cover the legacy exam. No detailed public task map. No objective revision date was displayed. SAP Learning Hub and SAP Universal ID apply to exam attempts; appointment availability was not independently verified. Learning journeys and product documentation are preparation context, not exam task maps. [Official credential page](https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition)
+SAP Concur Travel configuration and management. Contract: 60%, one scenario-based assessment, 2 hours. “Legacy” is issuer title wording, not confirmed retirement or replacement. SAP’s directly linked exact legacy Concur Travel Learning Journey is now confirmed; new-Travel preparation is separate. No detailed public task map. No objective revision date was displayed. SAP Learning Hub and SAP Universal ID apply to exam attempts; appointment availability was not independently verified. Learning journeys and product documentation are preparation context, not exam task maps. [Official credential page](https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition)
+
+**Public evidence follow-up (2026-12-31):** The [current SAP credential](https://learning.sap.com/certifications/sap-certified-configuration-consultant-legacy-concur-travel-professional-edition) and [exact issuer-linked legacy Concur Travel Professional learning journey](https://learning.sap.com/learning-journeys/becoming-a-certified-configuration-consultant-in-legacy-concur-travel-professional-edition) were opened. SAP lists one two-hour scenario-based assessment activity, 60% passing score, and a Learning Hub subscription including exam attempts with SAP Universal ID and a secondary email. Roleplay language choices vary; the public recorded-video option lists English. No public weighted or task-level map or objective revision date was exposed, and actual account access and booking were not verified. The current credential links the exact legacy Concur Travel journey, not the new Travel experience. Its business-user and Support Accreditation courses are learning prerequisites only.
 
 ## Public role evidence
 
@@ -62,12 +64,48 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 **Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
 
-## Readiness check
+## Applied learning — test class assignment before rule design
 
-1. What exact role or topic labels does SAP currently show for this credential?
-2. Does SAP publish detailed tasks or weights on the page? If it does not, what scope boundary must stay visible?
-3. Which Learning Journey is recommended, and what access or hands-on environment does it require?
-4. Which claims in your notes depend on the current release, edition, or partner provisioning?
+Imagine a company with a standard traveler class and a construction-project class. The second group needs access to out-of-town rail reservations and a distinct approval requirement, while standard travelers must retain their usual policy. A travel rule class defines the policy boundary for its users; association with the appropriate travel configuration is needed for bookings. The property-configuration context is separate. [SAP's legacy rule-class lesson](https://learning.sap.com/courses/managing-travel-admin-features-in-legacy-concur-travel/managing-travel-policy-rule-classes) explains those dependencies and that copying a class also copies its rules and settings.
+
+A fictional employee is assigned the construction class but cannot book; verify that the employee is in the expected class and the class has its intended travel configuration, before weakening any approval checks. Start review of the cloned class with inherited approval/rules, configured transport availability, intended site/market and other properties. Prepare four mock test cases: standard user still follows standard policy; construction user sees approved options; a non-eligible class attempts the alternate policy; and a construction booking violating its policy gets the expected review. Do not infer authorization from an option simply being visible. Confirm current legacy experience and edition, use authorized learning environments and retain documented rollback. A new Concur Travel feature does not automatically apply to legacy.
+
+**Role-specific terms to recall:** legacy Travel, rule class, travel configuration, property configuration, traveler assignment, approval policy, policy boundary, regression test, edition.
+
+## Scenario checks and exam distinctions
+
+The first eight questions are new, original study exercises based on the public role and product-learning context, not SAP assessment items. Previously authored role-specific checks follow where applicable.
+
+1. A construction traveler has the correct rule-class name but all booking paths fail. What association should be checked before changing rules?
+    **Answer:** Verify the correct class is associated with a valid travel configuration, as well as correct user assignment and environment.
+
+2. Why review inherited rules when copying a legacy travel class?
+    **Answer:** The copied configuration can retain approval behavior, features and rules that must be reviewed against the new group's needs.
+
+3. The new class changes a mobile-profile setting only for project staff. Which additional association might be relevant?
+    **Answer:** Review which property configuration is associated with each class, and confirm tenant-specific support if separate settings are needed.
+
+4. How would you verify the standard class was not inadvertently changed?
+    **Answer:** Test a representative standard traveler against the before-change expected behavior and compare results and approvals.
+
+5. A restricted traveler can see a booking choice, but the policy does not authorize it. Does visibility imply approval?
+    **Answer:** No; eligibility, policy and approval are distinct. Verify actual configured acceptance and required approval evidence.
+
+6. A guide for the new Travel experience shows a similar control. Can it be assumed to exist in legacy?
+    **Answer:** No. Confirm the customer's experience/version and look for the corresponding exact legacy reference.
+
+7. Why use an intentionally in-policy and an out-of-policy case before release?
+    **Answer:** It validates a legitimate permitted case and confirms the control responds correctly to a violation, without affecting unrelated users.
+
+8. Does the exact legacy Learning Journey link settle whether appointments are available or the product is being phased out?
+    **Answer:** No; the link supports the correct role-based preparation route, not current seat availability or lifecycle status.
+
+## Preparation review
+
+- What exact role or topic labels does SAP currently show for this credential?
+- Does SAP publish detailed tasks or weights on the page? If it does not, what scope boundary must stay visible?
+- Which Learning Journey is recommended, and what access or hands-on environment does it require?
+- Which claims in your notes depend on the current release, edition, or partner provisioning?
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
