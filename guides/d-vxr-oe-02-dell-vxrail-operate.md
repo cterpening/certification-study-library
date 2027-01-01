@@ -61,6 +61,49 @@ Use a hypothesis log: observation, possible cause, evidence to test, expected re
 - Triage a cluster, vSAN or network symptom with observations and hypotheses rather than unsupported remediation.
 - Identify where logs, component replacement and service procedures require Dell support or release-specific instructions.
 
+
+## Applied learning and worked example
+
+A four-node fictional cluster has a healthy workload baseline, a service-VM warning from an upgrade precheck, and one planned hardware maintenance event. Create a hold point: obtain release and compatibility evidence, verify remaining usable compute/storage capacity and VM redundancy, document a configuration backup and recovery ownership, investigate the precheck warning before initiating upgrade, and repeat platform and workload checks afterward. A configuration backup is not a workload backup.
+
+**Evidence boundary (December 31, 2026):** Official exam page remains inaccessible directly; indexed objective corroboration and directly read Dell troubleshooting documentation support role-level examples. Formal exam-scope gate remains open. Sources: [Dell VxRail health-check KB](https://www.dell.com/support/kbdoc/en-us/000196062/dell-emc-vxrail-vxrm-health-check-fails-for-sys-vm-check-test).
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. An extra node is physically identical but different firmware. Can you add it based on the chassis match?
+
+    **Answer:** No; confirm supported release/firmware and cluster compatibility, remaining capacity, approved lifecycle procedure and workload impact first.
+
+2. Three hosts have ample CPU but storage headroom is low. Is that sufficient to approve a node removal?
+
+    **Answer:** No; compute and storage headroom both matter, plus workload placement and protection requirements.
+
+3. A pre-upgrade check flags the system-VM inventory while applications are normal. What do you do?
+
+    **Answer:** Hold the upgrade, correlate the warning with current Dell service-VM guidance, collect baseline evidence, and resolve/escalate through the approved path before retrying.
+
+4. The VxRail component configuration backup succeeded. Have database workloads been backed up?
+
+    **Answer:** Not established; the artifact's protected scope differs from application data. Confirm separate recovery coverage and restore tests.
+
+5. A monitoring script returns HTTP success but no latest inventory data. Is the cluster healthy?
+
+    **Answer:** No; validate response content, time, version, authorization and the underlying health signals, not just transport success.
+
+6. Several virtual machines report slowness while cluster health is normal. What's the first line of investigation?
+
+    **Answer:** Identify the affected VMs, application and dependency paths, time period and resource measurements; a healthy cluster dashboard does not establish guest or application service health.
+
+7. vSAN and network alarms start at the same minute. Should you replace the reported component immediately?
+
+    **Answer:** No; preserve logs, scope physical/link/service dependencies and compare hypotheses before any unsupported replacement.
+
+8. What constitutes a successful maintenance handoff?
+
+    **Answer:** Release-matched health checks, validated workload service and protection, no unexpected alarms, documented outcome and support/escalation ownership.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

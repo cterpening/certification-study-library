@@ -73,6 +73,49 @@ A resilient design layers controls. Compare what each mechanism protects, prereq
 - Mark every release-, entitlement-, topology- or permission-dependent claim **VERIFY CURRENT** and name the source needed to verify it.
 - Distinguish a design explanation from an executed operation or tested recovery; do not claim the latter without an approved environment and recorded results.
 
+
+## Applied learning and worked example
+
+Fictional recovery exercise: database commits transactions at 12:00, 12:07 and 12:14; last known good protected application-consistent recovery point is 12:00, and the 12:15 disruption requires a 10-minute RPO. Observed loss window 15 minutes fails the goal. Plan independent protected copy, define application consistency and access isolation, and measure actual usable recovery rather than infer from a snapshot schedule. Select sync vs async from quantified latency/lag and failure domains.
+
+**Evidence boundary (December 31, 2026):** Direct official weighted scope opened; added recovery reasoning exercise and original checks, no full source gate advanced.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. A schedule runs every 10 minutes but the latest usable restore point is 25 minutes behind. Did the 10-minute RPO pass?
+
+    **Answer:** No. Measure the actual recoverable point rather than scheduled frequency.
+
+2. Application writes aren't quiesced before a point-in-time storage copy. What extra evidence matters?
+
+    **Answer:** Determine consistency level and validate application recovery, including transaction reconciliation; snapshot creation alone doesn't prove valid application state.
+
+3. What is the key distinction between an array protection setting and S3 Object Lock?
+
+    **Answer:** They protect different objects, operate at different layers and have different retention, authorization and compatibility rules. Verify platform-specific constraints.
+
+4. A remote replica is writable by the same compromised administrator. Is that an independently protected backup?
+
+    **Answer:** No; shared write authority can expose both copies. Assess access isolation, retention and tested recovery separately.
+
+5. Why might synchronously replicating a long-distance workload harm its latency target?
+
+    **Answer:** Synchronous writes depend on remote acknowledgment; path latency and supported limits must be evaluated before choosing.
+
+6. A file replica is healthy. Can the team assume every identity or share configuration is replicated?
+
+    **Answer:** No; determine covered data, metadata, policies and what must be rebuilt or validated before failover.
+
+7. A backup protects Kubernetes volumes but excludes workload recovery configuration. What gap remains?
+
+    **Answer:** Restoration may not recreate needed manifests, identities, service dependencies or consistent application state. Test complete workload recovery.
+
+8. A Pure1 assessment recommends resilience improvements. What evidence is needed to accept them?
+
+    **Answer:** Map actual workload objectives, risks, version/entitlement constraints, operator permissions and a restore/failover test to each recommendation.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

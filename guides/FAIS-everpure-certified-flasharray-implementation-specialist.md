@@ -15,7 +15,7 @@ upcoming_change_checked: 2026-12-24
 
 > **Independent AI-assisted resource — Published draft.** The [Official FAIS scope](https://customeracademy.purestorage.com/student/activity/2164533-certification-fais) is authoritative. This review uses the public edition available on December 21, 2026. Examples and checks are original practice.
 
-These are four implementation stages described in the public course information. Detailed scored tasks and weights were unavailable. [Access and preparation notes](../docs/references/pure-storage.md)
+**Public scope recheck (December 31, 2026):** The [exact official objective map](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flasharray-implementation-specialist-certification) is now readable and publishes four weighted domains. The individual teaching examples remain selective; see the issuer for full task detail. [Access and preparation notes](../docs/references/pure-storage.md)
 
 **Preparation** — Intended for support teams and customers with authorized system access. Preparation course access depends on the partner or customer academy and subscription.
 
@@ -25,14 +25,14 @@ These are four implementation stages described in the public course information.
 
 ## Objective map
 
-Study the decision in each section, predict the failure and then use the worked check to test your reasoning. For published weights see the [Official FAIS scope](https://customeracademy.purestorage.com/student/activity/2164533-certification-fais). A dash means no weight was available. The practice numbering is local to this guide.
+Study the decision in each section, predict the failure and then use the worked check to test your reasoning. For published weights and detailed tasks see the [official objective map](https://support.everpuredata.com/r/certifications/exam-objectives-and-commonly-referenced-documentation-for-the-flasharray-implementation-specialist-certification). The practice numbering is local to this guide.
 
 | Domain | Published weight | Topics |
 |---|---|---|
-| [Pre-installation](#domain-1) | — | 1 |
-| [Installation](#domain-2) | — | 1 |
-| [Upgrades](#domain-3) | — | 1 |
-| [Post-installation](#domain-4) | — | 1 |
+| [Pre-installation and upgrade readiness](#domain-1) | 27% | Site and customer configuration readiness |
+| [Installation](#domain-2) | 27% | Deployment, physical connectivity, decommission/redeployment |
+| [Upgrades](#domain-3) | 28% | Hardware/software maintenance, consolidation workplan |
+| [Post-installation and upgrade verification](#domain-4) | 18% | Verify outcomes, acceptance, fault diagnosis |
 
 ## Pre-installation {#domain-1}
 
@@ -84,20 +84,6 @@ Draw host, fabric and array dependencies and cross out each shared component in 
 
 This is a tabletop exercise. No live deployment, account access or paid service was tested. Use synthetic data and record observations separately from predictions.
 
-## Knowledge checks
-
-1. [Practice 1](#practice-1) — Why could a redundant controller design still have a single failure point?
-2. [Practice 2](#practice-2) — Why might a logged-in initiator see no new device?
-3. [Practice 3](#practice-3) — Why is a healthy array an incomplete upgrade readiness check?
-4. [Practice 4](#practice-4) — Why might unequal path counters be acceptable after deployment?
-
-## Answers and reasoning
-
-1. Both paths may share a switch or adapter. Identify shared components and compare with the availability requirement.
-2. A transport login confirms a connection. Verify that the correct volume is connected to the intended host and discovered by it.
-3. An individual host may already have lost redundancy. Resolve unexpected missing paths before accepting further risk.
-4. Unequal traffic can follow path selection policy. A missing expected connection is separate evidence of degraded redundancy.
-
 ## Readiness checklist
 
 - [ ] [Pre-installation](#domain-1) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
@@ -105,13 +91,56 @@ This is a tabletop exercise. No live deployment, account access or paid service 
 - [ ] [Upgrades](#domain-3) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
 - [ ] [Post-installation](#domain-4) — explain one decision, predict a failure and justify the check that distinguishes it from another cause.
 
+
+## Applied learning and worked example
+
+Two proposed host paths lead through one fabric switch, array ports are documented, and a consolidation requires 60 TB of target capacity on the same measured effective-capacity basis as the target’s 58 TB available, with equivalent data-reduction assumptions and before operational headroom. No-go as designed: shared switch failure and insufficient measured target headroom. Confirm actual required capacity, support matrix, rack/power/cabling, source data evacuation safety, workload impact, maintenance and acceptance criteria. Use approved current procedures; no hardware touched.
+
+**Evidence boundary (December 31, 2026):** Current official weighted objective map newly readable, corrected previously missing weights. Eight authored checks include replacements; formal gate unchanged.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. The rack location has space but the power feed and cooling capacity are unconfirmed. Is it ready?
+
+    **Answer:** No. Validate site, physical and redundancy requirements using the exact array model and approved facilities documentation.
+
+2. Two host initiator paths traverse one common switch. What does the diagram reveal?
+
+    **Answer:** The common fabric is a single failure domain; redundant controllers alone do not ensure independent host connectivity.
+
+3. An initiator logs in but the intended volume is not visible to the host. What's the investigation boundary?
+
+    **Answer:** Verify host identity, transport, correct mapping and host discovery; don't present an arbitrary volume to solve it.
+
+4. An array is earmarked for redeployment with ownership records but no data disposition signoff. Can it be reused?
+
+    **Answer:** Not yet; confirm data evacuation, retention/sanitization requirements, owner approval and current decommission/redeployment procedure.
+
+5. A maintenance plan takes one path out while the second is unavailable. Is host multipathing sufficient protection?
+
+    **Answer:** No; multipathing requires a healthy usable alternate supported path. Hold and resolve the failure first.
+
+6. A migration needs 60 TB of effective target capacity, and only 58 TB is available on the same measured basis and data-reduction assumptions. Is the plan ready?
+
+    **Answer:** No, even before operational headroom; validate required and available effective capacity using actual workload evidence and approved evacuation plan.
+
+7. An upgrade completes without errors but the host sees fewer paths. Can the team hand it over?
+
+    **Answer:** No; compare pre/post health, path inventory and workload acceptance conditions before declaring success.
+
+8. A customer wants a GUI walkthrough following an install. What should the handoff demonstrate?
+
+    **Answer:** Authorized access, health/alerts, expected host and volume inventories, monitoring and support escalation, with limitations and ownership noted.
+
 ## Key terms and phrases
 
 | Concept | Meaning in context |
 |---|---|
-| [Host connectivity planning](#practice-1) | Readiness covers prerequisites and dependencies. |
-| [Volume presentation](#practice-2) | A path connects a host to a storage target. |
-| [Maintenance readiness](#practice-3) | A compatibility matrix records supported version combinations. |
+| [Host connectivity planning](#practice-1) | Map initiators, fabric and targets; verify supported transport and independent paths. |
+| [Volume presentation](#practice-2) | Associate the intended volume with the correct host/initiator and verify discovery. |
+| [Maintenance readiness](#practice-3) | Verify current compatibility, health, redundant paths, protection and rollback readiness before change. |
 | [Acceptance and handoff](#practice-4) | Acceptance evidence shows the installation met agreed criteria. |
 
 ## Places to learn

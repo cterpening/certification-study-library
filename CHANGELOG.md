@@ -93,6 +93,8 @@
 - December 23, 2026: Reconciled SAP provider indices 40–49 to ten existing limited guides and recorded current role/objective/access evidence. Repaired C_TFG20 Fieldglass lifecycle teaching and C_CPI Integration Suite objective consistency after fresh-context review. Both repaired guides passed final exact-hash fresh review with notes; all ten remain review-required. Provider-path audit is 249/518 linked, with 269 rows still unreviewed. No exam, booking, tenant, product or lab execution is claimed.
 # Changelog
 
+- December 31, 2026: Expanded eight Dell, NetApp and Everpure guides with 64 original practice checks, corrected FAIS domain weights from the current public objective table, and clarified StorageGRID ILM and NetApp identity/scope limits. Updated the depth tracker.
+
 - December 31, 2026: Expanded eight PeopleCert ECDL, IASSC belt and Lean guides with original worked examples and 64 click-to-reveal checks; reconciled the three January 2026 weighted Belt syllabi and preserved scope/access limitations. Updated the depth-tracking ledger.
 
 - December 31, 2026: Expanded the three Google Education Gemini faculty and student guides with differentiated academic-integrity, source-checking and practice examples and 24 original click-to-reveal questions. Preserved public-course scope limitations.

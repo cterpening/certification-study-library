@@ -67,6 +67,49 @@ Configuration work should follow from the analysis and design constraints. Valid
 
 **Self-check:** Name the evidence that would show the issue is resolved, the responsible owner and one current product-version detail to verify. This is a conceptual exercise; no product procedure was executed.
 
+
+## Applied learning and worked example
+
+A synthetic application generates 8,000 average IOPS at 16 KiB/request: 125 MiB/s (8,000 x 16 KiB / 1024). A batch workload peaks independently at 150 MiB/s. If both overlap, simplified combined throughput 275 MiB/s, before overhead/burst/replication. Record measured percentile latency, write/read mix, realistic concurrency, growth, failure-domain and recovery constraints instead of selecting a model solely from average throughput.
+
+**Evidence boundary (December 31, 2026):** Exact published objective map opened; added design scenarios using measurable conditions and original checks.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. A workload has 8,000 IOPS at 16 KiB each; what is approximate throughput?
+
+    **Answer:** 125 MiB/s for that uniform request size, excluding overhead; real mixed workloads need measurements.
+
+2. A vendor sizing tool says capacity fits but no latency data is available. Can you commit to SLA?
+
+    **Answer:** No; establish representative measured workload and acceptance targets; validate sizing under expected concurrency/failures.
+
+3. Customer needs fast transaction block access and shared unstructured file access. Should all datasets use one protocol?
+
+    **Answer:** Not automatically; match application access semantics, performance, protection and compatibility to storage architecture.
+
+4. An architecture has two controllers and one common network element. What's missing?
+
+    **Answer:** End-to-end failure-domain analysis; controller redundancy does not remove shared link, fabric, power or management dependencies.
+
+5. Could Kubernetes adoption alone justify Portworx?
+
+    **Answer:** No; assess workload statefulness, storage access, orchestration, recovery, support, operational ownership and constraints first.
+
+6. Replication is required, but only one site meets latency requirements and the other is distant. How should the architect proceed?
+
+    **Answer:** Compare synchronous and asynchronous tradeoffs against supported latency/distance and RPO/RTO; document unresolved constraints.
+
+7. A reference architecture uses a different host OS release than the customer. Is it direct compatibility evidence?
+
+    **Answer:** No; verify exact host, protocol, integration, multipathing and platform versions against current support sources.
+
+8. How should storage observability support design validation?
+
+    **Answer:** Establish workload-facing latency/availability/capacity metrics plus component telemetry, baselines and alert ownership; correlate before drawing conclusions.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
