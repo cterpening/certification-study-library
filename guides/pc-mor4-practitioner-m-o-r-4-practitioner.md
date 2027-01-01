@@ -70,6 +70,49 @@ A supplier outage threatens a critical service. Frame the context and risk crite
 
 **Answer checkpoint:** State the baseline and assumptions, compare relevant evidence and dependencies, identify decision authority, then record an owner, review condition and safe next action.
 
+
+## Applied learning and worked example
+
+**Public scope recheck:** Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Sources: [M_o_R 4 Practitioner](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-4-practitioner-3303).
+
+A hospital group is considering phased adoption of a new scheduling platform. Objectives include reducing appointment delays and ensuring a resilient patient service. Risk A is interruption caused by central identity/network failure; risk B is staff unavailability during changeover. Both depend on the same regional rollout timing, so separate expected impacts cannot be blindly added if both cause the same canceled appointments. A pilot in one facility gives measurable recovery time and training coverage, but its user profile differs from other facilities. Include the operational service owner, change team, strategic decision makers, risk specialists and frontline staff; invite people to report weak evidence without punishment or optimistic suppression. Use a linked risk register and a decision summary that states what evidence supports which objective. Set triggers: pause rollout if simulated recovery exceeds the agreed limit, or if training coverage falls below the locally agreed acceptance threshold; allocate fallback capacity before committing. Track the new risk introduced by a temporary dual system, and how it interacts with the original risks. The integrated cycle remains active as observations shift; use the exact six-perspective and eight-process labels from matching issuer learner materials rather than inventing them.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. An operational team rates each supplier risk separately, overlooking their shared dependency. What perspective is missing?
+
+    **Answer:** Consider interaction and combined exposure across functions and decision levels, including shared causes and consequences.
+
+2. Why should a programme-level estimate not automatically add the full value of overlapping outage losses?
+
+    **Answer:** The same canceled appointment or service interruption cannot be counted twice merely because two risks contribute. Use a joint-event scenario and explicit assumptions.
+
+3. Staff fear penalties for reporting missed milestones. How can this affect risk assessment?
+
+    **Answer:** Suppressed reports bias likelihood and impact assumptions; build a safe reporting culture, use direct evidence and challenge optimistic estimates.
+
+4. A pilot succeeds at a small hospital. Does it establish equivalent rollout risk at larger sites?
+
+    **Answer:** No. Compare volume, dependencies, staffing and recovery capacity; test representative settings and disclose limits.
+
+5. What evidence should trigger a previously planned pause in the example?
+
+    **Answer:** Measured/rehearsed recovery above the agreed bound or training below the documented acceptance threshold; thresholds are illustrative organization-specific decisions, not official exam values.
+
+6. Why assess the dual-system fallback as a new source of risk?
+
+    **Answer:** A treatment can create secondary exposure such as reconciliation errors or increased workload; assess and monitor its consequences alongside residual risk.
+
+7. Distinguish monitoring a leading indicator from confirming a realized effect.
+
+    **Answer:** Indicator predicts or signals changed exposure, whereas realized outcome is actual measured service impact; neither alone provides all the decision evidence.
+
+8. Which edition/eligibility statement is supported by the current public page?
+
+    **Answer:** M_o_R 4 Practitioner is distinct from M_o_R 3. The issuer page lists no prerequisite, 65 questions/135 minutes/open book/50% (verify actual candidate terms).
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

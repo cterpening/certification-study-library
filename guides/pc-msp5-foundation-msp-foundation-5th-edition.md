@@ -70,6 +70,49 @@ Programme risks may span projects, dependencies and organizational change. Tailo
 
 A programme or office reports progress, but the outcome or decision quality is worsening. Identify the relevant baseline, scope, owner, uncertainty and next controlled action. Explain how the result will be reviewed.
 
+
+## Applied learning and worked example
+
+**Public scope recheck:** Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Sources: [MSP Foundation fifth edition](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MSP-6/msp-foundation-5th-edition-2930).
+
+A retailer modernizes its returns process through a programme comprising customer portal, warehouse scanning, staff training and policy redesign projects. Each project has acceptance criteria, but no isolated output guarantees an outcome: a new portal will not lower return turnaround if warehouse procedures still require hand entry. The programme defines a vision (returns processed consistently within three days), coordinates delivery and adoption, and monitors strategic benefit. Baseline average turnaround eight days; after one region starts using both tools and training, average is five days on comparable case mix, not yet target. A project manager owns an individual delivery plan; a programme-level owner coordinates dependencies, quality, risks and business readiness; a designated business owner validates changed outcomes after handover. At an intermediate decision point, verify that training, service support, data migration and process acceptance are ready before expanding. A pilot in one region may need tailoring for regional workflow constraints rather than copying all controls mechanically. Use issuer materials for exact method definitions; the case is independent.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. Why combine the four related projects into a programme?
+
+    **Answer:** Coordinate interdependent outputs, change adoption, governance and benefits toward one strategic outcome rather than optimize projects independently.
+
+2. The warehouse scanner project signs off its hardware but turnaround remains eight days. What is the distinction?
+
+    **Answer:** The scanner is a delivered capability/output; measured return turnaround is an outcome/benefit measure and depends on process adoption.
+
+3. Average turnaround falls from eight to five days. What improvement is observed and does it meet the target?
+
+    **Answer:** Three days saved on the comparable average (37.5% reduction against eight). Five days is still above the three-day target.
+
+4. Who should verify real business benefits after project output acceptance?
+
+    **Answer:** The accountable business/benefit owner using agreed baseline, measure, sampling and attribution; project team output signoff is not enough.
+
+5. A supplier might miss training delivery; warehouse testing is already late. Which is risk and which is issue?
+
+    **Answer:** Potential future training delay is a risk; actual missed warehouse testing is an issue needing action.
+
+6. Why approve the next rollout phase only after readiness evidence?
+
+    **Answer:** This avoids expanding incomplete capability, protects service continuity and preserves governance oversight of costs, risk and benefit evidence.
+
+7. A remote region's processes differ from the pilot's. What does responsible tailoring mean?
+
+    **Answer:** Adapt processes, communications and controls to local context while preserving needed objectives, decision rights, quality and accountability.
+
+8. What is a useful communication difference between a regional operational team and programme sponsor?
+
+    **Answer:** Teams need task, timing and support information; sponsor needs progress, deviations, benefit outlook, risk and decisions.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -92,7 +135,7 @@ This is a curated starting point, not a complete list or a requirement to consum
 - **About 10–15 minutes** per listing to review the public course/credential page. This estimate is for checking descriptions and terms, not course seat time or study time.
 
 - [iLEARN: MSP Foundation](https://www.innovativelearning.eu/products/msp/msp-foundation.html) — exact MSP Foundation course, provider advertises three days of classroom/distance learning and PeopleCert accreditation. Paid; confirm current delivery and package.
-- [PeopleCert MSP Foundation (5th edition)](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MSP-6/msp-foundation-5th-edition-2930) — official credential/edition reference; no course runtime was published on the page checked.
+- [PeopleCert MSP Foundation (5th edition)](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MSP-6/msp-foundation-5th-edition-2930) — official credential/edition reference; the issuer currently lists 10–12 hours of interactive eLearning; not total study duration.
 
 **VERIFY CURRENT** edition, prerequisites, course schedule, exam package, languages and regional availability before booking.
 

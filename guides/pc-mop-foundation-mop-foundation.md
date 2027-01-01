@@ -100,6 +100,49 @@ An organization has funding for only two of four proposed initiatives. Compare s
 
 **Answer checkpoint:** State the baseline and assumptions, compare relevant evidence and dependencies, identify decision authority, then record an owner, review condition and safe next action.
 
+
+## Applied learning and worked example
+
+**Public scope recheck:** Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Sources: [current MoP Foundation / PRINCE2 Portfolio Management product page](https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/MoP-4/mop-foundation-2644).
+
+A city agency has a $900k change budget and three requests: an essential records-compliance upgrade ($400k, deadline this quarter), an online resident appointment redesign ($300k, projected annual benefit $180k), and a reporting automation project ($500k, projected annual benefit $250k). The first is a mandatory constraint, not simply a low-scoring optional investment. Funding the first and third exhausts the budget; funding the first and second leaves $200k contingency or capacity for a smaller future proposal. Dependencies matter: the reporting project requires clean records from the first initiative and both use the same data engineer. Show options, cost, demand on scarce roles, benefit owners and assumptions; assess whether the apparent larger benefit justifies waiting or consuming all contingency. Portfolio decisions select, sequence or stop investments as a whole. Project delivery schedules execute agreed scope; don't assume today's ranking remains valid after constraints change. Make benefits measurable: e.g., average resident wait time currently 12 days, target 7, customer service director owns periodic evidence. A completed portal is an output, not evidence that wait time improved.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. How does the portfolio viewpoint differ from managing the detailed schedule for the records upgrade?
+
+    **Answer:** Portfolio governance compares and balances all investments against objectives, capacity and risk; the project team plans and controls delivery of the selected investment.
+
+2. Which constraint should be addressed before ranking optional benefits?
+
+    **Answer:** Confirm the mandatory regulatory deadline and required compliant scope; do not sacrifice an unavoidable obligation merely because an optional investment scores higher.
+
+3. Which combinations fit the stated $900k funding limit while including the compliance upgrade?
+
+    **Answer:** Compliance plus appointment totals $700k; compliance plus reporting totals $900k. Funding all three would total $1.2m and exceed the limit.
+
+4. Why can $250k of expected benefit fail to justify starting the reporting project immediately?
+
+    **Answer:** The dependency, shared specialist, actual benefit confidence and lack of contingency may make immediate start infeasible or unnecessarily risky.
+
+5. What observation would establish the appointment redesign's intended benefit rather than its completion?
+
+    **Answer:** Compare defined wait-time measures from equivalent groups/time windows against the 12-day baseline and 7-day target; name an accountable owner.
+
+6. Both optional initiatives depend on one specialist. Who should resolve the conflict?
+
+    **Answer:** The authorized portfolio decision forum should balance competing allocations using a reliable capacity estimate and consequences, rather than allow conflicting promises by individual project teams.
+
+7. The owner reports no improvement in resident wait time after rollout. What should be reviewed?
+
+    **Answer:** Check the benefit definition, adoption, demand mix, service bottlenecks and data, then choose a corrective action or change the investment forecast.
+
+8. When might a rejected proposal be reconsidered?
+
+    **Answer:** When strategy, funding, capacity, dependency readiness or evidence changes enough to alter the balance; record the reason and review point.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

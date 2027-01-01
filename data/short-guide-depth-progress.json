@@ -297,97 +297,97 @@
       "vendor_id": "peoplecert",
       "code": "PC-MOP-FOUNDATION",
       "guide_path": "guides/pc-mop-foundation-mop-foundation.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-MOP-PRACTITIONER",
       "guide_path": "guides/pc-mop-practitioner-mop-practitioner.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-MOR3-FOUNDATION",
       "guide_path": "guides/pc-mor3-foundation-m-o-r-foundation-3rd-edition.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-MOR3-PRACTITIONER",
       "guide_path": "guides/pc-mor3-practitioner-m-o-r-practitioner.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-MOR4-PRACTITIONER",
       "guide_path": "guides/pc-mor4-practitioner-m-o-r-4-practitioner.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-MSP5-FOUNDATION",
       "guide_path": "guides/pc-msp5-foundation-msp-foundation-5th-edition.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-MSP5-PRACTITIONER",
       "guide_path": "guides/pc-msp5-practitioner-msp-practitioner-5th-edition.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-P3O-FOUNDATION",
       "guide_path": "guides/pc-p3o-foundation-p3o-foundation.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-P3O-PRACTITIONER",
       "guide_path": "guides/pc-p3o-practitioner-p3o-practitioner.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-PRINCE2-7-FOUNDATION",
       "guide_path": "guides/pc-prince2-7-foundation-prince2-project-management-foundation-version-7.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Current public page confirms 60 questions, 60 minutes, closed book, 60%; prior 40-question wording corrected. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-SDI-SDA-V8",
       "guide_path": "guides/pc-sdi-sda-v8-service-desk-analyst-v8-sda.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current PeopleCert v8 listing and explicitly versioned 2020 SDI standard independently distinguished from v9. Issuer-specific exam information states closed book, 65% pass, ATO training, English/Spanish; count and duration not displayed; confirm candidate terms. The generic booking modal does not establish an alternative format. No candidate booking. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",
       "code": "PC-SDI-SDM-V8",
       "guide_path": "guides/pc-sdi-sdm-v8-service-desk-manager-v8-sdm.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current PeopleCert v8 listing and explicitly versioned 2020 SDI standard independently distinguished from v9. Issuer-specific exam information states closed book, 65% pass, ATO training, English/Spanish; count and duration not displayed; confirm candidate terms. The generic booking modal does not establish an alternative format. No candidate booking. Formal review gate unchanged."
     },
     {
       "vendor_id": "peoplecert",

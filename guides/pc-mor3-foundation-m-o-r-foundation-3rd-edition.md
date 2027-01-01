@@ -70,6 +70,49 @@ A team considers a rushed release with uncertain rollback capacity. Identify the
 
 **Answer checkpoint:** State the baseline and assumptions, compare relevant evidence and dependencies, identify decision authority, then record an owner, review condition and safe next action.
 
+
+## Applied learning and worked example
+
+**Public scope recheck:** Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Sources: [M_o_R Foundation third edition](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-foundation-3rd-edition-774), [PeopleCert FAQ](https://www.peoplecert.org/help-and-support/FAQ).
+
+A university plans a learning management system update before enrollment opens. The objective is availability for students and accurate registrations. A known unsupported old integration poses a possible three-hour interruption at peak time: this is uncertainty until an interruption materializes. A risk record identifies the cause (untested interface), possible event (failed data hand-off) and consequence (enrollment delay). A system owner obtains rehearsal results and a recovery estimate; a release authority compares a delay against the impact of an outage. Choose a proportional assessment instead of precise-looking estimates without evidence. For illustration, if likelihood is 20% and a one-time interruption costs $50k, a simple expected monetary impact is $10k; it is not a maximum loss or an automatic decision. A rehearsal costing $4k may reduce uncertainty, but an estimate of reduced exposure must be tested. Set a measurable stop/review condition, an owner for response, a trigger for activating recovery, and report uncertainty to affected service teams. Risk practice repeats as new evidence changes the assessment.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. What makes a possible interface failure a risk rather than an observed incident?
+
+    **Answer:** It is an uncertain future event affecting an objective. An actual interruption requires issue/incident action as well as reviewing future risks.
+
+2. What is wrong with describing the risk only as “system update”?
+
+    **Answer:** A topic is not a risk statement; specify cause, event and effect on the objective.
+
+3. With 20% likelihood and $50k impact, what is the simple expected monetary impact and what does it not show?
+
+    **Answer:** 0.20 × $50,000 = $10,000; it is an expected value under stated assumptions, not a guarantee or worst-case amount.
+
+4. A control rehearsal reduces estimated likelihood to 5% at the same impact. Calculate illustrative residual expected impact.
+
+    **Answer:** 0.05 × $50,000 = $2,500; verify whether rehearsal evidence supports the reduction and account for remaining uncertainty.
+
+5. Why should an authorized decision owner review and accept residual risk?
+
+    **Answer:** The person accountable for the objective must understand tolerance, decision consequences and unresolved exposure, not delegate acceptance implicitly to an analyst.
+
+6. What separates a planned response from a contingency?
+
+    **Answer:** A response changes exposure now; a contingency is prepared for activation if a specified event or trigger occurs.
+
+7. The service team learns an additional integration is unsupported. What should happen to the existing assessment?
+
+    **Answer:** Record the new information, assess combined exposure and dependencies, revise response and communicate/review the release decision.
+
+8. Why should learners not substitute labels from M_o_R 4 for third-edition exam terminology?
+
+    **Answer:** The issuer explicitly separates editions; public topics overlap, but exact terminology and method structures should come from the matching official learning materials.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

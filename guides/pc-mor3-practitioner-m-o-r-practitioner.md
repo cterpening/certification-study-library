@@ -70,6 +70,49 @@ A delivery partner may miss a regulatory milestone. Tailor the M_o_R 3 approach 
 
 **Answer checkpoint:** State the baseline and assumptions, compare relevant evidence and dependencies, identify decision authority, then record an owner, review condition and safe next action.
 
+
+## Applied learning and worked example
+
+**Public scope recheck:** Exact current public issuer scope rechecked on December 31, 2026. The original exercises are role-based learning, not a complete weighted syllabus or a live exam/candidate-account verification. Sources: [M_o_R Practitioner third edition](https://www.peoplecert.org/browse-certifications/change-risk-and-benefits-management/M_o_R-3/m_o_r-practitioner-776).
+
+A finance modernization programme has a data-conversion partner whose delivery may miss a legal reporting date. The programme objective is reliable submission by the statutory deadline. Operational teams can implement fallback manual reconciliation; finance can validate sample records; legal can clarify whether a delayed filing is acceptable. A delay risk affects cost, schedule, compliance and reputational outcomes, so stakeholder-specific views must inform a single decision. Consider an illustrative loss/disruption estimate $160k with baseline probability 25%, expected impact $40k. An alternate validated supplier route costs $12k and might reduce probability to 10% (expected impact $16k); if those assumptions hold, total response-plus-residual expectation is $28k versus $40k without treatment. Sensitivity: a 20% residual probability gives $44k including response cost, so the recommendation depends on evidence of efficacy. The potential legal breach may be unacceptable even if expected savings favor acceptance. Coordinate risk owner, treatment owner and contingency owner; embed supplier milestone/quality evidence in normal programme review, set escalation if drift exceeds tolerance, and reassess on receipt of credible test results. Do not infer official formulas or method artifact requirements from this exercise.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. Under the supplied initial estimates, what is expected impact before treatment and total treatment-plus-residual expectation?
+
+    **Answer:** Baseline $40k (0.25 × $160k); treatment-plus-residual = $12k + 0.10 × $160k = $28k.
+
+2. If residual probability is 20%, is the same option financially preferable under this simplified model?
+
+    **Answer:** No; $12k + 0.20 × $160k = $44k, greater than $40k without treatment, holding all else equal.
+
+3. Why is expected financial value not sufficient when legal deadlines are involved?
+
+    **Answer:** Some obligations/tolerances are non-negotiable or have impact not captured in a monetary estimate; verify legal advice and authorized escalation.
+
+4. A risk owner signs an assessment but a supplier manager controls the mitigation. How should responsibility be documented?
+
+    **Answer:** Make accountability for exposure, execution of mitigation, monitoring and contingency explicit; do not mistake an assessment signoff for action completion.
+
+5. Risk reports give only an enterprise-wide aggregate and no process detail. What different perspectives matter?
+
+    **Answer:** The effects differ for project/programme delivery, operational staff, compliance and strategic objectives. Link the level-specific evidence and owners without simply adding duplicate losses.
+
+6. A supplier meets the milestone but sample quality degrades. How should the risk be reviewed?
+
+    **Answer:** Reassess likelihood/impact, validate the failed acceptance evidence, amend responses and decide whether to activate contingency; report the new uncertainty.
+
+7. How does an agreed review trigger embed risk management into delivery rather than create a separate periodic report?
+
+    **Answer:** Use milestone forecasts, quality checks and named escalation conditions in the existing delivery governance cadence.
+
+8. Which prerequisite and edition must be matched before using the official Practitioner resources for this route?
+
+    **Answer:** The issuer lists M_o_R Foundation (3rd edition) as prerequisite. Use third-edition guidance, not M_o_R 4 or a re-registration syllabus.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
