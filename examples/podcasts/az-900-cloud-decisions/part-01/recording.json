@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "episode.mp3",
   "mp3_sha256": "421ed72caedc79981940cbd32112f6849ef72bcca5c4fbf6027286467bf9976a",
-  "package_manifest_sha256": "be26ce793ea4b75be112b6300adcf2c6b9be917262f46e4876c743fb0e090876",
+  "package_manifest_sha256": "07bd3b8f4496d0796d09db87d9a4b11c109bc6a703e4ffeba5a2cb9a2bcf6569",
   "script_sha256": "59d65cfeb7e9ef7cbba5193ebb0ccdc70a1e25b3562e4f7886d04e66510d93e0",
   "transcript_sha256": "c5456c5d3d19bc778c914388603e586e0921d593784af99b59f6ded8db2a5655",
   "duration_seconds": 261.0048,
@@ -67,9 +67,9 @@
     "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
   },
   "catalog_reconciliation": {
-    "date": "2026-12-30",
-    "original_package_manifest_sha256": "673635109a691612817d8d96c221f984ee88551fd2bde0112dbd9b170db8cbc9",
-    "scope": "Source catalog and health only; exact artifact, script, transcript and MP3 integrity checked. No new listening or human review."
+    "date": "2026-12-31",
+    "original_package_manifest_sha256": "be26ce793ea4b75be112b6300adcf2c6b9be917262f46e4876c743fb0e090876",
+    "scope": "Meta Community Management lifecycle metadata only. Exact study artifacts, regenerated script and transcript, and MP3/audio-check hashes verified unchanged; no new listening or human review."
   },
   "az401_catalog_reconciliation": {
     "date": "2026-12-30",

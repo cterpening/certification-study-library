@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "package_path": "examples/study-packs/ab-900-audio-study-guide",
-  "package_manifest_sha256": "5e97e913b8fe244a8d4323e2555ce3044e0aca1c28bcc6ad877853ad3a24cc87",
+  "package_manifest_sha256": "aa60604f7f34ca9b8fc5dc3df8ee77082f95ec84894e3f1102248f7a1f55e33a",
   "script_sha256": "83a88d87deb6fbe61367ac6ca63bb2af342e9d36224742b8960bcda7b0f18fe2",
   "transcript_sha256": "bbb217fe997134001fa436e326a31a7155dbced68b462f112413f1aa511d06fe",
   "word_count": 1684,

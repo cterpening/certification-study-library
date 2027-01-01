@@ -93,6 +93,8 @@
 - December 23, 2026: Reconciled SAP provider indices 40–49 to ten existing limited guides and recorded current role/objective/access evidence. Repaired C_TFG20 Fieldglass lifecycle teaching and C_CPI Integration Suite objective consistency after fresh-context review. Both repaired guides passed final exact-hash fresh review with notes; all ten remain review-required. Provider-path audit is 249/518 linked, with 269 rows still unreviewed. No exam, booking, tenant, product or lab execution is claimed.
 # Changelog
 
+- December 31, 2026: Expanded eleven remaining Meta, Juniper, PMI and TRIM guides with 88 original role-specific practice checks; marked Meta Community Management exam closure instead of expanding retired exam preparation. Updated depth tracker and bounded public evidence.
+
 - December 31, 2026: Expanded twelve GIAC guides with 96 original role-specific defensive and authorized-security checks replacing 60 generic items, added original tabletop examples, and corrected GX-FA identity. GLIR current format and public outcome details newly confirmed. Updated depth tracker.
 
 - December 31, 2026: Expanded ten SAP technical guides with 80 original scenario checks and focused learning on Integration Suite, Fiori, HANA, security, analytics, governance, Cloud ALM, ABAP Cloud and Joule Studio; current public source and access boundaries retained. Updated depth tracker.

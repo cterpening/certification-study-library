@@ -15,7 +15,7 @@ upcoming_change_checked: 2026-12-24
 
 > **Independent AI-assisted resource — HUMAN REVIEW PENDING.** The issuer is authoritative.
 
-**Route:** PeopleCert lists TRIM Foundation as a service-management credential covering the [TRIM model and core principles](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/TRIM-11/trim-foundation-2154). Its current page shows English and closed-book information but omits a complete exam contract.
+**Route:** PeopleCert lists TRIM Foundation as a service-management credential covering the [TRIM model and core principles](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/TRIM-11/trim-foundation-2154). The current page, checked December 31, 2026, names OpenTRIM, Foundation, no recertification and English; conflicting book-status displays and missing full exam contract remain.
 
 **Assessment:** The current page omits a complete exam contract and contradicts itself on book status. The [2017 PeopleCert announcement](https://www.peoplecert.org/news-and-announcements/2017/TRIM%20The%20Rational%20IT%20Model) gives 20 questions, 45 minutes and 65%; treat these as historical issuer details only, not current terms. **VERIFY CURRENT** all assessment details.
 
@@ -35,15 +35,11 @@ A model structure helps teams see responsibilities, service processes and interf
 
 **Worked scenario and failure mode:** Incident work is split across teams with no clear handoff. Map ownership and escalation through the model before changing the organization.
 
-**Practice:** State the evidence, decision owner, uncertainty and follow-up condition.
-
 ## Topic 2: Core service-management principles
 
 Service management coordinates people, process, information and technology around user outcomes. Define expected service and feedback before selecting controls.
 
 **Worked scenario and failure mode:** A team closes tickets quickly but users reopen many. Examine resolution quality and end-to-end outcomes, not closure count alone.
-
-**Practice:** State the evidence, decision owner, uncertainty and follow-up condition.
 
 ## Topic 3: Governance, roles and escalation
 
@@ -51,21 +47,58 @@ Governance clarifies who can decide, who is accountable and when issues move to 
 
 **Worked scenario and failure mode:** A supplier delay affects a critical service. Use the agreed escalation route and retain one accountable owner across the handoff.
 
-**Practice:** State the evidence, decision owner, uncertainty and follow-up condition.
-
 ## Topic 4: Templates, procedures and continual improvement
 
 Templates and procedures should make work repeatable while allowing controlled adaptation. Review evidence from service outcomes and revise guidance when it fails.
 
 **Worked scenario and failure mode:** A procedure is followed but creates rework. Record the failure, identify the control purpose and update the approved practice after review.
 
-**Practice:** State the evidence, decision owner, uncertainty and follow-up condition.
-
 > **About related items:** Examples are original learning scenarios, not recalled or predicted exam questions.
 
 ## Readiness check
 
 Explain one scenario, the evidence and trade-off, and what would change your decision.
+
+
+## Applied learning and worked example
+
+A fictional internal payroll portal depends on the application team, service desk and an external identity supplier. On Monday, 30 staff report an inability to sign in. The desk records users affected, incident time, known workaround and service owner; the app team assesses application health and identity handoff; the supplier owner opens an approved escalation with the evidence and a next update time. One accountable service owner manages the cross-team outcome. The technical owner can change the platform only through its authorized procedure; a service desk workaround does not fix the supplier dependency. After restoration, compare preincident and postincident sign-in success for the affected staff, reconcile incident records, and review whether the service handoffs prevented timely response. Update the template if it omitted supplier escalation information, assign ownership for that revision, and rehearse the revised process on invented records.
+
+## Scenario checks and exam distinctions
+
+Original supporting learning, not a mapped or recalled exam question set.
+
+1. A service desk, host team and supplier each resolve their own task, but the payroll portal still fails for users. What does the model help reveal?
+
+    **Answer:** The service outcome depends on cross-team responsibilities and handoffs, not isolated task completion. Identify the accountable end-to-end owner and unresolved dependencies.
+
+2. An escalation ticket is passed to a supplier with no symptom, time or affected scope. What should the originating team add?
+
+    **Answer:** Record specific evidence, incident ID, timestamp, impact, authorized contact, owner, expected next update and any operational constraints; protect private data.
+
+3. What is the difference between a governance decision and executing a documented procedure?
+
+    **Answer:** Governance establishes accountability, authority and policy; a procedure carries out authorized activities toward the intended service outcome.
+
+4. Why should a model include supplier interfaces rather than just internal teams?
+
+    **Answer:** Dependencies outside the organization can determine service outcomes, and explicit escalation/ownership supports coordination.
+
+5. A template is followed exactly but misses a recurring control failure. Should it be preserved merely for compliance?
+
+    **Answer:** No. Confirm the control purpose and evidence, seek an approved improvement, assign the owner and retest the revised template.
+
+6. An incident dashboard shows lower ticket counts after a workaround, but users still cannot sign in. Is the service restored?
+
+    **Answer:** Ticket count alone is insufficient. Assess user outcomes, successful service transactions, workaround coverage and unresolved causes.
+
+7. Does the reference model's relationship to ISO/IEC 20000 mean an individual Foundation certificate grants organizational ISO certification?
+
+    **Answer:** No. Learning the model is distinct from organizational conformity assessment and certification.
+
+8. A study website claims the 2017 exam duration is guaranteed today. What should a learner do?
+
+    **Answer:** Treat it as dated evidence, verify current issuer candidate terms and do not assume an incomplete or conflicting page establishes the current assessment.
 
 ## Key terms and phrases
 

@@ -4897,15 +4897,15 @@
       "vendor_id": "meta",
       "title": "Meta Community Management",
       "level": "expert",
-      "status": "active",
+      "status": "changing",
       "study_guide_url": "https://business-auth.facebook.com/business/learn/certification",
       "guide_path": "guides/meta-community-community-management.md",
       "blueprint_last_checked": "2026-12-23",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
-      "study_prerequisites": "Verify current Meta certification page; no prerequisite was confirmed in the public catalog review.",
-      "upcoming_change_status": "none-announced",
-      "upcoming_change_checked": "2026-12-23"
+      "study_prerequisites": "Issuer states registration for 600-101 closes December 31, 2026 and the certification is not offered afterward. Confirm any existing candidate arrangements with Meta; historical reference only thereafter. The distinct Coursera program is not a confirmed equivalent credential.",
+      "upcoming_change_status": "retirement-announced",
+      "upcoming_change_checked": "2026-12-31"
     },
     {
       "code": "META-CSP",
@@ -6030,7 +6030,7 @@
       "upcoming_change_checked": "2026-12-23",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
-      "study_prerequisites": "Six to twelve months of relevant experience is described; associate accreditations are suggestions. The issuer page wording varies between “Support Engineer ONTAP\u201d and “Certified Support Engineer.\u201d"
+      "study_prerequisites": "Six to twelve months of relevant experience is described; associate accreditations are suggestions. The issuer page wording varies between “Support Engineer ONTAP” and “Certified Support Engineer.”"
     },
     {
       "code": "NS0-305",
@@ -10185,7 +10185,7 @@
       "upcoming_change_checked": "2026-12-24",
       "review_status": "review-required",
       "content_basis": "public-sources-only",
-      "study_prerequisites": "No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. “Discovering SAP\u201d is journey guidance only."
+      "study_prerequisites": "No separate formal exam-eligibility prerequisite was displayed. Learning Hub certification attempts and a valid SAP Universal ID are access guidance. “Discovering SAP” is journey guidance only."
     },
     {
       "code": "SAP-BDCDA",

@@ -137,81 +137,81 @@
       "vendor_id": "juniper",
       "code": "JN0-650",
       "guide_path": "guides/JN0-650-juniper-enterprise-routing-and-switching-professional-jncip-ent.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current issuer overview confirms 65 multiple-choice questions, 90 minutes, English, Pearson VUE; no published weights. Version/platform applicability is issuer-specific. Original role-specific examples and questions. Formal review gate unchanged."
     },
     {
       "vendor_id": "juniper",
       "code": "JPR-946",
       "guide_path": "guides/JPR-946-juniper-enterprise-routing-and-switching-expert-jncie-ent.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "The current issuer overview confirms six-hour English practical assessment and JNCIP-ENT prerequisite, with vEX/vSRX 25.2R1 and vMX 23.2R2. The issuer public lab schedule displayed remote-proctored regional sessions; actual candidate booking and availability not established. Original role-specific examples and questions. Formal review gate unchanged."
     },
     {
       "vendor_id": "juniper",
       "code": "JPR-962",
       "guide_path": "guides/JPR-962-juniper-service-provider-routing-and-switching-expert-jncie-sp.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current issuer overview confirms six-hour English practical assessment, JNCIP-SP prerequisite. Public regional schedule showed remote-proctored sessions; exact software baseline and actual booking remain unverified. Original role-specific examples and questions. Formal review gate unchanged."
     },
     {
       "vendor_id": "meta",
       "code": "META-BMS",
       "guide_path": "guides/meta-bms-business-marketing-strategy.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "The exact exam details were not directly readable; public current catalog and prep workshops support the broad role and learning context, not a weighted exam map. Added role-specific original learning and checks; formal review gate unchanged."
     },
     {
       "vendor_id": "meta",
       "code": "META-COMMUNITY",
       "guide_path": "guides/meta-community-community-management.md",
-      "disposition": "pending",
+      "disposition": "retirement",
       "questions_authored": 0,
-      "note": ""
+      "note": "Issuer announces last registration December 31, 2026 and no exam offered afterwards. Historical reference retained rather than expanding outgoing exam prep."
     },
     {
       "vendor_id": "meta",
       "code": "META-CSP",
       "guide_path": "guides/meta-csp-creative-strategy-professional.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "The current direct issuer page gives 105 minutes and 12-month validity; check current candidate terms. Its four published weights are preserved; a FAQ heading references another credential but the page body identifies Creative Strategy. Added role-specific original learning and checks; formal review gate unchanged."
     },
     {
       "vendor_id": "meta",
       "code": "META-DMA",
       "guide_path": "guides/meta-dma-digital-marketing-associate.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "The exact exam page was not directly readable. The public exam-specific Blueprint course list supports this learning map, not exact assessment counts or weights. Added role-specific original learning and checks; formal review gate unchanged."
     },
     {
       "vendor_id": "meta",
       "code": "META-MBP",
       "guide_path": "guides/meta-mbp-media-buying-professional.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "The current direct issuer page lists 105 minutes and 12-month validity and publishes weighted areas. Check current account and candidate terms. Added role-specific original learning and checks; formal review gate unchanged."
     },
     {
       "vendor_id": "meta",
       "code": "META-MPP",
       "guide_path": "guides/meta-mpp-media-planning-professional.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "The exact exam page was not directly accessible. The public named Blueprint course collection supports the learning map, not a directly verified weighted assessment outline. Added role-specific original learning and checks; formal review gate unchanged."
     },
     {
       "vendor_id": "meta",
       "code": "META-MSP",
       "guide_path": "guides/meta-msp-marketing-science-professional.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "The current direct issuer page lists 105 minutes and 12-month validity; it identifies relevant experience as intended audience, not confirmed mandatory exam eligibility. Verify current terms. Added role-specific original learning and checks; formal review gate unchanged."
     },
     {
       "vendor_id": "netapp",
@@ -393,17 +393,17 @@
       "vendor_id": "peoplecert",
       "code": "PC-TRIM-FOUNDATION",
       "guide_path": "guides/pc-trim-foundation-trim-foundation.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current public TRIM purpose and historic issuer announcement rechecked; original role-level practice, no current detailed weighting or complete exam contract verified."
     },
     {
       "vendor_id": "pmi",
       "code": "CSPP",
       "guide_path": "guides/cspp-certified-sustainable-project-professional-cspp.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "The April 2026 v2 ECO is current public evidence; retain the issuer-displayed weights (101% in each pathway without normalization). The practitioner bundle and ECO differ in stated eligible credential lists; verify route eligibility directly. Non-certified route shows age 18+ and diploma plus 20 hours; practitioner route 12 hours. Required formal training precedes scheduling. The exam reports 175 minutes and a 10-minute mid-exam break; do not assume the break adds to total time. Original role-specific examples and questions. Formal review gate unchanged."
     },
     {
       "vendor_id": "pure-storage",
