@@ -14228,7 +14228,7 @@
       "exam_code": "SAP-LCNC",
       "title": "SAP Certified - SAP Build Developer (C_LCNC)",
       "official_url": "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build",
-      "status": "active",
+      "status": "retirement-announced",
       "source_id": "sap-intake",
       "aliases": [
         "C_LCNC"
@@ -14236,20 +14236,25 @@
       "reference": {
         "section": "references",
         "slug": "sap",
-        "access": "Public SAP credential page checked 2026-12-21; confirm current enrollment, exam version, eligibility, and attempts with SAP.",
+        "access": "Public SAP credential and announced retirement rechecked 2026-12-31; confirm current enrollment, eligibility and attempts with SAP.",
         "source_urls": [
           "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build",
-          "https://learning.sap.com/learning-journeys/developing-with-sap-build-from-apps-to-automation"
+          "https://learning.sap.com/learning-journeys/developing-with-sap-build-from-apps-to-automation",
+          "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1"
         ],
         "library_key": true
       },
       "lifecycle": {
-        "checked_on": "2026-12-21",
+        "checked_on": "2026-12-31",
         "source_urls": [
-          "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build"
+          "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build",
+          "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1"
         ],
-        "notes": "Public page lists Process Automation (100%) and announces C_LCNC_2601 under development, planned H2 2026; launch and C_LCNC retirement are unconfirmed."
-      }
+        "notes": "SAP announces C_LCNC retirement on January 26, 2027 and recommends C_DEVJS (Joule Studio Developer). The earlier C_LCNC_2601 plan is historical; its public launch or equivalence is not established. C_DEVJS explicitly distinguishes itself from the free-voucher C_JSD exam. Signed-in booking is unverified."
+      },
+      "retirement_date": "2027-01-26",
+      "retirement_scope": "C_LCNC certification retirement; issuer recommends distinct C_DEVJS alternative",
+      "retirement_source_url": "https://learning.sap.com/certifications/sap-certified-associate-low-code-no-code-developer-sap-build"
     },
     {
       "vendor_id": "sap",

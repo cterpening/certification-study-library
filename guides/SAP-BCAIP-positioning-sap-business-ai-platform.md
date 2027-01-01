@@ -71,6 +71,55 @@ Choose a fictional customer whose service team spends time searching policy docu
 - [ ] I can identify a reason to pause or reject a proposed AI use case.
 - [ ] I can explain that public journey topics do not disclose exam weights.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The exact [issuer credential](https://learning.sap.com/certifications/sap-certified-positioning-sap-business-ai-platform-1) and linked public learning journey were opened. SAP directs candidates to a Learning Hub subscription including exam attempts and SAP Universal ID with a secondary email. Signed-in booking, individual entitlement, practice systems and assessment execution were not verified. Learning preparation is not a separate mandatory examination prerequisite. The journey lists Discovering the Autonomous Enterprise as learning preparation; platform positioning does not establish SKU availability, access or realized business results.
+
+### Choose a bounded AI solution and calculate pilot benefit
+
+A fictional manufacturer reviews a queue of 400 purchase exception records per month; investigation averages eight minutes per exception. A bounded pilot tests AI-generated summaries and explanatory context, without allowing the agent to modify the supplier or purchase record. If comparable measured average effort moves from eight to five minutes at the same volume and usage, 400 × 3 = 1,200 minutes or 20 gross hours would be saved per month; do not multiply a median by a count to claim actual resource savings. For an actual benefit estimate use comparable measured averages, adoption/usage, handling volume, additional review/correction effort, and licensing/operating costs. Include error and governance measures.
+
+Position Build as creation/connectivity of apps, agents and workflows; Contextualize & Reason as use of relevant governed data/semantic meaning and models to ground outputs; Govern as control of identity, permitted actions, oversight, monitoring and lifecycle. The [issuer public pillar lesson](https://learning.sap.com/courses/navigating-integrated-erp-processes-in-the-sap-autonomous-enterprise/exploring-sap-business-ai-platform_ea07f7d2-50e0-4f28-ab66-13cd3895cf1b) supports this mapping. Ask whether deterministic rules already solve the repetitive part and reserve AI for the ambiguous summarization/interpretation task only if the pilot supports it. If authoritative purchase policy is outdated or inconsistent, more powerful AI cannot replace data ownership and governance. Use read-only, synthetic records and human evaluation, not a live deployment.
+
+**Terms to review:** build, contextualize and reason, govern, semantic context, authoritative source, evaluation set, adoption, average vs median, net benefit, deterministic rule.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled assessment items. The cases illustrate public role and learning context; they do not establish hidden examination tasks.
+
+1. What distinct positioning role do the Build, Contextualize & Reason and Govern pillars play in a purchase-exception use case?
+
+    **Answer:** Build creates/connects the experience and workflow; Contextualize & Reason supplies relevant business data/meaning and models; Govern controls permissions, oversight and safe lifecycle.
+
+2. A client wants an AI agent to repair every invalid supplier record automatically. Why might a deterministic validation rule be a better first option?
+
+    **Answer:** Explicit deterministic validation may be simpler, easier to test and sufficient for known rules. Compare expected quality, complexity, cost and risk before adding AI.
+
+3. Measured comparable average review effort falls from eight to five minutes over 400 monthly cases. What is the gross illustrative time saving?
+
+    **Answer:** 400 × (8 − 5) = 1,200 minutes, 20 hours gross per month under the stated inputs, before adoption/review/cost adjustments.
+
+4. If those eight- and five-minute numbers were medians rather than averages, could you use the same multiplication to claim actual total time saved?
+
+    **Answer:** No. The median describes the middle observation, not summed effort. Use actual aggregate time or comparable measured averages with denominators and usage.
+
+5. The AI pilot saves review time but incurs additional correction time. Which measure should guide a decision?
+
+    **Answer:** Net outcome: gross labor time minus incremental correction/review/operation effort, plus quality, risk and cost measures; define a comparable baseline.
+
+6. A buyer sees field descriptions but cannot access the source purchase records. Is semantic context a substitute for authorization?
+
+    **Answer:** No. Data meaning aids relevant output, but authorized identity and permissions still determine access and permitted actions.
+
+7. An AI-generated explanation cites stale purchase terms; what improvement belongs to the contextualization/data responsibility instead of model selection alone?
+
+    **Answer:** Investigate source freshness, ownership, semantic definitions and reliable retrieval of the current effective terms; mark uncertainty rather than inventing a fact.
+
+8. A client assumes every named platform capability is bundled with existing ERP access. How should the positioning specialist handle this assumption?
+
+    **Answer:** Verify edition, entitlement, deployment/region constraints, dependencies and current terms with SAP; use product positioning as capability context, not commercial entitlement.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

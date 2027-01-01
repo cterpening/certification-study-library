@@ -1,0 +1,3 @@
+# December 31, 2026 — ZDXA source hold resolution
+
+The current official Academy-linked [two-page blueprint](https://www.zscaler.com/resources/brochures/zdxa-exam-blueprint.pdf) and [2026 handbook](https://www.zscaler.com/resources/brochures/certification-candidate-handbook-2026.pdf#page=4) are readable and corroborate the guide’s four weighted domains, optional EDU-310 training and new scheduling policy. Older five-domain materials remain distinct. No booking or tenant access. One original example was added and six existing checks converted, zero new authored questions; separate from 113-item depth-tracker scope. Formal review metadata unchanged.

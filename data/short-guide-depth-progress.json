@@ -633,17 +633,17 @@
       "vendor_id": "sap",
       "code": "C_SIGDA",
       "guide_path": "guides/SAP-C_SIGDA-sap-certified-process-data-analyst-sap-signavio.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact public credential and linked learning sources rechecked; original worked example and eight role-specific checks. Existing formal review status, source/task and access limits preserved."
     },
     {
       "vendor_id": "sap",
       "code": "C_SIGPM",
       "guide_path": "guides/SAP-C_SIGPM-sap-certified-process-management-consultant-sap-signavio.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact public credential and linked learning sources rechecked; original worked example and eight role-specific checks. Existing formal review status, source/task and access limits preserved."
     },
     {
       "vendor_id": "sap",
@@ -785,17 +785,17 @@
       "vendor_id": "sap",
       "code": "E_BW4HE",
       "guide_path": "guides/SAP-E_BW4HE-sap-certified-sap-bw-4hana-delta.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact public credential and linked learning sources rechecked; original worked example and eight role-specific checks. Existing formal review status, source/task and access limits preserved."
     },
     {
       "vendor_id": "sap",
       "code": "P_SAPEA",
       "guide_path": "guides/SAP-P_SAPEA-sap-certified-sap-enterprise-architect.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact public credential and linked learning sources rechecked; original worked example and eight role-specific checks. Existing formal review status, source/task and access limits preserved. Conflicting PDF confidentiality label and dated weighted applicability remain unresolved."
     },
     {
       "vendor_id": "sap",
@@ -841,25 +841,25 @@
       "vendor_id": "sap",
       "code": "SAP-ARSOR",
       "guide_path": "guides/SAP-ARSOR-sap-ariba-sourcing-implementation-consultant.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact public credential and linked learning sources rechecked; original worked example and eight role-specific checks. Existing formal review status, source/task and access limits preserved."
     },
     {
       "vendor_id": "sap",
       "code": "SAP-ARSUM",
       "guide_path": "guides/SAP-ARSUM-sap-ariba-supplier-management-implementation-consultant.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact public credential and linked learning sources rechecked; original worked example and eight role-specific checks. Existing formal review status, source/task and access limits preserved."
     },
     {
       "vendor_id": "sap",
       "code": "SAP-BCAIP",
       "guide_path": "guides/SAP-BCAIP-positioning-sap-business-ai-platform.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact public credential and linked learning sources rechecked; original worked example and eight role-specific checks. Existing formal review status, source/task and access limits preserved."
     },
     {
       "vendor_id": "sap",
@@ -889,9 +889,9 @@
       "vendor_id": "sap",
       "code": "SAP-LCNC",
       "guide_path": "guides/SAP-LCNC-sap-build-developer.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact public credential and linked learning sources rechecked; worked example and eight role-specific checks. Formal review status and source/task/access limits preserved. January 26, 2027 retirement announced; distinct C_DEVJS recommended."
     },
     {
       "vendor_id": "sap",

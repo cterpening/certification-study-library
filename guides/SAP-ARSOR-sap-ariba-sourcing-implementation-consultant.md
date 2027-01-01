@@ -59,6 +59,55 @@ This is original decision practice based on the journey's topic names, not a cla
 - [ ] I can build a criteria-based comparison and record assumptions.
 - [ ] I can distinguish journey prerequisites from exam requirements.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The exact [issuer credential](https://learning.sap.com/certifications/sap-certified-associate-sap-ariba-sourcing) and linked public learning journey were opened. SAP directs candidates to a Learning Hub subscription including exam attempts and SAP Universal ID with a secondary email. Signed-in booking, individual entitlement, practice systems and assessment execution were not verified. Learning preparation is not a separate mandatory examination prerequisite. The linked journey states no learning prerequisites; sourcing templates and award scenarios are supplementary study, not a complete assessment task map.
+
+### Comparable award allocations
+
+A fictional category manager needs 100 industrial service units. Supplier A offers USD 80 per unit but can supply at most 60 units; supplier B offers USD 90 per unit and can cover all 100. Both qualify and meet the fictional quality threshold. Candidate plan X allocates all 100 to B for USD 9,000; plan Y gives A 60 and B 40 for 60×80 + 40×90 = USD 8,400. Under these explicit assumptions Y is USD 600 cheaper than X. It is not possible to allocate all 100 to A. Check any additional constraints, such as delivery dates, award concentration policy, comparability of freight/service terms, approved maximum number of suppliers and switch costs. If split-award administration costs USD 750, X becomes USD 150 cheaper on the simplified all-in comparison: Y costs USD 9,150.
+
+A sourcing project may coordinate approvals and collaborative work beyond a single bidding event. Choose the event design before inviting suppliers; if requirements are uncertain, gather comparable capabilities rather than prematurely using price competition alone. The [SAP award scenario lesson](https://learning.sap.com/courses/project-monitoring-and-event-administration-within-sap-ariba-guided-sourcing/exploring-the-award-scenarios-panel) confirms that scenario allocations can use quantities or percentages. Use synthetic calculation, not a promise that a specific configuration or optimization feature is enabled. Preserve final award approval and audit evidence.
+
+**Terms to review:** sourcing project, event template, RFI, RFP, award scenario, bid comparison, constrained allocation, landed/all-in cost, qualification gate.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled assessment items. The cases illustrate public role and learning context; they do not establish hidden examination tasks.
+
+1. Supplier A bids USD 80 per unit but capacity is limited to 60; B bids USD 90 and can deliver all 100. Calculate the feasible lowest bid-only cost with splitting permitted.
+
+    **Answer:** A at 60 units and B at 40: 4,800 + 3,600 = USD 8,400 under stated constraints.
+
+2. Why is an all-A award at USD 8,000 invalid in this case?
+
+    **Answer:** A cannot supply more than 60, so cost for an infeasible 100-unit allocation cannot be used as a valid option.
+
+3. Splitting awards adds USD 750 of real administration cost. Which candidate plan has the lower all-in cost?
+
+    **Answer:** All-B is USD 9,000 versus split USD 9,150; all-B is USD 150 cheaper with the additional cost.
+
+4. Supplier A quotes per shipment while B quotes per unit. What must be resolved before bid scoring?
+
+    **Answer:** Confirm unit basis, quantities, service/freight inclusions, currency, taxes and time/terms; compare normalized costs under consistent assumptions.
+
+5. Why could an information-gathering event be more appropriate than a price-focused auction when service specifications are unclear?
+
+    **Answer:** The business first needs comparable facts about capability/quality/service requirements before setting price-based competition and scoring rules.
+
+6. What is the distinction between the sourcing project and one sourcing event?
+
+    **Answer:** An event collects supplier responses or bids; project structure can coordinate tasks, documents, collaboration and approvals across event work.
+
+7. A supplier has the lowest price but fails a mandatory qualification gate. How should that affect the candidate award?
+
+    **Answer:** Exclude or route for governed exception under previously published/approved rules; price alone cannot override the gate.
+
+8. An award scenario shows a computed winning allocation. Does this automatically authorize the final award and supplier commitment?
+
+    **Answer:** No; validate constraints, eligibility, assumptions and delegated authority. Make the commitment only through the approved award process.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

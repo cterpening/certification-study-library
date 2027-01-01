@@ -13,17 +13,17 @@ upcoming_change_checked: 2026-12-24
 
 # P_SAPEA SAP Certified - SAP Enterprise Architect (P_SAPEA) Limited Study Companion
 
-> **Independent AI-assisted resource — Published draft.** SAP is authoritative for the credential, current objectives, exam version, access and booking. This guide is **review required** because the linked objective PDF is dated and carries a confidentiality notice despite being linked from SAP's public credential page. Examples below are original learning exercises, not exam questions.
+> **Independent AI-assisted resource — Published draft.** SAP is authoritative for the credential, current objectives, exam version, access and booking. This guide is **review required** because the previously resolved objective PDF is dated, carries conflicting public and confidential/proprietary labels, and the current issuer-listed shortlink failed on recheck. Examples below are original learning exercises, not exam questions.
 
-**Scope boundary — VERIFY CURRENT.** SAP's [public credential page](https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect) links the [SAP Enterprise Architect exam guide](https://cdn.training.sap.com/cdn/pdf/P_SAPEA_2023_Exam_Guide.pdf). Its heading calls it public, while its final disclaimer calls it confidential/proprietary; its change log ends October 25, 2024. To reconcile the direct issuer link with that conflict, this guide records only the four topic labels and weight ranges shown in the PDF, does not reproduce its task wording, and does not claim that this dated map is confirmed for a future exam version. Check SAP's current page and booking route before relying on it.
+**Scope boundary — VERIFY CURRENT.** SAP's [public credential page](https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect) lists a skills shortlink that previously resolved to the [SAP Enterprise Architect exam guide](https://cdn.training.sap.com/cdn/pdf/P_SAPEA_2023_Exam_Guide.pdf); the shortlink returned 404 on the later December 31 recheck. Its heading calls it public, while its final disclaimer calls it confidential/proprietary; its change log ends October 25, 2024. To account for the previously resolved source and its conflicting labels, this guide records only the four topic labels and weight ranges shown in the PDF, does not reproduce its task wording, and does not claim that this dated map is confirmed for a future exam version. Check SAP's current page and booking route before relying on it.
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP. The issuer links a dated 2024 PDF whose opening page says PUBLIC but whose final disclaimer describes confidential/proprietary material. This guide uses only the summarized topic labels and weights above, does not reproduce detailed tasks, and keeps current applicability unresolved.
+**Access and prerequisites — VERIFY CURRENT.** SAP directs candidates to a Learning Hub subscription including exam attempts and SAP Universal ID with a secondary email. Signed-in booking, individual entitlement, practice systems and assessment execution were not verified. Learning preparation is not a separate mandatory examination prerequisite. The previously resolved PDF, revised through 2024, has contradictory public and confidential/proprietary labels; the current issuer shortlink failed on recheck. This guide uses only the summarized topic labels and weights above, does not reproduce detailed tasks, and keeps current applicability unresolved. New examples and questions are based on the public SAP learning summaries only, not the conflicting PDF.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** Skills areas link https://url.sap/f5oplb; Learning Journey Becoming an SAP Enterprise Architect; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (public page rechecked December 31, 2026):** Skills areas link https://url.sap/f5oplb; Learning Journey Becoming an SAP Enterprise Architect; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
-| Topic label in SAP-linked 2024 PDF | Published weight |
+| Topic label in previously resolved SAP PDF (revised 2024) | Published weight |
 | --- | --- |
 | SAP Enterprise Architecture Framework and Toolset | 11–20% |
 | Architecture Vision and Roadmap | 21–30% |
@@ -69,6 +69,55 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The exact [issuer credential](https://learning.sap.com/certifications/sap-certified-professional-sap-enterprise-architect) and linked public learning journey were opened. SAP directs candidates to a Learning Hub subscription including exam attempts and SAP Universal ID with a secondary email. Signed-in booking, individual entitlement, practice systems and assessment execution were not verified. Learning preparation is not a separate mandatory examination prerequisite. The current credential still names the skills short link, but it returned HTTP 404 on the later recheck. A previously resolved dated PDF has contradictory public and confidential/proprietary labels; direct PDF access was inconsistent (200 and 403 across retries). Current weighted applicability remains unresolved; the original exercises below use public learning-course and journey summaries only, not PDF tasks. TOGAF foundation and strategy knowledge are journey preparation.
+
+### Capability-to-roadmap trace and clean-core tradeoff
+
+A fictional distributor plans to reduce fulfillment lead time from eight to five days. The required capability is reliable stock and promise-date visibility, not simply a new application. Current state: order intake in an ERP, fragmented warehouse availability and nighttime batch exchange. Target principle: maintain upgrade-compatible ERP and integrate through supported interfaces rather than embedding an unreviewed bespoke modification. Document business outcome, capability gap, process owners, baseline/current flows, authoritative stock source, application interfaces and nonfunctional needs (availability, data latency, recovery, authorization). Then choose a bounded target and evaluate candidate solutions against those needs.
+
+A two-wave architecture roadmap can first align stock semantics and enable a read-only shared view, verifying freshness and reconciliation against real inventory before the second wave automates promise-date updates within a reviewed governance boundary. Preserve an architecture decision record comparing alternative implementation options, constraints and rationale; name a decision owner, unresolved evidence and a review trigger. Do not promise the target meets the lead-time goal until measurement supports it. SAP's [architecture fundamentals course overview](https://learning.sap.com/courses/intelligent-enterprise-architecture-fundamentals) and [enterprise architect journey](https://learning.sap.com/learning-journeys/becoming-an-sap-enterprise-architect) support the learning relationship between capability, vision, architecture, roadmap and clean core.
+
+**Terms to review:** capability, architecture vision, current state, target state, gap, transition state, architecture decision record, principle, clean core, nonfunctional requirement.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled assessment items. The cases illustrate public role and learning context; they do not establish hidden examination tasks.
+
+1. A CIO's request is "install a new stock dashboard." What business architecture question should replace the product-first requirement?
+
+    **Answer:** Define the missing stock-visibility and promise-date capability, the affected user/process, baseline lead time, expected outcome and relevant constraints before proposing a dashboard.
+
+2. Explain the difference between a capability and a process in the distributor scenario.
+
+    **Answer:** A capability describes what the business must be able to do; processes describe coordinated activity and handoffs that realize the capability.
+
+3. An ERP modification reduces today's implementation effort but creates upgrade risk. What does a clean-core-aligned design decision need to record?
+
+    **Answer:** Alternatives, required behavior, supported extension/interface options, upgrade/support and security impacts, tradeoffs, owner and review decision.
+
+4. Why must the target solution distinguish authoritative stock data from a downstream visualization?
+
+    **Answer:** A visualization may lag or transform data. Establish data ownership, meaning, source of truth, timestamps and reconciliation so downstream decisions are justified.
+
+5. An integration claims near-real-time availability. Which nonfunctional and data-level evidence would an architect require before relying on that claim?
+
+    **Answer:** Define latency and availability objectives, freshness timestamps, reconciliation, outage/recovery behavior, failure ownership and permission tests against the relevant landscape.
+
+6. A roadmap proposes automated promise dates before stock source semantics and freshness are reconciled. What sequencing risk exists?
+
+    **Answer:** Automated changes could act on misleading availability; use a dependency-aware transition and gate consequential automation on tested data reliability.
+
+7. A reference architecture includes several products that the customer does not license or need. Must all be adopted?
+
+    **Answer:** No. Tailor reference guidance to the actual requirements, constraints, licensed features and design authority; record deviations and rationale.
+
+8. A stakeholder says the architecture is successful because Wave 1 has deployed. What evidence establishes the business value?
+
+    **Answer:** Compare agreed fulfillment lead-time and accuracy measures for equivalent cohorts, along with operational and risk guardrails; deployment is a technical milestone, not verified outcome.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -89,7 +138,7 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 - [Becoming an SAP Enterprise Architect](https://learning.sap.com/learning-journeys/becoming-an-sap-enterprise-architect) — recommended journey (about 10–15 minutes to inspect its public summary; provider duration not surfaced); SAP lists TOGAF foundation knowledge (preferably certified) plus business and IT strategy/architecture knowledge as preparation. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 - [Intelligent Enterprise - Architecture Fundamentals](https://learning.sap.com/courses/intelligent-enterprise-architecture-fundamentals) — **9 hours 10 minutes** / 7 units; strong role preparation, not a detailed exam-task map.
 - [Discovering SAP Enterprise Architecture](https://learning.sap.com/learning-journeys/discovering-sap-enterprise-architecture) and [Introducing Enterprise Architecture Frameworks](https://learning.sap.com/courses/introducing-enterprise-architecture-frameworks) — optional introductory alternative; course is **3 hours 45 minutes** / 4 units with no prerequisite surfaced.
-- The credential page currently links a 2023 exam guide revised through October 25, 2024. It labels the PDF public but its final disclaimer calls it confidential/proprietary. The guide records only the four short topic labels and weight ranges, and leaves current map applicability unresolved. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- The credential page lists a skills shortlink previously resolving to a 2023 exam guide revised through October 25, 2024; the shortlink failed on recheck. It labels the PDF public but its final disclaimer calls it confidential/proprietary. The guide records only the four short topic labels and weight ranges, and leaves current map applicability unresolved. **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
 
 This is a curated starting point, not a complete list of preparation resources. These routes are preparation, not substitutes for issuer-published objectives. Course prerequisites describe training sequence unless SAP separately identifies them as exam eligibility requirements.
 

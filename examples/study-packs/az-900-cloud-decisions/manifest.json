@@ -13,11 +13,11 @@
   "objective_path": "data/objective-snapshots/az-900-official-objectives.txt",
   "content_path": "data/study-content/az-900-cloud-decisions.json",
   "input_fingerprints": {
-    "config/exams.json": "6fe30df21c2fbd531e90fed68b3d14f810312cf64fc71dec1c15e99be33cbfe0",
+    "config/exams.json": "7392a0bac52b20fe7c4c07e7832a1eb98a562771842301ceaf4b5a9d39d5880c",
     "data/objective-snapshots/az-900-official-objectives.txt": "8b4c89d325b3ce339eb881aa2dc4b251888e6d7a07d6351d81bcc2123b1c4449",
     "data/objective-snapshots/az-900-official-status.json": "0f30a5d589be04e1a7b6ed102fa537494796db50e4160607f8e49199d1c2eb0a",
     "data/source-health.json": "f6f083c2a4c478eced67176861847c56da4913df77fb3d54361b3583a7d7ffbd",
-    "data/sources.json": "1acf48a4406aa629b5f859cf828e205930da08dd4fa17860da39f79b6a8bf4e3",
+    "data/sources.json": "dca39888a1cc3cd632510d937e6c61dbe250b102d337e782649d6a1c4e25036f",
     "data/study-content/az-900-cloud-decisions.json": "0a77142dafe55dd6aed3935652349040290eddf9c2457f6ca49f8d85be7d982d",
     "guides/AZ-900-microsoft-azure-fundamentals.md": "3724086f902d8ad3c56766055ac84b74655155b5ce8d917b0bbbdc015eaa2756"
   },
