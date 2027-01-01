@@ -569,17 +569,17 @@
       "vendor_id": "sap",
       "code": "C_HCMP",
       "guide_path": "guides/SAP-C_HCMP-sap-certified-sap-hcm-payroll-for-sap-s-4hana.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current public SAP credential and linked journey rechecked; role-specific worked example and eight original scenario checks. No detailed topic map; formal review and access/tenant verification remain limited."
     },
     {
       "vendor_id": "sap",
       "code": "C_HRHPC",
       "guide_path": "guides/SAP-C_HRHPC-sap-certified-sap-successfactors-employee-central-payroll.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current public SAP credential and linked journey rechecked; role-specific worked example and eight original scenario checks. No detailed topic map; formal review and access/tenant verification remain limited."
     },
     {
       "vendor_id": "sap",
@@ -665,65 +665,65 @@
       "vendor_id": "sap",
       "code": "C_THR104",
       "guide_path": "guides/SAP-C_THR104-sap-certified-smartrecruiters-for-sap-successfactors.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current public SAP credential and linked journey rechecked; role-specific worked example and eight original scenario checks. No detailed topic map; formal review and access/tenant verification remain limited."
     },
     {
       "vendor_id": "sap",
       "code": "C_THR70",
       "guide_path": "guides/SAP-C_THR70-sap-certified-sap-incentive-management.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current public SAP credential and linked journey rechecked; role-specific worked example and eight original scenario checks. No detailed topic map; formal review and access/tenant verification remain limited."
     },
     {
       "vendor_id": "sap",
       "code": "C_THR81",
       "guide_path": "guides/SAP-C_THR81-sap-certified-sap-successfactors-employee-central-core-and-position-management.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current public SAP credential and linked journey rechecked; published weighted groups, role-specific example and eight original scenario checks. Detailed task scope, formal review and access/tenant verification remain limited."
     },
     {
       "vendor_id": "sap",
       "code": "C_THR82",
       "guide_path": "guides/SAP-C_THR82-sap-certified-sap-successfactors-performance-and-goals.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current public SAP credential and linked journey rechecked; published weighted groups, role-specific example and eight original scenario checks. Detailed task scope, formal review and access/tenant verification remain limited."
     },
     {
       "vendor_id": "sap",
       "code": "C_THR83",
       "guide_path": "guides/SAP-C_THR83-sap-certified-sap-successfactors-recruiting-recruiter-experience.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current public SAP credential and linked journey rechecked; role-specific worked example and eight original scenario checks. No detailed topic map; formal review and access/tenant verification remain limited."
     },
     {
       "vendor_id": "sap",
       "code": "C_THR84",
       "guide_path": "guides/SAP-C_THR84-sap-certified-sap-successfactors-recruiting-candidate-experience.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current public SAP credential and linked journey rechecked; role-specific worked example and eight original scenario checks. No detailed topic map; formal review and access/tenant verification remain limited."
     },
     {
       "vendor_id": "sap",
       "code": "C_THR85",
       "guide_path": "guides/SAP-C_THR85-sap-certified-sap-successfactors-succession-management.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current public SAP credential and linked journey rechecked; published weighted groups, role-specific example and eight original scenario checks. Detailed task scope, formal review and access/tenant verification remain limited."
     },
     {
       "vendor_id": "sap",
       "code": "C_THR86",
       "guide_path": "guides/SAP-C_THR86-sap-certified-sap-successfactors-compensation.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Current public SAP credential and linked journey rechecked; role-specific worked example and eight original scenario checks. No detailed topic map; formal review and access/tenant verification remain limited."
     },
     {
       "vendor_id": "sap",

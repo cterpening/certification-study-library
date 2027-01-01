@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-24
 
 **Access and prerequisites — VERIFY CURRENT.** SAP says on the [credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management) that provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. The same issuer page says the next version is expected around mid-June 2027; this is a future expectation, not an effective exam change. Recheck the issuer page before relying on either statement.
 
-**Issuer-reported assessment format (page checked December 24, 2026):** System Based, 3h, 58%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 31, 2026):** System Based, 3h, 58%. These details can change; verify the current issuer page before booking.
 
 ## Public weighted topic map
 
@@ -71,6 +71,51 @@ Create a synthetic succession plan for one critical role with two potential succ
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+
+## Applied learning and worked example
+
+**Public scope recheck (December 31, 2026):** The [exact SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-succession-management) and [official learning journey](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-succession-management) were readable. 3h, 58%, system-based, English; the four published weighted groups in the guide were reconfirmed. Academy lists 10h17m/11 units and THR80 as a course prerequisite. Registered-partner provisioning and mid-June 2027 forecast remain visible. Course units do not establish task-level exam coverage. The issuer currently directs learners to have a Learning Hub subscription that includes exam attempts, available attempts, and a Universal ID that has a secondary email. This is candidate-account/attempt guidance, not proof of booking, required paid training, or implementation/provisioning access. Course prerequisites apply to their respective learning resources. No live candidate-account, tenant, permissions, features, or exam task verification was performed.
+
+Supplementary official learning resources: [Succession Management Academy](https://learning.sap.com/courses/sap-successfactors-succession-management-academy). These support preparation, not a task-level blueprint.
+
+A fictional succession review covers two critical positions: P-100 operations lead, P-200 technical lead. Define objective role requirements and readiness criteria before search; for P-100 person A has documented acting-lead experience and an evidence review due next quarter; person B has required qualifications but no acting-lead evidence. Record each nomination separately from talent-pool membership. A manager may nominate people in their assigned population but cannot see neighboring teams' private talent notes; the administrator maintains approved configuration under distinct authority. Check candidate role and position IDs in the succession chart (large published group); test stale data, an incorrect reporting link, unauthorized viewers and a vacant position. Reconcile chart, nomination records and People Profile evidence rather than using display alone. Use documented criteria and human decisions, not an automatic judgment. The official academy supports role/position nomination methods, People Profile, Talent Search, pools and chart context. Exact permission/nomination behavior is tenant- and release-dependent.
+
+## Scenario checks and exam distinctions
+
+Original learning questions with worked answer checks, not real or recalled exam items. These examples support the visible public role or topic-group scope and do not predict detailed assessment tasks.
+
+1. A manager can access the general talent-pool list but cannot nominate target person A. Does view permission prove nomination authority?
+
+    **Answer:** No. Pool/object access, nomination action and target population controls can differ. Investigate current documented permission behavior rather than granting broad admin rights.
+
+2. Person A is in a "future executives" pool. Does membership alone make them ready for operations lead P-100?
+
+    **Answer:** No. Membership is distinct from a position-specific nomination and documented match to role/readiness criteria.
+
+3. A candidate shows a high readiness value but the supporting assessment is out of date. What should the reviewer do?
+
+    **Answer:** Request a current, authorized evidence review against the documented role criteria. Do not treat the stale label as conclusive or make an automated employment decision.
+
+4. A succession chart visual links the wrong position and candidate compared with approved records. What should be verified first?
+
+    **Answer:** Expected position and person identifiers, nomination relationship, chart hierarchy/source and freshness, and role visibility before changing any model.
+
+5. A recruiter wants to use Talent Search for an unrelated employment project. What boundary matters?
+
+    **Answer:** Authorized business purpose and target population access. Match the permitted data and role; no use of sensitive talent data outside approved policy.
+
+6. Two chart viewers see different candidate details. Is that automatically a chart defect?
+
+    **Answer:** No. Differences may reflect intended permission scope; test authorized views independently and verify configured permissions.
+
+7. The issuer gives the Succession Org Chart 41–50%. How should a learner prioritize practice?
+
+    **Answer:** Give chart/position and display evidence substantial time while covering nomination/permissions, profile/search and pools; the range cannot reveal exact questions or guarantee an individual task.
+
+8. A team believes the candidate demo chart proves all role-based access is correct. What evidence is missing?
+
+    **Answer:** Positive and negative access tests with clear expected view/action, approved target population, matching source records and relevant data scope; a single admin view is insufficient.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -89,6 +134,12 @@ Create a synthetic succession plan for one critical role with two potential succ
 | Talent pool | A grouping used for succession planning; verify current product behavior and data visibility before relying on it. |
 | Readiness evidence | The documented criteria and information supporting a succession-planning judgment; avoid treating a label alone as proof. |
 | Succession view | A view of roles and potential successors whose access must be limited to authorized users. |
+| target population | employees within a role's authorized scope. |
+| readiness | evidence-based assessment against role criteria. |
+| People Profile | role-permitted employee information. |
+| Talent Search | capability for finding candidates according to criteria. |
+| position model | structure connecting roles/positions and relationships. |
+| Succession Org Chart | structured position/succession view subject to permissions. |
 
 ## Places to learn
 

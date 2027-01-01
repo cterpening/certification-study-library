@@ -19,7 +19,7 @@ upcoming_change_checked: 2026-12-23
 
 **Access and prerequisites — VERIFY CURRENT.** SAP says on the [credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core) that provisioning rights for this solution are limited to registered SAP partner consultants. This is an access/provisioning restriction, not a general learner prerequisite. The same issuer page says the next version is expected around mid-June 2027; this is a future expectation, not an effective exam change. Recheck the issuer page before relying on either statement.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** System Based, 3h, 59%. SAP publishes Configure HR and Foundation Objects (41–50%), Configure Transactions (21–30%), and Manage Positions (21–30%); detailed task statements are not exposed. Verify the current page before booking.
+**Issuer-reported assessment format (page checked December 31, 2026):** System Based, 3h, 59%. SAP publishes Configure HR and Foundation Objects (41–50%), Configure Transactions (21–30%), and Manage Positions (21–30%); detailed task statements are not exposed. Verify the current page before booking.
 
 ## Public topic map
 
@@ -60,6 +60,51 @@ Model a position change effective next month and an employee transaction that fi
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+
+## Applied learning and worked example
+
+**Public scope recheck (December 31, 2026):** The [exact SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-employee-central-core) and [official learning journey](https://learning.sap.com/learning-journeys/configuring-sap-successfactors-employee-central-core-and-position-management) were readable. 3h, 59%, system-based, English; the three weighted groups in the guide were reconfirmed. The issuer restricts provisioning rights to certified registered partners and forecasts the next version in mid-June 2027. Core Academy currently lists 9h45m/9 units and THR80; Position Academy lists 9h14m/7 units and THR80 plus Core Academy as course prerequisites. The issuer currently directs learners to have a Learning Hub subscription that includes exam attempts, available attempts, and a Universal ID that has a secondary email. This is candidate-account/attempt guidance, not proof of booking, required paid training, or implementation/provisioning access. Course prerequisites apply to their respective learning resources. No live candidate-account, tenant, permissions, features, or exam task verification was performed.
+
+Supplementary official learning resources: [Employee Central Core Academy](https://learning.sap.com/courses/sap-successfactors-employee-central-core-academy); [Position Management Academy](https://learning.sap.com/courses/sap-successfactors-employee-central-position-management-academy); [Position information](https://learning.sap.com/courses/sap-successfactors-employee-central-position-management-academy/reviewing-the-position-information-of-employees_e0d7113c-36cd-469e-a639-b14ae389919f). These support preparation, not a task-level blueprint.
+
+A fictional organization is splitting an operations department into North and South at the start of a new month. Model existing department/organization references and add new effective-dated foundation records. One employee has a transfer effective next month; another is filling a future position that is approved but vacant today. Create a small expected-state grid for before/after dates: organization, person/job assignment, position occupancy, approval status and permitted viewer/editor. Check reference integrity and effective date before employee transaction processing; reject a future transfer into a missing or invalid department. Confirm that the target position belongs to correct organization and permitted occupancy rule. Test with separate employee, manager and administrator roles, including one negative access test. Record actual visible results and workflow state after approval. Distinguish person record, job data and position structure rather than assuming all change together. Source: exact credential map and official Core and Position Academy overviews; confirm current sync/rules/workflow behavior before implementation.
+
+## Scenario checks and exam distinctions
+
+Original learning questions with worked answer checks, not real or recalled exam items. These examples support the visible public role or topic-group scope and do not predict detailed assessment tasks.
+
+1. A new department exists only from August 1. A July 15 transfer refers to it. What should be tested?
+
+    **Answer:** Check as-of-date validity and reference integrity before processing. The department must be valid on the transfer's effective date; fix the dates or reference using the authorized business decision.
+
+2. Is a vacant, approved position the same as an employee record?
+
+    **Answer:** No. A position describes an organizational seat; an employee/job assignment represents a person in the employment structure. Verify configured position relationships and occupancy rules.
+
+3. An employee changes manager but the position's reporting relationship is unchanged. Does one successful save prove the whole organization structure is correct?
+
+    **Answer:** No. Validate intended person and position relationships separately, including applicable synchronization/business rules, dates and authorized organizational views.
+
+4. A manager can submit a transfer but cannot view another department's personnel data. Is that necessarily a configuration defect?
+
+    **Answer:** No. Transaction permission and target population visibility may be intentionally limited. Compare approved role policy and business workflow before changing access.
+
+5. An effective-dated update appears in a pending approval state. Should a downstream report show the new department as accepted?
+
+    **Answer:** Verify actual approval, data status and report date/filters; proposed and effective data may differ. Do not call the change final without confirming workflow and persisted state.
+
+6. A bulk import rejects eight assignments referencing outdated codes, while 92 succeed. What do you reconcile first?
+
+    **Answer:** Compare expected 100 records against accepted 92 and rejected 8; check reference validity, effective date and field errors; correct and reprocess only authorized exceptions without duplicating successes.
+
+7. The public topic map assigns 41–50% to HR/Foundation Objects. Is this an exact task percentage or reason to ignore transactions and positions?
+
+    **Answer:** No. The issuer provides a range and names the other two groups. Give objects strong study emphasis while practicing transactions and positions; don't invent hidden tasks.
+
+8. An independent consultant obtains the credential and wants to configure Provisioning directly. Does certification establish access?
+
+    **Answer:** No. The issuer page restricts provisioning rights to registered SAP partner consultants after certification. Exam qualification and environment authorization are distinct.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -77,6 +122,14 @@ Model a position change effective next month and an employee transaction that fi
 | Objects | A term in SAP's public topic label “Configure HR and Foundation Objects”; use the linked SAP learning material for the product-specific meaning. |
 | Transactions | A term in SAP's public topic label “Configure Transactions”; use the linked SAP learning material for the product-specific meaning. |
 | Positions | A term in SAP's public topic label “Manage Positions”; use the linked SAP learning material for the product-specific meaning. |
+| foundation object | organizational reference record. |
+| HR object | employee/HR-related record. |
+| employee/job assignment | person linked to employment attributes. |
+| business rule | condition-driven application behavior. |
+| workflow | approval/process routing. |
+| effective dating | validity by date. |
+| position | organizational seat independent of a particular occupant. |
+| role-based permissions | scope of authorized users and actions. |
 
 ## Places to learn
 Estimated **about 15–30 minutes** to inspect the public journey page and choose modules; this is a planning estimate based on page/module review, not an SAP-published course runtime.
