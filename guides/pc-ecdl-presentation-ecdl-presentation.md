@@ -23,6 +23,8 @@ This limited guide uses the currently linked public summary. The older versioned
 
 > **About related items:** Examples are original demonstrations of the named public areas. They do not add undisclosed objectives.
 
+**Public scope recheck (December 31, 2026):** The linked Greek Presentation v6.0 syllabus identifies September 2017; current local version and exam delivery remain unverified. See the [issuer source](https://www.peoplecert.org/-/media/ecdlmedia/ecdl-document/syllabi_022026/ecdl-standard-profile/ecdl_icdl_presentation_syllabus.ash).
+
 ## Objective map
 
 | Issuer summary area | Study focus |
@@ -64,6 +66,47 @@ Check sequence, spelling, alignment, links and media. Confirm the delivered file
 
 **Practice:** Identify the task or decision, the evidence that supports it, and a safe next step if the result differs from expectation.
 
+
+## Applied learning and worked example
+
+Build a three-slide status report: "Current service queue," "What changed this month," and "Decision requested." Save the working deck, create a second revision, and export a PDF for readers who do not need to edit; PDF may not preserve live interactions or animation. Use a master/theme for repeated fonts and footer, and a content layout for each slide rather than hand-positioning everything. Use slide sorter to review sequence, normal editing view for content, notes view for supporting detail, and show view to test delivery. For monthly trend data (January 12, February 16, March 13) use a time-ordered line or column chart with consistent units and labeled axes; don't misrepresent the full scale. Align two informational objects rather than relying on approximate dragging. Apply a simple transition between slides and, only if useful, animate an element within a slide. Verify readable contrast, spelling, chart labels, notes and print handout. Reopen the exported file and run the slideshow on a supported device. This original task requires no particular application brand.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items.
+
+1. You need every slide to display the same footer and font. What should you edit?
+
+    **Answer:** Update the master or shared theme/layout rather than separately editing every slide; inspect exceptions after applying the changes.
+
+2. How can you check the entire flow and reorder slides without modifying their text?
+
+    **Answer:** Use a slide sorter or equivalent thumbnail view, then run the show to check the resulting sequence.
+
+3. Can an exported PDF be relied upon to keep a slide deck's animation sequence and editable objects?
+
+    **Answer:** No. PDF is useful as a static reading/printing snapshot; retain the editable presentation and test the format required for live delivery.
+
+4. You need to show ticket volumes per month. Why choose labeled, time-ordered values over decorative shapes?
+
+    **Answer:** Explicit labeled values and consistent units make the comparisons interpretable; visual size or scale should correspond to the actual data.
+
+5. What distinguishes a transition from an animation?
+
+    **Answer:** A transition changes the presentation between slides; an animation changes the appearance or behavior of an object within a slide. Use each only when it serves the message.
+
+6. A header and three icons look slightly misaligned. What's the dependable correction?
+
+    **Answer:** Use alignment/distribution controls to create consistent positioning and spacing, then check it visually in slide-show view.
+
+7. A detailed speaker explanation is overwhelming the audience slide. Where should it go?
+
+    **Answer:** Move supporting speaking detail into notes or clearly identified backup material and keep the audience slide concise.
+
+8. What final checks matter before printing handouts or presenting in a new venue?
+
+    **Answer:** Proofread, verify layout and readable sizes, preview the intended handout output, test complete playback and prepare a compatible fallback.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -78,6 +121,11 @@ Check sequence, spelling, alignment, links and media. Confirm the delivered file
 | escalation | Passing a decision or work to an authorized person/team. |
 | service boundary | Stated scope and responsibility for a service. |
 | metric definition | The numerator, denominator, population and period that make a measure interpretable. |
+| slide master | Shared design defaults for repeated slide elements. |
+| slide layout | Arrangement of placeholders for one slide type. |
+| transition | Change effect between slides, unlike an animation within a slide. |
+| slide sorter | Thumbnail overview used to review sequence. |
+| PDF export | A separate print/read copy, often without interactive effects. |
 
 ## Places to learn
 
