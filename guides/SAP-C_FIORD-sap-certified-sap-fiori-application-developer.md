@@ -17,7 +17,7 @@ upcoming_change_checked: 2026-12-24
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-application-developer-1).
 
-**Access and prerequisites — VERIFY CURRENT.** The public page recommends basic SAP Learning training and prefers practical project experience. It labels the certification entry-level; verify current expectations with SAP. The issuer recommends basic SAP Learning training and prefers practical project experience; it also labels this an entry-level certification.
+**Access and prerequisites — VERIFY CURRENT.** The public page recommends basic SAP Learning training and prefers practical project experience. It labels the certification entry-level; verify current expectations with SAP.
 
 **Issuer-reported assessment format (page checked December 23, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
@@ -62,6 +62,51 @@ Design a small Fiori app for editing a service request.
 4. Which claims in your notes depend on the current release, edition, or partner provisioning?
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
+
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The exact current [SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-fiori-application-developer-1) and linked public learning journey were readable. SAP directs candidates to a Learning Hub subscription with exam attempts, Universal ID and a secondary email; this is exam-access guidance, not a claim that every learning prerequisite is a mandatory exam prerequisite. Signed-in booking, attempts, entitlement and hands-on environment were not verified.
+
+A fictitious field-service app must list maintenance orders and show details of one selected order. Start with a service/data model that describes order IDs, priority and status, and ordinary list/detail behavior. If supported Fiori elements floorplans and metadata/annotations meet the requirement, prefer that route over building every screen from scratch. A freestyle SAPUI5 implementation gives the developer explicit control of view and controller. For requirements beyond standard annotations, inspect the documented extension model of the chosen release before adding custom behavior. [Using Extension Points](https://learning.sap.com/courses/developing-an-sap-fiori-elements-app-based-on-a-cap-odata-v4-service/using-extension-points_d613eea6-2548-4db3-a7c1-2ef9b52653b5).
+
+For an OData-backed example, the collection view binds to orders, the detail context identifies the selected order, and the displayed status refers to that context. If selecting order 4712 leaves the previous order's status visible, verify the selected key and binding path/context before editing the service. If the service itself returns an error for that order, distinguish network/authorization from invalid backend data. Keep user-friendly error feedback in the presentation layer; enforcing authorization exclusively in a hidden/disabled button is not sufficient. [SAPUI5 OData model lesson](https://learning.sap.com/courses/developing-uis-with-sapui5-1/reading-data-through-an-odata-model_e7de231b-e1ae-46f9-a298-14da24ef940b). Use the exact OData/UI5 version supports; no runtime was tested.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. These support the public role/learning map and do not imply hidden exam scope.
+
+1. A standard list-and-detail business workflow needs no unusual behavior. What should a developer evaluate before writing a freestyle interface?
+
+    **Answer:** Check the suitable Fiori elements floorplan, service metadata, supported annotations and required version.
+
+2. A status field displays the previous selected order's value. Which evidence distinguishes a binding-context issue from a service error?
+
+    **Answer:** Compare selected entity key, binding path/context, actual request and returned payload/error.
+
+3. What is the separation of concerns between view, controller and model?
+
+    **Answer:** View presents information; controller coordinates actions and display behavior; model supplies/manages data used by the view.
+
+4. A custom visualization cannot be expressed in supported standard metadata. What is a maintainable next step?
+
+    **Answer:** Investigate the documented supported extension model for that floorplan/version, then use bounded custom code where justified.
+
+5. Does a disabled edit button prove that unauthorized users cannot update the order?
+
+    **Answer:** No; backend/service authorization must enforce the operation independently of presentation.
+
+6. A user changes language and labels remain in the original language. What app concern needs investigation?
+
+    **Answer:** Localization resources and their binding/selection, not the business order records themselves.
+
+7. Why test an empty collection and a rejected backend request as well as a successful list?
+
+    **Answer:** They verify a meaningful empty state and safe, understandable error feedback rather than stale or misleading content.
+
+8. In a mixed OData V2/V4 project, can a developer copy an API pattern from a V4 tutorial without checking the app's configured model?
+
+    **Answer:** No; verify the precise SAPUI5 release, OData model, binding and supported API semantics.
 
 ## Key terms and phrases
 

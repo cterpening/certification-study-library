@@ -77,6 +77,51 @@ This is an original security study scenario, not an exam prompt. The two edition
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The exact current [SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-security-administrator) and linked public learning journey were readable. SAP directs candidates to a Learning Hub subscription with exam attempts, Universal ID and a secondary email; this is exam-access guidance, not a claim that every learning prerequisite is a mandatory exam prerequisite. Signed-in booking, attempts, entitlement and hands-on environment were not verified.
+
+Original Public Edition paper exercise: a procurement analyst needs to read supplier information for company A but may not alter supplier bank details or view company B's records. Translate the job task into the application/catalog and relevant restricted business role rather than accepting a broad template unchanged. Test sign-in, visible app, execution of the approved read, attempted unapproved write (expect denial), attempted access to excluded company (expect denial), and appropriate error capture. SAP's [Business Role Templates](https://learning.sap.com/courses/managing-user-identity-and-access-in-sap-s-4hana-cloud-public-edition/developing-business-roles-using-templates_f9a2a08f-83ec-4f66-8838-e6bc7955a64a) and [role restriction lesson](https://learning.sap.com/courses/managing-user-identity-and-access-in-sap-s-4hana-cloud-public-edition/maintaining-business-role-restrictions_e9b93fbd-3a0e-4263-af70-8d4fded52f1a) distinguish functionality and permitted data in Public Edition. Names of actual objects/restrictions depend on the release and application; do not assume there is a particular universal key or bank-field restriction.
+
+Distinguish authentication/identity from role assignment, role contents, and effective application/data authorization. An existing second assignment may grant broader access than intended; evaluate all assignments, not just the newly edited role. On transfer to a different business team, remove obsolete access and validate the new roles, rather than layering all prior access indefinitely. Inspect change approval, effective user state, and negative/positive test evidence. In Private Edition do not copy Public Edition tool or transport instructions without verifying its own supported authorization model; after a transport, confirm the target role, Fiori content, prerequisite services and least privilege.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. These support the public role/learning map and do not imply hidden exam scope.
+
+1. A template role allows broader functional and data access than a procurement analyst requires. What should the administrator do?
+
+    **Answer:** Derive the minimum required functionality and data scope using documented role/restriction mechanisms; obtain approval and test.
+
+2. Why is access to the supplier app not sufficient to prove the analyst may view every supplier record?
+
+    **Answer:** Function entitlement is distinct from permitted records/actions; applicable restrictions establish the user's scope.
+
+3. An analyst can read allowed company A data but cannot update bank details. Is this evidence of an authorization failure?
+
+    **Answer:** Not necessarily; denial is the expected result for the prohibited action in this stated requirement.
+
+4. After limiting the new role, an analyst still sees company B. What else should be inspected?
+
+    **Answer:** All assigned roles/effective restrictions, relevant user and application configuration, and the target test dataset.
+
+5. A user changes department and the new role is assigned. What lifecycle action could be missing?
+
+    **Answer:** Review and remove obsolete entitlements and test the new access against both allowed and denied operations.
+
+6. A user signs in successfully, but a Fiori entry does not appear. Which distinctions should guide troubleshooting?
+
+    **Answer:** Separate identity/session, role/content assignment, authorization and runtime/service state.
+
+7. Why not reproduce Public Edition business-role procedures directly in Private Edition?
+
+    **Answer:** The editions have different supported authorization/administrative/transport mechanisms, and current documentation must determine the proper route.
+
+8. How should a role transport be accepted by the security team in the target environment?
+
+    **Answer:** Review approved change/transport evidence and verify actual target role/content state with scoped positive and negative identity tests.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

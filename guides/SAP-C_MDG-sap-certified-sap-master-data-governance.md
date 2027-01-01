@@ -65,6 +65,51 @@ Create a synthetic request to add a supplier master record. Include required ide
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The exact current [SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-master-data-governance) and linked public learning journey were readable. SAP directs candidates to a Learning Hub subscription with exam attempts, Universal ID and a secondary email; this is exam-access guidance, not a claim that every learning prerequisite is a mandatory exam prerequisite. Signed-in booking, attempts, entitlement and hands-on environment were not verified.
+
+Synthetic data example: a procurement requester asks to create supplier “Nori Parts Ltd” with registration N224, while a record “Nori Parts Limited” already exists with N224 but a different address. An exact name check misses the duplicate; a plausible registry match alone does not authorize blindly merging records. Review the identity attributes with the accountable steward, collect correction/approval evidence, and preserve a change history. The governed request can be rejected, modified or approved according to program policy; do not expose unnecessary banking details. [MDG business-partner functions](https://learning.sap.com/courses/sap-master-data-governance-on-sap-s-4hana/explaining-master-data-governance-functions-for-the-business-partner-supplier-and-customer) illustrates duplicate and change-request concepts. This example invents no configurable SAP rule or workflow name.
+
+Approval establishes the desired authoritative state, not automatic downstream acceptance. For supplier N224, system A accepts the new address; system B rejects a missing classification. Record intended version and destination result independently, correct the authorized data or target mapping as appropriate and reconcile both systems. Direct versus pooled distribution depends on rules and deployment; plan the expected timing and ownership rather than treating all replication as immediate. [MDG introduction](https://learning.sap.com/courses/sap-master-data-governance-on-sap-s-4hana/introducing-sap-master-data-governance). Role, data model, workflow and integration settings depend on the actual environment.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. These support the public role/learning map and do not imply hidden exam scope.
+
+1. A new supplier name differs slightly from a real existing name but both have the same registration identity. What should the consultant recommend first?
+
+    **Answer:** Investigate a possible duplicate using approved identity attributes and steward review before creating a record.
+
+2. Why not automatically merge all possible duplicate master records?
+
+    **Answer:** Matches can be ambiguous or refer to distinct entities; an erroneous merge corrupts authoritative relationships and data history.
+
+3. A request has fully valid mandatory fields. Does validation establish that the change was approved?
+
+    **Answer:** No; structural/business validation and authorized approval are distinct controls.
+
+4. Which evidence distinguishes an approved change from successful downstream distribution?
+
+    **Answer:** The accepted source version and separate processing/reconciliation evidence from each intended target.
+
+5. One of two systems rejects an approved record. Should the requester create a second supplier record?
+
+    **Answer:** No; diagnose the target or mapping exception and correct the authorized record/replication path without introducing a duplicate.
+
+6. Why assign a named data steward and approval responsibility?
+
+    **Answer:** It establishes accountability for data quality, policy application, exception resolution and approval decisions.
+
+7. What does a change history contribute when two teams disagree about an address update?
+
+    **Answer:** It shows the recorded actor, timing and changed values, allowing traceable investigation with appropriate access.
+
+8. How should data distribution timing be set for a direct versus staged/batched policy?
+
+    **Answer:** Identify the permitted distribution configuration, required freshness, monitored completion and exception owner; do not assume every target updates immediately.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

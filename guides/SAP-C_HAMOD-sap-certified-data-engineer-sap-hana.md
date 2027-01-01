@@ -69,6 +69,53 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The exact current [SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-data-engineer-sap-hana) and linked public learning journey were readable. SAP directs candidates to a Learning Hub subscription with exam attempts, Universal ID and a secondary email; this is exam-access guidance, not a claim that every learning prerequisite is a mandatory exam prerequisite. Signed-in booking, attempts, entitlement and hands-on environment were not verified.
+
+A data engineer must combine remote inventory with local warehouse sales. Virtual access makes remote rows available for queries through mapped objects; replication maintains a copy subject to supported source/adapter behavior and freshness. Select a design from freshness, source availability, query load, permitted data access and recovery requirements, not from a blanket rule that one technology is faster or more current. If using a replicated copy, record the last synchronization and compare expected rows or source checkpoints. If using live remote access, inspect connectivity, source permissions, query performance and availability. [Calculation-view data sources](https://learning.sap.com/courses/developing-data-models-with-sap-hana-cloud/choosing-a-data-source-for-a-calculation-view_c56e7dac-7252-406a-a20d-fbd1aad6eef4) and [replication process](https://learning.sap.com/courses/provisioning-data-to-sap-hana-cloud/understanding-the-replication-process_c67df305-d702-4d46-9b07-415ae4d90f63).
+
+Original worked model: two distinct sales lines for product P07 are $100 and $60. A product-description lookup contains two rows for P07 because both English and German descriptions are present. A naïve join on Product ID alone duplicates sales rows: the amount becomes $320 instead of the expected $160. Decide the intended fact grain (one sale line), restrict the language/dimension to the intended match and validate join cardinality against data. Use calculation-view projections for required data, choose join semantics from business requirements, and aggregate only at the intended reporting grain. A declared cardinality must match reality; it is not a deduplication fix. [SAP's join-node lesson](https://learning.sap.com/courses/developing-data-models-with-sap-hana-cloud/using-join-nodes_c942221d-d494-4e08-af8d-3419947c86e2) explains joins and cardinality; the example arithmetic above is illustrative.
+
+Test a product without a matching dimension row, a duplicate dimension, and stale replicated input. Decide if missing-product rows must be retained and how incomplete results should be signaled. Do not claim SQL syntax, adapter support, or permission combinations without checking the actual SAP HANA deployment.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. These support the public role/learning map and do not imply hidden exam scope.
+
+1. An analyst needs the freshest source values but is querying an intermittently available remote system. What trade-off must be evaluated?
+
+    **Answer:** Freshness needs versus remote reliability, latency, source load and the tolerable lag of a supported replication route.
+
+2. A replicated inventory table is six hours behind. Is a successful analytics query sufficient evidence of freshness?
+
+    **Answer:** No; inspect synchronization/checkpoint evidence and compare required data freshness with the SLA.
+
+3. The source has sales lines $100 and $60. Each joins to two description rows. What erroneous total could result, and why?
+
+    **Answer:** $320: the one-to-many match fans out each sales fact, duplicating its measure.
+
+4. What should establish the cardinality of a join to a product dimension?
+
+    **Answer:** Actual source uniqueness and the intended relationship/grain, including language, date or version where relevant.
+
+5. A sales line references a product absent from the dimension. What decision must be made before selecting join semantics?
+
+    **Answer:** Determine whether unmatched sales must remain observable and how unknown/missing dimension values should be reported.
+
+6. Why project only the required columns in a calculation view?
+
+    **Answer:** Constrain the view to the information the business question requires; retain needed join/filter keys and avoid consuming extraneous data.
+
+7. How do a remote source and a virtual table differ conceptually?
+
+    **Answer:** The remote source defines access to a remote system; a virtual table maps a remote object for local querying.
+
+8. What should be verified before copying a replication approach from an on-premises SAP HANA deployment to SAP HANA Cloud?
+
+    **Answer:** Applicable adapters, available replication capabilities, privileges, connectivity, target/source versions and observed synchronization behavior.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |

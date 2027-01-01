@@ -521,9 +521,9 @@
       "vendor_id": "sap",
       "code": "C_CPI",
       "guide_path": "guides/SAP-C_CPI-sap-certified-integration-developer.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact issuer credential and linked official training reviewed; eight original role-specific checks and learning example. Formal review gate, exam task/entitlement limitations preserved."
     },
     {
       "vendor_id": "sap",
@@ -537,17 +537,17 @@
       "vendor_id": "sap",
       "code": "C_FIOAD",
       "guide_path": "guides/SAP-C_FIOAD-sap-certified-sap-fiori-system-administration.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact issuer credential and linked official training reviewed; eight original role-specific checks and learning example. Formal review gate, exam task/entitlement limitations preserved."
     },
     {
       "vendor_id": "sap",
       "code": "C_FIORD",
       "guide_path": "guides/SAP-C_FIORD-sap-certified-sap-fiori-application-developer.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact issuer credential and linked official training reviewed; eight original role-specific checks and learning example. Formal review gate, exam task/entitlement limitations preserved."
     },
     {
       "vendor_id": "sap",
@@ -561,9 +561,9 @@
       "vendor_id": "sap",
       "code": "C_HAMOD",
       "guide_path": "guides/SAP-C_HAMOD-sap-certified-data-engineer-sap-hana.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact issuer credential and linked official training reviewed; eight original role-specific checks and learning example. Formal review gate, exam task/entitlement limitations preserved."
     },
     {
       "vendor_id": "sap",
@@ -601,17 +601,17 @@
       "vendor_id": "sap",
       "code": "C_MDG",
       "guide_path": "guides/SAP-C_MDG-sap-certified-sap-master-data-governance.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact issuer credential and linked official training reviewed; eight original role-specific checks and learning example. Formal review gate, exam task/entitlement limitations preserved."
     },
     {
       "vendor_id": "sap",
       "code": "C_SAC",
       "guide_path": "guides/SAP-C_SAC-sap-certified-data-analyst-sap-analytics-cloud.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact issuer credential and linked official training reviewed; eight original role-specific checks and learning example. Formal review gate, exam task/entitlement limitations preserved."
     },
     {
       "vendor_id": "sap",
@@ -625,9 +625,9 @@
       "vendor_id": "sap",
       "code": "C_SEC",
       "guide_path": "guides/SAP-C_SEC-sap-certified-security-administrator.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact issuer credential and linked official training reviewed; eight original role-specific checks and learning example. Formal review gate, exam task/entitlement limitations preserved."
     },
     {
       "vendor_id": "sap",
@@ -649,9 +649,9 @@
       "vendor_id": "sap",
       "code": "C_STC",
       "guide_path": "guides/SAP-C_STC-sap-certified-solution-transformation-consultant-with-sap-cloud-alm.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact issuer credential and linked official training reviewed; eight original role-specific checks and learning example. Formal review gate, exam task/entitlement limitations preserved."
     },
     {
       "vendor_id": "sap",
@@ -801,9 +801,9 @@
       "vendor_id": "sap",
       "code": "SAP-ABAPD",
       "guide_path": "guides/SAP-ABAPD-sap-backend-developer-abap-cloud-beta.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact issuer credential and linked official training reviewed; eight original role-specific checks and learning example. Formal review gate, exam task/entitlement limitations preserved."
     },
     {
       "vendor_id": "sap",
@@ -881,9 +881,9 @@
       "vendor_id": "sap",
       "code": "SAP-JSD",
       "guide_path": "guides/SAP-JSD-sap-joule-studio-developer.md",
-      "disposition": "pending",
-      "questions_authored": 0,
-      "note": ""
+      "disposition": "expanded",
+      "questions_authored": 8,
+      "note": "Exact issuer credential and linked official training reviewed; eight original role-specific checks and learning example. Formal review gate, exam task/entitlement limitations preserved."
     },
     {
       "vendor_id": "sap",
