@@ -93,6 +93,8 @@
 - December 23, 2026: Reconciled SAP provider indices 40–49 to ten existing limited guides and recorded current role/objective/access evidence. Repaired C_TFG20 Fieldglass lifecycle teaching and C_CPI Integration Suite objective consistency after fresh-context review. Both repaired guides passed final exact-hash fresh review with notes; all ten remain review-required. Provider-path audit is 249/518 linked, with 269 rows still unreviewed. No exam, booking, tenant, product or lab execution is claimed.
 # Changelog
 
+- December 31, 2026: Expanded ten SAP HCM Payroll and SuccessFactors guides with 80 original scenario checks, worked role examples and practical terminology; refreshed Performance and Goals public weighted groups, Incentive Management and Compensation course runtimes, and clarified implementation/provisioning versus exam eligibility. Preserved formal review and public-source limits; updated depth tracker.
+
 - December 31, 2026: Expanded ten SAP CX and billing guides with 80 original scenario checks and focused learning across BRIM, Engagement Cloud editions, Sales and Service Cloud v2, customer data, CX architecture, field service and Business One. Reconciled newly visible Customer Data Platform topic weights and current public access guidance while preserving formal review gates. Updated depth tracker.
 
 - December 31, 2026: Expanded twelve PeopleCert portfolio, risk, programme, project-office and SDI v8 guides with 96 original practice checks, corrected current PRINCE2 and P3O assessment facts and identified historical v8 source weights separately from current v9. Updated depth tracker.
