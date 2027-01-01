@@ -7,8 +7,8 @@ generation_method: AI-assisted synthesis
 authority: unofficial
 review_status: review-required
 last_verified: 2026-12-24
-upcoming_change_status: none-announced
-upcoming_change_checked: 2026-12-24
+upcoming_change_status: retirement-announced
+upcoming_change_checked: 2026-12-31
 ---
 
 # SAP-JSD SAP Certified – Joule Studio Developer (C_JSD) Study Guide
@@ -19,7 +19,9 @@ upcoming_change_checked: 2026-12-24
 
 > **Related item:** Tool permissions and read-only design are safe agent-practice topics; the credential page does not publish detailed agent tasks.
 
-**VERIFY CURRENT — assessment contract and access.** SAP lists one scenario-based activity, two hours, and a 60% pass score; languages vary by format. The page displays “Free voucher” and marks the learning journey as required. It does not establish the learner's hands-on environment entitlement or confirm appointment availability. [Official C_JSD page](https://learning.sap.com/certifications/sap-certified-joule-studio-developer)
+**VERIFY CURRENT — assessment contract and access.** SAP lists one scenario-based activity, two hours, and a 60% pass score; languages vary by format. The exam page describes journey preparation and marks it required; the [campaign FAQ](https://learning.sap.com/helpcenter/certification-support/free-joule-studio) clarifies that hands-on practice is mandatory, while journey completion is strongly recommended rather than technically enforced. Individual practice entitlement and booking remain unverified. [Official C_JSD page](https://learning.sap.com/certifications/sap-certified-joule-studio-developer)
+
+**Retirement notice — issuer rechecked December 31, 2026.** C_JSD retires February 1, 2027. The [campaign page](https://learning.sap.com/joule-studio-certification) now addresses existing activated voucher holders only, and it and the [support FAQ](https://learning.sap.com/helpcenter/certification-support/free-joule-studio) give January 31, 2027 for completing the exam; the [C_JSD page](https://learning.sap.com/certifications/sap-certified-joule-studio-developer) says February 1. **More research needed — next pass:** use January 31 as the conservative deadline unless SAP confirms your individual attempt validity. New claims are not advertised. The FAQ gives a 24-hour window after practice enrollment/access to finish both exercises and exam; confirm the actual attempt and start time before beginning. [C_DEVJS](https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1) is the separate subscription-route alternative and directs activated C_JSD voucher holders to C_JSD instead.
 
 ## Public preparation scope
 
@@ -81,7 +83,7 @@ Create a paper design that reads an invented supplier-status record and summariz
 
 ## Applied learning and worked examples
 
-**Public scope recheck (December 31, 2026):** The [current SAP credential](https://learning.sap.com/certifications/sap-certified-joule-studio-developer) and public learning journey were readable; the issuer describes a required course and hands-on activity. A free-voucher label does not establish current claim, deadline or environment entitlement. No detailed weighted assessment map was published.
+**Public scope recheck (December 31, 2026):** The [current SAP credential](https://learning.sap.com/certifications/sap-certified-joule-studio-developer) and public learning journey were readable; the issuer describes journey preparation and hands-on activity. The campaign FAQ says practice is mandatory and journey completion recommended; see the retirement/claim deadline conflict above. No individual voucher or environment entitlement confirmed. No detailed weighted assessment map was published.
 
 Original scenario: a plant's assistant should report maintenance status and suggest which authorized service request queue should review it. Define input (equipment identifier), read-only source, output (status plus source timestamp), allowed operations and stop conditions. An agent may adapt a sequence based on information; a structured skill exposes a narrow defined operation. A workflow is suitable for a controlled sequence with explicit inputs, steps and error handling. An extension changes or adds behavior to an existing standard agent when supported, rather than replacing the standard implementation without need. [Joule Studio CodeJam overview](https://developers.sap.com/tutorials/joule-studio-codejam-0-overview) and [extension tutorial](https://developers.sap.com/tutorials/create-agent-extension?embed=full) are supplementary product-learning examples, not exam tasks or configuration assurances.
 
@@ -141,12 +143,12 @@ Original learning questions, not real or recalled exam items. These support the 
 
 ## Places to learn
 
-This curated starting point is not a complete list. The official journey is required preparation according to the credential page; tutorials are supplementary. **VERIFY CURRENT** tenant, CLI, and feature availability.
+This curated starting point is not a complete list. The credential page presents journey preparation; the campaign FAQ clarifies mandatory hands-on practice and recommended journey completion. Tutorials are supplementary. **VERIFY CURRENT** tenant, CLI, and feature availability.
 
 | Resource | Access | Estimated time |
 |---|---|---|
-| [Official C_JSD page](https://learning.sap.com/certifications/sap-certified-joule-studio-developer) | Public identity, required-journey statement, hands-on/roleplay description, and assessment contract. | About 20–30 minutes (library estimate for mapping the public assessment description). |
-| [Developing with Joule Studio](https://learning.sap.com/learning-journeys/developing-with-joule-studio) | Public summary includes agents, agent extensions, and n8n workflows; prerequisite says Understanding AI. Full runtime was not visible. | About 30–45 minutes (library estimate for public summary and an exercise plan; not full required-journey runtime). |
+| [Official C_JSD page](https://learning.sap.com/certifications/sap-certified-joule-studio-developer) | Public identity, hands-on/roleplay description, assessment contract, and retirement notice. | About 20–30 minutes (library estimate for mapping the public assessment description). |
+| [Developing with Joule Studio](https://learning.sap.com/learning-journeys/developing-with-joule-studio) | Public summary includes agents, agent extensions, and n8n workflows; prerequisite says Understanding AI. Full runtime was not visible. | About 30–45 minutes (library estimate for public summary and an exercise plan; not full journey runtime). |
 | [Build a Supplier Disruption Response Agent on SAP S/4HANA](https://developers.sap.com/tutorials/build-a-supplier-disruption-response-agent-on-sap/) | Public nine-step tutorial, provider estimate 40 minutes. Requires Joule Studio/Work access, VS Code, CLI, and a compatible coding agent. | 40 minutes provider estimate, plus access and local setup. |
 | [Use Joule Studio, Classic Edition to Create an Agent](https://developers.sap.com/tutorials/joulestudio-agent-create?embed=full) | Public seven-step tutorial, provider estimate 30 minutes; explicitly labels Classic Edition and has a narrower scope. | 30 minutes provider estimate; verify edition relevance before using. |
 

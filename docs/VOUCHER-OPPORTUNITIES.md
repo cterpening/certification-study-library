@@ -11,7 +11,6 @@ Start here if you are learning independently and do not have access through a pa
 
 | Program | Exam fee covered | Who may qualify | Deadline / timing |
 |---|---:|---|---|
-| [SAP Joule Studio Agentic Development](#sap-joule-studio-agentic-development) | One free exam attempt | SAP Universal ID with two email addresses; hands-on exam | **Claim by Dec. 31, 2026; complete by Jan. 31, 2027** |
 | [Oracle free certification paths](#oracle-free-certification-paths) | No exam fee on listed paths | Learners with Oracle MyLearn access; confirm selected path | No fixed promotion deadline published |
 | [Fortinet introductory credentials](#fortinet-introductory-credentials) | Free course-based NSE 1 and NSE 2 | Individual learner; not a proctored exam voucher | Standing route; separate NSE 3 exam fee unverified |
 | [MongoDB University learning paths](#mongodb-university-learning-paths) | 50% | Individual learner completing eligible free course path | No fixed promotion deadline published |
@@ -21,16 +20,6 @@ Start here if you are learning independently and do not have access through a pa
 | [Nutanix User Group](#nutanix-user-group) | 50% NCA or NCP | User group member; current benefit unverified | Check individual offer |
 
 **Looking for AB-900?** No generally available free AB-900 exam voucher was verified in this pass. Two earlier Microsoft public AI skills sweepstakes covered AB-900 (see closed offers below); the current partner offer excludes Fundamentals exams. Free preparation and Applied Skills credentials are not free certification exams.
-
-### SAP Joule Studio Agentic Development
-
-**Claim deadline Dec. 31, 2026 · Public eligibility · One free exam attempt**
-
-SAP's [Joule Studio certification offer](https://learning.sap.com/joule-studio-certification) and [certification support FAQ](https://learning.sap.com/helpcenter/certification-support/free-joule-studio) offer a free attempt at the [SAP Certified – Joule Studio Developer (C_JSD) certification](https://learning.sap.com/certifications/sap-certified-joule-studio-developer). Claim the attempt by **December 31, 2026** and complete the certification by **January 31, 2027**. The program is open to learners with an SAP Universal ID, two linked email addresses, and acceptance of the terms. A paid SAP Learning Hub subscription is not required.
-
-This is a hands-on certification: the required practice system has a 24-hour window to complete the exercises and exam after enrollment. Claim by the deadline, but avoid starting the practice system before you are ready to complete the assessment within its window. One attempt is covered, not an unlimited retake benefit. Registration confirmation appears on the campaign page, rather than in a separate sign-up email. Save that confirmation and check your attempt before beginning the practice system.
-
-**Source and status:** SAP official offer and support FAQ rechecked Dec. 31, 2026. Individual access and successful claim not verified.
 
 ### Oracle free certification paths
 
@@ -250,6 +239,16 @@ An unexpired voucher already received may have an exam-taking deadline later tha
 | LevelUp Frontier Transformation Engineer | AI-103, AB-100, GH-300 | Claim campaign closed Sep. 16, 2026. [Organizer terms](https://skillupwithlevelup.com/cert-terms-and-conditions) |
 | LevelUp Sales Certification Week | AB-730, AB-731 | Claim campaign closed Nov. 30, 2026. [Organizer terms](https://skillupwithlevelup.com/cert-terms-and-conditions) |
 | Linux Foundation December 40% sale | Eligible certification and training purchases | [Promotion](https://training.linuxfoundation.org/december-2026-promo/) ended Dec. 18, 2026 at 23:59 UTC; do not reuse old promo codes. |
+
+### SAP Joule Studio Agentic Development
+
+**Campaign concluded for new claims · Existing activated C_JSD vouchers only**
+
+SAP's [campaign page](https://learning.sap.com/joule-studio-certification) now addresses existing voucher holders, rather than offering a new claim. The [support FAQ](https://learning.sap.com/helpcenter/certification-support/free-joule-studio) gives December 31, 2026 as the claim deadline and January 31, 2027 as the completion deadline. The campaign page also gives January 31 for activated vouchers. The [C_JSD credential page](https://learning.sap.com/certifications/sap-certified-joule-studio-developer) instead announces retirement on February 1, 2027 and states that existing complimentary-voucher holders can complete the exam by that date.
+
+**More research needed — next pass:** the official completion dates conflict. Plan to complete by **January 31, 2027**, unless SAP confirms the later date for your own attempt. Do not assume a last-day extension or new claims. The C_JSD FAQ requires both exercises and exam completion within the 24-hour practice window after enrollment/access; confirm your own start time and attempt validity before beginning. No signed-in claim, attempt allocation or booking was verified.
+
+The issuer-recommended [C_DEVJS exam](https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1) is a separate subscription-route credential; its page directs activated C_JSD voucher holders to C_JSD instead. No free C_DEVJS attempt or transferable voucher was verified. Sources rechecked December 31, 2026.
 
 ## Where to watch for new offers
 

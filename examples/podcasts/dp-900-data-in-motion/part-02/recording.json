@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "episode.mp3",
   "mp3_sha256": "180760ff3afe3dc5ca127f01a619763cf49946d9b5ffdcfffdd2cadb64392742",
-  "package_manifest_sha256": "7e2d22de2f27e6891798fd4b80c9f117c96394673c6cc8233593c60acbf6a9c2",
+  "package_manifest_sha256": "e0712cbc9d3436d25c65351151af2a1704ddbb885884d4e7d49c42a7080d79f8",
   "script_sha256": "e3f1df827ba4f55a4e707e8c5095b81992fcfc9e991f4f5f8884b2560d487f28",
   "transcript_sha256": "e3a3211f84f196cf3b4f0c31bd37360a6f5cea1a7503d05d79073402c15376b2",
   "duration_seconds": 248.8392,
@@ -68,8 +68,8 @@
   },
   "catalog_reconciliation": {
     "date": "2026-12-31",
-    "original_package_manifest_sha256": "5afa0d38bfae5b509a70e1bf8c65496fe69d749eab68367fe3656f4e275354e8",
-    "scope": "SAP C_LCNC announced-retirement catalog and source metadata only. Exact study artifacts, regenerated script and transcript, and MP3/audio-check hashes verified unchanged; no new listening or human review."
+    "original_package_manifest_sha256": "7e2d22de2f27e6891798fd4b80c9f117c96394673c6cc8233593c60acbf6a9c2",
+    "scope": "SAP Joule credential catalog and source metadata only. Exact study artifacts, regenerated script and transcript, and MP3/audio-check hashes verified unchanged; no new listening or human review."
   },
   "az401_catalog_reconciliation": {
     "date": "2026-12-30",

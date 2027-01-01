@@ -12,7 +12,7 @@ import re
 PRIORITY_VENDORS = frozenset({"microsoft", "github", "aws", "google-cloud"})
 # For other vendors, opt in individual guides during their normal reviewed refresh.
 OPT_IN_EXAMS: frozenset[str] = frozenset({
-    "ZDXA",
+    "ZDXA", "C_DEVJS",
     "C_SIGDA", "C_SIGPM", "E_BW4HE", "P_SAPEA", "SAP-ARSOR", "SAP-ARSUM", "SAP-BCAIP", "SAP-LCNC",
     "C_CI325", "C_CT325", "SAP-CE325", "SAP-CR125", "SAP-TFG51", "SAP-TFG61", "SAP-ARCIG", "SAP-ARCON", "SAP-ARP2P", "SAP-ARSCC",
     "C_THR87", "C_THR88", "C_THR92", "C_THR94", "C_THR95", "C_THR97",

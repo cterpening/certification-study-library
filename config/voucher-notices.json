@@ -6,12 +6,12 @@
       "exam_codes": [
         "SAP-JSD"
       ],
-      "label": "SAP Joule Studio launch campaign",
-      "benefit": "one free exam attempt",
-      "eligibility": "Public: SAP Universal ID with two emails; acceptance of terms; mandatory hands-on practice",
-      "timing": "Claim by December 31, 2026; complete by January 31, 2027; 24-hour exam window starts upon practice enrollment",
+      "label": "SAP Joule Studio campaign — existing C_JSD voucher holders only",
+      "benefit": "one previously activated free C_JSD attempt; no new claim advertised",
+      "eligibility": "Existing activated C_JSD voucher only; mandatory hands-on practice; not C_DEVJS",
+      "timing": "Campaign and FAQ: January 31, 2027 completion. C_JSD retirement notice says February 1; use earlier January 31 unless SAP confirms individual validity; FAQ requires exercises and exam within the 24-hour practice window",
       "checked_on": "2026-12-31",
-      "show_through": "2026-12-31",
+      "show_through": "2027-01-31",
       "source_url": "https://learning.sap.com/joule-studio-certification",
       "directory_anchor": "sap-joule-studio-agentic-development"
     },

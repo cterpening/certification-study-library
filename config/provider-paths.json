@@ -3449,7 +3449,7 @@
   },
   "sap": {
     "catalog": "https://learning.sap.com/certifications",
-    "scope": "The public directory showed 104 results. We matched 103 exam-coded records from the [SAP catalog download](https://learning.sap.com/service/catalog-download/json) with the ABAP Clean Core architect entry visible only in the directory. The totals agree, but individual listings may differ. Some SuccessFactors certifications reserve provisioning rights for registered SAP partners. SAP lists both C_HCMP and C_HRHPC for Employee Central Payroll implementation. Confirm access, version and exam attempts with SAP.",
+    "scope": "The public directory showed 104 results. We matched 103 exam-coded records from the [SAP catalog download](https://learning.sap.com/service/catalog-download/json) with the ABAP Clean Core architect entry visible only in the directory. The totals agree, but individual listings may differ. Some SuccessFactors certifications reserve provisioning rights for registered SAP partners. SAP lists both C_HCMP and C_HRHPC for Employee Central Payroll implementation. Confirm access, version and exam attempts with SAP. A later direct public check on December 31 identified one additional distinct exam, C_DEVJS, so the 105 displayed entries comprise 104 historical snapshot matches plus this later direct record; this is not a fresh whole-directory result count.",
     "items": [
       {
         "title": "SAP Certified - ABAP Clean Core Extensibility Architect",
@@ -3845,7 +3845,16 @@
         "group": "Business Technology Platform",
         "status": "listed",
         "guide_code": "SAP-JSD",
-        "scope_note": "Checked 2026-12-23. SAP lists a 2-hour scenario assessment, 60% pass. Page requires completing Developing with Joule Studio and describes creating agents, hands-on exercises and showing agents to an AI avatar; no weighted topic map exposed. Environment availability/access conditions not verified. No formal prerequisite/lifecycle notice visible."
+        "scope_note": "Checked 2026-12-31. 2h scenario assessment, 60%; mandatory hands-on practice. C_JSD retires February 1, 2027 and SAP recommends distinct C_DEVJS. The campaign page is now for previously activated vouchers only; its terms and FAQ say January 31 completion, while the C_JSD credential notice says February 1. Use the earlier January 31 deadline unless SAP confirms the individual attempt. New claim, entitlement and booking not verified."
+      },
+      {
+        "title": "SAP Certified - Joule Studio Developer (C_DEVJS)",
+        "url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1",
+        "code": "C_DEVJS",
+        "group": "Business Technology Platform",
+        "status": "listed",
+        "guide_code": "C_DEVJS",
+        "scope_note": "Direct issuer page checked 2026-12-31; not in the December 20 snapshot. 2h scenario-based, 60% pass, no public weighted task list. Subscription with attempts, Universal ID plus secondary email and mandatory Practice System; C_JSD voucher holders directed to C_JSD. Booking and entitlement not verified."
       },
       {
         "title": "SAP Certified - Managing SAP S/4HANA Cloud Private Edition Projects",

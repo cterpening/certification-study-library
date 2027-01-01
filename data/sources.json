@@ -99763,11 +99763,11 @@
       "authority_class": 1,
       "source_type": "official-certification-page",
       "access_model": "public",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-31",
       "supported_exams": [
         "SAP-JSD"
       ],
-      "notes": "Page describes hands-on/roleplay preparation and marks the journey required; task weights and environment entitlement were not displayed. Assessment contract and scope are limited to visible page text; booking was not checked."
+      "notes": "Public identity and scenario-based 2h/60% assessment; no task weights. C_JSD retires February 1, 2027 and SAP recommends distinct C_DEVJS. The campaign page is now for previously activated vouchers only; its terms and FAQ say January 31 completion, while the C_JSD credential notice says February 1. Use the earlier January 31 deadline unless SAP confirms the individual attempt. New claim, entitlement and booking not verified."
     },
     {
       "id": "sap-lcnc-learning-journey",
@@ -120300,6 +120300,64 @@
         "CCCS"
       ],
       "notes": "First-party CIEM product overview, directly read for entitlement study context; no current product UI or lab verification."
+    },
+    {
+      "id": "sap-devjs-official-scope",
+      "title": "SAP Certified – Joule Studio Developer (C_DEVJS)",
+      "url": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer-1",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-31",
+      "supported_exams": [
+        "C_DEVJS",
+        "SAP-JSD",
+        "SAP-LCNC"
+      ],
+      "notes": "Distinct exam, 2h scenario/60%; subscription, Universal ID with secondary email and mandatory Practice System. Activated free voucher holders directed to C_JSD. No weighted map or signed-in booking verified."
+    },
+    {
+      "id": "sap-devjs-learning-journey",
+      "title": "Discovering AI Development with Joule Studio",
+      "url": "https://learning.sap.com/learning-journeys/discovering-ai-development-with-joule-studio",
+      "publisher": "SAP",
+      "authority_class": 3,
+      "source_type": "official-learning-path",
+      "access_model": "public",
+      "last_checked": "2026-12-31",
+      "supported_exams": [
+        "C_DEVJS"
+      ],
+      "notes": "Public summary names SAP Business AI Platform positioning, agents, extensions and n8n workflows; prerequisite Understanding AI. Full runtime and practice entitlement not verified."
+    },
+    {
+      "id": "sap-joule-campaign-status",
+      "title": "Joule Studio certification campaign status",
+      "url": "https://learning.sap.com/joule-studio-certification",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-31",
+      "supported_exams": [
+        "SAP-JSD"
+      ],
+      "notes": "Current campaign page addresses existing voucher holders only; previously activated vouchers valid until January 31, 2027. Not new claim evidence."
+    },
+    {
+      "id": "sap-joule-campaign-faq",
+      "title": "Free Joule Studio Certification FAQs",
+      "url": "https://learning.sap.com/helpcenter/certification-support/free-joule-studio",
+      "publisher": "SAP",
+      "authority_class": 1,
+      "source_type": "official-certification-page",
+      "access_model": "public",
+      "last_checked": "2026-12-31",
+      "supported_exams": [
+        "SAP-JSD"
+      ],
+      "notes": "Claim deadline December 31; completion January 31; mandatory practice system, journey strongly recommended rather than enforced; current C_JSD retirement notice instead says February 1. Confirm individual terms. FAQ states 24-hour practice access for both exercises and exam."
     }
   ]
 }

@@ -689,6 +689,7 @@ sap	SAP-CE325	SAP Certified - Configuration Consultant - Concur Expense Professi
 sap	SAP-CPE	SAP Certified - Backend Developer - SAP Cloud Application Programming Model	["C_CPE"]
 sap	SAP-CR125	SAP Certified - Configuration Administrator - Concur Request Professional Edition	["C_CR125"]
 sap	SAP-JSD	SAP Certified - Joule Studio Developer (C_JSD)	["C_JSD"]
+sap	C_DEVJS	SAP Certified - Joule Studio Developer (C_DEVJS)	[]
 sap	SAP-LCNC	SAP Certified - SAP Build Developer (C_LCNC)	["C_LCNC"]
 sap	SAP-LIXAI	SAP Certified - AI-Native Enterprise Architecture Consultant - SAP LeanIX	["C_LIXAI"]
 sap	SAP-LIXEA	SAP Certified - Enterprise Architecture Consultant - SAP LeanIX (C_LIXEA)	["C_LIXEA"]
