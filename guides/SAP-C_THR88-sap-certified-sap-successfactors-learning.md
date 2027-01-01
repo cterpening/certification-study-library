@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-24
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-learning-management).
 
-**Access and prerequisites — VERIFY CURRENT.** SAP says on the [credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-learning-management) that only registered SAP partner consultants receive provisioning rights after certification. This is a solution-access restriction, not an exam eligibility condition. The same issuer page says the next version is expected around mid-June 2027; this is a future forecast, not an effective exam change. Recheck the issuer page before relying on these details.
+**Access and prerequisites — VERIFY CURRENT (December 31, 2026 public-page recheck).** The [official credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-learning-management) directs candidates to a Learning Hub subscription covering exam attempts, SAP Universal ID with a secondary email, and a check of the available attempts. Training prerequisites belong to the indicated journey or course; they are not automatically mandatory exam prerequisites. Signed-in exam booking, account entitlements and practice-system access were not verified. SAP also reserves solution Provisioning for certified registered SAP partner consultants; certification alone does not confer Provisioning, and this solution-access boundary is distinct from exam access. SAP forecasts the next exam version around mid-June 2027; this is not an effective exam change today.
 
-**Issuer-reported assessment format (page checked December 24, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 31, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -59,6 +59,53 @@ Use synthetic learner Sam and model one item, a curriculum containing it, and a 
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The [exact SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-learning-management) and its linked official Learning Journey were readable. The current page describes several AI-guided roleplay languages and English-only recorded video; verify available delivery in the candidate account. No detailed weighted public exam map was shown; the applied learning below supports role preparation only. Formal guide review date and source gate remain unchanged.
+
+A learning item identifies an individual learning activity. A curriculum organizes requirements, and a program may organize a structured learning experience; do not assume every relationship between them is mandatory. [Curricula lesson](https://learning.sap.com/courses/sap-successfactors-learning-academy/understanding-curricula_c4b6f9cd-dabd-430a-8b6e-09544f95f190) and [academy outline](https://learning.sap.com/courses/sap-successfactors-learning-academy) support these role concepts. Requirements, deadlines and recurring rules should be validated separately from the item's visible presence. Registration, launch, successful completion and a history record are not the same state.
+
+A fictional factory requires a safety curriculum consisting of a self-paced item and a scheduled practical class; enrollment in the class is not proof of passing it. Of five assigned new starters, three have valid completion evidence for both, one passed online training only, and one is registered for both but has no completion evidence. On those synthetic rules three of five (60%) are qualified for this curriculum. A sixth employee transferred out before assignment and is intentionally outside the defined denominator. If another report shows 100%, inspect its population, status filter, requirement logic, date and history before reporting success. Test content permission and assignment eligibility independently: a searchable library may show an item while the user remains outside the required cohort.
+
+Preserve evidence of required item revision, course completion and corrections, and reconcile authorized learner records before granting access to real operational work. Check recurring qualification due dates and prerequisite/substitute behavior against current configured policy rather than inventing default behavior. No training system accessed.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. These support the known public role or topic map and do not imply hidden exam scope.
+
+1. What distinguishes an item from a curriculum?
+
+    **Answer:** An item is a discrete learning activity; a curriculum captures organized requirements potentially involving several activities.
+
+2. Under the five-person fictional curriculum, how many are currently qualified, and what is the percentage?
+
+    **Answer:** Three of five, or 60%; the transferred-out sixth employee is not part of this defined assigned cohort.
+
+3. A learner can browse an item but was never assigned it. Is assignment established?
+
+    **Answer:** No. Visibility/access and assignment are separate; inspect the intended assignment rule and record.
+
+4. A learner registered for the practical class but has no history record. What evidence remains missing?
+
+    **Answer:** Actual completion and any required passed assessment or instructor record; registration only establishes enrollment.
+
+5. A revised safety activity appears in the library after an employee completed the prior revision. What must be checked before revoking qualification?
+
+    **Answer:** Check item revision relationships, configured retraining/assignment policy, relevant dates and authorized requirements before making changes.
+
+6. How do approved recurring requirements differ from a one-time learning completion?
+
+    **Answer:** A recurring requirement can become due again under the configured timing and completion rules; a historic completion alone does not settle current qualification.
+
+7. A manager cannot see another department's history. Should the consultant grant broad admin access to get a complete report?
+
+    **Answer:** No. Confirm reporting population and permissions; use appropriately authorized reporting for broader views without unnecessary grants.
+
+8. Why separately retain both a learner's completion evidence and evidence that curriculum requirements were met?
+
+    **Answer:** An item can be completed without satisfying all required curriculum components, timing or applicable revisions.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -73,6 +120,12 @@ Use synthetic learner Sam and model one item, a curriculum containing it, and a 
 | Provisioning | Access to configure or deliver a solution; SAP may restrict it separately from earning a credential. |
 | Prerequisite | An issuer-stated condition for taking an exam or receiving access; distinguish it from recommended experience. |
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
+| Item | Discrete learning activity with its own content and completion conditions. |
+| Curriculum | Organized learning requirements that may include several items. |
+| Registration | Enrollment in a class or learning activity; not itself completion evidence. |
+| Learning history | Recorded completion or prior learning evidence, with relevant item/status/date context. |
+| Recurring requirement | A learning requirement that may become due again under configured timing rules. |
+| Qualification | Evidence that the learner satisfies the complete applicable set of learning requirements. |
 
 ## Places to learn
 

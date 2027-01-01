@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-24
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-certified-associate-walkme-digital-adoption-consultant).
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
+**Access and prerequisites — VERIFY CURRENT (December 31, 2026 public-page recheck).** The [official credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-certified-associate-walkme-digital-adoption-consultant) directs candidates to a Learning Hub subscription covering exam attempts, SAP Universal ID with a secondary email, and a check of the available attempts. Training prerequisites belong to the indicated journey or course; they are not automatically mandatory exam prerequisites. Signed-in exam booking, account entitlements and practice-system access were not verified. No partner-only provisioning restriction appeared on this credential page; do not infer specific tenant access.
 
-**Issuer-reported assessment format (page checked December 23, 2026):** Topics stated: digital adoption/WalkMe foundations, success methodology, building solutions/content for business challenges; Scenario Based, 2h, 65%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 31, 2026):** Topics stated: digital adoption/WalkMe foundations, success methodology, building solutions/content for business challenges; Scenario Based, 2h, 65%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -55,6 +55,53 @@ Users abandon a fictional expense submission when they miss one required step. S
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The [exact SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-certified-associate-walkme-digital-adoption-consultant) and its linked official Learning Journey were readable. The current page describes several AI-guided roleplay languages and English-only recorded video; verify available delivery in the candidate account. No detailed weighted public exam map was shown; the applied learning below supports role preparation only. Formal guide review date and source gate remain unchanged.
+
+Begin with a business outcome and identify where users are struggling. Choose a brief field-level hint for a single ambiguous input or a guided sequence if users need help across multiple steps. Scope the content to an intended audience, place and state; users who already complete the workflow should not be unnecessarily interrupted. [WalkMe course scope](https://learning.sap.com/courses/getting-started-with-building-walkme-solutions) and [official segmentation lesson](https://learning.sap.com/courses/getting-started-with-building-walkme-solutions/exploring-segmentation-overview_fafbef5f-535f-4c5c-ab36-87ef735942ff) provide preparation context for choosing appropriate components and targeting conditions. A segment changes what guidance is shown; it is not a substitute for permission checks in the underlying application.
+
+In a fictional employee equipment-request process, 100 eligible starts during a baseline period lead to 55 completed requests. Users frequently abandon the form when asked to choose a device category. Design a short contextual tip for that field that appears only for the intended role and state, or offer an optional walkthrough if further steps are confusing. An equal-size synthetic pilot yields 70 of 100 eligible starts completed: baseline 55%, pilot 70%, an increase of 15 percentage points or about 27.3% relative to baseline. If the pilot audience differs in prior experience, season, workflow version or eligibility, this before/after comparison is not definitive causal proof. Compare matched cohorts or a controlled test where feasible, validate tracking definition, and inspect assistance clicks/interaction and user feedback.
+
+Preview with representative eligible and noneligible users; verify correct location/state, keyboard/accessibility, unobstructed host-app controls and privacy-preserving metrics. If an application update changes the relevant element or the content appears unexpectedly, stop or revise the intervention through approved publishing controls. No editor login, tenant, actual data or publishing performed.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. These support the known public role or topic map and do not imply hidden exam scope.
+
+1. Why should the business problem precede choosing a WalkMe component?
+
+    **Answer:** The desired outcome and failure point determine the appropriate assistance, audience, context and measurement.
+
+2. Which type of guidance is a reasonable candidate for a single confusing field?
+
+    **Answer:** A focused contextual tip, assuming the problem is limited to that field and the current product supports the intended behavior.
+
+3. Calculate the example's change in completion rate in percentage points and relative to baseline.
+
+    **Answer:** +15 percentage points (70%−55%); relative increase 15/55 ≈ 27.3%.
+
+4. Does the before/after increase alone prove the guidance caused the improvement?
+
+    **Answer:** No. Audience mix, external changes, tracking differences and other confounders may explain the result; compare equivalent cohorts or controlled evidence.
+
+5. A segment hides guidance from an unauthorized user. Does that grant or deny access to the application's underlying feature?
+
+    **Answer:** No. Segmentation controls guidance visibility; the application's own authorization policy controls feature access.
+
+6. A host-app update causes guidance to appear on the wrong element. What evidence and action are appropriate?
+
+    **Answer:** Verify the workflow version, element identification, targeting conditions and affected audience, then preview/fix or withdraw via approved process before republishing.
+
+7. Why test with both eligible and noneligible users before publishing?
+
+    **Answer:** Confirm intended guidance appears for the right users and does not disrupt or expose content to others.
+
+8. Do the three public courses or their runtimes constitute a complete weighted C_WME exam objective map?
+
+    **Answer:** No; they are public preparation routes, while the credential page gives broad role scope without a detailed weighted blueprint.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -69,10 +116,16 @@ Users abandon a fictional expense submission when they miss one required step. S
 | Provisioning | Access to configure or deliver a solution; SAP may restrict it separately from earning a credential. |
 | Prerequisite | An issuer-stated condition for taking an exam or receiving access; distinguish it from recommended experience. |
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
+| Digital adoption | Helping people use a digital workflow effectively to achieve a measurable outcome. |
+| SmartTip | Contextual guidance component for a focused input or interaction; verify current behavior. |
+| Smart Walk-Thru | Guided sequence through relevant workflow steps; confirm current product capabilities. |
+| Segmentation | Targeting which audience/state sees guidance; it does not confer underlying app authorization. |
+| Percentage-point change | Absolute difference between two percentages, distinct from their relative change. |
+| Completion rate | Completed eligible flows divided by the defined number of eligible starts. |
 
 ## Places to learn
 
-- [Starting your Digital Adoption Journey with WalkMe](https://learning.sap.com/learning-journeys/starting-your-digital-adoption-journey-with-walkme) — recommended SAP journey (about 10–15 minutes to inspect its public summary; journey runtime not surfaced). **About 10–15 minutes** to inspect the public journey summary; provider runtime was not surfaced.
+- [Starting your Digital Adoption Journey with WalkMe](https://learning.sap.com/learning-journeys/starting-your-digital-adoption-journey-with-walkme) — SAP-recommended journey; **about 10–15 minutes** to inspect the public summary (library estimate, not a provider-listed journey runtime).
 - [WalkMe Fundamentals](https://learning.sap.com/courses/starting-your-digital-adoption-journey-walkme-fundamentals) — **27 minutes** / 1 unit; no course prerequisite surfaced.
 - [Getting Started with Building WalkMe Solutions](https://learning.sap.com/courses/getting-started-with-building-walkme-solutions) — **10 hours 7 minutes** / 15 units; WalkMe Fundamentals is a course prerequisite.
 - [Advancing your Skills in Building WalkMe Solutions](https://learning.sap.com/courses/advancing-your-skills-in-building-walkme-solutions) — **12 hours 11 minutes** / 11 units; the earlier two courses are prerequisites. Training sequence only, not exam eligibility.

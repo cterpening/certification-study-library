@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-24
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning).
 
-**Access and prerequisites — VERIFY CURRENT.** SAP says on the [credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning) that only registered SAP partner consultants receive provisioning rights after certification. This is a solution-access restriction, not an exam eligibility condition. The same issuer page says the next version is expected around mid-June 2027; this is a future forecast, not an effective exam change. Recheck the issuer page before relying on these details.
+**Access and prerequisites — VERIFY CURRENT (December 31, 2026 public-page recheck).** The [official credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning) directs candidates to a Learning Hub subscription covering exam attempts, SAP Universal ID with a secondary email, and a check of the available attempts. Training prerequisites belong to the indicated journey or course; they are not automatically mandatory exam prerequisites. Signed-in exam booking, account entitlements and practice-system access were not verified. SAP also reserves solution Provisioning for certified registered SAP partner consultants; certification alone does not confer Provisioning, and this solution-access boundary is distinct from exam access. SAP forecasts the next exam version around mid-June 2027; this is not an effective exam change today.
 
-**Issuer-reported assessment format (page checked December 24, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 31, 2026):** No detailed topics; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -57,6 +57,53 @@ Use synthetic employee Ari with a target role of team lead. List three target co
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
 
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The [exact SAP credential page](https://learning.sap.com/certifications/sap-certified-associate-sap-successfactors-career-development-planning) and its linked official Learning Journey were readable. The current page describes several AI-guided roleplay languages and English-only recorded video; verify available delivery in the candidate account. No detailed weighted public exam map was shown; the applied learning below supports role preparation only. Formal guide review date and source gate remain unchanged.
+
+Career development asks where someone wants to grow, what the target role demands and how to record learning. Job architecture links roles and their expected capabilities; a development plan connects a concrete goal, activities and review evidence. A career worksheet can help explore target roles and their gaps. Opportunity Marketplace and mentoring are possible development routes, not guarantees of appointment. Product settings, recommendations and permissions should be verified; the [Academy](https://learning.sap.com/courses/sap-successfactors-career-development-planning-academy) and [Development Goal Plans lesson](https://learning.sap.com/courses/sap-successfactors-career-development-planning-academy/exploring-development-goal-plans_cd52d9e6-c020-4bc0-846b-f08d285174a9) are preparation scope, not detailed assessment requirements.
+
+Synthetic case: a service analyst wants to become an implementation lead. In a fictional competency rubric, target levels are 3 for facilitation, 3 for solution documentation and 2 for estimation. Current supported evidence shows levels 2, 3 and 1. Choose facilitation and estimation as growth areas, while documentation is already at target. Explicitly agree on two activities: facilitate a mock workshop with a mentor, and produce two estimate revisions with assumptions and change history. A course completion is evidence of activity; an observed workshop or review of estimates is evidence of demonstrated capability. The employee and manager review both in six weeks. If skill information is missing, don't treat it as a measured level of zero.
+
+A mentor role needs relevant development information, not automatic access to performance, compensation or other private records. Validate role permissions and consent/policy respecting the fictional employee's choices. AI-generated recommendations may suggest a course but do not verify competence or confer an eligibility decision.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. These support the known public role or topic map and do not imply hidden exam scope.
+
+1. Under the sample rubric, which two capabilities need development?
+
+    **Answer:** Facilitation (target 3/current 2) and estimation (target 2/current 1); solution documentation is already at 3.
+
+2. Why must a missing assessment not automatically be interpreted as level zero?
+
+    **Answer:** Missing evidence is uncertainty, not measured lack of ability; seek authorized evidence or assessment.
+
+3. What distinguishes a development plan from a performance decision?
+
+    **Answer:** Development planning defines desired growth and evidence; performance evaluation is a separate governed decision.
+
+4. What evidence demonstrates facilitation competency better than only marking a course complete?
+
+    **Answer:** An observed or assessed workshop with an agreed rubric and actionable feedback, in addition to course completion.
+
+5. When selecting a mentor, why separate the participant matching decision from permission to view employee records?
+
+    **Answer:** Mentoring eligibility and sensitive-data privileges differ; assign the least access needed and respect policy.
+
+6. A recommended role requires a competency the employee has not demonstrated. Does the recommendation establish readiness?
+
+    **Answer:** No. A recommendation is exploratory; assess readiness against current evidence and the required role criteria.
+
+7. The assigned learning activity is unavailable. How should the goal owner respond?
+
+    **Answer:** Review the reason, choose an alternative activity supporting the same outcome and update the agreed milestone and evidence.
+
+8. Does a course unit on generative AI guarantee that the same AI tool is enabled for every learner or define an exam weighting?
+
+    **Answer:** No; confirm account, product settings and exact issuer assessment scope separately.
+
 ## Key terms and phrases
 
 | Term | Meaning in this guide |
@@ -71,6 +118,12 @@ Use synthetic employee Ari with a target role of team lead. List three target co
 | Provisioning | Access to configure or deliver a solution; SAP may restrict it separately from earning a credential. |
 | Prerequisite | An issuer-stated condition for taking an exam or receiving access; distinguish it from recommended experience. |
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
+| Job architecture | Model identifying roles and associated expected capabilities. |
+| Development goal | An agreed growth outcome with actions and evidence of progress. |
+| Career worksheet | A preparation concept for exploring roles and readiness gaps; current access varies. |
+| Mentoring | A development relationship with its own participation and permission boundaries. |
+| Role readiness | Evidence of relevant capabilities against a target role, not a guaranteed appointment. |
+| Opportunity recommendation | A suggested development avenue, not proof of skill or eligibility. |
 
 ## Places to learn
 

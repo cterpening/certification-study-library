@@ -17,9 +17,9 @@ upcoming_change_checked: 2026-12-24
 
 **Scope boundary — VERIFY CURRENT.** The issuer page exposes the credential identity, role context, and recommended Learning Journey, but no detailed public objective list. This is a role-based learning companion, not a complete exam blueprint. [Open the official SAP credential page](https://learning.sap.com/certifications/sap-certified-manufacturing-operations-and-shopfloor-execution-consultant).
 
-**Access and prerequisites — VERIFY CURRENT.** No formal prerequisite was visible in the public page text reviewed. Confirm current eligibility, account requirements, and attempt access with SAP.
+**Access and prerequisites — VERIFY CURRENT (December 31, 2026 public-page recheck).** The [official credential page](https://learning.sap.com/certifications/sap-certified-manufacturing-operations-and-shopfloor-execution-consultant) directs candidates to a Learning Hub subscription covering exam attempts, SAP Universal ID with a secondary email, and a check of the available attempts. Training prerequisites belong to the indicated journey or course; they are not automatically mandatory exam prerequisites. Signed-in exam booking, account entitlements and practice-system access were not verified. No partner-only provisioning restriction appeared on this credential page; do not infer specific tenant access. The official journey expects Joule for Consultants access for preparation and implementation work; this is a learning/workflow tool expectation, not separately established exam eligibility.
 
-**Issuer-reported assessment format (page checked December 24, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
+**Issuer-reported assessment format (page checked December 31, 2026):** No topic map; Scenario Based, 2h, 60%. These details can change; verify the current issuer page before booking.
 
 ## Public role evidence
 
@@ -34,27 +34,15 @@ upcoming_change_checked: 2026-12-24
 
 ### Product and role foundations
 
-Start with the official page's role description for **SAP Certified - Manufacturing Operations and Shopfloor Execution Consultant**. Build a one-page role model: who uses the product, what work the role performs, what decisions it owns, and what evidence shows the work is complete. Keep every item traceable to a page or learning module.
+Map the production order, shop-floor operation, resources, execution confirmations and quality evidence so the business plan can be reconciled with actual output. SAP Digital Manufacturing execution/insight responsibilities are separate from local machine control and safety interlocks.
 
 ### Learning Journey map
 
-Open the recommended Learning Journey from the official page. Record its module titles, sequence, access requirements, and any hands-on system availability. Treat the journey as recommended preparation; where it does not state that a module is an exam objective, label it as preparation context.
+The linked journey guides preparation through digital-factory setup, shop-floor execution and quality, OEE/insights, and responsible AI. These public learning areas are role context rather than detailed or weighted exam objectives.
 
 ### Product evidence and change boundaries
 
-For each product concept you study, identify the applicable release, edition, role permissions, and current official documentation page. Separate a documented behavior from a study hypothesis. If the issuer has not published a detailed objective, do not turn a broad product description into a claim about exam coverage.
-
-## Original practice scenario
-
-Choose one workflow named by the issuer's role description or topic list. In a disposable learning environment or on paper:
-
-1. State the goal and which role owns the decision.
-2. List the information and permissions required before the work starts.
-3. Describe the expected result and the evidence you would inspect to confirm it.
-4. Name one failure mode and the official documentation page you would use to troubleshoot it.
-5. Mark any detail that depends on product release, tenant configuration, or partner access as **VERIFY CURRENT**.
-
-**Checkpoint:** A good answer distinguishes the public exam topic/role statement from product behavior learned in technical documentation. It does not infer hidden assessment tasks.
+Keep planned order quantity, recorded production, accepted output and nonconformance evidence separate. A discrepancy needs authorized reconciliation or correction, not unilateral changes to shop-floor systems. Verify product release, deployment and role limits before adopting configuration details.
 
 ## Readiness check
 
@@ -64,6 +52,53 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 4. Which claims in your notes depend on the current release, edition, or partner provisioning?
 
 **Answer check:** Use the issuer page for credential identity and visible scope. Use the linked Learning Journey as preparation. Use current product documentation for behavior. Leave unavailable details explicitly unknown.
+
+
+## Applied learning and worked examples
+
+**Public scope recheck (December 31, 2026):** The [exact SAP credential page](https://learning.sap.com/certifications/sap-certified-manufacturing-operations-and-shopfloor-execution-consultant) and its linked official Learning Journey were readable. The current page describes several AI-guided roleplay languages and English-only recorded video; verify available delivery in the candidate account. No detailed weighted public exam map was shown; the applied learning below supports role preparation only. Formal guide review date and source gate remain unchanged.
+
+Separate the business production order from shop-floor dispatch, resource availability, operator execution, material consumption, produced quantity and nonconformance evidence. These records must agree at relevant product, operation, order, resource and time identifiers. [SAP business-process course](https://learning.sap.com/courses/applying-business-processes-in-manufacturing-operations-and-shopfloor-execution). Manufacturing execution applications organize work and collect evidence; local control, safety interlocks and immediate machine decisions remain a different layer, as described in the [architecture lesson](https://learning.sap.com/courses/sap-digital-manufacturing-setting-up-the-digital-factory/describing-the-sap-dm-cloud-architecture-and-deployment-model_db77ce4a-5a8d-4877-b945-c458502674dd).
+
+Synthetic performance example: a fictional line has 480 planned production minutes after excluded planned breaks, 60 counted downtime minutes and 420 running minutes. Ideal rate is one unit/minute. The line produces 378 total units during runtime, of which 360 pass quality and 18 are rejected. Using the standard simplified factors: availability 420/480 = 87.5%; performance 378/420 = 90%; quality 360/378 ≈ 95.24%; overall equipment effectiveness is 0.875 × 0.90 × 0.95238 ≈ 75%. Equivalently for these specific assumptions, 360 good units × one ideal minute / 480 planned minutes = 75%. This tabletop ratio illustrates loss analysis; actual OEE reporting must use the configured denominator, ideal rate, data source and measurement interval documented for the resource. [SAP Monitoring Performance & OEE course](https://learning.sap.com/courses/sap-digital-manufacturing-monitoring-performance-oee).
+
+If a rejected item is logged, maintain its nonconformance and trace the responsible disposition/quality approval separately from total output; do not relabel scrap as good to improve OEE. If a confirmation differs from expected quantity, investigate unreported output, input mapping, timing, approved scrap or integration mismatch. An AI-generated improvement recommendation is a hypothesis to validate with the responsible plant owner, not authority to remove an interlock, alter controller behavior or apply a production change. [Quality course](https://learning.sap.com/courses/sap-digital-manufacturing-managing-quality-nonconformance). Paper-based only; no plant, machine control or live test.
+
+## Scenario checks and exam distinctions
+
+Original learning questions, not real or recalled exam items. These support the known public role or topic map and do not imply hidden exam scope.
+
+1. Why distinguish production order release from completed shop-floor execution?
+
+    **Answer:** Release authorizes/plans work; the execution and resulting output/quality require independent confirmation.
+
+2. What is availability in the illustrative 480-minute scenario?
+
+    **Answer:** 420/480 = 87.5% under the stated planned-time convention.
+
+3. Calculate performance and quality using the example's ideal rate and counts.
+
+    **Answer:** Performance 378/420 = 90%; quality 360/378 ≈ 95.24%.
+
+4. Calculate the resulting OEE; why would relabeling 18 rejected units distort it?
+
+    **Answer:** About 75%; marking rejected outputs as good changes quality and falsifies the evidence of loss.
+
+5. A defect is recorded after production confirmation. What should the consultant preserve and reconcile?
+
+    **Answer:** Relevant order/operation/resource identity, timestamps, quantity, defect record, authorized quality disposition and related movement/confirmation history.
+
+6. A production order quantity and shop-floor reported quantities differ. What investigation precedes a correction?
+
+    **Answer:** Compare order, operation, source/time window, confirmations, scrap/rework evidence, integration status and inventory/quantity reconciliation.
+
+7. Does a manufacturing execution system replace local machine safety interlocks or real-time control?
+
+    **Answer:** No. The architecture distinguishes execution and insight functions from local real-time machine controls and safety systems.
+
+8. May a consultant treat an AI-generated production improvement suggestion as approval to change plant controls?
+
+    **Answer:** No. Validate the suggestion against evidence and constraints, use authorized engineering and change processes, and preserve safety control boundaries.
 
 ## Key terms and phrases
 
@@ -79,6 +114,12 @@ Choose one workflow named by the issuer's role description or topic list. In a d
 | Provisioning | Access to configure or deliver a solution; SAP may restrict it separately from earning a credential. |
 | Prerequisite | An issuer-stated condition for taking an exam or receiving access; distinguish it from recommended experience. |
 | Review required | The guide is published with an evidence or scope gap and has not passed the source-validation gate. |
+| Production order | Business record specifying manufacturing work; release is distinct from completion. |
+| Resource | A shop-floor capacity or work execution entity identified in the manufacturing context. |
+| Confirmation | Recorded evidence of execution quantities or operation progress. |
+| Nonconformance | A recorded deviation from applicable requirements that needs authorized disposition. |
+| Overall equipment effectiveness (OEE) | Composite performance ratio based on availability, performance and quality conventions. |
+| Manufacturing execution | Coordinating shop-floor work and evidence, distinct from local real-time machine safety control. |
 
 ## Places to learn
 
