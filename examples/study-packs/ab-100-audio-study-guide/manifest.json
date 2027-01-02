@@ -16,10 +16,10 @@
     "config/exams.json": "d458ee0c967f6ebdb23a83fa3df83d766ef3e3514a0c5c025df2b3cc2d7c6838",
     "data/objective-snapshots/ab-100-official-objectives.txt": "cbe7ecb510ab59d0da6f89dbc8f22e7ded45b008d0750c13ee07388ca3717526",
     "data/objective-snapshots/ab-100-official-status.json": "40ae3ced35731157ec8b2d4c5746ebfc960324cad59833e8be7d9c52c95d2d23",
-    "data/source-health.json": "67f05cc2ce97b125d992627ffc4c2cfa7f231aaba8ee7fddbce3a422c61e8069",
-    "data/sources.json": "fa3a8a2bf8eb506e69760e4f171c76caf4a1458aa05ccd02617b2c12ab0a3b0e",
+    "data/source-health.json": "4711667abc9ded32315227cfa62fa68a1908a10bc56bacf98a9371d692668bb9",
+    "data/sources.json": "c5bef7453915c05fb45d772e7e6bcf77e2e6a14f15d3cd87a186721489e6bbc7",
     "data/study-content/ab-100-audio-study-guide.json": "03e347b942d6e8a10a5560f82ee62330109d8a6c10334c602b1d907ad2d864d8",
-    "guides/AB-100-agentic-ai-business-solutions-architect.md": "35b94408ff2031643b40838e3540118cc6db30b93c50944f80ddf3e7c68cee34"
+    "guides/AB-100-agentic-ai-business-solutions-architect.md": "c0d633a1cecfbd43274e3ba754c5fff232fcb82091f4834d611a186a5cee10db"
   },
   "artifacts": {
     "flashcards.json": "0094afa5fc3ee7cbf353f48166fa9c06068862389effd66369962468c93ea6d6",

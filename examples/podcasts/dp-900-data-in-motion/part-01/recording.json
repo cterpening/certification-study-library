@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "episode.mp3",
   "mp3_sha256": "d2207ee58bd8ccfc23e7e7ef70f6523ab0cfd97920da2ceb52df3c4bb0fb8543",
-  "package_manifest_sha256": "fb293ed2a006178adee3d195eac82f40d68cf9b3f89e795e06142d6dce90fba8",
+  "package_manifest_sha256": "f148300afcfb3ffd445e794e8cbc0de17fe73e003230502fb8820cba80988cc0",
   "script_sha256": "485438c2b0d1514507cdb22c3894993521ebd25a3757daa0571595d55a7127d3",
   "transcript_sha256": "5f4bf96e58bed8b82451b69026d3860a6e4e67b248c628c66bd554577d3c6d00",
   "duration_seconds": 248.9251,
@@ -68,9 +68,9 @@
     "scope": "December maintenance integration. Regenerated script and transcript match the originals. MP3 hash verified. Original review and recording refer to the original manifest. No new recording or listening review."
   },
   "catalog_reconciliation": {
-    "date": "2027-01-01",
-    "original_package_manifest_sha256": "e0712cbc9d3436d25c65351151af2a1704ddbb885884d4e7d49c42a7080d79f8",
-    "scope": "Meta Community Management lifecycle metadata only. Exact study artifacts, regenerated script and transcript, and MP3/audio-check hashes verified unchanged; no new listening or human review."
+    "date": "2027-01-02",
+    "original_package_manifest_sha256": "fb293ed2a006178adee3d195eac82f40d68cf9b3f89e795e06142d6dce90fba8",
+    "scope": "January 2 Microsoft Learn video resource links and catalog metadata only. Exact study artifacts, regenerated script and transcript, and MP3/audio-check hashes verified unchanged; no new listening or human review."
   },
   "az401_catalog_reconciliation": {
     "date": "2026-12-30",

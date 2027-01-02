@@ -47944,10 +47944,11 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2027-01-02",
       "supported_exams": [
         "GH-200"
-      ]
+      ],
+      "notes": "Public Microsoft Learn channel playlist; 6 listed videos including preview, about 3h 44m at 1× from summed listed durations as of 2027-01-02. Workflow fundamentals, pipelines, workflow extensions, organization and enterprise configuration. Supplemental resource; no claim that every current objective is covered. Playback and labs were not executed, and no video material was copied."
     },
     {
       "id": "gh-300-blueprint",
@@ -120358,6 +120359,174 @@
         "SAP-JSD"
       ],
       "notes": "Claim deadline December 31; completion January 31; mandatory practice system, journey strongly recommended rather than enforced; current C_JSD retirement notice instead says February 1. Confirm individual terms. FAQ states 24-hour practice access for both exercises and exam."
+    },
+    {
+      "id": "ai-901-microsoft-video-course",
+      "title": "AI-901 — Introduction to AI in Azure",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTfH73kzXxgQe8_hiOmH_foL",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AI-901"
+      ],
+      "notes": "Public Microsoft Learn channel playlist; 15 listed videos including preview, about 5h 58m at 1× from summed listed durations as of 2027-01-02. AI concepts, introductory Foundry implementation, generative AI, language, speech, vision and document information extraction. Supplemental resource; no claim that every current objective is covered. Playback and labs were not executed, and no video material was copied."
+    },
+    {
+      "id": "ai-103-microsoft-video-course",
+      "title": "AI-103 — Develop AI apps and agents on Azure",
+      "url": "https://www.youtube.com/playlist?list=PLWGIg_TYLeEQ",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AI-103"
+      ],
+      "notes": "Public Microsoft Learn channel playlist; 27 listed videos including preview, about 10h 54m at 1× from summed listed durations as of 2027-01-02. Foundry models and tools, agents and orchestration, MCP, knowledge retrieval, speech, vision and information extraction. Supplemental resource; no claim that every current objective is covered. Playback and labs were not executed, and no video material was copied."
+    },
+    {
+      "id": "ai-300-microsoft-video-course",
+      "title": "AI-300 — Operationalize machine learning and generative AI solutions",
+      "url": "https://www.youtube.com/playlist?list=PLDU7NmoNBJ0Y",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AI-300"
+      ],
+      "notes": "Public Microsoft Learn channel playlist; 16 listed videos including preview, about 6h 25m at 1× from summed listed durations as of 2027-01-02. Azure Machine Learning training, experimentation, MLflow, pipelines, managed endpoints, GenAIOps evaluation and monitoring. Supplemental resource; no claim that every current objective is covered. Playback and labs were not executed, and no video material was copied."
+    },
+    {
+      "id": "ab-100-microsoft-video-course",
+      "title": "AB-100 — Architecting agentic AI business solutions",
+      "url": "https://www.youtube.com/playlist?list=PLWkuMDqdJEw4",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-100"
+      ],
+      "notes": "Public Microsoft Learn channel playlist; 16 listed videos including preview, about 9h 27m at 1× from summed listed durations as of 2027-01-02. Architecture decisions, requirements, AI strategy, costs and benefits, agent design, testing, ALM and governance. Supplemental resource; no claim that every current objective is covered. Playback and labs were not executed, and no video material was copied."
+    },
+    {
+      "id": "pl-7008-microsoft-video-course",
+      "title": "PL-7008 — Create agents in Microsoft Copilot Studio",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTfXWCLG1GPVbv5ZTv0-RL0t",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-620"
+      ],
+      "notes": "Public Microsoft Learn channel playlist; 10 listed videos including preview, about 5h 07m at 1× from summed listed durations as of 2027-01-02. Practical Copilot Studio agent creation, standard harness, testing, topics, knowledge and agent flows. Supplemental resource; no claim that every current objective is covered. Playback and labs were not executed, and no video material was copied. Course code is not the mapped certification exam."
+    },
+    {
+      "id": "ms-4014-microsoft-video-course",
+      "title": "MS-4014 — Build a foundation to extend Microsoft 365 Copilot",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTfUmu0lwyvSfU8I4oJRwhne",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-900"
+      ],
+      "notes": "Public Microsoft Learn channel playlist; 6 listed videos including preview, about 2h 41m at 1× from summed listed durations as of 2027-01-02. Agent fundamentals, tool and service selection, and solution design. Supplemental resource; no claim that every current objective is covered. Playback and labs were not executed, and no video material was copied. Course code is not the mapped certification exam."
+    },
+    {
+      "id": "pl-300-microsoft-video-course",
+      "title": "PL-300 — Microsoft Power BI Data Analyst",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTdg4FnhAo_OQ-bSDd86VBcH",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "PL-300"
+      ],
+      "notes": "Public Microsoft Learn channel playlist; 20 listed videos including preview, about 3h 27m at 1× from summed listed durations as of 2027-01-02. Power Query, semantic models, DAX, visualization, report usability, workspaces, RLS and Copilot. Supplemental resource; no claim that every current objective is covered. Playback and labs were not executed, and no video material was copied."
+    },
+    {
+      "id": "dp-600-microsoft-video-course",
+      "title": "DP-600 — Implement analytics solutions using Microsoft Fabric",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTeEjJRYvYa3qJx9iS2RA2dT",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "DP-600"
+      ],
+      "notes": "Public Microsoft Learn channel playlist; 22 listed videos including preview, about 8h 50m at 1× from summed listed durations as of 2027-01-02. OneLake, storage choices, transformations, semantic model design and security, AI preparation and Fabric governance. Supplemental resource; no claim that every current objective is covered. Playback and labs were not executed, and no video material was copied."
+    },
+    {
+      "id": "az-400-microsoft-video-course",
+      "title": "AZ-400 — Design and Implement Microsoft DevOps solutions",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTeMSRsxaQcegvIC4Mh4dI6p",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AZ-400"
+      ],
+      "notes": "Public Microsoft Learn channel playlist; 26 listed videos including preview, about 4h 47m at 1× from summed listed durations as of 2027-01-02. Planning and source control, Azure Pipelines, GitHub Actions, deployment, IaC, DevSecOps and monitoring. Supplemental resource; no claim that every current objective is covered. Playback and labs were not executed, and no video material was copied."
+    },
+    {
+      "id": "sc-401-microsoft-video-course",
+      "title": "SC-401 — Protect sensitive information with Microsoft Purview in the AI era",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTfJjEN8nVgE812xSWKXny7q",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "SC-401"
+      ],
+      "notes": "Public Microsoft Learn channel playlist; 16 listed videos including preview, about 8h 32m at 1× from summed listed durations as of 2027-01-02. Purview information protection, DLP, retention, insider risk, audit, and data protection for AI. Supplemental resource; no claim that every current objective is covered. Playback and labs were not executed, and no video material was copied."
+    },
+    {
+      "id": "pl-7008-applied-skill-retirement",
+      "title": "Microsoft Applied Skills: Create agents in Microsoft Copilot Studio (retired assessment)",
+      "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/create-agents-in-microsoft-copilot-studio/",
+      "publisher": "Microsoft Learn",
+      "authority_class": 2,
+      "source_type": "official-reference",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-620"
+      ],
+      "notes": "The associated assessment page states it retired July 8, 2026. Training remains useful as supporting material; does not determine AB-620 eligibility or scope."
+    },
+    {
+      "id": "ms-4014-current-course",
+      "title": "MS-4014-A: Introduction to building AI agents",
+      "url": "https://learn.microsoft.com/en-us/training/courses/ms-4014",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-900"
+      ],
+      "notes": "Current course identity and introductory design scope only. Supplemental to AB-900, not a replacement for the Microsoft 365 objects, governance, security or administration blueprint."
     }
   ]
 }

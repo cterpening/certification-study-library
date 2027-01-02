@@ -469,6 +469,8 @@ If a result differs, inspect the EDM schema, primary element, supporting evidenc
 
 ## Places to learn
 
+**Official Microsoft Learn video course (checked January 2, 2027).** [SC-401 — Protect sensitive information with Microsoft Purview in the AI era](https://www.youtube.com/playlist?list=PLahhVEj9XNTfJjEN8nVgE812xSWKXny7q) is a free, public playlist from Microsoft Learn. 16 videos including the preview, about **8h 32m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Purview information protection, DLP, retention, insider risk, audit, and data protection for AI. The preview still uses an older course title; verify the current blueprint, licensing and Purview behavior. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
+
 **Suggested practice.** Use a document lifecycle to compare label scope with policy scope and identify a separate recovery requirement. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Implement and manage Microsoft 365 retention and recovery](https://learn.microsoft.com/en-us/training/paths/purview-implement-retention/)
 
 This is a curated starting set, **not a complete list** and not a recommendation to consume everything. Pick the formats that work for you, map them to the October 28, 2026 blueprint, and spend substantial time in a safe tenant. Durations are provider-listed runtimes where public; lab and reading times are planning estimates and access can change.

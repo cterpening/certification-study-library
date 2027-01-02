@@ -125,3 +125,5 @@ Before calling a guide rebaselined, verify that:
 - the final public section remains `Places to learn` for a consistent reading and publishing experience;
 - that section says it is a curated starting point, not a complete list or a requirement to consume every resource.
 - each listed learning resource includes a transparent consumption-time estimate; use the published duration or agenda when available, otherwise give an `about` range and state the estimate's basis.
+
+For Microsoft and GitHub resource refreshes, check the [official Microsoft Learn course video directory](https://learn.microsoft.com/en-us/training/course-videos-on-shows) and the exact Microsoft Learn channel playlists when available. Verify the owner, course code, listed episode count and displayed runtimes; add the free direct link to the matching guide and synchronize the shared learning catalog. Label other course codes as supplemental rather than as new certification exams. Metadata and lesson titles establish resource fit, not full current-objective coverage or technical verification.

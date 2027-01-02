@@ -768,6 +768,8 @@ Create two small local folders with identical CSVs, then add a late-arriving bat
 
 ## Places to learn
 
+**Official Microsoft Learn video course (checked January 2, 2027).** [AI-300 — Operationalize machine learning and generative AI solutions](https://www.youtube.com/playlist?list=PLDU7NmoNBJ0Y) is a free, public playlist from Microsoft Learn. 16 videos including the preview, about **6h 25m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Azure Machine Learning training, experimentation, MLflow, pipelines, managed endpoints, GenAIOps evaluation and monitoring. Confirm current ML and GenAIOps interfaces, versions and objective coverage; build the labs separately. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
+
 **Suggested practice.** Trace which repository supplies platform setup and which one owns workload code, then sketch how a model change reaches a deployment stage. About 20–35 minutes to read the repository guide and sketch a repository layout (editorial estimate). [README.md](https://github.com/Azure/mlops-v2/blob/main/documentation/structure/README.md)
 
 This is **not a complete list**, and it is not a recommendation to consume everything. Choose one primary path, build the labs and use targeted material for gaps. Times are published when available or labeled estimates. Avoid dumps and recalled/live exam questions.

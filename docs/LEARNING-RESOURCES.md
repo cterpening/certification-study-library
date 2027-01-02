@@ -114,7 +114,7 @@ This is a curated starting point, not a complete list, and it is not meant to be
 |---|---|---:|---|
 | [Microsoft Learn — GitHub Actions Part 1](https://learn.microsoft.com/en-us/training/paths/github-actions/) and [Part 2](https://learn.microsoft.com/en-us/training/paths/github-actions-2/) | Free | About 12–16 hours | Official starting point, with modules and exercises mapped to the credential |
 | [AI Skills Navigator — GH-200 Practice Assessment](https://aiskillsnavigator.microsoft.com/credentials/cert-38619ddf060902251eff3bb5285fe9c240a8bc7314467860ad9c5f69962602e2) | Free; sign-in required | About 1–2 hours for an attempt and review (planning estimate) | Current credential page links this official assessment; its questions and launch session were not accessed |
-| [Microsoft Learn GH-200 video course](https://www.youtube.com/playlist?list=PLahhVEj9XNTd5N_seZDoRXVIn6N1qAp-_) | Free | About 6–8 hours | Official instructor-led reinforcement for visual learners |
+| [Microsoft Learn GH-200 video course](https://www.youtube.com/playlist?list=PLahhVEj9XNTd5N_seZDoRXVIn6N1qAp-_) | Free public video playlist | About 3h 44m; 6 videos including preview (listed runtime sum, January 2, 2027) | Workflow fundamentals, pipelines, workflow extensions, organization and enterprise configuration. Verify the current blueprint and complete the GitHub Skills exercises separately. Metadata and episode titles checked; not a playback or full-coverage review. |
 | GitHub Skills: [Test with Actions](https://github.com/skills/test-with-actions), [Reusable workflows](https://github.com/skills/reusable-workflows), and [Workflow artifacts](https://github.com/skills/workflow-artifacts) | Free account | About 2–4 hours | Real-repository practice with automated feedback |
 | [Pluralsight — GitHub Actions](https://www.pluralsight.com/paths/github-actions) | Subscription | 7 hours | Five-course structured path; verify 2024 course behavior against the January 2026 baseline |
 | [O'Reilly — Learning GitHub Actions](https://www.oreilly.com/library/view/learning-github-actions/9781098131067/) | Subscription | About 8–12 hours reading/practice | Durable workflow and automation depth; published in 2023, so it is not a current exam map by itself |
@@ -383,6 +383,8 @@ The assessment products above supplement—not replace—explanatory learning an
 
 Resource details from the [AB-900 guide](../guides/AB-900-microsoft-365-copilot-agent-administration-fundamentals.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Supplemental Microsoft Learn video course (checked January 2, 2027).** [MS-4014 — Build a foundation to extend Microsoft 365 Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTfUmu0lwyvSfU8I4oJRwhne) is a free, public playlist from Microsoft Learn. 6 videos including the preview, about **2h 41m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Agent fundamentals, tool and service selection, and solution design. Supporting agent concepts, not AB-900 administration coverage or a separate certification exam. The [current MS-4014 course page](https://learn.microsoft.com/en-us/training/courses/ms-4014) calls the course Introduction to building AI agents. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
+
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
 - [AB-900 Copilot and agent administration](https://www.linkedin.com/pulse/ab-900-microsoft-365-copilot-agent-administration-michael-lively-xcyke) — Trace how identity, data governance and admin controls affect an agent.
@@ -417,6 +419,8 @@ The three O'Reilly/Udemy pages were automation-blocked on September 27. Their se
 
 Resource details from the [AI-901 guide](../guides/AI-901-microsoft-azure-ai-fundamentals.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Official Microsoft Learn video course (checked January 2, 2027).** [AI-901 — Introduction to AI in Azure](https://www.youtube.com/playlist?list=PLahhVEj9XNTfH73kzXxgQe8_hiOmH_foL) is a free, public playlist from Microsoft Learn. 15 videos including the preview, about **5h 58m** at normal speed (sum of displayed runtimes; labs and note-taking add time). AI concepts, introductory Foundry implementation, generative AI, language, speech, vision and document information extraction. Use the current AI-901 blueprint and hands-on implementation paths, not the retired AI-900 outline. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
+
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
 - [AI-901 Azure AI labs](https://www.linkedin.com/pulse/ai-901-ai-fundamentals-labs-michael-lively-bv0ve) — Match text, speech and vision tasks to the Foundry examples. Running the labs may incur Azure charges.
@@ -449,6 +453,8 @@ A matching Pluralsight implementation course is now verified; no exact standalon
 ### AI-103 — Developing AI Apps and Agents on Azure
 
 Resource details from the [AI-103 guide](../guides/AI-103-developing-ai-apps-and-agents-on-azure.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Official Microsoft Learn video course (checked January 2, 2027).** [AI-103 — Develop AI apps and agents on Azure](https://www.youtube.com/playlist?list=PLWGIg_TYLeEQ) is a free, public playlist from Microsoft Learn. 27 videos including the preview, about **10h 54m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Foundry models and tools, agents and orchestration, MCP, knowledge retrieval, speech, vision and information extraction. Confirm current Foundry APIs, SDKs, preview features and the accepted blueprint in the sections above. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
 **Suggested practice.** Trace one function call from the agent request to the returned value and identify the cleanup instructions before provisioning anything. About 50 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Use a custom function in an AI agent](https://microsoftlearning.github.io/mslearn-ai-agents/Instructions/Exercises/02-agent-custom-tools.html)
 
@@ -486,6 +492,8 @@ No exact Pluralsight certification path or standalone MeasureUp AI-103 practice-
 ### AB-100 — Agentic AI Business Solutions Architect
 
 Resource details from the [AB-100 guide](../guides/AB-100-agentic-ai-business-solutions-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Official Microsoft Learn video course (checked January 2, 2027).** [AB-100 — Architecting agentic AI business solutions](https://www.youtube.com/playlist?list=PLWkuMDqdJEw4) is a free, public playlist from Microsoft Learn. 16 videos including the preview, about **9h 27m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Architecture decisions, requirements, AI strategy, costs and benefits, agent design, testing, ALM and governance. Compare with the announced January 11, 2027 blueprint; this playlist has no verified coverage of the forthcoming revision. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
@@ -646,6 +654,8 @@ Both main articles were read. Their code, videos, benchmark claims and deploymen
 ### AB-620 — Designing and Building Integrated AI Agent Solutions in Copilot Studio
 
 Resource details from the [AB-620 guide](../guides/AB-620-designing-building-integrated-ai-agent-solutions.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Supplemental Microsoft Learn video course (checked January 2, 2027).** [PL-7008 — Create agents in Microsoft Copilot Studio](https://www.youtube.com/playlist?list=PLahhVEj9XNTfXWCLG1GPVbv5ZTv0-RL0t) is a free, public playlist from Microsoft Learn. 10 videos including the preview, about **5h 07m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Practical Copilot Studio agent creation, standard harness, testing, topics, knowledge and agent flows. Supporting practical training for AB-620; not an AB-620 course or a current separate certification. The associated [Applied Skills assessment has retired](https://learn.microsoft.com/en-us/credentials/applied-skills/create-agents-in-microsoft-copilot-studio/). Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
 **Suggested practice.** Compare responsibility and ownership boundaries between a child agent and an independently maintained connected agent, then identify when cross-platform communication is needed. Three implementation modules use the classic Copilot Studio experience. Allow about 20–40 minutes for the worksheet. Microsoft Learn lists 165 minutes across the 4 modules, before additional setup or practice. [Design and build multi-agent solutions in Microsoft Copilot Studio](https://learn.microsoft.com/en-us/training/paths/design-build-multi-agent-solutions-copilot-studio/)
 
@@ -890,6 +900,8 @@ Avoid any provider claiming actual/live/leaked exam questions. Use legitimate pr
 ### SC-401 — Information Security Administrator Associate
 
 Resource details from the [SC-401 guide](../guides/SC-401-administering-information-security-microsoft-365.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Official Microsoft Learn video course (checked January 2, 2027).** [SC-401 — Protect sensitive information with Microsoft Purview in the AI era](https://www.youtube.com/playlist?list=PLahhVEj9XNTfJjEN8nVgE812xSWKXny7q) is a free, public playlist from Microsoft Learn. 16 videos including the preview, about **8h 32m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Purview information protection, DLP, retention, insider risk, audit, and data protection for AI. The preview still uses an older course title; verify the current blueprint, licensing and Purview behavior. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
 **Suggested practice.** Use a document lifecycle to compare label scope with policy scope and identify a separate recovery requirement. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Implement and manage Microsoft 365 retention and recovery](https://learn.microsoft.com/en-us/training/paths/purview-implement-retention/)
 
@@ -1218,6 +1230,8 @@ Practice Assessment and video/partner sites returned public shells; no interacti
 
 Resource details from the [DP-600 guide](../guides/DP-600-implementing-analytics-solutions-microsoft-fabric.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Official Microsoft Learn video course (checked January 2, 2027).** [DP-600 — Implement analytics solutions using Microsoft Fabric](https://www.youtube.com/playlist?list=PLahhVEj9XNTeEjJRYvYa3qJx9iS2RA2dT) is a free, public playlist from Microsoft Learn. 22 videos including the preview, about **8h 50m** at normal speed (sum of displayed runtimes; labs and note-taking add time). OneLake, storage choices, transformations, semantic model design and security, AI preparation and Fabric governance. Verify the current blueprint, Fabric licensing and tenant-specific feature availability. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
+
 **Suggested practice.** Build an access matrix for the two users before comparing what each can see at workspace, item and data level. About 45 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Secure data access in Microsoft Fabric](https://microsoftlearning.github.io/mslearn-fabric/Instructions/Labs/19-secure-data-access.html)
 
 #### October 28 learning route and evidence task
@@ -1300,6 +1314,8 @@ Follow the [Fabric release notes](https://learn.microsoft.com/en-us/fabric/funda
 ### PL-300 — Power BI Data Analyst Associate
 
 Resource details from the [PL-300 guide](../guides/PL-300-microsoft-power-bi-data-analyst.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Official Microsoft Learn video course (checked January 2, 2027).** [PL-300 — Microsoft Power BI Data Analyst](https://www.youtube.com/playlist?list=PLahhVEj9XNTdg4FnhAo_OQ-bSDd86VBcH) is a free, public playlist from Microsoft Learn. 20 videos including the preview, about **3h 27m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Power Query, semantic models, DAX, visualization, report usability, workspaces, RLS and Copilot. Verify the current outline, Desktop UI, Copilot and Fabric feature availability. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
 **Suggested practice.** Build a small matrix comparison on paper, then predict how changing the axis or fiscal-year reset affects a running total. About 30 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Create visual calculations in Power BI Desktop](https://microsoftlearning.github.io/PL-300-Microsoft-Power-BI-Data-Analyst/Instructions/Labs/07-create-visual-calculations.html)
 
@@ -2399,6 +2415,8 @@ September 28 direct automation was blocked for all four Udemy listings. Their pu
 
 Resource details from the [AI-300 guide](../guides/AI-300-operationalizing-machine-learning-generative-ai-solutions.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Official Microsoft Learn video course (checked January 2, 2027).** [AI-300 — Operationalize machine learning and generative AI solutions](https://www.youtube.com/playlist?list=PLDU7NmoNBJ0Y) is a free, public playlist from Microsoft Learn. 16 videos including the preview, about **6h 25m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Azure Machine Learning training, experimentation, MLflow, pipelines, managed endpoints, GenAIOps evaluation and monitoring. Confirm current ML and GenAIOps interfaces, versions and objective coverage; build the labs separately. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
+
 **Suggested practice.** Trace which repository supplies platform setup and which one owns workload code, then sketch how a model change reaches a deployment stage. About 20–35 minutes to read the repository guide and sketch a repository layout (editorial estimate). [README.md](https://github.com/Azure/mlops-v2/blob/main/documentation/structure/README.md)
 
 This is **not a complete list**, and it is not a recommendation to consume everything. Choose one primary path, build the labs and use targeted material for gaps. Times are published when available or labeled estimates. Avoid dumps and recalled/live exam questions.
@@ -2634,6 +2652,8 @@ Blog reading was limited to the recorded sections in the review report. No paid 
 ### AZ-400 — Designing and Implementing Microsoft DevOps Solutions
 
 Resource details from the [AZ-400 guide](../guides/AZ-400-designing-implementing-microsoft-devops-solutions.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Official Microsoft Learn video course (checked January 2, 2027).** [AZ-400 — Design and Implement Microsoft DevOps solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTeMSRsxaQcegvIC4Mh4dI6p) is a free, public playlist from Microsoft Learn. 26 videos including the preview, about **4h 47m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Planning and source control, Azure Pipelines, GitHub Actions, deployment, IaC, DevSecOps and monitoring. Reconcile the announced upcoming blueprint and current runner, pipeline and security details before exam use. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
 [Continuous integration with GitHub Actions](https://learn.microsoft.com/en-us/training/modules/learn-continuous-integration-github-actions/) is a public Microsoft Learn module (12 units, 70 minutes). Use a disposable repository for practice and check runner quotas first. After the build, trace a dependency from the caller to a reusable workflow and identify which repository owns each pin. The module covers CI. Practice production approvals separately.
 

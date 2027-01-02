@@ -971,6 +971,8 @@ Change “Denver” to “Dallas” and leave the rest alone. The extracted loca
 
 ## Places to learn
 
+**Official Microsoft Learn video course (checked January 2, 2027).** [AI-901 — Introduction to AI in Azure](https://www.youtube.com/playlist?list=PLahhVEj9XNTfH73kzXxgQe8_hiOmH_foL) is a free, public playlist from Microsoft Learn. 15 videos including the preview, about **5h 58m** at normal speed (sum of displayed runtimes; labs and note-taking add time). AI concepts, introductory Foundry implementation, generative AI, language, speech, vision and document information extraction. Use the current AI-901 blueprint and hands-on implementation paths, not the retired AI-900 outline. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
+
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
 - [AI-901 Azure AI labs](https://www.linkedin.com/pulse/ai-901-ai-fundamentals-labs-michael-lively-bv0ve) — Match text, speech and vision tasks to the Foundry examples. Running the labs may incur Azure charges.

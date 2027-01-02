@@ -489,6 +489,8 @@ Use a synthetic 100-row fixture. Test with a viewer identity, not a workspace ad
 
 ## Places to learn
 
+**Official Microsoft Learn video course (checked January 2, 2027).** [DP-600 — Implement analytics solutions using Microsoft Fabric](https://www.youtube.com/playlist?list=PLahhVEj9XNTeEjJRYvYa3qJx9iS2RA2dT) is a free, public playlist from Microsoft Learn. 22 videos including the preview, about **8h 50m** at normal speed (sum of displayed runtimes; labs and note-taking add time). OneLake, storage choices, transformations, semantic model design and security, AI preparation and Fabric governance. Verify the current blueprint, Fabric licensing and tenant-specific feature availability. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
+
 **Suggested practice.** Build an access matrix for the two users before comparing what each can see at workspace, item and data level. About 45 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Secure data access in Microsoft Fabric](https://microsoftlearning.github.io/mslearn-fabric/Instructions/Labs/19-secure-data-access.html)
 
 ### October 28 learning route and evidence task

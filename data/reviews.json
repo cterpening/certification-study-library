@@ -45217,6 +45217,900 @@
         "missing_or_error": 0
       },
       "notes": "Compared the accepted syllabus blocks (5/5/6/7/5/5, retaining the 2.2 discrepancy) with the guide and reviewed replacement practice listing metadata. Retained prior coverage and blocked outcome. Link counts use registered health. No purchase, activation or complete source validation. See data/guide-follow-ups.json."
+    },
+    {
+      "id": "ab-900-2026-10-28-wave1-source-validation-video-links-20270102",
+      "exam_code": "AB-900",
+      "guide_path": "guides/AB-900-microsoft-365-copilot-agent-administration-fundamentals.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-10-28",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/ab-900-official-objectives.txt",
+      "blueprint_snapshot_sha256": "018108511a1adc2906066d50ff9d8a3459e702b1b61f4e973653d6d75ed591ba",
+      "objective_coverage": [
+        {
+          "objective_group": "Current detailed objective group 1.1",
+          "guide_sections": [
+            "Tenant, subscriptions, users, and groups",
+            "Exchange Online, SharePoint, and Teams"
+          ]
+        },
+        {
+          "objective_group": "Current detailed objective group 1.2",
+          "guide_sections": [
+            "Zero Trust and authorization",
+            "3. Threat protection in Microsoft 365"
+          ]
+        },
+        {
+          "objective_group": "Current detailed objective group 1.3",
+          "guide_sections": [
+            "Zero Trust and authorization",
+            "Tenant, subscriptions, users, and groups",
+            "Sign-in troubleshooting",
+            "Interpret identity posture and choose the right activity log",
+            "App registrations, Enterprise applications and consent"
+          ]
+        },
+        {
+          "objective_group": "Current detailed objective group 2.1",
+          "guide_sections": [
+            "4. Microsoft Purview data protection and governance",
+            "Discover and classify data",
+            "Retention, records, and investigations"
+          ]
+        },
+        {
+          "objective_group": "Current detailed objective group 2.2",
+          "guide_sections": [
+            "Grounding and data access",
+            "Responsible AI and security"
+          ]
+        },
+        {
+          "objective_group": "Current detailed objective group 2.3",
+          "guide_sections": [
+            "Retention, records, and investigations",
+            "Discover and classify data",
+            "Data Loss Prevention",
+            "Data Security Posture Management for AI"
+          ]
+        },
+        {
+          "objective_group": "Current detailed objective group 2.4",
+          "guide_sections": [
+            "Oversharing controls"
+          ]
+        },
+        {
+          "objective_group": "Current detailed objective group 3.1",
+          "guide_sections": [
+            "Copilot capabilities and feature control",
+            "Licensing and consumption",
+            "Agent lifecycle"
+          ]
+        },
+        {
+          "objective_group": "Current detailed objective group 3.2",
+          "guide_sections": [
+            "Licensing and consumption",
+            "Copilot capabilities and feature control"
+          ]
+        },
+        {
+          "objective_group": "Current detailed objective group 3.3",
+          "guide_sections": [
+            "Agent lifecycle"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 61,
+        "reachable": 58,
+        "access_blocked": 3,
+        "missing_or_error": 0
+      },
+      "notes": "Whole-guide team research; 53 detailed current-English objectives mapped. Current sources/objectives gate passed; human and live product review pending. See docs/research/2026-10-28-microsoft-wave1-deep-review.md and ADLC_Docs/operations/2026-10-28-microsoft-wave1-deep-review.json. Public reading is not product execution; no paid assessment content inspected. January 2, 2027 supplemental official-video link reconciliation only: direct playlist metadata and course identity checked, current link counts recomputed. Original formal review date, outcome, objective snapshot and checks preserved. No new full review, technical verification, listening, lab execution or human review.",
+      "supersedes_review_id": "ab-900-2026-10-28-wave1-source-validation"
+    },
+    {
+      "id": "dp-600-2026-10-28-remaining-group01-source-validation-video-links-20270102",
+      "exam_code": "DP-600",
+      "guide_path": "guides/DP-600-implementing-analytics-solutions-microsoft-fabric.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-10-28",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/dp-600-official-objectives.txt",
+      "blueprint_snapshot_sha256": "43cf6ad72e66be7ce72a39c58f1e2fcd40b66f4768ca14a399b2e99846449fff",
+      "objective_coverage": [
+        {
+          "objective_group": "Implement security and governance",
+          "guide_sections": [
+            "Security and governance layers",
+            "Worked example — A narrow OneLake role does not remove a broad grant"
+          ]
+        },
+        {
+          "objective_group": "Maintain the analytics development lifecycle",
+          "guide_sections": [
+            "Analytics development lifecycle"
+          ]
+        },
+        {
+          "objective_group": "Get data",
+          "guide_sections": [
+            "Choose and connect to the data store",
+            "OneLake integration has a source-specific freshness contract"
+          ]
+        },
+        {
+          "objective_group": "Transform data",
+          "guide_sections": [
+            "Transform to an analytical contract",
+            "Worked example — one fixture across four query routes",
+            "Worked example — A declared key does not repair duplicate dimensions"
+          ]
+        },
+        {
+          "objective_group": "Query and analyze data",
+          "guide_sections": [
+            "Query and analyze with the right language",
+            "Lab 5 — SQL, KQL and DAX comparison",
+            "Worked example — one fixture across four query routes",
+            "DAX and reusable calculation design"
+          ]
+        },
+        {
+          "objective_group": "Design and build semantic models",
+          "guide_sections": [
+            "Model design and storage mode",
+            "DAX and reusable calculation design"
+          ]
+        },
+        {
+          "objective_group": "Optimize enterprise-scale semantic models",
+          "guide_sections": [
+            "Security and performance at enterprise scale",
+            "Model design and storage mode",
+            "Worked example — A source write is not a completed model refresh"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 45,
+        "reachable": 42,
+        "access_blocked": 3,
+        "missing_or_error": 0
+      },
+      "notes": "Complete immutable-guide reading and final-diff reconciliation by exam researcher; 41 current detailed objectives mapped. Selected technical/resource bodies inspected by role researchers; no full independent semantic audit or human/service verification inferred. Current bounded source gate passed. See docs/research/2026-10-28-microsoft-refresh-group-01.md and ADLC_Docs/operations/2026-10-28-microsoft-refresh-group-01.json. January 2, 2027 supplemental official-video link reconciliation only: direct playlist metadata and course identity checked, current link counts recomputed. Original formal review date, outcome, objective snapshot and checks preserved. No new full review, technical verification, listening, lab execution or human review.",
+      "supersedes_review_id": "dp-600-2026-10-28-remaining-group01-source-validation"
+    },
+    {
+      "id": "sc-401-2026-10-28-remaining-group02-source-validation-video-links-20270102",
+      "exam_code": "SC-401",
+      "guide_path": "guides/SC-401-administering-information-security-microsoft-365.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-10-28",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/sc-401-official-objectives.txt",
+      "blueprint_snapshot_sha256": "3a429460a42a21f18a3156812052e4704a06f828f1beb4e9eaea1d75c74938c6",
+      "objective_coverage": [
+        {
+          "objective_group": "Implement and manage data classification",
+          "guide_sections": [
+            "Translate a business requirement into a classifier"
+          ]
+        },
+        {
+          "objective_group": "Implement and manage sensitivity labels in Microsoft Purview",
+          "guide_sections": [
+            "Design and operate sensitivity labels",
+            "Worked delegation — author, read and apply",
+            "Worked example — A Power BI label is not an access-removal operation"
+          ]
+        },
+        {
+          "objective_group": "Implement information protection for Windows, file shares, and Exchange",
+          "guide_sections": [
+            "Protect Windows, on-premises repositories, and email",
+            "Worked file operation — label and verify an allowed recipient"
+          ]
+        },
+        {
+          "objective_group": "Create and configure data loss prevention policies",
+          "guide_sections": [
+            "Build DLP from the attempted action backward",
+            "Operate Insider Risk Management with privacy controls"
+          ]
+        },
+        {
+          "objective_group": "Implement and monitor Microsoft Purview Endpoint DLP",
+          "guide_sections": [
+            "Implement and monitor Endpoint DLP",
+            "Worked example — Initial protection and failure fallback"
+          ]
+        },
+        {
+          "objective_group": "Implement and manage retention",
+          "guide_sections": [
+            "Design retention and recovery deliberately",
+            "Worked example — Compare retention end dates"
+          ]
+        },
+        {
+          "objective_group": "Implement and manage Microsoft Purview Insider Risk Management",
+          "guide_sections": [
+            "Operate Insider Risk Management with privacy controls"
+          ]
+        },
+        {
+          "objective_group": "Manage information security alerts and activities",
+          "guide_sections": [
+            "Investigate alerts and activity with the correct evidence plane",
+            "Operate Insider Risk Management with privacy controls"
+          ]
+        },
+        {
+          "objective_group": "Protect data used by AI services",
+          "guide_sections": [
+            "Protect data used by AI services"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 39,
+        "reachable": 38,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      },
+      "notes": "Complete immutable-guide reading and final-diff reconciliation by exam researcher; 65 current detailed objectives mapped. Selected technical/resource bodies inspected by role researchers; no full independent semantic audit or human/service verification inferred. Current bounded source gate passed. See docs/research/2026-10-28-microsoft-refresh-group-02.md and ADLC_Docs/operations/2026-10-28-microsoft-refresh-group-02.json. January 2, 2027 supplemental official-video link reconciliation only: direct playlist metadata and course identity checked, current link counts recomputed. Original formal review date, outcome, objective snapshot and checks preserved. No new full review, technical verification, listening, lab execution or human review.",
+      "supersedes_review_id": "sc-401-2026-10-28-remaining-group02-source-validation"
+    },
+    {
+      "id": "ai-901-2026-10-28-remaining-group03-source-validation-video-links-20270102",
+      "exam_code": "AI-901",
+      "guide_path": "guides/AI-901-microsoft-azure-ai-fundamentals.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-10-28",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/ai-901-official-objectives.txt",
+      "blueprint_snapshot_sha256": "8b1c05a7a2258d69e43d47d75c0adeae2a5a7660e12e4d46627014d1ff9bedd1",
+      "objective_coverage": [
+        {
+          "objective_group": "Describe principles of responsible AI",
+          "guide_sections": [
+            "Apply the principles to one system"
+          ]
+        },
+        {
+          "objective_group": "Identify AI model components and configurations",
+          "guide_sections": [
+            "Generative models",
+            "Model catalog, deployment, and endpoints"
+          ]
+        },
+        {
+          "objective_group": "Identify AI workloads",
+          "guide_sections": [
+            "What AI systems do",
+            "Text workloads",
+            "Speech workloads",
+            "6. Vision and multimodal workloads",
+            "7. Content Understanding and information extraction"
+          ]
+        },
+        {
+          "objective_group": "Implement generative AI apps and agents by using Foundry",
+          "guide_sections": [
+            "Prompting and model interaction",
+            "From portal exploration to a small client",
+            "A lightweight chat client",
+            "Build a single agent",
+            "Invoke an agent created in the portal"
+          ]
+        },
+        {
+          "objective_group": "Implement AI solutions for text and speech by using Foundry",
+          "guide_sections": [
+            "Keep per-document failures visible",
+            "Worked portal check: one spoken turn through a multimodal model",
+            "Worked Speech application wiring"
+          ]
+        },
+        {
+          "objective_group": "Implement AI solutions with computer vision and image-generation capabilities by using Foundry",
+          "guide_sections": [
+            "Worked visual-input contract",
+            "Worked image-generation contract"
+          ]
+        },
+        {
+          "objective_group": "Implement AI solutions for information extraction by using Foundry",
+          "guide_sections": [
+            "Worked extraction request: use the modality's analyzer and inspect its evidence"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 45,
+        "reachable": 42,
+        "access_blocked": 3,
+        "missing_or_error": 0
+      },
+      "notes": "Complete immutable-guide reading and final-diff reconciliation by the assigned subset exam researcher; 29 current detailed objectives mapped. Selected technical/resource bodies inspected by role researchers; no full independent semantic audit or human/service verification inferred. Current bounded source gate passed. See docs/research/2026-10-28-microsoft-refresh-group-03.md and ADLC_Docs/operations/2026-10-28-microsoft-refresh-group-03.json. January 2, 2027 supplemental official-video link reconciliation only: direct playlist metadata and course identity checked, current link counts recomputed. Original formal review date, outcome, objective snapshot and checks preserved. No new full review, technical verification, listening, lab execution or human review.",
+      "supersedes_review_id": "ai-901-2026-10-28-remaining-group03-source-validation"
+    },
+    {
+      "id": "pl-300-2026-10-28-remaining-group04-source-validation-video-links-20270102",
+      "exam_code": "PL-300",
+      "guide_path": "guides/PL-300-microsoft-power-bi-data-analyst.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-10-28",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/pl-300-official-objectives.txt",
+      "blueprint_snapshot_sha256": "c1c6a25ab5e6285ba4cce3603f6e2624f482ff1d6f237d68e6fa79da93d9e8d9",
+      "objective_coverage": [
+        {
+          "objective_group": "Get or connect to data",
+          "guide_sections": [
+            "Requirements, sources, and storage mode",
+            "Lab 1 — Connect and profile"
+          ]
+        },
+        {
+          "objective_group": "Profile and clean the data",
+          "guide_sections": [
+            "Profile and clean before transforming"
+          ]
+        },
+        {
+          "objective_group": "Transform and load the data",
+          "guide_sections": [
+            "Transform and load at an explicit grain",
+            "Profile and clean before transforming"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a data model",
+          "guide_sections": [
+            "Build a semantic model that explains itself",
+            "Put each calculation in the right layer",
+            "Worked creation check: a column and a table"
+          ]
+        },
+        {
+          "objective_group": "Create model calculations by using DAX",
+          "guide_sections": [
+            "Put each calculation in the right layer",
+            "Worked calculation build: explicit measure, quick measure and group",
+            "Lab 4 — DAX calculation layers",
+            "Worked creation check: a column and a table"
+          ]
+        },
+        {
+          "objective_group": "Optimize model performance",
+          "guide_sections": [
+            "Optimize from evidence"
+          ]
+        },
+        {
+          "objective_group": "Create reports",
+          "guide_sections": [
+            "Select and configure reports for a decision",
+            "Put each calculation in the right layer",
+            "Focused reading and evidence route",
+            "Lab 4 — DAX calculation layers"
+          ]
+        },
+        {
+          "objective_group": "Enhance reports for usability and storytelling",
+          "guide_sections": [
+            "Usability, storytelling, and accessibility",
+            "Worked navigation: product details and tooltip context",
+            "Select and configure reports for a decision",
+            "Put each calculation in the right layer"
+          ]
+        },
+        {
+          "objective_group": "Identify patterns and trends",
+          "guide_sections": [
+            "Analyze patterns without overclaiming",
+            "Lab 6 — Analysis and Copilot",
+            "Select and configure reports for a decision"
+          ]
+        },
+        {
+          "objective_group": "Create and manage workspaces and assets",
+          "guide_sections": [
+            "Workspaces, assets, apps, and distribution",
+            "Scenario 1: Regional sales app",
+            "Gateways and refresh"
+          ]
+        },
+        {
+          "objective_group": "Secure and govern Power BI items",
+          "guide_sections": [
+            "Roles, item permissions, semantic-model access, and RLS"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 57,
+        "reachable": 53,
+        "access_blocked": 4,
+        "missing_or_error": 0
+      },
+      "notes": "Complete immutable-guide reading and final-diff reconciliation by the assigned subset exam researcher; 78 current detailed objectives mapped. Selected technical/resource bodies inspected by role researchers; no full independent semantic audit or human/service verification inferred. Current bounded source gate passed. See docs/research/2026-10-28-microsoft-refresh-group-04.md and ADLC_Docs/operations/2026-10-28-microsoft-refresh-group-04.json. January 2, 2027 supplemental official-video link reconciliation only: direct playlist metadata and course identity checked, current link counts recomputed. Original formal review date, outcome, objective snapshot and checks preserved. No new full review, technical verification, listening, lab execution or human review.",
+      "supersedes_review_id": "pl-300-2026-10-28-remaining-group04-source-validation"
+    },
+    {
+      "id": "ai-103-2026-11-20-resource-refresh-video-links-20270102",
+      "exam_code": "AI-103",
+      "guide_path": "guides/AI-103-developing-ai-apps-and-agents-on-azure.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-11-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/ai-103-official-objectives.txt",
+      "blueprint_snapshot_sha256": "3fbf0ebd6b3d5e591d7354de47f8d87baaea121330a209e9104045447ac70f63",
+      "objective_coverage": [
+        {
+          "objective_group": "Choose the appropriate Foundry services for generative AI and agents",
+          "guide_sections": [
+            "Choose a capability before choosing a product",
+            "Understand the RAG pipeline",
+            "Search relevance loop",
+            "Engineer a retrieval index",
+            "Current SDK and retrieval preflight — October 28, 2026",
+            "5. Build and operate agents"
+          ]
+        },
+        {
+          "objective_group": "Set up AI solutions in Foundry",
+          "guide_sections": [
+            "Design the Azure infrastructure",
+            "Treat deployments as versioned configuration",
+            "Create a deployment manifest",
+            "Worked identity example: the same definition can have different permissions"
+          ]
+        },
+        {
+          "objective_group": "Manage, monitor, and secure AI systems",
+          "guide_sections": [
+            "Manage quota, scale, rate limits, and cost",
+            "Budget latency and cost across the complete call graph",
+            "Observe the entire system",
+            "Create evaluation gates and production feedback",
+            "Design an evaluation set that can reject a release",
+            "Ingestion design",
+            "Debug RAG by separating its quality stages",
+            "Current SDK and retrieval preflight — October 28, 2026",
+            "Design the Azure infrastructure",
+            "Draw trust boundaries before selecting controls"
+          ]
+        },
+        {
+          "objective_group": "Implement responsible AI across generative AI and agentic systems",
+          "guide_sections": [
+            "Threat and control map",
+            "Evaluate the application, not only the model",
+            "Design an evaluation set that can reject a release",
+            "Observe the entire system",
+            "Build a stateful agent as a state machine",
+            "Draw trust boundaries before selecting controls",
+            "Human oversight modes",
+            "Design tools as security-sensitive APIs"
+          ]
+        },
+        {
+          "objective_group": "Build generative applications by using Foundry",
+          "guide_sections": [
+            "Choose a capability before choosing a product",
+            "Treat deployments as versioned configuration",
+            "Design the Python application boundary",
+            "Understand the RAG pipeline",
+            "Engineer a retrieval index",
+            "5. Build and operate agents",
+            "Build a stateful agent as a state machine",
+            "Evaluate the application, not only the model",
+            "Worked tool and evaluation example: a success response can hide a wrong action",
+            "Create evaluation gates and production feedback",
+            "Design an evaluation set that can reject a release",
+            "Current SDK and retrieval preflight — October 28, 2026",
+            "Design the Azure infrastructure"
+          ]
+        },
+        {
+          "objective_group": "Build agents by using Foundry",
+          "guide_sections": [
+            "5. Build and operate agents",
+            "Build a stateful agent as a state machine",
+            "Design tools as security-sensitive APIs",
+            "8. Implement information extraction and search",
+            "Tool contract example",
+            "Multi-agent orchestration",
+            "Orchestrate multiple models, agents, and rules",
+            "Worked tool and evaluation example: a success response can hide a wrong action",
+            "Observe the entire system",
+            "Diagnose an agent failure by phase",
+            "Create evaluation gates and production feedback",
+            "Roll out an agent change as an operational experiment",
+            "Design an evaluation set that can reject a release"
+          ]
+        },
+        {
+          "objective_group": "Optimize and operationalize generative AI systems",
+          "guide_sections": [
+            "Control generation deliberately",
+            "Evaluate reflection and self-critique safely",
+            "Observe the entire system",
+            "Budget latency and cost across the complete call graph",
+            "Orchestrate multiple models, agents, and rules"
+          ]
+        },
+        {
+          "objective_group": "Design and implement image- and video-generation solutions",
+          "guide_sections": [
+            "Generation and editing",
+            "Lab 7: Video remix and Content Understanding mode boundaries",
+            "Implement multimodal and Content Understanding modes",
+            "Version-bounded Sora 2 edit/remix workflow"
+          ]
+        },
+        {
+          "objective_group": "Design and implement multimodal understanding workflows",
+          "guide_sections": [
+            "Visual understanding",
+            "Worked visual example: observable evidence and useful alt text",
+            "Implement multimodal and Content Understanding modes",
+            "Map the blueprint's Content Understanding modes to documented versions",
+            "Lab 7: Video remix and Content Understanding mode boundaries"
+          ]
+        },
+        {
+          "objective_group": "Implement responsible AI for multimodal content",
+          "guide_sections": [
+            "Threat and control map",
+            "Multimodal safety",
+            "Generation and editing",
+            "Implement multimodal and Content Understanding modes",
+            "Enforce visual policy as a release workflow",
+            "Lab 9: Policy, output and speech evidence worksheet"
+          ]
+        },
+        {
+          "objective_group": "Apply language model text analysis",
+          "guide_sections": [
+            "7. Implement text, speech, and translation solutions",
+            "Structured output: syntax, schema and business meaning",
+            "Lab 9: Policy, output and speech evidence worksheet",
+            "Text analysis controls",
+            "Worked speech example: preserve intent across modalities"
+          ]
+        },
+        {
+          "objective_group": "Implement speech solutions",
+          "guide_sections": [
+            "Speech pipeline",
+            "Worked speech example: preserve intent across modalities",
+            "Operate speech as a latency budget",
+            "Choose custom recognition and audio-native reasoning deliberately",
+            "Lab 9: Policy, output and speech evidence worksheet",
+            "Text analysis controls"
+          ]
+        },
+        {
+          "objective_group": "Build retrieval and grounding pipelines",
+          "guide_sections": [
+            "Ingestion design",
+            "Engineer a retrieval index",
+            "Understand the RAG pipeline",
+            "Search relevance loop",
+            "Worked extraction example: confidence is one input to validation",
+            "Design tools as security-sensitive APIs"
+          ]
+        },
+        {
+          "objective_group": "Extract content from documents",
+          "guide_sections": [
+            "Ingestion design",
+            "Worked extraction example: confidence is one input to validation",
+            "Map the blueprint's Content Understanding modes to documented versions",
+            "Lab 6: Document-to-agent pipeline"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 59,
+        "reachable": 57,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "notes": "Rechecked the official outline and the selected technical and learning sources. Removed an unavailable resource from the guide. The earlier full objective map is carried forward. Full material-claim and guide-wide link verification remains open. Link counts use the tracked health baseline. January 2, 2027 supplemental official-video link reconciliation only: direct playlist metadata and course identity checked, current link counts recomputed. Original formal review date, outcome, objective snapshot and checks preserved. No new full review, technical verification, listening, lab execution or human review.",
+      "supersedes_review_id": "ai-103-2026-11-20-resource-refresh"
+    },
+    {
+      "id": "ai-300-2026-11-20-resource-refresh-video-links-20270102",
+      "exam_code": "AI-300",
+      "guide_path": "guides/AI-300-operationalizing-machine-learning-generative-ai-solutions.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-11-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/ai-300-official-objectives.txt",
+      "blueprint_snapshot_sha256": "79d7fabcf253e7ac5f5f7629397075867d22c48045c2483c9d03e1b217215f41",
+      "objective_coverage": [
+        {
+          "objective_group": "Create and manage resources in a Machine Learning workspace",
+          "guide_sections": [
+            "Build the Azure Machine Learning resource boundary",
+            "Datastores and data assets",
+            "Compute targets",
+            "Identity and access"
+          ]
+        },
+        {
+          "objective_group": "Create and manage assets in a Machine Learning workspace",
+          "guide_sections": [
+            "Datastores and data assets",
+            "Create reusable workspace assets"
+          ]
+        },
+        {
+          "objective_group": "Implement IaC for Machine Learning",
+          "guide_sections": [
+            "Provision with Bicep, CLI and GitHub Actions",
+            "Worked provisioning step: deploy infrastructure before submitting jobs",
+            "Restrict networking and manage Git"
+          ]
+        },
+        {
+          "objective_group": "Orchestrate model training",
+          "guide_sections": [
+            "Make experiments reproducible with MLflow",
+            "AutoML and hyperparameter tuning",
+            "Worked command job: bind the script to declared assets",
+            "Distributed training",
+            "Build training pipelines"
+          ]
+        },
+        {
+          "objective_group": "Implement model registration and versioning",
+          "guide_sections": [
+            "Build training pipelines",
+            "Register and govern models"
+          ]
+        },
+        {
+          "objective_group": "Deploy machine learning models for production environments",
+          "guide_sections": [
+            "Deploy online and batch endpoints",
+            "Troubleshoot an endpoint from evidence",
+            "Progressive rollout and rollback"
+          ]
+        },
+        {
+          "objective_group": "Monitor and maintain machine learning models in production",
+          "guide_sections": [
+            "Monitor drift and production performance",
+            "Build an actionable production monitor"
+          ]
+        },
+        {
+          "objective_group": "Implement Foundry environments and platform configuration",
+          "guide_sections": [
+            "Provision current Microsoft Foundry environments",
+            "Network mode is part of the release contract",
+            "Worked provisioning step: deploy infrastructure before submitting jobs"
+          ]
+        },
+        {
+          "objective_group": "Deploy and manage foundation models for production workloads",
+          "guide_sections": [
+            "Worked deployment choice: the model card defines the available route",
+            "Select and deploy foundation models"
+          ]
+        },
+        {
+          "objective_group": "Implement prompt versioning and management with source control",
+          "guide_sections": [
+            "Operate prompts and connections",
+            "Version prompts as production artifacts"
+          ]
+        },
+        {
+          "objective_group": "Configure evaluation and validation for generative AI applications and agents",
+          "guide_sections": [
+            "Build evaluation datasets and mappings",
+            "Match the evaluation API and scenario"
+          ]
+        },
+        {
+          "objective_group": "Implement observability for generative AI applications and agents",
+          "guide_sections": [
+            "Observe applications and agents continuously",
+            "Debug agent and RAG traces safely"
+          ]
+        },
+        {
+          "objective_group": "Optimize retrieval-augmented generation (RAG) performance and accuracy",
+          "guide_sections": [
+            "Optimize RAG from a labeled baseline",
+            "Worked embedding adaptation: train retrieval geometry, then rebuild the index"
+          ]
+        },
+        {
+          "objective_group": "Implement advanced fine-tuning and model customization",
+          "guide_sections": [
+            "Fine-tune only for the right problem",
+            "Operate the fine-tuning dataset and checkpoints"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 61,
+        "reachable": 59,
+        "access_blocked": 2,
+        "missing_or_error": 0
+      },
+      "notes": "Rechecked the official outline and the selected technical and learning sources. Removed an unavailable resource from the guide. The earlier full objective map is carried forward. Full material-claim and guide-wide link verification remains open. Link counts use the tracked health baseline. January 2, 2027 supplemental official-video link reconciliation only: direct playlist metadata and course identity checked, current link counts recomputed. Original formal review date, outcome, objective snapshot and checks preserved. No new full review, technical verification, listening, lab execution or human review.",
+      "supersedes_review_id": "ai-300-2026-11-20-resource-refresh"
+    },
+    {
+      "id": "az-400-2026-12-20-source-validation-video-links-20270102",
+      "exam_code": "AZ-400",
+      "guide_path": "guides/AZ-400-designing-implementing-microsoft-devops-solutions.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "passed",
+      "blueprint_snapshot_path": "data/objective-snapshots/az-400-official-objectives.txt",
+      "blueprint_snapshot_sha256": "2daece89f2a2ef131293e7299b41532985afbe955aed913bb86dc42bb8650460",
+      "objective_coverage": [
+        {
+          "objective_group": "Design and implement processes and communications (10–15%)",
+          "guide_sections": [
+            "2. Processes and communications (10–15%)"
+          ]
+        },
+        {
+          "objective_group": "Design and implement a source control strategy (10–15%)",
+          "guide_sections": [
+            "3. Source control strategy (10–15%)"
+          ]
+        },
+        {
+          "objective_group": "Design and implement build and release pipelines (50–55%)",
+          "guide_sections": [
+            "4. Build and release pipelines (50–55%)"
+          ]
+        },
+        {
+          "objective_group": "Develop a security and compliance plan (10–15%)",
+          "guide_sections": [
+            "5. Security and compliance plan (10–15%)"
+          ]
+        },
+        {
+          "objective_group": "Implement an instrumentation strategy (5–10%)",
+          "guide_sections": [
+            "6. Instrumentation strategy (5–10%)"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": true,
+        "material_claims_sourced": true,
+        "volatile_claims_labeled": true,
+        "links_and_local_references_valid": true,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 85,
+        "reachable": 84,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      },
+      "notes": "Recheck the February 1 retirement and public-project rollout. The recorded Udemy access block is separate from the official objectives. No paid interiors reviewed. See docs/research/2026-12-20-microsoft-development.md. AI source and objective review only. No human or live product validation. January 2, 2027 supplemental official-video link reconciliation only: direct playlist metadata and course identity checked, current link counts recomputed. Original formal review date, outcome, objective snapshot and checks preserved. No new full review, technical verification, listening, lab execution or human review.",
+      "supersedes_review_id": "az-400-2026-12-20-source-validation"
+    },
+    {
+      "id": "ab-620-dec20-memory-check-video-links-20270102",
+      "exam_code": "AB-620",
+      "guide_path": "guides/AB-620-designing-building-integrated-ai-agent-solutions.md",
+      "review_type": "source-validation",
+      "reviewed_on": "2026-12-20",
+      "outcome": "blocked",
+      "blueprint_snapshot_path": "data/objective-snapshots/ab-620-official-objectives.txt",
+      "blueprint_snapshot_sha256": "b2737a2a4326800f70e188620a569b3940291d0913920d8d9036cbf4d1a68b80",
+      "objective_coverage": [
+        {
+          "objective_group": "Plan and configure agent solutions (50–55%)",
+          "guide_sections": [
+            "1. Establish the correct Copilot Studio experience",
+            "2. Plan identity, channels, governance, and reusable components",
+            "3. Implement agent flows, topics, responses, and state",
+            "December objective map and readiness exercise"
+          ]
+        },
+        {
+          "objective_group": "Integrate and extend agents in Copilot Studio (20–25%)",
+          "guide_sections": [
+            "4. Connect knowledge and tool ecosystems",
+            "5. Design multi-agent and Azure integrations",
+            "December objective map and readiness exercise"
+          ]
+        },
+        {
+          "objective_group": "Test and manage agents (25–30%)",
+          "guide_sections": [
+            "6. Evaluate and monitor agent performance",
+            "7. Implement ALM with solutions, environment variables, and pipelines",
+            "December objective map and readiness exercise"
+          ]
+        }
+      ],
+      "checks": {
+        "official_objectives_mapped": false,
+        "material_claims_sourced": false,
+        "volatile_claims_labeled": false,
+        "links_and_local_references_valid": false,
+        "exam_integrity_policy_passed": true
+      },
+      "link_evidence": {
+        "unique_external_links": 64,
+        "reachable": 63,
+        "access_blocked": 1,
+        "missing_or_error": 0
+      },
+      "notes": "Scoped addition of memory rollout documentation. Prior objective coverage and open checks retained. See docs/research/2026-12-20-microsoft-fabric-business.md. January 2, 2027 supplemental official-video link reconciliation only: direct playlist metadata and course identity checked, current link counts recomputed. Original formal review date, outcome, objective snapshot and checks preserved. No new full review, technical verification, listening, lab execution or human review.",
+      "supersedes_review_id": "ab-620-dec20-memory-check"
     }
   ]
 }
