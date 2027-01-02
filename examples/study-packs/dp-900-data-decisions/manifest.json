@@ -16,8 +16,8 @@
     "config/exams.json": "d458ee0c967f6ebdb23a83fa3df83d766ef3e3514a0c5c025df2b3cc2d7c6838",
     "data/objective-snapshots/dp-900-official-objectives.txt": "7cef780d1a9e8e88b587fba89acb994985c4aedbd491710e814686ce5dc6559f",
     "data/objective-snapshots/dp-900-official-status.json": "ef35a98bc74c2cf998b4c131ec8c9936b80c4b42997b9bd708c48ad0bb9e38e5",
-    "data/source-health.json": "67f05cc2ce97b125d992627ffc4c2cfa7f231aaba8ee7fddbce3a422c61e8069",
-    "data/sources.json": "fa3a8a2bf8eb506e69760e4f171c76caf4a1458aa05ccd02617b2c12ab0a3b0e",
+    "data/source-health.json": "4711667abc9ded32315227cfa62fa68a1908a10bc56bacf98a9371d692668bb9",
+    "data/sources.json": "c5bef7453915c05fb45d772e7e6bcf77e2e6a14f15d3cd87a186721489e6bbc7",
     "data/study-content/dp-900-data-decisions.json": "5863d90e06fec6fde17b1d00e61d4d5d78404be2f6651eda784202f71c4f306a",
     "guides/DP-900-microsoft-azure-data-fundamentals.md": "0a3c87b4ee3ead589c2291298a37f65a81c411e0b4365c77b14225e2499fde1f"
   },

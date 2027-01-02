@@ -1351,6 +1351,8 @@ On paper, add a constraint. The technician lookup now needs a certification code
 
 ## Places to learn
 
+**Official Microsoft Learn video course (checked January 2, 2027).** [AB-100 — Architecting agentic AI business solutions](https://www.youtube.com/playlist?list=PLWkuMDqdJEw4) is a free, public playlist from Microsoft Learn. 16 videos including the preview, about **9h 27m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Architecture decisions, requirements, AI strategy, costs and benefits, agent design, testing, ALM and governance. Compare with the announced January 11, 2027 blueprint; this playlist has no verified coverage of the forthcoming revision. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
+
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
 - [Day 1 · Business requirements](https://www.linkedin.com/pulse/ab-100-agentic-ai-business-solutions-architect-day-1-michael-lively-wfwqe) — Turn one business goal into a measurable requirement before choosing an agent.

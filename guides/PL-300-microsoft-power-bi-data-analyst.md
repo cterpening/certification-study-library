@@ -523,6 +523,8 @@ Select January. **Expected result.** Orders placed includes B and C. Orders ship
 
 ## Places to learn
 
+**Official Microsoft Learn video course (checked January 2, 2027).** [PL-300 — Microsoft Power BI Data Analyst](https://www.youtube.com/playlist?list=PLahhVEj9XNTdg4FnhAo_OQ-bSDd86VBcH) is a free, public playlist from Microsoft Learn. 20 videos including the preview, about **3h 27m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Power Query, semantic models, DAX, visualization, report usability, workspaces, RLS and Copilot. Verify the current outline, Desktop UI, Copilot and Fabric feature availability. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
+
 **Suggested practice.** Build a small matrix comparison on paper, then predict how changing the axis or fiscal-year reset affects a running total. About 30 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Create visual calculations in Power BI Desktop](https://microsoftlearning.github.io/PL-300-Microsoft-Power-BI-Data-Analyst/Instructions/Labs/07-create-visual-calculations.html)
 
 This is a curated starting point, **not a complete list**, and it is not meant to be consumed in full. Choose one primary course or path, build an end-to-end report, and add only resources that close measured gaps. Reconcile every resource with the April 20, 2026 blueprint, especially Direct Lake, calculation groups, DAX query view, Copilot, visual calculations, current usability controls, and workspace/asset changes.

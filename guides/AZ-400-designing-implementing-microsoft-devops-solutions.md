@@ -1084,6 +1084,8 @@ Assume the parent pipeline runs normally and every other resource check passes. 
 
 ## Places to learn
 
+**Official Microsoft Learn video course (checked January 2, 2027).** [AZ-400 — Design and Implement Microsoft DevOps solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTeMSRsxaQcegvIC4Mh4dI6p) is a free, public playlist from Microsoft Learn. 26 videos including the preview, about **4h 47m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Planning and source control, Azure Pipelines, GitHub Actions, deployment, IaC, DevSecOps and monitoring. Reconcile the announced upcoming blueprint and current runner, pipeline and security details before exam use. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
+
 [Continuous integration with GitHub Actions](https://learn.microsoft.com/en-us/training/modules/learn-continuous-integration-github-actions/) is a public Microsoft Learn module (12 units, 70 minutes). Use a disposable repository for practice and check runner quotas first. After the build, trace a dependency from the caller to a reusable workflow and identify which repository owns each pin. The module covers CI. Practice production approvals separately.
 
 **Suggested practice.** Choose one supported language and map the source repository, YAML definition, task and resulting build log. About 20–40 minutes for one language-specific example and a pipeline run review, excluding queue and environment setup (editorial estimate). [Create your first pipeline](https://learn.microsoft.com/en-us/azure/devops/pipelines/create-first-pipeline?view=azure-devops)

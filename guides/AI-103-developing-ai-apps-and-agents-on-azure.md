@@ -1290,6 +1290,8 @@ Repeat the calculation with four candidates and postfiltering. Both East documen
 
 ## Places to learn
 
+**Official Microsoft Learn video course (checked January 2, 2027).** [AI-103 — Develop AI apps and agents on Azure](https://www.youtube.com/playlist?list=PLWGIg_TYLeEQ) is a free, public playlist from Microsoft Learn. 27 videos including the preview, about **10h 54m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Foundry models and tools, agents and orchestration, MCP, knowledge retrieval, speech, vision and information extraction. Confirm current Foundry APIs, SDKs, preview features and the accepted blueprint in the sections above. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
+
 **Suggested practice.** Trace one function call from the agent request to the returned value and identify the cleanup instructions before provisioning anything. About 50 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Use a custom function in an AI agent](https://microsoftlearning.github.io/mslearn-ai-agents/Instructions/Exercises/02-agent-custom-tools.html)
 
 ### Targeted blog reading
