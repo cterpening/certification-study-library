@@ -828,6 +828,8 @@ Draw one boundary for East and a second for group membership. Put each object in
 
 ## Places to learn
 
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [SC-300: Microsoft Identity and Access Administrator](https://www.youtube.com/playlist?list=PLahhVEj9XNTf6lWUbZLBNULQ7uVqM5Sad) is a free public playlist: 26 listed videos, about **10h 21m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** Follow an access grant from request to periodic review and removal, naming the owner and evidence for each stage. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Plan and implement an identity governance strategy](https://learn.microsoft.com/en-us/training/paths/plan-implement-identity-governance-strategy/)
 
 This is a curated list, not a complete list. Do **not** try to consume every resource. Pick the format that works for you, use the official blueprint and documentation to resolve disagreements, and spend substantial time practicing. Commercial durations and catalogs can change; estimates below are planning aids, not promises.

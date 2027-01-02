@@ -16,8 +16,8 @@
     "config/exams.json": "d458ee0c967f6ebdb23a83fa3df83d766ef3e3514a0c5c025df2b3cc2d7c6838",
     "data/objective-snapshots/ab-100-official-objectives.txt": "cbe7ecb510ab59d0da6f89dbc8f22e7ded45b008d0750c13ee07388ca3717526",
     "data/objective-snapshots/ab-100-official-status.json": "40ae3ced35731157ec8b2d4c5746ebfc960324cad59833e8be7d9c52c95d2d23",
-    "data/source-health.json": "4711667abc9ded32315227cfa62fa68a1908a10bc56bacf98a9371d692668bb9",
-    "data/sources.json": "c5bef7453915c05fb45d772e7e6bcf77e2e6a14f15d3cd87a186721489e6bbc7",
+    "data/source-health.json": "ab2df37741bd127a8dc7d23cedc30009030ec817af858dd7808cf8e347e97eeb",
+    "data/sources.json": "e6929be6b56f6e327a508bfa523231f2c25b9153da9ecb3fc5c9dc139c2f9cc6",
     "data/study-content/ab-100-audio-study-guide.json": "03e347b942d6e8a10a5560f82ee62330109d8a6c10334c602b1d907ad2d864d8",
     "guides/AB-100-agentic-ai-business-solutions-architect.md": "c0d633a1cecfbd43274e3ba754c5fff232fcb82091f4834d611a186a5cee10db"
   },

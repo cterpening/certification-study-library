@@ -47999,10 +47999,11 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-08-30",
+      "last_checked": "2027-01-02",
       "supported_exams": [
         "GH-300"
-      ]
+      ],
+      "notes": "Public Microsoft Learn playlist, 6 listed videos, about 4h 04m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
     },
     {
       "id": "gh-500-blueprint",
@@ -48051,10 +48052,11 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2027-01-02",
       "supported_exams": [
         "GH-500"
-      ]
+      ],
+      "notes": "Public Microsoft Learn playlist, 6 listed videos, about 2h 41m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
     },
     {
       "id": "gh-700-about-github-agentic-workflows",
@@ -48220,10 +48222,11 @@
       "authority_class": 3,
       "source_type": "official-training",
       "access_model": "public",
-      "last_checked": "2026-10-28",
+      "last_checked": "2027-01-02",
       "supported_exams": [
         "GH-900"
-      ]
+      ],
+      "notes": "Public Microsoft Learn playlist, 10 listed videos, about 4h 46m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
     },
     {
       "id": "gh300-content-exclusions-app-cli",
@@ -120527,6 +120530,510 @@
         "AB-900"
       ],
       "notes": "Current course identity and introductory design scope only. Supplemental to AB-900, not a replacement for the Microsoft 365 objects, governance, security or administration blueprint."
+    },
+    {
+      "id": "az-900-microsoft-video-course",
+      "title": "AZ-900: Azure Fundamentals",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTd6H2vpsvm_kBSMsMw9EMUL",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AZ-900"
+      ],
+      "notes": "Public Microsoft Learn playlist, 6 listed videos, about 3h 17m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "dp-900-microsoft-video-course",
+      "title": "DP-900: Introduction to Microsoft Azure Data",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTd08elvYd64tkU8t2FG4OCH",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "DP-900"
+      ],
+      "notes": "Public Microsoft Learn playlist, 7 listed videos, about 2h 57m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "pl-900-microsoft-video-course",
+      "title": "PL-900: Introduction to Microsoft Power Platform",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTeVkJd-cWmfc85mPAd155Wv",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "PL-900"
+      ],
+      "notes": "Public Microsoft Learn playlist, 6 listed videos, about 6h 06m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "sc-900-microsoft-video-course",
+      "title": "SC-900: Microsoft Security, Compliance, and Identity Fundamentals",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTc3cKjd28NUDFPrV4QcfxH5",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "SC-900"
+      ],
+      "notes": "Public Microsoft Learn playlist, 9 listed videos, about 3h 53m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "ms-4017-microsoft-video-course",
+      "title": "MS-4017: Manage and extend Microsoft 365 Copilot",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTdFG467OUbohH4o1cXBzq8d",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-900"
+      ],
+      "notes": "Public Microsoft Learn playlist, 8 listed videos, about 2h 09m at 1× (sum of listed durations, checked 2027-01-02). Copilot administration, data security, Zero Trust and extensibility. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "md-4011-microsoft-video-course",
+      "title": "MD-4011: Enhance Endpoint Security with Microsoft Intune and Microsoft Copilot for Security",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTfA13vz17mztHeqoe-HMBUU",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "MD-102"
+      ],
+      "notes": "Public Microsoft Learn playlist, 6 listed videos, about 1h 25m at 1× (sum of listed durations, checked 2027-01-02). Intune endpoint security, with Security Copilot as adjacent context. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "ab-730-microsoft-video-course",
+      "title": "AB-730: Transform business workflows with generative AI",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTcNsAc1UVm34FWdt-XNH_1r",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-730"
+      ],
+      "notes": "Public Microsoft Learn playlist, 7 listed videos, about 2h 49m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "ms-4004-microsoft-video-course",
+      "title": "MS-4004: Empower your workforce with Microsoft 365 Copilot Use Cases",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTdi0T1CTSr_DiNRMckhH9Se",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-730"
+      ],
+      "notes": "Public Microsoft Learn playlist, 10 listed videos, about 9h 34m at 1× (sum of listed durations, checked 2027-01-02). Examples of Copilot use across business functions. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "ms-4018-microsoft-video-course",
+      "title": "MS-4018: Draft, analyze, and present with Microsoft 365 Copilot",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTeNbUziFM7NnhLjOlFfP__F",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-730"
+      ],
+      "notes": "Public Microsoft Learn playlist, 8 listed videos, about 4h 46m at 1× (sum of listed durations, checked 2027-01-02). Copilot chat, presentations, documents, meetings and other productivity scenarios. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "ms-4019-microsoft-video-course",
+      "title": "MS-4019: Transform your everyday business processes with agents",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTcbWia2_znX3a-MA92k8VgR",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-730"
+      ],
+      "notes": "Public Microsoft Learn playlist, 7 listed videos, about 1h 08m at 1× (sum of listed durations, checked 2027-01-02). Prebuilt agents, building and managing agents, sharing and use. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "ms-4023-microsoft-video-course",
+      "title": "MS-4023: Explore Microsoft 365 Copilot Chat",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTdeR1auLJEeP3EwI7oK51iO",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-730"
+      ],
+      "notes": "Public Microsoft Learn playlist, 2 listed videos, about 1h 17m at 1× (sum of listed durations, checked 2027-01-02). Copilot Chat introduction and practical use. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "dp-3029-microsoft-video-course",
+      "title": "DP-3029: Work smarter with Copilot in Microsoft Fabric",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTejiHtEfe2g8lq9fnrP7jwN",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "DP-600"
+      ],
+      "notes": "Public Microsoft Learn playlist, 9 listed videos, about 2h 13m at 1× (sum of listed durations, checked 2027-01-02). Fabric Copilot scenarios for Power BI, warehouse, and engineering; check tenant capacity and licensing. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "ms-4010-microsoft-video-course",
+      "title": "MS-4010: Extend Microsoft 365 Copilot with declarative agents by using Visual Studio Code",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTdTmG2cqBvSbxPbBx5fGo11",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-620"
+      ],
+      "notes": "Public Microsoft Learn playlist, 9 listed videos, about 2h 28m at 1× (sum of listed durations, checked 2027-01-02). Declarative agents, plugins, connectors and VS Code development; verify current tooling. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "ai-3016-microsoft-video-course",
+      "title": "AI-3016: Develop generative AI apps in Azure AI Foundry portal",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTcDyFifvvqrn4A_07BTK-oF",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AI-103"
+      ],
+      "notes": "Public Microsoft Learn playlist, 7 listed videos, about 3h 45m at 1× (sum of listed durations, checked 2027-01-02). Foundry model deployment and generative AI application concepts; older Azure AI Studio and Prompt Flow terminology is not evidence of current API or objective coverage. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "ai-3017-microsoft-video-course",
+      "title": "AI-3017: AI for business leaders",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTd_EipFhBJxfvnSDbJENCz6",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-731"
+      ],
+      "notes": "Public Microsoft Learn playlist, 10 listed videos, about 1h 59m at 1× (sum of listed durations, checked 2027-01-02). Business leadership and Microsoft AI use cases across industries. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "dp-605-microsoft-video-course",
+      "title": "DP-605: Develop dynamic reports with Microsoft Power BI",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTe-wUgN0tUozAs2nrn5DJQN",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "PL-300"
+      ],
+      "notes": "Public Microsoft Learn playlist, 7 listed videos, about 3h 39m at 1× (sum of listed durations, checked 2027-01-02). Power Query, modeling, DAX, report building and Power BI service. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "dp-300-microsoft-video-course",
+      "title": "DP-300: Administering Microsoft Azure SQL Solutions",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTfZ2BSgtbYV9pgmE4OpiRAa",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "DP-300"
+      ],
+      "notes": "Public Microsoft Learn playlist, 16 listed videos, about 12h 19m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "dp-700-microsoft-video-course",
+      "title": "DP-700: Microsoft Fabric Data Engineer",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTca_uWOeM4HdzVEiRIW_oGv",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "DP-700"
+      ],
+      "notes": "Public Microsoft Learn playlist, 20 listed videos, about 9h 33m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "ai-3026-microsoft-video-course",
+      "title": "AI-3026: Develop AI agents on Azure",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTd9_qEnUZSUfxWSSpRwqXjk",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AI-103"
+      ],
+      "notes": "Public Microsoft Learn playlist, 8 listed videos, about 2h 27m at 1× (sum of listed durations, checked 2027-01-02). Agents, custom tools, Semantic Kernel and multi-agent orchestration; check current SDK and service changes. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "dp-3001-microsoft-video-course",
+      "title": "DP-3001: Migrate SQL Server workload to Azure SQL Database",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTe4VRTrdH0FAPBcQjQeCszV",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "DP-300"
+      ],
+      "notes": "Public Microsoft Learn playlist, 8 listed videos, about 3h 37m at 1× (sum of listed durations, checked 2027-01-02). SQL Server migration options and post-migration tasks. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "sc-100-microsoft-video-course",
+      "title": "SC-100: Microsoft Cybersecurity Architect",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTfRZMathQ5fn1akTwV7R3w_",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "SC-100"
+      ],
+      "notes": "Public Microsoft Learn playlist, 27 listed videos, about 6h 15m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "sc-300-microsoft-video-course",
+      "title": "SC-300: Microsoft Identity and Access Administrator",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTf6lWUbZLBNULQ7uVqM5Sad",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "SC-300"
+      ],
+      "notes": "Public Microsoft Learn playlist, 26 listed videos, about 10h 21m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "sc-200-microsoft-video-course",
+      "title": "SC-200: Defend against cyberthreats with Microsoft's security operations platform",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTfSpvU-_iEvLJXiA0EDXkXQ",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "SC-200"
+      ],
+      "notes": "Public Microsoft Learn playlist, 11 listed videos, about 7h 28m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "sc-5002-microsoft-video-course",
+      "title": "SC-5002: Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTcWAMc29mG0QUiI9YMwT6jB",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "SC-500"
+      ],
+      "notes": "Public Microsoft Learn playlist, 9 listed videos, about 2h 54m at 1× (sum of listed durations, checked 2027-01-02). Defender for Cloud regulatory controls, networks and workload security. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "sc-5006-microsoft-video-course",
+      "title": "SC-5006: Get started with Microsoft Copilot for Security",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTfiHTLmqoEbndksKnJynfwR",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "SC-200"
+      ],
+      "notes": "Public Microsoft Learn playlist, 20 listed videos, about 3h 08m at 1× (sum of listed durations, checked 2027-01-02). Security Copilot standalone and security operations scenarios; compare current available features. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "az-104-microsoft-video-course",
+      "title": "AZ-104: Azure Administrator",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTcj4dwEwRHozO3xcxI_UHYG",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AZ-104"
+      ],
+      "notes": "Public Microsoft Learn playlist, 30 listed videos, about 10h 21m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "az-700-microsoft-video-course",
+      "title": "AZ-700: Designing and Implementing Microsoft Azure Networking Solutions",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTdToCofwwCsHyu-PkVztyz7",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AZ-700"
+      ],
+      "notes": "Public Microsoft Learn playlist, 11 listed videos, about 3h 42m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "az-305-microsoft-video-course",
+      "title": "AZ-305: Designing Microsoft Azure Infrastructure Solutions",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTejs0fgXT6HXaj_a_qsUoKa",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AZ-305"
+      ],
+      "notes": "Public Microsoft Learn playlist, 17 listed videos, about 5h 19m at 1× (sum of listed durations, checked 2027-01-02). Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "az-2007-microsoft-video-course",
+      "title": "AZ-2007: Accelerate app development by using GitHub Copilot",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTddVUvFqAzXd2tKR1TLOjCd",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "GH-300"
+      ],
+      "notes": "Public Microsoft Learn playlist, 6 listed videos, about 3h 22m at 1× (sum of listed durations, checked 2027-01-02). GitHub Copilot for coding, documentation, tests and improvements. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "az-2008-microsoft-video-course",
+      "title": "AZ-2008: DevOps Foundations: The Core Principles and Practices",
+      "url": "https://www.youtube.com/playlist?list=PLahhVEj9XNTfLw9oLP-XeTUvw3IknTRwk",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AZ-400"
+      ],
+      "notes": "Public Microsoft Learn playlist, 6 listed videos, about 1h 44m at 1× (sum of listed durations, checked 2027-01-02). DevOps planning, development, delivery and operations. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "prep-ai-200-microsoft-video-series",
+      "title": "Preparing for the AI-200 Exam",
+      "url": "https://www.youtube.com/playlist?list=PLZYrjOoyXM30",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AI-200"
+      ],
+      "notes": "Public Microsoft Learn playlist, 4 listed videos, about 28m at 1× (sum of listed durations, checked 2027-01-02). Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "prep-sc-401-microsoft-video-series",
+      "title": "Preparing for the SC-401 Exam",
+      "url": "https://www.youtube.com/playlist?list=PLPeFHERPlUUU",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "SC-401"
+      ],
+      "notes": "Public Microsoft Learn playlist, 1 listed videos, about 52m at 1× (sum of listed durations, checked 2027-01-02). Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "prep-ai-103-microsoft-video-series",
+      "title": "Preparing for the AI-103 Exam",
+      "url": "https://www.youtube.com/playlist?list=PLPeyjdVd6jr8",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AI-103"
+      ],
+      "notes": "Public Microsoft Learn playlist, 1 listed videos, about 41m at 1× (sum of listed durations, checked 2027-01-02). Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "prep-ab-731-microsoft-video-series",
+      "title": "Preparing for the AB-731 Exam",
+      "url": "https://www.youtube.com/playlist?list=PLA8r8UcO-O2o",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-731"
+      ],
+      "notes": "Public Microsoft Learn playlist, 1 listed videos, about 39m at 1× (sum of listed durations, checked 2027-01-02). Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "prep-ab-730-microsoft-video-series",
+      "title": "Preparing for the AB-730 Exam",
+      "url": "https://www.youtube.com/playlist?list=PLd_Ip4p8AXyM",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "AB-730"
+      ],
+      "notes": "Public Microsoft Learn playlist, 1 listed videos, about 21m at 1× (sum of listed durations, checked 2027-01-02). Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
+    },
+    {
+      "id": "prep-dp-600-microsoft-video-series",
+      "title": "Preparing for the DP-600 Exam",
+      "url": "https://www.youtube.com/playlist?list=PLf0qzNH-mTlk",
+      "publisher": "Microsoft Learn",
+      "authority_class": 3,
+      "source_type": "official-training",
+      "access_model": "public",
+      "last_checked": "2027-01-02",
+      "supported_exams": [
+        "DP-600"
+      ],
+      "notes": "Public Microsoft Learn playlist, 3 listed videos, about 46m at 1× (sum of listed durations, checked 2027-01-02). Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed."
     }
   ]
 }

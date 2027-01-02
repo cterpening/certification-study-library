@@ -726,6 +726,8 @@ If an application remains unavailable, compare the compliance result with the ac
 
 ## Places to learn
 
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [MD-4011: Enhance Endpoint Security with Microsoft Intune and Microsoft Copilot for Security](https://www.youtube.com/playlist?list=PLahhVEj9XNTfA13vz17mztHeqoe-HMBUU) is a free public playlist: 6 listed videos, about **1h 25m** at normal speed. Intune endpoint security, with Security Copilot as adjacent context. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** Select an endpoint observation, identify the read permission required and define a measurable result before proposing an automated change. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Automate and optimize endpoint management using Microsoft Intune](https://learn.microsoft.com/en-us/training/paths/automate-optimize-endpoint-management-intune/)
 
 ### October 28 learning route and evidence task

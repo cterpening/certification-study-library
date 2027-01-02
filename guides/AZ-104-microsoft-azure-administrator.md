@@ -857,6 +857,8 @@ Write a row for each connection with the source and destination addresses, both 
 
 ## Places to learn
 
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [AZ-104: Azure Administrator](https://www.youtube.com/playlist?list=PLahhVEj9XNTcj4dwEwRHozO3xcxI_UHYG) is a free public playlist: 30 listed videos, about **10h 21m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** Predict how a tagging policy treats a resource at the assignment scope, then distinguish an existing-resource check from the result of a new deployment. About 30 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Lab 02b - Manage Governance via Azure Policy](https://microsoftlearning.github.io/AZ-104-MicrosoftAzureAdministrator/Instructions/Labs/LAB_02b-Manage_Governance_via_Azure_Policy.html)
 
 This is a curated starting set, not a complete list. Do **not** consume every resource. Pick one structured spine, use documentation for weak objectives, do the labs, and add one assessment source. Time estimates are planning ranges, not guarantees; playback speed, prior experience, exercises, lab cleanup, and vendor changes matter. Verify the current blueprint before buying or starting a course.

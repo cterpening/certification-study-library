@@ -595,6 +595,8 @@ Stage the full batch under a stable source identifier. For this insert-only exer
 
 ## Places to learn
 
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [DP-700: Microsoft Fabric Data Engineer](https://www.youtube.com/playlist?list=PLahhVEj9XNTca_uWOeM4HdzVEiRIW_oGv) is a free public playlist: 20 listed videos, about **9h 33m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
 - [Microsoft Fabric lakehouses](https://www.linkedin.com/pulse/lakehouse-microsoft-fabric-michael-lively-wvtqc) — Follow data from ingestion to a Delta table and explain where Spark and pipeline orchestration fit.

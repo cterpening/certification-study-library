@@ -908,6 +908,8 @@ Draw columns for event ID, transaction result, stored balance and broker settlem
 
 ## Places to learn
 
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [AZ-305: Designing Microsoft Azure Infrastructure Solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTejs0fgXT6HXaj_a_qsUoKa) is a free public playlist: 17 listed videos, about **5h 19m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** For one critical flow, document a dependency failure, its observable signal, the design mitigation and the residual risk. About 25–40 minutes to read the method and draft a failure-mode worksheet for one critical flow (editorial estimate). [Architecture strategies for performing failure mode analysis](https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis)
 
 This is a curated starting set, not a complete list. Do **not** consume every resource. Pick one structured spine, use documentation and architecture case studies for weak objectives, complete design/lab work, and add one assessment source. Time estimates are planning ranges, not guarantees; playback speed, prior Azure experience, exercises, lab cleanup, and vendor changes matter. Verify the current blueprint before buying or starting a course.

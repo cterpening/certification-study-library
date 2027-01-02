@@ -1954,6 +1954,8 @@ If a candidate still fails, compare its explanation with the calculation. A corr
 
 ## Places to learn
 
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [AZ-2007: Accelerate app development by using GitHub Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTddVUvFqAzXd2tKR1TLOjCd) is a free public playlist: 6 listed videos, about **3h 22m** at normal speed. GitHub Copilot for coding, documentation, tests and improvements. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 ### Targeted blog reading
 
 | Article | Author and date | Learning task and limits |
@@ -1974,7 +1976,7 @@ This is a curated starting point, not a complete list, and it is not meant to be
 | [Microsoft Learn — GitHub Copilot Part 1](https://learn.microsoft.com/en-us/training/paths/copilot/) and [Part 2](https://learn.microsoft.com/en-us/training/paths/gh-copilot-2/) | Free | About 10–14 hours | Official starting point and objective-aligned modules |
 | [GH-300 Practice Assessment on Microsoft AI Skills Navigator](https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-4c64d19db13165eac18cad5752c633df55b338447ba755c04781b777c36a796d) | Free; sign-in required | About 1–2 hours for an attempt and review | Repeatable official readiness check with rationales and learning links; start here before buying another assessment |
 | [Microsoft Partner Skilling Hub — LevelUp GH-300](https://www.skilling-hub.com/en-US/listing/o::levelup::1776161) | Partner login required | 10 hours | No additional cost for eligible Microsoft partners; use a work account associated with the partner organization |
-| [Microsoft Learn GH-300 video course](https://www.youtube.com/playlist?list=PLahhVEj9XNTd8lE7clFGR1el35zaBmJbS) | Free | About 5–7 hours | Official instructor-led reinforcement for visual learners |
+| [Microsoft Learn GH-300: GitHub Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTd8lE7clFGR1el35zaBmJbS) | Free public video playlist | About 4h 04m; 6 listed videos (January 2, 2027) | Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed. |
 | [Microsoft Reactor — Secure by Design: Building Security into Every Commit with GitHub Copilot](https://www.youtube.com/watch?v=DyGumvvyYy8) | Free | 1 hour | Current first-party related depth for secure Copilot-assisted development and validation; not an end-to-end GH-300 course |
 | GitHub Skills: [Getting started](https://github.com/skills/getting-started-with-github-copilot) | Free account; Copilot access may be required | About 1–2 hours with setup and notes (editorial estimate) | Initial repository exercise; verify current account and feature requirements |
 | GitHub Skills: [Customize Copilot](https://github.com/skills/customize-your-github-copilot-experience) | Public reading; account/Copilot access for execution | Less than 30 minutes (publisher estimate), plus setup | Instructions, skills and custom-agent practice; no workflow executed in this refresh |

@@ -694,6 +694,8 @@ First match the request time, user, client and target resource. Then inspect the
 
 ## Places to learn
 
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [MS-4017: Manage and extend Microsoft 365 Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTdFG467OUbohH4o1cXBzq8d) is a free public playlist: 8 listed videos, about **2h 09m** at normal speed. Copilot administration, data security, Zero Trust and extensibility. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Supplemental Microsoft Learn video course (checked January 2, 2027).** [MS-4014 — Build a foundation to extend Microsoft 365 Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTfUmu0lwyvSfU8I4oJRwhne) is a free, public playlist from Microsoft Learn. 6 videos including the preview, about **2h 41m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Agent fundamentals, tool and service selection, and solution design. Supporting agent concepts, not AB-900 administration coverage or a separate certification exam. The [current MS-4014 course page](https://learn.microsoft.com/en-us/training/courses/ms-4014) calls the course Introduction to building AI agents. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.

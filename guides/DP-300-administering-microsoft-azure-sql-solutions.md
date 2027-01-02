@@ -1143,6 +1143,10 @@ Use **copy** for the first team. A completed copy leaves the source database in 
 
 ## Places to learn
 
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [DP-3001: Migrate SQL Server workload to Azure SQL Database](https://www.youtube.com/playlist?list=PLahhVEj9XNTe4VRTrdH0FAPBcQjQeCszV) is a free public playlist: 8 listed videos, about **3h 37m** at normal speed. SQL Server migration options and post-migration tasks. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [DP-300: Administering Microsoft Azure SQL Solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTfZ2BSgtbYV9pgmE4OpiRAa) is a free public playlist: 16 listed videos, about **12h 19m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** Use one database workload to identify which administrative tasks remain with the team on a SQL Server VM and which change for a managed Azure SQL service. 4 days of instructor-led training (publisher listing); provider scheduling and fees vary. [Implement scalable database solutions using Azure SQL](https://learn.microsoft.com/en-us/training/courses/dp-300t00)
 
 ### October 28 learning route and evidence task

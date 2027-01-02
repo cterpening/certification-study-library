@@ -587,6 +587,10 @@ Use the table to write one sentence on adoption, one on outcomes and one on unce
 
 ## Places to learn
 
+**Exam-preparation series (Microsoft Learn; checked January 2, 2027).** [Preparing for the AB-731 Exam](https://www.youtube.com/playlist?list=PLA8r8UcO-O2o) is a free public playlist: 1 listed video, about **39m** at normal speed. Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [AI-3017: AI for business leaders](https://www.youtube.com/playlist?list=PLahhVEj9XNTd_EipFhBJxfvnSDbJENCz6) is a free public playlist: 10 listed videos, about **1h 59m** at normal speed. Business leadership and Microsoft AI use cases across industries. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** Pick a business problem and define a baseline, outcome measure and owner before estimating return on investment. 3 minutes for the unit (publisher page). [Business strategy](https://learn.microsoft.com/en-us/training/modules/create-business-value/2-business-strategy)
 
 This is not a complete list and is not meant to be consumed in full. Choose one primary route, build the decision artifacts and labs, and add another resource only when it closes a measured gap.

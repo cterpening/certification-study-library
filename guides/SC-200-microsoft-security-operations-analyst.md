@@ -882,6 +882,10 @@ Now remove the 24 source events from the worksheet. The earlier diagnosis no lon
 
 ## Places to learn
 
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [SC-5006: Get started with Microsoft Copilot for Security](https://www.youtube.com/playlist?list=PLahhVEj9XNTfiHTLmqoEbndksKnJynfwR) is a free public playlist: 20 listed videos, about **3h 08m** at normal speed. Security Copilot standalone and security operations scenarios; compare current available features. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [SC-200: Defend against cyberthreats with Microsoft's security operations platform](https://www.youtube.com/playlist?list=PLahhVEj9XNTfSpvU-_iEvLJXiA0EDXkXQ) is a free public playlist: 11 listed videos, about **7h 28m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** Use two small, synthetic event tables to reason through a time filter and join key; predict how repeating a key could inflate a result count. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate for this exercise only). [Create queries for Microsoft Sentinel using Kusto Query Language (KQL)](https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/)
 
 This is a curated starting point, not a complete list. Do **not** try to consume every resource. Pick a primary path that fits how you learn, use documentation and labs for weak areas, and use assessments to decide what to revisit. Verify every course against the October 21, 2026 blueprint—especially data-lake tiers/jobs, Sentinel Graph, agentic investigation, embedded Security Copilot, and Sentinel MCP Server.

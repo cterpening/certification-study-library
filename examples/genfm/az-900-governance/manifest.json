@@ -4,10 +4,10 @@
   "exam_code": "AZ-900",
   "content_status": "ai-generated-draft",
   "package_path": "examples/study-packs/az-900-governance",
-  "package_manifest_sha256": "fc66db38e48a2a22c775899f1025be6947ce8f537d2234c7c1a790c22cbdd153",
+  "package_manifest_sha256": "71b15aa83121c42774327089fc94472850260bf0ff1ec97e6d76a9e012c1abde",
   "hash_normalization": "UTF-8 text; CRLF/CR normalized to LF",
   "artifacts": {
     "instructions.txt": "5ce58a2aa616318a0db9ad7af049b61c3b483c47307f526a41d54249598b534b",
-    "source.txt": "786d02ceaeef7a7021db42c189f1bdde845e9ba726bb1241b285176948abfe47"
+    "source.txt": "bf84d15334680159c71188b436aef5af2ed0af05524c2ead24beb1f30828fcb0"
   }
 }

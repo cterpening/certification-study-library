@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "episode.mp3",
   "mp3_sha256": "900376f9eef48300a7447e9ca64b68738e9782ea9e50ba399657a72b95f611be",
-  "package_manifest_sha256": "27bc3eaffe4a4a48502bc73dbf20e82f40399d2a674f00eaede28b8b48bf63af",
+  "package_manifest_sha256": "101dea3bc1feb97450683dd52a266378c06a147463973514a84d8fcc06295c7d",
   "script_sha256": "6de74c826eb667126c7e4707265c68656ddd92583de35e010a4dbd7bcbbcdcc6",
   "transcript_sha256": "cc0ed9c8fd1947b5a3abfcacddbf8e467e6e608095ced5ad4e737b7fc931aa97",
   "duration_seconds": 703.2338,
@@ -92,8 +92,8 @@
   },
   "catalog_reconciliation": {
     "date": "2027-01-02",
-    "original_package_manifest_sha256": "683687139491084fdcf22aad457924b50581ae526aafabbb14bdbcd348005230",
-    "scope": "January 2 Microsoft Learn video resource links and catalog metadata only. Exact study artifacts, regenerated script and transcript, and MP3/audio-check hashes verified unchanged; no new listening or human review."
+    "original_package_manifest_sha256": "27bc3eaffe4a4a48502bc73dbf20e82f40399d2a674f00eaede28b8b48bf63af",
+    "scope": "January 2 expanded Microsoft Learn video directory resource links and catalog metadata only. Exact study artifacts, regenerated script and transcript, and MP3/audio-check hashes verified unchanged; no new listening or human review."
   },
   "az401_catalog_reconciliation": {
     "date": "2026-12-30",
