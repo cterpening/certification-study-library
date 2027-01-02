@@ -918,6 +918,8 @@ Suppose the direct query now returns an authoritative **NXDOMAIN** for the priva
 
 ## Places to learn
 
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [AZ-700: Designing and Implementing Microsoft Azure Networking Solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTdToCofwwCsHyu-PkVztyz7) is a free public playlist: 11 listed videos, about **3h 42m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** Sketch the private zone and linked virtual network, then predict which DNS record auto-registration should create and where name resolution can be tested. About 25 minutes for the exercise (publisher estimate); provisioning or setup can add time. [M01 - Unit 6 Configure DNS settings in Azure](https://microsoftlearning.github.io/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions/Instructions/Exercises/M01-Unit%206%20Configure%20DNS%20settings%20in%20Azure.html)
 
 This is a curated starting set, not a complete list. Do **not** consume every resource. Pick one structured spine, use current documentation for weak objectives, build and break the labs, and add one assessment source. Time estimates are planning ranges, not guarantees; playback speed, prior networking experience, gateway deployment time, exercises, cleanup, and vendor changes matter. Verify the current blueprint before buying or starting a course.

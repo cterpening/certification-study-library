@@ -62,6 +62,94 @@ Third-party resources are evaluated individually. A trustworthy marketplace can 
 | [Terraform documentation](https://developer.hashicorp.com/terraform/docs) | Free | Current Terraform language, CLI, state, module, provider, and HCP Terraform behavior; authoritative for technical details |
 | [HashiCorp YouTube](https://www.youtube.com/@HashiCorp) | Free | First-party product explanations and demonstrations; choose current Terraform and HCP Terraform sessions by objective gap |
 
+## Microsoft Learn video courses: verified index
+
+**Checked January 2, 2027.** The [official course-video directory](https://learn.microsoft.com/en-us/training/course-videos-on-shows) and the [Microsoft Learn playlist channel](https://www.youtube.com/@MicrosoftLearn/playlists) are the discovery sources. There are 56 verified public playlists in this curated index, including 633 listed video entries and about 262 hours of listed playback; videos can overlap and lab/review time is additional. Fifty playlists (about 221 hours) link to current guide resource sections. The rest are standalone or historical training. This is not an exhaustive inventory of all channel uploads or a recommendation to watch everything. Metadata and episode titles were checked; complete objective coverage, technical accuracy and playback have not been assessed.
+
+The directory’s older AI-900 shortcut currently resolves to a playlist titled AI-901; it is listed once under AI-901. The MS-4007 shortcut did not resolve to a course playlist and is not listed.
+
+### Exam-aligned courses
+
+| Course or series | Videos | Approx. runtime | Relevant guide |
+|---|---:|---:|---|
+| [AB-100 — Architecting agentic AI business solutions](https://www.youtube.com/playlist?list=PLWkuMDqdJEw4) | 16 | 9h 27m | [AB-100](../guides/AB-100-agentic-ai-business-solutions-architect.md#places-to-learn) |
+| [AB-730: Transform business workflows with generative AI](https://www.youtube.com/playlist?list=PLahhVEj9XNTcNsAc1UVm34FWdt-XNH_1r) | 7 | 2h 49m | [AB-730](../guides/AB-730-ai-business-professional.md#places-to-learn) |
+| [AI-103 — Develop AI apps and agents on Azure](https://www.youtube.com/playlist?list=PLWGIg_TYLeEQ) | 27 | 10h 54m | [AI-103](../guides/AI-103-developing-ai-apps-and-agents-on-azure.md#places-to-learn) |
+| [AI-300 — Operationalize machine learning and generative AI solutions](https://www.youtube.com/playlist?list=PLDU7NmoNBJ0Y) | 16 | 6h 25m | [AI-300](../guides/AI-300-operationalizing-machine-learning-generative-ai-solutions.md#places-to-learn) |
+| [AI-901: Introduction to AI in Azure](https://www.youtube.com/playlist?list=PLahhVEj9XNTfH73kzXxgQe8_hiOmH_foL) | 15 | 5h 58m | [AI-901](../guides/AI-901-microsoft-azure-ai-fundamentals.md#places-to-learn) |
+| [AZ-104: Azure Administrator](https://www.youtube.com/playlist?list=PLahhVEj9XNTcj4dwEwRHozO3xcxI_UHYG) | 30 | 10h 21m | [AZ-104](../guides/AZ-104-microsoft-azure-administrator.md#places-to-learn) |
+| [AZ-305: Designing Microsoft Azure Infrastructure Solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTejs0fgXT6HXaj_a_qsUoKa) | 17 | 5h 19m | [AZ-305](../guides/AZ-305-designing-microsoft-azure-infrastructure-solutions.md#places-to-learn) |
+| [AZ-400: Design and Implement Microsoft DevOps solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTeMSRsxaQcegvIC4Mh4dI6p) | 26 | 4h 47m | [AZ-400](../guides/AZ-400-designing-implementing-microsoft-devops-solutions.md#places-to-learn) |
+| [AZ-700: Designing and Implementing Microsoft Azure Networking Solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTdToCofwwCsHyu-PkVztyz7) | 11 | 3h 42m | [AZ-700](../guides/AZ-700-designing-implementing-azure-networking-solutions.md#places-to-learn) |
+| [AZ-900: Azure Fundamentals](https://www.youtube.com/playlist?list=PLahhVEj9XNTd6H2vpsvm_kBSMsMw9EMUL) | 6 | 3h 17m | [AZ-900](../guides/AZ-900-microsoft-azure-fundamentals.md#places-to-learn) |
+| [DP-300: Administering Microsoft Azure SQL Solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTfZ2BSgtbYV9pgmE4OpiRAa) | 16 | 12h 19m | [DP-300](../guides/DP-300-administering-microsoft-azure-sql-solutions.md#places-to-learn) |
+| [DP-600: Implement analytics solutions using Microsoft Fabric](https://www.youtube.com/playlist?list=PLahhVEj9XNTeEjJRYvYa3qJx9iS2RA2dT) | 22 | 8h 50m | [DP-600](../guides/DP-600-implementing-analytics-solutions-microsoft-fabric.md#places-to-learn) |
+| [DP-700: Microsoft Fabric Data Engineer](https://www.youtube.com/playlist?list=PLahhVEj9XNTca_uWOeM4HdzVEiRIW_oGv) | 20 | 9h 33m | [DP-700](../guides/DP-700-implementing-data-engineering-solutions-microsoft-fabric.md#places-to-learn) |
+| [DP-900: Introduction to Microsoft Azure Data](https://www.youtube.com/playlist?list=PLahhVEj9XNTd08elvYd64tkU8t2FG4OCH) | 7 | 2h 57m | [DP-900](../guides/DP-900-microsoft-azure-data-fundamentals.md#places-to-learn) |
+| [GH-200: Automate your workflow with GitHub Actions](https://www.youtube.com/playlist?list=PLahhVEj9XNTd5N_seZDoRXVIn6N1qAp-_) | 6 | 3h 44m | [GH-200](../guides/GH-200-github-actions.md#places-to-learn) |
+| [GH-300: GitHub Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTd8lE7clFGR1el35zaBmJbS) | 6 | 4h 04m | [GH-300](../guides/GH-300-github-copilot.md#places-to-learn) |
+| [GH-500: GitHub Advanced Security](https://www.youtube.com/playlist?list=PLahhVEj9XNTcJZjBU671JAiX8St3CV5dA) | 6 | 2h 41m | [GH-500](../guides/GH-500-github-advanced-security.md#places-to-learn) |
+| [GH-900: GitHub Foundations](https://www.youtube.com/playlist?list=PLahhVEj9XNTf5iQVK_80RdvTju7ov6RYy) | 10 | 4h 46m | [GH-900](../guides/GH-900-github-foundations.md#places-to-learn) |
+| [PL-300: Microsoft Power BI Data Analyst](https://www.youtube.com/playlist?list=PLahhVEj9XNTdg4FnhAo_OQ-bSDd86VBcH) | 20 | 3h 27m | [PL-300](../guides/PL-300-microsoft-power-bi-data-analyst.md#places-to-learn) |
+| [PL-900: Introduction to Microsoft Power Platform](https://www.youtube.com/playlist?list=PLahhVEj9XNTeVkJd-cWmfc85mPAd155Wv) | 6 | 6h 06m | [PL-900](../guides/PL-900-microsoft-power-platform-fundamentals.md#places-to-learn) |
+| [SC-100: Microsoft Cybersecurity Architect](https://www.youtube.com/playlist?list=PLahhVEj9XNTfRZMathQ5fn1akTwV7R3w_) | 27 | 6h 15m | [SC-100](../guides/SC-100-microsoft-cybersecurity-architect.md#places-to-learn) |
+| [SC-200: Defend against cyberthreats with Microsoft's security operations platform](https://www.youtube.com/playlist?list=PLahhVEj9XNTfSpvU-_iEvLJXiA0EDXkXQ) | 11 | 7h 28m | [SC-200](../guides/SC-200-microsoft-security-operations-analyst.md#places-to-learn) |
+| [SC-300: Microsoft Identity and Access Administrator](https://www.youtube.com/playlist?list=PLahhVEj9XNTf6lWUbZLBNULQ7uVqM5Sad) | 26 | 10h 21m | [SC-300](../guides/SC-300-microsoft-identity-access-administrator.md#places-to-learn) |
+| [SC-401: Protect sensitive information with Microsoft Purview in the AI era](https://www.youtube.com/playlist?list=PLahhVEj9XNTfJjEN8nVgE812xSWKXny7q) | 16 | 8h 32m | [SC-401](../guides/SC-401-administering-information-security-microsoft-365.md#places-to-learn) |
+| [SC-900: Microsoft Security, Compliance, and Identity Fundamentals](https://www.youtube.com/playlist?list=PLahhVEj9XNTc3cKjd28NUDFPrV4QcfxH5) | 9 | 3h 53m | [SC-900](../guides/SC-900-microsoft-security-compliance-identity-fundamentals.md#places-to-learn) |
+
+### Short exam-preparation series
+
+| Course or series | Videos | Approx. runtime | Relevant guide |
+|---|---:|---:|---|
+| [Preparing for the AB-730 Exam](https://www.youtube.com/playlist?list=PLd_Ip4p8AXyM) | 1 | 21m | [AB-730](../guides/AB-730-ai-business-professional.md#places-to-learn) |
+| [Preparing for the AB-731 Exam](https://www.youtube.com/playlist?list=PLA8r8UcO-O2o) | 1 | 39m | [AB-731](../guides/AB-731-ai-transformation-leader.md#places-to-learn) |
+| [Preparing for the AI-103 Exam](https://www.youtube.com/playlist?list=PLPeyjdVd6jr8) | 1 | 41m | [AI-103](../guides/AI-103-developing-ai-apps-and-agents-on-azure.md#places-to-learn) |
+| [Preparing for the AI-200 Exam](https://www.youtube.com/playlist?list=PLZYrjOoyXM30) | 4 | 28m | [AI-200](../guides/AI-200-developing-ai-cloud-solutions-on-azure.md#places-to-learn) |
+| [Preparing for the DP-600 Exam](https://www.youtube.com/playlist?list=PLf0qzNH-mTlk) | 3 | 46m | [DP-600](../guides/DP-600-implementing-analytics-solutions-microsoft-fabric.md#places-to-learn) |
+| [Preparing for the SC-401 Exam](https://www.youtube.com/playlist?list=PLPeFHERPlUUU) | 1 | 52m | [SC-401](../guides/SC-401-administering-information-security-microsoft-365.md#places-to-learn) |
+
+### Supplemental and standalone courses
+
+These course codes are not certification exam codes. Use only the relevant subset of material; tooling and course titles may have changed.
+
+| Course or series | Videos | Approx. runtime | Relevant guide |
+|---|---:|---:|---|
+| [DP-3011: Implementing a Data Analytics Solution with Azure Databricks](https://www.youtube.com/playlist?list=PLahhVEj9XNTe88VlDh8G-rU6wHoBSKjAk) | 9 | 2h 41m | Standalone training |
+| [AI-3016: Develop generative AI apps in Azure AI Foundry portal](https://www.youtube.com/playlist?list=PLahhVEj9XNTcDyFifvvqrn4A_07BTK-oF) | 7 | 3h 45m | [AI-103](../guides/AI-103-developing-ai-apps-and-agents-on-azure.md#places-to-learn) |
+| [AI-3017: AI for business leaders](https://www.youtube.com/playlist?list=PLahhVEj9XNTd_EipFhBJxfvnSDbJENCz6) | 10 | 1h 59m | [AB-731](../guides/AB-731-ai-transformation-leader.md#places-to-learn) |
+| [AI-3026: Develop AI agents on Azure](https://www.youtube.com/playlist?list=PLahhVEj9XNTd9_qEnUZSUfxWSSpRwqXjk) | 8 | 2h 27m | [AI-103](../guides/AI-103-developing-ai-apps-and-agents-on-azure.md#places-to-learn) |
+| [AZ-2007: Accelerate app development by using GitHub Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTddVUvFqAzXd2tKR1TLOjCd) | 6 | 3h 22m | [GH-300](../guides/GH-300-github-copilot.md#places-to-learn) |
+| [AZ-2008: DevOps Foundations: The Core Principles and Practices](https://www.youtube.com/playlist?list=PLahhVEj9XNTfLw9oLP-XeTUvw3IknTRwk) | 6 | 1h 44m | [AZ-400](../guides/AZ-400-designing-implementing-microsoft-devops-solutions.md#places-to-learn) |
+| [DP-3001: Migrate SQL Server workload to Azure SQL Database](https://www.youtube.com/playlist?list=PLahhVEj9XNTe4VRTrdH0FAPBcQjQeCszV) | 8 | 3h 37m | [DP-300](../guides/DP-300-administering-microsoft-azure-sql-solutions.md#places-to-learn) |
+| [DP-3029: Work smarter with Copilot in Microsoft Fabric](https://www.youtube.com/playlist?list=PLahhVEj9XNTejiHtEfe2g8lq9fnrP7jwN) | 9 | 2h 13m | [DP-600](../guides/DP-600-implementing-analytics-solutions-microsoft-fabric.md#places-to-learn) |
+| [DP-605: Develop dynamic reports with Microsoft Power BI](https://www.youtube.com/playlist?list=PLahhVEj9XNTe-wUgN0tUozAs2nrn5DJQN) | 7 | 3h 39m | [PL-300](../guides/PL-300-microsoft-power-bi-data-analyst.md#places-to-learn) |
+| [MD-4011: Enhance Endpoint Security with Microsoft Intune and Microsoft Copilot for Security](https://www.youtube.com/playlist?list=PLahhVEj9XNTfA13vz17mztHeqoe-HMBUU) | 6 | 1h 25m | [MD-102](../guides/MD-102-managing-securing-microsoft-365-endpoints-intune.md#places-to-learn) |
+| [MS-4004: Empower your workforce with Microsoft 365 Copilot Use Cases](https://www.youtube.com/playlist?list=PLahhVEj9XNTdi0T1CTSr_DiNRMckhH9Se) | 10 | 9h 34m | [AB-730](../guides/AB-730-ai-business-professional.md#places-to-learn) |
+| [MS-4010: Extend Microsoft 365 Copilot with declarative agents by using Visual Studio Code](https://www.youtube.com/playlist?list=PLahhVEj9XNTdTmG2cqBvSbxPbBx5fGo11) | 9 | 2h 28m | [AB-620](../guides/AB-620-designing-building-integrated-ai-agent-solutions.md#places-to-learn) |
+| [MS-4014: Build a foundation to extend Microsoft 365 Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTfUmu0lwyvSfU8I4oJRwhne) | 6 | 2h 41m | [AB-900](../guides/AB-900-microsoft-365-copilot-agent-administration-fundamentals.md#places-to-learn) |
+| [MS-4017: Manage and extend Microsoft 365 Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTdFG467OUbohH4o1cXBzq8d) | 8 | 2h 09m | [AB-900](../guides/AB-900-microsoft-365-copilot-agent-administration-fundamentals.md#places-to-learn) |
+| [MS-4018: Draft, analyze, and present with Microsoft 365 Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTeNbUziFM7NnhLjOlFfP__F) | 8 | 4h 46m | [AB-730](../guides/AB-730-ai-business-professional.md#places-to-learn) |
+| [MS-4019: Transform your everyday business processes with agents](https://www.youtube.com/playlist?list=PLahhVEj9XNTcbWia2_znX3a-MA92k8VgR) | 7 | 1h 08m | [AB-730](../guides/AB-730-ai-business-professional.md#places-to-learn) |
+| [MS-4023: Explore Microsoft 365 Copilot Chat](https://www.youtube.com/playlist?list=PLahhVEj9XNTdeR1auLJEeP3EwI7oK51iO) | 2 | 1h 17m | [AB-730](../guides/AB-730-ai-business-professional.md#places-to-learn) |
+| [PL-7008: Create agents in Microsoft Copilot Studio](https://www.youtube.com/playlist?list=PLahhVEj9XNTfXWCLG1GPVbv5ZTv0-RL0t) | 10 | 5h 07m | [AB-620](../guides/AB-620-designing-building-integrated-ai-agent-solutions.md#places-to-learn) |
+| [SC-5002: Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls](https://www.youtube.com/playlist?list=PLahhVEj9XNTcWAMc29mG0QUiI9YMwT6jB) | 9 | 2h 54m | [SC-500](../guides/SC-500-microsoft-cloud-ai-security-engineer.md#places-to-learn) |
+| [SC-5006: Get started with Microsoft Copilot for Security](https://www.youtube.com/playlist?list=PLahhVEj9XNTfiHTLmqoEbndksKnJynfwR) | 20 | 3h 08m | [SC-200](../guides/SC-200-microsoft-security-operations-analyst.md#places-to-learn) |
+
+### Historical courses for retired exams
+
+These playlists remain publicly available for concept review but do not represent current certification preparation. Do not use an old outline for a successor exam.
+
+| Course or series | Videos | Approx. runtime | Relevant guide |
+|---|---:|---:|---|
+| [AZ-204: Develop Solutions for Microsoft Azure](https://www.youtube.com/playlist?list=PLahhVEj9XNTcQ-rtUyuly3KpWFP9xzp7A) | 29 | 11h 28m | Historical only |
+| [AZ-500: Microsoft Azure Security Technologies](https://www.youtube.com/playlist?list=PLahhVEj9XNTfrVnZaub9jEgN9tmH1T6-r) | 14 | 4h 52m | Historical only |
+| [AZ-800: Administering Windows Server Hybrid Core Infrastructure](https://www.youtube.com/playlist?list=PLahhVEj9XNTfJnf25Je2fJb6lOW2Q8lNP) | 13 | 7h 53m | Historical only |
+| [AZ-801: Configure Windows Server Hybrid Advanced Services](https://www.youtube.com/playlist?list=PLahhVEj9XNTfnww2iaUgom1Na9KyhHUl0) | 11 | 8h 25m | Historical only |
+| [DP-100: Designing and Implementing a Data Science Solution on Azure](https://www.youtube.com/playlist?list=PLahhVEj9XNTdbbqZh4B0lkLqg8aYbDyr9) | 11 | 5h 38m | Historical only |
+
+[Source review and validation notes](https://github.com/cterpening/certification-study-library/blob/main/docs/research/2027-01-02-microsoft-learn-video-directory-review.md).
+
 ## Course and book providers
 
 | Provider | Access | How to use it here |
@@ -89,7 +177,7 @@ This is a curated starting point, not a complete list, and it is not meant to be
 |---|---|---:|---|
 | [Microsoft Learn — GitHub Foundations Part 1](https://learn.microsoft.com/en-us/training/paths/github-foundations/) and [Part 2](https://learn.microsoft.com/en-us/training/paths/github-foundations-2/) | Free | About 12–16 hours | Official starting point and closest match to the January 2026 objectives |
 | [AI Skills Navigator — GH-900 Practice Assessment](https://aiskillsnavigator.microsoft.com/credentials/cert-b1ae9b371a2a7f811842dd9ab465ed04b9fd0cfa83870cec1ab58e789554e422) | Free; sign-in required | About 1–2 hours for an attempt and review (planning estimate) | Current credential page links this official assessment; its questions and launch session were not accessed |
-| [Microsoft Learn GH-900 video course](https://www.youtube.com/playlist?list=PLahhVEj9XNTf5iQVK_80RdvTju7ov6RYy) | Free | About 6–8 hours | Official instructor-led reinforcement for visual learners |
+| [Microsoft Learn GH-900: GitHub Foundations](https://www.youtube.com/playlist?list=PLahhVEj9XNTf5iQVK_80RdvTju7ov6RYy) | Free public video playlist | About 4h 46m; 10 listed videos (January 2, 2027) | Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed. |
 | [Microsoft Reactor — From Git to GitHub Foundations](https://www.youtube.com/watch?v=W86EkkBdquo) | Free | 1 hour | Current first-party orientation covering the path from Git concepts into GitHub; supporting depth rather than an end-to-end GH-900 course |
 | [GitHub Skills — Introduction to GitHub](https://github.com/skills/introduction-to-github) | Free account | About 45–90 minutes | Guided practice with branches, commits, pull requests, and repository interaction |
 | [Pluralsight — GitHub Foundations](https://www.pluralsight.com/paths/github-foundations) | Subscription | 12 hours | Nine-course path; compare course dates with the current blueprint |
@@ -128,6 +216,8 @@ No instruction-first Whizlabs or Udemy course is listed yet. The MeasureUp asses
 
 Resource details from the [GH-300 guide](../guides/GH-300-github-copilot.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [AZ-2007: Accelerate app development by using GitHub Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTddVUvFqAzXd2tKR1TLOjCd) is a free public playlist: 6 listed videos, about **3h 22m** at normal speed. GitHub Copilot for coding, documentation, tests and improvements. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 #### Targeted blog reading
 
 | Article | Author and date | Learning task and limits |
@@ -146,9 +236,9 @@ This is a curated starting point, not a complete list, and it is not meant to be
 | Resource | Access | Estimated time | Best use and caveat |
 |---|---|---:|---|
 | [Microsoft Learn — GitHub Copilot Part 1](https://learn.microsoft.com/en-us/training/paths/copilot/) and [Part 2](https://learn.microsoft.com/en-us/training/paths/gh-copilot-2/) | Free | About 10–14 hours | Official starting point and objective-aligned modules |
-| [Microsoft — GH-300 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/practice/assessment?assessment-type=practice&assessmentId=218035372&practice-assessment-type=certification) | Free Microsoft account | About 1–2 hours for an attempt and review | Repeatable official readiness check with rationales and learning links; start here before buying another assessment |
+| [GH-300 Practice Assessment on Microsoft AI Skills Navigator](https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-4c64d19db13165eac18cad5752c633df55b338447ba755c04781b777c36a796d) | Free; sign-in required | About 1–2 hours for an attempt and review | Repeatable official readiness check with rationales and learning links; start here before buying another assessment |
 | [Microsoft Partner Skilling Hub — LevelUp GH-300](https://www.skilling-hub.com/en-US/listing/o::levelup::1776161) | Partner login required | 10 hours | No additional cost for eligible Microsoft partners; use a work account associated with the partner organization |
-| [Microsoft Learn GH-300 video course](https://www.youtube.com/playlist?list=PLahhVEj9XNTd8lE7clFGR1el35zaBmJbS) | Free | About 5–7 hours | Official instructor-led reinforcement for visual learners |
+| [Microsoft Learn GH-300: GitHub Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTd8lE7clFGR1el35zaBmJbS) | Free public video playlist | About 4h 04m; 6 listed videos (January 2, 2027) | Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed. |
 | [Microsoft Reactor — Secure by Design: Building Security into Every Commit with GitHub Copilot](https://www.youtube.com/watch?v=DyGumvvyYy8) | Free | 1 hour | Current first-party related depth for secure Copilot-assisted development and validation; not an end-to-end GH-300 course |
 | GitHub Skills: [Getting started](https://github.com/skills/getting-started-with-github-copilot) | Free account; Copilot access may be required | About 1–2 hours with setup and notes (editorial estimate) | Initial repository exercise; verify current account and feature requirements |
 | GitHub Skills: [Customize Copilot](https://github.com/skills/customize-your-github-copilot-experience) | Public reading; account/Copilot access for execution | Less than 30 minutes (publisher estimate), plus setup | Instructions, skills and custom-agent practice; no workflow executed in this refresh |
@@ -198,7 +288,7 @@ This is a curated starting point, not a complete list, and it is not meant to be
 |---|---|---:|---|
 | [Microsoft Learn — GitHub Advanced Security Part 1](https://learn.microsoft.com/en-us/training/paths/github-advanced-security/) and [Part 2](https://learn.microsoft.com/en-us/training/paths/github-advanced-security-2) | Free | About 12–16 hours | Official starting point, including secret, supply-chain, CodeQL, and administration modules |
 | [AI Skills Navigator — GH-500 Practice Assessment](https://aiskillsnavigator.microsoft.com/credentials/cert-395e3a717f1a76889026d920979c10d0cb4ff7057b3c768f4efece80f217e6b3) | Free; sign-in required | About 1–2 hours for an attempt and review (planning estimate) | Current credential page links this official assessment; its questions and launch session were not accessed |
-| [Microsoft Learn GH-500 video course](https://www.youtube.com/playlist?list=PLahhVEj9XNTcJZjBU671JAiX8St3CV5dA) | Free | About 6–8 hours | Official instructor-led reinforcement for visual learners |
+| [Microsoft Learn GH-500: GitHub Advanced Security](https://www.youtube.com/playlist?list=PLahhVEj9XNTcJZjBU671JAiX8St3CV5dA) | Free public video playlist | About 2h 41m; 6 listed videos (January 2, 2027) | Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed. |
 | GitHub Skills: [Secure repository supply chain](https://github.com/skills/secure-repository-supply-chain) and [Secure Code Game](https://github.com/skills/secure-code-game) | Free account | About 2–4 hours | Practical security exercises; some enterprise controls require an appropriately licensed lab |
 | [Pluralsight — GH-500 GitHub Advanced Security path and practice exam](https://www.pluralsight.com/paths/gh-500-github-advanced-security) | Subscription; practice access depends on plan/library | 13 hours plus about 2–4 hours for assessment/review | Seven-course 2026 path taught by [Timothy Warner](https://www.pluralsight.com/authors/tim-warner); public page explicitly includes a practice exam |
 | [GitHub Security Lab](https://securitylab.github.com/) | Free | Select 3–8 hours by gap | CodeQL research, queries, and security concepts beyond minimum exam preparation |
@@ -230,6 +320,8 @@ No exact third-party GH-600 course or practice product was promoted in the Septe
 ### AZ-900 — Microsoft Azure Fundamentals
 
 Resource details from the [AZ-900 guide](../guides/AZ-900-microsoft-azure-fundamentals.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [AZ-900: Azure Fundamentals](https://www.youtube.com/playlist?list=PLahhVEj9XNTd6H2vpsvm_kBSMsMw9EMUL) is a free public playlist: 6 listed videos, about **3h 17m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Suggested practice.** Classify a steady workload, a predictable spend commitment and an interruption-tolerant batch job before consulting the unit’s decision guide. 4 minutes for the unit (publisher page). [Describe cost optimization options in Azure](https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/7a-describe-cost-optimization-options)
 
@@ -264,6 +356,8 @@ See the broader [Places to learn catalog](LEARNING-RESOURCES.md) for selection c
 
 Resource details from the [DP-900 guide](../guides/DP-900-microsoft-azure-data-fundamentals.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [DP-900: Introduction to Microsoft Azure Data](https://www.youtube.com/playlist?list=PLahhVEj9XNTd08elvYd64tkU8t2FG4OCH) is a free public playlist: 7 listed videos, about **2h 57m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** Give a reason to choose an Azure SQL option and a reason to choose a managed open-source database for the same broad relational workload. 35 minutes for the module (Microsoft Learn, 6 units). [Explore relational database services in Azure](https://learn.microsoft.com/en-us/training/modules/explore-provision-deploy-relational-database-offerings-azure/)
 
 This is a curated starting point, not a complete list, and it is not meant to be consumed in full. Pick the formats that fit you. Times are approximate consumption time at normal speed; labs, note-taking, review, and independent practice add time.
@@ -296,6 +390,8 @@ The assessment products above supplement—not replace—explanatory learning an
 ### PL-900 — Microsoft Power Platform Fundamentals
 
 Resource details from the [PL-900 guide](../guides/PL-900-microsoft-power-platform-fundamentals.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [PL-900: Introduction to Microsoft Power Platform](https://www.youtube.com/playlist?list=PLahhVEj9XNTeVkJd-cWmfc85mPAd155Wv) is a free public playlist: 6 listed videos, about **6h 06m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
@@ -338,6 +434,8 @@ Use the primary documentation for behavior and limits. Course update dates and b
 ### SC-900 — Microsoft Security, Compliance, and Identity Fundamentals
 
 Resource details from the [SC-900 guide](../guides/SC-900-microsoft-security-compliance-identity-fundamentals.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [SC-900: Microsoft Security, Compliance, and Identity Fundamentals](https://www.youtube.com/playlist?list=PLahhVEj9XNTc3cKjd28NUDFPrV4QcfxH5) is a free public playlist: 9 listed videos, about **3h 53m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Suggested practice.** Use a single workplace scenario to distinguish an identity decision, a security detection, and a compliance obligation, then choose the course section for the weakest distinction. 1 day of instructor-led training (publisher listing); provider scheduling and fees vary. [Introduction to Microsoft Security, Compliance, and Identity](https://learn.microsoft.com/en-us/training/courses/sc-900t00)
 
@@ -382,6 +480,8 @@ The assessment products above supplement—not replace—explanatory learning an
 ### AB-900 — Microsoft 365 Copilot and Agent Administration Fundamentals
 
 Resource details from the [AB-900 guide](../guides/AB-900-microsoft-365-copilot-agent-administration-fundamentals.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [MS-4017: Manage and extend Microsoft 365 Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTdFG467OUbohH4o1cXBzq8d) is a free public playlist: 8 listed videos, about **2h 09m** at normal speed. Copilot administration, data security, Zero Trust and extensibility. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Supplemental Microsoft Learn video course (checked January 2, 2027).** [MS-4014 — Build a foundation to extend Microsoft 365 Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTfUmu0lwyvSfU8I4oJRwhne) is a free, public playlist from Microsoft Learn. 6 videos including the preview, about **2h 41m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Agent fundamentals, tool and service selection, and solution design. Supporting agent concepts, not AB-900 administration coverage or a separate certification exam. The [current MS-4014 course page](https://learn.microsoft.com/en-us/training/courses/ms-4014) calls the course Introduction to building AI agents. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
@@ -453,6 +553,12 @@ A matching Pluralsight implementation course is now verified; no exact standalon
 ### AI-103 — Developing AI Apps and Agents on Azure
 
 Resource details from the [AI-103 guide](../guides/AI-103-developing-ai-apps-and-agents-on-azure.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Exam-preparation series (Microsoft Learn; checked January 2, 2027).** [Preparing for the AI-103 Exam](https://www.youtube.com/playlist?list=PLPeyjdVd6jr8) is a free public playlist: 1 listed video, about **41m** at normal speed. Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [AI-3026: Develop AI agents on Azure](https://www.youtube.com/playlist?list=PLahhVEj9XNTd9_qEnUZSUfxWSSpRwqXjk) is a free public playlist: 8 listed videos, about **2h 27m** at normal speed. Agents, custom tools, Semantic Kernel and multi-agent orchestration; check current SDK and service changes. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [AI-3016: Develop generative AI apps in Azure AI Foundry portal](https://www.youtube.com/playlist?list=PLahhVEj9XNTcDyFifvvqrn4A_07BTK-oF) is a free public playlist: 7 listed videos, about **3h 45m** at normal speed. Foundry model deployment and generative AI application concepts; older Azure AI Studio and Prompt Flow terminology is not evidence of current API or objective coverage. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Official Microsoft Learn video course (checked January 2, 2027).** [AI-103 — Develop AI apps and agents on Azure](https://www.youtube.com/playlist?list=PLWGIg_TYLeEQ) is a free, public playlist from Microsoft Learn. 27 videos including the preview, about **10h 54m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Foundry models and tools, agents and orchestration, MCP, knowledge retrieval, speech, vision and information extraction. Confirm current Foundry APIs, SDKs, preview features and the accepted blueprint in the sections above. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
@@ -655,6 +761,8 @@ Both main articles were read. Their code, videos, benchmark claims and deploymen
 
 Resource details from the [AB-620 guide](../guides/AB-620-designing-building-integrated-ai-agent-solutions.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [MS-4010: Extend Microsoft 365 Copilot with declarative agents by using Visual Studio Code](https://www.youtube.com/playlist?list=PLahhVEj9XNTdTmG2cqBvSbxPbBx5fGo11) is a free public playlist: 9 listed videos, about **2h 28m** at normal speed. Declarative agents, plugins, connectors and VS Code development; verify current tooling. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Supplemental Microsoft Learn video course (checked January 2, 2027).** [PL-7008 — Create agents in Microsoft Copilot Studio](https://www.youtube.com/playlist?list=PLahhVEj9XNTfXWCLG1GPVbv5ZTv0-RL0t) is a free, public playlist from Microsoft Learn. 10 videos including the preview, about **5h 07m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Practical Copilot Studio agent creation, standard harness, testing, topics, knowledge and agent flows. Supporting practical training for AB-620; not an AB-620 course or a current separate certification. The associated [Applied Skills assessment has retired](https://learn.microsoft.com/en-us/credentials/applied-skills/create-agents-in-microsoft-copilot-studio/). Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
 **Suggested practice.** Compare responsibility and ownership boundaries between a child agent and an independently maintained connected agent, then identify when cross-platform communication is needed. Three implementation modules use the classic Copilot Studio experience. Allow about 20–40 minutes for the worksheet. Microsoft Learn lists 165 minutes across the 4 modules, before additional setup or practice. [Design and build multi-agent solutions in Microsoft Copilot Studio](https://learn.microsoft.com/en-us/training/paths/design-build-multi-agent-solutions-copilot-studio/)
@@ -694,6 +802,8 @@ Avoid products that promise leaked, “actual,” or memorized exam questions. O
 ### SC-100 — Microsoft Cybersecurity Architect
 
 Resource details from the [SC-100 guide](../guides/SC-100-microsoft-cybersecurity-architect.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [SC-100: Microsoft Cybersecurity Architect](https://www.youtube.com/playlist?list=PLahhVEj9XNTfRZMathQ5fn1akTwV7R3w_) is a free public playlist: 27 listed videos, about **6h 15m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Suggested practice.** For one workload, map a design decision to a framework principle and a measurable recovery objective, then explain what evidence would support it. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Design solutions that align with security best practices and priorities](https://learn.microsoft.com/en-us/training/paths/sc-100-design-solutions-best-practices-priorities/)
 
@@ -770,6 +880,10 @@ Avoid sites selling “real questions,” dumps, guarantees based on recalled ex
 ### SC-200 — Microsoft Security Operations Analyst
 
 Resource details from the [SC-200 guide](../guides/SC-200-microsoft-security-operations-analyst.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [SC-5006: Get started with Microsoft Copilot for Security](https://www.youtube.com/playlist?list=PLahhVEj9XNTfiHTLmqoEbndksKnJynfwR) is a free public playlist: 20 listed videos, about **3h 08m** at normal speed. Security Copilot standalone and security operations scenarios; compare current available features. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [SC-200: Defend against cyberthreats with Microsoft's security operations platform](https://www.youtube.com/playlist?list=PLahhVEj9XNTfSpvU-_iEvLJXiA0EDXkXQ) is a free public playlist: 11 listed videos, about **7h 28m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Suggested practice.** Use two small, synthetic event tables to reason through a time filter and join key; predict how repeating a key could inflate a result count. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate for this exercise only). [Create queries for Microsoft Sentinel using Kusto Query Language (KQL)](https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/)
 
@@ -852,6 +966,8 @@ Avoid sites selling “real questions,” dumps, guarantees based on recalled ex
 
 Resource details from the [SC-300 guide](../guides/SC-300-microsoft-identity-access-administrator.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [SC-300: Microsoft Identity and Access Administrator](https://www.youtube.com/playlist?list=PLahhVEj9XNTf6lWUbZLBNULQ7uVqM5Sad) is a free public playlist: 26 listed videos, about **10h 21m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** Follow an access grant from request to periodic review and removal, naming the owner and evidence for each stage. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Plan and implement an identity governance strategy](https://learn.microsoft.com/en-us/training/paths/plan-implement-identity-governance-strategy/)
 
 This is a curated list, not a complete list. Do **not** try to consume every resource. Pick the format that works for you, use the official blueprint and documentation to resolve disagreements, and spend substantial time practicing. Commercial durations and catalogs can change; estimates below are planning aids, not promises.
@@ -901,6 +1017,8 @@ Avoid any provider claiming actual/live/leaked exam questions. Use legitimate pr
 
 Resource details from the [SC-401 guide](../guides/SC-401-administering-information-security-microsoft-365.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Exam-preparation series (Microsoft Learn; checked January 2, 2027).** [Preparing for the SC-401 Exam](https://www.youtube.com/playlist?list=PLPeFHERPlUUU) is a free public playlist: 1 listed video, about **52m** at normal speed. Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Official Microsoft Learn video course (checked January 2, 2027).** [SC-401 — Protect sensitive information with Microsoft Purview in the AI era](https://www.youtube.com/playlist?list=PLahhVEj9XNTfJjEN8nVgE812xSWKXny7q) is a free, public playlist from Microsoft Learn. 16 videos including the preview, about **8h 32m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Purview information protection, DLP, retention, insider risk, audit, and data protection for AI. The preview still uses an older course title; verify the current blueprint, licensing and Purview behavior. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
 **Suggested practice.** Use a document lifecycle to compare label scope with policy scope and identify a separate recovery requirement. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Implement and manage Microsoft 365 retention and recovery](https://learn.microsoft.com/en-us/training/paths/purview-implement-retention/)
@@ -939,6 +1057,8 @@ The discover, remediate, prevent and monitor sequence is useful for Scenario 3. 
 ### SC-500 — Microsoft Cloud and AI Security Engineer
 
 Resource details from the [SC-500 guide](../guides/SC-500-microsoft-cloud-ai-security-engineer.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [SC-5002: Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls](https://www.youtube.com/playlist?list=PLahhVEj9XNTcWAMc29mG0QUiI9YMwT6jB) is a free public playlist: 9 listed videos, about **2h 54m** at normal speed. Defender for Cloud regulatory controls, networks and workload security. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
@@ -1093,6 +1213,8 @@ Targeted searches did not verify an exact current Pluralsight, O’Reilly, Whizl
 
 Resource details from the [MD-102 guide](../guides/MD-102-managing-securing-microsoft-365-endpoints-intune.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [MD-4011: Enhance Endpoint Security with Microsoft Intune and Microsoft Copilot for Security](https://www.youtube.com/playlist?list=PLahhVEj9XNTfA13vz17mztHeqoe-HMBUU) is a free public playlist: 6 listed videos, about **1h 25m** at normal speed. Intune endpoint security, with Security Copilot as adjacent context. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** Select an endpoint observation, identify the read permission required and define a measurable result before proposing an automated change. About 20–40 minutes to read the selected sections and produce the suggested comparison or checklist (editorial estimate; full path duration was not verified). [Automate and optimize endpoint management using Microsoft Intune](https://learn.microsoft.com/en-us/training/paths/automate-optimize-endpoint-management-intune/)
 
 #### October 28 learning route and evidence task
@@ -1230,6 +1352,10 @@ Practice Assessment and video/partner sites returned public shells; no interacti
 
 Resource details from the [DP-600 guide](../guides/DP-600-implementing-analytics-solutions-microsoft-fabric.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Exam-preparation series (Microsoft Learn; checked January 2, 2027).** [Preparing for the DP-600 Exam](https://www.youtube.com/playlist?list=PLf0qzNH-mTlk) is a free public playlist: 3 listed videos, about **46m** at normal speed. Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [DP-3029: Work smarter with Copilot in Microsoft Fabric](https://www.youtube.com/playlist?list=PLahhVEj9XNTejiHtEfe2g8lq9fnrP7jwN) is a free public playlist: 9 listed videos, about **2h 13m** at normal speed. Fabric Copilot scenarios for Power BI, warehouse, and engineering; check tenant capacity and licensing. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Official Microsoft Learn video course (checked January 2, 2027).** [DP-600 — Implement analytics solutions using Microsoft Fabric](https://www.youtube.com/playlist?list=PLahhVEj9XNTeEjJRYvYa3qJx9iS2RA2dT) is a free, public playlist from Microsoft Learn. 22 videos including the preview, about **8h 50m** at normal speed (sum of displayed runtimes; labs and note-taking add time). OneLake, storage choices, transformations, semantic model design and security, AI preparation and Fabric governance. Verify the current blueprint, Fabric licensing and tenant-specific feature availability. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
 **Suggested practice.** Build an access matrix for the two users before comparing what each can see at workspace, item and data level. About 45 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Secure data access in Microsoft Fabric](https://microsoftlearning.github.io/mslearn-fabric/Instructions/Labs/19-secure-data-access.html)
@@ -1268,6 +1394,8 @@ No exact current Whizlabs or MeasureUp DP-600 product was independently verified
 ### DP-700 — Fabric Data Engineer Associate
 
 Resource details from the [DP-700 guide](../guides/DP-700-implementing-data-engineering-solutions-microsoft-fabric.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [DP-700: Microsoft Fabric Data Engineer](https://www.youtube.com/playlist?list=PLahhVEj9XNTca_uWOeM4HdzVEiRIW_oGv) is a free public playlist: 20 listed videos, about **9h 33m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
@@ -1314,6 +1442,8 @@ Follow the [Fabric release notes](https://learn.microsoft.com/en-us/fabric/funda
 ### PL-300 — Power BI Data Analyst Associate
 
 Resource details from the [PL-300 guide](../guides/PL-300-microsoft-power-bi-data-analyst.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [DP-605: Develop dynamic reports with Microsoft Power BI](https://www.youtube.com/playlist?list=PLahhVEj9XNTe-wUgN0tUozAs2nrn5DJQN) is a free public playlist: 7 listed videos, about **3h 39m** at normal speed. Power Query, modeling, DAX, report building and Power BI service. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Official Microsoft Learn video course (checked January 2, 2027).** [PL-300 — Microsoft Power BI Data Analyst](https://www.youtube.com/playlist?list=PLahhVEj9XNTdg4FnhAo_OQ-bSDd86VBcH) is a free, public playlist from Microsoft Learn. 20 videos including the preview, about **3h 27m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Power Query, semantic models, DAX, visualization, report usability, workspaces, RLS and Copilot. Verify the current outline, Desktop UI, Copilot and Fabric feature availability. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
@@ -1449,6 +1579,18 @@ Only those selected article sections were reviewed for these exercises. Other pr
 
 Resource details from the [AB-730 guide](../guides/AB-730-ai-business-professional.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Exam-preparation series (Microsoft Learn; checked January 2, 2027).** [Preparing for the AB-730 Exam](https://www.youtube.com/playlist?list=PLd_Ip4p8AXyM) is a free public playlist: 1 listed video, about **21m** at normal speed. Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [MS-4023: Explore Microsoft 365 Copilot Chat](https://www.youtube.com/playlist?list=PLahhVEj9XNTdeR1auLJEeP3EwI7oK51iO) is a free public playlist: 2 listed videos, about **1h 17m** at normal speed. Copilot Chat introduction and practical use. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [MS-4019: Transform your everyday business processes with agents](https://www.youtube.com/playlist?list=PLahhVEj9XNTcbWia2_znX3a-MA92k8VgR) is a free public playlist: 7 listed videos, about **1h 08m** at normal speed. Prebuilt agents, building and managing agents, sharing and use. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [MS-4018: Draft, analyze, and present with Microsoft 365 Copilot](https://www.youtube.com/playlist?list=PLahhVEj9XNTeNbUziFM7NnhLjOlFfP__F) is a free public playlist: 8 listed videos, about **4h 46m** at normal speed. Copilot chat, presentations, documents, meetings and other productivity scenarios. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [MS-4004: Empower your workforce with Microsoft 365 Copilot Use Cases](https://www.youtube.com/playlist?list=PLahhVEj9XNTdi0T1CTSr_DiNRMckhH9Se) is a free public playlist: 10 listed videos, about **9h 34m** at normal speed. Examples of Copilot use across business functions. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [AB-730: Transform business workflows with generative AI](https://www.youtube.com/playlist?list=PLahhVEj9XNTcNsAc1UVm34FWdt-XNH_1r) is a free public playlist: 7 listed videos, about **2h 49m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
 - [AB-730 Copilot workflows](https://www.linkedin.com/pulse/mastering-ab-730-copilot-certification-michael-lively-67eve) — Compare Researcher and Analyst on a task that involves both documents and numbers.
@@ -1485,6 +1627,10 @@ No exact Whizlabs AB-730 product was independently verified in the earlier Septe
 ### AB-731 — AI Transformation Leader
 
 Resource details from the [AB-731 guide](../guides/AB-731-ai-transformation-leader.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Exam-preparation series (Microsoft Learn; checked January 2, 2027).** [Preparing for the AB-731 Exam](https://www.youtube.com/playlist?list=PLA8r8UcO-O2o) is a free public playlist: 1 listed video, about **39m** at normal speed. Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [AI-3017: AI for business leaders](https://www.youtube.com/playlist?list=PLahhVEj9XNTd_EipFhBJxfvnSDbJENCz6) is a free public playlist: 10 listed videos, about **1h 59m** at normal speed. Business leadership and Microsoft AI use cases across industries. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Suggested practice.** Pick a business problem and define a baseline, outcome measure and owner before estimating return on investment. 3 minutes for the unit (publisher page). [Business strategy](https://learn.microsoft.com/en-us/training/modules/create-business-value/2-business-strategy)
 
@@ -2027,6 +2173,10 @@ This guide is an independent synthesis of public sources. It does not reproduce 
 
 Resource details from the [DP-300 guide](../guides/DP-300-administering-microsoft-azure-sql-solutions.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [DP-3001: Migrate SQL Server workload to Azure SQL Database](https://www.youtube.com/playlist?list=PLahhVEj9XNTe4VRTrdH0FAPBcQjQeCszV) is a free public playlist: 8 listed videos, about **3h 37m** at normal speed. SQL Server migration options and post-migration tasks. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [DP-300: Administering Microsoft Azure SQL Solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTfZ2BSgtbYV9pgmE4OpiRAa) is a free public playlist: 16 listed videos, about **12h 19m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** Use one database workload to identify which administrative tasks remain with the team on a SQL Server VM and which change for a managed Azure SQL service. 4 days of instructor-led training (publisher listing); provider scheduling and fees vary. [Implement scalable database solutions using Azure SQL](https://learn.microsoft.com/en-us/training/courses/dp-300t00)
 
 #### October 28 learning route and evidence task
@@ -2338,6 +2488,8 @@ These are supplemental explanations, not exam-authoritative material. Public tex
 
 Resource details from the [AI-200 guide](../guides/AI-200-developing-ai-cloud-solutions-on-azure.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Exam-preparation series (Microsoft Learn; checked January 2, 2027).** [Preparing for the AI-200 Exam](https://www.youtube.com/playlist?list=PLZYrjOoyXM30) is a free public playlist: 4 listed videos, about **28m** at normal speed. Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
 - [AI-200 cloud application design](https://www.linkedin.com/pulse/ai-200-develop-ai-cloud-solutions-azure-michael-lively-njunf) — Compare Container Apps and AKS, then identify what to trace with OpenTelemetry.
@@ -2459,6 +2611,8 @@ Direct Udemy requests were blocked; the public outlines were reviewed through th
 ### AZ-104 — Microsoft Azure Administrator
 
 Resource details from the [AZ-104 guide](../guides/AZ-104-microsoft-azure-administrator.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [AZ-104: Azure Administrator](https://www.youtube.com/playlist?list=PLahhVEj9XNTcj4dwEwRHozO3xcxI_UHYG) is a free public playlist: 30 listed videos, about **10h 21m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Suggested practice.** Predict how a tagging policy treats a resource at the assignment scope, then distinguish an existing-resource check from the result of a new deployment. About 30 minutes for the exercise (publisher estimate); provisioning or setup can add time. [Lab 02b - Manage Governance via Azure Policy](https://microsoftlearning.github.io/AZ-104-MicrosoftAzureAdministrator/Instructions/Labs/LAB_02b-Manage_Governance_via_Azure_Policy.html)
 
@@ -2616,6 +2770,8 @@ This guide is an independent synthesis of public sources. It does not reproduce 
 
 Resource details from the [AZ-305 guide](../guides/AZ-305-designing-microsoft-azure-infrastructure-solutions.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
 
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [AZ-305: Designing Microsoft Azure Infrastructure Solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTejs0fgXT6HXaj_a_qsUoKa) is a free public playlist: 17 listed videos, about **5h 19m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** For one critical flow, document a dependency failure, its observable signal, the design mitigation and the residual risk. About 25–40 minutes to read the method and draft a failure-mode worksheet for one critical flow (editorial estimate). [Architecture strategies for performing failure mode analysis](https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis)
 
 This is a curated starting set, not a complete list. Do **not** consume every resource. Pick one structured spine, use documentation and architecture case studies for weak objectives, complete design/lab work, and add one assessment source. Time estimates are planning ranges, not guarantees; playback speed, prior Azure experience, exercises, lab cleanup, and vendor changes matter. Verify the current blueprint before buying or starting a course.
@@ -2652,6 +2808,8 @@ Blog reading was limited to the recorded sections in the review report. No paid 
 ### AZ-400 — Designing and Implementing Microsoft DevOps Solutions
 
 Resource details from the [AZ-400 guide](../guides/AZ-400-designing-implementing-microsoft-devops-solutions.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [AZ-2008: DevOps Foundations: The Core Principles and Practices](https://www.youtube.com/playlist?list=PLahhVEj9XNTfLw9oLP-XeTUvw3IknTRwk) is a free public playlist: 6 listed videos, about **1h 44m** at normal speed. DevOps planning, development, delivery and operations. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Official Microsoft Learn video course (checked January 2, 2027).** [AZ-400 — Design and Implement Microsoft DevOps solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTeMSRsxaQcegvIC4Mh4dI6p) is a free, public playlist from Microsoft Learn. 26 videos including the preview, about **4h 47m** at normal speed (sum of displayed runtimes; labs and note-taking add time). Planning and source control, Azure Pipelines, GitHub Actions, deployment, IaC, DevSecOps and monitoring. Reconcile the announced upcoming blueprint and current runner, pipeline and security details before exam use. Metadata and episode titles were checked; videos and labs were not watched or executed, and complete current-objective coverage is not established.
 
@@ -2717,6 +2875,8 @@ Only the noted public sections were reviewed; linked sample repositories and clo
 ### AZ-700 — Designing and Implementing Microsoft Azure Networking Solutions
 
 Resource details from the [AZ-700 guide](../guides/AZ-700-designing-implementing-azure-networking-solutions.md#places-to-learn). Dates, access limitations and estimates below have the same scope as that guide.
+
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [AZ-700: Designing and Implementing Microsoft Azure Networking Solutions](https://www.youtube.com/playlist?list=PLahhVEj9XNTdToCofwwCsHyu-PkVztyz7) is a free public playlist: 11 listed videos, about **3h 42m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
 
 **Suggested practice.** Sketch the private zone and linked virtual network, then predict which DNS record auto-registration should create and where name resolution can be tested. About 25 minutes for the exercise (publisher estimate); provisioning or setup can add time. [M01 - Unit 6 Configure DNS settings in Azure](https://microsoftlearning.github.io/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions/Instructions/Exercises/M01-Unit%206%20Configure%20DNS%20settings%20in%20Azure.html)
 

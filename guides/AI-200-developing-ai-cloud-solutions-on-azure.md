@@ -1015,6 +1015,8 @@ Use a synthetic request log with columns for request ID, revision, route, status
 
 ## Places to learn
 
+**Exam-preparation series (Microsoft Learn; checked January 2, 2027).** [Preparing for the AI-200 Exam](https://www.youtube.com/playlist?list=PLZYrjOoyXM30) is a free public playlist: 4 listed videos, about **28m** at normal speed. Short official exam-preparation overview; not a full course. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
 - [AI-200 cloud application design](https://www.linkedin.com/pulse/ai-200-develop-ai-cloud-solutions-azure-michael-lively-njunf) — Compare Container Apps and AKS, then identify what to trace with OpenTelemetry.

@@ -860,6 +860,8 @@ Expect two rows with line counts of three and one. Add order 12 with a total of 
 
 ## Places to learn
 
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [DP-900: Introduction to Microsoft Azure Data](https://www.youtube.com/playlist?list=PLahhVEj9XNTd08elvYd64tkU8t2FG4OCH) is a free public playlist: 7 listed videos, about **2h 57m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Suggested practice.** Give a reason to choose an Azure SQL option and a reason to choose a managed open-source database for the same broad relational workload. 35 minutes for the module (Microsoft Learn, 6 units). [Explore relational database services in Azure](https://learn.microsoft.com/en-us/training/modules/explore-provision-deploy-relational-database-offerings-azure/)
 
 This is a curated starting point, not a complete list, and it is not meant to be consumed in full. Pick the formats that fit you. Times are approximate consumption time at normal speed; labs, note-taking, review, and independent practice add time.

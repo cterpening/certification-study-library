@@ -639,6 +639,8 @@ On paper, add an approved notification connector D classified as Business in bot
 
 ## Places to learn
 
+**Exam-aligned course (Microsoft Learn; checked January 2, 2027).** [PL-900: Introduction to Microsoft Power Platform](https://www.youtube.com/playlist?list=PLahhVEj9XNTeVkJd-cWmfc85mPAd155Wv) is a free public playlist: 6 listed videos, about **6h 06m** at normal speed. Instructor-led review of this course’s topics. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
 - [Power Automate course](https://www.linkedin.com/pulse/power-automate-course-michael-lively-m9pzc) — Connect a cloud flow’s trigger and actions to the business process they automate.

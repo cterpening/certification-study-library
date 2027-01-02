@@ -660,6 +660,8 @@ Use a fictional vault dedicated to this development application. On paper, list 
 
 ## Places to learn
 
+**Supplemental course (Microsoft Learn; checked January 2, 2027).** [SC-5002: Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls](https://www.youtube.com/playlist?list=PLahhVEj9XNTcWAMc29mG0QUiI9YMwT6jB) is a free public playlist: 9 listed videos, about **2h 54m** at normal speed. Defender for Cloud regulatory controls, networks and workload security. Course code differs from the certification; use only for related objectives. Compare with the current official exam blueprint and documentation; listed runtime excludes additional practice. Metadata and episode titles checked, not watched or labs executed.
+
 **Optional reading from Michael Lively.** Allow 15–20 minutes per LinkedIn article for a first pass. LinkedIn may ask you to sign in. Use the official study guide to check exam coverage.
 
 - [SC-5002 Defender for Cloud companion](https://www.linkedin.com/pulse/sc-5002-microsoft-defender-cloud-michael-lively-fdqfe) — Review compliance and server protection examples. This covers only the Defender for Cloud portion of SC-500.

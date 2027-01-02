@@ -2,7 +2,7 @@
   "schema_version": 1,
   "audio_file": "ab-100-audio-study-guide.mp3",
   "mp3_sha256": "df7333a9f1d56df020fcd6429116741c290ccb8214ad2f773d6fc5fbedf9955c",
-  "package_manifest_sha256": "5e55cc5618314bfd393eeb58bf3d6b09f86d52e9fcac868ed1462d040e60e6a9",
+  "package_manifest_sha256": "1cfc172a984fb9c7925ac366c3df404214daf32319e46d3d099a253b0bb66193",
   "script_sha256": "168828da99049c895882814b112f341893f391c840bcd2912c49a02a85974cfd",
   "transcript_sha256": "f37ad8dec487f02f0bea1727792f20715676a57367e3b7a77f529994804c3787",
   "duration_seconds": 2533.0541,
@@ -118,8 +118,8 @@
   },
   "catalog_reconciliation": {
     "date": "2027-01-02",
-    "original_package_manifest_sha256": "884be4c01a1178c8d00c7d07ef2aba877de4d8ab3884d16bee088cd0ffe2bdab",
-    "scope": "January 2 Microsoft Learn video resource links and catalog metadata only. Exact study artifacts, regenerated script and transcript, and MP3/audio-check hashes verified unchanged; no new listening or human review."
+    "original_package_manifest_sha256": "5e55cc5618314bfd393eeb58bf3d6b09f86d52e9fcac868ed1462d040e60e6a9",
+    "scope": "January 2 expanded Microsoft Learn video directory resource links and catalog metadata only. Exact study artifacts, regenerated script and transcript, and MP3/audio-check hashes verified unchanged; no new listening or human review."
   },
   "az401_catalog_reconciliation": {
     "date": "2026-12-30",
